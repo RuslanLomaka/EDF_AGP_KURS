@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Wie nah ist zu nah? Abstand zwischen zwei Menschen, in vier Zonen. Intim, bis 45 Zentimeter: Familie, Partner. Persönlich, 45 Zentimeter bis 1,2 Meter: Freunde. Sozial, 1,2 bis 3,6 Meter: Kundschaft, Team. Öffentlich, ab 3,6 Meter: Vortrag, Rede. Die Werte stammen aus Forschung in den USA. Kulturen sind verschieden.</title>
+<rect width="400" height="400" fill="#ffffff"/>
+<text x="200" y="30" font-size="22" fill="#1f4e79" text-anchor="middle" font-weight="700">Wie nah ist zu nah?</text>
+<text x="200" y="52" font-size="15" fill="#5b6672" text-anchor="middle">Abstand zwischen zwei Menschen</text>
+<rect x="10" y="70" width="380" height="70" rx="10" fill="#fdecea"/>
+<text x="22" y="94" font-size="16" fill="#c0392b" text-anchor="start" font-weight="700">intim: bis 45 cm</text>
+<text x="378" y="94" font-size="15" fill="#1d232b" text-anchor="end">Familie, Partner</text>
+<circle cx="30" cy="111" r="8" fill="#1d232b"/>
+<path d="M19 133 Q19 121 30 121 Q41 121 41 133 Z" fill="#1d232b"/>
+<circle cx="70" cy="111" r="8" fill="#1d232b"/>
+<path d="M59 133 Q59 121 70 121 Q81 121 81 133 Z" fill="#1d232b"/>
+<line x1="45" y1="118" x2="55" y2="118" stroke="#c0392b" stroke-width="3" stroke-dasharray="6 5"/>
+<rect x="10" y="147" width="380" height="70" rx="10" fill="#fff3df"/>
+<text x="22" y="171" font-size="16" fill="#b26a00" text-anchor="start" font-weight="700">persönlich: 45 cm – 1,2 m</text>
+<text x="378" y="171" font-size="15" fill="#1d232b" text-anchor="end">Freunde</text>
+<circle cx="30" cy="188" r="8" fill="#1d232b"/>
+<path d="M19 210 Q19 198 30 198 Q41 198 41 210 Z" fill="#1d232b"/>
+<circle cx="125" cy="188" r="8" fill="#1d232b"/>
+<path d="M114 210 Q114 198 125 198 Q136 198 136 210 Z" fill="#1d232b"/>
+<line x1="45" y1="195" x2="110" y2="195" stroke="#b26a00" stroke-width="3" stroke-dasharray="6 5"/>
+<rect x="10" y="224" width="380" height="70" rx="10" fill="#e8f0f8"/>
+<text x="22" y="248" font-size="16" fill="#1f4e79" text-anchor="start" font-weight="700">sozial: 1,2 – 3,6 m</text>
+<text x="378" y="248" font-size="15" fill="#1d232b" text-anchor="end">Kundschaft, Team</text>
+<circle cx="30" cy="265" r="8" fill="#1d232b"/>
+<path d="M19 287 Q19 275 30 275 Q41 275 41 287 Z" fill="#1d232b"/>
+<circle cx="230" cy="265" r="8" fill="#1d232b"/>
+<path d="M219 287 Q219 275 230 275 Q241 275 241 287 Z" fill="#1d232b"/>
+<line x1="45" y1="272" x2="215" y2="272" stroke="#1f4e79" stroke-width="3" stroke-dasharray="6 5"/>
+<rect x="10" y="301" width="380" height="70" rx="10" fill="#eef0f3"/>
+<text x="22" y="325" font-size="16" fill="#5b6672" text-anchor="start" font-weight="700">öffentlich: ab 3,6 m</text>
+<text x="378" y="325" font-size="15" fill="#1d232b" text-anchor="end">Vortrag, Rede</text>
+<circle cx="30" cy="342" r="8" fill="#1d232b"/>
+<path d="M19 364 Q19 352 30 352 Q41 352 41 364 Z" fill="#1d232b"/>
+<circle cx="360" cy="342" r="8" fill="#1d232b"/>
+<path d="M349 364 Q349 352 360 352 Q371 352 371 364 Z" fill="#1d232b"/>
+<line x1="45" y1="349" x2="345" y2="349" stroke="#5b6672" stroke-width="3" stroke-dasharray="6 5"/>
+<text x="200" y="392" font-size="15" fill="#5b6672" text-anchor="middle">Werte aus US-Forschung. Kulturen sind verschieden.</text>
+</svg>

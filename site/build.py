@@ -195,6 +195,7 @@ def split_notizen(path, body):
 
 UEBUNG_BLOCK = re.compile(r"^```uebung[ \t]*\n(.*?)^```[ \t]*$", re.M | re.S)
 STILLEPOST_BLOCK = re.compile(r"^```stillepost[ \t]*\n(.*?)^```[ \t]*$", re.M | re.S)
+KARTEN_BLOCK = re.compile(r"^```karten[ \t]*\n(.*?)^```[ \t]*$", re.M | re.S)
 
 
 def uebung_id(path, nr, d, gesehen):
@@ -248,8 +249,49 @@ def uebungen(path, body):
             fail(path, f"stillepost: invalid YAML: {e}")
         fertig.append(stillepost_html(path, daten))
         return f"<!--uebung-{len(fertig) - 1}-->"
+    def karten(m):
+        try:
+            daten = yaml.safe_load(m.group(1))
+        except yaml.YAMLError as e:
+            fail(path, f"karten: invalid YAML: {e}", line=line_of(body, m.group(0)[:40]))
+        fertig.append(karten_html(path, daten))
+        return f"<!--uebung-{len(fertig) - 1}-->"
     body = UEBUNG_BLOCK.sub(ersetze, body)
+    body = KARTEN_BLOCK.sub(karten, body)
     return STILLEPOST_BLOCK.sub(stillepost, body), fertig
+
+
+def karten_html(path, d):
+    """```karten: a deck of cards for class games (role plays, pantomime). karten.js draws them one by one in a random
+    order, in big print for a phone or the touch board. "titel" (required), "hinweis" (how to play), "verdeckt: true"
+    (a drawn card stays covered until it is tapped, so only the player sees it), "karten": 4 to 60 cards, each a text
+    or {text, tipp}. Without JavaScript all cards are listed."""
+    if not isinstance(d, dict) or not isinstance(d.get("titel"), str) or not d["titel"].strip():
+        fail(path, "karten: needs 'titel' (text)")
+    hinweis = d.get("hinweis", "")
+    verdeckt = d.get("verdeckt", False)
+    if not isinstance(hinweis, str) or not isinstance(verdeckt, bool):
+        fail(path, f"karten '{d['titel']}': 'hinweis' must be text and 'verdeckt' true or false")
+    liste = d.get("karten")
+    if not isinstance(liste, list) or not 4 <= len(liste) <= 60:
+        fail(path, f"karten '{d['titel']}': 'karten' needs a list of 4 to 60 cards")
+    karten = []
+    for k in liste:
+        if isinstance(k, str):
+            k = {"text": k}
+        if not isinstance(k, dict) or not isinstance(k.get("text"), str) or not k["text"].strip() \
+                or not isinstance(k.get("tipp", ""), str) or set(k) - {"text", "tipp"}:
+            fail(path, f"karten '{d['titel']}': every card is a text or has 'text' and an optional 'tipp': {k!r}")
+        karten.append({"text": k["text"].strip(), "tipp": k.get("tipp", "").strip()})
+    alle = "".join(f'<li>{esc(k["text"])}' + (f'<br><span class="hinweis">{esc(k["tipp"])}</span>' if k["tipp"] else "")
+                   + "</li>" for k in karten)
+    daten = esc(json.dumps(karten, ensure_ascii=False))
+    return (f'<div class="karten" data-karten="{daten}"{" data-verdeckt" if verdeckt else ""}>'
+            f'<p class="karten-titel">{esc(d["titel"].strip())}</p>'
+            + (f'<p class="karten-hinweis">{esc(hinweis.strip())}</p>' if hinweis.strip() else "")
+            + '<div class="karten-spiel" hidden></div>'
+            f'<details class="karten-alle"><summary>Alle Karten ansehen ({len(karten)})</summary><ol>{alle}</ol></details>'
+            '</div>')
 
 
 def stillepost_html(path, d):
@@ -604,6 +646,8 @@ def layout(title, active, main, description="", scripts=(), noindex=False, farbe
         scripts = (*scripts, "kopieren.js")
     if 'class="schnellnav"' in main:
         scripts = (*scripts, "abschnitte.js")
+    if 'class="karten"' in main:
+        scripts = (*scripts, "karten.js")
     script_tags = "".join(f'<script src="{asset(s)}"></script>'
                           for s in ("kern.js", "hinweis.js", "animation.js", *scripts))
     return f"""<!doctype html>

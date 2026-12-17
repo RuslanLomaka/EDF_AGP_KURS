@@ -57,3 +57,27 @@
   leiste.hidden = false;
   setze();
 })();
+
+// Tafelansicht for the touch board: a button under the title switches to big print with big number buttons at the
+// bottom. The choice lives only in the address (?tafel), so a bookmark opens the board view directly; nothing is
+// stored. Hidden on phones (CSS).
+(function () {
+  const nav = document.querySelector('.schnellnav');
+  if (!nav) return;
+  const nachDem = document.querySelector('main .meta') || document.querySelector('main h1');
+  if (!nachDem) return;
+  const html = document.documentElement;
+  const knopf = document.createElement('button');
+  knopf.type = 'button';
+  knopf.className = 'tafel-knopf';
+  const setze = (an, merken) => {
+    html.classList.toggle('tafel', an);
+    knopf.textContent = an ? 'Normale Ansicht' : 'Tafelansicht';
+    knopf.title = an ? 'Zurück zur normalen Größe' : 'Große Schrift und große Zahlen-Knöpfe für die interaktive Tafel';
+    knopf.setAttribute('aria-pressed', an ? 'true' : 'false');
+    if (merken) history.replaceState(history.state, '', location.pathname + (an ? '?tafel' : '') + location.hash);
+  };
+  knopf.addEventListener('click', () => setze(!html.classList.contains('tafel'), true));
+  nachDem.after(knopf);
+  setze(new URLSearchParams(location.search).has('tafel'), false);
+})();

@@ -101,7 +101,7 @@ class SyntheticSite:
         (self.site / "assets").mkdir(parents=True)
         # minimal assets the layout may reference
         for name in ("style.css", "kern.js", "hinweis.js", "animation.js", "quiz.js", "lektion.js",
-                     "vorlesen.js", "stand.js", "suche.js", "uebung.js", "kopieren.js", "abschnitte.js"):
+                     "vorlesen.js", "stand.js", "suche.js", "uebung.js", "kopieren.js", "abschnitte.js", "karten.js"):
             write(self.site / "assets" / name, "/* test */\n")
         write(self.site / "themen.yaml", "- Arbeit & Geld\n- Arbeitsrecht\n- Selbstständigkeit\n")
         write(self.site / "betreiber.yaml",
@@ -494,6 +494,43 @@ gruppen:
         html = (self.site.site / "dist" / "artikel" / "demo-artikel" / "index.html").read_text()
         self.assertNotIn("schnellnav", html)
         self.assertNotIn('class="nr"', html)
+
+
+    def test_35_card_deck(self):
+        self.site = SyntheticSite()
+        deck = """
+```karten
+titel: "Szenen"
+verdeckt: true
+karten:
+  - "Eins"
+  - "Zwei"
+  - text: "Drei"
+    tipp: "Worauf achten"
+  - "Vier"
+```
+"""
+        self.site.add_article(body=good_article() + deck)
+        self.site.add_lesson()
+        self.site.build(True)
+        html = (self.site.site / "dist" / "artikel" / "demo-artikel" / "index.html").read_text()
+        self.assertIn('class="karten"', html)
+        self.assertIn("data-verdeckt", html)
+        self.assertIn("karten.js", html)
+        self.assertIn("<li>Drei<br><span class=\"hinweis\">Worauf achten</span></li>", html)
+
+    def test_36_card_deck_needs_four_cards(self):
+        self.site = SyntheticSite()
+        deck = """
+```karten
+titel: "Zu klein"
+karten: ["Eins", "Zwei"]
+```
+"""
+        self.site.add_article(body=good_article() + deck)
+        self.site.add_lesson()
+        r = self.site.build(False)
+        self.assertIn("karten", (r.stderr or r.stdout).lower())
 
 
 if __name__ == "__main__":

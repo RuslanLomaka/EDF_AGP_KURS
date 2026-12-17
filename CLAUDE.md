@@ -23,8 +23,9 @@ site/
   themen.yaml                 allowed article topics, in display order
   content/artikel/*.quiz.json  one quiz per article (Quiz Forger JSON format)
   assets/                     style.css, suche.js (article list + search), lektion.js (lesson steps, quick
-                              navigation), kopieren.js (copy buttons of prompt/vorlage boxes), abschnitte.js (room for the number bar;
-                              section shown in numbered articles), quiz.js (quizzes and tests), uebung.js (exercises),
+                              navigation), kopieren.js (copy buttons of prompt/vorlage boxes), abschnitte.js
+                              (room for the number bar, section shown in numbered articles, Tafelansicht),
+                              karten.js (card decks), quiz.js (quizzes and tests), uebung.js (exercises),
                               animation.js (slide-in and confetti), hinweis.js (short privacy notice once a day),
                               vorlesen.js (reading aloud), stand.js ("Weiter bei"), jetzt.js (teacher "Jetzt" bar),
                               stillepost.js (Stille Post start in lesson 4)
@@ -65,6 +66,10 @@ Top navigation, fixed at three items: **Start · EDV-Kurs · Artikel**.
   no weekday, no "Kurstag"), parts of a series kept together with a "Teil n von m" badge.
 - `/artikel/<slug>/`: table of contents, series box (if any), quiz, then sources, keywords, "Mehr zum Thema"
   (nearest dates), previous/next in class order or, in a series, within the series.
+- **Tafelansicht** (lessons and numbered articles, for the interactive touch board): a button under the title, or
+  `?tafel` at the end of the address, switches to bigger print and big number buttons at the bottom on every screen
+  width. The choice lives only in the address, so nothing is stored (bookmark the `?tafel` address for the board).
+  The button is hidden on phones.
 - **Hilfe-Ampel** (lessons): a traffic-light button in the quick navigation turns the whole screen green ("7 ✓ fertig")
   or red ("7 ? Hilfe") with the section on screen. Learners hold up their phone; nothing is stored or sent.
 - **Teacher view of lessons:** a "Jetzt" bar in the sticky progress bar reads the timetable of the plan (`| 8:30 | … |`
@@ -155,6 +160,23 @@ erklaerung: "Shown when everything is right."
   exercise was solved is kept in the browser as progress.
 - Articles have their exercises right before "Wörter". Exercises use only facts from the text.
 - In lessons, put an exercise in the section it practises, so it counts for that section's progress.
+
+**Card decks** for class games (role plays, pantomime), in any article or lesson:
+
+````
+```karten
+titel: "Szenen aus dem Job"
+hinweis: "Karte ziehen, Szene vorlesen, zwei Personen spielen sie."
+verdeckt: true           # optional: a drawn card stays covered until it is tapped
+karten:                  # 4 to 60 cards: a text, or text + tipp
+  - "nervös vor dem Vorstellungsgespräch"
+  - text: "Ein Kunde beschwert sich laut."
+    tipp: "Worauf achten: ruhige Stimme"
+```
+````
+
+"Karte ziehen" shows one card at a time in big print, in a random order without repeats, then offers to shuffle
+again. Covered decks hide the list of all cards; without JavaScript all cards are listed. Nothing is stored.
 
 **Animations.** Content below the first screen slides in, quiz answers pop or shake, steps in order exercises glide to
 their new place (arrows, dragging, "Neu mischen"), and top results get confetti.

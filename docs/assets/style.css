@@ -696,14 +696,14 @@ html.ampel-offen { overflow: hidden; }
   body:has(.schnellnav) .hinweis-dialog { bottom: calc(var(--schnellnav-h, 5rem) + 0.6rem); }
 }
 @media (min-width: 80rem) {
-  .schnellnav { position: fixed; top: 5.5rem; left: max(1rem, calc(50% - 23rem - 15rem)); width: 13.5rem; max-height: calc(100vh - 7rem); overflow-y: auto; }
-  .schnellnav li { margin: 0.1rem 0; }
-  .ampel-knopf { width: 100%; margin-bottom: 0.7rem; justify-content: center; }
-  .schnellnav a { display: flex; gap: 0.55rem; align-items: center; padding: 0.3rem 0.5rem; border-radius: 10px; font-size: 0.88rem; line-height: 1.3; color: var(--muted); }
-  .schnellnav a:hover { background: var(--ton-soft); color: var(--fg); }
-  .schnellnav .nr { flex: none; min-width: 1.7rem; height: 1.7rem; font-size: 0.8rem; background: var(--ton-soft); color: var(--ton); }
-  .schnellnav a[aria-current="true"] { background: var(--ton-soft); color: var(--fg); font-weight: 700; }
-  .schnellnav a[aria-current="true"] .nr { background: var(--ton); color: var(--card); }
+  html:not(.tafel) .schnellnav { position: fixed; top: 5.5rem; left: max(1rem, calc(50% - 23rem - 15rem)); width: 13.5rem; max-height: calc(100vh - 7rem); overflow-y: auto; }
+  html:not(.tafel) .schnellnav li { margin: 0.1rem 0; }
+  html:not(.tafel) .ampel-knopf { width: 100%; margin-bottom: 0.7rem; justify-content: center; }
+  html:not(.tafel) .schnellnav a { display: flex; gap: 0.55rem; align-items: center; padding: 0.3rem 0.5rem; border-radius: 10px; font-size: 0.88rem; line-height: 1.3; color: var(--muted); }
+  html:not(.tafel) .schnellnav a:hover { background: var(--ton-soft); color: var(--fg); }
+  html:not(.tafel) .schnellnav .nr { flex: none; min-width: 1.7rem; height: 1.7rem; font-size: 0.8rem; background: var(--ton-soft); color: var(--ton); }
+  html:not(.tafel) .schnellnav a[aria-current="true"] { background: var(--ton-soft); color: var(--fg); font-weight: 700; }
+  html:not(.tafel) .schnellnav a[aria-current="true"] .nr { background: var(--ton); color: var(--card); }
 }
 
 /* Exercises (```uebung): cards into boxes, steps into order */
@@ -886,6 +886,57 @@ dt .aussprache { margin-left: 0.3rem; }
 .serie-block { margin: 1rem 0 1.5rem; }
 .serie-block .hinweis, .liste .hinweis { color: var(--muted); font-size: 0.92rem; }
 
+/* Tafelansicht (?tafel; button "Tafelansicht" on pages with a quick navigation): bigger print for the touch board, and
+   the big number buttons at the bottom on every screen width (touch instead of a list). Nothing is stored. */
+html.tafel { font-size: 125%; }
+.tafel-knopf { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 2.75rem; margin: 0 0 0.8rem; padding: 0.35rem 0.95rem;
+  font: inherit; font-size: 0.9rem; font-weight: 700; color: var(--ton); background: var(--card); border: 1.5px solid var(--ton-rand);
+  border-radius: 999px; cursor: pointer; }
+.tafel-knopf:hover, .tafel-knopf:focus-visible { border-color: var(--ton); }
+.tafel-knopf::before { content: ""; width: 1.1rem; height: 0.8rem; border: 2px solid currentColor; border-radius: 2px; }
+@media (max-width: 47.99rem) { .tafel-knopf { display: none; } }
+@media (min-width: 80rem) {
+  html.tafel .schnellnav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; background: var(--card); border-top: 1px solid var(--line);
+    box-shadow: 0 -4px 16px rgb(0 0 0 / 0.08); padding: 0.35rem 0.4rem calc(0.35rem + env(safe-area-inset-bottom)); }
+  html.tafel .schnellnav-titel { display: none; }
+  html.tafel .schnellnav:has(.ampel-knopf:not([hidden])) { display: flex; align-items: flex-start; gap: 0.35rem; }
+  html.tafel .schnellnav ol { flex: 1; min-width: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(2.75rem, 1fr)); gap: 0.3rem;
+    max-width: 46rem; margin: 0 auto; }
+  html.tafel .ampel-knopf { flex: none; justify-content: center; width: 2.75rem; min-height: 2.75rem; padding: 0; background: #1f2433; border-color: #1f2433; }
+  html.tafel .ampel-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  html.tafel .schnellnav a { display: grid; place-items: center; min-height: 2.75rem; }
+  html.tafel .schnellnav .titel { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  html.tafel .schnellnav .nr { min-width: 2.75rem; height: 2.75rem; font-size: 1.05rem; background: var(--ton-soft); color: var(--ton); }
+  html.tafel .schnellnav a[aria-current="true"] .nr { background: var(--ton); color: var(--card); }
+  html.tafel body:has(.schnellnav) { padding-bottom: calc(var(--schnellnav-h, 5rem) + 0.5rem); }
+  html.tafel:has(.schnellnav) { scroll-padding-bottom: calc(var(--schnellnav-h, 5rem) + 0.8rem); }
+  html.tafel body:has(.schnellnav) .hinweis-dialog { bottom: calc(var(--schnellnav-h, 5rem) + 0.6rem); }
+}
+
+/* Card decks (```karten): one big card at a time, for a phone or the touch board */
+.karten { display: flow-root; margin: 1.4rem 0; padding: 1rem 1.1rem; border-radius: var(--r); border: 1.5px solid var(--ton-rand);
+  background: linear-gradient(135deg, var(--ton-soft), var(--card) 70%); box-shadow: var(--shadow); }
+.karten-titel { margin: 0 0 0.25rem; font-weight: 750; font-size: 1.05rem; }
+.karten-titel::before { content: "Karten"; display: inline-block; margin-right: 0.35rem; padding: 0.05rem 0.55rem; border-radius: 999px;
+  background: var(--ton); color: var(--card); font-size: 0.72rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; vertical-align: 0.15em; }
+.karten-hinweis { margin: 0 0 0.8rem; font-size: 0.92rem; color: var(--muted); }
+.karten-zaehler { margin: 0 0 0.4rem; font-size: 0.85rem; font-weight: 600; color: var(--muted); }
+.karten-leer { display: grid; place-items: center; min-height: 9rem; margin: 0; padding: 1rem; text-align: center; color: var(--muted);
+  border: 2px dashed var(--ton-rand); border-radius: 16px; }
+.karte { display: grid; place-items: center; align-content: center; gap: 0.5rem; width: 100%; min-height: 9rem; padding: 1.2rem; text-align: center;
+  font: inherit; color: var(--fg); background: var(--card); border: 2px solid var(--ton); border-radius: 16px; box-shadow: var(--shadow); }
+button.karte { cursor: pointer; }
+button.karte:not(.offen) { background: repeating-linear-gradient(45deg, var(--ton-soft) 0 12px, var(--card) 12px 24px); }
+.karte-text { font-size: clamp(1.25rem, 3.2vw, 1.8rem); font-weight: 800; line-height: 1.25; }
+.karte-tipp { font-size: 0.95rem; color: var(--muted); }
+.karte-deckel { font-size: 1.1rem; font-weight: 750; color: var(--ton); }
+.karte-neu { animation: pop 0.35s ease-out; }
+.karten-ziehen { display: block; width: 100%; min-height: 3.2rem; margin-top: 0.8rem; font: inherit; font-size: 1.1rem; font-weight: 800;
+  color: #fff; background: var(--brand); border: 0; border-radius: 12px; cursor: pointer; }
+.karten-alle { margin-top: 0.8rem; }
+.karten-alle ol { margin: 0.5rem 0 0; padding-left: 1.4rem; }
+.karten-alle li { margin: 0.3rem 0; }
+
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
   .card:hover, .bereich:hover, .blaettern a:hover, .btn:hover { transform: none; }
@@ -895,7 +946,7 @@ dt .aussprache { margin-left: 0.3rem; }
 @media print {
   body { background: #fff; color: #000; font-size: 11pt; }
   .site-header, .site-footer, .toc, .fortschritt, .zuruecksetzen, .blaettern, .startsuche, .suchfeld, .chips, .downloads .btn,
-  .quiz, .hinweis-dialog, .vorlesen, .schnellnav, .ue-steuerung, .ue-hinweis { display: none !important; }
+  .quiz, .hinweis-dialog, .vorlesen, .schnellnav, .ue-steuerung, .ue-hinweis, .karten-spiel, .tafel-knopf { display: none !important; }
   .einblenden { opacity: 1 !important; transform: none !important; }
   main { max-width: none; padding: 0; }
   a, main a { color: #000; }

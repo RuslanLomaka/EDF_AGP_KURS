@@ -1,0 +1,293 @@
+{
+  "title": "Körpersprache im Job",
+  "questions": [
+    {
+      "question": "Wie schnell haben Menschen einen ersten Eindruck von einem Gesicht?",
+      "answers": [
+        {
+          "text": "In einem Bruchteil einer Sekunde",
+          "correct": true
+        },
+        {
+          "text": "Nach etwa fünf Minuten Gespräch",
+          "correct": false
+        },
+        {
+          "text": "Erst nach dem ersten Arbeitstag",
+          "correct": false
+        }
+      ],
+      "explanation": "In einer Studie reichte schon eine Zehntelsekunde. Mit mehr Zeit wurde das Urteil vor allem sicherer, aber kaum anders.",
+      "sources": [
+        {
+          "title": "British Psychological Society: Studie von Willis und Todorov",
+          "url": "https://www.bps.org.uk/research-digest/your-trustworthiness-judged-tenth-second-or-less"
+        }
+      ]
+    },
+    {
+      "question": "Was sagt der Forscher Albert Mehrabian selbst über seine Zahlen 7 – 38 – 55?",
+      "answers": [
+        {
+          "text": "Sie gelten nur für Gefühle, wenn Worte und Körper nicht passen",
+          "correct": true
+        },
+        {
+          "text": "Sie gelten genauso für jedes Gespräch im Job",
+          "correct": false
+        },
+        {
+          "text": "Sie beweisen, dass Worte im Job unwichtig sind",
+          "correct": false
+        }
+      ],
+      "explanation": "Seine Versuche drehten sich um Gefühle und widersprüchliche Botschaften. Für normale Gespräche gelten die Zahlen nicht.",
+      "sources": [
+        {
+          "title": "Albert Mehrabian: Silent Messages",
+          "url": "https://www.kaaj.com/psych/smorder.html"
+        }
+      ]
+    },
+    {
+      "question": "Wie viel Abstand halten Sie im Gespräch mit Kundschaft?",
+      "answers": [
+        {
+          "text": "Mindestens eine Armlänge",
+          "correct": true
+        },
+        {
+          "text": "So nah, dass man flüstern kann",
+          "correct": false
+        },
+        {
+          "text": "Mindestens fünf Meter",
+          "correct": false
+        }
+      ],
+      "explanation": "Im Job ist man meistens in der „sozialen Zone“. Eine Armlänge oder etwas mehr ist angenehm.",
+      "sources": [
+        {
+          "title": "Spektrum: Proxemik",
+          "url": "https://www.spektrum.de/lexikon/neurowissenschaft/proxemik/10396"
+        }
+      ]
+    },
+    {
+      "question": "Welche Berührung ist im Job in Deutschland üblich?",
+      "answers": [
+        {
+          "text": "Der Händedruck zur Begrüßung",
+          "correct": true
+        },
+        {
+          "text": "Ein Klopfen auf die Schulter",
+          "correct": false
+        },
+        {
+          "text": "Eine kurze Umarmung am Morgen",
+          "correct": false
+        }
+      ],
+      "explanation": "Geschäftspartner geben sich die Hand. Andere Berührungen sind am Arbeitsplatz unüblich.",
+      "sources": [
+        {
+          "title": "deutschland.de: Business-Etikette in Deutschland",
+          "url": "https://www.deutschland.de/de/topic/wirtschaft/business-etikette-in-deutschland-fuenf-wichtige-regeln"
+        }
+      ]
+    },
+    {
+      "question": "Wie sieht ein guter Händedruck im Job aus?",
+      "answers": [
+        {
+          "text": "Kurz und fest, mit Blickkontakt",
+          "correct": true
+        },
+        {
+          "text": "Lang und sehr kräftig, Blick zur Seite",
+          "correct": false
+        },
+        {
+          "text": "Locker mit zwei Fingern, Blick nach unten",
+          "correct": false
+        }
+      ],
+      "explanation": "Nicht zu stark und nicht zu schwach – und dabei die Person anschauen und lächeln.",
+      "sources": [
+        {
+          "title": "Bundesagentur für Arbeit: Das Vorstellungsgespräch",
+          "url": "https://www.arbeitsagentur.de/bildung/bewerbung/bewerbungsgespraech"
+        }
+      ]
+    },
+    {
+      "question": "Sie geben aus religiösen Gründen keine Hand. Was ist eine gute Lösung?",
+      "answers": [
+        {
+          "text": "Es freundlich sagen und die Person anschauen",
+          "correct": true
+        },
+        {
+          "text": "Die Hand einfach übersehen und schweigen",
+          "correct": false
+        },
+        {
+          "text": "Das Gespräch lieber absagen",
+          "correct": false
+        }
+      ],
+      "explanation": "Ein kurzer, freundlicher Satz verhindert eine peinliche Situation: „Ich gebe aus persönlichen Gründen keine Hand. Ich freue mich aber sehr, Sie kennenzulernen.“",
+      "sources": [
+        {
+          "title": "deutschland.de: Business-Etikette in Deutschland",
+          "url": "https://www.deutschland.de/de/topic/wirtschaft/business-etikette-in-deutschland-fuenf-wichtige-regeln"
+        }
+      ]
+    },
+    {
+      "question": "Sie sprechen in einem Videogespräch. Wohin schauen Sie?",
+      "answers": [
+        {
+          "text": "In die Kamera",
+          "correct": true
+        },
+        {
+          "text": "Auf das eigene Bild",
+          "correct": false
+        },
+        {
+          "text": "Auf die Tastatur",
+          "correct": false
+        }
+      ],
+      "explanation": "Wer in die Kamera schaut, hält Blickkontakt mit der anderen Person. Außerdem wichtig: nicht zu nah an der Kamera, aufrecht sitzen.",
+      "sources": [
+        {
+          "title": "Bundesagentur für Arbeit: Das Vorstellungsgespräch",
+          "url": "https://www.arbeitsagentur.de/bildung/bewerbung/bewerbungsgespraech"
+        }
+      ]
+    },
+    {
+      "question": "Ein Kunde beschwert sich laut. Was hilft?",
+      "answers": [
+        {
+          "text": "Ruhig sprechen, zuhören, Abstand halten",
+          "correct": true
+        },
+        {
+          "text": "Lauter werden, damit er Sie hört",
+          "correct": false
+        },
+        {
+          "text": "Breit lächeln und die Arme verschränken",
+          "correct": false
+        }
+      ],
+      "explanation": "Eine ruhige Stimme, Zuhören und offene Hände beruhigen. Ein breites Lächeln kann wirken, als nähmen Sie das Problem nicht ernst.",
+      "sources": [
+        {
+          "title": "Planet Wissen: Körpersprache",
+          "url": "https://www.planet-wissen.de/gesellschaft/kommunikation/koerpersprache/index.html"
+        }
+      ]
+    },
+    {
+      "question": "Was bedeutet ein Wiegen des Kopfes in Bulgarien oft?",
+      "answers": [
+        {
+          "text": "Ja",
+          "correct": true
+        },
+        {
+          "text": "Nein",
+          "correct": false
+        },
+        {
+          "text": "Vielleicht",
+          "correct": false
+        }
+      ],
+      "explanation": "In Bulgarien und in Teilen Indiens heißt das Kopfwiegen, das für uns wie Kopfschütteln aussieht, „Ja“.",
+      "sources": [
+        {
+          "title": "Planet Wissen: Kopfschütteln",
+          "url": "https://www.planet-wissen.de/gesellschaft/kommunikation/koerpersprache/pwiewissensfrage156.html"
+        }
+      ]
+    },
+    {
+      "question": "Eine Person verschränkt im Gespräch die Arme. Was stimmt?",
+      "answers": [
+        {
+          "text": "Ein Signal allein beweist nichts",
+          "correct": true
+        },
+        {
+          "text": "Sie lehnt Sie ganz sicher ab",
+          "correct": false
+        },
+        {
+          "text": "Sie sagt gerade nicht die Wahrheit",
+          "correct": false
+        }
+      ],
+      "explanation": "Vielleicht ist ihr kalt, oder sie hört konzentriert zu. Erst mehrere Signale und die Situation sagen etwas.",
+      "sources": [
+        {
+          "title": "Planet Wissen: Körpersprache",
+          "url": "https://www.planet-wissen.de/gesellschaft/kommunikation/koerpersprache/index.html"
+        }
+      ]
+    },
+    {
+      "question": "Jemand schaut beim Sprechen nach rechts oben. Was zeigt die Forschung?",
+      "answers": [
+        {
+          "text": "Daran erkennt man keine Lüge",
+          "correct": true
+        },
+        {
+          "text": "Das ist ein sicheres Zeichen für eine Lüge",
+          "correct": false
+        },
+        {
+          "text": "Die Person ist sehr müde",
+          "correct": false
+        }
+      ],
+      "explanation": "Drei Studien aus dem Jahr 2012 haben das geprüft: Die Richtung der Augen verrät keine Lüge.",
+      "sources": [
+        {
+          "title": "PLOS ONE: The Eyes Don’t Have It (2012)",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0040259"
+        }
+      ]
+    },
+    {
+      "question": "Sie fangen in einer Versicherung an. Wie sprechen Sie die neuen Kollegen an?",
+      "answers": [
+        {
+          "text": "Mit „Sie“, bis Ihnen das „Du“ angeboten wird",
+          "correct": true
+        },
+        {
+          "text": "Sofort mit „Du“, das ist überall üblich",
+          "correct": false
+        },
+        {
+          "text": "Nur mit dem Nachnamen, ohne Gruß",
+          "correct": false
+        }
+      ],
+      "explanation": "Im Büro sagt man zuerst „Sie“. Das „Du“ wird angeboten. In manchen Branchen, zum Beispiel im Handwerk oder im Start-up, duzen sich alle.",
+      "sources": [
+        {
+          "title": "Study in Germany: Duzen oder Siezen im Arbeitsleben?",
+          "url": "https://www.study-in-germany.com/de/deutschland/karriere/duzen-oder-siezen-im-arbeitsleben/"
+        }
+      ]
+    }
+  ]
+}
