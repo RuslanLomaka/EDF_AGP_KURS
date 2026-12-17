@@ -36,6 +36,7 @@ materials/serienbrief/        files of lesson 1; README.md explains them; genera
 materials/bewerbungshelfer/   lesson 2: Go source of the Windows program (programm/), Excel list, Word template;
                               build_exe.sh builds Bewerbungen_erstellen.exe (CI does; needed before a local build)
 materials/vorstellungsgespraech/  printouts of the article on job interviews; generator/erstellen.cjs rebuilds them
+materials/feedback/           forms of the article on feedback; generator/erstellen.cjs rebuilds them
 entwuerfe/                    own-words notes on handouts not yet turned into articles (not published)
 deploy/                       compose.yaml + nginx.conf for the web server on the Pi
 .github/workflows/deploy.yml  build on every push, deploy from main
@@ -168,6 +169,7 @@ erklaerung: "Shown when everything is right."
 titel: "Szenen aus dem Job"
 hinweis: "Karte ziehen, Szene vorlesen, zwei Personen spielen sie."
 verdeckt: true           # optional: a drawn card stays covered until it is tapped
+tipps_verdeckt: true     # optional: each tipp (e.g. a suggested solution) waits behind "Vorschlag zeigen"
 karten:                  # 4 to 60 cards: a text, or text + tipp
   - "nervös vor dem Vorstellungsgespräch"
   - text: "Ein Kunde beschwert sich laut."
@@ -265,8 +267,9 @@ front matter.
   is then called "Vorlagen": each form offers two clearly labelled ways, "Auf Papier" (PDF, print, pen) and
   "Am Handy oder PC" (own copy in Google Drive, Google account needed), followed by step-by-step instructions.
   Printouts only for reading or cutting out stay PDF only, under "Nur zum Ausdrucken". The masters live in the owner's
-  Drive folder "Compi Dompi GmbH" › "Vorstellungsgespräch – Vorlagen": inherited sharing is off (course members are
-  editors of the parent folder), anyone with the link can view, only the owner edits. Change a master there, not
+  Drive folder "Compi Dompi GmbH", one subfolder per topic ("Vorstellungsgespräch – Vorlagen",
+  "Kommunikation im Job – Vorlagen"): inherited sharing is off (course members are editors of the parent folder),
+  anyone with the link can view, only the owner edits. Change a master there, not
   by re-creating it, so the links stay the same; keep the PDF in `materials/` in step with it.
 
 **Batches of photos.** The owner sends groups of photos and says when to start. Then:

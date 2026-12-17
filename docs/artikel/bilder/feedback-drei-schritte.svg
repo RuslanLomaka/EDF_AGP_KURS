@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Feedback in drei Schritten. 1, Beobachtung – Was habe ich gesehen? „Du warst heute 20 Minuten zu spät.“ 2, Wirkung – Was hat das bewirkt? „Ich war allein an der Kasse.“ 3, Wunsch – Was wünsche ich mir? „Sag mir bitte vorher Bescheid.“ Dann fragen: „Wie siehst du das?“</title>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.6" markerHeight="3.6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#5b6672"/></marker></defs>
+<rect width="400" height="400" fill="#ffffff"/>
+<text x="200" y="30" font-size="22" fill="#1f4e79" text-anchor="middle" font-weight="700">Feedback in drei Schritten</text>
+<rect x="16" y="50" width="368" height="86" rx="12" fill="#e8f0f8"/>
+<circle cx="46" cy="93" r="20" fill="#1f4e79"/>
+<text x="46" y="100" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<text x="78" y="78" font-size="17" fill="#1f4e79"><tspan font-weight="700">Beobachtung</tspan><tspan fill="#5b6672" font-size="15"> – Was habe ich gesehen?</tspan></text>
+<text x="78" y="110" font-size="15" fill="#1d232b" text-anchor="start" font-style="italic">„Du warst heute 20 Minuten zu spät.“</text>
+<line x1="200" y1="138" x2="200" y2="152" stroke="#5b6672" stroke-width="3" marker-end="url(#pf)"/>
+<rect x="16" y="154" width="368" height="86" rx="12" fill="#fff3df"/>
+<circle cx="46" cy="197" r="20" fill="#b26a00"/>
+<text x="46" y="204" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<text x="78" y="182" font-size="17" fill="#b26a00"><tspan font-weight="700">Wirkung</tspan><tspan fill="#5b6672" font-size="15"> – Was hat das bewirkt?</tspan></text>
+<text x="78" y="214" font-size="15" fill="#1d232b" text-anchor="start" font-style="italic">„Ich war allein an der Kasse.“</text>
+<line x1="200" y1="242" x2="200" y2="256" stroke="#5b6672" stroke-width="3" marker-end="url(#pf)"/>
+<rect x="16" y="258" width="368" height="86" rx="12" fill="#e6f4ea"/>
+<circle cx="46" cy="301" r="20" fill="#2e7d32"/>
+<text x="46" y="308" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<text x="78" y="286" font-size="17" fill="#2e7d32"><tspan font-weight="700">Wunsch</tspan><tspan fill="#5b6672" font-size="15"> – Was wünsche ich mir?</tspan></text>
+<text x="78" y="318" font-size="15" fill="#1d232b" text-anchor="start" font-style="italic">„Sag mir bitte vorher Bescheid.“</text>
+<rect x="16" y="358" width="368" height="36" rx="12" fill="#1f4e79"/>
+<text x="200" y="382" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">Dann fragen: „Wie siehst du das?“</text>
+</svg>

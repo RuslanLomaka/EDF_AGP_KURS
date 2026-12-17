@@ -1,0 +1,293 @@
+{
+  "title": "Feedback geben und annehmen",
+  "questions": [
+    {
+      "question": "Was ist der „blinde Fleck“ im Johari-Fenster?",
+      "answers": [
+        {
+          "text": "Was andere an mir sehen, ich selbst aber nicht",
+          "correct": true
+        },
+        {
+          "text": "Was ich über mich weiß, aber vor anderen geheim halte",
+          "correct": false
+        },
+        {
+          "text": "Was niemand über mich weiß",
+          "correct": false
+        }
+      ],
+      "explanation": "Den blinden Fleck sehen nur die anderen. Feedback macht ihn kleiner.",
+      "sources": [
+        {
+          "title": "Forschung & Lehre: Das Johari-Fenster",
+          "url": "https://www.forschung-und-lehre.de/karriere/warum-wirke-ich-auf-andere-anders-als-gedacht-600"
+        }
+      ]
+    },
+    {
+      "question": "Welcher Satz ist eine Beobachtung – ohne Bewertung?",
+      "answers": [
+        {
+          "text": "„Du warst heute 20 Minuten zu spät.“",
+          "correct": true
+        },
+        {
+          "text": "„Du bist bei der Arbeit einfach unzuverlässig.“",
+          "correct": false
+        },
+        {
+          "text": "„Du kommst ständig zu spät.“",
+          "correct": false
+        }
+      ],
+      "explanation": "Eine Beobachtung beschreibt nur, was eine Kamera filmen könnte. „Unzuverlässig“ bewertet, „ständig“ verallgemeinert.",
+      "sources": [
+        {
+          "title": "bpb: Vier Ohren und ein Eisberg",
+          "url": "https://www.bpb.de/lernen/angebote/grafstat/klassencheckup/46406/m-04-02-vier-ohren-und-ein-eisberg/"
+        }
+      ]
+    },
+    {
+      "question": "Welcher Satz ist eine Ich-Botschaft?",
+      "answers": [
+        {
+          "text": "„Ich musste die Kunden allein bedienen.“",
+          "correct": true
+        },
+        {
+          "text": "„Du lässt mich bei der Arbeit immer hängen.“",
+          "correct": false
+        },
+        {
+          "text": "„Du bist zu langsam für den Job.“",
+          "correct": false
+        }
+      ],
+      "explanation": "Eine Ich-Botschaft sagt, was ein Verhalten bei mir ausgelöst hat. Du-Botschaften greifen den Menschen an.",
+      "sources": [
+        {
+          "title": "bpb: Vier Ohren und ein Eisberg",
+          "url": "https://www.bpb.de/lernen/angebote/grafstat/klassencheckup/46406/m-04-02-vier-ohren-und-ein-eisberg/"
+        }
+      ]
+    },
+    {
+      "question": "Was zeigte die große Auswertung von Kluger und DeNisi (1996) über Feedback?",
+      "answers": [
+        {
+          "text": "In mehr als einem Drittel der Fälle wurde die Leistung schlechter",
+          "correct": true
+        },
+        {
+          "text": "Kritik wirkt am besten, wenn sie die Person trifft",
+          "correct": false
+        },
+        {
+          "text": "Lob schadet der Leistung mehr als Kritik",
+          "correct": false
+        }
+      ],
+      "explanation": "Im Durchschnitt hilft Feedback. Aber in mehr als einem Drittel der Fälle wurde die Leistung schlechter – vor allem, wenn das Feedback die Person traf statt die Aufgabe.",
+      "sources": [
+        {
+          "title": "Kluger und DeNisi (1996): The effects of feedback interventions",
+          "url": "https://swov.nl/en/publicatie/effects-feedback-interventions-performance-historical-review-meta-analysis-and"
+        }
+      ]
+    },
+    {
+      "question": "Wo sagen Sie einer Kollegin Kritik am besten?",
+      "answers": [
+        {
+          "text": "Unter vier Augen",
+          "correct": true
+        },
+        {
+          "text": "Im Team-Meeting vor allen",
+          "correct": false
+        },
+        {
+          "text": "Im Gruppenchat, damit alle es lesen",
+          "correct": false
+        }
+      ],
+      "explanation": "Kritik gehört unter vier Augen. Lob darf auch vor anderen sein.",
+      "sources": [
+        {
+          "title": "deutschland.de: Business-Etikette",
+          "url": "https://www.deutschland.de/de/topic/wirtschaft/business-etikette-in-deutschland-fuenf-wichtige-regeln"
+        }
+      ]
+    },
+    {
+      "question": "Welche drei Schritte machen Feedback klar und fair?",
+      "answers": [
+        {
+          "text": "Beobachtung – Wirkung – Wunsch",
+          "correct": true
+        },
+        {
+          "text": "Lob – Kritik – Lob",
+          "correct": false
+        },
+        {
+          "text": "Bewertung – Warnung – Konsequenz",
+          "correct": false
+        }
+      ],
+      "explanation": "Erst beschreiben, was passiert ist, dann sagen, was es bewirkt hat, dann einen Wunsch nennen – und fragen: „Wie siehst du das?“",
+      "sources": [
+        {
+          "title": "bpb: Vier Ohren und ein Eisberg",
+          "url": "https://www.bpb.de/lernen/angebote/grafstat/klassencheckup/46406/m-04-02-vier-ohren-und-ein-eisberg/"
+        }
+      ]
+    },
+    {
+      "question": "Ein Kollege sagt: „Die Kunden warten schon.“ Mit welchem Ohr hören Sie „Ich soll mich beeilen“?",
+      "answers": [
+        {
+          "text": "Mit dem Appell-Ohr",
+          "correct": true
+        },
+        {
+          "text": "Mit dem Sach-Ohr",
+          "correct": false
+        },
+        {
+          "text": "Mit dem Selbstkundgabe-Ohr",
+          "correct": false
+        }
+      ],
+      "explanation": "Das Appell-Ohr hört, was man tun soll. Das Sach-Ohr hört die Information, das Selbstkundgabe-Ohr etwas über den Sprecher.",
+      "sources": [
+        {
+          "title": "bpb: Vier Ohren und ein Eisberg",
+          "url": "https://www.bpb.de/lernen/angebote/grafstat/klassencheckup/46406/m-04-02-vier-ohren-und-ein-eisberg/"
+        }
+      ]
+    },
+    {
+      "question": "Warum ist „Das war gut, aber …“ beim Loben schwierig?",
+      "answers": [
+        {
+          "text": "Nach dem „aber“ bleibt vor allem die Kritik im Kopf",
+          "correct": true
+        },
+        {
+          "text": "„Aber“ ist im Job ein unhöfliches Wort",
+          "correct": false
+        },
+        {
+          "text": "Lob und Kritik dürfen nie zusammen kommen",
+          "correct": false
+        }
+      ],
+      "explanation": "Das „aber“ löscht das Lob fast aus. Besser: Lob und Kritik trennen oder „und“ sagen.",
+      "sources": [
+        {
+          "title": "bpb: Vier Ohren und ein Eisberg",
+          "url": "https://www.bpb.de/lernen/angebote/grafstat/klassencheckup/46406/m-04-02-vier-ohren-und-ein-eisberg/"
+        }
+      ]
+    },
+    {
+      "question": "Ihre Chefin kritisiert Ihre Arbeit. Was ist ein guter erster Schritt?",
+      "answers": [
+        {
+          "text": "Zuhören bis zum Ende",
+          "correct": true
+        },
+        {
+          "text": "Sofort erklären, warum es nicht Ihre Schuld war",
+          "correct": false
+        },
+        {
+          "text": "Das Gespräch beenden und später antworten",
+          "correct": false
+        }
+      ],
+      "explanation": "Erst zuhören, dann nachfragen, zusammenfassen und Danke sagen. Entscheiden können Sie danach in Ruhe.",
+      "sources": [
+        {
+          "title": "bpb: Vier Ohren und ein Eisberg",
+          "url": "https://www.bpb.de/lernen/angebote/grafstat/klassencheckup/46406/m-04-02-vier-ohren-und-ein-eisberg/"
+        }
+      ]
+    },
+    {
+      "question": "Wie viele Beschäftigte in Deutschland bekommen laut Gallup (2022) kein regelmäßiges Feedback für ihre Entwicklung?",
+      "answers": [
+        {
+          "text": "71 Prozent",
+          "correct": true
+        },
+        {
+          "text": "17 Prozent",
+          "correct": false
+        },
+        {
+          "text": "41 Prozent",
+          "correct": false
+        }
+      ],
+      "explanation": "71 Prozent sagten: Meine Vorgesetzten geben mir nicht regelmäßig Feedback, das meine Entwicklung unterstützt. Darum: Fragen Sie selbst nach.",
+      "sources": [
+        {
+          "title": "Gallup: Erfolgreiche Feedback-Kultur",
+          "url": "https://www.gallup.com/de/392546/schaffen-erfolgreiche-feedback-kultur.aspx"
+        }
+      ]
+    },
+    {
+      "question": "Was können Sie nach dem Betriebsverfassungsgesetz verlangen?",
+      "answers": [
+        {
+          "text": "Ein Gespräch über die Bewertung Ihrer Leistung",
+          "correct": true
+        },
+        {
+          "text": "Jedes Jahr eine Gehaltserhöhung",
+          "correct": false
+        },
+        {
+          "text": "Eine schriftliche Note für jede Woche",
+          "correct": false
+        }
+      ],
+      "explanation": "§ 82 BetrVG: Sie können verlangen, dass mit Ihnen die Beurteilung Ihrer Leistung und Ihre berufliche Entwicklung besprochen werden. Ein Betriebsratsmitglied darf dabei sein.",
+      "sources": [
+        {
+          "title": "§ 82 BetrVG",
+          "url": "https://www.gesetze-im-internet.de/betrvg/__82.html"
+        }
+      ]
+    },
+    {
+      "question": "Sie beschweren sich im Betrieb über eine ungerechte Behandlung. Was gilt?",
+      "answers": [
+        {
+          "text": "Dadurch dürfen Ihnen keine Nachteile entstehen",
+          "correct": true
+        },
+        {
+          "text": "Sie brauchen vorher einen Anwalt",
+          "correct": false
+        },
+        {
+          "text": "Die Beschwerde muss ohne Namen sein",
+          "correct": false
+        }
+      ],
+      "explanation": "§ 84 BetrVG: Sie dürfen sich beschweren, zum Beispiel bei der oder dem Vorgesetzten. Wegen der Beschwerde dürfen Ihnen keine Nachteile entstehen.",
+      "sources": [
+        {
+          "title": "§ 84 BetrVG",
+          "url": "https://www.gesetze-im-internet.de/betrvg/__84.html"
+        }
+      ]
+    }
+  ]
+}

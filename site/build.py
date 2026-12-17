@@ -264,14 +264,16 @@ def uebungen(path, body):
 def karten_html(path, d):
     """```karten: a deck of cards for class games (role plays, pantomime). karten.js draws them one by one in a random
     order, in big print for a phone or the touch board. "titel" (required), "hinweis" (how to play), "verdeckt: true"
-    (a drawn card stays covered until it is tapped, so only the player sees it), "karten": 4 to 60 cards, each a text
-    or {text, tipp}. Without JavaScript all cards are listed."""
+    (a drawn card stays covered until it is tapped, so only the player sees it), "tipps_verdeckt: true" (each tipp, for
+    example a suggested solution, appears only after "Vorschlag zeigen"), "karten": 4 to 60 cards, each a text or
+    {text, tipp}. Without JavaScript all cards are listed."""
     if not isinstance(d, dict) or not isinstance(d.get("titel"), str) or not d["titel"].strip():
         fail(path, "karten: needs 'titel' (text)")
     hinweis = d.get("hinweis", "")
     verdeckt = d.get("verdeckt", False)
-    if not isinstance(hinweis, str) or not isinstance(verdeckt, bool):
-        fail(path, f"karten '{d['titel']}': 'hinweis' must be text and 'verdeckt' true or false")
+    tipps_verdeckt = d.get("tipps_verdeckt", False)
+    if not isinstance(hinweis, str) or not isinstance(verdeckt, bool) or not isinstance(tipps_verdeckt, bool):
+        fail(path, f"karten '{d['titel']}': 'hinweis' must be text, 'verdeckt' and 'tipps_verdeckt' true or false")
     liste = d.get("karten")
     if not isinstance(liste, list) or not 4 <= len(liste) <= 60:
         fail(path, f"karten '{d['titel']}': 'karten' needs a list of 4 to 60 cards")
@@ -286,7 +288,8 @@ def karten_html(path, d):
     alle = "".join(f'<li>{esc(k["text"])}' + (f'<br><span class="hinweis">{esc(k["tipp"])}</span>' if k["tipp"] else "")
                    + "</li>" for k in karten)
     daten = esc(json.dumps(karten, ensure_ascii=False))
-    return (f'<div class="karten" data-karten="{daten}"{" data-verdeckt" if verdeckt else ""}>'
+    return (f'<div class="karten" data-karten="{daten}"{" data-verdeckt" if verdeckt else ""}'
+            f'{" data-tipps-verdeckt" if tipps_verdeckt else ""}>'
             f'<p class="karten-titel">{esc(d["titel"].strip())}</p>'
             + (f'<p class="karten-hinweis">{esc(hinweis.strip())}</p>' if hinweis.strip() else "")
             + '<div class="karten-spiel" hidden></div>'

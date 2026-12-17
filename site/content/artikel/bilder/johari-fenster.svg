@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Das Johari-Fenster hat vier Felder. Öffentlich: Ich kenne es, andere kennen es – das wissen alle. Blinder Fleck: Andere sehen es, ich nicht. Geheim: Nur ich weiß es. Unbekannt: Niemand weiß es. Feedback macht den blinden Fleck kleiner.</title>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.6" markerHeight="3.6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#5b6672"/></marker></defs>
+<rect width="400" height="400" fill="#ffffff"/>
+<text x="200" y="30" font-size="22" fill="#1f4e79" text-anchor="middle" font-weight="700">Das Johari-Fenster</text>
+<text x="180" y="64" font-size="15" fill="#5b6672" text-anchor="middle" font-weight="700">Ich kenne es</text>
+<text x="320" y="64" font-size="15" fill="#5b6672" text-anchor="middle" font-weight="700">Ich kenne es nicht</text>
+<rect x="110" y="76" width="136" height="126" rx="10" fill="#e6f4ea"/>
+<text x="178" y="126" font-size="17" fill="#2e7d32" text-anchor="middle" font-weight="700">Öffentlich</text>
+<text x="178" y="150" font-size="15" fill="#1d232b" text-anchor="middle">Das wissen alle.</text>
+<rect x="250" y="76" width="136" height="126" rx="10" fill="#fff3df" stroke="#b26a00" stroke-width="4"/>
+<text x="318" y="126" font-size="17" fill="#b26a00" text-anchor="middle" font-weight="700">Blinder Fleck</text>
+<text x="318" y="150" font-size="15" fill="#1d232b" text-anchor="middle">Andere sehen es,</text>
+<text x="318" y="169" font-size="15" fill="#1d232b" text-anchor="middle">ich nicht.</text>
+<rect x="110" y="206" width="136" height="126" rx="10" fill="#e8f0f8"/>
+<text x="178" y="256" font-size="17" fill="#1f4e79" text-anchor="middle" font-weight="700">Geheim</text>
+<text x="178" y="280" font-size="15" fill="#1d232b" text-anchor="middle">Nur ich weiß es.</text>
+<rect x="250" y="206" width="136" height="126" rx="10" fill="#eef0f3"/>
+<text x="318" y="256" font-size="17" fill="#5b6672" text-anchor="middle" font-weight="700">Unbekannt</text>
+<text x="318" y="280" font-size="15" fill="#1d232b" text-anchor="middle">Niemand weiß es.</text>
+<text x="55" y="132" font-size="15" fill="#5b6672" text-anchor="middle" font-weight="700">Andere</text>
+<text x="55" y="151" font-size="15" fill="#5b6672" text-anchor="middle" font-weight="700">kennen es</text>
+<text x="55" y="262" font-size="15" fill="#5b6672" text-anchor="middle" font-weight="700">Andere</text>
+<text x="55" y="281" font-size="15" fill="#5b6672" text-anchor="middle" font-weight="700">kennen es</text>
+<text x="55" y="300" font-size="15" fill="#5b6672" text-anchor="middle" font-weight="700">nicht</text>
+<rect x="20" y="346" width="360" height="44" rx="12" fill="#1f4e79"/>
+<text x="200" y="374" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">Feedback macht den blinden Fleck kleiner.</text>
+</svg>

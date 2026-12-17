@@ -1,6 +1,7 @@
 // ```karten decks: "Karte ziehen" shows one card at a time in big print, in a random order without repeats, for a phone
 // or the touch board in class. Covered decks (data-verdeckt) show a drawn card only after a tap, so the player can peek
-// while the others look away. Nothing is stored.
+// while the others look away. With data-tipps-verdeckt a card's tipp (e.g. a suggested solution) waits behind a
+// "Vorschlag zeigen" button. Nothing is stored.
 (function () {
   const mische = (window.kurs && window.kurs.mische) || (liste => liste.slice().sort(() => Math.random() - 0.5));
   const el = (tag, klasse, text) => {
@@ -15,6 +16,7 @@
     try { karten = JSON.parse(box.dataset.karten); } catch (e) { return; }
     if (!Array.isArray(karten) || !karten.length) return;
     const verdeckt = box.hasAttribute('data-verdeckt');
+    const tippsVerdeckt = box.hasAttribute('data-tipps-verdeckt');
     const spiel = box.querySelector('.karten-spiel');
     const zaehler = el('p', 'karten-zaehler', karten.length + ' Karten im Stapel');
     const feld = el('div', 'karten-feld');
@@ -54,6 +56,18 @@
         if (tipp) karte.append(tipp);
       }
       feld.append(karte);
+      if (tipp && tippsVerdeckt && !verdeckt) {
+        tipp.hidden = true;
+        const zeigen = el('button', 'karte-vorschlag', 'Vorschlag zeigen');
+        zeigen.type = 'button';
+        zeigen.setAttribute('aria-expanded', 'false');
+        zeigen.addEventListener('click', () => {
+          tipp.hidden = !tipp.hidden;
+          zeigen.textContent = tipp.hidden ? 'Vorschlag zeigen' : 'Vorschlag verbergen';
+          zeigen.setAttribute('aria-expanded', tipp.hidden ? 'false' : 'true');
+        });
+        feld.append(zeigen);
+      }
       if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
         karte.classList.add('karte-neu');
         karte.addEventListener('animationend', () => karte.classList.remove('karte-neu'), { once: true });

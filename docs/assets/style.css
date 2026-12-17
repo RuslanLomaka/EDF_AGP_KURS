@@ -933,6 +933,9 @@ button.karte:not(.offen) { background: repeating-linear-gradient(45deg, var(--to
 .karte-neu { animation: pop 0.35s ease-out; }
 .karten-ziehen { display: block; width: 100%; min-height: 3.2rem; margin-top: 0.8rem; font: inherit; font-size: 1.1rem; font-weight: 800;
   color: #fff; background: var(--brand); border: 0; border-radius: 12px; cursor: pointer; }
+.karte-vorschlag { display: block; width: 100%; min-height: 2.75rem; margin-top: 0.5rem; font: inherit; font-weight: 700; color: var(--ton);
+  background: var(--card); border: 1.5px solid var(--ton-rand); border-radius: 12px; cursor: pointer; }
+.karte-vorschlag:hover, .karte-vorschlag:focus-visible { border-color: var(--ton); }
 .karten-alle { margin-top: 0.8rem; }
 .karten-alle ol { margin: 0.5rem 0 0; padding-left: 1.4rem; }
 .karten-alle li { margin: 0.3rem 0; }

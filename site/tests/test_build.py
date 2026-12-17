@@ -533,5 +533,27 @@ karten: ["Eins", "Zwei"]
         self.assertIn("karten", (r.stderr or r.stdout).lower())
 
 
+    def test_37_card_deck_with_hidden_tips(self):
+        self.site = SyntheticSite()
+        deck = """
+```karten
+titel: "Umbauen"
+tipps_verdeckt: true
+karten:
+  - text: "Eins"
+    tipp: "Vorschlag eins"
+  - "Zwei"
+  - "Drei"
+  - "Vier"
+```
+"""
+        self.site.add_article(body=good_article() + deck)
+        self.site.add_lesson()
+        self.site.build(True)
+        html = (self.site.site / "dist" / "artikel" / "demo-artikel" / "index.html").read_text()
+        self.assertIn("data-tipps-verdeckt", html)
+        self.assertNotIn("data-verdeckt", html)
+
+
 if __name__ == "__main__":
     unittest.main()
