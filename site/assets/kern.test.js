@@ -109,3 +109,31 @@ describe('kurs.scrollZu / vorlesen stop', () => {
     assert.equal(n, 11);
   });
 });
+
+describe('kurs.wegSuche', () => {
+  const karte = ['.....', '.###.', '.....'];
+  const frei = (x, y) => karte[y][x] === '.';
+  it('finds the shortest way around a wall', () => {
+    const weg = kern.wegSuche(frei, [2, 0], [2, 2], 5, 3);
+    assert.equal(weg.length, 6);
+    assert.deepEqual(weg[5], [2, 2]);
+    weg.forEach(([x, y]) => assert.ok(frei(x, y)));
+  });
+  it('returns [] at the goal and null without a way', () => {
+    assert.deepEqual(kern.wegSuche(frei, [0, 0], [0, 0], 5, 3), []);
+    assert.equal(kern.wegSuche(frei, [0, 0], [2, 1], 5, 3), null);
+    assert.equal(kern.wegSuche((x) => x !== 2, [0, 0], [4, 0], 5, 1), null);
+  });
+});
+
+describe('kurs.uhrGesagt', () => {
+  it('says the time the way people do', () => {
+    assert.equal(kern.uhrGesagt('9:30'), 'halb zehn');
+    assert.equal(kern.uhrGesagt('12:30'), 'halb eins');
+    assert.equal(kern.uhrGesagt('8:15'), 'Viertel nach acht');
+    assert.equal(kern.uhrGesagt('14:45'), 'Viertel vor drei');
+    assert.equal(kern.uhrGesagt('11:55'), 'fünf vor zwölf');
+    assert.equal(kern.uhrGesagt('7:25'), 'fünf vor halb acht');
+    assert.equal(kern.uhrGesagt('13:00'), 'ein Uhr');
+  });
+});

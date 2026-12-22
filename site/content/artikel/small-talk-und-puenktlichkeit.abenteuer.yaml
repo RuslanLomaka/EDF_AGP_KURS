@@ -1,0 +1,190 @@
+# The game "Ihr erster Arbeitstag" in the article small-talk-und-puenktlichkeit (```abenteuer block).
+# Rules and tile letters: abenteuer_html in site/build.py. All people are invented.
+# {name}, {vorname} and {anrede} become the chosen character. Translations of auftrag, merke and satz are in
+# small-talk-und-puenktlichkeit.sprachen.yaml under the same scene ids.
+titel: "Ihr erster Arbeitstag"
+einleitung: "Heute ist Ihr erster Tag in einer neuen Firma. Gehen Sie durch das Büro, sprechen Sie mit den Menschen – und kommen Sie pünktlich zur Besprechung."
+karte:
+  - "sspgA#################"
+  - "sspgg#FWUWF#WFFW#WwwF#"
+  - "sspgg#....P#KKQB#::::#"
+  - "ssppb#.....#,,,,#:tt:#"
+  - "sspHpD.....#,,,,#:tt:#"
+  - "ssppp#.ccc.#,,,,#::::#"
+  - "sspgL#.....##D####D###"
+  - "sspgg#.....#WDWWWWDWW#"
+  - "sspgg#...............#"
+  - "sspgA#R..MM..MM..MM..#"
+  - "sspgg#C..S...S...S..P#"
+  - "sspLg#P..............#"
+  - "sspgg#################"
+start: [2, 9]
+helden:
+  - {name: "Olena Kovalenko", vorname: "Olena", anrede: "Frau Kovalenko", aussehen: {haut: "#f1c9a5", haar: "#d8a441", frisur: lang, hemd: "#2f7fd1", hose: "#39406b"}}
+  - {name: "Samir Haddad", vorname: "Samir", anrede: "Herr Haddad", aussehen: {haut: "#c98d5e", haar: "#2b2230", frisur: kurz, bart: true, hemd: "#1c8a5b", hose: "#4a4038"}}
+  - {name: "Elif Yildiz", vorname: "Elif", anrede: "Frau Yildiz", aussehen: {haut: "#e0ac7e", haar: "#b23a6b", frisur: tuch, hemd: "#5b4bb5", hose: "#2f3550"}}
+  - {name: "Tomasz Nowak", vorname: "Tomasz", anrede: "Herr Nowak", aussehen: {haut: "#f3d0b0", haar: "#7a4b2a", frisur: kurz, brille: true, hemd: "#c2502e", hose: "#39406b"}}
+personen:
+  - {id: handy, name: "Ihr Handy", rolle: "an der Haltestelle", steht: [3, 4], treff: [2, 4], nebenbei: "Der Akku ist bei 11 Prozent. Es ist erst Morgen."}
+  - {id: berger, name: "Frau Berger", rolle: "Empfang", steht: [8, 4], treff: [8, 6], blick: unten, nebenbei: "„Alles in Ordnung? Wenn Sie etwas brauchen: Ich weiß hier alles. Fast alles.“", aussehen: {haut: "#f1c9a5", haar: "#8b8f9e", frisur: dutt, brille: true, hemd: "#b03a5b", hose: "#39406b"}}
+  - {id: jonas, name: "Jonas", rolle: "Kollege im Team", steht: [11, 9], treff: [12, 9], blick: unten, nebenbei: "„Ich hole mir gleich noch einen Kaffee. Den dritten. Oder den vierten.“", aussehen: {haut: "#8a5a3b", haar: "#241c22", frisur: locken, hemd: "#e0a526", hose: "#2f4b7a"}}
+  - {id: kaya, name: "Frau Kaya", rolle: "Kollegin im Team", steht: [15, 9], treff: [16, 9], blick: unten, nebenbei: "„Suchen Sie etwas? Die Kekse sind immer dort, wo die Besprechung ist.“", aussehen: {haut: "#d9a273", haar: "#3a2a24", frisur: lang, hemd: "#1f8f92", hose: "#39406b"}}
+  - {id: vogel, name: "Herr Vogel", rolle: "Buchhaltung, 43 Gartenzwerge", steht: [14, 4], treff: [13, 4], blick: unten, nebenbei: "„Kennen Sie eigentlich den Unterschied zwischen einem Gartenzwerg und einem Wichtel? Nein? Oh, das ist spannend …“", aussehen: {haut: "#f3cdb4", haar: "#c9cbd3", frisur: glatze, brille: true, hemd: "#6b7f4a", hose: "#4a4038"}}
+  - {id: lindner, name: "Frau Dr. Lindner", rolle: "Chefin", steht: [17, 3], treff: [17, 4], blick: unten, nebenbei: "„Bis gleich in der Besprechung!“", aussehen: {haut: "#eec3a0", haar: "#5a2e22", frisur: kurz, hemd: "#2f3550", hose: "#2f3550", jacke: "#a5b4fc"}}
+stufen:
+  - {ab: 0, name: "Neu im Team", text: "Jeder fängt einmal an. Lesen Sie unten auf dieser Seite weiter und spielen Sie noch einmal: Beim zweiten Mal wissen Sie schon viel mehr."}
+  - {ab: 7, name: "Netter Mensch", text: "Die Leute im Büro mögen Sie. Bei ein paar Antworten geht noch mehr."}
+  - {ab: 13, name: "Small-Talk-Talent", text: "Frau Berger hat allen erzählt, wie nett Sie sind. Allen."}
+  - {ab: 18, name: "Small-Talk-Profi", text: "Sie sprechen freundlich, fragen zurück und kommen pünktlich. Herr Vogel möchte Ihnen morgen Gartenzwerg Nummer 44 zeigen."}
+szenen:
+  - id: bus
+    bei: handy
+    uhr: "7:40"
+    auftrag: "Sie stehen an der Haltestelle. Um 8 Uhr beginnt Ihre Arbeit. Da brummt Ihr Handy."
+    knopf: "Auf das Handy schauen"
+    text: "Bus 12: heute etwa 15 Minuten Verspätung. Wir bitten um Entschuldigung.\nSie rechnen: Dann sind Sie erst um 8:10 Uhr in der Firma."
+    antworten:
+      - {punkte: 2, text: "Ich rufe sofort an: „Guten Morgen, hier ist {name}. Mein Bus hat Verspätung. Ich komme etwa zehn Minuten später. Es tut mir leid.“", wirkung: "Frau Berger am Telefon: „Danke, dass Sie Bescheid sagen! Kommen Sie gut an.“"}
+      - {punkte: 1, text: "Ich schreibe der Chefin eine Nachricht: „Komme später.“", wirkung: "Die Chefin liest die Nachricht um 11 Uhr. Bis dahin fragen sich alle: Warum? Und wie viel später?"}
+      - {punkte: 0, text: "Ich mache nichts. Für den Bus kann ich ja nichts.", wirkung: "8:05 Uhr, im Büro: „Kommt heute nicht die neue Person?“ – „Vielleicht hat sie es vergessen.“"}
+    tipp: "Drei Dinge sind wichtig: der Grund, die neue Uhrzeit und eine Entschuldigung. Und: sofort, am besten am Telefon."
+    merke: "Sie kommen zu spät? Rufen Sie sofort an. Sagen Sie den Grund und die neue Uhrzeit und entschuldigen Sie sich kurz."
+    satz: "Mein Bus hat Verspätung. Ich komme etwa zehn Minuten später."
+  - id: empfang
+    bei: berger
+    uhr: "8:10"
+    auftrag: "Sie sind da! Gehen Sie in die Firma und melden Sie sich am Empfang."
+    text: "„Guten Morgen! Sie sind bestimmt {anrede}. Haben Sie gut hergefunden?“"
+    antworten:
+      - {punkte: 2, text: "„Guten Morgen, Frau Berger! Ja, danke – nur der Bus war heute langsam. Und wie geht es Ihnen?“", wirkung: "Frau Berger lacht. „Bus 12, stimmt’s? Der hat seinen eigenen Kalender! Mir geht es gut, danke. Herzlich willkommen!“"}
+      - {punkte: 1, text: "„Ja.“", wirkung: "Frau Berger wartet auf den Rest des Satzes. Es kommt kein Rest."}
+      - {punkte: 0, text: "„Nein! Der Bus war eine Katastrophe. In dieser Stadt funktioniert wirklich gar nichts!“", wirkung: "Frau Berger schaut auf ihre Tastatur. Dort ist plötzlich sehr viel zu tun."}
+    tipp: "Die Frage ist kein Test. Antworten Sie kurz und freundlich – und stellen Sie eine Frage zurück."
+    merke: "„Haben Sie gut hergefunden?“ ist der Anfang von Small Talk. Antworten Sie kurz und freundlich und fragen Sie zurück."
+    satz: "Ja, danke. Und wie geht es Ihnen?"
+  - id: du
+    bei: jonas
+    uhr: "8:20"
+    auftrag: "Im Büro winkt ein Kollege. Gehen Sie zu ihm und stellen Sie sich vor."
+    text: "„Hallo! Ich bin Jonas. Wir sagen hier im Team alle du. Ist das okay für dich?“"
+    antworten:
+      - {punkte: 2, text: "„Ja, gern! Ich bin {vorname}. Freut mich, Jonas.“", wirkung: "„Freut mich auch, {vorname}! Der Kaffee ist gut, der Kopierer ist böse. Mehr musst du heute nicht wissen.“"}
+      - {punkte: 1, text: "„Okay. Was soll ich jetzt machen?“", wirkung: "„Äh … erst mal ankommen?“ Jonas weiß immer noch nicht, wie Sie heißen."}
+      - {punkte: 0, text: "„Klar, Alter! Dann sage ich zur Chefin auch gleich du.“", wirkung: "Jonas lacht, aber etwas nervös. „Bei Frau Dr. Lindner warte lieber, bis sie es dir anbietet.“"}
+    tipp: "Jemand bietet Ihnen das Du an und sagt seinen Namen. Was fehlt jetzt noch? Ihr Name – und ein nettes Wort."
+    merke: "Bietet Ihnen jemand das Du an, sagen Sie Ja und Ihren Vornamen. Sie dürfen auch höflich beim Sie bleiben."
+    satz: "Ja, gern! Freut mich."
+  - id: halbzehn
+    bei: kaya
+    uhr: "8:30"
+    auftrag: "Eine Kollegin hat eine wichtige Information für Sie."
+    text: "„Guten Morgen, ich bin Aylin Kaya. Um halb zehn ist Besprechung, hinten rechts im großen Raum.“\nSie nicken. Wann gehen Sie hin?"
+    antworten:
+      - {punkte: 2, text: "Um 9:25 Uhr – fünf Minuten vorher.", wirkung: "Frau Kaya nickt zufrieden. „Perfekt. Wer früh kommt, bekommt die guten Kekse.“"}
+      - {punkte: 1, text: "Genau um 9:30 Uhr.", wirkung: "„Halb zehn“ haben Sie richtig verstanden! Aber um 9:30 Uhr sitzen schon alle, und die guten Kekse sind weg."}
+      - {punkte: 0, text: "Um 10:25 Uhr. Halb zehn ist ja 10:30 Uhr.", wirkung: "Um 10:25 Uhr ist der Raum leer. Auf dem Tisch liegt noch ein halber Keks. Er ist aus Haferflocken."}
+    tipp: "„Halb zehn“ heißt: Die Hälfte der Stunde bis zehn ist vorbei. Und bei Terminen sind fünf Minuten vorher eine gute Zeit."
+    merke: "„Halb zehn“ ist 9:30 Uhr, nicht 10:30 Uhr. Zu einer Besprechung kommen Sie etwa fünf Minuten früher."
+    satz: "Um halb zehn? Gut, ich bin um 9:25 Uhr da."
+  - id: wetter
+    bei: vogel
+    uhr: "8:50"
+    auftrag: "Kurze Pause. Holen Sie sich in der Küche einen Kaffee."
+    text: "„Guten Morgen, Vogel mein Name. Dieser Regen, nicht wahr? Meine Gartenzwerge können bald schwimmen!“"
+    antworten:
+      - {punkte: 2, text: "„Ja, furchtbar! Hoffentlich wird es am Wochenende besser. Haben Sie schon etwas vor?“", wirkung: "Herr Vogel strahlt. „Oh ja! Ich baue am Teich. Für Zwerg Nummer 40 bis 43. Die angeln.“"}
+      - {punkte: 1, text: "„Ja, es regnet.“", wirkung: "Herr Vogel nickt. Sie nicken. Die Kaffeemaschine ist jetzt gesprächiger als Sie."}
+      - {punkte: 0, text: "„Es sind heute zwölf Liter pro Quadratmeter. Das ist für diesen Monat ganz normal.“", wirkung: "„Ah“, sagt Herr Vogel. „Arbeiten Sie beim Wetterdienst?“"}
+    tipp: "Über das Wetter spricht man nicht, weil es spannend ist. Stimmen Sie zu – und stellen Sie eine kleine Frage."
+    merke: "Small Talk über das Wetter heißt: „Ich bin freundlich.“ Zustimmen und eine Frage stellen – das reicht."
+    satz: "Haben Sie am Wochenende schon etwas vor?"
+  - id: gehalt
+    bei: jonas
+    uhr: "9:05"
+    auftrag: "Jonas steht am Kopierer und schimpft leise. Fragen Sie ihn, was los ist."
+    plaetze: {jonas: [7, 10]}
+    treff: [8, 10]
+    text: "„Schon wieder Papierstau! Sag mal, was verdienst du hier eigentlich?“"
+    antworten:
+      - {punkte: 2, text: "„Oh, darüber spreche ich lieber nicht. Aber sag mal: Wo kann man hier mittags gut essen?“", wirkung: "„Stimmt, das war zu direkt, sorry! Also, um die Ecke gibt es den besten Döner der Stadt …“"}
+      - {punkte: 1, text: "„Das sage ich nicht.“", wirkung: "Das ist Ihr gutes Recht. Aber jetzt ist es still. Nur der Kopierer piept."}
+      - {punkte: 0, text: "„Das sage ich dir – aber erst sagst du mir, welche Partei du wählst.“", wirkung: "Der Kopierer hört auf zu piepen. Sogar er will das nicht hören."}
+    tipp: "Sie müssen nicht antworten. Bleiben Sie freundlich und wechseln Sie das Thema."
+    merke: "Geld, Politik, Religion und Krankheiten sind im Small Talk schwierig. Sagen Sie freundlich Nein und wechseln Sie das Thema."
+    satz: "Darüber spreche ich lieber nicht. Aber sag mal …"
+  - id: zwerge
+    bei: vogel
+    uhr: "9:24"
+    auftrag: "Es ist 9:24 Uhr. Um halb zehn ist Besprechung. Aber auf dem Weg wartet Herr Vogel."
+    plaetze: {vogel: [16, 8]}
+    treff: [15, 8]
+    text: "„Da sind Sie ja! Ich war gerade bei Zwerg Nummer 12. Der hat eine Schubkarre. Nummer 13 hat auch eine Schubkarre, aber eine rote. Und Nummer 14 …“"
+    antworten:
+      - {punkte: 2, uhr: "9:26", weiter: puenktlich, text: "„Das ist wirklich interessant, Herr Vogel! Ich muss jetzt leider zur Besprechung. Erzählen Sie mir später mehr?“", wirkung: "„Aber natürlich! Dann bringe ich die Fotos mit. Alle.“"}
+      - {punkte: 1, uhr: "9:26", weiter: puenktlich, text: "„Ich muss weg.“", wirkung: "Herr Vogel steht allein im Flur. „Nummer 14 hat eine Laterne“, sagt er leise zur Wand."}
+      - {punkte: 0, uhr: "9:41", weiter: zuspaet, text: "Ich höre höflich zu. Gleich ist er bestimmt fertig.", wirkung: "Er ist nicht gleich fertig. Um 9:41 Uhr kennen Sie alle 43 Gartenzwerge mit Vornamen. Die Besprechung läuft seit elf Minuten."}
+    tipp: "Sie dürfen ein Gespräch beenden. So klingt es nett: etwas Freundliches sagen, den Grund nennen, einen Abschluss anbieten."
+    merke: "Ein Gespräch höflich beenden: etwas Nettes sagen, kurz den Grund nennen und sich verabschieden."
+    satz: "Das ist interessant! Ich muss jetzt leider los. Erzählen Sie mir später mehr?"
+  - id: puenktlich
+    bei: lindner
+    uhr: "9:27"
+    auftrag: "Sie sind pünktlich! Begrüßen Sie im großen Raum die Chefin."
+    text: "„Guten Morgen, {anrede}! Schön, dass Sie da sind. Wir haben noch drei Minuten. Wie war Ihr Start?“"
+    weiter: mahlzeit
+    antworten:
+      - {punkte: 2, text: "„Guten Morgen, Frau Dr. Lindner! Sehr gut, danke. Alle sind so freundlich. Sind Sie schon lange hier in der Firma?“", wirkung: "„Seit neun Jahren! Am ersten Tag habe ich den falschen Bus genommen.“ Sie schiebt Ihnen den Teller mit den guten Keksen hin."}
+      - {punkte: 1, text: "„Gut.“", wirkung: "„Das … freut mich“, sagt die Chefin. Sie haben jetzt noch zwei Minuten und fünfzig Sekunden Stille."}
+      - {punkte: 0, text: "„Super, Chefin! Sagen wir jetzt auch du?“", wirkung: "Frau Dr. Lindner lächelt. „Das biete ich Ihnen vielleicht nach der Probezeit an.“"}
+    tipp: "Drei Minuten vor einer Besprechung sind Small-Talk-Zeit. Positiv antworten, nicht nur mit einem Wort – und zurückfragen."
+    merke: "Im Beruf bietet die Person das Du an, die in der Firma höher steht. Bis dahin: „Sie“ und der Nachname."
+    satz: "Sehr gut, danke. Sind Sie schon lange hier in der Firma?"
+  - id: zuspaet
+    bei: lindner
+    uhr: "9:41"
+    auftrag: "Die Besprechung läuft schon. Gehen Sie in den großen Raum."
+    text: "Sie öffnen die Tür. Es wird still. Alle schauen Sie an, auch der Keksteller."
+    weiter: mahlzeit
+    antworten:
+      - {punkte: 2, text: "Leise: „Entschuldigen Sie bitte die Verspätung.“ Ich setze mich schnell hin.", wirkung: "Die Chefin nickt und spricht weiter. Nach zehn Sekunden denkt niemand mehr daran."}
+      - {punkte: 1, text: "„Es tut mir so leid! Also, Herr Vogel hat 43 Gartenzwerge, und Nummer 14 hat eine Laterne, und dann …“", wirkung: "Jetzt warten sieben Leute auf das Ende der Geschichte. Es kommen noch 29 Zwerge."}
+      - {punkte: 0, text: "Ich sage nichts und hole mir erst einmal einen Kaffee.", wirkung: "Die Kaffeemaschine ist sehr laut. Sie läuft 48 Sekunden. Es fühlt sich an wie 48 Minuten."}
+    tipp: "Stören Sie so wenig wie möglich: eine kurze Entschuldigung, hinsetzen. Den Grund können Sie nach der Besprechung sagen."
+    merke: "Sie kommen zu spät in eine Besprechung? Kurz entschuldigen, leise hinsetzen, den Grund später erklären."
+    satz: "Entschuldigen Sie bitte die Verspätung."
+  - id: mahlzeit
+    bei: kaya
+    uhr: "12:05"
+    auftrag: "Endlich Mittag! In der Küche riecht es gut. Gehen Sie hin."
+    plaetze: {kaya: [14, 4], vogel: [19, 9]}
+    treff: [13, 4]
+    text: "Frau Kaya schaut Ihnen in die Augen und sagt nur ein Wort: „Mahlzeit!“"
+    antworten:
+      - {punkte: 2, text: "„Mahlzeit!“", wirkung: "„Na also“, sagt Frau Kaya. „Jetzt gehören Sie dazu.“"}
+      - {punkte: 1, text: "„Danke, guten Appetit!“", wirkung: "Das ist nett und passt auch. Aber Frau Kaya isst gar nicht. Sie wäscht nur ihre Tasse ab."}
+      - {punkte: 0, text: "„Nein danke, ich habe schon gegessen.“", wirkung: "Frau Kaya schaut Sie an. Dann schaut sie auf ihren Teller. „Ich wollte Ihnen nichts geben“, sagt sie."}
+    tipp: "Das ist kein Angebot, sondern ein Gruß. Grüßen Sie einfach genauso zurück."
+    merke: "„Mahlzeit!“ sagen viele mittags bei der Arbeit. Es ist ein Gruß wie „Hallo“. Sie antworten einfach: „Mahlzeit!“"
+    satz: "Mahlzeit!"
+  - id: feierabend
+    bei: berger
+    uhr: "17:00"
+    abend: true
+    auftrag: "Es ist 17 Uhr. Feierabend! Gehen Sie zum Ausgang. Am Empfang sitzt noch Frau Berger."
+    text: "„So, Feierabend! Und, wie war Ihr erster Tag bei uns?“"
+    weiter: ende
+    antworten:
+      - {punkte: 2, text: "„Sehr schön, danke! Alle waren so nett. Schönen Feierabend, Frau Berger, und bis morgen!“", wirkung: "„Bis morgen! Und nehmen Sie lieber Bus 14“, ruft Frau Berger. „Der kommt wirklich.“"}
+      - {punkte: 1, text: "„Tschüs.“", wirkung: "„Tschüs!“, sagt Frau Berger. Sie überlegt den ganzen Abend, ob der Tag gut war oder nicht."}
+      - {punkte: 0, text: "Ich gehe schnell und leise nach Hause. Sie sieht mich bestimmt nicht.", wirkung: "Sie hat Sie gesehen. Sie sieht alles. Am nächsten Morgen fragt sie Jonas: „Hat es {anrede} bei uns nicht gefallen?“"}
+    tipp: "Wer geht, verabschiedet sich – auch wenn man wenig Zeit hat. Zwei kurze Sätze reichen."
+    merke: "Verabschieden Sie sich, wenn Sie gehen: „Schönen Feierabend!“ oder „Bis morgen!“"
+    satz: "Schönen Feierabend und bis morgen!"
+entdeckungen:
+  - {bei: [6, 10], name: "Der Kopierer", text: "Auf dem Display steht: „Papierstau“. Daneben klebt ein Zettel: „Dreimal klopfen hilft. Fragen Sie nicht, warum.“\nTipp: Am Kopierer beginnen viele Gespräche. „Klemmt er schon wieder?“ ist ein perfekter erster Satz."}
+  - {bei: [20, 10], name: "Günther", text: "An der Pflanze hängt ein Schild: „Ich heiße Günther. Bitte nicht gießen – das machen schon sieben Leute.“"}
+  - {bei: [15, 2], name: "Der Kuchen", text: "Ein Zettel: „Ich habe heute Geburtstag! Bitte nehmt euch ein Stück. Sabine“\nWussten Sie das? In vielen Firmen in Deutschland bringt das Geburtstagskind selbst den Kuchen mit – nicht die Kolleginnen und Kollegen."}
+  - {bei: [14, 2], name: "Der Kühlschrank", text: "Am Joghurt klebt ein Zettel: „An die Person, die immer meinen Joghurt isst: Der hier ist vom letzten März. Guten Appetit.“\nTipp: Schreiben Sie Ihren Namen auf Ihr Essen. Und nehmen Sie nur, was Ihnen gehört."}
+  - {bei: [8, 1], name: "Die Wanduhr", text: "Unter der Uhr steht: „Fünf Minuten vor der Zeit ist des Deutschen Pünktlichkeit.“\nWussten Sie das? Erst seit 1893 haben alle Uhren in Deutschland dieselbe Zeit. Der Grund war die Eisenbahn. Pünktlich ist sie leider trotzdem nicht immer."}
+  - {bei: [6, 9], name: "Das Regal", text: "Auf einem Ordner steht „Wichtig“. Auf dem nächsten: „Sehr wichtig“. Auf dem dritten: „Passwörter – bitte nicht lesen!!!“\nTipp: Passwörter gehören nicht auf Papier. Auch nicht mit drei Ausrufezeichen."}
+  - {bei: [18, 1], name: "Die Tafel", text: "„9:30 Uhr Besprechung. Kekse: Wer zuerst kommt, isst zuerst.“\nDas alte Sprichwort heißt eigentlich: „Wer zuerst kommt, mahlt zuerst.“ Gemeint war die Mühle: Wer zuerst da war, durfte zuerst sein Korn mahlen."}

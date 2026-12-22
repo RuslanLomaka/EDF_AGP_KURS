@@ -203,6 +203,8 @@ def split_notizen(path, body):
 UEBUNG_BLOCK = re.compile(r"^```uebung[ \t]*\n(.*?)^```[ \t]*$", re.M | re.S)
 STILLEPOST_BLOCK = re.compile(r"^```stillepost[ \t]*\n(.*?)^```[ \t]*$", re.M | re.S)
 KARTEN_BLOCK = re.compile(r"^```karten[ \t]*\n(.*?)^```[ \t]*$", re.M | re.S)
+ABENTEUER_BLOCK = re.compile(r"^```abenteuer[ \t]*\n(.*?)^```[ \t]*$", re.M | re.S)
+UHR_BLOCK = re.compile(r"^```uhr[ \t]*\n(.*?)^```[ \t]*$", re.M | re.S)
 
 
 def uebung_id(path, nr, d, gesehen):
@@ -237,7 +239,7 @@ def luecke_ok(antwort):
     return False
 
 
-def uebungen(path, body):
+def uebungen(path, body, vorleser=None):
     """Exercises are ```uebung blocks (YAML). They become placeholders before pandoc and finished HTML afterwards."""
     fertig = []
     gesehen = set()
@@ -263,8 +265,20 @@ def uebungen(path, body):
             fail(path, f"karten: invalid YAML: {e}", line=line_of(body, m.group(0)[:40]))
         fertig.append(karten_html(path, daten))
         return f"<!--uebung-{len(fertig) - 1}-->"
+    def abenteuer(m):
+        fertig.append(abenteuer_html(path, m.group(1).strip(), vorleser))
+        return f"<!--uebung-{len(fertig) - 1}-->"
+    def uhr(m):
+        try:
+            daten = yaml.safe_load(m.group(1))
+        except yaml.YAMLError as e:
+            fail(path, f"uhr: invalid YAML: {e}")
+        fertig.append(uhr_html(path, daten))
+        return f"<!--uebung-{len(fertig) - 1}-->"
     body = UEBUNG_BLOCK.sub(ersetze, body)
     body = KARTEN_BLOCK.sub(karten, body)
+    body = ABENTEUER_BLOCK.sub(abenteuer, body)
+    body = UHR_BLOCK.sub(uhr, body)
     return STILLEPOST_BLOCK.sub(stillepost, body), fertig
 
 
@@ -302,6 +316,170 @@ def karten_html(path, d):
             + '<div class="karten-spiel" hidden></div>'
             f'<details class="karten-alle"><summary>Alle Karten ansehen ({len(karten)})</summary><ol>{alle}</ol></details>'
             '</div>')
+
+
+# ---------- the role-playing game (```abenteuer) and the clock (```uhr)
+
+# Map letters. Floors: . office, "," kitchen, : meeting room, p pavement, g grass, s street. D door.
+# Walls: # wall, W wall seen from the front, F with window, U with clock, w whiteboard.
+# Things: c counter, M desk, S chair, t table, K kitchen, Q fridge, B birthday cake, R shelf, P plant, C copier,
+# H bus stop, b bicycle, A tree, L lamp.
+BEGEHBAR = ".,:pgD"
+KACHELN = set(BEGEHBAR + "s#WFUwcMStKQBRPCHbAL")
+FRISUREN = {"kurz", "lang", "locken", "dutt", "glatze", "tuch"}
+
+
+def abenteuer_html(path, block, vorleser=None):
+    """```abenteuer: a small role-playing game. The block names a YAML file next to the article ("datei: <slug>.abenteuer.yaml")
+    with the map, the people, the scenes and hidden discoveries; abenteuer.js draws and runs it. Every scene is a talk with one
+    person: 3 answers, worth 2 (very good), 1 (all right) and 0 points, each with a reaction ("wirkung"). "tipp" helps after a
+    weak answer, "merke" explains the rule, "satz" is the phrase the learner collects. Scenes follow each other unless "weiter"
+    (scene or answer) names another scene; "ende" ends the game. Without JavaScript the whole story can be read as text."""
+    m = re.fullmatch(r"datei:\s*([a-z0-9-]+\.abenteuer\.yaml)", block)
+    if not m:
+        fail(path, "abenteuer: the block holds one line, 'datei: <slug>.abenteuer.yaml'")
+    quelle = path.parent / m.group(1)
+    if not quelle.is_file():
+        fail(path, f"abenteuer: file not found: {m.group(1)}")
+    try:
+        d = yaml.safe_load(quelle.read_text(encoding="utf-8"))
+    except yaml.YAMLError as e:
+        fail(quelle, f"not valid YAML: {e}")
+
+    def txt(x, wo):
+        if not isinstance(x, str) or not x.strip():
+            fail(quelle, f"{wo} must be text")
+        return x.strip()
+    if not isinstance(d, dict):
+        fail(quelle, "must be 'key: value' lines")
+    for key in ("titel", "einleitung"):
+        txt(d.get(key), f"'{key}'")
+    karte = d.get("karte")
+    if not isinstance(karte, list) or len(karte) < 5 or not all(isinstance(z, str) and len(z) == len(karte[0]) for z in karte):
+        fail(quelle, "'karte' needs at least 5 rows of the same length")
+    if set("".join(karte)) - KACHELN:
+        fail(quelle, f"'karte': unknown letters {sorted(set(''.join(karte)) - KACHELN)}")
+
+    def ort(o, wo, frei=False):
+        if not isinstance(o, list) or len(o) != 2 or not all(isinstance(v, int) for v in o) \
+                or not (0 <= o[0] < len(karte[0]) and 0 <= o[1] < len(karte)):
+            fail(quelle, f"{wo} must be a place on the map: [column, row], counted from 0")
+        if frei and karte[o[1]][o[0]] not in BEGEHBAR:
+            fail(quelle, f"{wo} {o} is '{karte[o[1]][o[0]]}', nobody can walk there")
+        return o
+    ort(d.get("start"), "'start'", frei=True)
+
+    def liste(key, von, bis):
+        x = d.get(key)
+        if not isinstance(x, list) or not von <= len(x) <= bis or not all(isinstance(e, dict) for e in x):
+            fail(quelle, f"'{key}' needs a list of {von} to {bis} entries")
+        return x
+
+    def aussehen(a, wo):
+        if not isinstance(a, dict) or a.get("frisur") not in FRISUREN \
+                or not all(re.fullmatch(r"#[0-9a-f]{6}", str(a.get(k, ""))) for k in ("haut", "haar", "hemd", "hose")):
+            fail(quelle, f"{wo}: 'aussehen' needs frisur ({', '.join(sorted(FRISUREN))}) and the colours haut, haar, hemd, hose as #rrggbb")
+    for h in liste("helden", 2, 6):
+        for key in ("name", "vorname", "anrede"):
+            txt(h.get(key), f"helden: '{key}'")
+        aussehen(h.get("aussehen"), h["name"])
+    personen = {}
+    for p in liste("personen", 1, 12):
+        pid = txt(p.get("id"), "personen: 'id'")
+        for key in ("name", "nebenbei"):
+            txt(p.get(key), f"{pid}: '{key}'")
+        if "aussehen" in p:
+            aussehen(p["aussehen"], pid)
+        ort(p.get("steht"), f"{pid}: 'steht'", frei="aussehen" in p)
+        ort(p.get("treff"), f"{pid}: 'treff'", frei=True)
+        personen[pid] = p
+    szenen = liste("szenen", 2, 20)
+    ids = [txt(s.get("id"), "szenen: 'id'") for s in szenen]
+    if len(set(ids)) < len(ids) or "ende" in ids or "start" in ids:
+        fail(quelle, "every scene needs its own 'id' ('ende' and 'start' are reserved)")
+    for i, s in enumerate(szenen):
+        wo = f"scene '{s['id']}'"
+        if s.get("bei") not in personen:
+            fail(quelle, f"{wo}: 'bei' must be one of {', '.join(personen)}")
+        for key in ("auftrag", "text", "tipp", "merke", "satz"):
+            txt(s.get(key), f"{wo}: '{key}'")
+        if not re.fullmatch(r"\d{1,2}:\d\d", str(s.get("uhr", ""))):
+            fail(quelle, f"{wo}: 'uhr' must be a time in quotes, e.g. \"8:10\"")
+        for pid, o in (s.get("plaetze") or {}).items():
+            if pid not in personen:
+                fail(quelle, f"{wo}: 'plaetze' names an unknown person: {pid}")
+            ort(o, f"{wo}: place of {pid}", frei=True)
+        if "treff" in s:
+            ort(s["treff"], f"{wo}: 'treff'", frei=True)
+        if "knopf" in s:
+            txt(s["knopf"], f"{wo}: 'knopf'")
+        antworten = s.get("antworten")
+        if not isinstance(antworten, list) or len(antworten) != 3 or sorted(a.get("punkte", -1) for a in antworten) != [0, 1, 2]:
+            fail(quelle, f"{wo}: needs 3 'antworten' worth 2, 1 and 0 points")
+        for a in antworten:
+            txt(a.get("text"), f"{wo}: answer 'text'")
+            txt(a.get("wirkung"), f"{wo}: answer 'wirkung'")
+        for ziel in [s.get("weiter")] + [a.get("weiter") for a in antworten]:
+            if ziel and ziel != "ende" and (ziel not in ids or ids.index(ziel) <= i):
+                fail(quelle, f"{wo}: 'weiter: {ziel}' must be a later scene or 'ende'")
+    # the best way through the story: most points and most phrases one can collect
+    beste = {"ende": (0, 0)}
+    for i in range(len(szenen) - 1, -1, -1):
+        s = szenen[i]
+        danach = s.get("weiter") or (ids[i + 1] if i + 1 < len(ids) else "ende")
+        wege = [(a["punkte"] + beste[a.get("weiter") or danach][0], (a["punkte"] == 2) + beste[a.get("weiter") or danach][1])
+                for a in s["antworten"]]
+        beste[s["id"]] = (max(w[0] for w in wege), max(w[1] for w in wege))
+    d["punkte_max"], d["saetze_max"] = beste[ids[0]]
+    stufen = liste("stufen", 2, 8)
+    if [s.get("ab") for s in stufen] != sorted(s.get("ab", -1) for s in stufen) or stufen[0].get("ab") != 0 \
+            or stufen[-1]["ab"] > d["punkte_max"]:
+        fail(quelle, f"'stufen': 'ab' must rise from 0 to at most {d['punkte_max']} points")
+    for s in stufen:
+        txt(s.get("name"), "stufen: 'name'")
+        txt(s.get("text"), "stufen: 'text'")
+    for e in liste("entdeckungen", 0, 12):
+        ort(e.get("bei"), f"entdeckungen: {e.get('name')}")
+        txt(e.get("name"), "entdeckungen: 'name'")
+        txt(e.get("text"), "entdeckungen: 'text'")
+    d["begehbar"] = BEGEHBAR
+
+    held = d["helden"][0]
+    def lesbar(t):
+        for key in ("name", "vorname", "anrede"):
+            t = t.replace("{" + key + "}", held[key])
+        return "<br>".join(esc(z) for z in t.split("\n"))
+    text = ""
+    for s in szenen:
+        satz = s["satz"]
+        url = vorleser.audio(satz) if vorleser else None
+        ton = f' data-audio="{url}"' if url else ""
+        knopf = (f'<button type="button" class="vorlesen" data-satz="{s["id"]}" data-text="{esc(satz)}"{ton} '
+                 f'aria-label="{esc(satz)} vorlesen" title="Vorlesen" hidden>{LAUTSPRECHER}</button>')
+        antworten = "".join(f'<li>{lesbar(a["text"])}<br><span class="hinweis">{lesbar(a["wirkung"])}</span></li>'
+                            for a in sorted(s["antworten"], key=lambda a: -a["punkte"]))
+        text += (f'<li><p><strong>{s["uhr"]} Uhr, {esc(personen[s["bei"]]["name"])}.</strong> {lesbar(s["auftrag"])}</p>'
+                 f'<p>{lesbar(s["text"])}</p><p>Was sagen oder tun Sie? (die beste Antwort steht oben)</p><ul>{antworten}</ul>'
+                 f'<p><strong>Merken Sie sich:</strong> {esc(s["merke"])}</p><p>„{esc(satz)}“ {knopf}</p></li>')
+    daten = esc(json.dumps(d, ensure_ascii=False, separators=(",", ":")))
+    return (f'<div class="abenteuer" data-abenteuer="{daten}"><p class="ab-titel">{esc(d["titel"])}</p>'
+            '<div class="ab-spiel" hidden></div>'
+            '<noscript><p class="hinweis">Für das Spiel muss JavaScript eingeschaltet sein. Die Geschichte können Sie auch lesen:</p></noscript>'
+            f'<details class="ab-textfassung"><summary>Die ganze Geschichte als Text lesen</summary><ol>{text}</ol></details></div>')
+
+
+def uhr_html(path, d):
+    """```uhr: set the hands of a clock to a time that is said in words. "frage" and "zeiten" (4 to 20 times in quotes, in
+    five-minute steps); the words ("halb zehn") come from kurs.uhrGesagt in kern.js. uhr.js runs it."""
+    if not isinstance(d, dict) or not isinstance(d.get("frage"), str) or not d["frage"].strip():
+        fail(path, "uhr: needs 'frage' (text)")
+    zeiten = d.get("zeiten")
+    if not isinstance(zeiten, list) or not 4 <= len(zeiten) <= 20 \
+            or not all(isinstance(z, str) and re.fullmatch(r"(1?\d|2[0-3]):[0-5][05]", z) for z in zeiten):
+        fail(path, "uhr: 'zeiten' needs 4 to 20 times in quotes, in five-minute steps, e.g. \"9:30\"")
+    return (f'<div class="uhr-uebung" data-zeiten="{esc(json.dumps(zeiten))}"><p class="uhr-kopf"><span class="ue-marke">Übung</span> '
+            f'{esc(d["frage"].strip())}</p><div class="uhr-spiel" hidden></div>'
+            '<noscript><p class="hinweis">Für diese Übung muss JavaScript eingeschaltet sein.</p></noscript></div>')
 
 
 def stillepost_html(path, d):
@@ -569,6 +747,143 @@ def add_vorlesen(body, vorleser):
     return re.sub(r"<dt>(.*?)</dt>", button, body, flags=re.S)
 
 
+# ---------------------------------------------------------------- tips on words, help languages
+
+# Articles with "worttipps: true" get: tips on every glossary word in the text (first use per section), extras written as
+# [word]{#t-name .plus text="…" art="wissen|tipp|spass"}, and translations into the help languages. Every word is translated
+# once, in site/woerter.yaml; the other texts of a page are in <slug>.sprachen.yaml. worttipps.js shows them.
+PLUS_ART = {"wissen", "tipp", "spass"}
+
+
+def load_woerter():
+    path = SITE / "woerter.yaml"
+    if not path.is_file():
+        return {"sprachen": {}, "woerter": {}, "knoepfe": {}}
+    try:
+        w = yaml.safe_load(path.read_text(encoding="utf-8"))
+    except yaml.YAMLError as e:
+        fail(path, f"not valid YAML: {e}")
+    if not isinstance(w, dict) or not all(isinstance(w.get(k), dict) for k in ("sprachen", "woerter", "knoepfe")):
+        fail(path, "needs 'sprachen', 'woerter' and 'knoepfe'")
+    for art in ("woerter", "knoepfe"):
+        for wort, u in w[art].items():
+            fehlt = [c for c in w["sprachen"] if not isinstance((u or {}).get(c), str) or not u[c].strip()]
+            if fehlt:
+                fail(path, f"'{wort}': translation missing for {', '.join(fehlt)}")
+    return w
+
+
+def grundformen(wort):
+    """'das Thema, die Themen' -> ['Thema', 'Themen']; 'sich entschuldigen' -> ['entschuldigen']."""
+    return [re.sub(r"^(der|die|das|sich) ", "", t.strip()) for t in re.split(r"[,;]", wort) if t.strip()]
+
+
+def markiere_woerter(html_text, woerter):
+    """Wraps the first use of every glossary word per section in <span class="wort">, except in headings, links, buttons,
+    word lists, teacher's notes, pictures and other tips. woerter: {id: [forms]}."""
+    form_zu_id = {f: wid for wid, formen in woerter.items() for f in formen}
+    if not form_zu_id:
+        return html_text
+    muster = re.compile(r"(?<![\w-])(" + "|".join(re.escape(f) for f in sorted(form_zu_id, key=len, reverse=True)) + r")(?![\w-])")
+    ohne = re.compile(r'<(h[1-6]|a|button|dl|summary|script|blockquote)\b|<(span|div|p) (?:id="[^"]*" )?class="(?:aussprache|plus|notiz|bild|prompt|zeit)"')
+    raus, tiefe, sperre, gesehen = [], 0, None, set()
+    for teil in re.split(r"(<[^>]+>)", html_text):
+        if teil.startswith("<"):
+            if sperre:
+                if re.match(rf"<{sperre}\b", teil):
+                    tiefe += 1
+                elif teil.startswith(f"</{sperre}>"):
+                    tiefe -= 1
+                    if not tiefe:
+                        sperre = None
+            else:
+                if teil.startswith("<h2"):
+                    gesehen = set()
+                m = ohne.match(teil)
+                if m:
+                    sperre, tiefe = m.group(1) or m.group(2), 1
+        elif not sperre:
+            def ersetze(m):
+                wid = form_zu_id[m.group(1)]
+                if wid in gesehen:
+                    return m.group(0)
+                gesehen.add(wid)
+                return f'<span class="wort" data-w="{wid}">{m.group(1)}</span>'
+            teil = muster.sub(ersetze, teil)
+        raus.append(teil)
+    return "".join(raus)
+
+
+def worttipps(path, a, woerter, fertig):
+    """Marks the words, checks the translations and returns the language choice; writes one small file per language."""
+    if not woerter["sprachen"]:
+        fail(path, "'worttipps: true' needs site/woerter.yaml")
+    ids, formen, uebersetzt = {}, {}, {c: {} for c in woerter["sprachen"]}
+    for dt in re.findall(r"<dt>(.*?)</dt>", a["body"], re.S):
+        wort = sprechtext(re.sub(r"<button.*?</button>", "", dt, flags=re.S))
+        if wort not in woerter["woerter"]:
+            fail(SITE / "woerter.yaml", f"'{wort}' (word list of {path.name}) has no translation yet")
+        wid = "w-" + re.sub(r"[^a-z0-9]+", "-", grundformen(wort)[0].lower().replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("ß", "ss")).strip("-")
+        eintrag = woerter["woerter"][wort]
+        ids[wort], formen[wid] = wid, grundformen(wort) + (eintrag.get("formen") or [])
+        for c in uebersetzt:
+            uebersetzt[c][wid] = eintrag[c]
+    plus = {}
+    for m in re.finditer(r'<span id="([^"]+)" class="plus"([^>]*)>', a["body"]):
+        art = re.search(r'data-art="([^"]*)"', m.group(2))
+        if not re.search(r'data-text="[^"]+"', m.group(2)) or (art and art.group(1) not in PLUS_ART):
+            fail(path, f"tip '{m.group(1)}': needs text=\"…\", art is one of {', '.join(sorted(PLUS_ART))}")
+        plus[m.group(1)] = True
+    if len(re.findall(r'class="plus"', a["body"])) != len(plus):
+        fail(path, 'every tip needs its own id: [word]{#t-name .plus text="…"}')
+    datei = path.with_name(f"{a['slug']}.sprachen.yaml")
+    if not datei.is_file():
+        fail(datei, "missing: translations of this page (worttipps: true)")
+    try:
+        sprachen = yaml.safe_load(datei.read_text(encoding="utf-8")) or {}
+    except yaml.YAMLError as e:
+        fail(datei, f"not valid YAML: {e}")
+    m = re.search(r'<div class="kurz">(.*?)</div>', a["body"], re.S)
+    punkte = len(re.findall(r"<li>", m.group(1))) if m else 0
+    szenen = {}
+    for h in fertig:
+        m = re.search(r'data-abenteuer="([^"]*)"', h)
+        if m:
+            szenen = {"start": 1, **{s["id"]: 3 for s in json.loads(html.unescape(m.group(1)))["szenen"]}}
+    texte = {}
+    for c in woerter["sprachen"]:
+        t = sprachen.get(c)
+        if not isinstance(t, dict):
+            fail(datei, f"language '{c}' is missing")
+        if len(t.get("kurz") or []) != punkte:
+            fail(datei, f"{c}: 'kurz' needs {punkte} lines, one for each point of 'Kurz gesagt'")
+        if set(t.get("plus") or {}) != set(plus):
+            fail(datei, f"{c}: 'plus' must translate exactly these tips: {', '.join(sorted(plus))}")
+        spiel = t.get("spiel") or {}
+        if {k: len(v) for k, v in spiel.items()} != szenen:
+            falsch = sorted(k for k in set(spiel) | set(szenen) if len(spiel.get(k) or []) != szenen.get(k))
+            fail(datei, f"{c}: 'spiel' does not fit the scenes of the game: {', '.join(falsch)}")
+        for x in [*t["kurz"], *(t.get("plus") or {}).values(), *(y for v in spiel.values() for y in v)]:
+            if not isinstance(x, str) or not x.strip():
+                fail(datei, f"{c}: every translation must be text, found {x!r}")
+        texte[c] = json.dumps({"woerter": uebersetzt[c], "knoepfe": {k: v[c] for k, v in woerter["knoepfe"].items()}, "kurz": t["kurz"],
+                               "plus": t.get("plus") or {}, "spiel": spiel}, ensure_ascii=False, separators=(",", ":"))
+    for body in ("body", "body_lehrer"):
+        a[body] = markiere_woerter(a[body], formen)
+        for wort, wid in ids.items():
+            a[body] = re.sub(r"<dt>(?=(?:<strong>)?" + re.escape(esc(wort)) + r"(?:</strong>)?[ <])", f'<dt id="{wid}">', a[body], count=1)
+        # without JavaScript the browser shows the extra as a plain hint
+        a[body] = re.sub(r'(<span id="[^"]+" class="plus"[^>]*?)data-text="([^"]*)"', r'\1data-text="\2" title="\2"', a[body])
+    a["hilfe"] = texte
+    version = hashlib.sha256("".join(texte.values()).encode()).hexdigest()[:8]
+    optionen = "".join(f'<option value="{c}" lang="{"kmr" if c == "ku" else c}">{esc(n)}</option>' for c, n in woerter["sprachen"].items())
+    a["sprachwahl"] = (f'<div class="hilfesprache" data-adresse="/artikel/{a["slug"]}/hilfe-" data-version="{version}" hidden>'
+                       '<p><label for="hilfe-sprache">Hilfe in meiner Sprache:</label> '
+                       f'<select id="hilfe-sprache"><option value="">nur Deutsch</option>{optionen}</select></p>'
+                       '<p class="hinweis"><span class="wort-muster">Unterstrichene Wörter</span> und <span class="plus-muster">Stellen mit Stern</span>: '
+                       'mit der Maus darauf zeigen oder antippen. Die Übersetzungen hat ein Computer gemacht. Ihr Browser merkt sich die Sprache.</p></div>')
+
+
 def repo_file(path, rel):
     """A download listed in front matter: must be a plain file inside the repository."""
     if not isinstance(rel, str) or rel.startswith("/") or "\\" in rel:
@@ -658,6 +973,12 @@ def layout(title, active, main, description="", scripts=(), noindex=False, farbe
         scripts = (*scripts, "abschnitte.js")
     if 'class="karten"' in main:
         scripts = (*scripts, "karten.js")
+    if 'class="uhr-uebung"' in main:
+        scripts = (*scripts, "uhr.js")
+    if 'class="hilfesprache"' in main:
+        scripts = (*scripts, "worttipps.js")  # before the game, which asks it for translations
+    if 'class="abenteuer"' in main:
+        scripts = (*scripts, "abenteuer.js")
     script_tags = "".join(f'<script src="{asset(s)}"></script>'
                           for s in ("kern.js", "hinweis.js", "animation.js", *scripts))
     return f"""<!doctype html>
@@ -693,6 +1014,7 @@ HINWEIS_PUNKTE = [
     "Sie brauchen kein Konto. Wir sammeln und speichern keine persönlichen Daten, setzen keine Cookies, "
     "nutzen kein Tracking und schicken keine E-Mails oder Werbung.",
     "Was Sie hier tun – Suche, Quiz, Haken in Lektionen –, bleibt in Ihrem Browser und wird nicht an uns gesendet.",
+    "Wählen Sie eine Hilfssprache, merkt sich nur Ihr Browser diese Auswahl.",
     "Die Inhalte erklären öffentlich zugängliche Informationen, zum Beispiel Gesetze, in einfacher Sprache. "
     "Sie ersetzen keine Rechtsberatung.",
     "Die Website enthält keine persönlichen oder vertraulichen Daten über Menschen, Firmen oder andere "
@@ -774,20 +1096,21 @@ def build_rechtliches(b):
 <p>Die Website liegt auf einem eigenen Server des Betreibers. Dieser Server speichert keine Zugriffsprotokolle und damit auch keine IP-Adressen.</p>"""
         vorlesen_quelle = "wird von unserem Server geladen"
     datenschutz = f"""<h1>Datenschutzerklärung</h1>
-<p class="meta">für {esc(ADRESSE)} · Stand: November 2026</p>
+<p class="meta">für {esc(ADRESSE)} · Stand: Dezember 2026</p>
 <h2>1. Verantwortlicher</h2>
 <p>{anschrift}<br>{kontakt}</p>
 <h2>2. Das Wichtigste in Kürze</h2>
 <p>Diese Website ist ein reines Leseangebot. Es gibt keine Konten, keine Formulare, keine Cookies von uns, kein Tracking und keine Analyse-Werkzeuge. Wir selbst erheben und speichern keine personenbezogenen Daten.</p>
 {auslieferung}
 <h2>5. Speicherung in Ihrem Browser</h2>
-<p>Zwei kleine Angaben werden nur in Ihrem Browser gespeichert und nie an uns übertragen:</p>
+<p>Drei kleine Angaben werden nur in Ihrem Browser gespeichert. Wir bekommen diese Einträge nicht:</p>
 <ul>
 <li><strong>Fortschritt in Lektionen</strong> (welche Schritte Sie abgehakt, welche Übungen Sie gelöst und welche Abschnitte Sie als erledigt markiert haben, dazu
 die Zahl der erledigten Aufgaben für die Übersicht auf der Startseite) im „Local Storage“ Ihres Browsers. Sie können ihn auf der Lektionsseite mit „Fortschritt zurücksetzen“ oder in den Einstellungen Ihres Browsers löschen.</li>
 <li><strong>Ob Sie den kurzen Hinweis heute schon gesehen haben</strong>: nur das heutige Datum, im „Local Storage“. An einem neuen Tag erscheint der Hinweis einmal wieder.</li>
+<li><strong>Ihre Hilfssprache</strong>, wenn Sie auf einer Seite eine auswählen: nur das Kürzel der Sprache (zum Beispiel „uk“), im „Local Storage“. Mit „nur Deutsch“ löschen Sie die Auswahl. Die Übersetzungen lädt Ihr Browser als Datei von dieser Website, nicht von einem Übersetzungsdienst.</li>
 </ul>
-<p>Diese Speicherung ist für die Funktionen, die Sie selbst nutzen, unbedingt erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG). Suche und Quiz speichern nichts.</p>
+<p>Diese Speicherung ist für die Funktionen, die Sie selbst nutzen, unbedingt erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG). Suche, Quiz und Spiele speichern nichts.</p>
 <h2>6. Vorlesen</h2>
 <p>Die Aussprache der Wörter wurde vorab aufgenommen und {vorlesen_quelle}. Fehlt eine Aufnahme, liest eine Stimme vor, die auf Ihrem Gerät installiert ist. Ganze Abschnitte liest nur eine Stimme auf Ihrem Gerät vor; gibt es keine, erscheint der Knopf nicht. Dabei werden keine Daten an andere Anbieter übertragen.</p>
 <h2>7. Keine Inhalte anderer Anbieter</h2>
@@ -833,7 +1156,8 @@ def build_hinweis():
 <ul>
 <li><strong>Fortschritt in Lektionen:</strong> Haken, gelöste Übungen und erledigte Abschnitte werden nur auf Ihrem Gerät gespeichert (im Speicher Ihres Browsers). Sie können ihn mit „Fortschritt zurücksetzen“ oder über die Einstellungen Ihres Browsers löschen.</li>
 <li><strong>Der kurze Hinweis unten auf der Seite:</strong> Ihr Browser merkt sich nur das heutige Datum, damit der Hinweis einmal am Tag erscheint.</li>
-<li><strong>Suche und Quiz:</strong> Es wird nichts gespeichert.</li>
+<li><strong>Ihre Hilfssprache:</strong> Wählen Sie auf einer Seite eine Sprache für Übersetzungen, merkt sich Ihr Browser diese Auswahl. Mit „nur Deutsch“ löschen Sie sie.</li>
+<li><strong>Suche, Quiz und Spiele:</strong> Es wird nichts gespeichert.</li>
 </ul>
 <h2>Technik</h2>
 <ul>
@@ -859,7 +1183,7 @@ def load_themen():
     return themen
 
 
-def _load_one_article(path, themen, vorleser):
+def _load_one_article(path, themen, vorleser, woerter):
     meta, body = read_source(path)
     a = {
         "slug": slug_of(path, meta),
@@ -873,7 +1197,11 @@ def _load_one_article(path, themen, vorleser):
         "bereich": "artikel",
         "dateien": download_list(path, meta, "dateien"),
         "nummern": meta.get("abschnittsnummern", False),
+        "worttipps": meta.get("worttipps", False),
+        "sprachwahl": "", "hilfe": {},
     }
+    if not isinstance(a["worttipps"], bool):
+        fail(path, "'worttipps' must be true or false (tips on words and translations, see CLAUDE.md)")
     if not isinstance(a["nummern"], bool):
         fail(path, "'abschnittsnummern' must be true or false (numbered sections and quick navigation, like lessons)")
     namen = [d["src"].name for d in a["dateien"]]
@@ -898,7 +1226,7 @@ def _load_one_article(path, themen, vorleser):
             fail(path, "'teil' must be a whole number from 1 (the part of the series)")
     else:
         a["teil"] = 0
-    body, fertig = uebungen(path, body)
+    body, fertig = uebungen(path, body, vorleser)
     body, voll = split_notizen(path, body)
     # three pandoc runs for one article: parallel within the article
     with ThreadPoolExecutor(max_workers=3) as pool:
@@ -909,9 +1237,11 @@ def _load_one_article(path, themen, vorleser):
         a["body_lehrer"] = f_lehrer.result()
         plain = f_plain.result()
     check_body(path, a["body"])
-    a["body"] = uebungen_einsetzen(add_vorlesen(a["body"], vorleser), fertig)
     check_body(path, a["body_lehrer"])
-    a["body_lehrer"] = uebungen_einsetzen(add_vorlesen(a["body_lehrer"], vorleser), fertig)
+    a["body"], a["body_lehrer"] = add_vorlesen(a["body"], vorleser), add_vorlesen(a["body_lehrer"], vorleser)
+    if a["worttipps"]:
+        worttipps(path, a, woerter, fertig)
+    a["body"], a["body_lehrer"] = uebungen_einsetzen(a["body"], fertig), uebungen_einsetzen(a["body_lehrer"], fertig)
     if not re.search(r'id="woerter"', a["body"]):
         fail(path, "article needs a 'Wörter' section with {#woerter}")
     if not re.search(r'id="fragen"', a["body"]):
@@ -925,11 +1255,12 @@ def _load_one_article(path, themen, vorleser):
 
 
 def load_articles(themen, vorleser):
+    woerter = load_woerter()
     paths = sorted((CONTENT / "artikel").glob("*.md"))
     workers = min(8, max(1, len(paths)))
     articles = []
     with ThreadPoolExecutor(max_workers=workers) as pool:
-        futs = {pool.submit(_load_one_article, p, themen, vorleser): p for p in paths}
+        futs = {pool.submit(_load_one_article, p, themen, vorleser, woerter): p for p in paths}
         for fut in as_completed(futs):
             articles.append(fut.result())
     articles.sort(key=lambda a: a["slug"])
@@ -1165,6 +1496,7 @@ def write_article(a, lehrer, serie, weiter, mehr, nav):
 <p class="meta">{meta_line}</p>
 {serie}
 {leiste}
+{a["sprachwahl"]}
 {toc(inhalt, extra)}
 {schnellnav(eintraege) if eintraege else ""}
 <article class="inhalt">
@@ -1185,6 +1517,8 @@ def write_article(a, lehrer, serie, weiter, mehr, nav):
         write(f"artikel/{a['slug']}/{LEHRER}/index.html", layout(f"Lehrkraft: {a['title']}", "programm", main, a["kurz"],
                                                            skripte, noindex=True, farbe=THEMEN_FARBE.get(a["thema"])))
     else:
+        for code, daten in a["hilfe"].items():
+            write(f"artikel/{a['slug']}/hilfe-{code}.json", daten)
         write(f"artikel/{a['slug']}/index.html", layout(a["title"], "programm", main, a["kurz"], skripte,
                                                         farbe=THEMEN_FARBE.get(a["thema"])))
 

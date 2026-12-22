@@ -101,7 +101,8 @@ class SyntheticSite:
         (self.site / "assets").mkdir(parents=True)
         # minimal assets the layout may reference
         for name in ("style.css", "kern.js", "hinweis.js", "animation.js", "quiz.js", "lektion.js",
-                     "vorlesen.js", "stand.js", "suche.js", "uebung.js", "kopieren.js", "abschnitte.js", "karten.js"):
+                     "vorlesen.js", "stand.js", "suche.js", "uebung.js", "kopieren.js", "abschnitte.js", "karten.js",
+                     "abenteuer.js", "uhr.js", "worttipps.js"):
             write(self.site / "assets" / name, "/* test */\n")
         write(self.site / "themen.yaml", "- Arbeit & Geld\n- Arbeitsrecht\n- Selbstständigkeit\n")
         write(self.site / "betreiber.yaml",
@@ -608,6 +609,93 @@ karten:
         self.assertIn('href="/artikel/a-seite/"', b[b.index("Passt dazu"):])
         self.assertIn("Lektion 1: Demo Lektion", self.seite("artikel/a-seite"))
         self.assertNotIn("Passt dazu", self.seite("edv-kurs/demo-lektion"))  # nobody links to the lesson
+
+    # ---- the game, the clock, tips on words and help languages
+    SPIEL = {
+        "titel": "Test", "einleitung": "Los.",
+        "karte": ["WWWWWW", "W....W", "W....W", "W....W", "WWWWWW"], "start": [1, 1],
+        "stufen": [{"ab": 0, "name": "Neu", "text": "Hallo."}, {"ab": 3, "name": "Profi", "text": "Toll."}],
+        "helden": [{"name": n, "vorname": "A", "anrede": "Frau A",
+                    "aussehen": {"frisur": "kurz", "haut": "#aaaaaa", "haar": "#111111", "hemd": "#222222", "hose": "#333333"}} for n in ("A B", "C D")],
+        "personen": [{"id": "uwe", "name": "Uwe", "nebenbei": "Na?", "steht": [4, 3], "treff": [3, 3],
+                      "aussehen": {"frisur": "kurz", "haut": "#aaaaaa", "haar": "#111111", "hemd": "#222222", "hose": "#333333"}}],
+        "szenen": [{"id": i, "bei": "uwe", "uhr": "8:00", "auftrag": "Gehen Sie.", "text": "Hallo {name}!", "tipp": "Tipp", "merke": "Merke", "satz": "Satz " + i,
+                    "antworten": [{"text": f"Antwort {q}", "wirkung": "Oh.", "punkte": q} for q in (2, 1, 0)]} for i in ("eins", "zwei")],
+        "entdeckungen": [{"bei": [2, 2], "name": "Pflanze", "text": "Grün."}],
+    }
+
+    def spiel(self, **anders):
+        self.site = SyntheticSite()
+        write(self.site.artikel / "demo-artikel.abenteuer.yaml", json.dumps({**self.SPIEL, **anders}))
+        self.site.add_article(body=good_article() + "\n```abenteuer\ndatei: demo-artikel.abenteuer.yaml\n```\n")
+        self.site.add_lesson()
+
+    def test_42_game(self):
+        self.spiel()
+        self.site.build(True)
+        html = self.seite("artikel/demo-artikel")
+        self.assertIn('class="abenteuer"', html)
+        self.assertIn("abenteuer.js", html)
+        self.assertRegex(html, r"&quot;punkte_max&quot;: ?4\b")
+        self.assertIn("Satz zwei", html[html.index("ab-textfassung"):])  # the story can be read without JavaScript
+
+    def test_43_game_mistakes_fail(self):
+        szene = self.SPIEL["szenen"]
+        for anders, fehler in ((dict(start=[0, 0]), "nobody can walk there"),
+                               (dict(karte=["WWWWWW", "W....W", "W..?.W", "W....W", "WWWWWW"]), "unknown letters"),
+                               (dict(szenen=[szene[0], {**szene[1], "weiter": "eins"}]), "later scene"),
+                               (dict(szenen=[szene[0], {**szene[1], "antworten": szene[1]["antworten"][:2]}]), "3 'antworten'"),
+                               (dict(stufen=[{"ab": 0, "name": "N", "text": "T"}, {"ab": 9, "name": "N", "text": "T"}]), "at most 4 points")):
+            self.spiel(**anders)
+            r = self.site.build(False)
+            self.assertIn(fehler, r.stderr + r.stdout)
+            self.site.cleanup()
+
+    def test_44_clock(self):
+        for zeiten, ok in (('["9:30", "10:15", "7:45", "12:30"]', True), ('["9:30", "10:15", "7:45", "12:31"]', False)):
+            self.site = SyntheticSite()
+            self.site.add_article(body=good_article() + f"\n```uhr\nfrage: \"Stellen Sie die Uhr.\"\nzeiten: {zeiten}\n```\n")
+            self.site.add_lesson()
+            r = self.site.build(ok)
+            if ok:
+                html = self.seite("artikel/demo-artikel")
+                self.assertIn('class="uhr-uebung"', html)
+                self.assertIn("uhr.js", html)
+            else:
+                self.assertIn("five-minute steps", r.stderr + r.stdout)
+            self.site.cleanup()
+
+    def tipps(self, woerter=None, sprachen=None):
+        self.site = SyntheticSite()
+        body = good_article().replace('quelle: "Test"', 'quelle: "Test"\nworttipps: true').replace(
+            "Text ohne Notiz", 'Ein Testwort: Demo [Kaffee]{#t-kaffee .plus art="spass" text="Schwarz."} und Text ohne Notiz')
+        self.site.add_article(body=body)
+        self.site.add_lesson()
+        write(self.site.site / "woerter.yaml", json.dumps(woerter or {"sprachen": {"uk": "Українська"}, "woerter": {"Demo": {"uk": "демо"}}, "knoepfe": {"Weiter": {"uk": "Далі"}}}))
+        write(self.site.artikel / "demo-artikel.sprachen.yaml", json.dumps(sprachen or {"uk": {"kurz": ["Перше."], "plus": {"t-kaffee": "Чорна."}}}))
+
+    def test_45_tips_and_help_language(self):
+        self.tipps()
+        self.site.build(True)
+        html = self.seite("artikel/demo-artikel")
+        self.assertIn('<option value="uk" lang="uk">Українська</option>', html)
+        self.assertIn('<dt id="w-demo">', html)
+        self.assertIn('data-w="w-demo"', html)
+        self.assertIn('title="Schwarz."', html)  # a plain hint without JavaScript
+        hilfe = json.loads((self.site.site / "dist/artikel/demo-artikel/hilfe-uk.json").read_text(encoding="utf-8"))
+        self.assertEqual(hilfe["woerter"], {"w-demo": "демо"})
+        self.assertEqual(hilfe["plus"], {"t-kaffee": "Чорна."})
+
+    def test_46_missing_translations_fail(self):
+        basis = {"sprachen": {"uk": "U"}, "woerter": {"Demo": {"uk": "демо"}}, "knoepfe": {}}
+        for woerter, sprachen, fehler in (({**basis, "woerter": {}}, None, "has no translation yet"),
+                                          ({**basis, "sprachen": {"uk": "U", "ar": "A"}}, None, "translation missing for ar"),
+                                          (None, {"uk": {"kurz": [], "plus": {"t-kaffee": "x"}}}, "'kurz' needs 1"),
+                                          (None, {"uk": {"kurz": ["x"], "plus": {}}}, "t-kaffee")):
+            self.tipps(woerter, sprachen)
+            r = self.site.build(False)
+            self.assertIn(fehler, r.stderr + r.stdout)
+            self.site.cleanup()
 
 
 if __name__ == "__main__":

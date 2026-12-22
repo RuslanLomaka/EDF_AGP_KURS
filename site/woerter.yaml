@@ -1,0 +1,50 @@
+# Central word list: every German glossary word is translated once here and used by all pages with "worttipps: true".
+# sprachen: help languages in the order of the menu. woerter: key exactly as in the word list of the page (without the
+# pronunciation), "formen" = other forms that also get the tip in the text. knoepfe: exact label of a button.
+# The build stops when a translation is missing.
+sprachen:
+  uk: "Українська"
+  ar: "العربية"
+  fa: "فارسی"
+  tr: "Türkçe"
+  bg: "Български"
+  ro: "Română"
+  pl: "Polski"
+  ku: "Kurdî (Kurmancî)"
+
+woerter:
+  "der Small Talk": {uk: "легка розмова на прості теми", ar: "دردشة خفيفة", fa: "گپ کوتاه و ساده", tr: "havadan sudan sohbet", bg: "лек, кратък разговор", ro: "conversație ușoară", pl: "luźna rozmowa, pogawędka", ku: "axaftina kurt û sivik"}
+  "das Thema, die Themen": {uk: "тема", ar: "موضوع", fa: "موضوع", tr: "konu", bg: "тема", ro: "temă, subiect", pl: "temat", ku: "mijar"}
+  "die Gegenfrage, die Gegenfragen": {uk: "зустрічне запитання", ar: "سؤال مقابل", fa: "سؤال متقابل", tr: "karşı soru", bg: "насрещен въпрос", ro: "întrebare pusă înapoi", pl: "pytanie zwrotne", ku: "pirsa li hember"}
+  "höflich": {uk: "ввічливий, ввічливо", ar: "مهذّب، بأدب", fa: "مؤدب، مؤدبانه", tr: "kibar, nazik", bg: "учтив, учтиво", ro: "politicos", pl: "uprzejmy, uprzejmie", ku: "bi edeb, nazik"}
+  "siezen": {formen: [siezt], uk: "звертатися на «Ви»", ar: "يخاطب شخصًا بصيغة الاحترام «Sie»", fa: "کسی را «شما» خطاب کردن", tr: "“siz” diye hitap etmek", bg: "говоря на „Вие“", ro: "a vorbi cu „dumneavoastră”", pl: "mówić do kogoś „Pan/Pani”", ku: "bi “hûn” bang kirin"}
+  "duzen": {formen: [duzt], uk: "звертатися на «ти»", ar: "يخاطب شخصًا بصيغة «أنت» (du)", fa: "کسی را «تو» خطاب کردن", tr: "“sen” diye hitap etmek", bg: "говоря на „ти“", ro: "a tutui, a vorbi cu „tu”", pl: "mówić do kogoś na „ty”", ku: "bi “tu” bang kirin"}
+  "die Pünktlichkeit": {formen: [pünktlich, Pünktlich], uk: "пунктуальність", ar: "الالتزام بالمواعيد", fa: "وقت‌شناسی", tr: "dakiklik", bg: "точност", ro: "punctualitate", pl: "punktualność", ku: "di wextê xwe de bûn"}
+  "die Verspätung, die Verspätungen": {uk: "запізнення", ar: "تأخير", fa: "تأخیر", tr: "gecikme, rötar", bg: "закъснение", ro: "întârziere", pl: "spóźnienie, opóźnienie", ku: "derengketin"}
+  "Bescheid sagen": {formen: [Bescheid], uk: "повідомити, попередити", ar: "يُخبر، يُبلغ", fa: "خبر دادن", tr: "haber vermek", bg: "съобщавам, предупреждавам", ro: "a anunța, a da de știre", pl: "dać znać", ku: "agahdar kirin"}
+  "sich entschuldigen": {formen: [entschuldigt, Entschuldigung], uk: "вибачатися", ar: "يعتذر", fa: "عذرخواهی کردن", tr: "özür dilemek", bg: "извинявам се", ro: "a-și cere scuze", pl: "przepraszać", ku: "lêborîn xwestin"}
+  "die Besprechung, die Besprechungen": {uk: "нарада", ar: "اجتماع عمل", fa: "جلسهٔ کاری", tr: "toplantı", bg: "съвещание", ro: "ședință", pl: "zebranie, narada", ku: "civîn"}
+  "der Feierabend": {uk: "кінець робочого дня", ar: "نهاية الدوام", fa: "پایان کار روزانه", tr: "paydos, iş çıkışı", bg: "край на работния ден", ro: "sfârșitul zilei de lucru", pl: "koniec pracy, fajrant", ku: "dawiya karê rojê"}
+  "der Termin, die Termine": {formen: [Terminen], uk: "призначена зустріч", ar: "موعد", fa: "قرار، وقت ملاقات", tr: "randevu", bg: "уговорен час, среща", ro: "programare, întâlnire", pl: "umówione spotkanie, termin", ku: "randevû"}
+  "der Empfang": {uk: "рецепція", ar: "الاستقبال", fa: "پذیرش", tr: "danışma, resepsiyon", bg: "рецепция", ro: "recepție", pl: "recepcja", ku: "resepsiyon"}
+  "anbieten": {formen: [angeboten], uk: "пропонувати", ar: "يعرض", fa: "پیشنهاد دادن", tr: "teklif etmek, önermek", bg: "предлагам", ro: "a oferi, a propune", pl: "proponować, oferować", ku: "pêşniyar kirin"}
+  "ausweichen": {formen: [Ausweichen, weichen], uk: "ухилятися від відповіді", ar: "يتجنّب الإجابة", fa: "از جواب مستقیم خودداری کردن", tr: "soruyu geçiştirmek", bg: "избягвам отговора", ro: "a evita răspunsul", pl: "unikać odpowiedzi", ku: "xwe ji bersivê dan alî"}
+  "das Gehalt, die Gehälter": {uk: "зарплата", ar: "راتب", fa: "حقوق ماهانه", tr: "maaş", bg: "заплата", ro: "salariu", pl: "pensja, wynagrodzenie", ku: "meaş"}
+  "lästern": {formen: [Lästern], uk: "пліткувати, погано говорити про когось", ar: "يغتاب، يتكلم بسوء عن غيره", fa: "پشت سر کسی بد گفتن", tr: "arkasından konuşmak, çekiştirmek", bg: "злословя, одумвам", ro: "a bârfi", pl: "obgadywać", ku: "paşgotinî kirin"}
+  "sich verabschieden": {formen: [verabschiedet], uk: "прощатися", ar: "يودّع", fa: "خداحافظی کردن", tr: "vedalaşmak", bg: "сбогувам се", ro: "a-și lua rămas-bun", pl: "żegnać się", ku: "xatir xwestin"}
+  "die Viertelstunde, die Viertelstunden": {uk: "чверть години", ar: "ربع ساعة", fa: "یک ربع", tr: "çeyrek saat", bg: "четвърт час", ro: "sfert de oră", pl: "kwadrans", ku: "çaryeka saetê"}
+  "die Abmahnung, die Abmahnungen": {uk: "письмове попередження від роботодавця", ar: "إنذار خطي من صاحب العمل", fa: "اخطار کتبی کارفرما", tr: "işverenden yazılı ihtar", bg: "писмено предупреждение от работодателя", ro: "avertisment scris de la angajator", pl: "pisemne upomnienie od pracodawcy", ku: "hişyariya nivîskî ya kardêr"}
+
+knoepfe:
+  "Prüfen": {uk: "Перевірити", ar: "تحقّق", fa: "بررسی", tr: "Kontrol et", bg: "Провери", ro: "Verifică", pl: "Sprawdź", ku: "Kontrol bike"}
+  "Nochmal": {uk: "Ще раз", ar: "مرة أخرى", fa: "دوباره", tr: "Tekrar", bg: "Още веднъж", ro: "Încă o dată", pl: "Jeszcze raz", ku: "Careke din"}
+  "Karte ziehen": {uk: "Взяти картку", ar: "اسحب بطاقة", fa: "یک کارت بکشید", tr: "Kart çek", bg: "Изтегли карта", ro: "Trage o carte", pl: "Wylosuj kartę", ku: "Kartekê bikişîne"}
+  "Nächste Karte": {uk: "Наступна картка", ar: "البطاقة التالية", fa: "کارت بعدی", tr: "Sonraki kart", bg: "Следваща карта", ro: "Cartea următoare", pl: "Następna karta", ku: "Karta din"}
+  "Vorschlag zeigen": {uk: "Показати приклад", ar: "أظهر الاقتراح", fa: "نمایش پیشنهاد", tr: "Öneriyi göster", bg: "Покажи предложение", ro: "Arată sugestia", pl: "Pokaż propozycję", ku: "Pêşniyarê nîşan bide"}
+  "Kopieren": {uk: "Копіювати", ar: "نسخ", fa: "کپی", tr: "Kopyala", bg: "Копирай", ro: "Copiază", pl: "Kopiuj", ku: "Kopî bike"}
+  "Weiter": {uk: "Далі", ar: "التالي", fa: "ادامه", tr: "Devam", bg: "Напред", ro: "Mai departe", pl: "Dalej", ku: "Berdewam"}
+  "Noch einmal antworten": {uk: "Відповісти ще раз", ar: "أجب مرة أخرى", fa: "دوباره جواب بدهید", tr: "Tekrar cevapla", bg: "Отговори отново", ro: "Răspunde din nou", pl: "Odpowiedz jeszcze raz", ku: "Careke din bersiv bide"}
+  "Weiterspielen": {uk: "Грати далі", ar: "تابع اللعب", fa: "ادامهٔ بازی", tr: "Oyuna devam et", bg: "Продължи играта", ro: "Continuă jocul", pl: "Graj dalej", ku: "Lîstikê bidomîne"}
+  "Noch einmal spielen": {uk: "Зіграти ще раз", ar: "العب مرة أخرى", fa: "دوباره بازی کنید", tr: "Tekrar oyna", bg: "Играй отново", ro: "Joacă din nou", pl: "Zagraj jeszcze raz", ku: "Careke din bilîze"}
+  "Nächste Uhrzeit": {uk: "Наступний час", ar: "الوقت التالي", fa: "ساعت بعدی", tr: "Sonraki saat", bg: "Следващ час", ro: "Ora următoare", pl: "Następna godzina", ku: "Saeta din"}
+  "Neue Runde": {uk: "Новий раунд", ar: "جولة جديدة", fa: "دور جدید", tr: "Yeni tur", bg: "Нов рунд", ro: "Rundă nouă", pl: "Nowa runda", ku: "Gera nû"}

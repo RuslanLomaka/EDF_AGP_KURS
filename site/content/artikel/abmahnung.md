@@ -77,7 +77,7 @@ Eine gültige Abmahnung muss drei Dinge leisten:
 
 Eine Abmahnung gibt es für Verhalten, das man **selbst steuern** kann. Typische Beispiele:
 
-- wiederholte **Unpünktlichkeit**,
+- wiederholte **Unpünktlichkeit** (so sagen Sie richtig Bescheid: [Small Talk und Pünktlichkeit](/artikel/small-talk-und-puenktlichkeit/#zu-spaet)),
 - **unentschuldigtes Fehlen**,
 - **Sicherheitsvorschriften missachten**, zum Beispiel ohne Schutzhelm arbeiten,
 - **private Internetnutzung**, obwohl sie verboten ist.

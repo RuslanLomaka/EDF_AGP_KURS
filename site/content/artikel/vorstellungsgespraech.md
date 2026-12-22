@@ -63,7 +63,7 @@ quelle: "Eigener Artikel auf Wunsch der Kursleitung, geprüft an Gesetzestexten 
 **So gehen Sie vor** (2 Termine zu je ca. 90 Min.)
 
 | Zeit | Was |
-|---|---|
+|---|-----------------|
 | 0:00 | **Termin 1.** Einstieg: „Wer hatte schon ein Vorstellungsgespräch – in Deutschland oder im Heimatland? Was war schwer?“ 3–4 Antworten sammeln. |
 | 0:10 | „Kurz gesagt“ und der rote Kasten gemeinsam lesen. Bild „So läuft das Gespräch ab“ (Abschnitt Ablauf). |
 | 0:20 | Vorbereitung: Checkliste austeilen (PDF „Checkliste“). Jede Person trägt eine echte oder erfundene Firma ein. |
@@ -145,7 +145,7 @@ Eine gute Vorbereitung macht ruhiger. Die **Checkliste** finden Sie [unten auf d
 ### Am Tag selbst {#tag-selbst}
 
 - Seien Sie **etwa 10 Minuten vor dem Termin** da. Pünktlich [**pünkt**·lich]{.aussprache} ist in Deutschland sehr wichtig.
-- Sie kommen zu spät? **Sofort anrufen**, sich entschuldigen und sagen, wann Sie da sind.
+- Sie kommen zu spät? **Sofort anrufen**, sich entschuldigen und sagen, wann Sie da sind. Einen fertigen Satz finden Sie in [Small Talk und Pünktlichkeit](/artikel/small-talk-und-puenktlichkeit/#zu-spaet) – dort können Sie den Small Talk auch in einem Spiel üben.
 - **Handy lautlos** und weg vom Tisch.
 - Seien Sie **freundlich zu allen** – auch am Empfang und an der Pforte.
 - Kein Kaugummi, kein starkes Parfüm.

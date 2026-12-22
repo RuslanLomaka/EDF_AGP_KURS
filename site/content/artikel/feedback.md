@@ -54,7 +54,7 @@ quelle: "Eigener Artikel auf Wunsch der Kursleitung, geprüft an Studien, Gesetz
 **So gehen Sie vor** (ca. 90 Min.)
 
 | Zeit | Was |
-|---|---|
+|---|-----------------|
 | 0:00 | Einstieg: „Wann haben Sie zuletzt ein Lob bei der Arbeit bekommen? Und wann eine Kritik? Was ist Ihnen stärker im Kopf geblieben?“ (Meistens die Kritik – das führt direkt zu Abschnitt 2.) |
 | 0:10 | „Kurz gesagt“ lesen. Abschnitt 1 mit dem Johari-Fenster. |
 | 0:20 | Abschnitt 2: Psychologie und das Bild „vier Ohren“. Übung „Welches Ohr hört hier?“ an der Tafel. |

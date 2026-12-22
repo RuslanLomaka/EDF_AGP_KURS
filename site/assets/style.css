@@ -973,10 +973,127 @@ button.karte:not(.offen) { background: repeating-linear-gradient(45deg, var(--to
 }
 
 /* Print: content only, all answers visible */
+/* ---------- help language and tips on words (worttipps.js) */
+.hilfesprache { margin: 0 0 1.2rem; padding: 0.7rem 1rem; border: 1.5px solid var(--ton-rand); border-radius: var(--r); background: var(--card); box-shadow: var(--shadow); }
+.hilfesprache p { margin: 0; }
+.hilfesprache p + p { margin-top: 0.4rem; }
+.hilfesprache label { font-weight: 700; margin-right: 0.4rem; }
+.hilfesprache select { min-height: 2.75rem; padding: 0.3rem 0.7rem; font: inherit; font-weight: 600; color: var(--fg); background: var(--bg); border: 1.5px solid var(--control); border-radius: 12px; }
+.wort, .wort-muster { text-decoration: underline dotted 2px var(--ton); text-underline-offset: 0.22em; cursor: help; }
+.plus, .plus-muster { background: linear-gradient(transparent 74%, var(--mark) 74%); cursor: help; }
+.plus::after, .plus-muster::after { content: "\202F★"; font-size: 0.7em; vertical-align: 0.35em; color: var(--erg-line); }
+.wort-muster, .plus-muster { cursor: default; }
+.wort[tabindex]:hover, .wort[aria-expanded="true"] { background: var(--ton-soft); border-radius: 4px; }
+.wort:focus-visible, .plus:focus-visible { outline: 3px solid var(--ton); outline-offset: 2px; border-radius: 4px; }
+.tipp { position: absolute; z-index: 60; width: max-content; max-width: min(21rem, calc(100vw - 1rem)); padding: 0.8rem 1rem; font-size: 0.97rem; line-height: 1.45;
+  color: var(--fg); background: var(--card); border: 1.5px solid var(--control); border-radius: 14px; box-shadow: var(--shadow-hoch); }
+.tipp p { margin: 0; }
+.tipp p + p { margin-top: 0.4rem; }
+.tipp-wort { font-size: 1.05rem; font-weight: 750; }
+.tipp-art { font-weight: 750; }
+.uebersetzung { color: var(--muted); font-size: 0.94em; font-weight: 500; font-style: normal; }
+span.uebersetzung { display: block; }
+.uebersetzung[dir="rtl"] { text-align: right; font-size: 1em; }
+.tipp .uebersetzung { color: var(--info-line); font-weight: 650; }
+dt .uebersetzung { color: var(--info-line); }
+button[data-u]::after { content: attr(data-u); display: block; width: 100%; font-size: 0.78em; font-weight: 500; opacity: 0.85; unicode-bidi: plaintext; }
+
+/* ---------- the game (abenteuer.js) */
+.abenteuer, .uhr-uebung { display: flow-root; margin: 1.4rem 0; padding: 1rem 1.1rem; border-radius: var(--r); border: 1.5px solid var(--ton-rand); background: var(--card); box-shadow: var(--shadow); }
+.ab-titel { margin: 0 0 0.6rem; font-weight: 750; font-size: 1.15rem; }
+.ab-titel::before { content: "Spiel"; display: inline-block; margin-right: 0.45rem; padding: 0.05rem 0.55rem; border-radius: 999px; background: var(--ton); color: var(--card); font-size: 0.8rem; }
+.ab-spiel p { margin: 0.5rem 0; }
+.ab-kopf { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 0.7rem; margin-bottom: 0.5rem; font-size: 0.9rem; }
+.ab-kopf[hidden] { display: none; }
+.ab-uhr { padding: 0.15rem 0.6rem; border-radius: 8px; border: 1px solid var(--control); background: #0b0e1f; color: #ffe08a; font-weight: 750; font-variant-numeric: tabular-nums; }
+.ab-stufe { font-weight: 700; }
+.ab-balken { flex: 1 1 4rem; min-width: 3rem; height: 0.55rem; border-radius: 99px; background: var(--line); overflow: hidden; }
+.ab-balken i { display: block; height: 100%; width: 0; border-radius: 99px; background: var(--ton); transition: width 0.5s; }
+.ab-zahl { min-height: 2.75rem; padding: 0.2rem 0.65rem; font: inherit; font-weight: 600; color: var(--fg); background: var(--ton-soft); border: 0; border-radius: 10px; cursor: pointer; }
+.ab-buehne { position: relative; overflow: hidden; border-radius: 12px; background: #3a3357; line-height: 0; }
+.ab-welt { display: block; width: 100%; height: auto; image-rendering: pixelated; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.ab-welt:focus { outline: none; }
+.ab-welt:focus-visible { outline: 3px solid var(--ton); outline-offset: -3px; }
+.ab-schild { position: absolute; transform: translateX(-50%); padding: 0.2rem 0.5rem; border-radius: 6px; background: rgb(22 26 46 / 0.88); color: #ffffff; font-size: 0.8rem; font-weight: 650; line-height: 1.2; white-space: nowrap; pointer-events: none; }
+.ab-feld { margin-top: 0.8rem; }
+.ab-auftrag { font-size: 1.08rem; font-weight: 650; }
+.ab-tipp { font-size: 0.9rem; color: var(--muted); }
+.ab-knopf { min-height: 2.75rem; padding: 0.5rem 1.1rem; font: inherit; font-weight: 700; color: #ffffff; background: #4338ca; border: 2px solid #4338ca; border-radius: 12px; cursor: pointer; }
+.ab-knopf:hover { background: #3730a3; }
+.ab-zweit { color: var(--fg); background: transparent; border-color: var(--control); }
+.ab-zweit:hover { background: var(--ton-soft); }
+.ab-steuer { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.ab-helden { display: grid; grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr)); gap: 0.7rem; }
+.ab-held { display: grid; justify-items: center; gap: 0.4rem; padding: 0.7rem 0.4rem; font: inherit; font-weight: 700; color: var(--fg); background: var(--ton-soft); border: 2px solid transparent; border-radius: 14px; cursor: pointer; transition: transform 0.15s, border-color 0.15s; }
+.ab-held canvas { grid-area: 1 / 1; width: 6rem; height: 6rem; image-rendering: pixelated; }
+.ab-held .ab-froh { opacity: 0; }
+.ab-held:focus-visible { border-color: var(--ton); }
+.ab-held:focus-visible .ab-froh { opacity: 1; }
+.ab-dialog { display: flex; gap: 0.9rem; align-items: flex-start; }
+.ab-portrait { flex: none; width: 6rem; height: 6rem; border-radius: 12px; background: var(--ton-soft); image-rendering: pixelated; }
+.ab-rede { flex: 1; min-width: 0; }
+.ab-rede p:first-child { margin-top: 0; }
+.ab-name { font-weight: 750; color: var(--ton); }
+.ab-name small { margin-left: 0.5rem; font-weight: 500; color: var(--muted); }
+.ab-text { font-size: 1.06rem; }
+.ab-spiel .ab-ich { width: fit-content; max-width: 88%; margin: 0 0 0.9rem auto; padding: 0.45rem 0.9rem; border-radius: 14px 14px 3px 14px; background: var(--ton-soft); font-size: 0.97rem; }
+.ab-ich small { display: block; font-weight: 700; color: var(--ton); }
+.ab-frage { font-weight: 700; }
+.ab-antworten { display: grid; gap: 0.5rem; }
+.ab-antwort { display: flex; gap: 0.7rem; align-items: center; min-height: 3rem; padding: 0.55rem 0.8rem; text-align: left; font: inherit; color: var(--fg); background: var(--bg); border: 1.5px solid var(--control); border-radius: 12px; cursor: pointer; }
+/* only with a real mouse: on phones a tapped place stays "hovered" and one answer would look preselected */
+@media (hover: hover) { .ab-antwort:hover, .ab-held:hover { border-color: var(--ton); } .ab-antwort:hover { background: var(--ton-soft); } .ab-held:hover { transform: translateY(-3px); } .ab-held:hover .ab-froh { opacity: 1; } }
+.ab-antwort:focus-visible { border-color: var(--ton); background: var(--ton-soft); }
+.ab-buchstabe { flex: none; display: grid; place-items: center; width: 1.8rem; height: 1.8rem; border-radius: 50%; background: var(--ton); color: var(--card); font-weight: 750; }
+.ab-merke, .ab-fund { margin: 0.8rem 0; padding: 0.7rem 1rem; border-left: 5px solid var(--erg-line); border-radius: 0 12px 12px 0; background: var(--erg-bg); }
+.ab-merke-2 { border-color: var(--ok); background: color-mix(in srgb, var(--ok) 10%, var(--card)); }
+.ab-merke-0 { border-color: var(--warn-line); background: var(--warn-bg); }
+.ab-fund { margin-top: 0; }
+.ab-urteil { font-weight: 750; font-size: 1.05rem; }
+.ab-merke p:first-child, .ab-fund p:first-child { margin-top: 0; }
+.ab-merke p:last-child, .ab-fund p:last-child { margin-bottom: 0; }
+.ab-punkte { margin-left: 0.5rem; padding: 0.05rem 0.5rem; border-radius: 99px; background: var(--card); font-size: 0.85rem; }
+.ab-satz { margin: 0.7rem 0; padding: 0.7rem 1rem; border: 2px dashed var(--ton); border-radius: 12px; background: var(--card); }
+.ab-satz small { color: var(--muted); font-weight: 650; }
+.ab-satz p { margin: 0.15rem 0 0; }
+.ab-saetze { display: grid; gap: 0.5rem; }
+.ab-saetze .ab-satz { margin: 0; }
+.ab-aufstieg { font-weight: 750; font-size: 1.1rem; color: var(--ton); }
+.ab-ergebnis { font-weight: 700; color: var(--ton); }
+.ab-textfassung { margin-top: 0.9rem; font-size: 0.95rem; }
+.ab-textfassung > ol > li { margin-bottom: 1.2rem; }
+@media (max-width: 40rem) {
+  .abenteuer { padding: 0.8rem; margin-inline: -0.35rem; }
+  .ab-portrait { width: 4.5rem; height: 4.5rem; }
+  .ab-dialog { gap: 0.7rem; }
+  .ab-helden { grid-template-columns: 1fr 1fr; }
+}
+
+/* ---------- setting a clock (uhr.js) */
+.uhr-kopf { margin: 0 0 0.5rem; font-weight: 700; }
+.uhr-spiel { text-align: center; }
+.uhr-spiel p { margin: 0.5rem 0; }
+.uhr-aufgabe { font-size: 1.2rem; }
+.uhr-blatt { width: min(15rem, 80vw); touch-action: none; cursor: grab; }
+.uhr-blatt:active { cursor: grabbing; }
+.uhr-rand { fill: var(--card); stroke: var(--fg); stroke-width: 6; }
+.uhr-strich { stroke: var(--muted); stroke-width: 1.5; }
+.uhr-strich.lang { stroke: var(--fg); stroke-width: 3.5; }
+.uhr-zahl { fill: var(--fg); font-size: 20px; font-weight: 700; text-anchor: middle; user-select: none; }
+.uhr-klein { stroke: #be185d; stroke-width: 9; stroke-linecap: round; }
+.uhr-gross { stroke: var(--ton); stroke-width: 6; stroke-linecap: round; }
+.uhr-mitte { fill: var(--fg); }
+.uhr-steller, .uhr-spiel .ue-steuerung { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; }
+.uhr-knopf { min-height: 2.75rem; padding: 0.4rem 0.9rem; font: inherit; font-weight: 650; color: var(--fg); background: var(--ton-soft); border: 0; border-radius: 12px; cursor: pointer; }
+.uhr-knopf:hover { background: var(--ton-rand); }
+.uhr-ergebnis { min-height: 1.6rem; font-weight: 700; }
+.uhr-ergebnis.richtig { color: var(--ok); }
+.uhr-ergebnis.falsch { color: var(--warn-line); }
+
 @media print {
   body { background: #fff; color: #000; font-size: 11pt; }
   .site-header, .site-footer, .toc, .fortschritt, .zuruecksetzen, .blaettern, .startsuche, .suchfeld, .chips, .downloads .btn,
-  .quiz, .hinweis-dialog, .vorlesen, .schnellnav, .ue-steuerung, .ue-hinweis, .karten-spiel, .tafel-knopf { display: none !important; }
+  .quiz, .hinweis-dialog, .vorlesen, .schnellnav, .ue-steuerung, .ue-hinweis, .karten-spiel, .tafel-knopf, .ab-spiel, .uhr-uebung, .hilfesprache, .tipp { display: none !important; }
   .einblenden { opacity: 1 !important; transform: none !important; }
   main { max-width: none; padding: 0; }
   a, main a { color: #000; }

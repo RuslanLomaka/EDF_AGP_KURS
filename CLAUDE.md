@@ -23,13 +23,17 @@ site/
   themen.yaml                 allowed article topics, in display order
   programm.yaml               programme page: areas, order, must-know / good-to-know, upcoming topics
   content/artikel/*.quiz.json  one quiz per article (Quiz Forger JSON format)
+  content/artikel/*.abenteuer.yaml   map, people and scenes of a game (see "The game")
+  content/artikel/*.sprachen.yaml    translations of one article (see "Tips and help languages")
+  woerter.yaml                help languages, translated glossary words and button labels, shared by all pages
   assets/                     style.css, suche.js (article list + search), lektion.js (lesson steps, quick
                               navigation), kopieren.js (copy buttons of prompt/vorlage boxes), abschnitte.js
                               (room for the number bar, section shown in numbered articles, Tafelansicht),
                               karten.js (card decks), quiz.js (quizzes and tests), uebung.js (exercises),
                               animation.js (slide-in and confetti), hinweis.js (short privacy notice once a day),
                               vorlesen.js (reading aloud), stand.js ("Weiter bei"), jetzt.js (teacher "Jetzt" bar),
-                              stillepost.js (Stille Post start in lesson 4)
+                              stillepost.js (Stille Post start in lesson 4), abenteuer.js (the game), uhr.js (setting a
+                              clock), worttipps.js (tips on words, help language)
   build.py                    builds everything into site/dist/ (git-ignored) and checks it
   pages.py                    builds the GitHub Pages copy into docs/ (see "Hosting and CI/CD")
 docs/                         generated GitHub Pages copy of the site; never edit by hand
@@ -38,6 +42,7 @@ materials/bewerbungshelfer/   lesson 2: Go source of the Windows program (progra
                               build_exe.sh builds Bewerbungen_erstellen.exe (CI does; needed before a local build)
 materials/vorstellungsgespraech/  printouts of the article on job interviews; generator/erstellen.cjs rebuilds them
 materials/feedback/           forms of the article on feedback; generator/erstellen.cjs rebuilds them
+materials/small-talk/         cards of the article on small talk; generator/erstellen.cjs rebuilds them
 entwuerfe/                    own-words notes on handouts not yet turned into articles (not published)
 deploy/                       compose.yaml + nginx.conf for the web server on the Pi
 .github/workflows/deploy.yml  build on every push, deploy from main
@@ -191,6 +196,34 @@ karten:                  # 4 to 60 cards: a text, or text + tipp
 
 "Karte ziehen" shows one card at a time in big print, in a random order without repeats, then offers to shuffle
 again. Covered decks hide the list of all cards; without JavaScript all cards are listed. Nothing is stored.
+
+**Setting a clock** (`uhr.js`): a ` ```uhr ` block with `frage:` and `zeiten:` (4 to 20 times in quotes, five-minute
+steps, e.g. `"9:30"`). The page says the time in words ("halb zehn", `kurs.uhrGesagt` in `kern.js`) and the learner sets
+the hands: five random times per round.
+
+**The game** (`abenteuer.js`; pilot: `small-talk-und-puenktlichkeit`). A small role-playing game in own pixel graphics,
+drawn in code: no image files, no copy of an existing game. A ` ```abenteuer ` block holds one line,
+`datei: <slug>.abenteuer.yaml`; the file next to the article holds the content, `abenteuer_html` in `build.py` checks it.
+- `karte`: rows of letters, one tile each (`maleWelt` draws them; people walk on `BEGEHBAR`). Places are `[column, row]`
+  from 0. `helden` (choice of figure), `personen` (`steht`, `treff` = where the player stops, `nebenbei` = small talk
+  outside a scene), `stufen` (levels from `ab` points), `entdeckungen` (hidden jokes and facts to tap).
+- `szenen`: one talk each, with `uhr`, `auftrag`, `text`, three `antworten` worth 2, 1 and 0 points, each with a
+  `wirkung`; `tipp` after a weak answer, `merke` (the rule), `satz` (the phrase the learner collects), optional `weiter`,
+  `plaetze`, `treff`, `knopf`, `laune`. `{name}`, `{vorname}`, `{anrede}` stand for the chosen figure.
+- Wrong answers are funny, never humiliating; nobody is laughed at for their origin or language.
+- Mouse, touch, arrow keys and Enter work; a button walks to the next person, so nobody has to find the way.
+- Points live only on the open page, nothing is stored. Without JavaScript the story is there as text.
+
+**Tips and help languages** (`worttipps: true` in an article's front matter; pilot: `small-talk-und-puenktlichkeit`).
+- Every glossary word is underlined at its first use in a section. Mouse over, tap or Enter shows meaning, example,
+  pronunciation and sound from the word list of the page. Other forms (`Verspätungen`) go into `formen` in `woerter.yaml`.
+- Extra tips in the text: `[Kaffeeküche]{#t-kaffee .plus art="spass" text="…"}`; `art` is `wissen` ("Wussten Sie das?"),
+  `tipp` or `spass`. Facts in them are checked like all others.
+- "Hilfe in meiner Sprache": Ukrainian, Arabic, Persian, Turkish, Bulgarian, Romanian, Polish, Kurdish (Kurmanji); no
+  Russian. The German text stays; the translation of words, tips, "Kurz gesagt", buttons and game help appears next to it.
+- `site/woerter.yaml` holds what all pages share, `<slug>.sprachen.yaml` the rest (`kurz`, `plus`, `spiel` per
+  language). The build stops when a translation is missing, and writes one `hilfe-<code>.json` per language, loaded only
+  when chosen. Translations are written in advance, never fetched from a service; the page says a computer made them.
 
 **Animations.** Content below the first screen slides in, quiz answers pop or shake, steps in order exercises glide to
 their new place (arrows, dragging, "Neu mischen"), and top results get confetti.
@@ -364,7 +397,7 @@ The owner's Raspberry Pi serves the site behind a Cloudflare Tunnel (route `edv.
 The notice (dialog + `/hinweis/`, text in `HINWEIS_PUNKTE` in `build.py`) promises:
 - no accounts, forms, cookies, tracking, analytics, e-mails or external scripts;
 - inputs stay in the browser: lesson progress (ticks, solved exercises, sections marked done, and its summary for the
-  start page) and the date the notice was last seen, in `localStorage`;
+  start page), the date the notice was last seen and the chosen help language, in `localStorage`;
 - no access logs on the server (`access_log off` in `deploy/nginx.conf`);
 - only public information, no legal advice, no personal or confidential data about real people or companies.
 

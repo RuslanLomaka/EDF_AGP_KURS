@@ -80,7 +80,45 @@
     vorlesenStoppFns.forEach(function (fn) { try { fn(); } catch (e) { /* ignore */ } });
   }
 
+  /** Shortest way on a grid (breadth-first): list of [x, y] steps without the start, [] when already there,
+   *  null when there is no way. frei(x, y) says whether a tile can be walked on. */
+  function wegSuche(frei, von, nach, breite, hoehe) {
+    if (von[0] === nach[0] && von[1] === nach[1]) return [];
+    if (!frei(nach[0], nach[1])) return null;
+    var vorher = {}, start = von[1] * breite + von[0], ende = nach[1] * breite + nach[0], schlange = [start];
+    vorher[start] = -1;
+    for (var i = 0; i < schlange.length; i++) {
+      var k = schlange[i], x = k % breite, y = Math.floor(k / breite);
+      if (k === ende) {
+        var weg = [];
+        for (var j = ende; j !== start; j = vorher[j]) weg.unshift([j % breite, Math.floor(j / breite)]);
+        return weg;
+      }
+      [[1, 0], [-1, 0], [0, 1], [0, -1]].forEach(function (r) {
+        var nx = x + r[0], ny = y + r[1], n = ny * breite + nx;
+        if (nx < 0 || ny < 0 || nx >= breite || ny >= hoehe || n in vorher || !frei(nx, ny)) return;
+        vorher[n] = k;
+        schlange.push(n);
+      });
+    }
+    return null;
+  }
+
+  /** A clock time as people say it: "9:30" -> "halb zehn", "14:45" -> "Viertel vor drei". Whole five-minute steps. */
+  function uhrGesagt(zeit) {
+    var WORT = ['zwölf', 'eins', 'zwei', 'drei', 'vier', 'fünf', 'sechs', 'sieben', 'acht', 'neun', 'zehn', 'elf'];
+    var teile = zeit.split(':'), h = +teile[0], m = +teile[1];
+    var jetzt = WORT[h % 12], dann = WORT[(h + 1) % 12];
+    return {
+      0: (h % 12 === 1 ? 'ein' : jetzt) + ' Uhr', 5: 'fünf nach ' + jetzt, 10: 'zehn nach ' + jetzt, 15: 'Viertel nach ' + jetzt,
+      20: 'zwanzig nach ' + jetzt, 25: 'fünf vor halb ' + dann, 30: 'halb ' + dann, 35: 'fünf nach halb ' + dann,
+      40: 'zwanzig vor ' + dann, 45: 'Viertel vor ' + dann, 50: 'zehn vor ' + dann, 55: 'fünf vor ' + dann
+    }[m] || zeit + ' Uhr';
+  }
+
   return {
+    wegSuche: wegSuche,
+    uhrGesagt: uhrGesagt,
     mische: mische,
     norm: norm,
     leseJSON: leseJSON,

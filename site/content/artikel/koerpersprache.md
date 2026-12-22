@@ -150,7 +150,9 @@ Bei der Begrüßung entsteht der erste Eindruck. So geht es im Job in Deutschlan
 **Sie geben selbst keine Hand?** Sagen Sie es kurz und freundlich, bevor eine peinliche Situation entsteht – zum Beispiel: „Entschuldigung, ich gebe aus persönlichen Gründen keine Hand. Ich freue mich aber sehr, Sie kennenzulernen.“ Dabei lächeln und die Person anschauen. Manche legen dazu die Hand auf das Herz.
 :::
 
-**Sie oder Du?** Im Job sagen Sie zuerst **„Sie“**. Das „Du“ wird angeboten – meistens von der älteren oder ranghöheren Person oder von Kollegen, die schon länger da sind. In manchen Firmen duzen sich alle; dann wäre „Sie“ dort eher seltsam. Im Zweifel fragen Sie: „Sagen Sie hier im Team Du oder Sie?“
+**Sie oder Du?** Im Job sagen Sie zuerst **„Sie“**. Das „Du“ wird angeboten – meistens von der Person, die in der Firma höher steht, oder von Kollegen, die schon länger da sind. In manchen Firmen duzen sich alle; dann wäre „Sie“ dort eher seltsam. Im Zweifel fragen Sie: „Sagen Sie hier im Team Du oder Sie?“
+
+**Und was sagt man nach dem Händedruck?** Wie ein kurzes, nettes Gespräch beginnt und endet, üben Sie in [Small Talk und Pünktlichkeit](/artikel/small-talk-und-puenktlichkeit/).
 
 **Zum Schluss:** Auch die Verabschiedung zählt – mit einem Lächeln, Blickkontakt und Händedruck.
 

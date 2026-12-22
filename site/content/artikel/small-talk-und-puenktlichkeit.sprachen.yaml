@@ -1,0 +1,243 @@
+# Translations of small-talk-und-puenktlichkeit.md, made by computer. The German text is the original.
+# kurz: one line per point of "Kurz gesagt". plus: the tips with a star. spiel: per scene of the game
+# [task, rule, phrase] ("auftrag", "merke", "satz" in the .abenteuer.yaml), start: the introduction.
+uk:
+  kurz:
+    - "Small Talk – це коротка легка розмова. Вона каже: «Я доброзичлива людина»."
+    - "Добрі теми – погода, вихідні, їжа, хобі. Складні – гроші, політика, релігія та хвороби."
+    - "Робіть так: дайте коротку позитивну відповідь, а потім поставте запитання у відповідь."
+    - "На роботі починайте з «Sie» (Ви). Перейти на «du» (ти) зазвичай пропонує той, хто має вищу посаду або працює довше."
+    - "На нараду приходьте приблизно на п’ять хвилин раніше. «Halb zehn» – це 9:30."
+    - "Запізнюєтеся? Одразу телефонуйте: причина, новий час, коротке вибачення."
+  plus:
+    t-kaffee: "Найважливіше місце у фірмі. Тут дізнаєшся все – часто швидше, ніж з офіційного листа. Це називають «Flurfunk» – «радіо в коридорі»."
+    t-moegen: "Учені це дослідили: після першої розмови ми подобаємося іншим більше, ніж думаємо. І вони думають про себе так само, як Ви."
+    t-mahlzeit: "Опівдні це вітання між колегами, навіть якщо ніхто не їсть. Правильна відповідь проста: «Mahlzeit!» Дехто каже це навіть у коридорі біля туалету."
+    t-feierabend: "У п’ятницю часто кажуть: «У п’ятницю після першої кожен робить своє». Німецькою це римується – і майже всюди це правда."
+    t-hamburg: "Кажуть ім’я, але все одно «Ви»: «Айлін, Ви маєте хвилинку?» За опитуванням 2025 року так говорять зі своїм керівництвом 7 відсотків."
+    t-deutsche: "В опитуванні в грудні 2025 року понад 90 відсотків сказали: «Я пунктуальна людина». А 70 відсотків сказали: раніше люди були пунктуальнішими. Хтось тут помиляється."
+    t-bahn: "До того ж залізниця вважає поїзд вчасним, якщо він запізнився менш ніж на шість хвилин. До речі, скаржитися на залізницю – дуже добра тема для Small Talk."
+    t-viertel: "«Академічна чверть»: якщо в університеті написано «9 Uhr c. t.», заняття починається о 9:15. Якщо «9 Uhr s. t.» – рівно о 9:00."
+  spiel:
+    start: ["Сьогодні Ваш перший день у новій фірмі. Ходіть офісом, розмовляйте з людьми – і прийдіть вчасно на нараду."]
+    bus: ["Ви стоїте на зупинці. О 8:00 починається Ваша робота. Раптом вібрує телефон.", "Запізнюєтеся? Одразу зателефонуйте. Назвіть причину й новий час і коротко вибачтеся.", "Мій автобус запізнюється. Я прийду приблизно на десять хвилин пізніше."]
+    empfang: ["Ви на місці! Зайдіть у фірму й підійдіть до рецепції.", "«Ви легко нас знайшли?» – це початок Small Talk. Відповідайте коротко й привітно і запитайте щось у відповідь.", "Так, дякую. А як Ваші справи?"]
+    du: ["В офісі Вам махає колега. Підійдіть до нього й представтеся.", "Якщо Вам пропонують перейти на «ти», погодьтеся й назвіть своє ім’я. Можна також ввічливо залишитися на «Ви».", "Так, залюбки! Дуже приємно."]
+    halbzehn: ["Колега має для Вас важливу інформацію.", "«Halb zehn» – це 9:30, а не 10:30. На нараду приходьте приблизно на п’ять хвилин раніше.", "О пів на десяту? Добре, я буду о 9:25."]
+    wetter: ["Коротка перерва. Візьміть собі каву на кухні.", "Розмова про погоду означає: «Я привітна людина». Погодьтеся й поставте запитання – цього досить.", "У Вас уже є плани на вихідні?"]
+    gehalt: ["Йонас стоїть біля копіра й тихо лається. Запитайте, що сталося.", "Гроші, політика, релігія та хвороби – складні теми. Привітно відмовтеся й змініть тему.", "Про це я краще не говоритиму. Але скажи-но …"]
+    zwerge: ["Зараз 9:24. О пів на десяту нарада. Але дорогою чекає пан Фоґель.", "Як ввічливо закінчити розмову: скажіть щось приємне, коротко назвіть причину й попрощайтеся.", "Це цікаво! На жаль, мені вже треба йти. Розкажете мені більше пізніше?"]
+    puenktlich: ["Ви прийшли вчасно! Привітайтеся з керівницею у великій кімнаті.", "На роботі перейти на «ти» пропонує той, хто має вищу посаду. До того часу – «Ви» та прізвище.", "Дуже добре, дякую. Ви вже давно працюєте в цій фірмі?"]
+    zuspaet: ["Нарада вже триває. Зайдіть у велику кімнату.", "Запізнилися на нараду? Коротко вибачтеся, тихо сядьте, причину поясніть пізніше.", "Вибачте, будь ласка, за запізнення."]
+    mahlzeit: ["Нарешті обід! На кухні смачно пахне. Ідіть туди.", "«Mahlzeit!» багато хто каже на роботі опівдні. Це вітання, як «Привіт». Просто відповідайте: «Mahlzeit!»", "Вітаю! (в обідній час)"]
+    feierabend: ["17:00. Робочий день закінчено! Ідіть до виходу. На рецепції ще сидить пані Берґер.", "Прощайтеся, коли йдете: «Гарного вечора!» або «До завтра!»", "Гарного вечора і до завтра!"]
+ar:
+  kurz:
+    - "الـ Small Talk حديث قصير وخفيف. معناه: «أنا شخص ودود»."
+    - "المواضيع الجيدة: الطقس وعطلة نهاية الأسبوع والطعام والهوايات. المواضيع الصعبة: المال والسياسة والدين والأمراض."
+    - "الطريقة: أجب باختصار وبشكل إيجابي، ثم اطرح سؤالًا على الشخص الآخر."
+    - "في العمل ابدأ بصيغة «Sie» (حضرتك). عادةً يعرض صيغة «du» (أنت) من له منصب أعلى أو من يعمل في الشركة منذ مدة أطول."
+    - "تعال إلى الاجتماع قبل الموعد بخمس دقائق تقريبًا. «Halb zehn» تعني الساعة 9:30."
+    - "ستتأخر؟ اتصل فورًا: السبب، والوقت الجديد، واعتذار قصير."
+  plus:
+    t-kaffee: "أهم غرفة في كل شركة. هنا تعرف كل شيء، وغالبًا أسرع من البريد الرسمي. يسمّون ذلك «Flurfunk» أي «إذاعة الممر»."
+    t-moegen: "درس باحثون هذا الأمر: بعد أول حديث يحبنا الآخرون أكثر مما نظن. وهم يفكرون في أنفسهم مثلك تمامًا."
+    t-mahlzeit: "هذه تحية بين الزملاء وقت الظهر، حتى لو لم يكن أحد يأكل. الجواب الصحيح بسيط: «Mahlzeit!» وبعضهم يقولها حتى في الممر أمام المرحاض."
+    t-feierabend: "يوم الجمعة تسمع كثيرًا: «الجمعة بعد الواحدة كلٌّ يفعل ما يريد». الجملة لها قافية بالألمانية، وهي صحيحة في كل مكان تقريبًا."
+    t-hamburg: "يقولون الاسم الأول لكن مع صيغة «حضرتك»: «آيلين، هل لديكِ دقيقة، حضرتك؟» في استطلاع عام 2025 يتكلم 7 بالمئة هكذا مع المدير أو المديرة."
+    t-deutsche: "في استطلاع في ديسمبر 2025 قال أكثر من 90 بالمئة: «أنا ملتزم بالمواعيد». وقال 70 بالمئة: كان الناس في الماضي أكثر التزامًا. يبدو أن أحدًا ما مخطئ."
+    t-bahn: "وشركة القطارات تعتبر القطار في موعده إذا تأخر أقل من ست دقائق. بالمناسبة: الشكوى من القطارات موضوع ممتاز للـ Small Talk."
+    t-viertel: "«الربع الأكاديمي»: إذا كُتب في الجامعة «9 Uhr c. t.» يبدأ الدرس الساعة 9:15. وإذا كُتب «9 Uhr s. t.» يبدأ الساعة 9 تمامًا."
+  spiel:
+    start: ["اليوم هو يومك الأول في شركة جديدة. تجوّل في المكتب وتحدّث مع الناس، واحضر الاجتماع في الموعد."]
+    bus: ["أنت في موقف الحافلة. يبدأ عملك الساعة 8. فجأة يهتز هاتفك.", "ستتأخر؟ اتصل فورًا. اذكر السبب والوقت الجديد واعتذر باختصار.", "حافلتي متأخرة. سأصل متأخرًا نحو عشر دقائق."]
+    empfang: ["لقد وصلت! ادخل الشركة واذهب إلى الاستقبال.", "«هل وجدتم الطريق بسهولة؟» هي بداية الـ Small Talk. أجب باختصار وبود، ثم اسأل أنت أيضًا.", "نعم، شكرًا. وكيف حال حضرتك؟"]
+    du: ["في المكتب يلوّح لك زميل. اذهب إليه وعرّف بنفسك.", "إذا عرض عليك أحد صيغة «du» فقل نعم واذكر اسمك الأول. ويمكنك أيضًا أن تبقى بأدب على صيغة «Sie».", "نعم، بكل سرور! تشرّفنا."]
+    halbzehn: ["لدى زميلة معلومة مهمة لك.", "«Halb zehn» تعني 9:30 وليس 10:30. تعال إلى الاجتماع قبل الموعد بخمس دقائق تقريبًا.", "في التاسعة والنصف؟ حسنًا، سأكون هناك الساعة 9:25."]
+    wetter: ["استراحة قصيرة. خذ قهوة من المطبخ.", "الحديث عن الطقس يعني: «أنا شخص ودود». وافق الشخص الآخر واطرح سؤالًا، هذا يكفي.", "هل لديكم خطة لعطلة نهاية الأسبوع؟"]
+    gehalt: ["يوناس عند آلة التصوير ويتذمر بصوت منخفض. اسأله ماذا حدث.", "المال والسياسة والدين والأمراض مواضيع صعبة. ارفض بلطف وغيّر الموضوع.", "أفضّل ألا أتحدث عن ذلك. لكن قل لي …"]
+    zwerge: ["الساعة الآن 9:24. الاجتماع في التاسعة والنصف. لكن السيد فوغل ينتظر في الطريق.", "لإنهاء الحديث بأدب: قل شيئًا لطيفًا، واذكر السبب باختصار، ثم ودّع.", "هذا مثير للاهتمام! للأسف يجب أن أذهب الآن. هل تحكي لي المزيد لاحقًا؟"]
+    puenktlich: ["وصلت في الموعد! سلّم على المديرة في الغرفة الكبيرة.", "في العمل يعرض صيغة «du» الشخصُ الذي منصبه أعلى. وحتى ذلك الوقت: «Sie» واسم العائلة.", "جيد جدًا، شكرًا. هل تعملين هنا في الشركة منذ مدة طويلة؟"]
+    zuspaet: ["بدأ الاجتماع بالفعل. ادخل الغرفة الكبيرة.", "وصلت متأخرًا إلى الاجتماع؟ اعتذر باختصار، واجلس بهدوء، واشرح السبب لاحقًا.", "أرجو المعذرة على التأخير."]
+    mahlzeit: ["أخيرًا وقت الغداء! رائحة المطبخ طيبة. اذهب إلى هناك.", "كثيرون يقولون «Mahlzeit!» وقت الظهر في العمل. إنها تحية مثل «مرحبًا». أجب ببساطة: «Mahlzeit!»", "مرحبًا! (وقت الغداء)"]
+    feierabend: ["الساعة 17:00. انتهى الدوام! اذهب إلى المخرج. ما زالت السيدة بيرغر في الاستقبال.", "ودّع الناس عندما تذهب: «أمسية سعيدة!» أو «إلى الغد!»", "أمسية سعيدة وإلى الغد!"]
+fa:
+  kurz:
+    - "Small Talk یک گفت‌وگوی کوتاه و ساده است. یعنی: «من آدم خوش‌برخوردی هستم.»"
+    - "موضوع‌های خوب: هوا، آخر هفته، غذا و سرگرمی. موضوع‌های سخت: پول، سیاست، دین و بیماری."
+    - "روش کار: کوتاه و مثبت جواب بدهید، بعد شما هم یک سؤال بپرسید."
+    - "در محل کار با «Sie» (شما) شروع کنید. معمولاً کسی «du» (تو) را پیشنهاد می‌کند که مقام بالاتری دارد یا مدت بیشتری در شرکت است."
+    - "برای جلسه حدود پنج دقیقه زودتر بیایید. «Halb zehn» یعنی ساعت ۹:۳۰."
+    - "دیر می‌رسید؟ فوراً زنگ بزنید: دلیل، ساعت جدید و یک عذرخواهی کوتاه."
+  plus:
+    t-kaffee: "مهم‌ترین اتاق هر شرکت. اینجا همه چیز را می‌فهمید، اغلب زودتر از ایمیل رسمی. به آن «Flurfunk» می‌گویند، یعنی «رادیوی راهرو»."
+    t-moegen: "پژوهشگران این را بررسی کرده‌اند: بعد از اولین گفت‌وگو، دیگران ما را بیشتر از آنچه فکر می‌کنیم دوست دارند. آن‌ها هم دربارهٔ خودشان مثل شما فکر می‌کنند."
+    t-mahlzeit: "این ظهرها سلام همکاران به یکدیگر است، حتی اگر کسی غذا نخورد. جواب درست ساده است: «Mahlzeit!» بعضی‌ها آن را حتی در راهروی جلوی دستشویی می‌گویند."
+    t-feierabend: "جمعه‌ها زیاد می‌شنوید: «جمعه از ساعت یک به بعد هر کس کار خودش را می‌کند.» به آلمانی قافیه دارد و تقریباً همه جا درست است."
+    t-hamburg: "اسم کوچک را می‌گویند، ولی با «شما»: «آیلین، شما یک لحظه وقت دارید؟» در نظرسنجی سال ۲۰۲۵، ۷ درصد با رئیس خود این‌طور حرف می‌زنند."
+    t-deutsche: "در نظرسنجی دسامبر ۲۰۲۵ بیش از ۹۰ درصد گفتند: «من وقت‌شناس هستم.» و ۷۰ درصد گفتند: مردم در گذشته وقت‌شناس‌تر بودند. اینجا یک نفر اشتباه می‌کند."
+    t-bahn: "تازه راه‌آهن قطاری را که کمتر از شش دقیقه تأخیر دارد، هنوز سر وقت حساب می‌کند. راستی، گله از راه‌آهن موضوع خیلی خوبی برای Small Talk است."
+    t-viertel: "«یک ربع دانشگاهی»: اگر در دانشگاه نوشته باشد «9 Uhr c. t.»، کلاس ساعت ۹:۱۵ شروع می‌شود. اگر «9 Uhr s. t.» باشد، دقیقاً ساعت ۹."
+  spiel:
+    start: ["امروز اولین روز شما در یک شرکت جدید است. در دفتر راه بروید، با آدم‌ها حرف بزنید و سر وقت به جلسه برسید."]
+    bus: ["شما در ایستگاه هستید. کارتان ساعت ۸ شروع می‌شود. ناگهان گوشی شما می‌لرزد.", "دیر می‌رسید؟ فوراً زنگ بزنید. دلیل و ساعت جدید را بگویید و کوتاه عذرخواهی کنید.", "اتوبوس من تأخیر دارد. حدود ده دقیقه دیرتر می‌رسم."]
+    empfang: ["رسیدید! وارد شرکت شوید و به پذیرش بروید.", "«راحت پیدا کردید؟» شروع Small Talk است. کوتاه و دوستانه جواب بدهید و شما هم سؤالی بپرسید.", "بله، ممنون. حال شما چطور است؟"]
+    du: ["در دفتر یک همکار برایتان دست تکان می‌دهد. پیش او بروید و خودتان را معرفی کنید.", "اگر کسی «du» را پیشنهاد کرد، قبول کنید و اسم کوچکتان را بگویید. می‌توانید مؤدبانه با «Sie» هم بمانید.", "بله، با کمال میل! خوشوقتم."]
+    halbzehn: ["یک همکار خبر مهمی برای شما دارد.", "«Halb zehn» یعنی ۹:۳۰، نه ۱۰:۳۰. برای جلسه حدود پنج دقیقه زودتر بیایید.", "ساعت نه و نیم؟ خوب است، من ساعت ۹:۲۵ آنجا هستم."]
+    wetter: ["یک استراحت کوتاه. از آشپزخانه یک قهوه بردارید.", "حرف زدن دربارهٔ هوا یعنی: «من خوش‌برخورد هستم.» موافقت کنید و یک سؤال بپرسید، همین کافی است.", "برای آخر هفته برنامه‌ای دارید؟"]
+    gehalt: ["یوناس کنار دستگاه کپی ایستاده و آرام غر می‌زند. از او بپرسید چه شده.", "پول، سیاست، دین و بیماری موضوع‌های سختی هستند. دوستانه نه بگویید و موضوع را عوض کنید.", "ترجیح می‌دهم دربارهٔ آن حرف نزنم. ولی بگو ببینم …"]
+    zwerge: ["ساعت ۹:۲۴ است. ساعت نه و نیم جلسه است. ولی آقای فوگل سر راه منتظر است.", "پایان مؤدبانهٔ گفت‌وگو: یک حرف خوب بزنید، دلیل را کوتاه بگویید و خداحافظی کنید.", "جالب است! متأسفانه الان باید بروم. بعداً بیشتر برایم تعریف می‌کنید؟"]
+    puenktlich: ["سر وقت رسیدید! در اتاق بزرگ به رئیس سلام کنید.", "در محل کار کسی «du» را پیشنهاد می‌کند که مقام بالاتری دارد. تا آن موقع: «Sie» و نام خانوادگی.", "خیلی خوب، ممنون. شما خیلی وقت است در این شرکت هستید؟"]
+    zuspaet: ["جلسه شروع شده است. به اتاق بزرگ بروید.", "دیر به جلسه رسیدید؟ کوتاه عذرخواهی کنید، آرام بنشینید و دلیل را بعداً بگویید.", "لطفاً تأخیر من را ببخشید."]
+    mahlzeit: ["بالاخره ظهر شد! از آشپزخانه بوی خوبی می‌آید. به آنجا بروید.", "ظهرها خیلی‌ها سر کار می‌گویند «Mahlzeit!». این یک سلام است. شما هم فقط جواب بدهید: «Mahlzeit!»", "سلام! (وقت ناهار)"]
+    feierabend: ["ساعت ۱۷ است. کار تمام شد! به طرف در خروج بروید. خانم برگر هنوز در پذیرش نشسته است.", "وقتی می‌روید خداحافظی کنید: «عصر خوبی داشته باشید!» یا «تا فردا!»", "عصر خوبی داشته باشید و تا فردا!"]
+tr:
+  kurz:
+    - "Small Talk kısa ve hafif bir sohbettir. Anlamı: “Ben cana yakın biriyim.”"
+    - "İyi konular: hava, hafta sonu, yemek, hobiler. Zor konular: para, siyaset, din ve hastalıklar."
+    - "Şöyle yapın: Kısa ve olumlu cevap verin, sonra siz de bir soru sorun."
+    - "İşte “Sie” (siz) ile başlayın. “Du” (sen) demeyi genellikle daha üst konumdaki ya da daha uzun süredir çalışan kişi önerir."
+    - "Toplantıya yaklaşık beş dakika erken gelin. “Halb zehn” saat 9.30 demektir."
+    - "Geç mi kalıyorsunuz? Hemen arayın: neden, yeni saat, kısa bir özür."
+  plus:
+    t-kaffee: "Her şirketin en önemli odası. Burada her şeyi öğrenirsiniz, çoğu zaman resmî e-postadan daha hızlı. Buna “Flurfunk” yani “koridor radyosu” denir."
+    t-moegen: "Araştırmacılar bunu inceledi: İlk sohbetten sonra insanlar bizi sandığımızdan daha çok seviyor. Onlar da kendileri hakkında sizin gibi düşünüyor."
+    t-mahlzeit: "Öğle saatinde iş arkadaşları arasında bir selamdır, kimse yemek yemese bile. Doğru cevap basit: “Mahlzeit!” Bazıları bunu tuvaletin önündeki koridorda bile söyler."
+    t-feierabend: "Cuma günleri sık duyulur: “Cuma saat birden sonra herkes kendi işine bakar.” Almancası kafiyelidir ve neredeyse her yerde doğrudur."
+    t-hamburg: "Kişiye adıyla ama yine de “siz” diye seslenilir: “Aylin, bir dakikanız var mı?” 2025 anketine göre yüzde 7 yöneticisiyle böyle konuşuyor."
+    t-deutsche: "Aralık 2025’teki bir ankette yüzde 90’dan fazlası “Ben dakikim” dedi. Yüzde 70 ise eskiden insanların daha dakik olduğunu söyledi. Burada biri yanılıyor."
+    t-bahn: "Üstelik demiryolu, altı dakikadan az geciken treni hâlâ zamanında sayıyor. Bu arada trenlerden yakınmak çok iyi bir Small Talk konusudur."
+    t-viertel: "“Akademik çeyrek”: Üniversitede “9 Uhr c. t.” yazıyorsa ders 9.15’te başlar. “9 Uhr s. t.” yazıyorsa tam 9’da."
+  spiel:
+    start: ["Bugün yeni bir şirkette ilk gününüz. Ofiste dolaşın, insanlarla konuşun ve toplantıya zamanında yetişin."]
+    bus: ["Duraktasınız. İşiniz saat 8’de başlıyor. Birden telefonunuz titriyor.", "Geç mi kalıyorsunuz? Hemen arayın. Nedeni ve yeni saati söyleyin, kısaca özür dileyin.", "Otobüsüm gecikti. Yaklaşık on dakika geç geleceğim."]
+    empfang: ["Geldiniz! Şirkete girin ve danışmaya gidin.", "“Bizi kolay buldunuz mu?” Small Talk’un başlangıcıdır. Kısa ve güler yüzlü cevap verin, siz de bir şey sorun.", "Evet, teşekkürler. Siz nasılsınız?"]
+    du: ["Ofiste bir iş arkadaşınız el sallıyor. Yanına gidin ve kendinizi tanıtın.", "Biri “du” (sen) önerirse kabul edin ve adınızı söyleyin. Nazikçe “siz”de kalabilirsiniz de.", "Evet, memnuniyetle! Tanıştığımıza sevindim."]
+    halbzehn: ["Bir iş arkadaşınızın size önemli bir haberi var.", "“Halb zehn” 9.30’dur, 10.30 değil. Toplantıya yaklaşık beş dakika erken gelin.", "Dokuz buçukta mı? Tamam, 9.25’te oradayım."]
+    wetter: ["Kısa mola. Mutfaktan bir kahve alın.", "Hava hakkında konuşmak “Ben cana yakınım” demektir. Katılın ve bir soru sorun, bu yeter.", "Hafta sonu için bir planınız var mı?"]
+    gehalt: ["Jonas fotokopi makinesinin yanında, sessizce söyleniyor. Ne olduğunu sorun.", "Para, siyaset, din ve hastalıklar zor konulardır. Nazikçe hayır deyin ve konuyu değiştirin.", "Bunun hakkında konuşmasam daha iyi. Ama söylesene …"]
+    zwerge: ["Saat 9.24. Dokuz buçukta toplantı var. Ama yolda Bay Vogel bekliyor.", "Sohbeti kibarca bitirmek: güzel bir söz söyleyin, nedeni kısaca belirtin ve vedalaşın.", "Çok ilginç! Maalesef şimdi gitmem gerek. Sonra devamını anlatır mısınız?"]
+    puenktlich: ["Tam zamanında geldiniz! Büyük odada yöneticiyi selamlayın.", "İşte “sen” demeyi daha üst konumdaki kişi önerir. O zamana kadar “siz” ve soyadı.", "Çok iyi, teşekkürler. Uzun zamandır mı bu şirkettesiniz?"]
+    zuspaet: ["Toplantı başladı bile. Büyük odaya gidin.", "Toplantıya geç mi kaldınız? Kısaca özür dileyin, sessizce oturun, nedeni sonra anlatın.", "Geciktiğim için özür dilerim."]
+    mahlzeit: ["Nihayet öğle oldu! Mutfaktan güzel kokular geliyor. Oraya gidin.", "Öğlenleri işte birçok kişi “Mahlzeit!” der. “Merhaba” gibi bir selamdır. Siz de sadece “Mahlzeit!” deyin.", "Merhaba! (öğle vakti)"]
+    feierabend: ["Saat 17.00. Paydos! Çıkışa gidin. Danışmada hâlâ Bayan Berger oturuyor.", "Giderken vedalaşın: “İyi akşamlar!” ya da “Yarın görüşürüz!”", "İyi akşamlar, yarın görüşürüz!"]
+bg:
+  kurz:
+    - "Small Talk е кратък и лек разговор. Той казва: „Аз съм любезен човек.“"
+    - "Добри теми са времето, уикендът, храната и хобитата. Трудни са парите, политиката, религията и болестите."
+    - "Правете така: отговорете кратко и положително, после задайте и вие въпрос."
+    - "На работа започвайте с „Sie“ (Вие). Преминаването на „du“ (ти) обикновено предлага човекът с по-висока длъжност или с повече време във фирмата."
+    - "На съвещание идвайте около пет минути по-рано. „Halb zehn“ е 9:30 часа."
+    - "Закъснявате? Обадете се веднага: причина, нов час, кратко извинение."
+  plus:
+    t-kaffee: "Най-важната стая във всяка фирма. Тук се научава всичко – често по-бързо от официалния имейл. Наричат го „Flurfunk“, „радио коридор“."
+    t-moegen: "Учени са го изследвали: след първия разговор другите ни харесват повече, отколкото мислим. А те мислят за себе си същото като вас."
+    t-mahlzeit: "По обяд това е поздрав между колеги, дори никой да не яде. Правилният отговор е прост: „Mahlzeit!“ Някои го казват дори в коридора пред тоалетната."
+    t-feierabend: "В петък често се чува: „В петък след един всеки си гледа своето.“ На немски се римува и почти навсякъде е вярно."
+    t-hamburg: "Казват малкото име, но пак „Вие“: „Айлин, имате ли минутка?“ В анкетата от 2025 г. 7 процента говорят така с шефа или шефката си."
+    t-deutsche: "В анкета от декември 2025 г. над 90 процента казаха: „Аз съм точен.“ А 70 процента казаха: преди хората бяха по-точни. Някой тук греши."
+    t-bahn: "При това железницата смята влака за навременен, ако закъснее с по-малко от шест минути. Между другото, оплакването от влаковете е чудесна тема за Small Talk."
+    t-viertel: "„Академична четвърт“: ако в университета пише „9 Uhr c. t.“, занятието започва в 9:15. Ако пише „9 Uhr s. t.“, започва точно в 9."
+  spiel:
+    start: ["Днес е първият ви ден в нова фирма. Разходете се из офиса, говорете с хората и отидете навреме на съвещанието."]
+    bus: ["Вие сте на спирката. Работата ви започва в 8 часа. Изведнъж телефонът ви бръмчи.", "Закъснявате? Обадете се веднага. Кажете причината и новия час и се извинете кратко.", "Автобусът ми закъснява. Ще дойда около десет минути по-късно."]
+    empfang: ["Пристигнахте! Влезте във фирмата и отидете на рецепцията.", "„Лесно ли ни намерихте?“ е началото на Small Talk. Отговорете кратко и любезно и задайте и вие въпрос.", "Да, благодаря. А вие как сте?"]
+    du: ["В офиса ви маха колега. Отидете при него и се представете.", "Ако някой ви предложи „ти“, съгласете се и кажете малкото си име. Може и учтиво да останете на „Вие“.", "Да, с удоволствие! Приятно ми е."]
+    halbzehn: ["Една колежка има важна информация за вас.", "„Halb zehn“ е 9:30, а не 10:30. На съвещание идвайте около пет минути по-рано.", "В девет и половина? Добре, ще бъда там в 9:25."]
+    wetter: ["Кратка почивка. Вземете си кафе от кухнята.", "Разговорът за времето означава: „Аз съм любезен.“ Съгласете се и задайте въпрос – това стига.", "Имате ли вече планове за уикенда?"]
+    gehalt: ["Йонас стои до копирната машина и тихо се кара. Попитайте го какво става.", "Пари, политика, религия и болести са трудни теми. Откажете любезно и сменете темата.", "За това предпочитам да не говоря. Но кажи ми …"]
+    zwerge: ["Часът е 9:24. В девет и половина има съвещание. Но по пътя чака господин Фогел.", "Как учтиво да приключите разговор: кажете нещо мило, посочете кратко причината и се сбогувайте.", "Интересно! За съжаление трябва да тръгвам. Ще ми разкажете ли повече по-късно?"]
+    puenktlich: ["Дойдохте навреме! Поздравете шефката в голямата стая.", "На работа „ти“ предлага човекът с по-висока длъжност. Дотогава: „Вие“ и фамилията.", "Много добре, благодаря. Отдавна ли сте в тази фирма?"]
+    zuspaet: ["Съвещанието вече върви. Влезте в голямата стая.", "Закъсняхте за съвещание? Извинете се кратко, седнете тихо, обяснете причината по-късно.", "Моля, извинете закъснението ми."]
+    mahlzeit: ["Най-после обяд! В кухнята ухае хубаво. Отидете там.", "По обяд на работа много хора казват „Mahlzeit!“. Това е поздрав като „Здравей“. Просто отговорете: „Mahlzeit!“", "Здравейте! (по обяд)"]
+    feierabend: ["17 часа е. Край на работния ден! Отидете към изхода. На рецепцията още седи госпожа Бергер.", "Сбогувайте се, когато си тръгвате: „Приятна вечер!“ или „До утре!“", "Приятна вечер и до утре!"]
+ro:
+  kurz:
+    - "Small Talk este o conversație scurtă și ușoară. Ea spune: „Sunt o persoană prietenoasă.”"
+    - "Teme bune sunt vremea, weekendul, mâncarea și hobby-urile. Dificile sunt banii, politica, religia și bolile."
+    - "Faceți așa: răspundeți scurt și pozitiv, apoi puneți și dumneavoastră o întrebare."
+    - "La serviciu începeți cu „Sie” (dumneavoastră). De obicei propune „du” (tu) persoana cu funcție mai mare sau care lucrează de mai mult timp în firmă."
+    - "La o ședință veniți cu aproximativ cinci minute mai devreme. „Halb zehn” este ora 9:30."
+    - "Întârziați? Sunați imediat: motivul, ora nouă, o scurtă scuză."
+  plus:
+    t-kaffee: "Cea mai importantă cameră din orice firmă. Aici afli totul, adesea mai repede decât din e-mailul oficial. I se spune „Flurfunk”, „radio hol”."
+    t-moegen: "Cercetătorii au studiat acest lucru: după prima discuție, ceilalți ne plac mai mult decât credem. Iar ei gândesc despre ei înșiși la fel ca dumneavoastră."
+    t-mahlzeit: "La prânz este un salut între colegi, chiar dacă nu mănâncă nimeni. Răspunsul corect e simplu: „Mahlzeit!” Unii îl spun chiar și pe holul din fața toaletei."
+    t-feierabend: "Vinerea se aude des: „Vineri după ora unu fiecare își vede de ale lui.” În germană rimează și e adevărat aproape peste tot."
+    t-hamburg: "Se spune prenumele, dar tot cu „dumneavoastră”: „Aylin, aveți un minut?” În sondajul din 2025, 7 la sută vorbesc așa cu șeful sau șefa."
+    t-deutsche: "Într-un sondaj din decembrie 2025, peste 90 la sută au spus: „Eu sunt punctual.” Iar 70 la sută au spus că înainte oamenii erau mai punctuali. Cineva se înșală aici."
+    t-bahn: "În plus, căile ferate consideră un tren punctual dacă întârzie mai puțin de șase minute. Apropo, plângerile despre trenuri sunt o temă foarte bună de Small Talk."
+    t-viertel: "„Sfertul academic”: dacă la universitate scrie „9 Uhr c. t.”, cursul începe la 9:15. Dacă scrie „9 Uhr s. t.”, începe exact la 9."
+  spiel:
+    start: ["Astăzi este prima dumneavoastră zi într-o firmă nouă. Plimbați-vă prin birou, vorbiți cu oamenii și ajungeți la timp la ședință."]
+    bus: ["Sunteți în stație. Munca începe la ora 8. Deodată vibrează telefonul.", "Întârziați? Sunați imediat. Spuneți motivul și ora nouă și cereți-vă scurt scuze.", "Autobuzul meu întârzie. Ajung cu aproximativ zece minute mai târziu."]
+    empfang: ["Ați ajuns! Intrați în firmă și mergeți la recepție.", "„Ne-ați găsit ușor?” este începutul unui Small Talk. Răspundeți scurt și prietenos și puneți și dumneavoastră o întrebare.", "Da, mulțumesc. Și dumneavoastră ce mai faceți?"]
+    du: ["În birou vă face cu mâna un coleg. Mergeți la el și prezentați-vă.", "Dacă cineva vă propune „tu”, acceptați și spuneți prenumele. Puteți rămâne politicos și la „dumneavoastră”.", "Da, cu plăcere! Mă bucur."]
+    halbzehn: ["O colegă are o informație importantă pentru dumneavoastră.", "„Halb zehn” este 9:30, nu 10:30. La o ședință veniți cu aproximativ cinci minute mai devreme.", "La nouă și jumătate? Bine, sunt acolo la 9:25."]
+    wetter: ["O scurtă pauză. Luați-vă o cafea din bucătărie.", "A vorbi despre vreme înseamnă: „Sunt prietenos.” Aprobați și puneți o întrebare – este destul.", "Aveți deja planuri pentru weekend?"]
+    gehalt: ["Jonas stă la copiator și bombăne încet. Întrebați-l ce s-a întâmplat.", "Banii, politica, religia și bolile sunt teme dificile. Refuzați prietenos și schimbați subiectul.", "Despre asta prefer să nu vorbesc. Dar spune-mi …"]
+    zwerge: ["Este 9:24. La nouă și jumătate este ședință. Dar pe drum așteaptă domnul Vogel.", "Cum încheiați politicos o discuție: spuneți ceva drăguț, numiți scurt motivul și luați-vă rămas-bun.", "Interesant! Din păcate trebuie să plec. Îmi povestiți mai mult mai târziu?"]
+    puenktlich: ["Ați ajuns la timp! Salutați-o pe șefă în sala mare.", "La serviciu propune „tu” persoana cu funcție mai mare. Până atunci: „dumneavoastră” și numele de familie.", "Foarte bine, mulțumesc. Sunteți de mult timp în această firmă?"]
+    zuspaet: ["Ședința a început deja. Mergeți în sala mare.", "Ați întârziat la ședință? Cereți-vă scurt scuze, așezați-vă încet și explicați motivul mai târziu.", "Vă rog să mă scuzați pentru întârziere."]
+    mahlzeit: ["În sfârșit prânzul! În bucătărie miroase bine. Mergeți acolo.", "La prânz mulți spun la serviciu „Mahlzeit!”. Este un salut ca „Bună”. Răspundeți simplu: „Mahlzeit!”", "Bună! (la prânz)"]
+    feierabend: ["Este ora 17. Gata lucrul! Mergeți la ieșire. La recepție mai stă doamna Berger.", "Luați-vă rămas-bun când plecați: „O seară frumoasă!” sau „Pe mâine!”", "O seară frumoasă și pe mâine!"]
+pl:
+  kurz:
+    - "Small Talk to krótka, luźna rozmowa. Mówi: „Jestem życzliwą osobą”."
+    - "Dobre tematy to pogoda, weekend, jedzenie i hobby. Trudne to pieniądze, polityka, religia i choroby."
+    - "Jak to zrobić: odpowiedz krótko i pozytywnie, a potem też zadaj pytanie."
+    - "W pracy zaczynaj od „Sie” (Pan/Pani). Przejście na „du” (ty) proponuje zwykle osoba na wyższym stanowisku albo dłużej pracująca w firmie."
+    - "Na zebranie przychodź około pięciu minut wcześniej. „Halb zehn” to godzina 9:30."
+    - "Spóźniasz się? Od razu zadzwoń: powód, nowa godzina, krótkie przeprosiny."
+  plus:
+    t-kaffee: "Najważniejsze pomieszczenie w każdej firmie. Tu dowiesz się wszystkiego, często szybciej niż z oficjalnego maila. Mówi się na to „Flurfunk”, czyli „radio korytarz”."
+    t-moegen: "Naukowcy to zbadali: po pierwszej rozmowie inni lubią nas bardziej, niż myślimy. A oni myślą o sobie to samo co ty."
+    t-mahlzeit: "W południe to powitanie między kolegami, nawet gdy nikt nie je. Poprawna odpowiedź jest prosta: „Mahlzeit!” Niektórzy mówią to nawet na korytarzu przed toaletą."
+    t-feierabend: "W piątek często słychać: „W piątek po pierwszej każdy robi swoje”. Po niemiecku to się rymuje i prawie wszędzie się zgadza."
+    t-hamburg: "Mówi się po imieniu, ale nadal „Pan/Pani”: „Aylin, ma Pani chwilę?” W ankiecie z 2025 roku tak rozmawia ze swoim szefem lub szefową 7 procent."
+    t-deutsche: "W ankiecie z grudnia 2025 ponad 90 procent powiedziało: „Jestem punktualny”. A 70 procent stwierdziło, że dawniej ludzie byli bardziej punktualni. Ktoś tu się myli."
+    t-bahn: "Przy tym kolej uznaje pociąg za punktualny, jeśli spóźni się mniej niż sześć minut. Narzekanie na kolej to zresztą bardzo dobry temat na Small Talk."
+    t-viertel: "„Kwadrans akademicki”: jeśli na uczelni napisano „9 Uhr c. t.”, zajęcia zaczynają się o 9:15. Jeśli „9 Uhr s. t.”, dokładnie o 9."
+  spiel:
+    start: ["Dziś jest twój pierwszy dzień w nowej firmie. Chodź po biurze, rozmawiaj z ludźmi i przyjdź punktualnie na zebranie."]
+    bus: ["Stoisz na przystanku. Praca zaczyna się o 8. Nagle wibruje telefon.", "Spóźniasz się? Od razu zadzwoń. Podaj powód i nową godzinę i krótko przeproś.", "Mój autobus ma opóźnienie. Przyjdę około dziesięciu minut później."]
+    empfang: ["Jesteś na miejscu! Wejdź do firmy i zgłoś się w recepcji.", "„Łatwo było do nas trafić?” to początek Small Talku. Odpowiedz krótko i miło i też o coś zapytaj.", "Tak, dziękuję. A co u Pani słychać?"]
+    du: ["W biurze macha do ciebie kolega. Podejdź i przedstaw się.", "Jeśli ktoś proponuje ci „ty”, zgódź się i podaj swoje imię. Możesz też uprzejmie zostać przy „Pan/Pani”.", "Tak, chętnie! Miło mi."]
+    halbzehn: ["Koleżanka ma dla ciebie ważną informację.", "„Halb zehn” to 9:30, a nie 10:30. Na zebranie przychodź około pięciu minut wcześniej.", "O wpół do dziesiątej? Dobrze, będę o 9:25."]
+    wetter: ["Krótka przerwa. Weź sobie kawę w kuchni.", "Rozmowa o pogodzie znaczy: „Jestem miły”. Zgódź się i zadaj pytanie – to wystarczy.", "Ma Pan już jakieś plany na weekend?"]
+    gehalt: ["Jonas stoi przy kopiarce i cicho przeklina. Zapytaj, co się stało.", "Pieniądze, polityka, religia i choroby to trudne tematy. Odmów uprzejmie i zmień temat.", "O tym wolę nie rozmawiać. Ale powiedz …"]
+    zwerge: ["Jest 9:24. O wpół do dziesiątej jest zebranie. Ale po drodze czeka pan Vogel.", "Jak uprzejmie skończyć rozmowę: powiedz coś miłego, krótko podaj powód i pożegnaj się.", "To ciekawe! Niestety muszę już iść. Opowie mi Pan później więcej?"]
+    puenktlich: ["Jesteś punktualnie! Przywitaj szefową w dużej sali.", "W pracy „ty” proponuje osoba na wyższym stanowisku. Do tego czasu: „Pan/Pani” i nazwisko.", "Bardzo dobrze, dziękuję. Długo już Pani pracuje w tej firmie?"]
+    zuspaet: ["Zebranie już trwa. Wejdź do dużej sali.", "Spóźnienie na zebranie? Krótko przeproś, cicho usiądź, powód wyjaśnij później.", "Przepraszam za spóźnienie."]
+    mahlzeit: ["Nareszcie południe! W kuchni ładnie pachnie. Idź tam.", "W południe w pracy wiele osób mówi „Mahlzeit!”. To powitanie jak „Cześć”. Po prostu odpowiedz: „Mahlzeit!”", "Dzień dobry! (w porze obiadu)"]
+    feierabend: ["Jest 17:00. Koniec pracy! Idź do wyjścia. W recepcji siedzi jeszcze pani Berger.", "Pożegnaj się, gdy wychodzisz: „Miłego wieczoru!” albo „Do jutra!”", "Miłego wieczoru i do jutra!"]
+ku:
+  kurz:
+    - "Small Talk axaftineke kurt û sivik e. Ew dibêje: “Ez kesekî dostane me.”"
+    - "Mijarên baş: hewa, dawiya hefteyê, xwarin û hobî. Mijarên zor: pere, siyaset, ol û nexweşî."
+    - "Wiha bikin: Kurt û erênî bersiv bidin, paşê hûn jî pirsekê bikin."
+    - "Li kar bi “Sie” (hûn) dest pê bikin. “Du” (tu) bi gelemperî kesê ku payeya wî bilindtir e an demeke dirêjtir li wir e, pêşniyar dike."
+    - "Ji bo civînê bi qasî pênc deqeyan zûtir werin. “Halb zehn” saet 9:30 e."
+    - "Hûn dereng dimînin? Tavilê telefon bikin: sedem, saeta nû, lêborîneke kurt."
+  plus:
+    t-kaffee: "Odeya herî girîng a her şirketê. Li vir mirov her tiştî hîn dibe, pir caran ji e-nameya fermî zûtir. Jê re “Flurfunk” dibêjin, ango “radyoya korîdorê”."
+    t-moegen: "Lêkolîneran ev yek vekolandiye: Piştî axaftina yekem kesên din ji me bêtir hez dikin ji ya ku em difikirin. Ew jî der barê xwe de wekî we difikirin."
+    t-mahlzeit: "Nîvro ev silava di navbera hevkaran de ye, her çend kes nexwe jî. Bersiva rast hêsan e: “Mahlzeit!” Hin kes wê li korîdora ber tuwaletê jî dibêjin."
+    t-feierabend: "Roja înê pir caran tê gotin: “Înê piştî saet yekê her kes karê xwe dike.” Bi almanî qafiyeya wê heye û hema li her derê rast e."
+    t-hamburg: "Navê pêşîn tê gotin, lê dîsa jî “hûn”: “Aylîn, deqeyeke we heye?” Di rapirsiya 2025an de ji sedî 7 bi serokê xwe re wiha diaxivin."
+    t-deutsche: "Di rapirsiyeke Kanûna 2025an de ji sedî 90 zêdetir gotin: “Ez di wextê xwe de me.” Û ji sedî 70 gotin: Berê mirov bêtir di wextê xwe de bûn. Li vir yek şaş e."
+    t-bahn: "Û rêhesin trênekê hîn jî di wextê xwe de dihesibîne, eger ji şeş deqeyan kêmtir dereng bimîne. Bi rastî gilîkirina ji trênan mijareke pir baş a Small Talkê ye."
+    t-viertel: "“Çaryeka akademîk”: Eger li zanîngehê “9 Uhr c. t.” hatibe nivîsandin, ders saet 9:15 dest pê dike. Eger “9 Uhr s. t.” be, tam saet 9."
+  spiel:
+    start: ["Îro roja we ya yekem li şirketeke nû ye. Di ofîsê de bigerin, bi mirovan re biaxivin û di wextê xwe de biçin civînê."]
+    bus: ["Hûn li rawestgehê ne. Karê we saet 8 dest pê dike. Ji nişka ve telefona we dilerize.", "Hûn dereng dimînin? Tavilê telefon bikin. Sedem û saeta nû bibêjin û bi kurtî lêborînê bixwazin.", "Otobusa min dereng maye. Ez ê bi qasî deh deqeyan derengtir bêm."]
+    empfang: ["Hûn gihîştin! Bikevin şirketê û biçin resepsiyonê.", "“We em bi hêsanî dîtin?” destpêka Small Talkê ye. Kurt û dostane bersiv bidin û hûn jî bipirsin.", "Erê, spas. Û hûn çawa ne?"]
+    du: ["Li ofîsê hevkarek destê xwe ji we re hildide. Biçin cem wî û xwe bidin nasîn.", "Eger kesek “tu” pêşniyar bike, bibêjin erê û navê xwe yê pêşîn bibêjin. Hûn dikarin bi rêzdarî li ser “hûn” jî bimînin.", "Erê, bi kêfxweşî! Ez kêfxweş bûm."]
+    halbzehn: ["Agahiyeke girîng a hevkarekê ji bo we heye.", "“Halb zehn” 9:30 e, ne 10:30. Ji bo civînê bi qasî pênc deqeyan zûtir werin.", "Di neh û nîvan de? Baş e, ez saet 9:25 li wir im."]
+    wetter: ["Navbereke kurt. Li metbexê ji xwe re qehweyekê bigirin.", "Axaftina li ser hewayê tê wateya: “Ez dostane me.” Erê bikin û pirsekê bikin – ev bes e.", "Ji bo dawiya hefteyê planeke we heye?"]
+    gehalt: ["Jonas li ber makîneya kopiyê ye û hêdî gazinan dike. Jê bipirsin çi bûye.", "Pere, siyaset, ol û nexweşî mijarên zor in. Bi dostanî na bibêjin û mijarê biguherînin.", "Ez tercîh dikim li ser vê neaxivim. Lê ka bibêje …"]
+    zwerge: ["Saet 9:24 e. Di neh û nîvan de civîn heye. Lê li ser rê birêz Vogel li bendê ye.", "Axaftinê bi rêzdarî biqedînin: tiştekî xweş bibêjin, sedemê bi kurtî bibêjin û xatir bixwazin.", "Ev balkêş e! Mixabin divê ez niha herim. Hûn ê paşê bêtir ji min re bibêjin?"]
+    puenktlich: ["Hûn di wextê xwe de hatin! Li odeya mezin silavê bidin serokê.", "Li kar “tu” kesê ku payeya wî bilindtir e pêşniyar dike. Heta wê demê: “hûn” û paşnav.", "Pir baş, spas. Ma demeke dirêj e hûn li vê şirketê ne?"]
+    zuspaet: ["Civîn jixwe dest pê kiriye. Biçin odeya mezin.", "Hûn dereng gihîştin civînê? Bi kurtî lêborînê bixwazin, bêdeng rûnin, sedemê paşê bibêjin.", "Ji kerema xwe li derengmayîna min biborin."]
+    mahlzeit: ["Axir nîvro ye! Ji metbexê bêhneke xweş tê. Biçin wir.", "Nîvro li kar gelek kes dibêjin “Mahlzeit!”. Ew silavek e wekî “Merheba”. Tenê bersiv bidin: “Mahlzeit!”", "Merheba! (dema nîvro)"]
+    feierabend: ["Saet 17 e. Kar qediya! Biçin derî. Xanim Berger hîn li resepsiyonê rûniştiye.", "Dema hûn diçin xatir bixwazin: “Êvareke xweş!” an “Heta sibê!”", "Êvareke xweş û heta sibê!"]
