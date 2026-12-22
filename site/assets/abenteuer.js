@@ -70,9 +70,11 @@
     const neuerStand = () => ({
       x: 0, y: 0, px: 0, py: 0, blick: 'links', weg: [], szene: d.szenen[0].id, modus: 'laufen', punkte: 0, erledigt: 0, saetze: [],
       entdeckt: new Set(), hilfe: {}, gesagt: {}, ergebnis: {}, uhr: d.szenen[0].uhr, licht: 0, sachen: null, eigenesBild: null,
+      kraft: { ...held.kraft }, kekse: WUERFEL ? WUERFEL.kekse : 0, beutel: new Set(), gewachsen: new Set(),  // only with dice
     });
     // side quests: undefined (not asked yet) → 'sucht' (the thing lies somewhere) → 'hat' (bring it back) → 'fertig'
     const QUESTS = d.nebenaufgaben || [];
+    const WUERFEL = d.wuerfel;  // a game with dice: {kekse, rucksack: {id: {name, bild}}}
     const geholfen = () => QUESTS.filter(q => z.hilfe[q.id] === 'fertig').length;
     const fundeHier = () => QUESTS.filter(q => z.hilfe[q.id] === 'sucht' && q.ort === ort.id);
     const darfGehen = () => z && (z.modus === 'laufen' || z.modus === 'suchen');
@@ -136,6 +138,7 @@
     }
 
     // -------- drawing
+    const hoch = p => (p.aussehen ? figur(p.aussehen, 'unten', 0).height : 26);
     function male(t) {
       const f = +cv.dataset.f;
       g.setTransform(f, 0, 0, f, 0, 0);
@@ -158,7 +161,7 @@
         schattenFleck(p.x * T - ox, p.y * T - oy);
         const bild = figur(p.aussehen, p.blick, 0);
         if (p.aussehen.klein) g.drawImage(bild, p.x * T + 1 - ox, p.y * T - 3 - oy + wippt, 14, 20);  // a child
-        else g.drawImage(bild, p.x * T - 1 - ox, p.y * T - 9 - oy + wippt);
+        else g.drawImage(bild, p.x * T + 8 - bild.width / 2 - ox, p.y * T + 17 - bild.height - oy + wippt);  // a hat or a dragon needs more room
       } }));
       alle.push({ y: z.py, zeichne: () => {
         const laeuft = z.weg.length || z.zieht;
@@ -192,7 +195,7 @@
       if (darfGehen()) personen.forEach(p => {  // somebody needs help or waits for the thing we carry
         const q = QUESTS.find(x => (x.von === p.id && !z.hilfe[x.id]) || (x.an === p.id && z.hilfe[x.id] === 'hat'));
         if (!q || szenen.get(z.szene).bei === p.id) return;
-        const X = p.x * T + 4 - ox, Y = p.y * T - (p.aussehen.klein ? 14 : 20) - oy;
+        const X = p.x * T + 4 - ox, Y = p.y * T - (p.aussehen.klein ? 14 : hoch(p) - 6) - oy;
         g.fillStyle = DUNKEL; g.fillRect(X - 1, Y - 1, 10, 11);
         g.fillStyle = z.hilfe[q.id] ? '#7be495' : '#8fd0ff'; g.fillRect(X, Y, 8, 9);
         g.fillStyle = DUNKEL; [[2, 1, 4, 1], [5, 2, 1, 2], [3, 4, 2, 1], [3, 5, 1, 1], [3, 7, 1, 1]].forEach(([x, y, b, hh]) => g.fillRect(X + x, Y + y, b, hh));
@@ -200,7 +203,7 @@
       const s = szenen.get(z.szene);
       if (s && z.modus === 'laufen') {  // the marker over the next person
         const p = person(s.bei), hub = ruhig.matches ? 0 : Math.round(Math.sin(t / 200) * 2);
-        const X = p.x * T + 5 - ox, Y = p.y * T - 23 - oy + hub;
+        const X = p.x * T + 5 - ox, Y = p.y * T - hoch(p) + 3 - oy + hub;
         g.fillStyle = DUNKEL;
         g.fillRect(X - 2, Y - 1, 10, 13);
         g.fillStyle = '#ffd34d';
@@ -233,6 +236,7 @@
           if (c === 'f') { g.fillStyle = 'rgba(255,224,130,0.75)'; g.fillRect(x * T + 3 - ox, y * T + 2 - oy, 4, 9); g.fillRect(x * T + 9 - ox, y * T + 2 - oy, 4, 9); }
           if (c === 'L') schein(x * T + 8 - ox, y * T - 6 - oy, 30, 0.75);
           if (c === 'f') schein(x * T + 8 - ox, y * T + 14 - oy, 20, 0.35);
+          if (c === 'I') schein(x * T + 8 - ox, y * T + 6 - oy, 34 + Math.sin(performance.now() / 130 + x) * 2, 0.6);
         }));
       }
       if (art === 'dunkel' && z.licht < 1) {
@@ -618,6 +622,10 @@
         ich.append(el('small', '', 'Ihre Antwort'), ersetze(gesagt));
         teile.unshift(ich);
       }
+      if (punkte === 2 && s.gibt && !z.beutel.has(s.gibt)) {
+        z.beutel.add(s.gibt);
+        teile.push(stueck('Neu in Ihrem Rucksack: ', s.gibt));
+      }
       if (neuerSatz) teile.push(satzKarte(s, 'Neuer Satz für Ihre Tasche:'));
       if (STUFEN[nr] && nr + 1 > vorher) teile.push(el('p', 'ab-aufstieg', '⭐ Level ' + (nr + 1) + ': ' + STUFEN[nr].name + '!'));
       const steuer = el('p', 'ab-steuer');
@@ -627,11 +635,27 @@
       setze(feld, ...teile);
       zeigeAlles();
     }
+    const klein = name => {  // one of the small things, enlarged a little
+      const c = flaeche(28, 28), cg = c.getContext('2d');
+      cg.imageSmoothingEnabled = false;
+      cg.drawImage(ding(name), 0, 0, 28, 28);
+      c.className = 'ab-werbild';
+      c.setAttribute('aria-hidden', 'true');
+      return c;
+    };
+    const stueck = (davor, id) => {
+      const e = el('p', 'ab-aufstieg ab-neu');
+      e.append(klein(WUERFEL.rucksack[id].bild), el('span', '', davor + WUERFEL.rucksack[id].name));
+      return e;
+    };
     /** What the tasks in abenteuer-spiele.js may use. */
     const werkzeug = {
       el, knopf, ersetze, hilfe, kern, ruhig, bilder, feld, cv, buehne,
       setze: (...teile) => setze(feld, ...teile),
       stand: () => z,
+      person,
+      klein,
+      rucksack: WUERFEL ? WUERFEL.rucksack : {},
       held: () => held,
       modus,
       gehe,
@@ -716,7 +740,8 @@
         z.hilfe[bringt.id] = 'fertig';
         zeigeKopf();
         for (let n = 0; n < 3; n++) herzen.push({ x: p.x * T - 7 + n * 8, y: p.y * T - 14, t: performance.now() + n * 120 });
-        setze(feld, oben, el('p', 'ab-aufstieg', '🤝 Geholfen! ' + bringt.titel), zurueck());
+        if (WUERFEL) z.kekse += 1;
+        setze(feld, oben, el('p', 'ab-aufstieg', '🤝 Geholfen! ' + bringt.titel), WUERFEL && el('p', 'ab-aufstieg', '🍪 Dafür bekommen Sie einen Keks. Er kauft einen zweiten Wurf.'), zurueck());
       } else setze(feld, oben, zurueck());
       zeigeAlles();
     }
@@ -760,6 +785,7 @@
       modus('reden');
       setze(feld, el('p', 'ab-urteil', '🎒 Ihre Tasche'),
         z.saetze.length ? saetzeListe() : el('p', '', 'Ihre Tasche ist noch leer. Für jede sehr gute Antwort bekommen Sie einen Satz, den Sie im echten Leben benutzen können.'),
+        WUERFEL && el('p', '', '🍪 ' + (z.kekse === 1 ? '1 Keks' : z.kekse + ' Kekse') + ' · Rucksack: ' + ([...z.beutel].map(id => WUERFEL.rucksack[id].name).join(', ') || 'noch leer') + ' · Mut ' + z.kraft.mut + ', Geduld ' + z.kraft.geduld + ', Ordnung ' + z.kraft.ordnung),
         el('p', '', 'Entdeckt: ' + (z.entdeckt.size ? [...z.entdeckt].map(i => d.entdeckungen[i].name).join(', ') : 'noch nichts') + '.'),
         ...QUESTS.filter(q => z.hilfe[q.id]).map(q => el('p', '', '🤝 ' + q.titel + (z.hilfe[q.id] === 'fertig' ? ' ✓' : z.hilfe[q.id] === 'hat' ? ': Bringen Sie es zu ' + person(q.an).name + '.' : ': Suchen Sie noch.'))), zurueck());
     }
@@ -777,6 +803,12 @@
       const oben = el('div', 'ab-dialog');
       oben.append(b, rede);
       fertig.append(oben);
+      if (d.ende.enden) {  // one of several endings
+        const passt = x => (!x.szene || (z.ergebnis[x.szene] || 0) >= x.punkte) && geholfen() >= (x.geholfen || 0);
+        const n = d.ende.enden.findIndex(passt), x = d.ende.enden[n], e = el('div', 'ab-epilog ab-schluss');
+        e.append(el('small', '', 'Ende ' + (n + 1) + ' von ' + d.ende.enden.length), el('p', 'ab-urteil', x.titel), ...zeilen(x.text), el('p', 'ab-tipp', x.tipp || ''));
+        fertig.append(e);
+      }
       if (d.ende.epilog) {  // what became of everybody depends on the answers
         const e = el('div', 'ab-epilog');
         e.append(el('p', 'ab-urteil', d.ende.spaeter));
@@ -812,6 +844,7 @@
         froh.className = 'ab-froh';
         froh.setAttribute('aria-hidden', 'true');
         b.append(bildP, froh, el('span', '', h.name));
+        if (h.kraft) b.append(el('small', 'ab-kraefte', '🦁 Mut ' + h.kraft.mut), el('small', 'ab-kraefte', '🐢 Geduld ' + h.kraft.geduld), el('small', 'ab-kraefte', '📎 Ordnung ' + h.kraft.ordnung));
         liste.append(b);
       });
       const u = kern.hilfe && kern.hilfe('spiel', 'start', 0);

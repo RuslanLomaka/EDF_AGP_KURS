@@ -100,6 +100,18 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
         await feld.locator('.ab-antwort').filter({ has: p.locator('span', { hasText: new RegExp('^' + T(k.antworten[0]).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '$') }) }).click();
       }
     },
+    /** Takes the right way and the right thing every time; the die always shows 12. */
+    wuerfeln: async s => {
+      await p.evaluate(() => { window.kursWuerfel = () => 12; });
+      for (const r of s.runden) {
+        const gut = fuell(r.wege.find(x => x.gut === 2).text), alle = await feld.locator('.ab-weg > span:last-child').evaluateAll(l => l.map(e => e.firstChild.textContent));
+        await feld.locator('.ab-weg').nth(alle.findIndex(x => T(x) === gut)).click();
+        for (const h of r.hilft) if (await feld.locator('.ab-stueck[data-id="' + h + '"]').count()) await feld.locator('.ab-stueck[data-id="' + h + '"]').click();
+        await feld.locator('.ab-wurf').click();
+        await feld.locator('.ab-naechste').click({ timeout: 6000 });
+      }
+      if (s.aufstieg) await feld.locator('.ab-wachsen .ab-antwort').first().click();
+    },
     verbinden: async s => {
       for (const [a, b] of s.paare) {
         await feld.locator('.ab-klemme.ab-l').filter({ hasText: a }).first().click();

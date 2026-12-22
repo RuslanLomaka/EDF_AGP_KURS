@@ -1,0 +1,444 @@
+# The game "Der Drache und der große Stempel" in the lesson ausbildung-anerkennung-foerderung (```abenteuer block): a fairy tale
+# with dice ("art: wuerfeln", rules in assets/abenteuer-wuerfel.js). Hard on purpose: only those who know the lesson need low
+# numbers. All people, dragons and ghosts are invented; every number and rule they talk about stands in the lesson.
+# Translations of auftrag, merke and satz are in ausbildung-anerkennung-foerderung.sprachen.yaml under the same scene ids.
+titel: "Der Drache und der große Stempel"
+einleitung: "Es war einmal ein Land, da hatte jeder Weg ein Formular. Ganz am Ende sitzt ein Drache auf dem großen Stempel. Den brauchen Sie! Unterwegs würfeln Sie mit einem Würfel mit 20 Seiten. Vorsicht, das Spiel ist schwer: Gute Ideen brauchen kleine Zahlen, schlechte Ideen große. Lesen Sie also zuerst die Lektion."
+wuerfel:
+  kekse: 2
+  rucksack:
+    zeugnis: {name: "Ihr Zeugnis", bild: urkunde}
+    uebersetzung: {name: "Übersetzung", bild: brief}
+    arbeit: {name: "Arbeitszeugnisse", bild: ordner}
+    gutschein: {name: "Bildungsgutschein", bild: stempel}
+ende:
+  titel: "Und wenn sie nicht gestempelt haben, dann warten sie noch heute."
+  ort: "im Märchenland"
+  alle: "Sie haben alle Geheimnisse gefunden. Sogar der Frosch ist beeindruckt. Er zeigt es nur nicht."
+  enden:
+    - {titel: "Das goldene Ende", szene: drache, punkte: 2, geholfen: 3, text: "Frau Drachmann stempelt alles, was Papier ist. Dann stellt sie ein Schild vor die Burg: „Beratung. Kostenlos. Ich beiße nicht.“ Sie, {anrede}, bekommen das Büro nebenan. Mit Fenster und eigenem Feuer.\nAm Abend sitzt das ganze Märchenland an einem Tisch. Es gibt Kekse. Sehr viele Kekse.", tipp: "Mehr geht nicht. Dieses Ende sehen nur wenige."}
+    - {titel: "Das gute Ende", szene: drache, punkte: 2, text: "BUMM! Der große Stempel landet auf Ihrem Papier. Die ganze Burg wackelt, und Frau Drachmann lächelt. Das hat seit 200 Jahren niemand gesehen.\nKunibert meldet sich zur Prüfung an. Walburga wartet auf ihre Anerkennung und kocht so lange Tee.", tipp: "Es gibt ein noch besseres Ende. Dafür brauchen Sie viele Freunde."}
+    - {titel: "Das Teilweise-Ende", szene: drache, punkte: 1, text: "Auf Ihrem Bescheid steht „teilweise“. Kein Grund für Tränen: Es fehlen nur zwei Teile. Im Frühling machen Sie die Qualifizierung.\nFrau Drachmann hat versprochen, dass sie zur Prüfung Kuchen mitbringt. Sie backt ihn selbst. Mit Feuer.", tipp: "Es gibt noch andere Enden. Lesen Sie Abschnitt 3 und 4 noch einmal, und würfeln Sie neu."}
+    - {titel: "Das Ende mit Rückenwind", text: "Der Drache pustet Sie freundlich zurück ins Dorf. In Ihrer Tasche steckt ein Zettel: „Nächster Termin: Dienstag, 9:30 Uhr. Bitte vorher zur Beratung. Die ist kostenlos. Ihre Frau Drachmann.“\nHelden kommen eben auch mal zweimal.", tipp: "Es gibt noch drei andere Enden. Die Lektion ist Ihre beste Waffe."}
+stufen:
+  - {ab: 0, name: "Neu im Märchenland", text: "Aller Anfang ist ein Formular."}
+  - {ab: 5, name: "Kennt den Weg", text: "Sie gehen nicht mehr jedem Irrlicht nach."}
+  - {ab: 12, name: "Schreck der Trolle", text: "Ihnen verkauft niemand mehr einen Kurs „nur heute“."}
+  - {ab: 16, name: "Spricht mit Drachen", text: "Sie wissen, wer was prüft und wer was bezahlt. Dafür gibt es im Märchenland Applaus."}
+helden:
+  - {name: "Sofia Rossi", vorname: "Sofia", anrede: "Frau Rossi", kraft: {mut: 3, geduld: 1, ordnung: 2}, aussehen: {haut: "#eec3a0", haar: "#3b2a24", frisur: dutt, hemd: "#db2777", hose: "#39406b"}}
+  - {name: "Ben Hartmann", vorname: "Ben", anrede: "Herr Hartmann", kraft: {mut: 2, geduld: 3, ordnung: 1}, aussehen: {haut: "#f3d0b0", haar: "#b5702c", frisur: kurz, bart: true, hemd: "#15803d", hose: "#4a3527"}}
+  - {name: "Kateryna Bondar", vorname: "Kateryna", anrede: "Frau Bondar", kraft: {mut: 1, geduld: 2, ordnung: 3}, aussehen: {haut: "#f6d5bb", haar: "#d8a441", frisur: lang, brille: true, hemd: "#2563eb", hose: "#2f3550"}}
+  - {name: "Daniel Kovač", vorname: "Daniel", anrede: "Herr Kovač", kraft: {mut: 2, geduld: 2, ordnung: 2}, aussehen: {haut: "#e3b48c", haar: "#2b2230", frisur: locken, hemd: "#d99a00", hose: "#39406b"}}
+orte:
+  dorf:
+    titel: "Das Dorf am Anfang"
+    wann: "Es war einmal im Frühling"
+    jahreszeit: fruehling
+    start: [0, 5]
+    farben: {fassade: "#b98a5a"}
+    tiere:
+      - {art: ente, von: [13, 4], bis: [15, 4]}
+      - {art: katze, von: [7, 7], bis: [12, 6], name: "Der Kater", text: "Er trägt keine Stiefel. „Die sind beim Schuster“, sagt sein Blick. „Seit März.“"}
+    karte:
+      - "XXXXggAggXXXXXgAgXXX"
+      - "EfdEggnggEfEdEgggEfd"
+      - "gghggggggggghggggggh"
+      - "gghJgeggggggh~~~gAgh"
+      - "gghgggggAgggh~~~gggh"
+      - "hhhhhhhhhhhhhhhhhhhh"
+      - "ggggghgggggggghggigg"
+      - "gAggghggjjjjgghggggg"
+      - "ggggghggggggAghggnAg"
+      - "zzzzzhzzzzzzzzhzzzzz"
+      - "ggAgghgggAgggghggAgg"
+  wald:
+    titel: "Der Formularwald"
+    wann: "Am Abend"
+    jahreszeit: herbst
+    licht: abend
+    start: [1, 6]
+    farben: {fassade: "#8f6a4a"}
+    karte:
+      - "AAAAAAAAAAAAAAAAAAAA"
+      - "AnggAgAAXXXXAAgAgAgA"
+      - "AggAggggEfdEggAgggAA"
+      - "AgggAggggghggggggAgA"
+      - "AAggggAggghggAggnggA"
+      - "AgggggggnghggggAgggA"
+      - "hhhhhhhhhhhhhhhhhhhh"
+      - "AggAggghgggAgghggAgA"
+      - "AAgggAghgAggggh~~ggA"
+      - "AgngggghggggAgh~~gAA"
+      - "AgggAgghgAggggggggnA"
+      - "AAAAAAAhAAAAAAAAAAAA"
+  bruecke:
+    titel: "Die Brücke von Nur-Heute"
+    wann: "Am nächsten Tag"
+    jahreszeit: sommer
+    start: [0, 5]
+    tiere:
+      - {art: ente, von: [9, 8], bis: [12, 8], name: "Eine Ente", text: "Sie schwimmt unter der Brücke durch. Kostenlos. Der Troll tut so, als sieht er es nicht."}
+    karte:
+      - "AgggAgggg~~~~gAggggA"
+      - "gggAggggg~~~~ggggAgg"
+      - "gAgggnggg~~~~gggXXXg"
+      - "ggggggggg~~~~gggEdEg"
+      - "gggigggLg~~~~Lggghgg"
+      - "hhhhhhhhhoooohhhhhhh"
+      - "ggggggggg~~~~ggggggg"
+      - "gAggbgggg~~~~gAggnAg"
+      - "gggggAggg~~~~ggggggg"
+      - "AgnggggAg~~~~gggAggA"
+      - "ggggAgggg~~~~gAggggg"
+  burg:
+    titel: "Die Burg der tausend Akten"
+    wann: "Um Mitternacht"
+    jahreszeit: sommer
+    licht: abend
+    start: [4, 9]
+    farben: {wand: "#8d89a3", mauer: "#35314a"}
+    karte:
+      - "####################"
+      - "#WIWWNWIWWWWWIWWIWW#"
+      - "#__________________#"
+      - "#_SSS____________YY#"
+      - "#______________YYYY#"
+      - "#_______________YYY#"
+      - "#_SSS____________YY#"
+      - "#__________________#"
+      - "#_SSS___P__P______Y#"
+      - "#__________________#"
+      - "####D###############"
+  fest:
+    titel: "Zurück im Dorf"
+    wann: "Und sie feierten bis zum Morgen"
+    jahreszeit: sommer
+    licht: abend
+    start: [0, 5]
+    farben: {fassade: "#b98a5a"}
+    tiere:
+      - {art: ente, von: [13, 4], bis: [15, 4]}
+    karte:
+      - "XXXXggAggXXXXXgAgXXX"
+      - "EfdEggnggEfEdEgggEfd"
+      - "ggLggggggggghgLggggh"
+      - "gghJgeggggggh~~~gAgh"
+      - "gghgggggLgggh~~~gggh"
+      - "hhhhhhhhhhhhhhhhhhhh"
+      - "ggggghgggggggghggigg"
+      - "gAggLhgttttgghgLgggg"
+      - "ggggghgSSSSgAghggnAg"
+      - "zzzzzhzzzzzzzzhzzzzz"
+      - "ggAgghgggAgggghggAgg"
+personen:
+  - {id: hilde, name: "Hilde, die Schmiedin", rolle: "Meisterin, 30 Jahre Feuer", ort: dorf, steht: [4, 4], treff: [4, 5], blick: unten, aussehen: {haut: "#eebd98", haar: "#a8482a", frisur: dutt, hemd: "#7b4a2a", hose: "#3e4354"}, nebenbei: ["„Meisterin wird man nicht vom Zuschauen“, sagt Hilde. „Ich habe dafür noch einmal die Schulbank gedrückt. Die Hälfte der Kursgebühren hat mir der Staat geschenkt.“", "Hilde hämmert. Es klingt ein bisschen wie ein Lied. Ein lautes Lied."]}
+  - {id: fritz, name: "Fritz", rolle: "Lehrling, 2. Jahr", ort: dorf, steht: [10, 6], treff: [10, 5], blick: oben, aussehen: {haut: "#f3d0b0", haar: "#e0b252", frisur: kurz, hemd: "#2f7fd6", hose: "#5a3d27", klein: true}, nebenbei: ["„Montag und Dienstag Schule, dann drei Tage Schmiede“, keucht Fritz. „Ich renne! Hilde sagt, Laufen gehört nicht zur Ausbildung.“", "„Im zweiten Jahr bekomme ich mehr Geld als im ersten“, sagt Fritz stolz. „Ich habe mir davon einen eigenen Hammer gekauft.“"]}
+  - {id: irrlicht, name: "Das Irrlicht", rolle: "kennt jeden falschen Weg", ort: wald, steht: [6, 5], treff: [6, 6], aussehen: {wesen: irrlicht}, nebenbei: ["„Hier entlang! Oder hier! Oder hier!“, ruft das Irrlicht. Es zeigt in drei Richtungen gleichzeitig.", "„Ich habe noch nie jemanden zum Ziel gebracht“, sagt das Irrlicht. „Darauf bin ich stolz.“"]}
+  - {id: kunibert, name: "Ritter Kunibert", rolle: "30 Jahre Erfahrung, 0 Papiere", ort: wald, steht: [15, 7], treff: [15, 6], blick: oben, aussehen: {haut: "#f0c6a4", haar: "#d5d9e2", frisur: kurz, bart: true, hut: helm, hemd: "#8d93a5", hose: "#565c6e"}, nebenbei: ["„Früher habe ich Drachen besiegt“, sagt Kunibert. „Heute kämpfe ich mit meinem Rücken.“", "Kunibert quietscht bei jedem Schritt. „Das ist nur das linke Knie“, sagt er. „Also das von der Rüstung.“"]}
+  - {id: wegmann, name: "Frau Wegmann", rolle: "Beratungshütte, Eintritt frei", ort: wald, steht: [11, 3], treff: [10, 3], blick: links, aussehen: {haut: "#f1c9a5", haar: "#a9adba", frisur: kurz, brille: true, hemd: "#0f766e", hose: "#39406b"}, nebenbei: ["„Viele kommen erst zu mir, wenn sie schon unterschrieben haben“, seufzt Frau Wegmann. „Dabei bin ich den ganzen Tag hier. Und ich habe Tee.“", "An der Hütte hängt ein Schild: „Beratung kostet nichts. Keine Beratung kostet manchmal sehr viel.“"]}
+  - {id: walburga, name: "Walburga", rolle: "Pflegerin aus dem Nachbarland", ort: wald, steht: [3, 9], treff: [4, 9], blick: rechts, aussehen: {haut: "#e9bd97", haar: "#5a3d27", frisur: lang, hut: spitz, hemd: "#5b3a86", hose: "#2b2230"}, nebenbei: ["„Nein, ich bin keine Hexe“, sagt Walburga. „Ich habe Pflege gelernt, vier Jahre. Der Hut ist nur gegen den Regen.“", "„Im Nachbarland habe ich ein ganzes Krankenhaus geleitet“, sagt Walburga. „Hier brauche ich zuerst die Anerkennung. Das Papier ist unterwegs. Zu Fuß, glaube ich.“"]}
+  - {id: kurt, name: "Kurt Nurheute", rolle: "Troll und Kursverkäufer", ort: bruecke, steht: [9, 5], treff: [8, 5], blick: links, aussehen: {haut: "#86ad62", haar: "#6f9450", frisur: glatze, troll: true, jacke: "#d92d20", hemd: "#3a3357", hose: "#2b2230"}, nebenbei: ["„Nur heute!“, ruft Kurt. „Nur heute!“ Es ist der 94. Tag mit „Nur heute“.", "„Drachen-Selfies! Fünf Goldstücke! Nur heute!“, ruft Kurt. Man muss sagen: Er gibt nicht auf."]}
+  - {id: gisbert, name: "Gisbert", rolle: "Geist, wartet seit 1974", ort: bruecke, steht: [3, 8], treff: [4, 8], aussehen: {wesen: geist}, nebenbei: ["„Ich habe 1974 einen Kurs bezahlt und DANACH beim Amt gefragt“, flüstert Gisbert. „Seitdem warte ich auf das Geld. Seien Sie nicht wie ich.“", "Gisbert schwebt durch einen Baum. „Nach 52 Jahren Warten wird man etwas durchsichtig“, sagt er."]}
+  - {id: rosalind, name: "Prinzessin Rosalind", rolle: "Chemikerin", ort: burg, steht: [5, 3], treff: [6, 3], blick: rechts, aussehen: {haut: "#9a6643", haar: "#2b2230", frisur: locken, hut: krone, hemd: "#db2777", hose: "#7a1f4d"}, nebenbei: ["„Alle fragen nach dem Prinzen“, sagt Rosalind. „Niemand fragt nach meiner Masterarbeit.“", "„Das grüne Licht im Turm? Das war ich“, sagt Rosalind. „Chemie. Es riecht gleich wieder besser.“"]}
+  - {id: heinz, name: "Heinz, die Burgwache", rolle: "bewacht die Tür, manchmal wach", ort: burg, steht: [6, 8], treff: [6, 9], blick: unten, aussehen: {haut: "#f3cdb4", haar: "#7b4a2a", frisur: kurz, hut: helm, hemd: "#a01c12", hose: "#3e4354"}, nebenbei: ["„Halt! Hust! Wer da? Hust!“, ruft Heinz. Dann winkt er Sie einfach durch.", "„Der Drache ist gar nicht böse“, flüstert Heinz. „Er mag nur keine leeren Felder in Formularen.“"]}
+  - {id: drachmann, name: "Frau Drachmann", rolle: "Drache, Abteilung Stempel", ort: burg, steht: [14, 5], treff: [11, 5], blick: links, aussehen: {wesen: drache}, nebenbei: ["Frau Drachmann putzt ihre Brille mit Feuer. Das dauert nur eine Sekunde.", "„300 Jahre auf einem Stempel sitzen“, sagt Frau Drachmann. „Das ist nicht bequem. Aber irgendjemand muss es ja tun.“"]}
+nebenaufgaben:
+  - id: heft
+    von: fritz
+    titel: "Das Berichtsheft"
+    bitte: "„Hilfe!“, ruft Fritz. „Mein Berichtsheft ist weg! Darin steht, was ich jede Woche gelernt habe. Ohne das Heft darf ich nicht zur Prüfung!“"
+    wartet: "„Ich war gestern unten am Zaun. Da war ein Schmetterling. Und dann war das Heft weg.“"
+    ding: "Ein Berichtsheft"
+    bild: buch
+    bei: [16, 10]
+    fund: "Das Heft liegt im Gras. Letzter Eintrag: „Montag: gehämmert. Dienstag: gehämmert. Mittwoch: Daumen.“ Bringen Sie es Fritz."
+    dank: "„Sie haben meine Prüfung gerettet!“, ruft Fritz und drückt Ihnen etwas in die Hand. „Hier, mein Pausenkeks. Der bringt Glück.“"
+  - id: tee
+    von: walburga
+    an: heinz
+    titel: "Tee für die Burgwache"
+    bitte: "„In der Burg hustet jemand. Ich höre es bis hierher“, sagt Walburga. „Als Pflegerin arbeiten darf ich hier noch nicht. Aber Tee kochen darf jeder. Bringen Sie ihm den?“"
+    wartet: "„Der Mann mit dem Husten steht in der Burg, gleich neben der Tür. Sie können ihn nicht überhören.“"
+    ding: "Eine Kanne Tee"
+    bild: kaffee
+    dank: "Heinz trinkt. Er hustet nicht mehr. Es ist plötzlich so still, dass drei Leute im Wartezimmer aufwachen. „Hier“, sagt er, „nehmen Sie meinen letzten Keks!“"
+  - id: quittung
+    von: gisbert
+    titel: "Die Quittung von 1974"
+    bitte: "„Uuuuh“, macht Gisbert. „Verzeihung. Berufskrankheit. Ich suche meine Quittung von 1974. Der Wind hat sie mitgenommen. Ohne sie finde ich keine Ruhe.“"
+    wartet: "„Oben, wo die Bäume sind. Ein Zettel. Etwas gelb. Wie ich, wenn ich mich ärgere.“"
+    ding: "Eine Quittung von 1974"
+    bild: brief
+    bei: [7, 1]
+    fund: "Da ist sie: „Kurs bezahlt am 3. Mai. Amt gefragt am 4. Mai.“ Ein einziger Tag zu spät! Bringen Sie sie Gisbert."
+    dank: "Gisbert liest die Quittung. Dann macht er daraus ein Papierschiff und setzt es auf den Fluss. „So. Feierabend“, sagt er. „Nehmen Sie meinen Keks. Er ist von 1974, aber gut.“"
+entdeckungen:
+  - {ort: dorf, bei: [13, 3], name: "Der Frosch am Teich", text: "Er war früher ein Prinz. Dann wurde sein Abschluss nicht anerkannt, weil er nie gefragt hat. Jetzt ist er Frosch. „Man gewöhnt sich“, sagt er."}
+  - {ort: dorf, bei: [19, 1], name: "Das Haus aus Stein", text: "Hier wohnt das dritte Schweinchen. Es hat eine Ausbildung als Maurer gemacht. Seine Brüder haben „einfach mal so“ gebaut. Sie wohnen jetzt auch hier."}
+  - {ort: wald, bei: [2, 9], name: "Ein Fliegenpilz", text: "Er macht gerade eine Umschulung zum Champignon. Mit Bildungsgutschein."}
+  - {ort: wald, bei: [4, 1], name: "Ein Baum mit Schrift", text: "In den Baum ist geritzt: „Hänsel + Gretel waren hier. Wir suchen das Amt. Die Brotkrumen waren keine gute Idee.“"}
+  - {ort: bruecke, bei: [4, 7], name: "Ein Fahrrad mit Helm", text: "Es gehört dem Reiter ohne Kopf. Der Helm ist ganz neu. Niemand möchte fragen."}
+  - {ort: bruecke, bei: [3, 4], name: "Eine Bank mit Haaren", text: "Hier saß Rapunzel. Sie hat eine Ausbildung zur Friseurin gemacht, drei Jahre. Den ersten Schnitt hat sie bei sich selbst gemacht."}
+  - {ort: burg, bei: [5, 1], name: "Das Schwarze Brett", text: "„Verloren: ein Schuh aus Glas. Bitte bei Aschenputtel melden. Sie hat jetzt eine eigene Reinigungsfirma und wenig Zeit.“"}
+  - {ort: burg, bei: [18, 8], name: "Ein Stapel Papier", text: "Ganz unten liegt Formular Nummer 1: „Antrag auf Formulare“. Es ist nur zur Hälfte ausgefüllt."}
+szenen:
+  - id: hilde
+    bei: hilde
+    uhr: "8:00"
+    auftrag: "Willkommen im Märchenland! Fragen Sie Hilde, die Schmiedin, nach dem Weg zum Drachen."
+    text: "„Zum Drachen? Den Weg zeige ich nur Leuten, die nachdenken“, sagt Hilde. Hinter ihr rennt ein Junge vorbei.\n„Das ist Fritz, mein Lehrling. Mal ist er hier in der Schmiede, mal in der Berufsschule. Hin und her, jede Woche. Wissen Sie, warum?“"
+    antworten:
+      - {punkte: 2, text: "Weil die Ausbildung dual ist: Er lernt im Betrieb und in der Berufsschule.", wirkung: "Hilde haut vor Freude auf den Amboss. PLING! „Endlich jemand, der das weiß! Praxis bei mir, Theorie in der Schule. Und jeden Monat Geld bekommt er auch.“"}
+      - {punkte: 1, text: "Weil er neben der Arbeit noch einen Schulabschluss nachholt.", wirkung: "„Hm. Das machen manche auch“, sagt Hilde. „Aber Fritz ist in der Ausbildung. Da gehört die Schule immer dazu.“"}
+      - {punkte: 0, text: "Weil er in der Schmiede nichts lernt.", wirkung: "Hilde sagt nichts. Sie nimmt nur den größeren Hammer. Hinter Ihnen lacht eine Ente."}
+    tipp: "Denken Sie an das Wort „dual“. Es heißt: zwei."
+    merke: "Duale Ausbildung: zwei Lernorte zur gleichen Zeit. Betrieb und Berufsschule."
+    satz: "Ich möchte eine Ausbildung machen."
+  - id: packen
+    bei: hilde
+    uhr: "9:00"
+    knopf: "Hilde fragen, was Sie brauchen"
+    auftrag: "Der Drache heißt Frau Drachmann und mag Papiere. Packen Sie den Rucksack. Aber nur mit den richtigen Sachen!"
+    text: "„Gegen diesen Drachen hilft kein Schwert“, sagt Hilde. „Er fragt nach Papieren. Im Dorf liegt einiges herum. Nehmen Sie mit, was man für eine Anerkennung braucht. Den Rest lassen Sie liegen.“"
+    art: sammeln
+    frage: "Was braucht man für eine Anerkennung? Schauen Sie sich alles an, was im Dorf liegt."
+    wahl: "Kommt das in den Rucksack?"
+    ja: "Einpacken"
+    nein: "Liegen lassen"
+    tasche: "Rucksack"
+    dinge:
+      - {bild: urkunde, name: "Ihr Zeugnis", bei: [7, 2], gut: true, gibt: zeugnis, text: "Ihr Abschlusszeugnis. Ohne Zeugnis gibt es nichts zu prüfen."}
+      - {bild: muenzen, name: "Ein Sack Gold für die Gebühren", bei: [1, 6], text: "Halt! Bezahlen Sie nichts, bevor Sie nach einer Förderung gefragt haben. Kosten von vorher übernimmt meistens niemand."}
+      - {bild: brief, name: "Eine beglaubigte Übersetzung", bei: [11, 8], gut: true, gibt: uebersetzung, text: "Die Stelle muss Ihr Zeugnis lesen können. Übersetzungen kosten Geld: Auch dafür gibt es manchmal eine Förderung."}
+      - {bild: urkunde, name: "Das Zeugnis der Nachbarin", bei: [18, 6], text: "Lauter Einsen, sehr schön! Aber leider steht der falsche Name darauf."}
+      - {bild: buch, name: "Ihr Ausweis", bei: [16, 2], gut: true, text: "Ein Drache möchte wissen, wen er vor sich hat. Welchen Pass Sie haben, ist ihm aber egal: Das Recht auf ein Verfahren haben alle."}
+      - {bild: hammer, name: "Ein Hammer gegen Drachen", bei: [8, 6], text: "Gegen Frau Drachmann hilft kein Hammer. Außerdem gehört er Hilde. Und sie schaut schon."}
+      - {bild: brokkoli, name: "Ein Brokkoli", bei: [2, 8], text: "Drachen essen keinen Brokkoli. Das haben sie mit vielen Kindern gemeinsam."}
+    wirkung:
+      - "Hilde schaut in den Rucksack und dann lange in den Himmel. „Das müssen wir noch einmal üben“, sagt sie."
+      - "„Fast“, sagt Hilde. „Ein bisschen Unsinn ist dabei. Aber damit kommen Sie durch den Wald.“"
+      - "„Zeugnis, Übersetzung, Ausweis“, zählt Hilde. „So ein ordentlicher Rucksack! Ich habe Tränen in den Augen. Das ist aber der Rauch.“"
+    tipp: "Für eine Anerkennung brauchen Sie Papiere, die Ihnen gehören. Und Geld geben Sie erst aus, wenn die Förderung geklärt ist."
+    merke: "Für die Anerkennung: Zeugnis, Übersetzung, Ausweis. Und bezahlen Sie nichts, bevor Sie nach Förderung gefragt haben."
+    satz: "Welche Papiere brauche ich?"
+  - id: irrlicht
+    bei: irrlicht
+    uhr: "18:30"
+    auftrag: "Es wird dunkel. Zwischen den Bäumen tanzt ein blaues Licht. Gehen Sie hin, aber glauben Sie ihm nicht alles."
+    text: "„Hallo, hallo!“, ruft das Irrlicht. „Ich bringe die Papiere von drei Leuten zum Amt. Ich weiß immer ganz genau, wohin!“\nEs weiß es nie. Passen Sie auf: Jetzt wird gewürfelt."
+    art: wuerfeln
+    kulisse: wald
+    aufstieg: true
+    frage: "Drei Runden gegen das Irrlicht: Wer prüft welches Papier?"
+    runden:
+      - sagt: "„Ein Schulzeugnis aus der Ukraine! Von Frau Olena. Das bringe ich zur Handwerkskammer. Kommen Sie mit?“"
+        hilft: [zeugnis]
+        wege:
+          - {gut: 2, kraft: ordnung, text: "„Nein. Schulzeugnisse prüft die Zeugnisanerkennungsstelle im Bundesland.“"}
+          - {gut: 0, kraft: mut, text: "„Falsch! Das kommt zur ZAB. Die prüft alles aus dem Ausland.“"}
+          - {gut: 0, kraft: geduld, text: "„Gut, die Handwerkskammer. Ich warte dort mit.“"}
+        klappt: "„Oh“, sagt das Irrlicht und wird ein bisschen kleiner. „Woher wissen Sie das?“"
+        daneben: "Das Irrlicht kichert und fliegt los. Sie laufen dreimal um denselben Baum."
+        darum: "Schulabschlüsse prüft die Zeugnisanerkennungsstelle Ihres Bundeslands."
+      - sagt: "„Ein Bachelor in Informatik, aus dem Ausland! Informatik ist ein Beruf, also ab zur IHK. Logisch, oder?“"
+        hilft: [zeugnis]
+        wege:
+          - {gut: 2, kraft: mut, text: "„Halt! Für einen Uni-Abschluss schreibt die ZAB eine Zeugnisbewertung.“"}
+          - {gut: 1, kraft: geduld, text: "„Moment. Ich schaue zuerst in die Datenbank anabin.“"}
+          - {gut: 0, kraft: ordnung, text: "„Ja, das ist logisch. Berufe gehören zur IHK.“"}
+        klappt: "Das Irrlicht flackert. „Die ZAB! Natürlich. Das wollte ich gerade sagen.“ Wollte es nicht."
+        daneben: "„Hier entlang!“, ruft das Irrlicht. Sie stehen bis zum Knie im Teich."
+        darum: "Uni-Abschlüsse bewertet die ZAB. In anabin kann man vorher kostenlos nachsehen, aber das Papier schreibt die ZAB."
+      - sagt: "„Und Frau Giulia, Köchin aus Italien. Papiere? Unsinn! Die hat hier sowieso kein Recht auf eine Prüfung.“"
+        hilft: [uebersetzung]
+        wege:
+          - {gut: 2, kraft: geduld, text: "„Doch, das Recht haben alle. Der Anerkennungs-Finder zeigt uns die richtige Kammer.“"}
+          - {gut: 1, kraft: mut, text: "„Kochen darf sie doch auch ohne Anerkennung!“"}
+          - {gut: 0, kraft: ordnung, text: "„Stimmt. Dafür braucht man einen deutschen Pass.“"}
+        klappt: "„Hm“, macht das Irrlicht. Es ist jetzt so klein wie eine Kerze. „Sie sind gut. Leider.“"
+        daneben: "Das Irrlicht dreht sich im Kreis. Ihnen wird schwindlig, und irgendwo lacht eine Eule."
+        darum: "Jeder hat ein Recht auf das Verfahren, egal mit welchem Pass. Kochen darf man zwar auch ohne Anerkennung, aber mit dem Papier findet man leichter eine gute Stelle."
+    wirkung:
+      - "Das Irrlicht hat gewonnen. Sie kommen genau dort an, wo Sie losgegangen sind."
+      - "Sie finden den Weg, aber mit Umweg. In Ihren Schuhen ist ein halber Teich."
+      - "Das Irrlicht gibt auf. „Ich suche mir einen anderen Beruf“, sagt es. „Vielleicht Straßenlampe.“"
+    tipp: "Lesen Sie noch einmal Abschnitt 3: Schulabschluss, Uni-Abschluss und Berufsabschluss gehen zu drei verschiedenen Stellen."
+    merke: "Schule: Zeugnisanerkennungsstelle. Uni: ZAB. Beruf: die zuständige Kammer, sie steht im Anerkennungs-Finder."
+    satz: "Wer prüft meinen Abschluss?"
+  - id: ritter
+    bei: kunibert
+    uhr: "19:15"
+    auftrag: "Unter einem Baum sitzt ein Ritter und seufzt. Fragen Sie ihn, was los ist."
+    text: "„30 Jahre Ritter!“, seufzt Kunibert. „Drei Drachen, zwölf Turniere, eine Erkältung. Aber ich habe es nie gelernt. Ich habe es einfach gemacht.\nJetzt will jeder ein Papier sehen. Und ich habe keins. Was soll ich tun?“"
+    gibt: arbeit
+    antworten:
+      - {punkte: 2, text: "Mit so viel Erfahrung dürfen Sie zur Abschlussprüfung, auch ohne Ausbildung. Das heißt Externenprüfung.", wirkung: "„Ich darf zur Prüfung? Einfach so?“ Kunibert weint ein bisschen. Das ist nicht gut für die Rüstung.\n„Nehmen Sie meine Arbeitszeugnisse mit zum Drachen! Er soll sehen, was ich alles gemacht habe!“"}
+      - {punkte: 1, text: "Machen Sie eine Ausbildung. Das geht auch als Erwachsener.", wirkung: "„Drei Jahre Lehrling?“, fragt Kunibert. „Unter Fritz?“ Es geht. Aber mit 30 Jahren Erfahrung gibt es einen kürzeren Weg."}
+      - {punkte: 0, text: "Ohne Ausbildung gibt es keinen Abschluss. Da kann man nichts machen.", wirkung: "Kunibert klappt sein Visier zu. Man hört ihn trotzdem weinen. Es hallt."}
+    tipp: "Wer lange genug in einem Beruf gearbeitet hat, darf eine bestimmte Prüfung machen. Lesen Sie Abschnitt 2."
+    merke: "Externenprüfung: Sie brauchen das Eineinhalbfache der Ausbildungszeit im Beruf. Bei 3 Jahren Ausbildung sind das 4,5 Jahre."
+    satz: "Ich habe viel Berufserfahrung, aber keinen Abschluss."
+  - id: huette
+    bei: wegmann
+    uhr: "20:00"
+    auftrag: "In einer Hütte brennt noch Licht. An der Tür steht: „Beratung“. Gehen Sie zu Frau Wegmann."
+    text: "„Kommen Sie, setzen Sie sich, es gibt Tee“, sagt Frau Wegmann. „Morgen gehen Sie über die Brücke. Dort verkauft jemand Kurse. Sehr laute Kurse.\nSagen wir, Sie sind arbeitslos und möchten wirklich einen Kurs machen. Wie fangen Sie an?“"
+    gibt: gutschein
+    antworten:
+      - {punkte: 2, text: "Zuerst lasse ich mich beraten und beantrage den Bildungsgutschein. Der Kurs beginnt erst danach.", wirkung: "„Genau in dieser Reihenfolge!“ Frau Wegmann holt ein Blatt aus der Schublade und stempelt es.\n„Ihr Bildungsgutschein. Passen Sie gut darauf auf. Der Troll wird Augen machen.“"}
+      - {punkte: 1, text: "Ich suche mir einen Kurs und frage, ob er zugelassen ist.", wirkung: "„Gute Frage“, nickt Frau Wegmann. „Aber fangen Sie bei mir an. Ohne Beratung gibt es keinen Gutschein.“"}
+      - {punkte: 0, text: "Ich melde mich sofort an und schicke dem Amt später die Rechnung.", wirkung: "Es wird kalt in der Hütte. Irgendwo flüstert eine Stimme: „Neiiin … wie ich … 1974 …“"}
+    tipp: "Denken Sie an die Reihenfolge: Beratung, Gutschein, Kurs."
+    merke: "Erst beraten lassen, dann der Bildungsgutschein, dann der Kurs. Wer zu früh anfängt, bezahlt meistens selbst."
+    satz: "Ich möchte mich zu einer Weiterbildung beraten lassen."
+  - id: troll
+    bei: kurt
+    uhr: "10:00"
+    auftrag: "Mitten auf der Brücke steht ein Troll mit Krawatte. An ihm müssen Sie vorbei."
+    text: "„Herzlich willkommen!“, brüllt Kurt Nurheute. „Sie wollen zum Drachen? Ohne meinen Drachen-Kurs? Das ist ja lebensgefährlich!“\nEr zieht einen Vertrag aus der Jacke. Der Vertrag ist drei Meter lang."
+    art: wuerfeln
+    kulisse: fluss
+    aufstieg: true
+    frage: "Vier Runden gegen den Troll: Lassen Sie sich nichts verkaufen!"
+    runden:
+      - sagt: "„Nur HEUTE! Der große Drachen-Kurs für 3.000 Goldstücke! Morgen kostet er das Doppelte! Hier unterschreiben!“"
+        hilft: []
+        wege:
+          - {gut: 2, kraft: geduld, text: "„Heute unterschreibe ich nichts. Ich lasse mich zuerst beraten.“"}
+          - {gut: 1, kraft: ordnung, text: "„Geben Sie mir den Vertrag mit. Ich lese ihn zu Hause.“"}
+          - {gut: 0, kraft: mut, text: "„Zu teuer! 2.500, und ich unterschreibe sofort.“"}
+        klappt: "Kurt hält Ihnen den Stift noch näher hin. Dann wird sein Arm müde."
+        daneben: "Kurt dreht eine Sanduhr um. „Noch 30 Sekunden!“ Sie beginnen zu schwitzen."
+        darum: "Wer „nur heute“ ruft, möchte, dass Sie nicht nachdenken. Beratung ist kostenlos, und danach entscheiden Sie."
+      - sagt: "„Das Geld bekommen Sie doch vom Amt zurück! Alle machen das so. Erst zahlen, dann Rechnung schicken. Ganz einfach!“"
+        hilft: [gutschein]
+        wege:
+          - {gut: 2, kraft: ordnung, text: "„Nein. Den Bildungsgutschein muss ich vor dem Kurs haben.“"}
+          - {gut: 1, kraft: mut, text: "„Dann rufen wir jetzt zusammen beim Amt an!“"}
+          - {gut: 0, kraft: geduld, text: "„Ach so. Auf das Geld kann ich ein paar Wochen warten.“"}
+        klappt: "„Vor dem Kurs? Wer hat Ihnen DAS verraten?“ Kurt schaut böse zum Wald."
+        daneben: "„Sehen Sie!“, ruft Kurt. Am Ufer schüttelt ein Geist sehr langsam den Kopf."
+        darum: "Bezahlt wird nur, wenn Sie vorher beraten wurden und den Gutschein vor dem Start haben. Kosten von vorher übernimmt meistens niemand."
+      - sagt: "„Gut, Sie haben einen Gutschein. Den nehme ich! Mein Kurs ist der beste der Welt. Das sagt sogar meine Mutter.“"
+        hilft: []
+        wege:
+          - {gut: 2, kraft: mut, text: "„Sind Sie und Ihr Kurs denn zugelassen?“"}
+          - {gut: 1, kraft: ordnung, text: "„Zeigen Sie mir zuerst den Lehrplan.“"}
+          - {gut: 0, kraft: geduld, text: "„Mit einem Gutschein kann ich jeden Kurs machen. Also gut.“"}
+        klappt: "Kurt wird rot. Das ist bei einem grünen Troll nicht einfach. „Zugelassen? Äh. Fast. Beinahe. Nein.“"
+        daneben: "Kurt ruft seine Mutter an. Sie redet zwanzig Minuten lang, und der Kurs ist wirklich der beste."
+        darum: "Mit dem Bildungsgutschein bezahlt die Agentur für Arbeit nur Kurse, die zugelassen sind. Auch der Bildungsträger muss zugelassen sein."
+      - sagt: "„Dann bleiben Sie eben dumm! Jeder andere Kurs kostet Sie noch mehr: die Busfahrten, die Prüfung, jemand für die Kinder. Das zahlt Ihnen NIEMAND!“"
+        hilft: [gutschein]
+        wege:
+          - {gut: 2, kraft: geduld, text: "„Doch. Mit dem Gutschein werden auch Fahrkosten, Prüfung und Kinderbetreuung bezahlt.“"}
+          - {gut: 1, kraft: ordnung, text: "„Das schreibe ich mir auf und frage in der Beratung nach.“"}
+          - {gut: 0, kraft: mut, text: "„Dann bezahle ich das eben alles selbst!“"}
+        klappt: "Kurt setzt sich auf den Boden. „Fahrkosten auch?“, sagt er leise. „Dann mache ich vielleicht selbst einen Kurs.“"
+        daneben: "Kurt lacht so laut, dass zwei Fische aus dem Wasser springen."
+        darum: "Der Bildungsgutschein deckt viel ab: Kurs, Prüfung, Fahrkosten und Kinderbetreuung, 160 Euro pro Kind und Monat."
+    wirkung:
+      - "Sie haben unterschrieben. Zum Glück fällt der Vertrag in den Fluss. Die Ente isst ihn auf."
+      - "Kurt lässt Sie vorbei. Aber Sie haben jetzt drei Kugelschreiber, eine Tasse und ein komisches Gefühl."
+      - "Kurt macht Platz. „Sagen Sie, diese Beratungshütte“, fragt er, „nimmt die auch Trolle?“"
+    tipp: "Fragen Sie: Wurde ich beraten? Habe ich den Gutschein schon? Ist der Kurs zugelassen? Vorher unterschreiben Sie nichts."
+    merke: "Unterschreiben Sie nie „nur heute“. Zuerst Beratung, dann Gutschein. Und der Kurs muss zugelassen sein."
+    satz: "Ist dieser Kurs zugelassen? Ich unterschreibe heute nichts."
+  - id: prinzessin
+    bei: rosalind
+    uhr: "23:40"
+    auftrag: "Die Burg! Im Wartezimmer sitzt eine Prinzessin mit Nummer 4.711. Setzen Sie sich zu ihr."
+    text: "„Gerade ist Nummer 12 dran“, sagt Prinzessin Rosalind. „Wir haben also Zeit.\nIch habe im Nachbarland Chemie studiert, mit Master. Hier fragen mich alle Firmen: Was ist das wert? Wissen Sie, wer mir das sagt?“"
+    antworten:
+      - {punkte: 2, text: "Die ZAB. Sie schreibt eine Zeugnisbewertung. Das kostet 208 Euro und dauert meistens etwa 3 Monate.", wirkung: "„208 Euro? So viel kostet meine Krone in der Reinigung!“ Rosalind steht auf und gibt Ihnen ihre Nummer.\n„Nehmen Sie. Ich warte auf nichts mehr hier.“ Die Nummer war übrigens eine Zwölf und ein paar Kaffeeflecken."}
+      - {punkte: 1, text: "Sehen Sie in der Datenbank anabin nach. Das ist kostenlos.", wirkung: "„Guter Anfang“, sagt Rosalind. „Aber die Firmen wollen ein Papier sehen. Wer schreibt mir das?“"}
+      - {punkte: 0, text: "Leider nichts. Sie müssen noch einmal studieren.", wirkung: "Rosalind mischt zwei Flüssigkeiten zusammen. Es macht PUFF. „Entschuldigung“, sagt sie. „Das passiert, wenn ich traurig bin.“"}
+    tipp: "Für Uni-Abschlüsse gibt es eine Stelle mit drei Buchstaben."
+    merke: "Uni-Abschluss aus dem Ausland: Zeugnisbewertung der ZAB, 208 Euro, meistens etwa 3 Monate."
+    satz: "Ich möchte mein Zeugnis bewerten lassen."
+  - id: drache
+    bei: drachmann
+    uhr: "0:00"
+    auftrag: "Mitternacht. Hinter den Akten leuchten zwei Augen. Gehen Sie zum Drachen. Haben Sie alles gelesen?"
+    text: "„WER WAGT ES …“, donnert es. Dann blättert jemand. „… ah, Nummer 12. Bitte setzen.“\nFrau Drachmann schiebt ihre Brille hoch. „Sechs Fälle liegen auf meinem Tisch. Wer den Stempel will, löst mindestens fünf. Bei falschen Antworten spucke ich. Tinte. Meistens.“"
+    art: wuerfeln
+    kulisse: burg
+    frage: "Sechs Runden beim Drachen: Sie brauchen fünf!"
+    runden:
+      - sagt: "„Fall eins: Walburga. Sie hat im Ausland Pflege gelernt und will morgen im Krankenhaus anfangen. Das geht doch einfach so?“"
+        hilft: [uebersetzung]
+        wege:
+          - {gut: 2, kraft: ordnung, text: "„Nein. Pflege ist ein reglementierter Beruf. Zuerst kommt die Anerkennung.“"}
+          - {gut: 1, kraft: geduld, text: "„Sie arbeitet dort erst einmal als Hilfskraft.“"}
+          - {gut: 0, kraft: mut, text: "„Ja! Die Papiere kann sie später nachschicken.“"}
+        klappt: "„Hmpf“, macht Frau Drachmann. „Richtig.“ Ein kleiner Rauchring steigt auf. Er sieht aus wie ein Haken."
+        daneben: "PLATSCH! Tinte. Sie sind jetzt links blau."
+        darum: "In reglementierten Berufen wie Ärztin oder Pflegefachmann darf man ohne Anerkennung nicht arbeiten. Als Hilfskraft geht es, aber dann ist es nicht ihr Beruf."
+      - sagt: "„Fall zwei: Kunibert. 30 Jahre Ritter. Aber in schriftlichen Prüfungen schläft er ein. Gibt es für ihn noch einen anderen Weg?“"
+        hilft: [arbeit]
+        wege:
+          - {gut: 2, kraft: mut, text: "„Das Validierungsverfahren! Da zeigt er praktisch und im Gespräch, was er kann.“"}
+          - {gut: 1, kraft: ordnung, text: "„Er macht vorher einen Kurs für die Externenprüfung.“"}
+          - {gut: 0, kraft: geduld, text: "„Leider nicht. Das geht nur, bis man 25 ist.“"}
+        klappt: "Frau Drachmann blättert. „Seit 2025 gibt es das. Sie lesen ja wirklich!“"
+        daneben: "PLATSCH! Tinte. Irgendwo im Wald klappert traurig eine Rüstung."
+        darum: "Beim Validierungsverfahren prüft die Kammer vor allem praktisch und im Gespräch. Man muss mindestens 25 sein und das Eineinhalbfache der Ausbildungszeit gearbeitet haben."
+      - sagt: "„Fall drei: Jemand ist arbeitslos und möchte seinen Abschluss anerkennen lassen. Übersetzungen, Gebühren! Wer zahlt? ICH NICHT!“"
+        hilft: []
+        wege:
+          - {gut: 2, kraft: geduld, text: "„Zuerst fragt man bei der Agentur für Arbeit oder beim Jobcenter. Dann stellt man den Antrag.“"}
+          - {gut: 0, kraft: ordnung, text: "„Erst den Antrag stellen, dann alle Rechnungen sammeln und dem Jobcenter schicken.“"}
+          - {gut: 0, kraft: mut, text: "„Das muss man leider immer selbst bezahlen.“"}
+        klappt: "„Die richtige Reihenfolge!“ Frau Drachmann wischt sich über die Augen. „Das höre ich so selten.“"
+        daneben: "PLATSCH! Tinte. Gisbert, der Geist, schwebt durch die Wand und sagt nur: „1974.“"
+        darum: "Erst Förderung, dann Antrag. Agentur für Arbeit oder Jobcenter können die Kosten übernehmen, auch für Übersetzungen. Aber meistens nicht für Kosten von vorher."
+      - sagt: "„Fall vier: Der Schmied Otto, 52 Jahre alt, will Meister werden. Was gebe ich ihm? Er hat zwei Kinder und kein Gold.“"
+        hilft: []
+        wege:
+          - {gut: 2, kraft: ordnung, text: "„Aufstiegs-BAföG. Dafür gibt es keine Altersgrenze.“"}
+          - {gut: 0, kraft: geduld, text: "„Das normale BAföG. Das ist für alle, die noch einmal lernen.“"}
+          - {gut: 1, kraft: mut, text: "„Er fragt seine Chefin, ob sie den Kurs bezahlt.“"}
+        klappt: "„Und die Hälfte der Kursgebühren ist geschenkt!“, ruft Frau Drachmann. Vor Freude brennt kurz ein Vorhang."
+        daneben: "PLATSCH! Tinte. „52!“, ruft Frau Drachmann. „Das ist für Drachen quasi ein Baby!“"
+        darum: "Für den Meister gibt es das Aufstiegs-BAföG, ohne Altersgrenze. Das BAföG für die Schule gibt es meistens nur, wenn man bei Beginn jünger als 45 ist."
+      - sagt: "„Fall fünf: Auf diesem Bescheid steht TEILWEISE. Teilweise! Das ist doch ein Nein mit Schleife, oder?“"
+        hilft: [zeugnis]
+        wege:
+          - {gut: 2, kraft: geduld, text: "„Nein. Es fehlen nur einzelne Teile. Die kann man mit einer Qualifizierung nachholen.“"}
+          - {gut: 1, kraft: mut, text: "„Mit dem Bescheid kann man sich trotzdem schon bewerben.“"}
+          - {gut: 0, kraft: ordnung, text: "„Ja, schade. Dann muss man die ganze Ausbildung neu machen.“"}
+        klappt: "„Nur einzelne Teile“, wiederholt Frau Drachmann leise. „Das schreibe ich mir an die Höhlenwand.“"
+        daneben: "PLATSCH! Tinte. Jetzt sind Sie auch rechts blau. Es sieht wenigstens gleichmäßig aus."
+        darum: "Bei „teilweise“ fehlen nur einzelne Teile. Die Kurse des IQ Netzwerks dafür sind kostenlos."
+      - sagt: "„Letzter Fall! Meine Nichte Funkel ist 19. Kein Schulabschluss, nur Feuer im Kopf. Eine Ausbildung kann sie vergessen, oder? Und Geld gibt es da sowieso keins.“"
+        hilft: []
+        wege:
+          - {gut: 2, kraft: mut, text: "„Doch! Das Gesetz verlangt keinen Schulabschluss. Und wenn sie 2027 anfängt, bekommt sie im ersten Jahr mindestens 764 Euro im Monat.“"}
+          - {gut: 1, kraft: geduld, text: "„Sie holt zuerst den Schulabschluss nach. Dann findet sie leichter einen Betrieb.“"}
+          - {gut: 0, kraft: ordnung, text: "„Genau. Ohne Abschluss keine Ausbildung. Und Lehrlinge bekommen erst nach der Prüfung Geld.“"}
+        klappt: "Frau Drachmann springt auf. „764 Euro! Wissen Sie, wie viel Kohle man dafür bekommt?“ Sie ruft sofort ihre Nichte an."
+        daneben: "PLATSCH! Tinte. Von draußen ruft eine kleine Stimme: „Tante, das stimmt gar nicht!“"
+        darum: "Das Gesetz schreibt keinen Schulabschluss vor, aber die meisten Betriebe wünschen einen. Geld gibt es vom ersten Monat an."
+    wirkung:
+      - "Sie sind von oben bis unten blau. „Das wird wieder“, sagt Frau Drachmann freundlich. „Tinte geht mit Geduld ab. Lesen Sie, und kommen Sie noch einmal.“"
+      - "Frau Drachmann denkt lange nach. „Teilweise richtig“, sagt sie dann. „Also bekommen Sie einen kleinen Stempel. Den großen heben wir auf.“"
+      - "Frau Drachmann steht auf. Zum ersten Mal seit 300 Jahren. Darunter liegt er: der große Stempel. „Bitte sehr“, sagt sie. „Er ist noch warm.“"
+    tipp: "Schauen Sie sich die Gründe an, die Frau Drachmann genannt hat. Alles steht in den Abschnitten 1 bis 4."
+    merke: "Auch „teilweise“ ist ein Erfolg. Und für fast jeden Fall gibt es einen Weg und eine Stelle, die hilft."
+    satz: "Was fehlt mir noch für die volle Anerkennung?"
+  - id: stempel
+    bei: drachmann
+    ort: fest
+    uhr: "20:00"
+    treff: [8, 6]
+    plaetze: {drachmann: [10, 6], hilde: [4, 4], fritz: [6, 4], kunibert: [12, 4], walburga: [16, 6], rosalind: [18, 6], kurt: [1, 6], gisbert: [17, 4], heinz: [13, 6]}
+    auftrag: "Sommerfest im Dorf! Alle sind da, sogar Frau Drachmann. Sie möchte Sie noch etwas fragen."
+    text: "„Ich habe nachgedacht“, sagt Frau Drachmann. Sie sitzt auf drei Bänken gleichzeitig. „Ab morgen fragen alle Leute Sie nach dem Weg.\nAber was sagen Sie, wenn Sie etwas nicht wissen?“"
+    antworten:
+      - {punkte: 2, text: "Dann schicke ich die Leute zur Beratung: Agentur für Arbeit, Migrationsberatung oder IQ Netzwerk. Alle kostenlos.", wirkung: "Applaus! Frau Wegmann winkt aus dem Wald. Kurt der Troll schreibt sich alle drei Namen auf die Hand.\n„Sie sind bereit“, sagt Frau Drachmann."}
+      - {punkte: 1, text: "Dann suchen wir zusammen im Internet.", wirkung: "„Besser als raten“, sagt Frau Drachmann. „Aber im Internet wohnen auch Irrlichter. Es gibt Leute, die das jeden Tag machen. Kostenlos.“"}
+      - {punkte: 0, text: "Dann sage ich einfach irgendetwas. Mit fester Stimme.", wirkung: "Das Irrlicht fliegt vorbei und klatscht begeistert. Das ist kein gutes Zeichen."}
+    tipp: "Wo bekommt man kostenlos Beratung? Lesen Sie Abschnitt 5."
+    merke: "Niemand muss alles wissen. Beratung ist kostenlos: Agentur für Arbeit, Migrationsberatung, Beratungsstellen für Anerkennung."
+    satz: "Wo kann ich mich kostenlos beraten lassen?"

@@ -91,7 +91,7 @@ Auch **einzelne Beschäftigte** bekommen Hilfe: Wenn Sie mit dem Arbeitgeber üb
 Je nach Thema hat der Betriebsrat **unterschiedlich starke Rechte**. Man kann sie sich wie eine Leiter mit drei Stufen vorstellen:
 
 - **Stufe 1 – Information:** Der Arbeitgeber muss den Betriebsrat **rechtzeitig und vollständig informieren** und ihm die nötigen **Unterlagen** zeigen. Das ist oft der erste Schritt, zum Beispiel bei Plänen für neue Maschinen, Räume oder Personal.
-- **Stufe 2 – Mitwirkung:** Der Betriebsrat darf seine **Meinung sagen**, **Einwände** bringen und **eigene Vorschläge** machen, zum Beispiel zu diesen Plänen oder zur Weiterbildung. Ein **Veto** hat er nicht: Am Ende **entscheidet der Arbeitgeber**.
+- **Stufe 2 – Mitwirkung:** Der Betriebsrat darf seine **Meinung sagen**, **Einwände** bringen und **eigene Vorschläge** machen, zum Beispiel zu diesen Plänen oder zur Weiterbildung. Ein **Veto** hat er nicht: Am Ende **entscheidet der Arbeitgeber**. Wer Kurse, Umschulung oder den Meister bezahlt, steht in der Lektion [Ausbildung, Anerkennung und Förderung](/artikel/ausbildung-anerkennung-foerderung/#geld).
 - **Stufe 3 – Mitbestimmung:** **Ohne Zustimmung** des Betriebsrats darf der Arbeitgeber **nicht allein entscheiden**. Einigen sie sich nicht, entscheidet die **Einigungsstelle**. Beispiele: Arbeitszeit und Pausen, Regeln für den Urlaub, Kameras oder Software, die Beschäftigte überwachen können.
 
 Die **Mitbestimmung** ist das **stärkste Recht**. Hier entscheidet der Betriebsrat **gleichberechtigt** mit dem Arbeitgeber.

@@ -327,8 +327,10 @@ def karten_html(path, d):
 # Outside: E brick wall, f window, d closed door, Z pillar, X roof, h gravel path, v cycle path, a crossing, z fence, j hedge,
 # i bench, m snowman, r slide (two tiles), ~ pond. Inside: N notice board, l lockers, x fuse box, d closed door, V vending
 # machine, q machine, u cable drum, k toys, e work bench, G globe, y school cone.
-BEGEHBAR = ".,:pgDhva"
-KACHELN = set(BEGEHBAR + "s#WFUwTcMStKQBRPCHbALkeGyEfdZXzjimr~NlxVqu")
+# Fairy tale: _ stone floor, o wooden bridge, I wall with a torch, J forge, n toadstool, Y heap of forms.
+BEGEHBAR = ".,:_pgDhvao"
+KACHELN = set(BEGEHBAR + "s#WFUwTcMStKQBRPCHbALkeGyEfdZXzjimr~NlxVquIJnY")
+KRAEFTE = ("mut", "geduld", "ordnung")
 FRISUREN = {"kurz", "lang", "locken", "dutt", "glatze", "tuch"}
 DINGE = set("handschuh stifte radierer schokolade seil ball kaffee hammer brokkoli brief buch schluessel ordner stempel mond sonne muenzen urkunde helm gruppe".split())  # abenteuer-bilder.js
 
@@ -403,7 +405,26 @@ def aufgabe_pruefen(s, wo, txt, ort, fail, gemeinsam=None):
             fail(f"{wo}: needs at least 6 cards with stufe: {s['stufe']}")
         return ([f"„{t}“ – {h['name']}: {h['antwort']}" for h in s["helfer"].values() if h["gegen"] != "alle" for t in s["zweifel"][h["gegen"]][:2]]
                 + [f"{k['frage']} – {k['antworten'][0]}. {k['warum']}".replace("..", ".") for k in s["karten"]])
-    fail(f"{wo}: unknown 'art' (sammeln, fangen, verbinden, verteidigen)")
+    if s["art"] == "wuerfeln":  # rounds against somebody; dice, backpack and cookies stand once in "wuerfel"
+        if not isinstance(gemeinsam, dict) or not isinstance(gemeinsam.get("rucksack"), dict) or not isinstance(gemeinsam.get("kekse"), int):
+            fail(f"{wo}: the game needs 'wuerfel' with kekse (number) and rucksack ({{id: {{name, bild}}}})")
+        if s.get("kulisse") not in ("wald", "fluss", "burg"):
+            fail(f"{wo}: 'kulisse' must be wald, fluss or burg")
+        lesen = []
+        for r in paarliste("runden", 3, 7):
+            for key in ("sagt", "klappt", "daneben", "darum"):
+                txt(r.get(key), f"{wo}: runden: '{key}'")
+            wege = r.get("wege")
+            if not isinstance(wege, list) or len(wege) != 3 or [w.get("gut") for w in wege].count(2) != 1 or any(w.get("gut") not in (0, 1, 2) or w.get("kraft") not in KRAEFTE for w in wege):
+                fail(f"{wo}: every round needs three 'wege' with kraft ({', '.join(KRAEFTE)}) and gut: one is 2 (right), the others 1 (possible) or 0 (wrong)")
+            for w in wege:
+                txt(w.get("text"), f"{wo}: wege: 'text'")
+            for h in r.setdefault("hilft", []):
+                if h not in gemeinsam["rucksack"]:
+                    fail(f"{wo}: 'hilft' names something that is not in the backpack: {h}")
+            lesen.append(f"{r['sagt']} – {next(w['text'] for w in wege if w['gut'] == 2)} {r['darum']}")
+        return lesen
+    fail(f"{wo}: unknown 'art' (sammeln, fangen, verbinden, verteidigen, wuerfeln)")
 
 
 def abenteuer_html(path, block, vorleser=None):
@@ -495,6 +516,12 @@ def abenteuer_html(path, block, vorleser=None):
         return x
 
     def aussehen(a, wo):
+        if isinstance(a, dict) and "wesen" in a:
+            if a["wesen"] not in ("drache", "geist", "irrlicht"):
+                fail(quelle, f"{wo}: 'wesen' can be drache, geist or irrlicht")
+            return
+        if isinstance(a, dict) and a.get("hut", "helm") not in ("helm", "spitz", "krone"):
+            fail(quelle, f"{wo}: 'hut' can be helm, spitz or krone")
         if not isinstance(a, dict) or a.get("frisur") not in FRISUREN \
                 or not all(re.fullmatch(r"#[0-9a-f]{6}", str(a.get(k, ""))) for k in ("haut", "haar", "hemd", "hose")):
             fail(quelle, f"{wo}: 'aussehen' needs frisur ({', '.join(sorted(FRISUREN))}) and the colours haut, haar, hemd, hose as #rrggbb")
@@ -502,6 +529,8 @@ def abenteuer_html(path, block, vorleser=None):
         for key in ("name", "vorname", "anrede"):
             txt(h.get(key), f"helden: '{key}'")
         aussehen(h.get("aussehen"), h["name"])
+        if "wuerfel" in d and (not isinstance(h.get("kraft"), dict) or set(h["kraft"]) != set(KRAEFTE) or sum(h["kraft"].values()) != 6):
+            fail(quelle, f"{h['name']}: 'kraft' needs {', '.join(KRAEFTE)}, together 6 points")
     personen = {}
     for p in liste("personen", 1, 24):
         pid = txt(p.get("id"), "personen: 'id'")
@@ -541,7 +570,7 @@ def abenteuer_html(path, block, vorleser=None):
         if "knopf" in s:
             txt(s["knopf"], f"{wo}: 'knopf'")
         if "art" in s:  # a task instead of a talk
-            s["lesen"] = aufgabe_pruefen(s, wo, txt, lambda o, w, frei: ort(o, w, frei, hier), lambda t: fail(quelle, t), d.get("verteidigung"))
+            s["lesen"] = aufgabe_pruefen(s, wo, txt, lambda o, w, frei: ort(o, w, frei, hier), lambda t: fail(quelle, t), d.get("wuerfel" if s["art"] == "wuerfeln" else "verteidigung"))
             if not isinstance(s.get("wirkung"), list) or len(s["wirkung"]) != 3 or not all(isinstance(t, str) and t.strip() for t in s["wirkung"]):
                 fail(quelle, f"{wo}: 'wirkung' needs three reactions: for 0, 1 and 2 points")
         antworten = s.get("antworten") if "art" not in s else [{"punkte": 2 - n, "text": "–", "wirkung": s["wirkung"][2 - n]} for n in range(3)]
@@ -591,6 +620,17 @@ def abenteuer_html(path, block, vorleser=None):
             txt(q.get("fund"), f"{wo}: 'fund'")
             q.setdefault("ort", personen[q["von"]]["ort"])
             ort(q["bei"], wo, True, q["ort"])
+    for x in [s.get("gibt") for s in szenen] + [y.get("gibt") for s in szenen for y in s.get("dinge", [])]:
+        if x and x not in (d.get("wuerfel") or {}).get("rucksack", {}):
+            fail(quelle, f"'gibt' names something that is not in wuerfel: rucksack: {x}")
+    if "enden" in ende:  # several endings: the first one whose conditions are met; the last one needs none
+        for x in ende["enden"]:
+            for key in ("titel", "text"):
+                txt(x.get(key), f"ende: enden: '{key}'")
+            if "szene" in x and (x["szene"] not in ids or x.get("punkte") not in (1, 2)):
+                fail(quelle, f"ende: enden: '{x['titel']}': 'szene' must be a scene, 'punkte' 1 or 2")
+        if {"szene", "geholfen"} & set(ende["enden"][-1]):
+            fail(quelle, "ende: enden: the last ending must fit without conditions")
     if "epilog" in ende:
         txt(ende.get("spaeter"), "ende: 'spaeter' (headline, e.g. \"Ein Jahr später …\")")
         for x in ende["epilog"]:
@@ -653,6 +693,8 @@ def abenteuer_html(path, block, vorleser=None):
     if ende.get("epilog"):
         text += (f'<li><p><strong>{esc(ende["spaeter"])}</strong> (so endet es, wenn alles gut geht)</p><ul>'
                  + "".join(f"<li>{lesbar(x['gut'])}</li>" for x in ende["epilog"]) + "</ul></li>")
+    if ende.get("enden"):
+        text += "<li><p><strong>So kann es enden</strong></p><ul>" + "".join(f"<li><strong>{lesbar(x['titel'])}:</strong> {lesbar(x['text'])}</li>" for x in ende["enden"]) + "</ul></li>"
     d["orte"] = list(orte.values())
     d.pop("verteidigung", None)  # each level has its share
     daten = esc(json.dumps(d, ensure_ascii=False, separators=(",", ":")))
@@ -1174,7 +1216,8 @@ def layout(title, active, main, description="", scripts=(), noindex=False, farbe
         scripts = (*scripts, "worttipps.js")  # before the game, which asks it for translations
     if 'class="abenteuer"' in main:
         scripts = (*scripts, "abenteuer-bilder.js", "abenteuer-spiele.js",
-                   *(["abenteuer-verteidigung.js"] if "&quot;art&quot;:&quot;verteidigen&quot;" in main else []), "abenteuer.js")
+                   *(["abenteuer-verteidigung.js"] if "&quot;art&quot;:&quot;verteidigen&quot;" in main else []),
+                   *(["abenteuer-wuerfel.js"] if "&quot;art&quot;:&quot;wuerfeln&quot;" in main else []), "abenteuer.js")
     script_tags = "".join(f'<script src="{asset(s)}"></script>'
                           for s in ("kern.js", "hinweis.js", "animation.js", *scripts))
     return f"""<!doctype html>

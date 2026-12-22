@@ -1112,6 +1112,23 @@ button[data-u]::after { content: attr(data-u); display: block; width: 100%; font
   .ab-wer { flex-direction: column; justify-content: flex-start; gap: 0.15rem; padding: 0.3rem 0.15rem; font-size: 0.79rem; text-align: center; }
   .ab-wer > span { flex: none; max-width: 100%; }
 }
+/* the dice game */
+.ab-held { align-content: start; }
+.ab-kraefte { font-weight: 550; font-size: 0.85rem; line-height: 1.1; }
+.ab-weg[aria-pressed="true"], .ab-stueck[aria-pressed="true"] { border-color: var(--ton); background: var(--ton-soft); box-shadow: 0 0 0 2px var(--ton); }
+.ab-kraft { display: block; margin-top: 0.15rem; font-weight: 650; color: var(--muted); }
+.ab-spiel .ab-leise { margin: 0.8rem 0 0.4rem; font-weight: 550; font-size: 0.95rem; }
+.ab-beutel { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.ab-stueck { display: flex; align-items: center; gap: 0.35rem; min-height: 2.75rem; padding: 0.2rem 0.7rem 0.2rem 0.4rem; font: inherit; font-size: 0.93rem; font-weight: 600; color: var(--fg); background: var(--bg); border: 1.5px solid var(--control); border-radius: 99px; cursor: pointer; }
+[data-art="wuerfeln"] .ab-dialog { margin-top: 0.8rem; }
+.ab-siegel { letter-spacing: 0.1em; font-weight: 750; }
+.ab-klappt { border-color: var(--ok); background: color-mix(in srgb, var(--ok) 10%, var(--card)); }
+.ab-daneben { border-color: var(--warn-line); background: var(--warn-bg); }
+.ab-wurf:disabled { opacity: 0.45; cursor: default; }
+.ab-neu { display: flex; align-items: center; gap: 0.5rem; }
+.ab-schluss { border: 2px solid var(--ton); }
+.ab-epilog.ab-schluss p { padding-left: 0; }
+.ab-epilog.ab-schluss p::before { content: none; }
 .ab-werbild { flex: none; width: 1.75rem; height: 1.75rem; image-rendering: pixelated; }
 .ab-kabel { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2.5rem, 14vw, 7rem); margin: 0.8rem 0; padding: 0.8rem; border-radius: 12px; background: #2b2e3a; }
 .ab-kabel svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }

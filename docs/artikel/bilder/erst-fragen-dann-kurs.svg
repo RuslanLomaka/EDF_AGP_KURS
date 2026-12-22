@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Die richtige Reihenfolge: 1. Beratung, kostenlos. 2. Bildungsgutschein, das Ja zum Geld. 3. Der Kurs beginnt, er muss zugelassen sein. Falsch ist es, erst zu bezahlen und dann zu fragen: Dann bezahlen Sie meistens selbst.</title>
+<defs><marker id="pr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.4" markerHeight="3.4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#5b6672"/></marker></defs>
+<rect width="400" height="400" fill="#ffffff"/>
+<text x="200" y="32" font-size="22" fill="#1f4e79" text-anchor="middle" font-weight="700">Die richtige Reihenfolge</text>
+<rect x="20" y="50" width="360" height="72" rx="12" fill="#e8f0f8"/>
+<circle cx="54" cy="86" r="19" fill="#1f4e79"/><text x="54" y="93" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<text x="88" y="82" font-size="19" fill="#1d232b" font-weight="700">Beratung</text>
+<text x="88" y="105" font-size="16" fill="#5b6672">fragen, kostet nichts</text>
+<path d="M302 66 h52 a8 8 0 0 1 8 8 v20 a8 8 0 0 1 -8 8 h-34 l-12 11 v-11 h-6 a8 8 0 0 1 -8 -8 v-20 a8 8 0 0 1 8 -8 Z" fill="#1f4e79"/>
+<text x="328" y="92" font-size="22" fill="#ffffff" text-anchor="middle" font-weight="700">?</text>
+<line x1="54" y1="125" x2="54" y2="137" stroke="#5b6672" stroke-width="3" marker-end="url(#pr)"/>
+<rect x="20" y="144" width="360" height="72" rx="12" fill="#fdf1dc"/>
+<circle cx="54" cy="180" r="19" fill="#b45f06"/><text x="54" y="187" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<text x="88" y="176" font-size="19" fill="#1d232b" font-weight="700">Bildungsgutschein</text>
+<text x="88" y="199" font-size="16" fill="#5b6672">das Ja zum Geld</text>
+<rect x="296" y="160" width="64" height="40" rx="4" fill="#ffffff" stroke="#b45f06" stroke-width="3"/>
+<line x1="304" y1="172" x2="332" y2="172" stroke="#b45f06" stroke-width="3"/><line x1="304" y1="181" x2="326" y2="181" stroke="#b45f06" stroke-width="3"/>
+<circle cx="345" cy="186" r="9" fill="#b45f06"/><path d="M341 186 l3 3 l5 -6" fill="none" stroke="#ffffff" stroke-width="2.4"/>
+<line x1="54" y1="219" x2="54" y2="231" stroke="#5b6672" stroke-width="3" marker-end="url(#pr)"/>
+<rect x="20" y="238" width="360" height="72" rx="12" fill="#e6f4ea"/>
+<circle cx="54" cy="274" r="19" fill="#2e7d32"/><text x="54" y="281" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<text x="88" y="270" font-size="19" fill="#1d232b" font-weight="700">Kurs beginnt</text>
+<text x="88" y="293" font-size="16" fill="#5b6672">er muss zugelassen sein</text>
+<rect x="294" y="252" width="68" height="36" rx="3" fill="#2e7d32"/><text x="328" y="276" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">A B C</text>
+<line x1="306" y1="288" x2="300" y2="300" stroke="#2e7d32" stroke-width="3"/><line x1="350" y1="288" x2="356" y2="300" stroke="#2e7d32" stroke-width="3"/>
+<rect x="20" y="326" width="360" height="60" rx="12" fill="#fdecea" stroke="#c62828" stroke-width="2"/>
+<path d="M44 346 l20 20 M64 346 l-20 20" stroke="#c62828" stroke-width="5" stroke-linecap="round"/>
+<text x="88" y="351" font-size="16" fill="#1d232b" font-weight="700">Erst bezahlen, dann fragen?</text>
+<text x="88" y="373" font-size="16" fill="#1d232b">Dann bezahlen Sie meistens selbst.</text>
+</svg>

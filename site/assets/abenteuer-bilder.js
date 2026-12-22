@@ -27,12 +27,71 @@
     .toString(16).padStart(2, '0')).join('');
 
   const figurenLager = new Map();
-  /** Walking figure, 18 × 26 game pixels. richtung: unten, oben, links, rechts; schritt: 0 (stands), 1, 2. */
+  // ---- creatures and hats of the fairy tale: aussehen may hold wesen (drache, geist, irrlicht), hut (helm, spitz, krone), troll
+  /** Filled ellipse with hard pixel edges. */
+  const oval = (g, cx, cy, rx, ry, f) => { g.fillStyle = f; for (let y = Math.ceil(cy - ry); y <= cy + ry; y++) { const b = rx * Math.sqrt(Math.max(0, 1 - ((y - cy) / ry) ** 2)); g.fillRect(Math.round(cx - b), y, Math.max(1, Math.round(2 * b)), 1); } };
+  const WESEN = {
+    // a round green dragon with reading glasses and a stamp on a chain, facing left, 48 × 44
+    drache: [48, 44, (g, p) => {
+      const [f, h, d, bauch] = ['#4f9a5b', '#7cc47f', '#357043', '#f0dc9a'];
+      oval(g, 37, 14, 9, 8, '#c4622d'); p(29, 9, 4, 12, '#c4622d'); [31, 36, 41].forEach((x, i) => p(x, 6 + i * 2, 1, 14 - i * 2, '#8f431b')); p(44, 13, 3, 3, '#c4622d');  // wing
+      p(38, 35, 7, 4, f); p(43, 31, 3, 6, f); p(44, 28, 3, 4, d); p(43, 27, 5, 2, d);  // tail
+      oval(g, 27, 30, 13, 11, f); oval(g, 22, 32, 7, 8, bauch); [28, 32, 36].forEach(y => p(16, y, 11, 1, '#d9bd6b'));  // body
+      p(15, 39, 9, 3, d); p(28, 39, 9, 3, d); [15, 18, 21, 28, 31, 34].forEach(x => p(x, 41, 2, 1, '#fff3c9'));  // feet
+      p(15, 15, 12, 10, f); oval(g, 17, 12, 10, 8, f); oval(g, 8, 15, 7, 4, h); p(2, 13, 1, 1, d); p(5, 12, 1, 1, d); p(3, 17, 11, 1, d); p(5, 18, 1, 1, '#ffffff'); p(9, 18, 1, 1, '#ffffff');  // head
+      p(20, 1, 2, 5, '#fff3c9'); p(25, 3, 2, 5, '#fff3c9'); [[26, 9], [28, 14], [29, 19]].forEach(([x, y]) => p(x, y, 3, 3, '#f2a93b'));  // horns, back
+      p(9, 7, 6, 6, '#ffffff'); p(17, 7, 6, 6, '#ffffff'); p(10, 9, 2, 3, DUNKEL); p(18, 9, 2, 3, DUNKEL);  // eyes behind glasses
+      g.strokeStyle = '#39406b'; g.lineWidth = 1; g.strokeRect(8.5, 6.5, 7, 7); g.strokeRect(16.5, 6.5, 7, 7); p(24, 9, 4, 1, '#39406b');
+      p(17, 23, 8, 1, '#ffd34d'); p(19, 24, 4, 3, '#7b4a2a'); p(18, 27, 6, 2, '#d92d20');  // chain with the stamp
+      p(11, 27, 5, 3, d); p(10, 28, 2, 2, d);
+    }],
+    // somebody who has been waiting for his money since 1974, 20 × 28
+    geist: [20, 28, (g, p) => {
+      oval(g, 9.5, 9, 7, 7, '#e9f1fb'); p(3, 9, 14, 13, '#e9f1fb'); [3, 8, 13].forEach(x => p(x, 22, 4, 3, '#e9f1fb')); p(14, 8, 3, 14, '#c5d6ec');
+      p(6, 8, 2, 3, DUNKEL); p(12, 8, 2, 3, DUNKEL); p(8, 13, 4, 2, '#8aa0c0'); p(5, 6, 3, 1, '#8aa0c0'); p(12, 6, 3, 1, '#8aa0c0');
+      p(1, 13, 3, 3, '#e9f1fb'); p(0, 15, 3, 5, '#ffffff'); p(0, 16, 2, 1, '#8791a8'); p(0, 18, 2, 1, '#8791a8');
+    }],
+    // a cheeky blue flame that leads people the wrong way, 20 × 26
+    irrlicht: [20, 26, (g, p) => {
+      oval(g, 9.5, 15, 7, 8, '#2f7fd6'); p(8, 1, 3, 8, '#2f7fd6'); p(6, 4, 6, 6, '#2f7fd6'); p(13, 5, 2, 6, '#2f7fd6'); oval(g, 9.5, 16, 5, 6, '#7cc8ff'); p(8, 7, 3, 5, '#7cc8ff'); oval(g, 9.5, 18, 3, 3, '#e9f7ff');
+      p(5, 13, 3, 4, '#ffffff'); p(11, 13, 3, 4, '#ffffff'); p(5, 14, 2, 2, DUNKEL); p(11, 14, 2, 2, DUNKEL); p(4, 11, 4, 1, DUNKEL); p(11, 10, 4, 1, DUNKEL); p(7, 19, 6, 1, DUNKEL); p(12, 18, 1, 1, DUNKEL);
+    }],
+  };
+  function wesen(name, rechts) {
+    const [b, h, zeichne] = WESEN[name], c = flaeche(b, h), g = c.getContext('2d');
+    zeichne(g, (x, y, bb, hh, f) => { g.fillStyle = f; g.fillRect(x, y, bb, hh); });
+    const fertig = umriss(c);
+    if (!rechts) return fertig;
+    const s = flaeche(b, h), sg = s.getContext('2d');
+    sg.translate(b, 0); sg.scale(-1, 1); sg.drawImage(fertig, 0, 0);
+    return s;
+  }
+  /** Hats, drawn over the head. p: painter of the figure; big: the portrait. */
+  function hutAuf(a, p, gross) {
+    if (a.hut === 'helm') {
+      if (gross) { p(11, 4, 26, 13, '#aeb6c4'); p(11, 4, 26, 2, '#dfe4ec'); p(9, 14, 30, 4, '#7d8698'); p(9, 17, 5, 16, '#aeb6c4'); p(34, 17, 5, 16, '#aeb6c4'); p(22, 4, 4, 14, '#7d8698'); p(21, 0, 6, 5, '#d92d20'); p(24, 0, 9, 3, '#d92d20'); }
+      else { p(2, 0, 12, 6, '#aeb6c4'); p(3, 0, 10, 1, '#dfe4ec'); p(2, 5, 12, 1, '#7d8698'); p(2, 6, 1, 5, '#aeb6c4'); p(13, 6, 1, 5, '#aeb6c4'); p(7, -4, 2, 4, '#d92d20'); p(8, -5, 5, 2, '#d92d20'); }
+    } else if (a.hut === 'spitz') {
+      if (gross) { p(5, 10, 38, 4, '#5b3a86'); p(13, 5, 22, 6, '#6d47a0'); p(17, 1, 14, 5, '#6d47a0'); p(21, 0, 7, 2, '#5b3a86'); p(13, 8, 22, 3, '#ffd34d'); }
+      else { p(0, 3, 16, 2, '#5b3a86'); p(3, 0, 10, 3, '#6d47a0'); p(5, -3, 6, 3, '#6d47a0'); p(7, -6, 3, 3, '#6d47a0'); p(9, -7, 3, 2, '#5b3a86'); p(3, 1, 10, 1, '#ffd34d'); }
+    } else if (a.hut === 'krone') {
+      if (gross) { p(14, 3, 20, 5, '#ffd34d'); [14, 20, 26, 32].forEach(x => p(x, 0, 3, 4, '#ffd34d')); p(14, 7, 20, 1, '#d99a00'); p(18, 4, 2, 2, '#d92d20'); p(27, 4, 2, 2, '#2563eb'); }
+      else { p(4, -2, 8, 3, '#ffd34d'); p(4, -4, 1, 2, '#ffd34d'); p(7, -4, 2, 2, '#ffd34d'); p(11, -4, 1, 2, '#ffd34d'); p(6, -1, 1, 1, '#d92d20'); p(9, -1, 1, 1, '#2563eb'); }
+    }
+    if (a.troll) {
+      const h = a.haut, d = schatten(h, 0.75);
+      if (gross) { p(3, 16, 9, 6, h); p(1, 14, 5, 5, h); p(36, 16, 9, 6, h); p(42, 14, 5, 5, h); p(5, 18, 5, 2, d); p(38, 18, 5, 2, d); p(20, 22, 9, 6, d); p(21, 22, 6, 4, schatten(h, 1.15)); p(18, 33, 3, 3, '#fff9e0'); p(28, 33, 3, 3, '#fff9e0'); }
+      else { p(0, 6, 3, 3, h); p(-1, 5, 2, 2, h); p(13, 6, 3, 3, h); p(15, 5, 2, 2, h); p(6, 8, 4, 3, d); }
+    }
+  }
+
+  /** Walking figure, 18 × 26 game pixels (34 high with a hat; creatures have their own size). richtung: unten, oben, links, rechts; schritt: 0 (stands), 1, 2. */
   function figur(a, richtung, schritt) {
     const key = JSON.stringify(a) + richtung + schritt;
     if (figurenLager.has(key)) return figurenLager.get(key);
-    const c = flaeche(18, 26), g = c.getContext('2d');
-    const p = (x, y, b, h, f) => { g.fillStyle = f; g.fillRect(x + 1, y + 1, b, h); };
+    if (a.wesen) { figurenLager.set(key, wesen(a.wesen, richtung === 'rechts')); return figurenLager.get(key); }
+    const hoch = a.hut ? 8 : 0, c = flaeche(18, 26 + hoch), g = c.getContext('2d');
+    const p = (x, y, b, h, f) => { g.fillStyle = f; g.fillRect(x + 1, y + 1 + hoch, b, h); };
     const haut2 = schatten(a.haut, 0.86), hemd2 = schatten(a.hemd, 0.8), haar2 = schatten(a.haar, 0.78);
     const seite = richtung === 'links' || richtung === 'rechts';
     const l = schritt === 1 ? 1 : 0, r = schritt === 2 ? 1 : 0;
@@ -111,9 +170,10 @@
       if (a.frisur === 'dutt') { p(6, -1, 4, 3, a.haar); p(7, -1, 2, 1, schatten(a.haar, 1.25)); }
       if (a.frisur === 'locken') { p(1, 3, 2, 5, a.haar); p(13, 3, 2, 5, a.haar); p(4, 0, 3, 1, a.haar); p(9, 0, 3, 1, a.haar); }
     }
+    hutAuf(a, p, false);
     let fertig = umriss(c);
     if (richtung === 'rechts') {  // drawn facing left; mirror it
-      const s = flaeche(18, 26), sg = s.getContext('2d');
+      const s = flaeche(18, 26 + hoch), sg = s.getContext('2d');
       sg.translate(18, 0);
       sg.scale(-1, 1);
       sg.drawImage(fertig, 0, 0);
@@ -127,6 +187,12 @@
   function portrait(a, miene) {
     const c = flaeche(48, 48), g = c.getContext('2d');
     const p = (x, y, b, h, f) => { g.fillStyle = f; g.fillRect(x, y, b, h); };
+    if (a.wesen) {  // the head of a creature, enlarged
+      const bild = wesen(a.wesen, false), k = a.wesen === 'drache' ? 1.6 : 1.7;
+      g.imageSmoothingEnabled = false;
+      g.drawImage(bild, a.wesen === 'drache' ? 0 : 24 - bild.width * k / 2, a.wesen === 'drache' ? 0 : 2 + (miene === 'froh' ? 0 : 1), bild.width * k, bild.height * k);
+      return c;
+    }
     const haut2 = schatten(a.haut, 0.86), haut3 = schatten(a.haut, 0.7), haar2 = schatten(a.haar, 0.78), haar3 = schatten(a.haar, 1.3);
     if (a.frisur === 'lang') { p(9, 12, 30, 32, haar2); }
     if (a.frisur === 'locken') { p(6, 9, 36, 22, haar2); p(8, 6, 32, 28, haar2); }
@@ -167,6 +233,7 @@
       if (a.frisur === 'dutt') { p(18, 0, 12, 7, a.haar); p(20, 0, 6, 1, haar3); p(18, 6, 12, 1, haar2); }
       if (a.frisur === 'locken') { p(8, 8, 6, 6, a.haar); p(34, 8, 6, 6, a.haar); p(14, 3, 8, 5, a.haar); p(25, 3, 9, 5, a.haar); p(7, 16, 5, 7, a.haar); p(36, 16, 5, 7, a.haar); }
     }
+    hutAuf(a, p, true);
     return umriss(c);
   }
 
@@ -184,8 +251,8 @@
   // ------------------------------------------------------------------ the world
   const zufall = (x, y) => { const n = Math.sin(x * 127.1 + y * 311.7) * 43758.5453; return n - Math.floor(n); };
 
-  const WAND = 'WFUwTNxld';  // tiles drawn as the front of a wall inside
-  const AUSSEN = 'gpshva';   // floors outdoors
+  const WAND = 'WFUwTNxldI';  // tiles drawn as the front of a wall inside
+  const AUSSEN = 'gpshvao';   // floors outdoors
   const JAHR = {  // grass (floor, light, dark) and trees (dark, middle, light) in each season
     winter: { gras: ['#eef3f8', '#ffffff', '#c3d3e2'], baum: ['#3f7a34', '#4f9a42', '#6cc25c'] },
     fruehling: { gras: ['#93c973', '#b4e08f', '#73ad58'], baum: ['#e58fb4', '#f4b3cd', '#ffdce9'] },
@@ -204,11 +271,11 @@
     const an = (x, y) => (karte[y] || '')[x] || '#';
     const boden = (x, y) => {  // which floor lies under an object: the floor of the nearest free neighbour
       const z = an(x, y);
-      if (('.,:' + AUSSEN).includes(z)) return z;
+      if (('.,:_' + AUSSEN).includes(z)) return z;
       if (z === 'D') return '.';
       for (const [dx, dy] of [[0, 1], [-1, 0], [1, 0], [0, -1], [-2, 0], [2, 0], [0, 2]]) {
         const n = an(x + dx, y + dy);
-        if (('.,:' + AUSSEN).includes(n)) return n;
+        if (('.,:_' + AUSSEN).includes(n)) return n;
       }
       return '.';
     };
@@ -269,6 +336,8 @@
             p(0, 1, 16, 11, '#7a5a3c'); p(1, 2, 14, 9, '#c99a62'); p(2, 3, 4, 5, '#ffffff'); p(3, 4, 2, 1, '#8791a8'); p(3, 6, 2, 1, '#8791a8'); p(7, 3, 4, 3, '#ffd34d'); p(7, 7, 3, 3, '#8fd0ff'); p(12, 3, 2, 6, '#ff9bc8'); p(3, 3, 1, 1, '#d92d20'); p(8, 3, 1, 1, '#d92d20');
           } else if (z === 'x') {  // fuse box
             p(2, 0, 12, 12, '#565c6e'); p(3, 1, 10, 10, '#8791a8'); p(8, 2, 2, 3, '#ffd34d'); p(6, 4, 4, 2, '#ffd34d'); p(6, 6, 2, 3, '#ffd34d'); p(4, 10, 8, 1, '#3e4354'); p(4, 12, 2, 2, '#d92d20'); p(7, 12, 2, 3, '#2563eb'); p(10, 12, 2, 2, '#15803d');
+          } else if (z === 'I') {  // torch
+            p(7, 5, 3, 7, '#7b4a2a'); p(5, 0, 7, 6, '#e8762c'); p(7, -2, 3, 3, '#e8762c'); p(7, 2, 3, 4, '#ffd34d');
           } else if (z === 'l') {  // lockers
             [0, 8].forEach((dx, i) => { const f = ['#4f83b8', '#d98a2b', '#4f9a7a', '#b8566b'][(x * 2 + i) % 4]; p(dx, 0, 8, 15, schatten(f, 0.72)); p(dx + 1, 1, 6, 13, f); p(dx + 2, 3, 4, 1, schatten(f, 0.72)); p(dx + 2, 5, 4, 1, schatten(f, 0.72)); p(dx + 5, 8, 1, 2, '#ffffff'); });
           } else if (z === 'd') {  // a closed door inside
@@ -297,6 +366,11 @@
         } else if (u === 's') {
           p(0, 0, 16, 16, '#565c6e');
           if (an(x, y - 1) !== 's') { p(0, 0, 16, 2, '#e3e6ef'); p(0, 2, 16, 1, '#3e4354'); } else p(x % 2 ? 2 : 0, 12, x % 2 ? 0 : 11, 2, '#e8e2b0');
+        } else if (u === '_') {  // stone floor of a castle
+          p(0, 0, 16, 16, '#7b7791'); p(0, 15, 16, 1, '#625e78'); p(y % 2 ? 7 : 15, 0, 1, 16, '#625e78'); p(0, 0, 16, 1, '#8d89a3');
+          if (zufall(x * 3, y * 7) > 0.7) p(Math.floor(zufall(x, y) * 10) + 2, 6, 3, 1, '#625e78');
+        } else if (u === 'o') {  // wooden bridge
+          p(0, 0, 16, 16, '#b07a46'); [0, 5, 10, 15].forEach(dx => p(dx, 0, 1, 16, '#7d5230')); p(0, 0, 16, 2, '#8b5e3c'); p(0, 14, 16, 2, '#6b4a2f'); p(2, 6, 2, 1, '#7d5230'); p(12, 9, 2, 1, '#7d5230');
         } else if (u === ',') {
           p(0, 0, 16, 16, '#e9eef1'); p(0, 0, 8, 8, '#d3dde3'); p(8, 8, 8, 8, '#d3dde3');
         } else if (u === ':') {
@@ -322,6 +396,12 @@
           p(0, 4, 16, 10, '#c98f56'); p(0, 4, 16, 1, '#e3b27d'); p(0, 13, 16, 3, '#8b5e3c');
           if (links) { p(4, 0, 11, 8, '#2f3550'); p(5, 1, 9, 6, '#8fd0ff'); p(6, 2, 5, 1, '#ffffff'); p(6, 4, 7, 1, '#d8f0ff'); p(8, 8, 3, 2, '#2f3550'); }
           else { p(2, 6, 7, 5, '#ffffff'); p(3, 7, 5, 1, '#a3a9ba'); p(3, 9, 4, 1, '#a3a9ba'); p(11, 6, 3, 4, '#db2777'); p(14, 7, 1, 2, '#db2777'); }
+        } else if (z === 'J') {  // forge: fire in a stone oven, anvil in front
+          p(0, -8, 16, 20, '#6b7080'); p(0, -8, 16, 2, '#8d93a5'); p(3, -3, 10, 9, '#2b2430'); p(4, 0, 8, 6, '#e8762c'); p(6, 2, 4, 4, '#ffd34d'); p(5, -14, 6, 6, '#565c6e'); p(2, 10, 12, 3, '#3e4354'); p(5, 13, 6, 3, '#2b2e3a');
+        } else if (z === 'n') {  // toadstool
+          p(6, 8, 4, 7, '#fff9e8'); p(2, 4, 12, 5, '#d92d20'); p(4, 2, 8, 3, '#d92d20'); p(4, 5, 2, 2, '#ffffff'); p(9, 3, 2, 2, '#ffffff'); p(11, 6, 2, 2, '#ffffff'); p(2, 8, 12, 1, '#a01c12');
+        } else if (z === 'Y') {  // a heap of forms
+          p(1, 9, 14, 6, '#e6dfcc'); p(2, 4, 11, 6, '#fffdf2'); p(4, 0, 9, 5, '#f3ecd9'); p(3, -3, 8, 3, '#fffdf2'); [[2, 11, 11], [4, 13, 9], [3, 6, 8], [5, 8, 6], [5, 2, 6]].forEach(([dx, dy, bb]) => p(dx, dy, bb, 1, '#a9b0bf')); p(10, 6, 3, 3, '#d92d20'); p(1, 14, 14, 1, '#b8b09a');
         } else if (z === 'S') {
           p(3, 0, 10, 9, '#3f4a7a'); p(4, 1, 8, 6, '#5a68a8'); p(7, 9, 2, 4, '#2f3550'); p(4, 13, 8, 1, '#2f3550');
         } else if (z === 't') {
@@ -413,8 +493,8 @@
     const an = (x, y) => (karte[y] || '')[x] || '#';
     return karte.map((zeile, y) => [...zeile].map((z, x) => {
       if (AUSSEN.includes(z) || 'EfZXzj'.includes(z)) return true;
-      if (WAND.includes(z) || '#.,:D'.includes(z)) return false;
-      return [[0, 1], [-1, 0], [1, 0], [0, -1], [-2, 0], [2, 0]].map(([dx, dy]) => an(x + dx, y + dy)).filter(n => ('.,:' + AUSSEN).includes(n)).slice(0, 1).some(n => AUSSEN.includes(n));
+      if (WAND.includes(z) || '#.,:_D'.includes(z)) return false;
+      return [[0, 1], [-1, 0], [1, 0], [0, -1], [-2, 0], [2, 0]].map(([dx, dy]) => an(x + dx, y + dy)).filter(n => ('.,:_' + AUSSEN).includes(n)).slice(0, 1).some(n => AUSSEN.includes(n));
     }));
   }
 

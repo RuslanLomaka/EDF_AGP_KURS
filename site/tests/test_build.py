@@ -102,7 +102,7 @@ class SyntheticSite:
         # minimal assets the layout may reference
         for name in ("style.css", "kern.js", "hinweis.js", "animation.js", "quiz.js", "lektion.js",
                      "vorlesen.js", "stand.js", "suche.js", "uebung.js", "kopieren.js", "abschnitte.js", "karten.js",
-                     "abenteuer-bilder.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer.js", "uhr.js", "worttipps.js"):
+                     "abenteuer-bilder.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer.js", "uhr.js", "worttipps.js"):
             write(self.site / "assets" / name, "/* test */\n")
         write(self.site / "themen.yaml", "- Arbeit & Geld\n- Arbeitsrecht\n- Selbstständigkeit\n")
         write(self.site / "betreiber.yaml",
@@ -736,6 +736,33 @@ karten:
         for anders, fehler in ((dict(helfer=["abend"] * 2), "no helper of this level stops 'geld'"), (dict(plan=[[3, 0, "zeit"], [1, 0, "zeit"], [4, 0, "geld"], [5, 0, "geld"]]), "in order of the turns"),
                                (dict(stufe=2), "at least 6 cards"), (dict(helfer=["abend", "onkel"]), "unknown helper onkel")):
             self.spiel(verteidigung=wer, szenen=[self.SPIEL["szenen"][0], {**nacht, **anders}])
+            r = self.site.build(False)
+            self.assertIn(fehler, r.stderr + r.stdout)
+            self.site.cleanup()
+
+    def test_52_game_with_dice_and_endings(self):
+        runde = {"sagt": "Wohin damit?", "hilft": ["brief"], "klappt": "Ja!", "daneben": "Nein!", "darum": "Weil es so ist.",
+                 "wege": [{"text": "Zum Amt.", "kraft": "mut", "gut": 2}, {"text": "In den Müll.", "kraft": "geduld", "gut": 0}, {"text": "Erst fragen.", "kraft": "ordnung", "gut": 1}]}
+        kampf = dict(id="kampf", art="wuerfeln", bei="uwe", uhr="23:00", auftrag="Los.", text="Grrr!", tipp="Tipp", merke="Merke", satz="Satz", frage="Was tun Sie?",
+                     wirkung=["a", "b", "c"], kulisse="burg", runden=[runde] * 3)
+        held = {**self.SPIEL["helden"][0], "kraft": {"mut": 3, "geduld": 2, "ordnung": 1}}
+        enden = [{"titel": "Gold", "szene": "kampf", "punkte": 2, "text": "Alles gut."}, {"titel": "Heim", "text": "Bis bald."}]
+        gut = dict(wuerfel={"kekse": 1, "rucksack": {"brief": {"name": "Ein Brief", "bild": "brief"}}}, helden=[held, held], szenen=[{**self.SPIEL["szenen"][0], "gibt": "brief"}, kampf],
+                   personen=[{**self.SPIEL["personen"][0], "aussehen": {"wesen": "drache"}}], ende={**self.SPIEL["ende"], "enden": enden})
+        self.spiel(**gut)
+        self.site.build(True)
+        html = self.seite("artikel/demo-artikel")
+        self.assertIn("abenteuer-wuerfel.js", html)
+        text = html[html.index("ab-textfassung"):]
+        for t in ("Wohin damit? – Zum Amt. Weil es so ist.", "Gold:", "Bis bald."):
+            self.assertIn(t, text)
+        self.site.cleanup()
+        for anders, fehler in ((dict(szenen=[gut["szenen"][0], {**kampf, "runden": [{**runde, "wege": [{**runde["wege"][0], "gut": 1}] + runde["wege"][1:]}] * 3}]), "one is 2 (right)"),
+                               (dict(szenen=[gut["szenen"][0], {**kampf, "runden": [{**runde, "hilft": ["schwert"]}] * 3}]), "not in the backpack: schwert"),
+                               (dict(helden=[held, {**held, "kraft": {"mut": 9, "geduld": 0, "ordnung": 0}}]), "together 6 points"),
+                               (dict(ende={**gut["ende"], "enden": enden[:1]}), "the last ending must fit"),
+                               (dict(personen=[{**gut["personen"][0], "aussehen": {"wesen": "einhorn"}}]), "'wesen' can be")):
+            self.spiel(**{**gut, **anders})
             r = self.site.build(False)
             self.assertIn(fehler, r.stderr + r.stdout)
             self.site.cleanup()

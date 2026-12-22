@@ -1,0 +1,202 @@
+# Translations of ausbildung-anerkennung-foerderung.md, made by computer. The German text is the original.
+# kurz: one line per point of "Kurz gesagt". plus: the tips with a star. spiel: per scene of the game [task, rule, phrase].
+uk:
+  kurz:
+    - "Дуальне навчання триває здебільшого 3 роки: на підприємстві та в професійній школі. Ви отримуєте гроші – у перший рік щонайменше 764 євро на місяць, якщо почнете у 2027 році."
+    - "Диплом про професію можна отримати й без навчання: з великим досвідом роботи, через Externenprüfung або Validierungsverfahren."
+    - "Диплом з-за кордону можна визнати. Консультація щодо цього безкоштовна."
+    - "На курси та шкільні атестати часто дають гроші: Bildungsgutschein, BAföG або Aufstiegs-BAföG."
+    - "Важливо: підтримку завжди просіть заздалегідь – спочатку гроші, потім курс або визнання."
+  plus:
+    t-berichtsheft: "Без Berichtsheft немає іспиту: його треба показати перед випускним іспитом. Багато хто в останній вечір пише дуже, дуже багато."
+    t-walz: "Вони щонайменше три роки й один день мандрують світом і працюють у дорозі. Їх упізнають за чорним одягом, широкими штанами та капелюхом."
+    t-anabin: "Знайдіть там свій університет. H+ означає: цей університет у Німеччині визнаний."
+    t-original: "Надсилайте лише копії. Деякі установи хочуть завірені копії: установа або нотаріус печаткою підтверджує, що копія справжня."
+    t-bafoeg: "Слово коротке, бо оригінал дуже довгий: Bundesausbildungsförderungsgesetz. Цього й у Німеччині ніхто не любить вимовляти."
+    t-meister: "Майстер у Німеччині стоїть на тому самому рівні, що й бакалавр: рівень 6 з 8."
+  spiel:
+    start: ["Жила-була країна, де кожен шлях мав свій бланк. У самому кінці на великій печатці сидить дракон. Вона Вам потрібна! Дорогою Ви кидаєте кубик із 20 гранями. Обережно, гра складна: добрим ідеям вистачає малих чисел, поганим потрібні великі. Тож спочатку прочитайте урок."]
+    hilde: ["Ласкаво просимо до казкової країни! Запитайте ковальку Гільду, як дійти до дракона.", "Дуальне навчання: два місця навчання одночасно. Підприємство і професійна школа.", "Я хочу пройти професійне навчання."]
+    packen: ["Дракона звати пані Драхманн, і вона любить папери. Зберіть рюкзак. Але тільки з правильними речами!", "Для визнання: диплом, переклад, посвідчення особи. І нічого не платіть, поки не запитаєте про підтримку.", "Які папери мені потрібні?"]
+    irrlicht: ["Темніє. Між деревами танцює синій вогник. Підійдіть, але не вірте всьому, що він каже.", "Школа: Zeugnisanerkennungsstelle. Університет: ZAB. Професія: відповідна палата, її покаже Anerkennungs-Finder.", "Хто перевіряє мій диплом?"]
+    ritter: ["Під деревом сидить лицар і зітхає. Запитайте його, що сталося.", "Externenprüfung: потрібен стаж у професії в півтора раза довший за навчання. Якщо навчання триває 3 роки, це 4,5 року.", "У мене великий досвід роботи, але немає диплома."]
+    huette: ["У хатинці ще горить світло. На дверях написано: «Консультація». Зайдіть до пані Веґманн.", "Спочатку консультація, потім Bildungsgutschein, потім курс. Хто починає зарано, здебільшого платить сам.", "Я хочу отримати консультацію щодо підвищення кваліфікації."]
+    troll: ["Посеред мосту стоїть троль у краватці. Вам треба пройти повз нього.", "Ніколи не підписуйте «тільки сьогодні». Спочатку консультація, потім ваучер. І курс має бути допущений.", "Цей курс допущений? Сьогодні я нічого не підписую."]
+    prinzessin: ["Замок! У залі очікування сидить принцеса з номером 4711. Сядьте біля неї.", "Диплом університету з-за кордону: оцінка ZAB, 208 євро, здебільшого близько 3 місяців.", "Я хочу, щоб мій диплом оцінили."]
+    drache: ["Північ. За паперами світяться двоє очей. Ідіть до дракона. Ви все прочитали?", "«Частково» – це теж успіх. І майже для кожного випадку є шлях і установа, яка допоможе.", "Чого мені ще бракує для повного визнання?"]
+    stempel: ["Літнє свято в селі! Усі тут, навіть пані Драхманн. Вона хоче ще щось запитати.", "Ніхто не мусить знати все. Консультації безкоштовні: Agentur für Arbeit, Migrationsberatung, консультації щодо визнання.", "Де я можу отримати безкоштовну консультацію?"]
+ar:
+  kurz:
+    - "يستمر التدريب المهني المزدوج غالبًا 3 سنوات: في الشركة وفي المدرسة المهنية. وتحصلون على المال: في السنة الأولى 764 يورو شهريًا على الأقل إذا بدأتم في 2027."
+    - "يمكن الحصول على شهادة مهنية حتى بدون تدريب: بخبرة عمل طويلة، عن طريق Externenprüfung أو Validierungsverfahren."
+    - "يمكنكم طلب الاعتراف بشهادة من الخارج. والاستشارة مجانية."
+    - "للدورات والشهادات المدرسية يوجد غالبًا دعم مالي: Bildungsgutschein أو BAföG أو Aufstiegs-BAföG."
+    - "مهم: اطلبوا الدعم دائمًا مسبقًا: المال أولًا، ثم الدورة أو الاعتراف."
+  plus:
+    t-berichtsheft: "بدون Berichtsheft لا يوجد امتحان: يجب تقديمه قبل الامتحان النهائي. كثيرون يكتبون في الليلة الأخيرة كثيرًا جدًا."
+    t-walz: "يسافرون ثلاث سنوات ويومًا واحدًا على الأقل حول العالم ويعملون في الطريق. يُعرفون بالملابس السوداء والسراويل الواسعة والقبعة."
+    t-anabin: "ابحثوا هناك عن جامعتكم. H+ تعني: هذه الجامعة معترف بها في ألمانيا."
+    t-original: "أرسلوا نسخًا فقط. بعض الجهات تريد نسخًا مصدّقة: تؤكد دائرة أو كاتب عدل بختم أن النسخة صحيحة."
+    t-bafoeg: "الكلمة قصيرة لأن الأصل طويل جدًا: Bundesausbildungsförderungsgesetz. حتى في ألمانيا لا يحب أحد أن يقولها."
+    t-meister: "الـ Meister في ألمانيا على نفس مستوى البكالوريوس: المستوى 6 من 8."
+  spiel:
+    start: ["كان يا ما كان، في بلاد لكل طريق فيها استمارة. وفي النهاية يجلس تنين على الختم الكبير. أنتم تحتاجون إليه! في الطريق ترمون نردًا له 20 وجهًا. انتبهوا، اللعبة صعبة: الأفكار الجيدة تكفيها أرقام صغيرة، والسيئة تحتاج إلى أرقام كبيرة. لذلك اقرؤوا الدرس أولًا."]
+    hilde: ["أهلًا بكم في بلاد الحكايات! اسألوا هيلده، الحدّادة، عن الطريق إلى التنين.", "التدريب المزدوج: مكانان للتعلّم في الوقت نفسه. الشركة والمدرسة المهنية.", "أريد أن أعمل تدريبًا مهنيًا."]
+    packen: ["اسم التنين السيدة دراخمان، وهي تحب الأوراق. جهّزوا حقيبة الظهر، ولكن بالأشياء الصحيحة فقط!", "للاعتراف: الشهادة والترجمة والهوية. ولا تدفعوا شيئًا قبل أن تسألوا عن الدعم المالي.", "ما الأوراق التي أحتاج إليها؟"]
+    irrlicht: ["يحلّ الظلام. بين الأشجار يرقص ضوء أزرق. اذهبوا إليه، ولكن لا تصدّقوا كل ما يقوله.", "المدرسة: Zeugnisanerkennungsstelle. الجامعة: ZAB. المهنة: الغرفة المختصة، وتجدونها في Anerkennungs-Finder.", "من يفحص شهادتي؟"]
+    ritter: ["تحت شجرة يجلس فارس ويتنهّد. اسألوه ما الأمر.", "Externenprüfung: تحتاجون إلى خبرة في المهنة تساوي مدة التدريب مرة ونصفًا. إذا كان التدريب 3 سنوات فهذا يعني 4.5 سنوات.", "لديّ خبرة عمل كبيرة، ولكن بلا شهادة."]
+    huette: ["في كوخ ما زال الضوء مضاءً. على الباب مكتوب: «استشارة». اذهبوا إلى السيدة فيغمان.", "الاستشارة أولًا، ثم Bildungsgutschein، ثم الدورة. من يبدأ مبكرًا جدًا يدفع غالبًا بنفسه.", "أريد استشارة حول التأهيل المهني."]
+    troll: ["في وسط الجسر يقف غول بربطة عنق. عليكم أن تمرّوا من أمامه.", "لا توقّعوا أبدًا على عرض «اليوم فقط». الاستشارة أولًا، ثم القسيمة. ويجب أن تكون الدورة معتمَدة.", "هل هذه الدورة معتمَدة؟ لن أوقّع شيئًا اليوم."]
+    prinzessin: ["القلعة! في غرفة الانتظار تجلس أميرة ومعها الرقم 4711. اجلسوا بجانبها.", "شهادة جامعية من الخارج: تقييم من ZAB، 208 يورو، غالبًا نحو 3 أشهر.", "أريد تقييم شهادتي."]
+    drache: ["منتصف الليل. خلف الملفات تلمع عينان. اذهبوا إلى التنين. هل قرأتم كل شيء؟", "حتى «جزئيًا» نجاح. ولكل حالة تقريبًا يوجد طريق وجهة تساعد.", "ماذا ينقصني للاعتراف الكامل؟"]
+    stempel: ["عيد الصيف في القرية! الجميع هنا، حتى السيدة دراخمان. تريد أن تسألكم شيئًا آخر.", "لا أحد يجب أن يعرف كل شيء. الاستشارة مجانية: Agentur für Arbeit و Migrationsberatung ومراكز استشارة الاعتراف.", "أين يمكنني الحصول على استشارة مجانية؟"]
+fa:
+  kurz:
+    - "کارآموزی دوگانه معمولاً ۳ سال طول می‌کشد: در شرکت و در مدرسهٔ حرفه‌ای. شما پول می‌گیرید: در سال اول دست‌کم ۷۶۴ یورو در ماه، اگر سال ۲۰۲۷ شروع کنید."
+    - "بدون کارآموزی هم می‌توان مدرک شغلی گرفت: با تجربهٔ کاری زیاد، از راه Externenprüfung یا Validierungsverfahren."
+    - "مدرک خارج از کشور را می‌توانید به رسمیت برسانید. مشاورهٔ آن رایگان است."
+    - "برای دوره‌ها و مدرک‌های مدرسه اغلب کمک مالی هست: Bildungsgutschein، BAföG یا Aufstiegs-BAföG."
+    - "مهم: کمک مالی را همیشه از پیش درخواست کنید: اول پول، بعد دوره یا به رسمیت شناختن مدرک."
+  plus:
+    t-berichtsheft: "بدون Berichtsheft امتحانی نیست: باید آن را پیش از امتحان پایانی نشان داد. خیلی‌ها شب آخر خیلی خیلی زیاد می‌نویسند."
+    t-walz: "آن‌ها دست‌کم سه سال و یک روز در جهان سفر می‌کنند و در راه کار می‌کنند. با لباس سیاه، شلوار گشاد و کلاه شناخته می‌شوند."
+    t-anabin: "دانشگاه خود را آنجا جست‌وجو کنید. H+ یعنی: این دانشگاه در آلمان به رسمیت شناخته شده است."
+    t-original: "فقط کپی بفرستید. بعضی اداره‌ها کپی برابر اصل می‌خواهند: یک اداره یا دفتر اسناد با مهر تأیید می‌کند که کپی درست است."
+    t-bafoeg: "این کلمه کوتاه است چون اصل آن خیلی بلند است: Bundesausbildungsförderungsgesetz. در آلمان هم کسی دوست ندارد آن را بگوید."
+    t-meister: "در آلمان Meister هم‌سطح لیسانس دانشگاه است: سطح ۶ از ۸."
+  spiel:
+    start: ["یکی بود یکی نبود، سرزمینی بود که هر راهی در آن یک فرم داشت. در پایان راه، اژدهایی روی مهر بزرگ نشسته است. شما به آن مهر نیاز دارید! در راه، تاسی با ۲۰ وجه می‌اندازید. مراقب باشید، بازی سخت است: فکرهای خوب عددهای کوچک می‌خواهند و فکرهای بد عددهای بزرگ. پس اول درس را بخوانید."]
+    hilde: ["به سرزمین قصه‌ها خوش آمدید! از هیلده، آهنگر، راه رسیدن به اژدها را بپرسید.", "کارآموزی دوگانه: دو جای یادگیری در یک زمان. شرکت و مدرسهٔ حرفه‌ای.", "می‌خواهم یک کارآموزی انجام بدهم."]
+    packen: ["نام اژدها خانم دراخمان است و او کاغذ دوست دارد. کوله‌پشتی را ببندید. اما فقط با چیزهای درست!", "برای به رسمیت شناختن: مدرک، ترجمه، کارت شناسایی. و پیش از پرسیدن دربارهٔ کمک مالی چیزی نپردازید.", "چه مدارکی لازم دارم؟"]
+    irrlicht: ["هوا تاریک می‌شود. میان درخت‌ها نوری آبی می‌رقصد. پیش او بروید، اما همهٔ حرف‌هایش را باور نکنید.", "مدرسه: Zeugnisanerkennungsstelle. دانشگاه: ZAB. شغل: اتاق مسئول که در Anerkennungs-Finder آمده است.", "چه کسی مدرک مرا بررسی می‌کند؟"]
+    ritter: ["زیر درختی شوالیه‌ای نشسته و آه می‌کشد. از او بپرسید چه شده است.", "Externenprüfung: باید یک و نیم برابر مدت کارآموزی در آن شغل کار کرده باشید. برای ۳ سال کارآموزی می‌شود ۴٫۵ سال.", "تجربهٔ کاری زیادی دارم، اما مدرک ندارم."]
+    huette: ["در کلبه‌ای هنوز چراغ روشن است. روی در نوشته: «مشاوره». پیش خانم وگمان بروید.", "اول مشاوره، بعد Bildungsgutschein، بعد دوره. کسی که زود شروع کند معمولاً خودش پول می‌دهد.", "می‌خواهم دربارهٔ آموزش تکمیلی مشاوره بگیرم."]
+    troll: ["وسط پل یک غول با کراوات ایستاده است. باید از کنار او بگذرید.", "هرگز پیشنهاد «فقط امروز» را امضا نکنید. اول مشاوره، بعد کوپن. و دوره باید مجوز داشته باشد.", "آیا این دوره مجوز رسمی دارد؟ امروز چیزی امضا نمی‌کنم."]
+    prinzessin: ["قلعه! در اتاق انتظار شاهدختی با شمارهٔ ۴۷۱۱ نشسته است. کنار او بنشینید.", "مدرک دانشگاهی از خارج: ارزیابی ZAB، ۲۰۸ یورو، معمولاً حدود ۳ ماه.", "می‌خواهم مدرکم ارزیابی شود."]
+    drache: ["نیمه‌شب. پشت پرونده‌ها دو چشم می‌درخشند. پیش اژدها بروید. همه چیز را خوانده‌اید؟", "«بخشی» هم یک موفقیت است. و تقریباً برای هر مورد راهی هست و جایی که کمک می‌کند.", "برای به رسمیت شناختن کامل چه چیزی کم دارم؟"]
+    stempel: ["جشن تابستانی در روستا! همه هستند، حتی خانم دراخمان. او می‌خواهد چیز دیگری از شما بپرسد.", "هیچ‌کس نباید همه چیز را بداند. مشاوره رایگان است: Agentur für Arbeit، Migrationsberatung و مراکز مشاورهٔ به رسمیت شناختن مدرک.", "کجا می‌توانم مشاورهٔ رایگان بگیرم؟"]
+tr:
+  kurz:
+    - "İkili mesleki eğitim çoğunlukla 3 yıl sürer: işletmede ve meslek okulunda. Para alırsınız: 2027’de başlarsanız ilk yıl ayda en az 764 euro."
+    - "Eğitim yapmadan da meslek diploması alınabilir: uzun iş deneyimiyle, Externenprüfung ya da Validierungsverfahren yoluyla."
+    - "Yurt dışından bir diplomayı tanıtabilirsiniz (denklik). Bunun danışmanlığı ücretsizdir."
+    - "Kurslar ve okul diplomaları için çoğu zaman para desteği vardır: Bildungsgutschein, BAföG ya da Aufstiegs-BAföG."
+    - "Önemli: Desteğe her zaman önceden başvurun: önce para, sonra kurs ya da denklik."
+  plus:
+    t-berichtsheft: "Berichtsheft yoksa sınav da yok: Bitirme sınavından önce gösterilmesi gerekir. Birçoğu son akşam çok, çok fazla yazar."
+    t-walz: "En az üç yıl ve bir gün dünyayı gezer ve yolda çalışırlar. Siyah giysileri, geniş pantolonları ve şapkalarıyla tanınırlar."
+    t-anabin: "Orada üniversitenizi arayın. H+ şu demektir: Bu üniversite Almanya’da tanınıyor."
+    t-original: "Yalnızca kopya gönderin. Bazı yerler onaylı kopya ister: Bir daire ya da noter, kopyanın doğru olduğunu mühürle onaylar."
+    t-bafoeg: "Kelime kısa, çünkü aslı çok uzun: Bundesausbildungsförderungsgesetz. Almanya’da da kimse bunu severek söylemez."
+    t-meister: "Usta (Meister), Almanya’da üniversitedeki lisansla aynı basamaktadır: 8 basamağın 6.’sı."
+  spiel:
+    start: ["Bir varmış bir yokmuş, her yolun bir formu olan bir ülke varmış. En sonda büyük mührün üstünde bir ejderha oturur. O mühür size lazım! Yolda 20 yüzlü bir zar atarsınız. Dikkat, oyun zor: İyi fikirlere küçük sayılar yeter, kötü fikirlere büyük sayılar gerekir. Bu yüzden önce dersi okuyun."]
+    hilde: ["Masal ülkesine hoş geldiniz! Demirci Hilde’ye ejderhanın yolunu sorun.", "İkili eğitim: aynı anda iki öğrenme yeri. İşletme ve meslek okulu.", "Mesleki eğitim yapmak istiyorum."]
+    packen: ["Ejderhanın adı Bayan Drachmann ve kâğıtları sever. Sırt çantasını hazırlayın. Ama yalnızca doğru şeylerle!", "Denklik için: diploma, çeviri, kimlik. Ve destek var mı diye sormadan hiçbir şey ödemeyin.", "Hangi belgelere ihtiyacım var?"]
+    irrlicht: ["Hava kararıyor. Ağaçların arasında mavi bir ışık dans ediyor. Yanına gidin ama her dediğine inanmayın.", "Okul: Zeugnisanerkennungsstelle. Üniversite: ZAB. Meslek: yetkili oda, Anerkennungs-Finder’da yazar.", "Diplomamı kim inceliyor?"]
+    ritter: ["Bir ağacın altında bir şövalye oturmuş iç çekiyor. Ne olduğunu sorun.", "Externenprüfung: Meslekte, eğitim süresinin bir buçuk katı kadar çalışmış olmanız gerekir. 3 yıllık eğitimde bu 4,5 yıldır.", "Çok iş deneyimim var ama diplomam yok."]
+    huette: ["Bir kulübede hâlâ ışık yanıyor. Kapıda “Danışma” yazıyor. Bayan Wegmann’a gidin.", "Önce danışmanlık, sonra Bildungsgutschein, sonra kurs. Çok erken başlayan çoğunlukla kendisi öder.", "Meslek içi eğitim için danışmanlık almak istiyorum."]
+    troll: ["Köprünün ortasında kravatlı bir trol duruyor. Yanından geçmeniz gerek.", "“Sadece bugün” teklifini asla imzalamayın. Önce danışmanlık, sonra çek. Ve kurs onaylı olmalı.", "Bu kurs onaylı mı? Bugün hiçbir şey imzalamıyorum."]
+    prinzessin: ["Kale! Bekleme odasında 4711 numarayla bir prenses oturuyor. Yanına oturun.", "Yurt dışından üniversite diploması: ZAB’nin değerlendirmesi, 208 euro, çoğunlukla yaklaşık 3 ay.", "Diplomamı değerlendirtmek istiyorum."]
+    drache: ["Gece yarısı. Dosyaların arkasında iki göz parlıyor. Ejderhaya gidin. Her şeyi okudunuz mu?", "“Kısmen” de bir başarıdır. Neredeyse her durum için bir yol ve yardım eden bir yer vardır.", "Tam denklik için bende ne eksik?"]
+    stempel: ["Köyde yaz şenliği! Herkes burada, Bayan Drachmann bile. Size bir şey daha sormak istiyor.", "Kimse her şeyi bilmek zorunda değil. Danışmanlık ücretsizdir: Agentur für Arbeit, Migrationsberatung, denklik danışma yerleri.", "Nerede ücretsiz danışmanlık alabilirim?"]
+bg:
+  kurz:
+    - "Дуалното обучение трае най-често 3 години: във фирмата и в професионалното училище. Получавате пари – през първата година поне 764 евро на месец, ако започнете през 2027 г."
+    - "Диплома за професия може да се получи и без обучение: с дълъг трудов опит, чрез Externenprüfung или Validierungsverfahren."
+    - "Диплома от чужбина може да бъде призната. Консултацията за това е безплатна."
+    - "За курсове и училищни дипломи често има пари: Bildungsgutschein, BAföG или Aufstiegs-BAföG."
+    - "Важно: кандидатствайте за подкрепа винаги предварително – първо парите, после курсът или признаването."
+  plus:
+    t-berichtsheft: "Без Berichtsheft няма изпит: трябва да се представи преди последния изпит. Мнозина пишат в последната вечер много, много."
+    t-walz: "Те пътуват по света поне три години и един ден и работят по пътя. Познават се по черните дрехи, широките панталони и шапката."
+    t-anabin: "Потърсете там своя университет. H+ означава: този университет е признат в Германия."
+    t-original: "Изпращайте само копия. Някои служби искат заверени копия: служба или нотариус потвърждава с печат, че копието е вярно."
+    t-bafoeg: "Думата е кратка, защото оригиналът е много дълъг: Bundesausbildungsförderungsgesetz. И в Германия никой не обича да го казва."
+    t-meister: "Майсторът в Германия е на същото ниво като бакалавъра: ниво 6 от 8."
+  spiel:
+    start: ["Имало едно време страна, в която всеки път имал формуляр. Най-накрая върху големия печат седи дракон. Този печат Ви трябва! По пътя хвърляте зар с 20 страни. Внимание, играта е трудна: добрите идеи се нуждаят от малки числа, лошите – от големи. Затова първо прочетете урока."]
+    hilde: ["Добре дошли в приказната страна! Попитайте ковачката Хилде за пътя към дракона.", "Дуално обучение: две места за учене по едно и също време. Фирма и професионално училище.", "Искам да уча професия."]
+    packen: ["Драконът се казва госпожа Драхман и обича документи. Подгответе раницата. Но само с правилните неща!", "За признаване: диплома, превод, лична карта. И не плащайте нищо, преди да попитате за подкрепа.", "Какви документи ми трябват?"]
+    irrlicht: ["Стъмва се. Между дърветата танцува синя светлина. Отидете при нея, но не ѝ вярвайте за всичко.", "Училище: Zeugnisanerkennungsstelle. Университет: ZAB. Професия: компетентната камара, ще я намерите в Anerkennungs-Finder.", "Кой проверява дипломата ми?"]
+    ritter: ["Под едно дърво седи рицар и въздиша. Попитайте го какво има.", "Externenprüfung: трябва Ви стаж в професията, един път и половина по-дълъг от обучението. При 3 години обучение това са 4,5 години.", "Имам много трудов опит, но нямам диплома."]
+    huette: ["В една колиба още свети. На вратата пише: „Консултация“. Отидете при госпожа Вегман.", "Първо консултация, после Bildungsgutschein, после курсът. Който започне твърде рано, най-често плаща сам.", "Искам консултация за професионално обучение."]
+    troll: ["Насред моста стои трол с вратовръзка. Трябва да минете покрай него.", "Никога не подписвайте „само днес“. Първо консултация, после ваучер. И курсът трябва да е одобрен.", "Този курс одобрен ли е? Днес няма да подпиша нищо."]
+    prinzessin: ["Замъкът! В чакалнята седи принцеса с номер 4711. Седнете до нея.", "Университетска диплома от чужбина: оценка от ZAB, 208 евро, най-често около 3 месеца.", "Искам дипломата ми да бъде оценена."]
+    drache: ["Полунощ. Зад папките светят две очи. Отидете при дракона. Прочетохте ли всичко?", "И „частично“ е успех. Почти за всеки случай има път и служба, която помага.", "Какво още ми липсва за пълно признаване?"]
+    stempel: ["Лятно празненство в селото! Всички са тук, дори госпожа Драхман. Тя иска да Ви попита още нещо.", "Никой не трябва да знае всичко. Консултацията е безплатна: Agentur für Arbeit, Migrationsberatung, консултации за признаване.", "Къде мога да получа безплатна консултация?"]
+ro:
+  kurz:
+    - "Formarea duală durează de obicei 3 ani: în firmă și la școala profesională. Primiți bani – în primul an cel puțin 764 de euro pe lună, dacă începeți în 2027."
+    - "Se poate obține o diplomă profesională și fără formare: cu multă experiență, prin Externenprüfung sau Validierungsverfahren."
+    - "O diplomă din străinătate poate fi recunoscută. Consilierea este gratuită."
+    - "Pentru cursuri și diplome școlare există adesea bani: Bildungsgutschein, BAföG sau Aufstiegs-BAföG."
+    - "Important: cereți sprijinul întotdeauna dinainte – întâi banii, apoi cursul sau recunoașterea."
+  plus:
+    t-berichtsheft: "Fără Berichtsheft nu există examen: trebuie prezentat înainte de examenul final. Mulți scriu în ultima seară foarte, foarte mult."
+    t-walz: "Călătoresc prin lume cel puțin trei ani și o zi și lucrează pe drum. Se recunosc după hainele negre, pantalonii largi și pălărie."
+    t-anabin: "Căutați acolo universitatea dumneavoastră. H+ înseamnă: această universitate este recunoscută în Germania."
+    t-original: "Trimiteți numai copii. Unele autorități vor copii legalizate: o instituție sau un notar confirmă cu ștampilă că este conformă copia."
+    t-bafoeg: "Cuvântul este scurt, fiindcă originalul este foarte lung: Bundesausbildungsförderungsgesetz. Nici în Germania nu îl spune nimeni cu plăcere."
+    t-meister: "Maistrul se află în Germania pe aceeași treaptă ca licența: treapta 6 din 8."
+  spiel:
+    start: ["A fost odată o țară în care fiecare drum avea un formular. La capăt, pe ștampila cea mare, stă un dragon. De ea aveți nevoie! Pe drum aruncați un zar cu 20 de fețe. Atenție, jocul este greu: ideile bune au nevoie de numere mici, cele proaste de numere mari. Citiți deci mai întâi lecția."]
+    hilde: ["Bun venit în țara poveștilor! Întrebați-o pe Hilde, fierarul satului, care e drumul spre dragon.", "Formare duală: două locuri de învățare în același timp. Firma și școala profesională.", "Aș dori să fac o formare profesională."]
+    packen: ["Pe dragon îl cheamă doamna Drachmann și îi plac hârtiile. Pregătiți rucsacul. Dar numai cu lucrurile potrivite!", "Pentru recunoaștere: diplomă, traducere, act de identitate. Și nu plătiți nimic înainte să întrebați de sprijin.", "De ce acte am nevoie?"]
+    irrlicht: ["Se întunecă. Printre copaci dansează o lumină albastră. Mergeți la ea, dar nu credeți tot ce spune.", "Școală: Zeugnisanerkennungsstelle. Universitate: ZAB. Meserie: camera competentă, o găsiți în Anerkennungs-Finder.", "Cine îmi verifică diploma?"]
+    ritter: ["Sub un copac stă un cavaler și oftează. Întrebați-l ce s-a întâmplat.", "Externenprüfung: aveți nevoie de experiență în meserie de o dată și jumătate durata formării. La 3 ani de formare înseamnă 4,5 ani.", "Am multă experiență, dar nu am diplomă."]
+    huette: ["Într-o colibă mai arde lumina. Pe ușă scrie: „Consiliere”. Mergeți la doamna Wegmann.", "Întâi consilierea, apoi Bildungsgutschein, apoi cursul. Cine începe prea devreme plătește de obicei singur.", "Aș dori consiliere pentru o formare continuă."]
+    troll: ["În mijlocul podului stă un trol cu cravată. Trebuie să treceți de el.", "Nu semnați niciodată „numai azi”. Întâi consilierea, apoi voucherul. Iar cursul trebuie să fie autorizat.", "Este autorizat acest curs? Azi nu semnez nimic."]
+    prinzessin: ["Castelul! În sala de așteptare stă o prințesă cu numărul 4711. Așezați-vă lângă ea.", "Diplomă universitară din străinătate: evaluare de la ZAB, 208 euro, de obicei cam 3 luni.", "Aș dori să îmi fie evaluată diploma."]
+    drache: ["Miezul nopții. În spatele dosarelor strălucesc doi ochi. Mergeți la dragon. Ați citit tot?", "Și „parțial” este un succes. Aproape pentru fiecare caz există un drum și un birou care ajută.", "Ce îmi mai lipsește pentru recunoașterea completă?"]
+    stempel: ["Serbare de vară în sat! Toți sunt aici, chiar și doamna Drachmann. Vrea să vă mai întrebe ceva.", "Nimeni nu trebuie să știe totul. Consilierea este gratuită: Agentur für Arbeit, Migrationsberatung, centre de consiliere pentru recunoaștere.", "Unde pot primi consiliere gratuită?"]
+pl:
+  kurz:
+    - "Dualna nauka zawodu trwa zwykle 3 lata: w zakładzie i w szkole zawodowej. Dostają Państwo pieniądze – w pierwszym roku co najmniej 764 euro miesięcznie, jeśli nauka zacznie się w 2027 roku."
+    - "Dyplom zawodowy można zdobyć także bez nauki zawodu: z dużym doświadczeniem, przez Externenprüfung lub Validierungsverfahren."
+    - "Dyplom z zagranicy można dać do uznania. Porada w tej sprawie jest bezpłatna."
+    - "Na kursy i świadectwa szkolne często są pieniądze: Bildungsgutschein, BAföG albo Aufstiegs-BAföG."
+    - "Ważne: o wsparcie trzeba wnioskować zawsze wcześniej – najpierw pieniądze, potem kurs lub uznanie."
+  plus:
+    t-berichtsheft: "Bez Berichtsheft nie ma egzaminu: trzeba go pokazać przed egzaminem końcowym. Wielu ostatniego wieczoru pisze bardzo, bardzo dużo."
+    t-walz: "Podróżują po świecie co najmniej trzy lata i jeden dzień i pracują po drodze. Poznać ich można po czarnym stroju, szerokich spodniach i kapeluszu."
+    t-anabin: "Proszę poszukać tam swojej uczelni. H+ oznacza: ta uczelnia jest w Niemczech uznawana."
+    t-original: "Proszę wysyłać tylko kopie. Niektóre urzędy chcą kopii poświadczonych: urząd lub notariusz potwierdza pieczątką, że kopia jest zgodna."
+    t-bafoeg: "Słowo jest krótkie, bo oryginał jest bardzo długi: Bundesausbildungsförderungsgesetz. W Niemczech też nikt nie mówi tego chętnie."
+    t-meister: "Mistrz (Meister) stoi w Niemczech na tym samym poziomie co licencjat: poziom 6 z 8."
+  spiel:
+    start: ["Dawno, dawno temu była kraina, w której każda droga miała swój formularz. Na samym końcu na wielkiej pieczęci siedzi smok. Ta pieczęć jest potrzebna! Po drodze rzuca się kostką o 20 ściankach. Uwaga, gra jest trudna: dobrym pomysłom wystarczą małe liczby, złe potrzebują dużych. Dlatego najpierw proszę przeczytać lekcję."]
+    hilde: ["Witamy w krainie baśni! Proszę zapytać kowalkę Hilde o drogę do smoka.", "Nauka dualna: dwa miejsca nauki w tym samym czasie. Zakład i szkoła zawodowa.", "Chcę uczyć się zawodu."]
+    packen: ["Smok nazywa się pani Drachmann i lubi papiery. Proszę spakować plecak. Ale tylko właściwymi rzeczami!", "Do uznania: dyplom, tłumaczenie, dowód tożsamości. I nic nie płacić, zanim się nie zapyta o wsparcie.", "Jakich dokumentów potrzebuję?"]
+    irrlicht: ["Robi się ciemno. Między drzewami tańczy niebieskie światełko. Proszę podejść, ale nie wierzyć mu we wszystko.", "Szkoła: Zeugnisanerkennungsstelle. Studia: ZAB. Zawód: właściwa izba, podaje ją Anerkennungs-Finder.", "Kto sprawdza mój dyplom?"]
+    ritter: ["Pod drzewem siedzi rycerz i wzdycha. Proszę zapytać, co się stało.", "Externenprüfung: potrzebna jest praca w zawodzie półtora raza dłuższa niż nauka. Przy 3 latach nauki to 4,5 roku.", "Mam duże doświadczenie, ale nie mam dyplomu."]
+    huette: ["W chatce jeszcze pali się światło. Na drzwiach napis: „Poradnia”. Proszę iść do pani Wegmann.", "Najpierw porada, potem Bildungsgutschein, potem kurs. Kto zaczyna za wcześnie, zwykle płaci sam.", "Chcę zasięgnąć porady w sprawie dokształcania."]
+    troll: ["Na środku mostu stoi troll w krawacie. Trzeba przejść obok niego.", "Nigdy nie podpisywać „tylko dzisiaj”. Najpierw porada, potem bon. A kurs musi być dopuszczony.", "Czy ten kurs jest dopuszczony? Dzisiaj niczego nie podpiszę."]
+    prinzessin: ["Zamek! W poczekalni siedzi księżniczka z numerem 4711. Proszę usiąść obok niej.", "Dyplom uczelni z zagranicy: ocena ZAB, 208 euro, zwykle około 3 miesięcy.", "Chcę dać mój dyplom do oceny."]
+    drache: ["Północ. Za aktami świeci dwoje oczu. Proszę iść do smoka. Czy wszystko jest przeczytane?", "„Częściowo” to też sukces. Prawie dla każdego przypadku jest droga i urząd, który pomaga.", "Czego brakuje mi do pełnego uznania?"]
+    stempel: ["Letnie święto we wsi! Są wszyscy, nawet pani Drachmann. Chce jeszcze o coś zapytać.", "Nikt nie musi wiedzieć wszystkiego. Porady są bezpłatne: Agentur für Arbeit, Migrationsberatung, poradnie do spraw uznania.", "Gdzie mogę dostać bezpłatną poradę?"]
+ku:
+  kurz:
+    - "Perwerdeya pîşeyî ya dualî bi piranî 3 salan dom dike: li kargehê û li dibistana pîşeyî. Hûn pere distînin – sala yekem herî kêm mehê 764 euro, eger hûn di 2027an de dest pê bikin."
+    - "Bêyî perwerdeyê jî mirov dikare bawernameya pîşeyî bistîne: bi tecrubeya kar a zêde, bi rêya Externenprüfung an Validierungsverfahren."
+    - "Hûn dikarin bawernameyeke ji derveyî welêt bidin naskirin. Şêwirmendî belaş e."
+    - "Ji bo kurs û bawernameyên dibistanê pir caran pere heye: Bildungsgutschein, BAföG an Aufstiegs-BAföG."
+    - "Girîng: piştgiriyê her tim ji berê ve bixwazin – pêşî pere, paşê kurs an naskirin."
+  plus:
+    t-berichtsheft: "Bêyî Berichtsheft ezmûn tune: divê berî ezmûna dawî bê nîşandan. Gelek kes şeva dawî gelek, gelek dinivîsin."
+    t-walz: "Ew herî kêm sê sal û rojekê li cîhanê digerin û di rê de dixebitin. Bi cilên reş, şalwarên fireh û kumê têne naskirin."
+    t-anabin: "Li wir li zanîngeha xwe bigerin. H+ tê wê wateyê: ev zanîngeh li Almanyayê tê naskirin."
+    t-original: "Tenê kopiyan bişînin. Hin daîre kopiyên pejirandî dixwazin: daîreyek an noterek bi morê piştrast dike ku kopî rast e."
+    t-bafoeg: "Peyv kurt e, ji ber ku ya eslî pir dirêj e: Bundesausbildungsförderungsgesetz. Li Almanyayê jî kes bi kêfxweşî vê nabêje."
+    t-meister: "Meister li Almanyayê di heman astê de ye wek lîsansa zanîngehê: asta 6 ji 8an."
+  spiel:
+    start: ["Hebû nebû, welatek hebû ku her rêya wê formek hebû. Li dawiyê ejderhayek li ser mora mezin rûniştiye. Ew mor ji we re pêwîst e! Di rê de hûn zareke bi 20 rûyan davêjin. Hişyar bin, lîstik dijwar e: ji ramanên baş re hejmarên biçûk bes in, ji yên xirab re hejmarên mezin pêwîst in. Ji ber vê yekê pêşî dersê bixwînin."]
+    hilde: ["Bi xêr hatin welatê çîrokan! Ji Hilde ya hesinkar rêya ejderhayê bipirsin.", "Perwerdeya dualî: di heman demê de du cihên hînbûnê. Kargeh û dibistana pîşeyî.", "Ez dixwazim perwerdeya pîşeyî bikim."]
+    packen: ["Navê ejderhayê Xanim Drachmann e û ew ji kaxezan hez dike. Çenteyê xwe amade bikin. Lê tenê bi tiştên rast!", "Ji bo naskirinê: bawername, werger, nasname. Û berî ku hûn li piştgiriyê bipirsin tiştekî nedin.", "Çi belge ji min re pêwîst in?"]
+    irrlicht: ["Tarî dibe. Di navbera daran de ronahiyeke şîn dans dike. Biçin cem wê, lê ji her tiştî bawer nekin.", "Dibistan: Zeugnisanerkennungsstelle. Zanîngeh: ZAB. Pîşe: odeya berpirsiyar, ew di Anerkennungs-Finder de ye.", "Kî bawernameya min kontrol dike?"]
+    ritter: ["Li bin darekê siwarek rûniştiye û axîn dikişîne. Ji wî bipirsin çi bûye.", "Externenprüfung: divê hûn di pîşeyê de car û nîvek dema perwerdeyê xebitîbin. Ji bo 3 sal perwerde ev 4,5 sal in.", "Tecrubeya min a kar gelek e, lê bawernameya min tune."]
+    huette: ["Di holikekê de hîn ronahî heye. Li ser derî nivîsandiye: “Şêwirmendî”. Biçin cem Xanim Wegmann.", "Pêşî şêwirmendî, paşê Bildungsgutschein, paşê kurs. Yê ku zû dest pê bike bi piranî bi xwe dide.", "Ez dixwazim ji bo perwerdeya berdewam şêwirmendiyê bistînim."]
+    troll: ["Di nîvê pirê de trolek bi qirawat sekiniye. Divê hûn di ber wî re derbas bibin.", "Tu caran “tenê îro” îmze nekin. Pêşî şêwirmendî, paşê kupon. Û divê kurs pejirandî be.", "Ev kurs pejirandî ye? Îro ez tiştekî îmze nakim."]
+    prinzessin: ["Keleh! Li odeya bendewariyê prensesek bi hejmara 4711 rûniştiye. Li kêleka wê rûnin.", "Bawernameya zanîngehê ji derveyî welêt: nirxandina ZAB, 208 euro, bi piranî nêzîkî 3 mehan.", "Ez dixwazim bawernameya min bê nirxandin."]
+    drache: ["Nîvê şevê. Li pişt dosyeyan du çav diçirisin. Biçin cem ejderhayê. We her tişt xwend?", "“Bi qismî” jî serkeftinek e. Hema hema ji bo her rewşê rêyek û cihekî ku alîkariyê dike heye.", "Ji bo naskirina tevahî çi kêmasiya min heye?"]
+    stempel: ["Cejna havînê li gund! Her kes li vir e, Xanim Drachmann jî. Ew dixwaze tiştekî din ji we bipirse.", "Ne pêwîst e ku kes her tiştî bizane. Şêwirmendî belaş e: Agentur für Arbeit, Migrationsberatung, navendên şêwirmendiya naskirinê.", "Li ku dikarim şêwirmendiya belaş bistînim?"]

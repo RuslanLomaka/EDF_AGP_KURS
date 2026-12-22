@@ -46,6 +46,7 @@
         if (!richtig) fehler += 1;
         sache.weg = true;
         if (sache.gut) drin.push(sache.name);
+        if (sache.gibt) z.beutel.add(sache.gibt);
         const urteil = w.el('p', 'ab-urteil', richtig ? 'Richtig!' : 'Lieber nicht so.');
         const m = w.el('div', 'ab-merke ab-merke-' + (richtig ? 2 : 0));
         m.append(urteil, w.el('p', '', w.ersetze(sache.text)));

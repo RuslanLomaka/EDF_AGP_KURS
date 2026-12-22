@@ -269,7 +269,8 @@ runs it, `abenteuer-bilder.js` draws, `abenteuer-spiele.js` holds the tasks betw
 - **People:** interesting, funny, with own lines (`nebenbei` may be a list). A natural mix as in a German town: names and
   looks vary from game to game, and no single background makes up a large part of the cast.
 - Games so far: `small-talk-und-puenktlichkeit` (one day in an office, talks), `bildungssystem` (six places in one year; collect,
-  catch, wire, cross a cycle path, side quests, epilogue), `bildungswege` (hard: three nights of a defence game in turns).
+  catch, wire, cross a cycle path, side quests, epilogue), `bildungswege` (hard: three nights of a defence game in turns), `ausbildung-anerkennung-foerderung`
+  (hard: a fairy tale with dice, strengths, backpack and four endings).
 
 How it is written: a ` ```abenteuer ` block holds one line,
 `datei: <slug>.abenteuer.yaml`; the file next to the article holds the content, `abenteuer_html` in `build.py` checks it.
@@ -287,6 +288,14 @@ How it is written: a ` ```abenteuer ` block holds one line,
   scene names `helfer`, `plan` (`[turn, row, kind]`), `wissen` and `stufe`. The page never tells before which helper fits; after
   a night it lists what got through and who would have helped. Rules are tested in `assets/verteidigung.test.js`: someone who
   knows the lesson should nearly always win, someone who guesses should not.
+- `art: wuerfeln` (`abenteuer-wuerfel.js`): rounds against somebody with a die of 20. Each of the 3 to 7 `runden` has `sagt`, three
+  `wege` (`text`, `kraft`: mut, geduld or ordnung, `gut`: 2 right, 1 possible, 0 wrong; the better the answer, the lower the number
+  needed), `hilft` (things from the backpack), `klappt`, `daneben` and `darum` (the reason, always shown). `kulisse`: wald, fluss, burg;
+  `aufstieg: true` lets the player raise one strength afterwards. `wuerfel` at the top holds `kekse` (second throws; each side
+  quest brings one more) and `rucksack` (`id: {name, bild}`); a scene or a thing to collect hands them out with `gibt: <id>`.
+  Every figure has `kraft`, together 6 points. Rules are tested in `assets/wuerfel.test.js`.
+- `ende.enden`: several endings (`titel`, `text`, `tipp`, `szene` + `punkte`, `geholfen` = side quests); the first that fits is shown,
+  the last one has no condition.
 - `nebenaufgaben`: side quests (blue "?" over a person): somebody asks for help, a thing is found or carried, thanks.
   `ende.epilog`: what became of everybody, depending on the points in a scene or the number of side quests.
 - `karte`: rows of letters, one tile each (`maleWelt` draws them; people walk on `BEGEHBAR`). Places are `[column, row]`
@@ -294,7 +303,7 @@ How it is written: a ` ```abenteuer ` block holds one line,
   outside a scene), `stufen` (levels from `ab` points), `entdeckungen` (hidden jokes and facts to tap;
   they only sparkle briefly, on purpose: finding them is part of the fun, so no hints or markers).
 - `ende`: the texts of the last screen (`titel`, `ort`, `alle`). Rain, snow and leaves fall only outdoors. `klein: true` in
-  `aussehen` draws a child.
+  `aussehen` draws a child, `hut` a helmet, pointed hat or crown, `troll: true` a troll; `wesen` a dragon, ghost or will-o'-the-wisp.
 - `szenen`: one talk each, with `uhr`, `auftrag`, `text`, three `antworten` worth 2, 1 and 0 points, each with a
   `wirkung`; `tipp` after a weak answer, `merke` (the rule), `satz` (the phrase the learner collects), optional `weiter`,
   `plaetze`, `treff`, `knopf`, `laune`. `{name}`, `{vorname}`, `{anrede}` stand for the chosen figure.
