@@ -102,7 +102,7 @@ class SyntheticSite:
         # minimal assets the layout may reference
         for name in ("style.css", "kern.js", "hinweis.js", "animation.js", "quiz.js", "lektion.js",
                      "vorlesen.js", "stand.js", "suche.js", "uebung.js", "kopieren.js", "abschnitte.js", "karten.js",
-                     "abenteuer.js", "uhr.js", "worttipps.js"):
+                     "abenteuer-bilder.js", "abenteuer-spiele.js", "abenteuer.js", "uhr.js", "worttipps.js"):
             write(self.site / "assets" / name, "/* test */\n")
         write(self.site / "themen.yaml", "- Arbeit & Geld\n- Arbeitsrecht\n- Selbstständigkeit\n")
         write(self.site / "betreiber.yaml",
@@ -617,6 +617,7 @@ karten:
             self.site.add_lesson()
             r = self.site.build(False)
             self.assertIn(fehler, r.stderr + r.stdout)
+            self.assertEqual("an own game" in r.stderr + r.stdout, datum == "2026-12-22")
             self.site.cleanup()
 
     def test_48_build_names_the_next_lesson(self):
@@ -675,13 +676,46 @@ karten:
         szene = self.SPIEL["szenen"]
         for anders, fehler in ((dict(start=[0, 0]), "nobody can walk there"),
                                (dict(ende={"titel": "Geschafft!"}), "ende: 'ort'"),
-                               (dict(wetter="hagel"), "regen or schnee"),
+                               (dict(wetter="hagel"), "regen, schnee, laub or keins"),
                                (dict(karte=["WWWWWW", "W..W.W", "W..W.W", "WWWW.W", "WWWWWW"], personen=[{**self.SPIEL["personen"][0], "steht": [4, 2], "treff": [4, 3]}]), "the way is blocked"),
                                (dict(karte=["WWWWWW", "W....W", "W..?.W", "W....W", "WWWWWW"]), "unknown letters"),
                                (dict(szenen=[szene[0], {**szene[1], "weiter": "eins"}]), "later scene"),
                                (dict(szenen=[szene[0], {**szene[1], "antworten": szene[1]["antworten"][:2]}]), "3 'antworten'"),
                                (dict(stufen=[{"ab": 0, "name": "N", "text": "T"}, {"ab": 9, "name": "N", "text": "T"}]), "at most 4 points")):
             self.spiel(**anders)
+            r = self.site.build(False)
+            self.assertIn(fehler, r.stderr + r.stdout)
+            self.site.cleanup()
+
+    def test_50_game_with_places_tasks_and_side_quests(self):
+        wer = self.SPIEL["personen"][0]
+        orte = {"hof": {"titel": "Hof", "wann": "Januar", "jahreszeit": "winter", "start": [1, 1], "karte": ["gggggg", "gggggg", "vvvvvv", "gggggg", "gggggg"],
+                        "verkehr": [{"art": "rad", "reihe": 2, "richtung": "links"}], "warnung": "Achtung!", "klingeln": ["Kling!"]},
+                "keller": {"titel": "Keller", "licht": "dunkel", "start": [1, 1], "karte": self.SPIEL["karte"]}}
+        aufgabe = dict(bei="ada", uhr="9:00", auftrag="Los.", text="Hilfe!", tipp="Tipp", merke="Merke", satz="Satz", frage="Was passt?", wirkung=["a", "b", "c"])
+        szenen = [self.SPIEL["szenen"][0],
+                  {**aufgabe, "id": "kabel", "art": "verbinden", "paare": [["A", "1"], ["B", "2"], ["C", "3"]], "fertig": "Licht!"},
+                  {**aufgabe, "id": "noten", "art": "fangen", "faellt": [{"text": str(n), "gut": n < 3} for n in range(1, 7)]},
+                  {**aufgabe, "id": "tuete", "art": "sammeln", "wahl": "Ja?", "ja": "Ja", "nein": "Nein", "tasche": "Tüte",
+                   "dinge": [{"bild": "ball", "name": f"Ding {n}", "bei": [n, 1], "gut": True, "text": "Gut."} for n in range(1, 5)]}]
+        quest = {"id": "schal", "von": "uwe", "titel": "Der Schal", "bitte": "Bitte!", "wartet": "Na?", "dank": "Danke!", "ding": "Ein Schal", "bild": "handschuh", "bei": [0, 4], "fund": "Da."}
+        gut = dict(karte=None, start=None, orte=orte, personen=[wer, {**wer, "id": "ada", "name": "Ada", "ort": "keller"}], szenen=szenen, nebenaufgaben=[quest],
+                   ende={**self.SPIEL["ende"], "spaeter": "Später", "epilog": [{"szene": "kabel", "gut": "Hell.", "sonst": "Dunkel."}]}, entdeckungen=[])
+        self.spiel(**gut)
+        self.site.build(True)
+        html = self.seite("artikel/demo-artikel")
+        self.assertRegex(html, r"&quot;punkte_max&quot;: ?8\b")
+        text = html[html.index("ab-textfassung"):]
+        for t in ("Keller", "A – 1", "Richtig: 1, 2", "Ding 1: Ja. Gut.", "Hell."):  # the text version has all of it
+            self.assertIn(t, text)
+        self.site.cleanup()
+        for anders, fehler in ((dict(szenen=[{**szenen[1], "art": "raten"}, szenen[0]]), "unknown 'art'"),
+                               (dict(szenen=[szenen[0], {**szenen[1], "paare": [["A", "1"]]}]), "'paare' needs 3 to 6"),
+                               (dict(szenen=[szenen[0], {**szenen[1], "ort": "hof"}]), "is not in hof"),
+                               (dict(nebenaufgaben=[{**quest, "bild": "drache"}]), "'bild' must be one of"),
+                               (dict(orte={**orte, "hof": {**orte["hof"], "warnung": ""}}), "'warnung'"),
+                               (dict(orte={**orte, "hof": {**orte["hof"], "start": [1, 2]}}), "middle of the traffic")):
+            self.spiel(**{**gut, "ende": self.SPIEL["ende"], **anders})
             r = self.site.build(False)
             self.assertIn(fehler, r.stderr + r.stdout)
             self.site.cleanup()

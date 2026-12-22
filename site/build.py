@@ -324,9 +324,48 @@ def karten_html(path, d):
 # Walls: # wall, W wall seen from the front, F with window, U with clock, w whiteboard.
 # Things: c counter, M desk, S chair, t table, K kitchen, Q fridge, B birthday cake, R shelf, P plant, C copier,
 # H bus stop, b bicycle, A tree, L lamp.
-BEGEHBAR = ".,:pgD"
-KACHELN = set(BEGEHBAR + "s#WFUwTcMStKQBRPCHbALkeGy")
+# Outside: E brick wall, f window, d closed door, Z pillar, X roof, h gravel path, v cycle path, a crossing, z fence, j hedge,
+# i bench, m snowman, r slide (two tiles), ~ pond. Inside: N notice board, l lockers, x fuse box, d closed door, V vending
+# machine, q machine, u cable drum, k toys, e work bench, G globe, y school cone.
+BEGEHBAR = ".,:pgDhva"
+KACHELN = set(BEGEHBAR + "s#WFUwTcMStKQBRPCHbALkeGyEfdZXzjimr~NlxVqu")
 FRISUREN = {"kurz", "lang", "locken", "dutt", "glatze", "tuch"}
+DINGE = set("handschuh stifte radierer schokolade seil ball kaffee hammer brokkoli brief buch schluessel ordner stempel".split())  # abenteuer-bilder.js
+
+
+def aufgabe_pruefen(s, wo, txt, ort, fail):
+    """The content of a task in a game (scene with "art"); returns its text version. The tasks run in abenteuer-spiele.js."""
+    def paarliste(key, von, bis):
+        x = s.get(key)
+        if not isinstance(x, list) or not von <= len(x) <= bis:
+            fail(f"{wo}: '{key}' needs {von} to {bis} entries")
+        return x
+    txt(s.get("frage"), f"{wo}: 'frage'")
+    if s["art"] == "sammeln":
+        for key in ("wahl", "ja", "nein", "tasche"):
+            txt(s.get(key), f"{wo}: '{key}'")
+        for x in paarliste("dinge", 4, 10):
+            for key in ("name", "text"):
+                txt(x.get(key), f"{wo}: dinge: '{key}'")
+            if x.get("bild") not in DINGE:
+                fail(f"{wo}: 'bild' must be one of {', '.join(sorted(DINGE))}")
+            ort(x.get("bei"), f"{wo}: {x['name']}", frei=True)
+        return [f"{x['name']}: {s['ja'] if x.get('gut') else s['nein']}. {x['text']}" for x in s["dinge"]]
+    if s["art"] == "fangen":
+        for x in paarliste("faellt", 6, 16):
+            if len(txt(x.get("text"), f"{wo}: faellt: 'text'")) > 16:
+                fail(f"{wo}: '{x['text']}' is too long to fall (at most 16 characters)")
+        return ["Richtig: " + ", ".join(x["text"] for x in s["faellt"] if x.get("gut")),
+                "Falsch: " + ", ".join(x["text"] for x in s["faellt"] if not x.get("gut"))]
+    if s["art"] == "verbinden":
+        txt(s.get("fertig"), f"{wo}: 'fertig'")
+        for x in paarliste("paare", 3, 6):
+            if not isinstance(x, list) or len(x) != 2:
+                fail(f"{wo}: every entry of 'paare' is [left, right]")
+            for t in x:
+                txt(t, f"{wo}: paare")
+        return [f"{a} – {b}" for a, b in s["paare"]]
+    fail(f"{wo}: unknown 'art' (sammeln, fangen, verbinden)")
 
 
 def abenteuer_html(path, block, vorleser=None):
@@ -354,27 +393,62 @@ def abenteuer_html(path, block, vorleser=None):
         fail(quelle, "must be 'key: value' lines")
     for key in ("titel", "einleitung"):
         txt(d.get(key), f"'{key}'")
-    if d.get("wetter", "regen") not in ("regen", "schnee"):
-        fail(quelle, "'wetter' must be regen or schnee")
     ende = d.get("ende")
     if not isinstance(ende, dict):
         fail(quelle, "'ende' needs titel (headline at the end), ort (e.g. \"im Büro\") and alle (all secrets found)")
     for key in ("titel", "ort", "alle"):
         txt(ende.get(key), f"ende: '{key}'")
-    karte = d.get("karte")
-    if not isinstance(karte, list) or len(karte) < 5 or not all(isinstance(z, str) and len(z) == len(karte[0]) for z in karte):
-        fail(quelle, "'karte' needs at least 5 rows of the same length")
-    if set("".join(karte)) - KACHELN:
-        fail(quelle, f"'karte': unknown letters {sorted(set(''.join(karte)) - KACHELN)}")
+    # places: "orte" ({id: {titel, wann, karte, start, …}}), or one place with karte, start and wetter at the top
+    orte = d.pop("orte", None)
+    if orte is None:
+        orte = {"spielfeld": {"titel": d["titel"], "karte": d.pop("karte", None), "start": d.pop("start", None), "wetter": d.pop("wetter", "regen"),
+                              "jahreszeit": "sommer"}}
+        orte["spielfeld"]["jahreszeit"] = "winter" if orte["spielfeld"]["wetter"] == "schnee" else "sommer"
+    if not isinstance(orte, dict) or not orte:
+        fail(quelle, "'orte' needs the places by name")
 
-    def ort(o, wo, frei=False):
+    def ort(o, wo, frei=False, in_ort=None):
+        karte = orte[in_ort or erster]["karte"]
         if not isinstance(o, list) or len(o) != 2 or not all(isinstance(v, int) for v in o) \
                 or not (0 <= o[0] < len(karte[0]) and 0 <= o[1] < len(karte)):
             fail(quelle, f"{wo} must be a place on the map: [column, row], counted from 0")
         if frei and karte[o[1]][o[0]] not in BEGEHBAR:
             fail(quelle, f"{wo} {o} is '{karte[o[1]][o[0]]}', nobody can walk there")
         return o
-    ort(d.get("start"), "'start'", frei=True)
+    erster = next(iter(orte))
+    for oid, o in orte.items():
+        txt(o.get("titel"), f"{oid}: 'titel'")
+        karte = o.get("karte")
+        if not isinstance(karte, list) or len(karte) < 5 or not all(isinstance(z, str) and len(z) == len(karte[0]) for z in karte):
+            fail(quelle, f"'karte' of {oid} needs at least 5 rows of the same length")
+        if set("".join(karte)) - KACHELN:
+            fail(quelle, f"'karte': unknown letters {sorted(set(''.join(karte)) - KACHELN)}")
+        ort(o.get("start"), "'start'", True, oid)
+        o["id"] = oid
+        jahr = o.setdefault("jahreszeit", "sommer")
+        o.setdefault("wetter", {"winter": "schnee", "herbst": "laub"}.get(jahr, "keins"))
+        o.setdefault("licht", "tag")
+        for key, erlaubt in (("jahreszeit", ("winter", "fruehling", "sommer", "herbst")), ("wetter", ("regen", "schnee", "laub", "keins")),
+                             ("licht", ("tag", "abend", "nacht", "dunkel"))):
+            if o[key] not in erlaubt:
+                fail(quelle, f"{oid}: '{key}' must be {', '.join(erlaubt[:-1])} or {erlaubt[-1]}")
+        for t in o.setdefault("tiere", []):
+            if t.get("art") not in ("hund", "katze", "ente"):
+                fail(quelle, f"{oid}: 'tiere' can be hund, katze or ente")
+            ort(t.get("von"), f"{oid}: tiere 'von'", in_ort=oid)
+            ort(t.get("bis"), f"{oid}: tiere 'bis'", in_ort=oid)
+        for v in o.setdefault("verkehr", []):
+            if v.get("art") not in ("rad", "auto") or v.get("richtung") not in ("links", "rechts") or not isinstance(v.get("reihe"), int) \
+                    or not 0 < v["reihe"] < len(karte) - 1:
+                fail(quelle, f"{oid}: 'verkehr' needs art (rad, auto), reihe (row, not the first or last) and richtung (links, rechts)")
+            v.setdefault("tempo", 4)
+            v.setdefault("abstand", 9)
+            if v["reihe"] == o["start"][1]:
+                fail(quelle, f"{oid}: nobody can start in the middle of the traffic")
+        if any(set(karte[v["reihe"]]) & set(BEGEHBAR) for v in o["verkehr"]):  # people have to cross it
+            txt(o.get("warnung"), f"{oid}: 'warnung' (what one reads at the edge of the lane)")
+            if not isinstance(o.get("klingeln"), list) or not o["klingeln"]:
+                fail(quelle, f"{oid}: 'klingeln' needs a list of lines for a crash")
 
     def liste(key, von, bis):
         x = d.get(key)
@@ -391,14 +465,17 @@ def abenteuer_html(path, block, vorleser=None):
             txt(h.get(key), f"helden: '{key}'")
         aussehen(h.get("aussehen"), h["name"])
     personen = {}
-    for p in liste("personen", 1, 12):
+    for p in liste("personen", 1, 24):
         pid = txt(p.get("id"), "personen: 'id'")
-        for key in ("name", "nebenbei"):
-            txt(p.get(key), f"{pid}: '{key}'")
+        txt(p.get("name"), f"{pid}: 'name'")
+        for t in p["nebenbei"] if isinstance(p.get("nebenbei"), list) and p["nebenbei"] else [p.get("nebenbei")]:
+            txt(t, f"{pid}: 'nebenbei'")
         if "aussehen" in p:
             aussehen(p["aussehen"], pid)
-        ort(p.get("steht"), f"{pid}: 'steht'", frei="aussehen" in p)
-        ort(p.get("treff"), f"{pid}: 'treff'", frei=True)
+        if p.setdefault("ort", erster) not in orte:
+            fail(quelle, f"{pid}: unknown 'ort': {p['ort']}")
+        ort(p.get("steht"), f"{pid}: 'steht'", "aussehen" in p, p["ort"])
+        ort(p.get("treff"), f"{pid}: 'treff'", True, p["ort"])
         personen[pid] = p
     szenen = liste("szenen", 2, 20)
     ids = [txt(s.get("id"), "szenen: 'id'") for s in szenen]
@@ -412,15 +489,24 @@ def abenteuer_html(path, block, vorleser=None):
             txt(s.get(key), f"{wo}: '{key}'")
         if not re.fullmatch(r"\d{1,2}:\d\d", str(s.get("uhr", ""))):
             fail(quelle, f"{wo}: 'uhr' must be a time in quotes, e.g. \"8:10\"")
+        hier = s.setdefault("ort", personen[s["bei"]]["ort"])
+        if hier not in orte:
+            fail(quelle, f"{wo}: unknown 'ort': {hier}")
+        if hier != personen[s["bei"]]["ort"] and s["bei"] not in (s.get("plaetze") or {}):
+            fail(quelle, f"{wo}: {s['bei']} is not in {hier}; name the place under 'plaetze'")
         for pid, o in (s.get("plaetze") or {}).items():
             if pid not in personen:
                 fail(quelle, f"{wo}: 'plaetze' names an unknown person: {pid}")
-            ort(o, f"{wo}: place of {pid}", frei=True)
+            ort(o, f"{wo}: place of {pid}", True, hier)
         if "treff" in s:
-            ort(s["treff"], f"{wo}: 'treff'", frei=True)
+            ort(s["treff"], f"{wo}: 'treff'", True, hier)
         if "knopf" in s:
             txt(s["knopf"], f"{wo}: 'knopf'")
-        antworten = s.get("antworten")
+        if "art" in s:  # a task instead of a talk
+            s["lesen"] = aufgabe_pruefen(s, wo, txt, lambda o, w, frei: ort(o, w, frei, hier), lambda t: fail(quelle, t))
+            if not isinstance(s.get("wirkung"), list) or len(s["wirkung"]) != 3 or not all(isinstance(t, str) and t.strip() for t in s["wirkung"]):
+                fail(quelle, f"{wo}: 'wirkung' needs three reactions: for 0, 1 and 2 points")
+        antworten = s.get("antworten") if "art" not in s else [{"punkte": 2 - n, "text": "–", "wirkung": s["wirkung"][2 - n]} for n in range(3)]
         if not isinstance(antworten, list) or len(antworten) != 3 or sorted(a.get("punkte", -1) for a in antworten) != [0, 1, 2]:
             fail(quelle, f"{wo}: needs 3 'antworten' worth 2, 1 and 0 points")
         for a in antworten:
@@ -435,7 +521,7 @@ def abenteuer_html(path, block, vorleser=None):
         s = szenen[i]
         danach = s.get("weiter") or (ids[i + 1] if i + 1 < len(ids) else "ende")
         wege = [(a["punkte"] + beste[a.get("weiter") or danach][0], (a["punkte"] == 2) + beste[a.get("weiter") or danach][1])
-                for a in s["antworten"]]
+                for a in s.get("antworten", [{"punkte": 2}])]
         beste[s["id"]] = (max(w[0] for w in wege), max(w[1] for w in wege))
     d["punkte_max"], d["saetze_max"] = beste[ids[0]]
     stufen = liste("stufen", 2, 8)
@@ -446,54 +532,96 @@ def abenteuer_html(path, block, vorleser=None):
         txt(s.get("name"), "stufen: 'name'")
         txt(s.get("text"), "stufen: 'text'")
     for e in liste("entdeckungen", 0, 12):
-        ort(e.get("bei"), f"entdeckungen: {e.get('name')}")
+        if e.setdefault("ort", erster) not in orte:
+            fail(quelle, f"entdeckungen: unknown 'ort': {e['ort']}")
+        ort(e.get("bei"), f"entdeckungen: {e.get('name')}", in_ort=e["ort"])
         txt(e.get("name"), "entdeckungen: 'name'")
         txt(e.get("text"), "entdeckungen: 'text'")
     d["begehbar"] = BEGEHBAR
+    # side quests: somebody asks for help ("bitte"), the thing lies at "bei" (or is handed over at once), "an" gets it
+    for q in d.setdefault("nebenaufgaben", []):
+        wo = f"nebenaufgabe '{q.get('id')}'"
+        q.setdefault("an", q.get("von"))
+        for key in ("von", "an"):
+            if q[key] not in personen:
+                fail(quelle, f"{wo}: '{key}' must be one of {', '.join(personen)}")
+        for key in ("id", "titel", "bitte", "wartet", "dank", "ding"):
+            txt(q.get(key), f"{wo}: '{key}'")
+        if q.get("bild") not in DINGE:
+            fail(quelle, f"{wo}: 'bild' must be one of {', '.join(sorted(DINGE))}")
+        if "bei" in q:
+            txt(q.get("fund"), f"{wo}: 'fund'")
+            q.setdefault("ort", personen[q["von"]]["ort"])
+            ort(q["bei"], wo, True, q["ort"])
+    if "epilog" in ende:
+        txt(ende.get("spaeter"), "ende: 'spaeter' (headline, e.g. \"Ein Jahr später …\")")
+        for x in ende["epilog"]:
+            if x.get("szene") not in ids and not isinstance(x.get("aufgaben"), int):
+                fail(quelle, f"ende: epilog: 'szene' must be a scene, or 'aufgaben' a number of side quests: {x.get('szene')}")
+            txt(x.get("gut"), "ende: epilog: 'gut'")
 
-    # every scene and every discovery can be reached on foot from the start
-    def erreichbar(steht):
+    # every scene, thing and discovery can be reached on foot from the start of its place
+    def erreichbar(oid, steht):
+        karte = orte[oid]["karte"]
         frei = lambda x, y: 0 <= y < len(karte) and 0 <= x < len(karte[0]) and karte[y][x] in BEGEHBAR and (x, y) not in steht
-        offen, da = [tuple(d["start"])], {tuple(d["start"])}
+        offen, da = [tuple(orte[oid]["start"])], {tuple(orte[oid]["start"])}
         while offen:
             x, y = offen.pop()
             neu = {n for n in ((x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)) if frei(*n)} - da
             da |= neu
             offen += neu
         return da
-    steht = {pid: tuple(p["steht"]) for pid, p in personen.items() if "aussehen" in p}
-    for i, s in enumerate(szenen):
-        steht.update({pid: tuple(o) for pid, o in (s.get("plaetze") or {}).items()})
-        da = erreichbar(set(steht.values()))
-        if tuple(s.get("treff") or personen[s["bei"]]["treff"]) not in da:
-            fail(quelle, f"scene '{s['id']}': nobody can walk to {personen[s['bei']]['name']}, the way is blocked")
-        for e in d["entdeckungen"] if i == 0 else []:
-            x, y = e["bei"]
-            if not {(x, y + 1), (x - 1, y), (x + 1, y), (x, y - 1)} & da:
-                fail(quelle, f"entdeckungen: nobody can get close to {e['name']}")
+    for s in szenen:
+        plaetze = s.get("plaetze") or {}
+        da = erreichbar(s["ort"], {tuple(plaetze.get(pid) or p["steht"]) for pid, p in personen.items()
+                                   if "aussehen" in p and (pid in plaetze or p["ort"] == s["ort"])})
+        wer = personen[s["bei"]]
+        if tuple(s.get("treff") or wer["treff"]) not in da:
+            fail(quelle, f"scene '{s['id']}': nobody can walk to {wer['name']}, the way is blocked")
+        for x in s.get("dinge", []):
+            if tuple(x["bei"]) not in da:
+                fail(quelle, f"scene '{s['id']}': nobody can walk to {x['name']}, the way is blocked")
+    for q in d["nebenaufgaben"]:
+        if "bei" in q and tuple(q["bei"]) not in erreichbar(q["ort"], {tuple(p["steht"]) for p in personen.values() if "aussehen" in p and p["ort"] == q["ort"]}):
+            fail(quelle, f"nebenaufgabe '{q['id']}': nobody can walk to it, the way is blocked")
+    for e in d["entdeckungen"]:
+        da = erreichbar(e["ort"], {tuple(p["steht"]) for p in personen.values() if "aussehen" in p and p["ort"] == e["ort"]})
+        x, y = e["bei"]
+        if not {(x, y + 1), (x - 1, y), (x + 1, y), (x, y - 1)} & da:
+            fail(quelle, f"entdeckungen: nobody can get close to {e['name']}")
 
     held = d["helden"][0]
     def lesbar(t):
         for key in ("name", "vorname", "anrede"):
             t = t.replace("{" + key + "}", held[key])
         return "<br>".join(esc(z) for z in t.split("\n"))
-    text = ""
+    text, wo_zuletzt = "", None
     for s in szenen:
         satz = s["satz"]
         url = vorleser.audio(satz) if vorleser else None
         ton = f' data-audio="{url}"' if url else ""
         knopf = (f'<button type="button" class="vorlesen" data-satz="{s["id"]}" data-text="{esc(satz)}"{ton} '
                  f'aria-label="{esc(satz)} vorlesen" title="Vorlesen" hidden>{LAUTSPRECHER}</button>')
-        antworten = "".join(f'<li>{lesbar(a["text"])}<br><span class="hinweis">{lesbar(a["wirkung"])}</span></li>'
+        frage = "Was sagen oder tun Sie? (die beste Antwort steht oben)" if "art" not in s else lesbar(s["frage"])
+        antworten = "".join(f"<li>{lesbar(t)}</li>" for t in s.pop("lesen")) if "art" in s else "".join(f'<li>{lesbar(a["text"])}<br><span class="hinweis">{lesbar(a["wirkung"])}</span></li>'
                             for a in sorted(s["antworten"], key=lambda a: -a["punkte"]))
+        if s["ort"] != wo_zuletzt and len(orte) > 1:
+            wo_zuletzt = s["ort"]
+            text += (f'</ol><p class="ab-kapitel"><strong>{esc(orte[wo_zuletzt]["titel"])}</strong>'
+                     + (f' ({esc(orte[wo_zuletzt]["wann"])})' if orte[wo_zuletzt].get("wann") else "") + "</p><ol>")
         text += (f'<li><p><strong>{s["uhr"]} Uhr, {esc(personen[s["bei"]]["name"])}.</strong> {lesbar(s["auftrag"])}</p>'
-                 f'<p>{lesbar(s["text"])}</p><p>Was sagen oder tun Sie? (die beste Antwort steht oben)</p><ul>{antworten}</ul>'
+                 f'<p>{lesbar(s["text"])}</p><p>{frage}</p><ul>{antworten}</ul>'
                  f'<p><strong>Merken Sie sich:</strong> {esc(s["merke"])}</p><p>„{esc(satz)}“ {knopf}</p></li>')
+    if ende.get("epilog"):
+        text += (f'<li><p><strong>{esc(ende["spaeter"])}</strong> (so endet es, wenn alles gut geht)</p><ul>'
+                 + "".join(f"<li>{lesbar(x['gut'])}</li>" for x in ende["epilog"]) + "</ul></li>")
+    d["orte"] = list(orte.values())
     daten = esc(json.dumps(d, ensure_ascii=False, separators=(",", ":")))
+    text = f"<ol>{text}</ol>".replace("<ol></ol>", "")
     return (f'<div class="abenteuer" data-abenteuer="{daten}"><p class="ab-titel">{esc(d["titel"])}</p>'
             '<div class="ab-spiel" hidden></div>'
             '<noscript><p class="hinweis">Für das Spiel muss JavaScript eingeschaltet sein. Die Geschichte können Sie auch lesen:</p></noscript>'
-            f'<details class="ab-textfassung"><summary>Die ganze Geschichte als Text lesen</summary><ol>{text}</ol></details></div>')
+            f'<details class="ab-textfassung"><summary>Die ganze Geschichte als Text lesen</summary>{text}</details></div>')
 
 
 def uhr_html(path, d):
@@ -1006,7 +1134,7 @@ def layout(title, active, main, description="", scripts=(), noindex=False, farbe
     if 'class="hilfesprache"' in main:
         scripts = (*scripts, "worttipps.js")  # before the game, which asks it for translations
     if 'class="abenteuer"' in main:
-        scripts = (*scripts, "abenteuer.js")
+        scripts = (*scripts, "abenteuer-bilder.js", "abenteuer-spiele.js", "abenteuer.js")
     script_tags = "".join(f'<script src="{asset(s)}"></script>'
                           for s in ("kern.js", "hinweis.js", "animation.js", *scripts))
     return f"""<!doctype html>
@@ -1237,6 +1365,7 @@ def pruefe_standard(x):
         (x["worttipps"], "'worttipps: true' (tips on words, help languages)"),
         (x.get("nummern", True), "'abschnittsnummern: true'"),
         (len(arten) >= 3, f"at least 3 kinds of activities (found: {', '.join(sorted(arten)) or 'none'})"),
+        ('class="abenteuer"' in body, "an own game (```abenteuer)"),
         (len(andere) >= 2, "links to at least 2 other lessons in the text"),
         ("<img " in body, "an own drawing"),
         (x["body_lehrer"].count('<div class="notiz">') >= 3, "at least 3 teacher notes"),

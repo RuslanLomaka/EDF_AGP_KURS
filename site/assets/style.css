@@ -1029,6 +1029,13 @@ button[data-u]::after { content: attr(data-u); display: block; width: 100%; font
 .ab-welt:focus { outline: none; }
 .ab-welt:focus-visible { outline: 3px solid var(--ton); outline-offset: -3px; }
 .ab-schild { position: absolute; transform: translateX(-50%); padding: 0.2rem 0.5rem; border-radius: 6px; background: rgb(22 26 46 / 0.88); color: #ffffff; font-size: 0.8rem; font-weight: 650; line-height: 1.2; white-space: nowrap; pointer-events: none; }
+.ab-ort { position: absolute; top: 0.4rem; left: 0.4rem; padding: 0.2rem 0.55rem; border-radius: 6px; background: rgb(22 26 46 / 0.78); color: #ffffff; font-size: 0.78rem; font-weight: 650; line-height: 1.25; pointer-events: none; }
+.ab-vorhang { position: absolute; inset: 0; display: grid; place-content: center; gap: 0.5rem; padding: 1rem; text-align: center; line-height: 1.2; background: #14172b; color: #ffffff; pointer-events: none; animation: ab-vorhang 2.2s both; }
+.ab-vorhang[hidden], .ab-ort[hidden], .abenteuer[data-modus="spiel"] .ab-ort { display: none; }
+.ab-vorhang small { font-size: 0.95rem; font-weight: 650; color: #ffd34d; }
+.ab-vorhang strong { font-size: clamp(1.3rem, 5vw, 2rem); }
+@keyframes ab-vorhang { 0%, 72% { opacity: 1; } 100% { opacity: 0; } }
+.abenteuer[data-modus="spiel"] .ab-welt { touch-action: none; cursor: ew-resize; }
 .ab-feld { margin-top: 0.8rem; }
 .ab-auftrag { font-size: 1.08rem; font-weight: 650; }
 .ab-tipp { font-size: 0.9rem; color: var(--muted); }
@@ -1070,9 +1077,33 @@ button[data-u]::after { content: attr(data-u); display: block; width: 100%; font
 .ab-satz { margin: 0.7rem 0; padding: 0.7rem 1rem; border: 2px dashed var(--ton); border-radius: 12px; background: var(--card); }
 .ab-satz small { color: var(--muted); font-weight: 650; }
 .ab-satz p { margin: 0.15rem 0 0; }
+.ab-rand { margin-bottom: 0.8rem; padding: 0.7rem 1rem; border: 2px solid #d99a00; border-radius: 12px; background: var(--warn-bg); }
+.ab-rand p { margin: 0 0 0.5rem; }
+.ab-stoss { animation: ab-wackeln 0.4s; }
+@keyframes ab-wackeln { 25% { transform: translateX(-6px); } 50% { transform: translateX(5px); } 75% { transform: translateX(-3px); } }
+.ab-dingbild { flex: none; width: 5.5rem; height: 5.5rem; padding: 0.4rem; border-radius: 12px; background: var(--ton-soft); image-rendering: pixelated; }
+.ab-drin { padding: 0.45rem 0.8rem; border-radius: 10px; background: var(--ton-soft); }
+.ab-spiel .ab-zettel { width: fit-content; margin: 0.8rem 0; padding: 0.7rem 1.4rem; border: 2px solid var(--control); border-radius: 4px; background: #fffdf2; color: #241c33; font-size: 1.5rem; font-weight: 750; }
+.ab-kabel { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2.5rem, 14vw, 7rem); margin: 0.8rem 0; padding: 0.8rem; border-radius: 12px; background: #2b2e3a; }
+.ab-kabel svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.ab-kabel path { fill: none; stroke-width: 6; stroke-linecap: round; }
+.ab-klemmen { display: grid; gap: 0.6rem; }
+.ab-klemme { min-height: 3.2rem; padding: 0.4rem 0.7rem; font: inherit; font-weight: 650; line-height: 1.25; text-align: left; color: #1b1e2b; background: #eef0f6; border: 0; border-right: 8px solid #b0722f; border-radius: 8px; cursor: pointer; overflow-wrap: anywhere; hyphens: auto; }
+.ab-r { border-right: 0; border-left: 8px solid #b0722f; }
+.ab-klemme.gewaehlt { background: #ffe08a; }
+.ab-klemme.fest { border-color: var(--kabel); background: #d9f2e0; cursor: default; }
+.ab-klemme:focus-visible { outline: 3px solid #ffd34d; outline-offset: 2px; }
+.funkt { animation: ab-funkt 0.5s; }
+@keyframes ab-funkt { 0%, 40% { background: #ffd34d; } 20%, 60% { background: #2b2e3a; } }
 .ab-saetze { display: grid; gap: 0.5rem; }
 .ab-saetze .ab-satz { margin: 0; }
 .ab-aufstieg { font-weight: 750; font-size: 1.1rem; color: var(--ton); }
+.ab-epilog { margin: 1rem 0; padding: 0.8rem 1.1rem; border-radius: 12px; background: var(--ton-soft); }
+.ab-epilog p { padding-left: 1.7rem; }
+.ab-epilog p::before { content: "🌱"; float: left; margin-left: -1.7rem; }
+.ab-epilog p.ab-gut::before { content: "🌳"; }
+.ab-epilog .ab-urteil { padding-left: 0; }
+.ab-epilog .ab-urteil::before { content: none; }
 .ab-ergebnis { font-weight: 700; color: var(--ton); }
 .ab-textfassung { margin-top: 0.9rem; font-size: 0.95rem; }
 .ab-textfassung > ol > li { margin-bottom: 1.2rem; }

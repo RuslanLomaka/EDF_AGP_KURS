@@ -3,8 +3,10 @@
 //   1. every page on a phone and on the board: no JavaScript errors, nothing wider than the phone screen
 //   2. every exercise can be solved; every prompt is copied with the filled-in gaps
 //   3. tips on words: every help language loads, a tip opens
-//   4. every game: played with the best answers and with "wrong first, then right", all discoveries can be tapped
+//   4. every game (spiel.cjs): with the best answers, all discoveries and side quests; with "wrong first, then right" on a
+//      phone; and once with all movement (walking, traffic, falling things)
 const { chromium } = require('playwright');
+const { spiele: spieleSpiel } = require('./spiel.cjs');
 const fs = require('fs'), http = require('http'), path = require('path');
 const ROOT = path.join(__dirname, '..', 'dist');
 const TYP = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.json': 'application/json', '.mp3': 'audio/mpeg' };
@@ -126,41 +128,21 @@ async function verteilt(liste, n, tu) {  // n pages at the same time
 
   // 4. games
   const spiele = oeffentlich.filter(s => s.html.includes('data-abenteuer="'));
-  for (const s of spiele) {
-    const spielen = async (art, reihe, sammeln) => {
-      const c = await kontext(art), p = await auf(c, s.url);
+  // the clock of the pictures runs three times as fast, so that the version with movement does not take minutes
+  const schnell = () => { const r = window.requestAnimationFrame.bind(window); window.requestAnimationFrame = f => r(t => f(t * 3)); };
+  await Promise.all(spiele.flatMap(s => {
+    const spielen = async (art, wie, flott) => {
+      const c = await kontext(art);
+      if (flott) await c.addInitScript(schnell);
+      const p = await auf(c, s.url), f = [];
+      p.setDefaultTimeout(12000);
       const d = await p.locator('[data-abenteuer]').evaluate(e => JSON.parse(e.dataset.abenteuer));
-      const held = d.helden[1], fuell = t => T(t.replace(/\{(name|vorname|anrede)\}/g, (_, k) => held[k]));
-      await p.locator('.ab-held').nth(1).click();
-      for (const e of sammeln ? d.entdeckungen : []) {
-        const [x, y] = await p.evaluate(([x, y, sp, ze]) => {
-          const r = document.querySelector('.ab-welt').getBoundingClientRect();
-          return [r.left + (x + 0.5) * r.width / sp, r.top + (y + 0.5) * r.height / ze];
-        }, [...e.bei, d.karte[0].length, d.karte.length]);
-        await p.mouse.move(x, y); await p.waitForTimeout(60); await p.mouse.click(x, y);
-        const t = await p.locator('.ab-fund .ab-urteil').textContent({ timeout: 3000 }).catch(() => '');
-        if (!t.includes(e.name)) { fehler.push(s.url + ' game: discovery cannot be tapped: ' + e.name); continue; }
-        await p.getByRole('button', { name: 'Weiterspielen' }).click();
-      }
-      let id = d.szenen[0].id;
-      for (let n = 0; id !== 'ende' && n < 30; n++) {
-        const sz = d.szenen.find(x => x.id === id);
-        await p.locator('.ab-feld .ab-knopf').first().click();
-        await p.waitForSelector('.ab-antwort', { timeout: 9000 });
-        for (const punkte of reihe) {
-          const a = sz.antworten.find(x => x.punkte === punkte);
-          const alle = await p.locator('.ab-antwort > span:last-child').allTextContents();
-          await p.locator('.ab-antwort').nth(alle.findIndex(x => T(x) === fuell(a.text))).click();
-          if (punkte !== reihe[reihe.length - 1]) await p.getByRole('button', { name: 'Noch einmal antworten' }).click();
-          else id = a.weiter || sz.weiter || d.szenen[d.szenen.indexOf(sz) + 1].id;
-        }
-        await p.locator('.ab-steuer .ab-knopf', { hasText: 'Weiter' }).click();
-      }
-      await p.locator('.ab-ergebnis').waitFor({ timeout: 4000 });
+      await spieleSpiel(p, d, { ...wie, fehler: f }).catch(e => f.push('game: ' + e.message.split('\n')[0]));
+      fehler.push(...f.map(t => s.url + ' ' + t));
       await c.close();
     };
-    await Promise.all([spielen(PC, [2], true), spielen(PHONE, [0, 2], false)]).catch(e => fehler.push(s.url + ' game: ' + e.message.split('\n')[0]));
-  }
+    return [spielen(PC, { entdecke: true }), spielen(PHONE, { reihe: [0, 2] }), spielen({ ...PC, reducedMotion: 'no-preference' }, {}, true)];
+  }));
   console.log(spiele.length + ' game(s) played');
 
   await b.close();

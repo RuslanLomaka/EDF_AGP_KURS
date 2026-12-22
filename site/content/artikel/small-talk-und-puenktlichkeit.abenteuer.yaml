@@ -25,7 +25,7 @@ karte:
 start: [2, 9]
 helden:
   - {name: "Olena Kovalenko", vorname: "Olena", anrede: "Frau Kovalenko", aussehen: {haut: "#f1c9a5", haar: "#d8a441", frisur: lang, hemd: "#2f7fd1", hose: "#39406b"}}
-  - {name: "Samir Haddad", vorname: "Samir", anrede: "Herr Haddad", aussehen: {haut: "#c98d5e", haar: "#2b2230", frisur: kurz, bart: true, hemd: "#1c8a5b", hose: "#4a4038"}}
+  - {name: "Marco Bianchi", vorname: "Marco", anrede: "Herr Bianchi", aussehen: {haut: "#efc6a0", haar: "#4b2e22", frisur: locken, bart: true, hemd: "#1c8a5b", hose: "#4a4038"}}
   - {name: "Elif Yildiz", vorname: "Elif", anrede: "Frau Yildiz", aussehen: {haut: "#e0ac7e", haar: "#b23a6b", frisur: tuch, hemd: "#5b4bb5", hose: "#2f3550"}}
   - {name: "Tomasz Nowak", vorname: "Tomasz", anrede: "Herr Nowak", aussehen: {haut: "#f3d0b0", haar: "#7a4b2a", frisur: kurz, brille: true, hemd: "#c2502e", hose: "#39406b"}}
 personen:

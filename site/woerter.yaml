@@ -79,6 +79,17 @@ knoepfe:
   "Weiter": {uk: "Далі", ar: "التالي", fa: "ادامه", tr: "Devam", bg: "Напред", ro: "Mai departe", pl: "Dalej", ku: "Berdewam"}
   "Noch einmal antworten": {uk: "Відповісти ще раз", ar: "أجب مرة أخرى", fa: "دوباره جواب بدهید", tr: "Tekrar cevapla", bg: "Отговори отново", ro: "Răspunde din nou", pl: "Odpowiedz jeszcze raz", ku: "Careke din bersiv bide"}
   "Weiterspielen": {uk: "Грати далі", ar: "تابع اللعب", fa: "ادامهٔ بازی", tr: "Oyuna devam et", bg: "Продължи играта", ro: "Continuă jocul", pl: "Graj dalej", ku: "Lîstikê bidomîne"}
+  "Los geht’s!": {uk: "Почали!", ar: "لنبدأ!", fa: "شروع کنیم!", tr: "Başlayalım!", bg: "Да започваме!", ro: "Să începem!", pl: "Zaczynamy!", ku: "De em dest pê bikin!"}
+  "Überspringen": {uk: "Пропустити", ar: "تخطَّ", fa: "رد شدن", tr: "Atla", bg: "Пропусни", ro: "Sari peste", pl: "Pomiń", ku: "Derbas bike"}
+  "Zum nächsten Ding": {uk: "До наступної речі", ar: "إلى الشيء التالي", fa: "به چیز بعدی", tr: "Sonraki eşyaya", bg: "Към следващото нещо", ro: "La următorul lucru", pl: "Do następnej rzeczy", ku: "Ber bi tiştê din ve"}
+  "Weitersuchen": {uk: "Шукати далі", ar: "تابع البحث", fa: "ادامهٔ جست‌وجو", tr: "Aramaya devam et", bg: "Търси още", ro: "Caută mai departe", pl: "Szukaj dalej", ku: "Lêgerînê bidomîne"}
+  "Fertig!": {uk: "Готово!", ar: "انتهيت!", fa: "تمام شد!", tr: "Bitti!", bg: "Готово!", ro: "Gata!", pl: "Gotowe!", ku: "Qediya!"}
+  "Jetzt losgehen!": {uk: "Іти зараз!", ar: "انطلق الآن!", fa: "حالا بروید!", tr: "Şimdi yürü!", bg: "Тръгни сега!", ro: "Pornește acum!", pl: "Idź teraz!", ku: "Niha bimeşe!"}
+  "Ich helfe gern!": {uk: "Радо допоможу!", ar: "يسعدني أن أساعد!", fa: "با کمال میل کمک می‌کنم!", tr: "Memnuniyetle yardım ederim!", bg: "С удоволствие ще помогна!", ro: "Ajut cu plăcere!", pl: "Chętnie pomogę!", ku: "Bi kêfxweşî alîkarî dikim!"}
+  "Jetzt nicht": {uk: "Не зараз", ar: "ليس الآن", fa: "الان نه", tr: "Şimdi değil", bg: "Не сега", ro: "Nu acum", pl: "Nie teraz", ku: "Niha na"}
+  "Noch einmal versuchen": {uk: "Спробувати ще раз", ar: "حاول مرة أخرى", fa: "دوباره امتحان کنید", tr: "Tekrar dene", bg: "Опитай пак", ro: "Încearcă din nou", pl: "Spróbuj ponownie", ku: "Dîsa biceribîne"}
+  "Fangen": {uk: "Зловити", ar: "التقط", fa: "گرفتن", tr: "Yakala", bg: "Хвани", ro: "Prinde", pl: "Złap", ku: "Bigire"}
+  "Fallen lassen": {uk: "Нехай падає", ar: "دعه يسقط", fa: "بگذار بیفتد", tr: "Bırak düşsün", bg: "Остави да падне", ro: "Lasă să cadă", pl: "Niech spada", ku: "Bila bikeve"}
   "Noch einmal spielen": {uk: "Зіграти ще раз", ar: "العب مرة أخرى", fa: "دوباره بازی کنید", tr: "Tekrar oyna", bg: "Играй отново", ro: "Joacă din nou", pl: "Zagraj jeszcze raz", ku: "Careke din bilîze"}
   "Nächste Uhrzeit": {uk: "Наступний час", ar: "الوقت التالي", fa: "ساعت بعدی", tr: "Sonraki saat", bg: "Следващ час", ro: "Ora următoare", pl: "Następna godzina", ku: "Saeta din"}
   "Neue Runde": {uk: "Новий раунд", ar: "جولة جديدة", fa: "دور جدید", tr: "Yeni tur", bg: "Нов рунд", ro: "Rundă nouă", pl: "Nowa runda", ku: "Gera nû"}

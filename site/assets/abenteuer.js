@@ -1,10 +1,13 @@
-// ```abenteuer: a small role-playing game. The learner picks a character, walks through a pixel world (click, tap or
-// arrow keys) and talks to people; every answer shows a reaction and explains the rule behind it. All graphics are
-// drawn here with rectangles (no image files, no foreign graphics). The content (map, people, scenes) comes from the
-// block in the article, see abenteuer_html in build.py. Nothing is stored: a reload starts the game again.
+// ```abenteuer: a small role-playing game. The learner picks a character, walks through one or more places (click, tap or
+// arrow keys), talks to people and plays small tasks; every answer shows a reaction and explains the rule behind it. The
+// content (places, people, scenes) comes from the block in the article, see abenteuer_html in build.py; the pictures come from
+// abenteuer-bilder.js, the tasks other than talking from abenteuer-spiele.js. Nothing is stored: a reload starts again.
 (function () {
   'use strict';
-  const T = 16;  // one map tile in game pixels
+  const bilder = window.abenteuerBilder;
+  if (!bilder) return;
+  const { T, flaeche, figur, portrait, handyBild, maleWelt, draussen, ding, tier, fahrzeug } = bilder;
+  const DUNKEL = '#241c33';
   const kern = window.kurs || {};
   const ruhig = matchMedia('(prefers-reduced-motion: reduce)');
   const el = (tag, klasse, text) => {
@@ -19,324 +22,7 @@
     b.addEventListener('click', klick);
     return b;
   };
-  const flaeche = (b, h) => {
-    const c = document.createElement('canvas');
-    c.width = b;
-    c.height = h;
-    return c;
-  };
-
-  // ------------------------------------------------------------------ people
-  const DUNKEL = '#241c33';
-  /** Dark outline around everything already drawn: makes small figures readable on any floor. */
-  function umriss(quelle) {
-    const c = flaeche(quelle.width, quelle.height), g = c.getContext('2d');
-    [[1, 0], [-1, 0], [0, 1], [0, -1]].forEach(([x, y]) => g.drawImage(quelle, x, y));
-    g.globalCompositeOperation = 'source-in';
-    g.fillStyle = DUNKEL;
-    g.fillRect(0, 0, c.width, c.height);
-    g.globalCompositeOperation = 'source-over';
-    g.drawImage(quelle, 0, 0);
-    return c;
-  }
-  const schatten = (hex, f) => '#' + [1, 3, 5].map(i => Math.max(0, Math.min(255, Math.round(parseInt(hex.substr(i, 2), 16) * f)))
-    .toString(16).padStart(2, '0')).join('');
-
-  const figurenLager = new Map();
-  /** Walking figure, 18 × 26 game pixels. richtung: unten, oben, links, rechts; schritt: 0 (stands), 1, 2. */
-  function figur(a, richtung, schritt) {
-    const key = JSON.stringify(a) + richtung + schritt;
-    if (figurenLager.has(key)) return figurenLager.get(key);
-    const c = flaeche(18, 26), g = c.getContext('2d');
-    const p = (x, y, b, h, f) => { g.fillStyle = f; g.fillRect(x + 1, y + 1, b, h); };
-    const haut2 = schatten(a.haut, 0.86), hemd2 = schatten(a.hemd, 0.8), haar2 = schatten(a.haar, 0.78);
-    const seite = richtung === 'links' || richtung === 'rechts';
-    const l = schritt === 1 ? 1 : 0, r = schritt === 2 ? 1 : 0;
-    // legs and shoes
-    if (seite) {
-      p(5 - l + r, 19, 3, 4, a.hose);
-      p(8 + l - r, 19, 3, 4, schatten(a.hose, 0.85));
-      p(5 - l + r, 22, 4, 1, DUNKEL);
-      p(8 + l - r, 22, 4, 1, DUNKEL);
-    } else {
-      p(4, 19, 3, 4 - l, a.hose);
-      p(9, 19, 3, 4 - r, a.hose);
-      p(4, 22 - l, 3, 1, DUNKEL);
-      p(9, 22 - r, 3, 1, DUNKEL);
-    }
-    // body and arms
-    if (seite) {
-      p(4, 12, 8, 8, a.hemd);
-      p(4, 18, 8, 2, hemd2);
-      p(6 + l - r, 13, 3, 5, hemd2);
-      p(6 + l - r, 18, 3, 1, a.haut);
-    } else {
-      p(3, 12, 10, 8, a.hemd);
-      p(3, 18, 10, 2, hemd2);
-      p(2, 13, 2, 4 + r, hemd2);
-      p(12, 13, 2, 4 + l, hemd2);
-      p(2, 17 + r, 2, 1, a.haut);
-      p(12, 17 + l, 2, 1, a.haut);
-      if (richtung === 'unten' && a.jacke) { p(7, 12, 2, 7, '#f4f4f8'); p(7, 13, 2, 3, a.jacke); }
-    }
-    // head
-    p(3, 3, 10, 9, a.haut);
-    p(4, 12, 8, 1, haut2);
-    const auge = (x) => { p(x, 7, 1, 2, DUNKEL); };
-    if (richtung === 'unten') {
-      auge(5); auge(10);
-      p(7, 10, 2, 1, schatten(a.haut, 0.7));
-      if (a.brille) { p(4, 7, 3, 1, '#39406b'); p(9, 7, 3, 1, '#39406b'); p(7, 7, 2, 1, '#39406b'); auge(5); auge(10); }
-      if (a.bart) { p(3, 9, 10, 3, a.haar); p(6, 9, 4, 1, a.haut); p(7, 10, 2, 1, haut2); }
-    } else if (seite) {
-      auge(5);
-      p(3, 10, 2, 1, schatten(a.haut, 0.7));
-      if (a.brille) { p(4, 7, 3, 1, '#39406b'); p(7, 7, 5, 1, '#39406b'); auge(5); }
-      if (a.bart) { p(3, 10, 7, 2, a.haar); }
-    }
-    // hair
-    const oben = richtung === 'oben';
-    if (a.frisur === 'tuch') {
-      p(3, 1, 10, 3, a.haar);
-      p(2, 2, 2, 11, a.haar);
-      p(12, 2, 2, 11, a.haar);
-      p(3, 11, 10, 3, a.haar);
-      p(3, 13, 10, 1, haar2);
-      if (oben) { p(3, 1, 10, 13, a.haar); p(3, 10, 10, 1, haar2); }
-      if (seite) { p(8, 2, 6, 11, a.haar); p(9, 6, 1, 6, haar2); }
-    } else if (a.frisur === 'glatze') {
-      p(4, 2, 8, 1, a.haut);
-      p(2, 6, 1, 4, a.haar);
-      p(13, 6, 1, 4, a.haar);
-      if (oben) p(3, 7, 10, 4, a.haar);
-      if (seite) p(9, 6, 4, 4, a.haar);
-    } else {
-      p(3, 1, 10, 4, a.haar);
-      p(2, 2, 1, 5, a.haar);
-      p(13, 2, 1, 5, a.haar);
-      p(4, 1, 5, 1, schatten(a.haar, 1.25));
-      if (richtung === 'unten') { p(3, 4, 4, 1, a.haar); p(11, 4, 2, 2, a.haar); }
-      if (oben) p(3, 1, 10, 10, a.haar);
-      if (seite) { p(8, 2, 6, 6, a.haar); p(4, 4, 3, 1, a.haar); }
-      if (a.frisur === 'lang') {
-        p(2, 4, 2, 10, a.haar);
-        p(12, 4, 2, 10, a.haar);
-        if (oben) { p(2, 4, 12, 11, a.haar); p(5, 8, 1, 6, haar2); p(10, 8, 1, 6, haar2); }
-        if (seite) { p(9, 4, 5, 10, a.haar); p(10, 8, 1, 6, haar2); }
-      }
-      if (a.frisur === 'dutt') { p(6, -1, 4, 3, a.haar); p(7, -1, 2, 1, schatten(a.haar, 1.25)); }
-      if (a.frisur === 'locken') { p(1, 3, 2, 5, a.haar); p(13, 3, 2, 5, a.haar); p(4, 0, 3, 1, a.haar); p(9, 0, 3, 1, a.haar); }
-    }
-    let fertig = umriss(c);
-    if (richtung === 'rechts') {  // drawn facing left; mirror it
-      const s = flaeche(18, 26), sg = s.getContext('2d');
-      sg.translate(18, 0);
-      sg.scale(-1, 1);
-      sg.drawImage(fertig, 0, 0);
-      fertig = s;
-    }
-    figurenLager.set(key, fertig);
-    return fertig;
-  }
-
-  /** Portrait for the dialogue, 48 × 48. miene: neutral, froh, verwirrt. */
-  function portrait(a, miene) {
-    const c = flaeche(48, 48), g = c.getContext('2d');
-    const p = (x, y, b, h, f) => { g.fillStyle = f; g.fillRect(x, y, b, h); };
-    const haut2 = schatten(a.haut, 0.86), haut3 = schatten(a.haut, 0.7), haar2 = schatten(a.haar, 0.78), haar3 = schatten(a.haar, 1.3);
-    if (a.frisur === 'lang') { p(9, 12, 30, 32, haar2); }
-    if (a.frisur === 'locken') { p(6, 9, 36, 22, haar2); p(8, 6, 32, 28, haar2); }
-    p(7, 40, 34, 8, a.hemd); p(10, 38, 28, 3, a.hemd); p(7, 45, 34, 3, schatten(a.hemd, 0.85));
-    p(20, 33, 8, 7, haut2);
-    if (a.jacke) { p(20, 39, 8, 9, '#f4f4f8'); p(23, 40, 3, 8, a.jacke); }
-    p(13, 11, 22, 23, a.haut); p(12, 14, 24, 16, a.haut); p(15, 34, 18, 2, a.haut); p(17, 35, 14, 1, haut2);
-    if (a.frisur !== 'tuch') { p(10, 20, 2, 6, haut2); p(36, 20, 2, 6, haut2); }
-    const y = 20;
-    [17, 27].forEach((x, i) => {
-      p(x, y, 5, 4, '#ffffff');
-      p(x + 2, y, 2, 4, DUNKEL);
-      p(x + 2, y, 1, 1, '#ffffff');
-      if (miene === 'froh') p(x, y + 3, 5, 1, haut2);
-      p(x, miene === 'verwirrt' && i ? 14 : miene === 'verwirrt' ? 17 : 16, 5, 1, a.frisur === 'tuch' ? '#4a3527' : haar2);
-    });
-    p(23, 24, 2, 3, haut3);
-    p(14, 26, 3, 2, schatten(a.haut, 0.93)); p(31, 26, 3, 2, schatten(a.haut, 0.93));
-    if (a.bart) { p(13, 26, 3, 7, a.haar); p(32, 26, 3, 7, a.haar); p(14, 30, 20, 6, a.haar); p(18, 27, 12, 2, a.haar); }
-    if (miene === 'froh') { p(19, 29, 10, 1, '#7a2e3a'); p(20, 30, 8, 2, '#ffffff'); p(21, 32, 6, 1, '#7a2e3a'); }
-    else if (miene === 'verwirrt') { p(22, 30, 4, 3, '#7a2e3a'); }
-    else { p(20, 30, 8, 1, '#7a2e3a'); p(28, 29, 1, 1, '#7a2e3a'); }
-    if (a.brille) {
-      g.strokeStyle = '#39406b';
-      g.strokeRect(15.5, 18.5, 8, 7);
-      g.strokeRect(25.5, 18.5, 8, 7);
-      p(23, 21, 3, 1, '#39406b');
-    }
-    if (a.frisur === 'tuch') {
-      p(11, 5, 26, 8, a.haar); p(9, 8, 5, 30, a.haar); p(34, 8, 5, 30, a.haar); p(13, 34, 22, 6, a.haar); p(11, 38, 26, 5, a.haar);
-      p(14, 5, 14, 1, haar3); p(13, 12, 22, 1, haar2); p(12, 40, 24, 1, haar2); p(13, 13, 1, 20, haar2); p(34, 13, 1, 20, haar2);
-    } else if (a.frisur === 'glatze') {
-      p(15, 9, 18, 2, a.haut); p(18, 9, 8, 1, schatten(a.haut, 1.12)); p(10, 16, 3, 8, a.haar); p(35, 16, 3, 8, a.haar);
-    } else {
-      p(13, 6, 22, 7, a.haar); p(11, 9, 4, 11, a.haar); p(33, 9, 4, 11, a.haar); p(15, 6, 11, 1, haar3); p(17, 8, 7, 1, haar3);
-      p(13, 13, 11, 2, a.haar); p(29, 13, 6, 1, a.haar);
-      if (a.frisur === 'lang') { p(9, 14, 5, 28, a.haar); p(34, 14, 5, 28, a.haar); p(11, 20, 1, 20, haar2); p(36, 20, 1, 20, haar2); }
-      if (a.frisur === 'dutt') { p(18, 0, 12, 7, a.haar); p(20, 0, 6, 1, haar3); p(18, 6, 12, 1, haar2); }
-      if (a.frisur === 'locken') { p(8, 8, 6, 6, a.haar); p(34, 8, 6, 6, a.haar); p(14, 3, 8, 5, a.haar); p(25, 3, 9, 5, a.haar); p(7, 16, 5, 7, a.haar); p(36, 16, 5, 7, a.haar); }
-    }
-    return umriss(c);
-  }
-
-  /** The two "people" that are things: the phone at the bus stop. */
-  function handyBild() {
-    const c = flaeche(48, 48), g = c.getContext('2d');
-    const p = (x, y, b, h, f) => { g.fillStyle = f; g.fillRect(x, y, b, h); };
-    p(14, 3, 20, 42, '#2f3550'); p(16, 7, 16, 32, '#dff1ff'); p(21, 41, 6, 2, '#6b7391'); p(20, 4, 8, 1, '#6b7391');
-    p(18, 10, 12, 6, '#ffffff'); p(19, 12, 8, 1, '#d92d20'); p(19, 14, 10, 1, '#8a94ad');
-    p(18, 19, 12, 9, '#f6c445'); p(19, 21, 4, 3, '#dff1ff'); p(25, 21, 4, 3, '#dff1ff'); p(20, 27, 2, 2, DUNKEL); p(26, 27, 2, 2, DUNKEL);
-    p(18, 32, 12, 4, '#15803d');
-    return umriss(c);
-  }
-
-  // ------------------------------------------------------------------ the world
-  const zufall = (x, y) => { const n = Math.sin(x * 127.1 + y * 311.7) * 43758.5453; return n - Math.floor(n); };
-
-  const WAND = 'WFUwT';  // tiles drawn as the front of a wall
-
-  /** Draws every tile once into one big picture. karte: rows of characters, see KACHELN in build.py. */
-  function maleWelt(karte, schnee) {
-    const h = karte.length, b = karte[0].length;
-    const c = flaeche(b * T, h * T), g = c.getContext('2d');
-    const an = (x, y) => (karte[y] || '')[x] || '#';
-    const boden = (x, y) => {  // which floor lies under an object: the floor of the nearest free neighbour
-      const z = an(x, y);
-      if ('.,:gps'.includes(z)) return z;
-      if (z === 'D') return '.';
-      for (const [dx, dy] of [[0, 1], [-1, 0], [1, 0], [0, -1], [-2, 0], [2, 0], [0, 2]]) {
-        const n = an(x + dx, y + dy);
-        if ('.,:gps'.includes(n)) return n;
-      }
-      return '.';
-    };
-    for (let y = 0; y < h; y++) {
-      for (let x = 0; x < b; x++) {
-        const X = x * T, Y = y * T, z = an(x, y);
-        const p = (px, py, pb, ph, f) => { g.fillStyle = f; g.fillRect(X + px, Y + py, pb, ph); };
-        if (z === '#') {
-          p(0, 0, 16, 16, '#3a3357');
-          p(0, 0, 16, 1, '#4b4370');
-          continue;
-        }
-        if (WAND.includes(z)) {
-          const innen = an(x, y + 1) !== '.' ? '#d9e2ea' : '#efe3cf';
-          p(0, 0, 16, 16, innen);
-          p(0, 0, 16, 1, '#ffffff');
-          p(0, 13, 16, 3, schatten(innen, 0.72));
-          p(0, 12, 16, 1, schatten(innen, 0.88));
-          if (z === 'F') {
-            p(2, 1, 12, 10, '#7a5a3c'); p(3, 2, 10, 8, '#9cc4dd'); p(3, 7, 10, 3, '#7fa9c4'); p(7, 2, 1, 8, '#7a5a3c'); p(4, 3, 2, 1, '#d8edf8'); p(9, 4, 3, 1, '#d8edf8');
-          } else if (z === 'U') {
-            p(4, 1, 8, 9, DUNKEL); p(5, 2, 6, 7, '#ffffff'); p(8, 3, 1, 3, DUNKEL); p(8, 5, 2, 1, '#d92d20');
-          } else if (z === 'w') {
-            p(0, 1, 16, 10, '#8791a8'); p(0, 2, 16, 8, '#ffffff');
-            if (an(x - 1, y) !== 'w') { p(0, 1, 1, 10, '#8791a8'); p(3, 4, 9, 1, '#2563eb'); p(3, 6, 6, 1, '#2563eb'); p(3, 8, 8, 1, '#a3a9ba'); }
-            else { p(3, 8, 2, 1, '#15803d'); p(5, 6, 2, 3, '#15803d'); p(8, 4, 2, 5, '#15803d'); p(11, 3, 2, 6, '#d99a00'); }
-          } else if (z === 'T') {
-            p(0, 1, 16, 11, '#7a5a3c'); p(0, 2, 16, 8, '#2f6b4f');
-            if (an(x - 1, y) !== 'T') { p(0, 1, 1, 11, '#7a5a3c'); p(3, 4, 1, 4, '#ffffff'); p(2, 5, 1, 1, '#ffffff'); p(6, 5, 3, 1, '#cfe8da'); p(6, 7, 3, 1, '#cfe8da'); p(11, 4, 3, 1, '#ffd34d'); p(11, 6, 2, 1, '#ffd34d'); }
-            else { p(15, 1, 1, 11, '#7a5a3c'); p(2, 4, 8, 1, '#cfe8da'); p(2, 6, 6, 1, '#cfe8da'); p(3, 10, 3, 1, '#ffffff'); p(8, 10, 2, 1, '#ff8f7f'); }
-          }
-          continue;
-        }
-        const u = boden(x, y);
-        if (u === 'g') {
-          p(0, 0, 16, 16, schnee ? '#eef3f8' : '#79b45f');
-          for (let i = 0; i < 5; i++) p(Math.floor(zufall(x + i, y * 3 + i) * 15), Math.floor(zufall(y + i, x * 5 + i) * 14), 1, 2, i % 2 ? (schnee ? '#ffffff' : '#8fc873') : (schnee ? '#c3d3e2' : '#5f9a4a'));
-        } else if (u === 'p') {
-          p(0, 0, 16, 16, '#c4c8d2'); p(0, 0, 16, 1, '#d6d9e1'); p(0, 15, 16, 1, '#a9aebb'); p(y % 2 ? 7 : 15, 0, 1, 16, '#a9aebb');
-        } else if (u === 's') {
-          p(0, 0, 16, 16, '#565c6e');
-          if (an(x, y - 1) !== 's') { p(0, 0, 16, 2, '#e3e6ef'); p(0, 2, 16, 1, '#3e4354'); } else p(x % 2 ? 2 : 0, 12, x % 2 ? 0 : 11, 2, '#e8e2b0');
-        } else if (u === ',') {
-          p(0, 0, 16, 16, '#e9eef1'); p(0, 0, 8, 8, '#d3dde3'); p(8, 8, 8, 8, '#d3dde3');
-        } else if (u === ':') {
-          p(0, 0, 16, 16, '#6d8fb3');
-          for (let i = 0; i < 4; i++) p(Math.floor(zufall(x * 2 + i, y + i) * 16), Math.floor(zufall(y * 2 + i, x + i) * 16), 1, 1, i % 2 ? '#7c9dc0' : '#5f80a4');
-        } else {
-          p(0, 0, 16, 16, '#d6a873');
-          for (let i = 0; i < 4; i++) { p(0, i * 4 + 3, 16, 1, '#bf8f5b'); p(Math.floor(zufall(x, y * 4 + i) * 15), i * 4, 1, 3, '#bf8f5b'); }
-        }
-        if (WAND.includes(an(x, y - 1)) && u !== 'g') { g.fillStyle = 'rgba(36,28,51,0.16)'; g.fillRect(X, Y, 16, 3); }
-        if (an(x - 1, y) === '#' && u !== 'g') { g.fillStyle = 'rgba(36,28,51,0.10)'; g.fillRect(X, Y, 2, 16); }
-
-        if (z === 'D' && an(x, y - 1) === '#' && an(x, y + 1) === '#') {  // entrance in an outside wall
-          p(0, 0, 16, 16, '#8a8fa3'); p(2, 3, 12, 10, '#5f6478'); p(3, 4, 10, 8, '#6d7288'); p(0, 0, 16, 2, '#6b4a2f'); p(0, 14, 16, 2, '#6b4a2f');
-        } else if (z === 'D') {
-          p(0, 0, 1, 16, '#6b4a2f'); p(15, 0, 1, 16, '#6b4a2f');
-        } else if (z === 'c') {
-          p(0, 2, 16, 14, '#8b5e3c'); p(0, 2, 16, 4, '#e8d3b0'); p(0, 6, 16, 1, '#6b4a2f'); p(0, 15, 16, 1, '#5a3d27');
-          if (an(x - 1, y) !== 'c') { p(3, 0, 6, 4, '#2f3550'); p(4, 1, 4, 2, '#9fd3ff'); }
-          if (an(x + 1, y) !== 'c') { p(5, 1, 5, 3, '#d92d20'); p(6, 0, 3, 1, '#ff8f7f'); p(5, 4, 5, 1, '#a01c12'); }
-        } else if (z === 'M') {
-          const links = an(x - 1, y) !== 'M';
-          p(0, 4, 16, 10, '#c98f56'); p(0, 4, 16, 1, '#e3b27d'); p(0, 13, 16, 3, '#8b5e3c');
-          if (links) { p(4, 0, 11, 8, '#2f3550'); p(5, 1, 9, 6, '#8fd0ff'); p(6, 2, 5, 1, '#ffffff'); p(6, 4, 7, 1, '#d8f0ff'); p(8, 8, 3, 2, '#2f3550'); }
-          else { p(2, 6, 7, 5, '#ffffff'); p(3, 7, 5, 1, '#a3a9ba'); p(3, 9, 4, 1, '#a3a9ba'); p(11, 6, 3, 4, '#db2777'); p(14, 7, 1, 2, '#db2777'); }
-        } else if (z === 'S') {
-          p(3, 0, 10, 9, '#3f4a7a'); p(4, 1, 8, 6, '#5a68a8'); p(7, 9, 2, 4, '#2f3550'); p(4, 13, 8, 1, '#2f3550');
-        } else if (z === 't') {
-          p(0, 0, 16, 16, '#a8703f'); p(0, 0, 16, 1, '#c98f56');
-          if (an(x, y - 1) !== 't') p(0, 0, 16, 2, '#dba873');
-          if (an(x, y + 1) !== 't') p(0, 13, 16, 3, '#7d5230');
-          if (an(x - 1, y) !== 't') p(0, 0, 1, 16, '#dba873');
-          if ((x + y) % 2) { p(4, 5, 7, 5, '#ffffff'); p(5, 6, 5, 1, '#a3a9ba'); p(5, 8, 3, 1, '#a3a9ba'); } else { p(6, 5, 4, 4, '#ffffff'); p(7, 6, 2, 2, '#6b4a2f'); p(10, 6, 1, 2, '#ffffff'); }
-        } else if (z === 'K') {
-          p(0, 3, 16, 13, '#f3f5f8'); p(0, 3, 16, 3, '#b9c1cd'); p(0, 15, 16, 1, '#8791a8'); p(7, 7, 1, 8, '#c9d0da');
-          if (an(x - 1, y) !== 'K') { p(3, 0, 10, 6, '#2f3550'); p(4, 1, 3, 2, '#d92d20'); p(8, 1, 4, 1, '#8791a8'); p(6, 4, 4, 2, '#ffffff'); }
-          else { p(3, 1, 3, 4, '#2563eb'); p(8, 1, 3, 4, '#15803d'); p(12, 2, 3, 3, '#d99a00'); }
-        } else if (z === 'Q') {
-          p(1, 0, 14, 16, '#e3e8ee'); p(1, 0, 14, 1, '#ffffff'); p(1, 6, 14, 1, '#8791a8'); p(12, 2, 1, 3, '#8791a8'); p(12, 8, 1, 4, '#8791a8');
-          p(4, 8, 5, 4, '#fde68a'); p(5, 9, 3, 1, '#8b5e3c'); p(3, 2, 2, 2, '#d92d20'); p(1, 15, 14, 1, '#8791a8');
-        } else if (z === 'B') {
-          p(0, 5, 16, 10, '#c98f56'); p(0, 5, 16, 1, '#e3b27d'); p(0, 13, 16, 2, '#8b5e3c');
-          p(3, 3, 10, 6, '#7b4a2a'); p(3, 2, 10, 2, '#ffffff'); p(4, 4, 1, 2, '#ffffff'); p(8, 4, 1, 1, '#ffffff'); p(11, 4, 1, 2, '#ffffff');
-          p(6, -1, 1, 3, '#db2777'); p(9, -1, 1, 3, '#2563eb'); p(6, -2, 1, 1, '#ffd34d'); p(9, -2, 1, 1, '#ffd34d');
-        } else if (z === 'R') {
-          [['#2563eb', 0], ['#d99a00', 4], ['#7b4a2a', 8], ['#565c6e', 12]].forEach(([f, dx]) => { p(dx, 5, 4, 10, f); p(dx, 4, 4, 2, schatten(f, 0.7)); p(dx, 6, 1, 8, schatten(f, 1.25)); });
-        } else if (z === 'P') {
-          p(4, 10, 8, 6, '#c4622d'); p(4, 10, 8, 1, '#e58a55'); p(5, 15, 6, 1, '#8f431b');
-          p(7, 2, 2, 9, '#3f7a34'); p(2, 1, 5, 3, '#4f9a42'); p(9, 0, 5, 3, '#4f9a42'); p(1, 5, 6, 3, '#5fb050'); p(9, 4, 6, 3, '#5fb050'); p(5, -3, 5, 4, '#6cc25c'); p(4, 8, 8, 2, '#3f7a34');
-        } else if (z === 'C') {
-          p(1, 1, 14, 14, '#dfe4ea'); p(1, 1, 14, 3, '#565c6e'); p(3, 2, 5, 1, '#8fd0ff'); p(11, 2, 2, 1, '#d92d20'); p(1, 9, 14, 1, '#a3a9ba'); p(4, 6, 9, 2, '#ffffff'); p(5, 5, 7, 1, '#ffffff'); p(1, 14, 14, 1, '#8791a8');
-        } else if (z === 'H') {
-          p(7, 0, 2, 16, '#6b7391'); p(2, -6, 12, 9, '#15803d'); p(3, -5, 10, 7, '#ffd34d'); p(5, -4, 1, 5, '#15803d'); p(10, -4, 1, 5, '#15803d'); p(6, -2, 4, 1, '#15803d'); p(4, 5, 8, 6, '#ffffff'); p(5, 6, 6, 1, '#8791a8'); p(5, 8, 6, 1, '#8791a8');
-        } else if (z === 'b') {
-          g.strokeStyle = DUNKEL;
-          g.beginPath(); g.arc(X + 4.5, Y + 11, 3.5, 0, 7); g.stroke();
-          g.beginPath(); g.arc(X + 12, Y + 11, 3.5, 0, 7); g.stroke();
-          p(4, 6, 1, 5, '#d92d20'); p(5, 6, 6, 1, '#d92d20'); p(11, 4, 1, 7, '#d92d20'); p(6, 9, 5, 1, '#d92d20'); p(3, 4, 4, 1, DUNKEL); p(10, 3, 4, 1, DUNKEL);
-        } else if (z === 'A') {
-          p(6, 9, 4, 7, '#7b4a2a'); p(6, 9, 1, 7, '#5a3d27');
-          p(1, -4, 14, 13, '#3f7a34'); p(3, -7, 10, 5, '#3f7a34'); p(3, -5, 7, 6, '#4f9a42'); p(5, -4, 3, 2, '#6cc25c'); p(2, 6, 12, 3, '#2f5f27');
-          if (schnee) { p(3, -8, 10, 3, '#ffffff'); p(2, -5, 4, 2, '#ffffff'); p(9, -5, 5, 1, '#ffffff'); p(1, 1, 5, 2, '#ffffff'); p(10, 2, 4, 1, '#ffffff'); }
-        } else if (z === 'k') {  // toy blocks
-          p(1, 8, 6, 7, '#d92d20'); p(1, 8, 6, 1, '#ff8f7f'); p(3, 10, 2, 3, '#ffffff'); p(8, 9, 6, 6, '#2563eb'); p(8, 9, 6, 1, '#8fb4ff'); p(10, 11, 2, 2, '#ffffff');
-          p(4, 2, 6, 6, '#ffd34d'); p(4, 2, 6, 1, '#fff0b3'); p(6, 4, 2, 2, '#8a5a00');
-        } else if (z === 'e') {  // work bench with tools
-          p(0, 4, 16, 9, '#b98550'); p(0, 4, 16, 1, '#e3b27d'); p(1, 13, 3, 3, '#6b4a2f'); p(12, 13, 3, 3, '#6b4a2f'); p(0, 12, 16, 1, '#8b5e3c');
-          if (an(x - 1, y) !== 'e') { p(2, 5, 7, 2, '#8791a8'); p(8, 4, 3, 4, '#3e4354'); p(3, 8, 1, 3, '#d99a00'); p(6, 9, 6, 1, '#d92d20'); p(12, 8, 2, 3, '#565c6e'); }
-          else { p(2, 1, 9, 6, '#d92d20'); p(2, 1, 9, 1, '#ff8f7f'); p(5, -1, 3, 2, '#3e4354'); p(2, 4, 9, 1, '#a01c12'); p(12, 7, 2, 4, '#ffd34d'); p(4, 9, 5, 1, '#8791a8'); }
-        } else if (z === 'G') {  // globe
-          p(3, 12, 10, 2, '#7a5a3c'); p(7, 10, 2, 3, '#7a5a3c'); p(3, 0, 10, 10, '#3b82f6'); p(2, 2, 12, 6, '#3b82f6'); p(4, 1, 4, 3, '#4f9a42'); p(8, 4, 4, 4, '#4f9a42'); p(3, 5, 3, 2, '#4f9a42'); p(5, 1, 2, 1, '#93c5fd'); p(13, 1, 1, 9, '#d99a00');
-        } else if (z === 'y') {  // the big paper cone for the first day at school
-          p(3, 1, 10, 3, '#db2777'); p(4, 0, 3, 1, '#ff9bc8'); p(9, 0, 2, 1, '#ff9bc8'); p(3, 4, 10, 1, '#ffffff');
-          p(3, 5, 10, 2, '#2563eb'); p(4, 7, 8, 2, '#ffd34d'); p(5, 9, 6, 2, '#2563eb'); p(6, 11, 4, 2, '#ffd34d'); p(7, 13, 2, 3, '#2563eb');
-        } else if (z === 'L') {
-          p(7, -8, 2, 24, '#3e4354'); p(4, -11, 8, 4, '#565c6e'); p(5, -8, 6, 2, '#ffe9a3'); p(5, 14, 6, 2, '#3e4354');
-        }
-      }
-    }
-    return c;
-  }
+  const spiele = window.abenteuerSpiele || {};
 
   // ------------------------------------------------------------------ one game
   function starte(box) {
@@ -344,20 +30,52 @@
     try { d = JSON.parse(box.dataset.abenteuer); } catch (e) { return; }
     const spiel = box.querySelector('.ab-spiel');
     if (!spiel || !kern.wegSuche) return;
-    const karte = d.karte, hoehe = karte.length, breite = karte[0].length;
-    const personen = d.personen.map(p => ({ ...p, x: p.steht[0], y: p.steht[1], startPlatz: p.steht, herzen: 0, blick: p.blick || 'unten' }));
-    const person = id => personen.find(p => p.id === id);
+    const alleLeute = d.personen.map(p => ({ ...p, x: p.steht[0], y: p.steht[1], startPlatz: p.steht, startOrt: p.ort, blick: p.blick || 'unten', blickStart: p.blick || 'unten' }));
+    const person = id => alleLeute.find(p => p.id === id);
     const szenen = new Map(d.szenen.map(s => [s.id, s]));
-    const schnee = d.wetter === 'schnee';
-    const welt = maleWelt(karte, schnee);
     const maxPunkte = d.punkte_max;
     const STUFEN = d.stufen;
 
     let held = null, z = null, bildLaeuft = 0, sichtbar = true, zeiger = null, tropfen = [], herzen = [];
+    // the place we are in: its map, its picture, the people and things there
+    let ort = null, karte, hoehe, breite, welt, aussen, personen = [];
+    const gemalt = new Map();
+    const ortVon = s => d.orte.find(o => o.id === (s.ort || person(s.bei).startOrt));
+    /** People stand where the scene wants them ("plaetze"), otherwise at their own place. */
+    function stelleAuf(s) {
+      const hier = ortVon(s);
+      alleLeute.forEach(p => {
+        const platz = (s.plaetze || {})[p.id];
+        p.ort = platz ? hier.id : p.startOrt;
+        const [x, y] = platz || p.startPlatz;
+        if (hier === ort && x === z.x && y === z.y) return;
+        if (hier !== ort) p.blick = p.blickStart;
+        [p.x, p.y] = [x, y];
+      });
+      personen = alleLeute.filter(p => p.ort === hier.id);
+    }
+    function betrete(neu) {
+      ort = neu;
+      karte = ort.karte;
+      hoehe = karte.length;
+      breite = karte[0].length;
+      if (!gemalt.has(ort.id)) gemalt.set(ort.id, { welt: maleWelt(ort), aussen: draussen(karte) });
+      ({ welt, aussen } = gemalt.get(ort.id));
+      [z.x, z.y] = ort.start;
+      Object.assign(z, { px: z.x * T, py: z.y * T, weg: [], danach: null, blick: ort.blick || 'rechts', sicher: ort.start, mut: false, licht: 0 });
+      tropfen = [];
+      herzen = [];
+      zeiger = null;
+    }
     const neuerStand = () => ({
-      x: d.start[0], y: d.start[1], px: d.start[0] * T, py: d.start[1] * T, blick: 'links', weg: [], ziel: null,
-      szene: d.szenen[0].id, modus: 'laufen', punkte: 0, erledigt: 0, saetze: [], entdeckt: new Set(), uhr: d.szenen[0].uhr, zeit: 0, abend: false,
+      x: 0, y: 0, px: 0, py: 0, blick: 'links', weg: [], szene: d.szenen[0].id, modus: 'laufen', punkte: 0, erledigt: 0, saetze: [],
+      entdeckt: new Set(), hilfe: {}, gesagt: {}, ergebnis: {}, uhr: d.szenen[0].uhr, licht: 0, sachen: null, eigenesBild: null,
     });
+    // side quests: undefined (not asked yet) → 'sucht' (the thing lies somewhere) → 'hat' (bring it back) → 'fertig'
+    const QUESTS = d.nebenaufgaben || [];
+    const geholfen = () => QUESTS.filter(q => z.hilfe[q.id] === 'fertig').length;
+    const fundeHier = () => QUESTS.filter(q => z.hilfe[q.id] === 'sucht' && q.ort === ort.id);
+    const darfGehen = () => z && (z.modus === 'laufen' || z.modus === 'suchen');
 
     // -------- frame: head line, world, panel
     const kopf = el('div', 'ab-kopf');
@@ -365,14 +83,20 @@
     balken.append(fuell);
     const tasche = knopf('ab-zahl', '', () => { if (z.modus !== 'ende') zeigeTasche(); });
     const suche = knopf('ab-zahl', '', () => { if (z.modus !== 'ende') zeigeTasche(); });
-    kopf.append(uhr, stufe, balken, tasche, suche);
+    const helfen = knopf('ab-zahl', '', () => { if (z.modus !== 'ende') zeigeTasche(); });
+    helfen.hidden = !QUESTS.length;
+    kopf.append(uhr, stufe, balken, tasche, suche, helfen);
     const buehne = el('div', 'ab-buehne');
     const cv = el('canvas', 'ab-welt');
     cv.tabIndex = 0;
     cv.setAttribute('role', 'img');
     const schild = el('span', 'ab-schild');
     schild.hidden = true;
-    buehne.append(cv, schild);
+    const ortSchild = el('span', 'ab-ort');  // chapter and name of the place
+    ortSchild.hidden = d.orte.length < 2;
+    const vorhang = el('div', 'ab-vorhang');  // title of a new chapter over the picture
+    vorhang.hidden = true;
+    buehne.append(cv, schild, ortSchild, vorhang);
     const feld = el('div', 'ab-feld');
     feld.setAttribute('aria-live', 'polite');
     const g = cv.getContext('2d');
@@ -390,12 +114,13 @@
     const setze = (e, ...teile) => { e.textContent = ''; e.append(...teile.filter(Boolean)); };
 
     // -------- size of the window into the world
-    const sicht = { b: breite, h: hoehe, x: 0, y: 0 };
+    const sicht = { b: 22, h: 13, x: 0, y: 0 };
     function groesse() {
       const w = buehne.clientWidth || 600;
       const schmal = w < 560;
-      sicht.b = schmal ? 11 : breite;
-      sicht.h = z && z.modus !== 'laufen' ? (schmal ? 5 : 8) : (schmal ? 9 : hoehe);
+      const gross = !z || darfGehen() || z.eigenesBild;
+      sicht.b = Math.min(breite, schmal ? 11 : 22);
+      sicht.h = Math.min(hoehe, gross ? (schmal ? 9 : 13) : (schmal ? 5 : 8));
       const f = Math.max(2, Math.min(6, Math.ceil(w * Math.min(window.devicePixelRatio || 1, 2) / (sicht.b * T))));
       cv.width = sicht.b * T * f;
       cv.height = sicht.h * T * f;
@@ -415,9 +140,10 @@
       const f = +cv.dataset.f;
       g.setTransform(f, 0, 0, f, 0, 0);
       g.imageSmoothingEnabled = false;
+      if (z.eigenesBild) { z.eigenesBild(g, t, sicht.b * T, sicht.h * T); return; }  // a task with its own picture
       const ox = Math.round(sicht.x), oy = Math.round(sicht.y);
       g.drawImage(welt, -ox, -oy);
-      if (zeiger && z.modus === 'laufen') {
+      if (zeiger && darfGehen()) {
         g.fillStyle = 'rgba(255,255,255,0.35)';
         g.fillRect(zeiger[0] * T - ox, zeiger[1] * T - oy, T, T);
       }
@@ -439,16 +165,37 @@
         schattenFleck(z.px - ox, z.py - oy);
         g.drawImage(figur(held.aussehen, z.blick, laeuft && !ruhig.matches ? [0, 1, 0, 2][Math.floor(t / 110) % 4] : 0), Math.round(z.px) - 1 - ox, Math.round(z.py) - 9 - oy);
       } });
+      [...(z.sachen || []).filter(x => !x.weg), ...fundeHier()].forEach((x, i) => alle.push({ y: x.bei[1] * T - 4, zeichne: () => {
+        const hub = ruhig.matches ? 0 : Math.round(Math.sin(t / 320 + i * 1.7) * 1.5);
+        schattenFleck(x.bei[0] * T - ox, x.bei[1] * T - oy);
+        g.drawImage(ding(x.bild), x.bei[0] * T + 1 - ox, x.bei[1] * T - oy + hub);
+      } }));
+      ort.tiere.forEach((a, i) => {
+        const [x, y, rechts] = tierPlatz(a, i, t);
+        alle.push({ y, zeichne: () => g.drawImage(tier(a.art, rechts, Math.floor(t / 160) % 2), Math.round(x) - 1 - ox, Math.round(y) + 1 - oy) });
+      });
+      fahren(t).forEach(v => alle.push({ y: v.y, zeichne: () => {
+        const b = fahrzeug(v.art, v.rechts, Math.floor(t / 130) % 2, v.nr);
+        g.drawImage(b, Math.round(v.x) + 8 - b.width / 2 - ox, Math.round(v.y) + 16 - b.height - oy);
+      } }));
       alle.sort((a, b) => a.y - b.y).forEach(x => x.zeichne());
       // undiscovered things sparkle now and then
       d.entdeckungen.forEach((e, i) => {
-        if (z.entdeckt.has(i) || ruhig.matches) return;
+        if (e.ort !== ort.id || z.entdeckt.has(i) || ruhig.matches) return;
         const phase = (t / 1000 + i * 0.7) % 3.2;
         if (phase > 0.5) return;
         const X = e.bei[0] * T + 11 - ox, Y = e.bei[1] * T + 2 - oy;
         g.fillStyle = '#fff6c9';
         g.fillRect(X - 2, Y, 5, 1);
         g.fillRect(X, Y - 2, 1, 5);
+      });
+      if (darfGehen()) personen.forEach(p => {  // somebody needs help or waits for the thing we carry
+        const q = QUESTS.find(x => (x.von === p.id && !z.hilfe[x.id]) || (x.an === p.id && z.hilfe[x.id] === 'hat'));
+        if (!q || szenen.get(z.szene).bei === p.id) return;
+        const X = p.x * T + 4 - ox, Y = p.y * T - (p.aussehen.klein ? 14 : 20) - oy;
+        g.fillStyle = DUNKEL; g.fillRect(X - 1, Y - 1, 10, 11);
+        g.fillStyle = z.hilfe[q.id] ? '#7be495' : '#8fd0ff'; g.fillRect(X, Y, 8, 9);
+        g.fillStyle = DUNKEL; [[2, 1, 4, 1], [5, 2, 1, 2], [3, 4, 2, 1], [3, 5, 1, 1], [3, 7, 1, 1]].forEach(([x, y, b, hh]) => g.fillRect(X + x, Y + y, b, hh));
       });
       const s = szenen.get(z.szene);
       if (s && z.modus === 'laufen') {  // the marker over the next person
@@ -462,30 +209,8 @@
         g.fillRect(X + 2, Y + 2, 2, 5);
         g.fillRect(X + 2, Y + 8, 2, 2);
       }
-      if (z.abend) {
-        g.fillStyle = 'rgba(20,18,70,0.52)';
-        g.fillRect(-ox, -oy, 5 * T, hoehe * T);
-        g.fillStyle = 'rgba(60,40,90,0.14)';
-        g.fillRect(5 * T - ox, -oy, (breite - 5) * T, hoehe * T);
-        karte.forEach((zeile, y) => [...zeile].forEach((c, x) => {
-          if (c !== 'L') return;
-          const X = x * T + 8 - ox, Y = y * T - 6 - oy, schein = g.createRadialGradient(X, Y, 2, X, Y, 30);
-          schein.addColorStop(0, 'rgba(255,232,160,0.75)');
-          schein.addColorStop(1, 'rgba(255,232,160,0)');
-          g.fillStyle = schein;
-          g.fillRect(X - 30, Y - 30, 60, 60);
-        }));
-      }
-      if (!ruhig.matches) {  // rain or snow outside, the first five columns
-        if (tropfen.length < 26) tropfen.push({ x: Math.random() * 5 * T, y: Math.random() * hoehe * T, v: schnee ? 0.3 + Math.random() * 0.3 : 2.6 + Math.random() });
-        g.fillStyle = schnee ? 'rgba(255,255,255,0.95)' : 'rgba(214,235,255,0.75)';
-        tropfen.forEach(r => {
-          r.y += r.v;
-          r.x -= schnee ? Math.sin(t / 700 + r.v * 40) * 0.2 : 0.4;
-          if (r.y > hoehe * T || r.x < 0) { r.y = -4; r.x = Math.random() * 5.4 * T; }
-          if (r.x < 5 * T) g.fillRect(Math.round(r.x - ox), Math.round(r.y - oy), 1, schnee ? 1 : 3);
-        });
-      }
+      maleLicht(ox, oy);
+      maleWetter(t, ox, oy);
       herzen = herzen.filter(h => t - h.t < 1400);
       herzen.forEach(h => {
         const a = (t - h.t) / 1400, X = Math.round(h.x - ox), Y = Math.round(h.y - oy - a * 14);
@@ -493,6 +218,82 @@
         g.fillStyle = '#db2777';
         [[1, 0, 2, 1], [5, 0, 2, 1], [0, 1, 8, 3], [1, 4, 6, 1], [2, 5, 4, 1], [3, 6, 2, 1]].forEach(([x, y, b, hh]) => g.fillRect(X + x, Y + y, b, hh));
         g.globalAlpha = 1;
+      });
+    }
+    /** Evening and night outside with glowing lamps and windows; "dunkel" is a dark room with a small light around us. */
+    function maleLicht(ox, oy) {
+      const art = szenen.get(z.szene).abend ? 'abend' : ort.licht;
+      if (art === 'abend' || art === 'nacht') {
+        const stark = art === 'nacht' ? 0.6 : 0.5;
+        aussen.forEach((zeile, y) => zeile.forEach((frei, x) => {
+          g.fillStyle = frei ? 'rgba(20,18,70,' + stark + ')' : 'rgba(60,40,90,0.13)';
+          g.fillRect(x * T - ox, y * T - oy, T, T);
+        }));
+        karte.forEach((zeile, y) => [...zeile].forEach((c, x) => {
+          if (c === 'f') { g.fillStyle = 'rgba(255,224,130,0.75)'; g.fillRect(x * T + 3 - ox, y * T + 2 - oy, 4, 9); g.fillRect(x * T + 9 - ox, y * T + 2 - oy, 4, 9); }
+          if (c === 'L') schein(x * T + 8 - ox, y * T - 6 - oy, 30, 0.75);
+          if (c === 'f') schein(x * T + 8 - ox, y * T + 14 - oy, 20, 0.35);
+        }));
+      }
+      if (art === 'dunkel' && z.licht < 1) {
+        const c = nebel.width === sicht.b * T && nebel.height === sicht.h * T ? nebel : (nebel = flaeche(sicht.b * T, sicht.h * T)), n = c.getContext('2d');
+        n.globalCompositeOperation = 'source-over';
+        n.clearRect(0, 0, c.width, c.height);
+        n.fillStyle = 'rgba(10,9,28,' + (0.93 * (1 - z.licht)) + ')';
+        n.fillRect(0, 0, c.width, c.height);
+        n.globalCompositeOperation = 'destination-out';
+        const loch = (X, Y, radius, a) => {
+          const v = n.createRadialGradient(X, Y, 4, X, Y, radius);
+          v.addColorStop(0, 'rgba(0,0,0,' + a + ')');
+          v.addColorStop(1, 'rgba(0,0,0,0)');
+          n.fillStyle = v;
+          n.fillRect(X - radius, Y - radius, radius * 2, radius * 2);
+        };
+        loch(z.px + 8 - ox, z.py + 2 - oy, 52, 1);
+        const p = person(szenen.get(z.szene).bei);
+        if (p.ort === ort.id) loch(p.x * T + 8 - ox, p.y * T - oy, 26, 0.7);  // somebody holds a torch
+        g.drawImage(c, 0, 0);
+      }
+    }
+    let nebel = flaeche(1, 1);
+    function schein(X, Y, radius, a) {
+      const v = g.createRadialGradient(X, Y, 2, X, Y, radius);
+      v.addColorStop(0, 'rgba(255,232,160,' + a + ')');
+      v.addColorStop(1, 'rgba(255,232,160,0)');
+      g.fillStyle = v;
+      g.fillRect(X - radius, Y - radius, radius * 2, radius * 2);
+    }
+    /** Rain, snow or leaves, only outdoors. */
+    function maleWetter(t, ox, oy) {
+      const w = ort.wetter;
+      if (ruhig.matches || w === 'keins') return;
+      const flaecheB = breite * T, flaecheH = hoehe * T, menge = Math.min(90, Math.round(breite * hoehe / (w === 'laub' ? 16 : 5)));
+      while (tropfen.length < menge) tropfen.push({ x: Math.random() * flaecheB, y: Math.random() * flaecheH, v: Math.random() });
+      tropfen.forEach((r, i) => {
+        r.y += w === 'regen' ? 2.6 + r.v : 0.28 + r.v * 0.3;
+        r.x -= w === 'regen' ? 0.4 : Math.sin(t / 700 + r.v * 40) * (w === 'laub' ? 0.6 : 0.2);
+        if (r.y > flaecheH || r.x < 0 || r.x >= flaecheB) { r.y = r.y > flaecheH ? -4 : r.y; r.x = Math.random() * flaecheB; }
+        const reihe = aussen[Math.max(0, Math.floor(r.y / T))];
+        if (!reihe || !reihe[Math.floor(r.x / T)]) return;
+        g.fillStyle = w === 'regen' ? 'rgba(214,235,255,0.75)' : w === 'schnee' ? 'rgba(255,255,255,0.95)' : ['#d9741f', '#b4481c', '#f2a93b'][i % 3];
+        g.fillRect(Math.round(r.x - ox), Math.round(r.y - oy), w === 'laub' ? 2 : 1, w === 'regen' ? 3 : 1);
+      });
+    }
+    /** Animals walk to and fro between "von" and "bis". */
+    function tierPlatz(a, i, t) {
+      const [x1, y1] = a.von, [x2, y2] = a.bis, weit = Math.max(1, Math.abs(x2 - x1) + Math.abs(y2 - y1));
+      const zeit = ruhig.matches ? 0.3 : (t / 1000 / weit * 1.4 + i * 0.37) % 2, f = zeit > 1 ? 2 - zeit : zeit;
+      return [(x1 + (x2 - x1) * f) * T, (y1 + (y2 - y1) * f) * T, (x2 > x1) === zeit < 1];
+    }
+    /** Bicycles and cars on their lanes: [{x, y, art, rechts, nr}] in game pixels. None when less motion is wanted. */
+    function fahren(t) {
+      if (ruhig.matches) return [];
+      return ort.verkehr.flatMap((v, i) => {
+        const strecke = breite * T + 80, n = Math.max(1, Math.round(strecke / (v.abstand * T)));
+        return Array.from({ length: n }, (_, k) => {
+          const weg = (t / 1000 * v.tempo * T + k * strecke / n + i * 90) % strecke - 40, rechts = v.richtung === 'rechts';
+          return { x: rechts ? weg : breite * T - weg, y: v.reihe * T, art: v.art, rechts, nr: k + i * 2 };
+        });
       });
     }
     function schattenFleck(x, y) {
@@ -506,7 +307,9 @@
       if (!z || !held) return;
       const dt = Math.min(60, t - letzte);
       letzte = t;
+      if (z.licht > 0 && z.licht < 1) z.licht = Math.min(1, z.licht + dt / 900);
       bewege(dt);
+      stossen(t);
       kamera(false);
       male(t);
       beschrifte();
@@ -517,11 +320,11 @@
     /** Name label: over the thing under the mouse, otherwise over the next person. */
     function beschrifte() {
       let ziel = null, text = '';
-      if (z.modus === 'laufen') {
+      if (darfGehen()) {
         const was = zeiger && dingAn(zeiger[0], zeiger[1]);
         const s = szenen.get(z.szene);
         if (was) { ziel = was.ort; text = was.name; }
-        else if (s) { const p = person(s.bei); ziel = [p.x, p.y]; text = p.name; }
+        else if (s && z.modus === 'laufen') { const p = person(s.bei); ziel = [p.x, p.y]; text = p.name; }
       }
       if (!ziel) { schild.hidden = true; return; }
       const m = cv.clientWidth / (sicht.b * T);
@@ -539,7 +342,13 @@
     function dingAn(x, y) {
       const p = personen.find(q => q.x === x && (q.y === y || (q.aussehen && q.y - 1 === y)));
       if (p) return { ort: [p.x, p.y], name: p.name, person: p };
-      const i = d.entdeckungen.findIndex(e => e.bei[0] === x && e.bei[1] === y);
+      const vieh = ort.tiere.find((a, i) => { if (!a.text) return false; const [X, Y] = tierPlatz(a, i, performance.now()); return Math.abs(X / T - x) < 0.9 && Math.abs(Y / T - y) < 0.9; });
+      if (vieh) return { ort: [x, y], name: vieh.name, vieh };
+      const sache = (z.sachen || []).find(q => !q.weg && q.bei[0] === x && q.bei[1] === y);
+      if (sache) return { ort: sache.bei, name: sache.name, sache };
+      const fund = fundeHier().find(q => q.bei[0] === x && q.bei[1] === y);
+      if (fund) return { ort: fund.bei, name: fund.ding, sache: fund };
+      const i = d.entdeckungen.findIndex(e => e.ort === ort.id && e.bei[0] === x && e.bei[1] === y);
       if (i >= 0) return { ort: d.entdeckungen[i].bei, name: d.entdeckungen[i].name, entdeckung: i };
       return null;
     }
@@ -548,6 +357,9 @@
       if (!weg) return false;
       z.weg = weg;
       z.danach = danach || null;
+      z.ziel = [x, y];
+      // on foot into traffic: the first way ends at the edge, the next order means "now"
+      z.mut = ruhig.matches || (weg.length > 0 && spur(weg[0][0], weg[0][1]));
       if (!weg.length) angekommen();
       else if (ruhig.matches) {  // no walking animation: be there at once
         [z.x, z.y] = weg[weg.length - 1];
@@ -560,13 +372,40 @@
       return true;
     }
     function angekommen() {
-      const f = z.danach;
+      const f = z.danach, sache = z.modus === 'suchen' && (z.sachen || []).find(q => !q.weg && q.bei[0] === z.x && q.bei[1] === z.y);
+      const fund = fundeHier().find(q => q.bei[0] === z.x && q.bei[1] === z.y);
       z.danach = null;
-      if (f) f();
+      if (sache) z.gefunden(sache); else if (fund) zeigeFund(fund); else if (f) f();
+    }
+    const spur = (x, y) => !ruhig.matches && ort.verkehr.some(v => v.reihe === y) && karte[y][x] !== undefined;
+    /** Standing at the edge of a lane: one button starts the walk to the other side. */
+    function amRand() {
+      const ziel = z.ziel, danach = z.danach;
+      z.weg = [];
+      z.danach = null;
+      feld.querySelectorAll('.ab-rand').forEach(e => e.remove());
+      const k = el('div', 'ab-rand');
+      k.append(el('p', 'ab-urteil', ort.warnung), knopf('ab-knopf', 'Jetzt losgehen!', () => { k.remove(); gehe(ziel[0], ziel[1], danach); cv.focus({ preventScroll: true }); }));
+      feld.prepend(k);
+    }
+    /** Hit by a bicycle: back to the edge, nothing is lost. */
+    function stossen(t) {
+      if (!darfGehen() || !spur(z.x, Math.round(z.py / T))) return;
+      const v = fahren(t).find(q => Math.abs(q.y - z.py) < 9 && Math.abs(q.x - z.px) < (q.art === 'auto' ? 20 : 13));
+      if (!v) return;
+      const ziel = z.ziel, danach = z.danach;
+      [z.x, z.y] = z.sicher;
+      Object.assign(z, { px: z.x * T, py: z.y * T, weg: [], danach: null, mut: false, stoesse: (z.stoesse || 0) + 1 });
+      feld.querySelectorAll('.ab-rand').forEach(e => e.remove());
+      const k = el('div', 'ab-rand ab-stoss');
+      k.append(el('p', 'ab-urteil', ort.klingeln[(z.stoesse - 1) % ort.klingeln.length]));
+      if (ziel) k.append(knopf('ab-knopf', 'Jetzt losgehen!', () => { k.remove(); gehe(ziel[0], ziel[1], danach); }));
+      feld.prepend(k);
     }
     function bewege(dt) {
       if (!z.weg.length) return;
-      const [nx, ny] = z.weg[0], s = dt * 0.085;
+      const [nx, ny] = z.weg[0], s = dt * 0.105;
+      if (!z.mut && spur(nx, ny) && !spur(z.x, z.y) && z.px === z.x * T && z.py === z.y * T) { amRand(); return; }
       const dx = nx * T - z.px, dy = ny * T - z.py;
       z.blick = Math.abs(dx) > Math.abs(dy) ? (dx < 0 ? 'links' : 'rechts') : (dy < 0 ? 'oben' : 'unten');
       if (Math.abs(dx) <= s && Math.abs(dy) <= s) {
@@ -575,6 +414,7 @@
         z.x = nx;
         z.y = ny;
         z.weg.shift();
+        if (!spur(nx, ny)) { if (z.sicher[1] !== ny) feld.querySelectorAll('.ab-rand').forEach(e => e.remove()); z.sicher = [nx, ny]; if (z.weg.length) z.mut = false; }
         if (!z.weg.length) angekommen();
       } else {
         z.px += Math.sign(dx) * Math.min(s, Math.abs(dx));
@@ -592,7 +432,7 @@
       gehe(treff[0], treff[1], () => {
         const blick = dreheZu([p.x, p.y]);
         if (p.aussehen) p.blick = blick;
-        if (s.bei === p.id) zeigeSzene(s); else zeigeNebenbei(p);
+        if (s.bei === p.id && z.modus === 'laufen') zeigeSzene(s); else zeigeNebenbei(p);
       });
     }
     function zurEntdeckung(i) {
@@ -602,26 +442,26 @@
       if (!wege.length) return;
       gehe(wege[0][0][0], wege[0][0][1], () => { dreheZu([x, y]); zeigeEntdeckung(i); });
     }
+    const hin = was => (was.vieh ? zeigeVieh(was.vieh) : was.person ? zurPerson(was.person) : was.sache ? gehe(was.ort[0], was.ort[1]) : zurEntdeckung(was.entdeckung));
     const kachel = e => {
       const r = cv.getBoundingClientRect();
       return [Math.floor((sicht.x + (e.clientX - r.left) / r.width * sicht.b * T) / T), Math.floor((sicht.y + (e.clientY - r.top) / r.height * sicht.h * T) / T)];
     };
     cv.addEventListener('click', e => {
-      if (!z || z.modus !== 'laufen') return;
+      if (!darfGehen()) return;
       const [x, y] = kachel(e);
       const was = dingAn(x, y);
-      if (was && was.person) return zurPerson(was.person);
-      if (was) return zurEntdeckung(was.entdeckung);
+      if (was) return hin(was);
       if (frei(x, y)) return gehe(x, y);
       // next to a small target on a phone: take the closest person or thing around the finger
       for (const [dx, dy] of [[0, 1], [0, -1], [1, 0], [-1, 0]]) {
         const n = dingAn(x + dx, y + dy);
-        if (n) return n.person ? zurPerson(n.person) : zurEntdeckung(n.entdeckung);
+        if (n) return hin(n);
       }
       return undefined;
     });
     cv.addEventListener('pointermove', e => {
-      if (e.pointerType !== 'mouse' || !z || z.modus !== 'laufen') { zeiger = null; return; }
+      if (e.pointerType !== 'mouse' || !darfGehen()) { zeiger = null; return; }
       const [x, y] = kachel(e);
       zeiger = frei(x, y) || dingAn(x, y) ? [x, y] : null;
       cv.style.cursor = zeiger ? 'pointer' : 'default';
@@ -631,18 +471,18 @@
       const r = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key];
       if (!r && e.key !== 'Enter' && e.key !== ' ') return;
       e.preventDefault();
-      if (!z || z.modus !== 'laufen' || z.weg.length > 1) return;
+      if (!darfGehen() || z.weg.length > 1) return;
       if (!r) {  // Enter: talk to whoever is next to us, otherwise go to the next person
-        const nah = personen.find(p => Math.abs(p.x - z.x) + Math.abs(p.y - z.y) <= 2 && szenen.get(z.szene).bei === p.id);
-        const i = d.entdeckungen.findIndex(x => Math.abs(x.bei[0] - z.x) + Math.abs(x.bei[1] - z.y) === 1);
-        if (nah) zurPerson(nah); else if (i >= 0) zeigeEntdeckung(i); else hingehen();
+        const nah = z.modus === 'laufen' && personen.find(p => Math.abs(p.x - z.x) + Math.abs(p.y - z.y) <= 2 && szenen.get(z.szene).bei === p.id);
+        const i = d.entdeckungen.findIndex(x => x.ort === ort.id && Math.abs(x.bei[0] - z.x) + Math.abs(x.bei[1] - z.y) === 1);
+        if (nah) zurPerson(nah); else if (i >= 0) zeigeEntdeckung(i); else if (z.modus === 'suchen') z.naechste(); else hingehen();
         return;
       }
       const [vx, vy] = z.weg.length ? z.weg[0] : [z.x, z.y];
       const nx = vx + r[0], ny = vy + r[1];
       if (frei(nx, ny)) {
         if (ruhig.matches) gehe(nx, ny);
-        else { z.weg = z.weg.length ? [z.weg[0], [nx, ny]] : [[nx, ny]]; z.danach = null; weiter(); }
+        else { z.weg = z.weg.length ? [z.weg[0], [nx, ny]] : [[nx, ny]]; z.danach = null; z.ziel = null; z.mut = true; weiter(); }
       } else z.blick = r[0] < 0 ? 'links' : r[0] > 0 ? 'rechts' : r[1] < 0 ? 'oben' : 'unten';
     });
     const hingehen = () => zurPerson(person(szenen.get(z.szene).bei));
@@ -655,8 +495,15 @@
       stufe.textContent = 'Level ' + (nr + 1) + ': ' + st.name;
       fuell.style.width = (naechste ? (z.punkte - st.ab) / (naechste.ab - st.ab) * 100 : 100) + '%';
       balken.title = z.punkte + ' von ' + maxPunkte + ' Punkten';
-      tasche.textContent = '🎒 Sätze ' + z.saetze.length + '/' + d.saetze_max;
-      suche.textContent = '🔍 Entdeckt ' + z.entdeckt.size + '/' + d.entdeckungen.length;
+      ortSchild.textContent = (d.orte.indexOf(ort) + 1) + '/' + d.orte.length + ' · ' + ort.titel;
+      const zahl = (b, bild, wort, text) => {  // with a third number only the pictures fit next to each other
+        b.textContent = bild + ' ' + (QUESTS.length ? '' : wort + ' ') + text;
+        b.title = wort + ': ' + text;
+        b.setAttribute('aria-label', wort + ': ' + text);
+      };
+      zahl(tasche, '🎒', 'Sätze', z.saetze.length + '/' + d.saetze_max);
+      zahl(suche, '🔍', 'Entdeckt', z.entdeckt.size + '/' + d.entdeckungen.length);
+      zahl(helfen, '🤝', 'Geholfen', geholfen() + '/' + QUESTS.length);
       return nr;
     }
     function modus(m) {
@@ -694,6 +541,14 @@
       rede.append(name, ...zeilen(s.text));
       const oben = el('div', 'ab-dialog');
       oben.append(bildP, rede);
+      if (s.art) {  // a task instead of a talk
+        const steuer = el('p', 'ab-steuer');
+        steuer.append(knopf('ab-knopf', 'Los geht’s!', () => { spiele[s.art](s, werkzeug); zeigeAlles(); }),
+          knopf('ab-knopf ab-zweit', 'Überspringen', () => folge(s, {})));
+        setze(feld, oben, steuer);
+        zeigeAlles();
+        return;
+      }
       const liste = el('div', 'ab-antworten');
       const reihe = (kern.mische || (x => x))(s.antworten.map((_, i) => i));
       reihe.forEach((i, n) => {
@@ -717,25 +572,25 @@
       else weg = Math.min(weg, ende - unten);
       kern.scrollSeite({ top: scrollY + weg });
     }
-    function antworte(s, i) {
-      const a = s.antworten[i], p = person(s.bei);
-      const erste = !z.wiederholt;
-      const punkte = a.punkte;
+    const antworte = (s, i) => werte(s, s.antworten[i], s.antworten[i].text);
+    /** Points, reaction and rule after an answer or a task. a: {punkte, wirkung, uhr, weiter}; gesagt: the answer, if it was one. */
+    function werte(s, a, gesagt) {
+      const p = person(s.bei), punkte = a.punkte, erste = !z.wiederholt;
+      modus('reden');
       const vorher = STUFEN.filter(x => z.punkte >= x.ab).length;
       if (erste) z.punkte += punkte;
       else if (punkte === 2 && z.letzte < 2) z.punkte += 1;  // the second try still earns one point
       z.letzte = Math.max(punkte, erste ? 0 : z.letzte);
+      z.ergebnis[s.id] = Math.max(punkte, z.ergebnis[s.id] || 0);
       const neuerSatz = punkte === 2 && s.satz && !z.saetze.includes(s.id);
       if (neuerSatz) z.saetze.push(s.id);
       if (a.uhr) z.uhr = a.uhr;
       const nr = zeigeKopf();
-      if (p.aussehen && punkte) {
+      if (p.aussehen && p.ort === ort.id) {
         for (let n = 0; n < punkte; n++) herzen.push({ x: p.x * T + 1 + n * 8 - (punkte - 1) * 4, y: p.y * T - 14, t: performance.now() + n * 120 });
       }
       const [bildP, name] = sprecher(p, punkte === 2 ? 'froh' : punkte === 1 ? 'neutral' : 'verwirrt');
-      const urteil = ['Das kommt nicht gut an.', 'Das geht – aber es geht besser.', 'Sehr gut!'][punkte];
-      const ich = el('p', 'ab-ich');
-      ich.append(el('small', '', 'Ihre Antwort'), ersetze(a.text));
+      const urteil = (gesagt ? ['Das kommt nicht gut an.', 'Das geht – aber es geht besser.', 'Sehr gut!'] : ['Das war noch nichts.', 'Das geht – aber es geht besser.', 'Sehr gut!'])[punkte];
       const rede = el('div', 'ab-rede');
       rede.append(name, ...zeilen(a.wirkung));
       const oben = el('div', 'ab-dialog');
@@ -750,16 +605,40 @@
         const u = hilfe(s.id, 1);
         if (u) merk.append(u);
       }
-      const teile = [ich, oben, merk];
+      const teile = [oben, merk];
+      if (gesagt) {
+        const ich = el('p', 'ab-ich');
+        ich.append(el('small', '', 'Ihre Antwort'), ersetze(gesagt));
+        teile.unshift(ich);
+      }
       if (neuerSatz) teile.push(satzKarte(s, 'Neuer Satz für Ihre Tasche:'));
       if (STUFEN[nr] && nr + 1 > vorher) teile.push(el('p', 'ab-aufstieg', '⭐ Level ' + (nr + 1) + ': ' + STUFEN[nr].name + '!'));
       const steuer = el('p', 'ab-steuer');
-      if (punkte < 2) steuer.append(knopf('ab-knopf', 'Noch einmal antworten', () => { z.wiederholt = true; if (s.uhr) z.uhr = s.uhr; zeigeSzene(s); }));
-      const wei = knopf(punkte < 2 ? 'ab-knopf ab-zweit' : 'ab-knopf', 'Weiter', () => folge(s, a));
-      steuer.append(wei);
+      if (punkte < 2) steuer.append(knopf('ab-knopf', gesagt ? 'Noch einmal antworten' : 'Noch einmal versuchen', () => { z.wiederholt = true; if (s.uhr) z.uhr = s.uhr; zeigeSzene(s); }));
+      steuer.append(knopf(punkte < 2 ? 'ab-knopf ab-zweit' : 'ab-knopf', 'Weiter', () => folge(s, a)));
       teile.push(steuer);
       setze(feld, ...teile);
       zeigeAlles();
+    }
+    /** What the tasks in abenteuer-spiele.js may use. */
+    const werkzeug = {
+      el, knopf, ersetze, hilfe, kern, ruhig, bilder, feld, cv, buehne,
+      setze: (...teile) => setze(feld, ...teile),
+      stand: () => z,
+      held: () => held,
+      modus,
+      gehe,
+      frei: (x, y) => frei(x, y),
+      weit: (x, y) => { const w = kern.wegSuche(frei, [z.x, z.y], [x, y], breite, hoehe); return w ? w.length : Infinity; },
+      zeigeAlles,
+      ueberspringen: s => knopf('ab-knopf ab-zweit', 'Überspringen', () => { aufraeumen(); folge(s, {}); }),
+      /** The task is over: fehler → points, then the usual reaction. */
+      fertig: (s, punkte) => { aufraeumen(); werte(s, { punkte, wirkung: s.wirkung[punkte], weiter: s.weiter }); },
+    };
+    function aufraeumen() {
+      if (z.ende) z.ende();
+      Object.assign(z, { sachen: null, eigenesBild: null, ende: null, gefunden: null, naechste: null, weg: [], danach: null });
+      box.dataset.art = '';
     }
     function satzKarte(s, titel) {
       const k = el('div', 'ab-satz');
@@ -784,27 +663,74 @@
       const n = a.weiter || s.weiter || (d.szenen[d.szenen.findIndex(x => x.id === s.id) + 1] || {}).id;
       if (!n || n === 'ende') { zeigeEnde(); return; }
       z.szene = n;
-      const neu = szenen.get(n);
-      z.abend = !!neu.abend;
-      personen.forEach(p => {
-        const platz = (neu.plaetze || {})[p.id] || p.startPlatz;
-        if (platz[0] === z.x && platz[1] === z.y) return;
-        [p.x, p.y] = platz;
-      });
+      const neu = szenen.get(n), hier = ortVon(neu);
       if (neu.uhr) z.uhr = neu.uhr;
       herzen = [];
+      if (hier !== ort) { betrete(hier); stelleAuf(neu); kapitel(); } else stelleAuf(neu);
       zeigeAuftrag();
       zeigeAlles();
     }
-    function zurueck() { return knopf('ab-knopf', 'Weiterspielen', () => { zeigeAuftrag(); zeigeAlles(); }); }
+    /** The title of a new chapter lies over the picture for a moment. */
+    let vorhangUhr = 0;
+    function kapitel() {
+      if (d.orte.length < 2) return;
+      clearTimeout(vorhangUhr);
+      vorhang.textContent = '';
+      vorhang.append(el('small', '', 'Kapitel ' + (d.orte.indexOf(ort) + 1) + (ort.wann ? ' · ' + ort.wann : '')), el('strong', '', ort.titel));
+      vorhang.hidden = true;
+      void vorhang.offsetWidth;  // restart the animation
+      vorhang.hidden = false;
+      vorhangUhr = setTimeout(() => { vorhang.hidden = true; }, ruhig.matches ? 1200 : 2200);
+    }
+    function zurueck() { return knopf('ab-knopf', 'Weiterspielen', () => { if (z.sachen) z.weitersuchen(); else zeigeAuftrag(); zeigeAlles(); }); }
+    /** Small talk outside a scene: a side quest, or one of the person's own lines in turn. */
     function zeigeNebenbei(p) {
       modus('reden');
-      const [bildP, name] = sprecher(p, 'neutral');
+      const bringt = QUESTS.find(q => q.an === p.id && z.hilfe[q.id] === 'hat');
+      const bittet = !bringt && QUESTS.find(q => q.von === p.id && !z.hilfe[q.id]);
+      const wartet = !bringt && !bittet && QUESTS.find(q => q.von === p.id && z.hilfe[q.id] !== 'fertig');
+      const eigene = [].concat(p.nebenbei), nr = z.gesagt[p.id] || 0;
+      let text = bringt ? bringt.dank : bittet ? bittet.bitte : wartet ? wartet.wartet : eigene[nr % eigene.length];
+      if (!bringt && !bittet && !wartet) z.gesagt[p.id] = nr + 1;
+      const [bildP, name] = sprecher(p, bringt ? 'froh' : 'neutral');
       const rede = el('div', 'ab-rede');
-      rede.append(name, ...zeilen(p.nebenbei));
+      rede.append(name, ...zeilen(text));
       const oben = el('div', 'ab-dialog');
       oben.append(bildP, rede);
-      setze(feld, oben, zurueck());
+      if (bittet) {
+        const steuer = el('p', 'ab-steuer');
+        steuer.append(knopf('ab-knopf', 'Ich helfe gern!', () => {
+          z.hilfe[bittet.id] = bittet.bei ? 'sucht' : 'hat';
+          setze(feld, oben, el('p', 'ab-aufstieg', '🤝 Nebenaufgabe: ' + bittet.titel), zurueck());
+        }), knopf('ab-knopf ab-zweit', 'Jetzt nicht', () => { zeigeAuftrag(); zeigeAlles(); }));
+        setze(feld, oben, steuer);
+      } else if (bringt) {
+        z.hilfe[bringt.id] = 'fertig';
+        zeigeKopf();
+        for (let n = 0; n < 3; n++) herzen.push({ x: p.x * T - 7 + n * 8, y: p.y * T - 14, t: performance.now() + n * 120 });
+        setze(feld, oben, el('p', 'ab-aufstieg', '🤝 Geholfen! ' + bringt.titel), zurueck());
+      } else setze(feld, oben, zurueck());
+      zeigeAlles();
+    }
+    function zeigeFund(q) {
+      z.hilfe[q.id] = 'hat';
+      modus('reden');
+      const k = el('div', 'ab-dialog'), rede = el('div', 'ab-rede'), c = flaeche(70, 70), cg = c.getContext('2d');
+      cg.imageSmoothingEnabled = false;
+      cg.drawImage(ding(q.bild), 0, 0, 70, 70);
+      c.className = 'ab-dingbild';
+      c.setAttribute('aria-hidden', 'true');
+      rede.append(el('p', 'ab-name', 'Gefunden: ' + q.ding), ...zeilen(q.fund));
+      k.append(c, rede);
+      setze(feld, k, zurueck());
+      zeigeAlles();
+    }
+    function zeigeVieh(a) {
+      z.weg = [];
+      modus('reden');
+      const k = el('div', 'ab-fund');
+      k.append(el('p', 'ab-urteil', a.name), ...zeilen(a.text));
+      setze(feld, k, zurueck());
     }
     function zeigeEntdeckung(i) {
       const e = d.entdeckungen[i], neu = !z.entdeckt.has(i);
@@ -822,11 +748,12 @@
       return l;
     }
     function zeigeTasche() {
-      if (z.modus !== 'laufen') return;
+      if (!darfGehen()) return;
       modus('reden');
       setze(feld, el('p', 'ab-urteil', '🎒 Ihre Tasche'),
         z.saetze.length ? saetzeListe() : el('p', '', 'Ihre Tasche ist noch leer. Für jede sehr gute Antwort bekommen Sie einen Satz, den Sie im echten Leben benutzen können.'),
-        el('p', '', 'Entdeckt: ' + (z.entdeckt.size ? [...z.entdeckt].map(i => d.entdeckungen[i].name).join(', ') : 'noch nichts') + '.'), zurueck());
+        el('p', '', 'Entdeckt: ' + (z.entdeckt.size ? [...z.entdeckt].map(i => d.entdeckungen[i].name).join(', ') : 'noch nichts') + '.'),
+        ...QUESTS.filter(q => z.hilfe[q.id]).map(q => el('p', '', '🤝 ' + q.titel + (z.hilfe[q.id] === 'fertig' ? ' ✓' : z.hilfe[q.id] === 'hat' ? ': Bringen Sie es zu ' + person(q.an).name + '.' : ': Suchen Sie noch.'))), zurueck());
     }
     function zeigeEnde() {
       const nr = zeigeKopf();
@@ -842,6 +769,15 @@
       const oben = el('div', 'ab-dialog');
       oben.append(b, rede);
       fertig.append(oben);
+      if (d.ende.epilog) {  // what became of everybody depends on the answers
+        const e = el('div', 'ab-epilog');
+        e.append(el('p', 'ab-urteil', d.ende.spaeter));
+        d.ende.epilog.forEach(x => {
+          const gut = x.aufgaben ? geholfen() >= x.aufgaben : (z.ergebnis[x.szene] || 0) === 2, t = gut ? x.gut : x.sonst;
+          if (t) e.append(el('p', gut ? 'ab-gut' : '', ersetze(t)));
+        });
+        fertig.append(e);
+      }
       if (z.saetze.length) fertig.append(el('p', 'ab-urteil', '🎒 Ihre Sätze zum Mitnehmen'), saetzeListe());
       const offen = d.entdeckungen.length - z.entdeckt.size;
       fertig.append(el('p', '', '🔍 ' + (offen ? (offen === 1 ? 'Ein Ding ' + d.ende.ort + ' hat' : offen + ' Dinge ' + d.ende.ort + ' haben') + ' noch ein Geheimnis. Finden Sie es beim nächsten Mal?' : d.ende.alle)));
@@ -878,14 +814,19 @@
     function beginne() {
       z = neuerStand();
       kopf.hidden = buehne.hidden = false;
-      personen.forEach(p => { [p.x, p.y] = p.startPlatz; p.blick = p.blickStart || p.blick; });
-      herzen = [];
+      const erste = d.szenen[0], hier = ortVon(erste);
+      ort = null;
+      betrete(hier);
+      alleLeute.forEach(p => { p.ort = p.startOrt; [p.x, p.y] = p.startPlatz; p.blick = p.blickStart; });
+      stelleAuf(erste);
+      kapitel();
       zeigeAuftrag();
       cv.focus({ preventScroll: true });
       zeigeAlles();
     }
 
     spiel.append(kopf, buehne, feld);
+    window.kursSpiel = { sicht: () => ({ b: sicht.b, h: sicht.h, x: sicht.x / T, y: sicht.y / T }), szene: () => z && z.szene };  // for the browser test
     spiel.hidden = false;
     waehle();
     addEventListener('resize', () => { if (z && z.modus !== 'ende') { groesse(); weiter(); } });
@@ -896,6 +837,7 @@
     document.addEventListener('hilfe-sprache', () => {
       if (!z) waehle();
       else if (z.modus === 'laufen') zeigeAuftrag();
+      else if (z.modus === 'suchen') z.weitersuchen();
       else if (z.modus === 'ende') zeigeEnde();
     });
   }

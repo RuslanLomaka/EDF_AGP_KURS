@@ -1,53 +1,235 @@
-# The game "Tag der offenen Tür" in the lesson bildungssystem (```abenteuer block).
+# The game "Ein Jahr voller Fragen" in the lesson bildungssystem (```abenteuer block): six places, one year.
 # Rules and tile letters: abenteuer_html in site/build.py. All people are invented.
 # {name}, {vorname} and {anrede} become the chosen character. Translations of auftrag, merke and satz are in
 # bildungssystem.sprachen.yaml under the same scene ids.
-titel: "Tag der offenen Tür"
-einleitung: "Heute ist im Bildungshaus Tag der offenen Tür. Sie haben vier Fragen in der Tasche: für Ihre Nichte Mia, Ihren Neffen Luca, Ihre Nachbarin Dana – und für sich selbst. Gehen Sie von Raum zu Raum und finden Sie die Antworten."
-wetter: schnee
+titel: "Ein Jahr voller Fragen"
+einleitung: "Ihre Familie hat viele Fragen: zu Ihrer Nichte Mia, Ihrem Neffen Luca und Ihrer Nachbarin Dana. Und Sie haben auch eine! Gehen Sie ein Jahr lang mit: vom Schulhof im Schnee bis in die Volkshochschule am Abend."
 ende:
-  titel: "Alle vier Fragen sind beantwortet!"
-  ort: "im Bildungshaus"
-  alle: "Sie haben alle Geheimnisse gefunden. Der Brokkoli in der Schultüte bleibt bitte unter uns."
-karte:
-  - "sspgA#################"
-  - "sspgg#FWWWF#WTTF#WwwF#"
-  - "sspgg#kk::y#,,,G#::::#"
-  - "ssppb#:::::#,,,,#:cc:#"
-  - "sspgA#:::tt#t,,,#::::#"
-  - "sspgg###D####D####D###"
-  - "ssppp#WWDWWWUDWWWWDWW#"
-  - "sspHpD...............#"
-  - "sspgg#...............#"
-  - "sspgL#.ee.P.cc.P.cc..#"
-  - "sspgg#...............#"
-  - "sspgA#RR...tt.....KBP#"
-  - "sspgg#################"
-start: [2, 10]
+  titel: "Alle Fragen sind beantwortet!"
+  ort: "unterwegs"
+  alle: "Sie haben alle Geheimnisse gefunden. Der Brokkoli bleibt bitte unter uns."
+  spaeter: "Ein Jahr später …"
+  epilog:
+    - {szene: schultuete, gut: "Mia geht gern in die Schule. Sie zählt jetzt wirklich bis hundert. Leider jeden Morgen, um halb sechs.", sonst: "Mia geht in die Schule. Am ersten Tag war sie die Einzige mit Gemüse in der Tüte. Jetzt nennen sie alle „Broki“. Sie findet das toll."}
+    - {szene: schulwahl, gut: "Luca ist auf der Schule mit der Roboter-AG. Sein Roboter bringt Pommes. Noch ohne Ketchup.", sonst: "Luca hat zuerst die falsche Schule gewählt. Dann hat er gewechselt. Das ging, und jetzt baut er dort Roboter."}
+    - {szene: ausbildung, gut: "Dana lernt bei Elektro Krüger. In der Werkstatt war es nie wieder dunkel. Frau Krüger sagt, das ist Zufall.", sonst: "Dana sucht noch ihren Betrieb. Frau Krüger hat ihr gestern eine Zange geschenkt. Das ist bei ihr fast ein Vertrag."}
+    - {szene: beratung, gut: "Und Sie, {vorname}? Ihr Abschluss ist anerkannt! Im Rahmen an der Wand hängt er ein bisschen schief. Dana möchte ihn festschrauben.", sonst: "Und Sie, {vorname}? Sie haben den nächsten Termin bei Frau Petrovic. Dieses Mal erzählen Sie alles. Auch das mit der Firma."}
+    - {aufgaben: 4, gut: "Beim Fest im Garten sind alle da, denen Sie geholfen haben. Frau Wolke spielt Ukulele, das Schneekind trägt im August Handschuhe, und Ben ist mit dem Bus gekommen."}
+nebenaufgaben:
+  - id: handschuh
+    von: schneekind
+    titel: "Der rote Handschuh"
+    bitte: "„Mein Handschuh ist weg! Er ist rot. Mama sagt, das ist dieses Jahr schon der achte. Hilfst du mir suchen?“"
+    wartet: "„Hast du ihn? Meine Hand ist schon fast ein Eis.“"
+    ding: "Ein roter Handschuh"
+    bild: handschuh
+    bei: [19, 6]
+    fund: "Er liegt neben dem Baum. Ein Vogel wollte gerade darin wohnen. Bringen Sie den Handschuh zu dem Kind zurück."
+    dank: "„Danke!“ Das Kind zieht ihn an. „Oh. Der ist für links. Jetzt habe ich drei linke.“ Es ist trotzdem sehr glücklich."
+  - id: buch
+    von: blum
+    an: wolke
+    titel: "Ein Buch für Frau Wolke"
+    bitte: "„Dieses Buch gehört Frau Wolke. Sie ist oft in der Volkshochschule. Ich sollte es nach zwei Wochen zurückgeben.“ Er wird rot. „Das war vor zwei Jahren. Nehmen Sie es mit?“"
+    wartet: "„Frau Wolke finden Sie in der Volkshochschule. Sagen Sie bitte nicht, dass ich darin gemalt habe.“"
+    ding: "Ein altes Buch"
+    bild: buch
+    dank: "„Mein Buch! ‚Pünktlich in 30 Tagen‘!“, ruft Frau Wolke. „Er hat es also nicht bis zum Ende gelesen.“ Sie spielt Ihnen zum Dank ein Lied. Es hat zwei Töne."
+  - id: tasse
+    von: dana
+    titel: "Die verschwundene Tasse"
+    bitte: "„Hilfe! Die Lieblingstasse von Frau Krüger ist weg“, flüstert Dana. „Wenn sie das merkt, geht hier wieder das Licht aus. Suchen Sie mit?“"
+    wartet: "„Ich glaube, sie stand irgendwo auf dem Boden. Frau Krüger lässt sie überall stehen.“"
+    ding: "Frau Krügers Tasse"
+    bild: kaffee
+    bei: [2, 5]
+    fund: "Der Kaffee ist kalt. Auf der Tasse steht: „Ich habe keine Angst vor Strom. Der Strom hat Angst vor mir.“ Bringen Sie die Tasse zu Dana."
+    dank: "„Puh, danke!“ Dana schreibt sofort einen Zettel: „Tasse von Frau Krüger. NICHT BEWEGEN.“ Leider klebt der Zettel jetzt an Dana."
+  - id: schluessel
+    von: ben
+    titel: "Bens Schlüssel"
+    bitte: "„Ich suche mein Fahrrad. Seit April“, sagt Ben. „Und den Schlüssel auch. Der muss drüben bei der Hochschule liegen. Aber über den Radweg traue ich mich nicht mehr. Können Sie …?“"
+    wartet: "„Drüben, auf der anderen Seite vom Radweg. Irgendwo im Gras. Viel Glück!“"
+    ding: "Ein Fahrradschlüssel"
+    bild: schluessel
+    bei: [13, 2]
+    fund: "Er liegt im Gras. Daran hängt ein kleiner Zettel: „Falls ich verloren bin: Ben ist schuld.“ Bringen Sie ihn zurück."
+    dank: "„Mein Schlüssel!“, ruft Ben. In diesem Moment fährt eine Professorin auf einem roten Rad vorbei. Ben schaut ihr lange nach. „Das … war mein Rad.“"
+orte:
+  schulhof:
+    titel: "Auf dem Schulhof"
+    wann: "Januar"
+    jahreszeit: winter
+    start: [19, 9]
+    blick: links
+    farben: {fassade: "#c98a4b"}
+    karte:
+      - "gAXXXXXXXXXXXXXXXgAggA"
+      - "ggEfEfEfZddZfEfEfggggg"
+      - "ggggggggppppggggrrgggA"
+      - "gmggAgggppppgggggggggg"
+      - "ggggggggppppggggiggggg"
+      - "jjjjjjjjppppjjjjjjjjjj"
+      - "gggAgggLppppLggggAgggg"
+      - "pppppppppppppppppppppp"
+      - "ppbpppppppppppppHppppp"
+      - "pppppppppppppppppppppp"
+      - "ssssssssssssssssssssss"
+      - "ssssssssssssssssssssss"
+      - "ggAgggggAggggggAgggggA"
+    verkehr:
+      - {art: auto, reihe: 10, richtung: links, tempo: 3, abstand: 16}
+      - {art: auto, reihe: 11, richtung: rechts, tempo: 4, abstand: 20}
+  schule:
+    titel: "Im Klassenzimmer"
+    wann: "Februar"
+    start: [18, 11]
+    blick: links
+    farben: {wand: "#f6dfa4", mauer: "#6b3f2a"}
+    karte:
+      - "######################"
+      - "#WTTTTWNWFWFW#WFWWFWW#"
+      - "#::::::::::::#,,,,,,k#"
+      - "#:::tt:::::GR#,,tt,,,#"
+      - "#::::::::::::#,,tt,,P#"
+      - "#:tS:tS:tS:::#,,,,,,,#"
+      - "#::::::::::::#,,,,,,,#"
+      - "#:tS:tS:tS:::#,,,,,,,#"
+      - "####D###########D#####"
+      - "#lllDWUWllllllWWDWWNW#"
+      - "#....................#"
+      - "#P..................P#"
+      - "######################"
+  werkstatt:
+    titel: "In der dunklen Werkstatt"
+    wann: "Mai"
+    licht: dunkel
+    start: [7, 9]
+    blick: oben
+    farben: {boden: "#a7a39a", wand: "#c3ccd4", mauer: "#2b3240"}
+    karte:
+      - "################"
+      - "#WWFWWxWWWNWWWW#"
+      - "#RR..........uu#"
+      - "#..............#"
+      - "#..qq....ee....#"
+      - "#..............#"
+      - "#u....ee...qq..#"
+      - "#..............#"
+      - "#RR.......tt..P#"
+      - "#..............#"
+      - "#######DD#######"
+  campus:
+    titel: "Auf dem Campus"
+    wann: "Juni"
+    jahreszeit: fruehling
+    start: [24, 10]
+    blick: links
+    farben: {fassade: "#b9c0cc"}
+    karte:
+      - "AgXXXXXXXXXXXXgAggXXXXXXXg"
+      - "ggEfEfZddZfEfEggggEfEfEfEg"
+      - "gggggghhhhggggggAggggggggg"
+      - "gAggighhhhgiggggggggLggggA"
+      - "gggggghhhhgggggggggggggggg"
+      - "vvvvvvvvvvvvvvvvvvvvvvvvvv"
+      - "vvvvvvvvvvvvvvvvvvvvvvvvvv"
+      - "gggggghhhhgggggggggggggggg"
+      - "gg~~~~hhhhggAggggiggggAggg"
+      - "gg~~~~hhhhgggggggggggggggg"
+      - "Aggggghhhhhhhhhhhhhhhhhhhh"
+      - "gggggggggggggLgggggggggggg"
+      - "jjjjjjjjjjjjjjjjjjjjjjjjjj"
+    tiere:
+      - {art: ente, von: [2, 8], bis: [5, 8], name: "Die Ente", text: "Sie schwimmt hier seit elf Semestern. Einen Abschluss hat sie noch nicht."}
+    verkehr:
+      - {art: rad, reihe: 5, richtung: links, tempo: 4.5, abstand: 9}
+      - {art: rad, reihe: 6, richtung: rechts, tempo: 3.6, abstand: 10}
+    warnung: "Achtung, Radweg! Schauen Sie nach links und rechts. Gehen Sie los, wenn eine Lücke kommt."
+    klingeln:
+      - "Klingeling! „Das ist ein RADWEG!“ Sie springen zurück."
+      - "Klingeling! Der Student hat nur eine Hand am Lenker. In der anderen ist eine Pizza."
+      - "Klingeling! „Entschuldigung, ich bin auch zu spät!“, ruft jemand und ist schon weg."
+      - "Klingeling! Die Ente im Teich lacht. Ganz sicher."
+  garten:
+    titel: "Im Garten Ihrer Schwester"
+    wann: "August"
+    jahreszeit: sommer
+    start: [3, 11]
+    blick: oben
+    farben: {fassade: "#d9b27c"}
+    karte:
+      - "XXXXXXXXXXXggAggAg"
+      - "EfEdEfEfEfEggggggg"
+      - "gghhhggggggggggggg"
+      - "ggghgggAgggggggggg"
+      - "ggghgggggggttygggg"
+      - "ggghggggggggggggAg"
+      - "gAghgggggggggggggg"
+      - "ggghggg~~~ggggiggg"
+      - "ggghggg~~~gggggggg"
+      - "ggghgggggggggggAgg"
+      - "zzzhzzzzzzzzzzzzzz"
+      - "pppppppppppppppppp"
+    tiere:
+      - {art: hund, von: [4, 6], bis: [11, 6], name: "Der Hund Keks", text: "Er sieht sehr unschuldig aus. An seiner Nase klebt Schokolade."}
+  abend:
+    titel: "Abend in der Volkshochschule"
+    wann: "Oktober"
+    jahreszeit: herbst
+    licht: abend
+    start: [1, 11]
+    farben: {fassade: "#8f5a4a", wand: "#e4d3ea", boden: "#b98a68", mauer: "#40304f"}
+    karte:
+      - "########################"
+      - "#WwwWFW#WFWNWWUWWFWWNWF#"
+      - "#::::::#V..............#"
+      - "#:S::S:#...............#"
+      - "#::::::#...cc....cc....#"
+      - "#:S::S:D...............#"
+      - "#::::::#...............#"
+      - "#::::P:#KKB....tt..tt.P#"
+      - "###########DD###########"
+      - "EfEfEfEfEfZDDZfEfEfEfEfE"
+      - "pppLppppppppppppppppLppp"
+      - "ppppppbpppppppppppppppHp"
+      - "ssssssssssssssssssssssss"
+      - "ssssssssssssssssssssssss"
+    tiere:
+      - {art: katze, von: [5, 10], bis: [9, 10], name: "Die Katze", text: "Sie besucht den Kurs „Entspannung am Abend“. Sie leitet ihn eigentlich."}
+    verkehr:
+      - {art: auto, reihe: 12, richtung: links, tempo: 4, abstand: 17}
 helden:
   - {name: "Olena Kovalenko", vorname: "Olena", anrede: "Frau Kovalenko", aussehen: {haut: "#f1c9a5", haar: "#d8a441", frisur: lang, hemd: "#2f7fd1", hose: "#39406b"}}
   - {name: "Samir Haddad", vorname: "Samir", anrede: "Herr Haddad", aussehen: {haut: "#c98d5e", haar: "#2b2230", frisur: kurz, bart: true, hemd: "#1c8a5b", hose: "#4a4038"}}
-  - {name: "Elif Yildiz", vorname: "Elif", anrede: "Frau Yildiz", aussehen: {haut: "#e0ac7e", haar: "#b23a6b", frisur: tuch, hemd: "#5b4bb5", hose: "#2f3550"}}
+  - {name: "Elena Popescu", vorname: "Elena", anrede: "Frau Popescu", aussehen: {haut: "#f0c8a4", haar: "#8b3a22", frisur: dutt, hemd: "#5b4bb5", hose: "#2f3550"}}
   - {name: "Tomasz Nowak", vorname: "Tomasz", anrede: "Herr Nowak", aussehen: {haut: "#f3d0b0", haar: "#7a4b2a", frisur: kurz, brille: true, hemd: "#c2502e", hose: "#39406b"}}
 personen:
-  - {id: handy, name: "Ihr Handy", rolle: "Nachricht von Ihrer Schwester", steht: [3, 7], treff: [2, 7], nebenbei: "Ihre Schwester hat noch einmal geschrieben: „Und bring Kuchen mit!“"}
-  - {id: amsel, name: "Frau Amsel", rolle: "Grundschule, seit 31 Jahren", steht: [8, 2], treff: [8, 3], blick: unten, nebenbei: "„Suchen Sie auch einen Handschuh? Ich habe 46 Stück. Alle für die linke Hand.“", aussehen: {haut: "#f3cdb4", haar: "#a9adba", frisur: locken, brille: true, hemd: "#d97706", hose: "#4a4038"}}
-  - {id: okafor, name: "Herr Okafor", rolle: "Klassenlehrer von Luca", steht: [13, 2], treff: [13, 3], blick: unten, nebenbei: "„Wenn Sie Kreide am Ärmel haben: Das ist hier ein Zeichen von Fleiß.“", aussehen: {haut: "#7a4d32", haar: "#1f191c", frisur: kurz, bart: true, hemd: "#2563eb", hose: "#2f3550", jacke: "#93c5fd"}}
-  - {id: luca, name: "Luca", rolle: "Ihr Neffe, vierte Klasse", steht: [15, 4], treff: [14, 4], blick: links, nebenbei: "„Gibt es hier auch Pommes?“", aussehen: {haut: "#e8b98f", haar: "#6b4a2f", frisur: kurz, hemd: "#d92d20", hose: "#2f4b7a", klein: true}}
-  - {id: krueger, name: "Frau Krüger", rolle: "Elektromeisterin, Firma Krüger", steht: [8, 8], treff: [8, 10], blick: unten, nebenbei: "„Bitte nichts anfassen, was summt.“", aussehen: {haut: "#eec3a0", haar: "#c2502e", frisur: dutt, hemd: "#1f4e79", hose: "#1f4e79"}}
-  - {id: yilmaz, name: "Herr Yilmaz", rolle: "Volkshochschule", steht: [13, 8], treff: [13, 10], blick: unten, nebenbei: "„Der Kurs ‚Endlich pünktlich‘ beginnt übrigens zehn Minuten später.“", aussehen: {haut: "#d9a273", haar: "#3a2a24", frisur: glatze, bart: true, hemd: "#15803d", hose: "#39406b"}}
-  - {id: petrovic, name: "Frau Petrovic", rolle: "Weiterbildungsberatung", steht: [18, 8], treff: [18, 10], blick: unten, nebenbei: "„Nehmen Sie ruhig einen Kugelschreiber. Oder zehn. Wir haben 5.000 Stück bestellt. Es sollten 50 sein.“", aussehen: {haut: "#f1c9a5", haar: "#5a2e22", frisur: lang, hemd: "#be185d", hose: "#2f3550"}}
-  - {id: sommer, name: "Professorin Sommer", rolle: "Hochschule", steht: [18, 2], treff: [18, 4], blick: unten, nebenbei: "„Pünktlich sind an der Hochschule nur die Studierenden, die Kaffee mitbringen.“", aussehen: {haut: "#c98d5e", haar: "#2b2230", frisur: kurz, brille: true, hemd: "#4338ca", hose: "#2f3550", jacke: "#fde68a"}}
+  - {id: handy, ort: schulhof, name: "Ihr Handy", rolle: "Nachricht von Ihrer Schwester", steht: [16, 8], treff: [17, 8], nebenbei: "Ihre Schwester hat noch einmal geschrieben: „Und bring Kuchen mit!“"}
+  - {id: amsel, ort: schulhof, name: "Frau Amsel", rolle: "Grundschule, seit 31 Jahren", steht: [10, 2], treff: [10, 3], blick: unten, nebenbei: ["„Suchen Sie auch einen Handschuh? Ich habe 46 Stück. Alle für die linke Hand.“", "„In 31 Jahren haben mich 300 Kinder ‚Mama‘ genannt. Und zwei Direktoren.“"], aussehen: {haut: "#f3cdb4", haar: "#a9adba", frisur: locken, brille: true, hemd: "#d97706", hose: "#4a4038"}}
+  - {id: schneekind, ort: schulhof, name: "Ein Schulkind", steht: [3, 3], treff: [3, 4], blick: links, nebenbei: "„Der Schneemann ist unser neuer Direktor. Er gibt keine Hausaufgaben.“", aussehen: {haut: "#f3d0b0", haar: "#2563eb", frisur: kurz, hemd: "#db2777", hose: "#39406b", klein: true}}
+  - {id: okafor, ort: schule, name: "Herr Okafor", rolle: "Klassenlehrer von Luca", steht: [7, 2], treff: [7, 3], blick: unten, nebenbei: "„Wenn Sie Kreide am Ärmel haben: Das ist hier ein Zeichen von Fleiß.“", aussehen: {haut: "#7a4d32", haar: "#1f191c", frisur: kurz, bart: true, hemd: "#2563eb", hose: "#2f3550", jacke: "#93c5fd"}}
+  - {id: luca, ort: schule, name: "Luca", rolle: "Ihr Neffe, vierte Klasse", steht: [12, 6], treff: [11, 6], blick: links, nebenbei: ["„Gibt es hier auch Pommes?“", "„Mein Roboter kann schon winken. Er hört nur nicht mehr auf.“"], aussehen: {haut: "#e8b98f", haar: "#6b4a2f", frisur: kurz, hemd: "#d92d20", hose: "#2f4b7a", klein: true}}
+  - {id: blum, ort: schule, name: "Herr Blum", rolle: "Betreuer im Ganztag", steht: [18, 5], treff: [18, 6], blick: unten, nebenbei: "„Am Mittwoch gibt es Nudeln. Wenn es nach den Kindern geht, ist jeden Tag Mittwoch.“", aussehen: {haut: "#f1c9a5", haar: "#c98b3a", frisur: locken, bart: true, hemd: "#4f9a42", hose: "#4a4038"}}
+  - {id: krueger, ort: werkstatt, name: "Frau Krüger", rolle: "Elektromeisterin, Firma Krüger", steht: [6, 2], treff: [6, 3], blick: unten, nebenbei: "„Bitte nichts anfassen, was summt.“", aussehen: {haut: "#eec3a0", haar: "#c2502e", frisur: dutt, hemd: "#1f4e79", hose: "#1f4e79"}}
+  - {id: dana, ort: werkstatt, name: "Dana", rolle: "Ihre Nachbarin, 17", steht: [12, 4], treff: [12, 5], blick: unten, nebenbei: "„Ich habe zu Hause schon drei Lampen repariert. Eine davon war gar nicht kaputt.“", aussehen: {haut: "#f3d0b0", haar: "#3a2a24", frisur: lang, hemd: "#e0a526", hose: "#2f4b7a"}}
+  - {id: sommer, ort: campus, name: "Professorin Sommer", rolle: "Hochschule", steht: [8, 2], treff: [8, 3], blick: unten, nebenbei: "„Pünktlich sind an der Hochschule nur die Studierenden, die Kaffee mitbringen.“", aussehen: {haut: "#f1c9a5", haar: "#4b2e22", frisur: kurz, brille: true, hemd: "#4338ca", hose: "#2f3550", jacke: "#fde68a"}}
+  - {id: ben, ort: campus, name: "Ben", rolle: "Student, elftes Semester", steht: [18, 8], treff: [18, 9], blick: unten, nebenbei: "„Ich suche mein Fahrrad. Seit April.“", aussehen: {haut: "#f3cdb4", haar: "#d8a441", frisur: lang, bart: true, hemd: "#15803d", hose: "#565c6e"}}
+  - {id: schwester, ort: garten, name: "Ihre Schwester", rolle: "sehr nervös", steht: [12, 3], treff: [13, 3], blick: unten, nebenbei: "„Wo ist mein Kaffee? Er war doch gerade noch hier!“", aussehen: {haut: "#f0c8a4", haar: "#8b5a34", frisur: lang, hemd: "#0f8a8a", hose: "#39406b"}}
+  - {id: mia, ort: garten, name: "Mia", rolle: "Ihre Nichte, sechs Jahre", steht: [14, 5], treff: [14, 6], blick: unten, nebenbei: ["„Ich kann schon bis hundert zählen! Eins, zwei, viele, hundert!“", "„Wenn ich groß bin, werde ich Feuerwehrfrau. Oder Hund.“"], aussehen: {haut: "#f0c8a4", haar: "#a8703f", frisur: lang, hemd: "#ec6ba6", hose: "#5b4bb5", klein: true}}
+  - {id: petrovic, ort: abend, name: "Frau Petrovic", rolle: "Weiterbildungsberatung", steht: [11, 3], treff: [11, 5], blick: unten, nebenbei: "„Nehmen Sie ruhig einen Kugelschreiber. Oder zehn. Wir haben 5.000 Stück bestellt. Es sollten 50 sein.“", aussehen: {haut: "#f1c9a5", haar: "#5a2e22", frisur: lang, hemd: "#be185d", hose: "#2f3550"}}
+  - {id: lorenz, ort: abend, name: "Herr Lorenz", rolle: "Volkshochschule", steht: [17, 3], treff: [17, 5], blick: unten, nebenbei: "„Der Kurs ‚Endlich pünktlich‘ beginnt übrigens zehn Minuten später.“", aussehen: {haut: "#eec3a0", haar: "#6b4a2f", frisur: glatze, bart: true, hemd: "#15803d", hose: "#39406b"}}
+  - {id: wolke, ort: abend, name: "Frau Wolke", rolle: "82, lernt Ukulele", steht: [3, 3], treff: [3, 4], blick: unten, nebenbei: ["„Ich kann schon drei Lieder. Meine Nachbarn können sie jetzt auch.“", "„Mit 80 habe ich Schwimmen gelernt. Mit 81 Portugiesisch. Jetzt fehlt mir nur noch Portugal.“"], aussehen: {haut: "#f3d0b0", haar: "#e4e6ee", frisur: dutt, brille: true, hemd: "#7c3aed", hose: "#4a4038"}}
 stufen:
   - {ab: 0, name: "Erste Klasse", text: "Alle fangen in der ersten Klasse an. Lesen Sie weiter und spielen Sie noch einmal. Hier bleibt niemand sitzen!"}
-  - {ab: 7, name: "Mittelstufe", text: "Sie kennen schon viele Türen im Bildungshaus. Ein paar Antworten gehen noch besser."}
-  - {ab: 13, name: "Abschlussklasse", text: "Frau Amsel hat Ihnen einen Stern ins Heft geklebt. Sie macht das seit 31 Jahren, aber nicht bei jedem."}
-  - {ab: 18, name: "Bildungs-Profi", text: "Sie stellen genau die richtigen Fragen. Frau Petrovic schenkt Ihnen zum Abschied 200 Kugelschreiber."}
+  - {ab: 9, name: "Mittelstufe", text: "Sie kennen schon viele Türen im Bildungssystem. Ein paar Antworten gehen noch besser."}
+  - {ab: 17, name: "Abschlussklasse", text: "Frau Amsel hat Ihnen einen Stern ins Heft geklebt. Sie macht das seit 31 Jahren, aber nicht bei jedem."}
+  - {ab: 23, name: "Bildungs-Profi", text: "Sie stellen genau die richtigen Fragen. Frau Petrovic schenkt Ihnen zum Abschied 200 Kugelschreiber."}
 szenen:
   - id: schulpflicht
     bei: handy
     uhr: "10:00"
-    auftrag: "Sie stehen vor dem Bildungshaus. Es schneit. Da brummt Ihr Handy."
+    auftrag: "Es ist Januar, und Sie stehen vor der Grundschule. Es schneit. Da brummt Ihr Handy."
     knopf: "Auf das Handy schauen"
     text: "Ihre Schwester schreibt: „Danke, dass du hingehst! Mia wird im Mai sechs. Muss sie dann schon in die Schule?“\nWas antworten Sie?"
     antworten:
@@ -60,7 +242,7 @@ szenen:
   - id: grundschule
     bei: amsel
     uhr: "10:10"
-    auftrag: "Zuerst Mia: Gehen Sie in den ersten Raum, zur Grundschule."
+    auftrag: "Zuerst Mia: Frau Amsel steht vor der Tür der Grundschule. Gehen Sie zu ihr."
     text: "„Herzlich willkommen, {anrede}! Mia kommt also im Sommer zu uns. Wie gut spricht sie denn Deutsch?“"
     antworten:
       - {punkte: 2, text: "„Zu Hause spricht sie eine andere Sprache, in der Kita Deutsch. Gibt es an der Schule Hilfe beim Deutschlernen?“", wirkung: "„Ja, viele Kinder bekommen extra Deutschstunden. Und sprechen Sie zu Hause ruhig weiter Ihre Sprache. Zwei Sprachen sind ein Schatz!“"}
@@ -84,8 +266,8 @@ szenen:
     satz: "Gibt es einen Platz im Ganztag?"
   - id: note
     bei: okafor
-    uhr: "10:30"
-    auftrag: "Jetzt Ihr Neffe Luca, vierte Klasse. Im zweiten Raum wartet sein Lehrer."
+    uhr: "15:00"
+    auftrag: "Jetzt Ihr Neffe Luca, vierte Klasse. Im Klassenzimmer wartet sein Lehrer."
     text: "„Guten Tag, {anrede}! Ich habe Neuigkeiten von Luca: In Mathe hat er eine Eins!“\nIn Ihrem Kopf rechnet es. Eine Eins …"
     antworten:
       - {punkte: 2, text: "„Eine Eins? Das ist ja die beste Note! Und wie geht es ihm in der Klasse?“", wirkung: "Herr Okafor strahlt. „Sehr gut! Er erklärt den anderen Kindern die Aufgaben. Manchmal auch mir.“"}
@@ -94,22 +276,50 @@ szenen:
     tipp: "Nachfragen ist nie falsch. Aber merken Sie sich: In Deutschland ist die kleinste Zahl die beste."
     merke: "In Deutschland ist 1 die beste und 6 die schlechteste Schulnote. Fragen Sie auch, wie es dem Kind in der Klasse geht."
     satz: "Wie geht es meinem Kind in der Klasse?"
+  - id: noten
+    art: fangen
+    bei: luca
+    uhr: "15:10"
+    auftrag: "Luca hat etwas vorbereitet und kichert. Gehen Sie zu ihm."
+    text: "„Ich habe alle Noten auf Zettel geschrieben. Und jetzt werfe ich sie in die Luft!“, ruft Luca. „Aber fangen Sie nur die guten!“"
+    frage: "Fangen Sie nur die Noten 1 und 2 – als Zahl oder als Wort."
+    bild: tafel
+    faellt:
+      - {text: "1", gut: true}
+      - {text: "2", gut: true}
+      - {text: "sehr gut", gut: true}
+      - {text: "gut", gut: true}
+      - {text: "Eins", gut: true}
+      - {text: "Zwei", gut: true}
+      - {text: "3"}
+      - {text: "5"}
+      - {text: "6"}
+      - {text: "befriedigend"}
+      - {text: "mangelhaft"}
+      - {text: "ungenügend"}
+    wirkung:
+      - "„Oh“, sagt Luca. „Mit diesem Zeugnis bekomme ich kein Eis.“ Er sammelt alle Zettel wieder ein."
+      - "„Nicht schlecht!“, sagt Luca. „Aber eine Sechs ist auch dabei. Die essen wir am besten auf.“"
+      - "„Wow!“, ruft Luca. „Das beste Zeugnis der Welt!“ Herr Okafor möchte es sofort kopieren."
+    tipp: "Die kleinen Zahlen sind die guten. Und die Wörter? „Sehr gut“ ist die 1, „gut“ ist die 2. „Befriedigend“ klingt schön, ist aber nur die 3."
+    merke: "1 = sehr gut, 2 = gut, 3 = befriedigend, 4 = ausreichend, 5 = mangelhaft, 6 = ungenügend. Bis zur 4 hat man bestanden."
+    satz: "Was bedeutet diese Note?"
   - id: schulwahl
     bei: okafor
-    uhr: "10:40"
+    uhr: "15:20"
     auftrag: "Herr Okafor möchte noch über Lucas nächste Schule sprechen."
     knopf: "Weiter mit Herrn Okafor sprechen"
     text: "„Nach der vierten Klasse wechselt Luca auf eine weiterführende Schule. An welche haben Sie denn gedacht?“"
     antworten:
-      - {punkte: 2, weiter: ausbildung, text: "„Wir sind noch nicht sicher. Was empfehlen Sie? Und kann er später noch wechseln?“", wirkung: "„Gute Fragen! Ich gebe Ihnen eine Empfehlung mit. Und ja, wechseln geht: Zum Abitur führen mehrere Wege.“"}
-      - {punkte: 1, weiter: ausbildung, text: "„An die Schule, die am nächsten ist. Luca steht nicht gern früh auf.“", wirkung: "„Ein kurzer Schulweg ist viel wert“, sagt Herr Okafor. „Aber fragen wir auch Luca, was ihm Spaß macht?“"}
+      - {punkte: 2, weiter: strom, text: "„Wir sind noch nicht sicher. Was empfehlen Sie? Und kann er später noch wechseln?“", wirkung: "„Gute Fragen! Ich gebe Ihnen eine Empfehlung mit. Und ja, wechseln geht: Zum Abitur führen mehrere Wege.“"}
+      - {punkte: 1, weiter: strom, text: "„An die Schule, die am nächsten ist. Luca steht nicht gern früh auf.“", wirkung: "„Ein kurzer Schulweg ist viel wert“, sagt Herr Okafor. „Aber fragen wir auch Luca, was ihm Spaß macht?“"}
       - {punkte: 0, weiter: luca, text: "„Gymnasium! Sonst ist sein Leben vorbei!“", wirkung: "Unter einem Tisch macht es „Plumps“. Luca hat alles gehört."}
     tipp: "Niemand muss das allein entscheiden. Die Schule kennt Luca gut. Und keine Entscheidung ist für immer."
     merke: "Sprechen Sie mit der Schule über den nächsten Schritt. Fragen Sie nach der Empfehlung und ob Ihr Kind später wechseln kann."
     satz: "Was empfehlen Sie? Und kann mein Kind später noch wechseln?"
   - id: luca
     bei: luca
-    uhr: "10:45"
+    uhr: "15:30"
     auftrag: "Oh nein. Luca sitzt hinten im Raum und schaut auf seine Schuhe. Gehen Sie zu ihm."
     text: "„Wenn ich nicht aufs Gymnasium komme“, fragt Luca leise, „bin ich dann dumm?“"
     antworten:
@@ -119,11 +329,34 @@ szenen:
     tipp: "Luca braucht keinen Vergleich, sondern Mut. Und jemanden, der ihn fragt, was er selbst möchte."
     merke: "Kein Schulweg ist eine Sackgasse: Nach jedem Abschluss gibt es einen nächsten Schritt. Fragen Sie auch das Kind, was es möchte."
     satz: "Welche Schule gefällt dir denn?"
+  - id: strom
+    art: verbinden
+    bei: krueger
+    uhr: "9:00"
+    auftrag: "Jetzt Ihre Nachbarin Dana, 17. Sie repariert gern Lampen. Aber in der Werkstatt von Elektro Krüger ist es stockdunkel! Suchen Sie Frau Krüger."
+    text: "„Moin! Krüger, Elektro Krüger. Eine Elektrofirma ohne Strom, ich weiß. Bitte lachen Sie leise.“ Sie leuchtet auf einen Kasten voller Kabel. „Das Licht geht erst an, wenn alles richtig verbunden ist. Helfen Sie mir?“"
+    frage: "Was gehört zusammen? Verbinden Sie die Kabel, dann geht das Licht an."
+    paare:
+      - ["Betrieb", "praktisch arbeiten und Geld verdienen"]
+      - ["Berufsschule", "die Theorie lernen"]
+      - ["Praktikum", "einen Beruf kurz ausprobieren"]
+      - ["Prüfung", "am Ende zeigen, was man kann"]
+      - ["Meisterin", "andere ausbilden dürfen"]
+    fertig: "💡 Klick! Das Licht geht an."
+    wirkung:
+      - "Das Licht brennt. Ihre Haare ein bisschen auch. „Kommen Sie, ich zeige Ihnen die Kabel noch einmal“, sagt Frau Krüger."
+      - "„Es werde Licht!“, sagt Frau Krüger. „Und den kleinen Knall eben hat niemand gehört.“"
+      - "„Beim ersten Versuch! Möchten Sie hier anfangen?“, fragt Frau Krüger. Sie meint es ernst."
+    tipp: "Denken Sie an die zwei Orte der Ausbildung: Im Betrieb arbeitet man praktisch. In der Berufsschule lernt man die Theorie."
+    merke: "Erst ein Praktikum zum Ausprobieren, dann die Ausbildung in Betrieb und Berufsschule, am Ende die Prüfung. Wer Meisterin ist, darf selbst ausbilden."
+    satz: "Wie lange dauert die Ausbildung?"
   - id: ausbildung
     bei: krueger
-    uhr: "11:00"
-    auftrag: "Jetzt Ihre Nachbarin Dana, 17. Sie repariert gern Lampen. In der großen Halle steht ein Betrieb."
-    text: "„Moin! Krüger, Elektro Krüger. Dana sucht eine Ausbildung? Dann lernt sie an zwei Orten: bei uns im Betrieb und – na?“"
+    uhr: "9:30"
+    auftrag: "Es ist wieder hell! Jetzt hat Frau Krüger eine Frage zu Dana."
+    plaetze: {krueger: [8, 5]}
+    treff: [8, 7]
+    text: "„Danke! Und nun zu Dana. Sie sucht eine Ausbildung? Dann lernt sie an zwei Orten: bei uns im Betrieb und – na?“"
     antworten:
       - {punkte: 2, text: "„In der Berufsschule! Darf Dana vorher ein Praktikum bei Ihnen machen?“", wirkung: "„Na klar! Eine Woche, und sie darf alles ausprobieren. Außer der Kaffeemaschine. Die gehört mir.“"}
       - {punkte: 1, text: "„Und zu Hause?“", wirkung: "„Da auch, vor der Prüfung sogar sehr viel!“, lacht Frau Krüger. „Aber ich meine die Berufsschule.“"}
@@ -133,8 +366,8 @@ szenen:
     satz: "Darf ich vorher ein Praktikum bei Ihnen machen?"
   - id: studium
     bei: sommer
-    uhr: "11:20"
-    auftrag: "Dana denkt auch an ein Studium. Fragen Sie im dritten Raum bei der Hochschule nach."
+    uhr: "13:10"
+    auftrag: "Dana denkt auch an ein Studium. Die Professorin steht vor der Hochschule. Vorsicht, davor liegt ein Radweg!"
     text: "„Dana hat kein Abitur?“ Die Professorin nimmt langsam ihre Brille ab. „Dann ist ein Studium …“\nSie macht eine sehr lange Pause."
     antworten:
       - {punkte: 2, text: "„… später vielleicht trotzdem möglich? Zum Beispiel mit Ausbildung und Berufserfahrung?“", wirkung: "„Genau! Unser bester Student war vorher Koch. Seitdem ist auch das Essen hier besser.“"}
@@ -143,10 +376,37 @@ szenen:
     tipp: "Das Abitur ist die bekannteste Tür zur Hochschule, aber nicht die einzige. Was kann Dana vorher machen?"
     merke: "Auch ohne Abitur kann man studieren: zum Beispiel mit einer Ausbildung und einigen Jahren im Beruf oder als Meisterin."
     satz: "Kann ich auch ohne Abitur studieren?"
+  - id: schultuete
+    art: sammeln
+    bei: schwester
+    uhr: "10:00"
+    auftrag: "Morgen ist Mias erster Schultag! Ihre Schwester steht im Garten und ist sehr nervös."
+    text: "„Gut, dass du da bist! Morgen kommt Mia in die Schule, und die Schultüte ist noch leer. Der Hund hat alles im Garten verteilt. Hilfst du mir suchen?“\n„Nur Schokolade!“, ruft Mia."
+    frage: "Was kommt in Mias Schultüte? Gehen Sie zu den Dingen im Garten."
+    wahl: "Kommt das in die Schultüte?"
+    ja: "Einpacken"
+    nein: "Liegen lassen"
+    tasche: "In der Schultüte"
+    dinge:
+      - {bild: stifte, name: "Buntstifte", bei: [6, 2], gut: true, text: "Buntstifte braucht Mia ab dem ersten Tag. Sie hat schon ein Bild gemalt: der Hund mit einem Radiergummi im Mund."}
+      - {bild: brokkoli, name: "Ein Brokkoli", bei: [9, 5], text: "Der ist von Opa. „Gemüse macht klug!“, sagt er. In die Schultüte kommt er trotzdem nicht. Aber morgen in die Suppe."}
+      - {bild: radierer, name: "Ein Radiergummi", bei: [5, 9], gut: true, text: "Den braucht jedes Schulkind. Dieser hat schon kleine Löcher. Der Hund schaut in die andere Richtung."}
+      - {bild: hammer, name: "Ein Hammer", bei: [1, 8], text: "Den hat Ihr Schwager gestern gesucht. In der ersten Klasse wird noch nicht gebaut."}
+      - {bild: seil, name: "Ein Springseil", bei: [12, 6], gut: true, text: "Eine gute Idee: Kleine Spielsachen für die Pause passen gut in die Tüte."}
+      - {bild: schokolade, name: "Eine Tafel Schokolade", bei: [15, 3], gut: true, text: "Natürlich! Ein paar Süßigkeiten gehören dazu. Aber nicht nur. Mia findet das Wort „nur“ falsch."}
+      - {bild: kaffee, name: "Eine Tasse Kaffee", bei: [16, 7], text: "Die gehört Ihrer Schwester. Es ist heute die fünfte."}
+      - {bild: ball, name: "Ein kleiner Ball", bei: [11, 9], gut: true, text: "Der passt noch hinein. Der Hund ist nicht einverstanden."}
+    wirkung:
+      - "Ihre Schwester schaut in die Tüte. Dann schaut sie Sie an. „Bitte sag mir, dass das ein Witz ist.“"
+      - "„Fast perfekt!“, sagt Ihre Schwester und nimmt leise etwas wieder heraus."
+      - "„Perfekt!“, sagt Ihre Schwester und weint ein bisschen. Mia zählt die Schokolade. Es fehlt ein Stück. Der Hund war es dieses Mal nicht."
+    tipp: "In die Schultüte kommen Dinge, die ein Schulkind braucht oder die Freude machen: Stifte, kleine Spielsachen und ein paar Süßigkeiten."
+    merke: "Am ersten Schultag bekommen Kinder eine Schultüte: mit Stiften, kleinen Geschenken und Süßigkeiten. Viel Geld muss sie nicht kosten."
+    satz: "Alles Gute zum ersten Schultag!"
   - id: beratung
     bei: petrovic
-    uhr: "11:40"
-    auftrag: "Jetzt Sie! Am letzten Stand in der Halle sitzt die Weiterbildungsberatung."
+    uhr: "18:00"
+    auftrag: "Jetzt Sie! Es ist Abend, und in der Volkshochschule brennt noch Licht. Gehen Sie hinein, zur Weiterbildungsberatung."
     text: "„Genug von Mia, Luca und Dana. Was ist mit Ihnen? Was haben Sie bisher gelernt und gearbeitet?“"
     antworten:
       - {punkte: 2, text: "„Ich habe in meinem Heimatland einen Beruf gelernt und zehn Jahre gearbeitet. Kann ich das hier anerkennen lassen?“", wirkung: "„Das prüfen wir gern, und die Beratung kostet nichts. Vielleicht fehlt Ihnen nur noch ein kleiner Kurs!“"}
@@ -156,24 +416,25 @@ szenen:
     merke: "Ihre Erfahrung zählt. Erzählen Sie in der Beratung alles, was Sie gelernt und gearbeitet haben, und fragen Sie nach der Anerkennung."
     satz: "Kann ich meinen Abschluss hier anerkennen lassen?"
   - id: vhs
-    bei: yilmaz
-    uhr: "11:55"
+    bei: lorenz
+    uhr: "18:15"
     auftrag: "Frau Petrovic sagt: „Fragen Sie doch gleich nebenan bei der Volkshochschule!“"
     text: "„Hereinspaziert! Wir haben alles: Deutsch, Excel, Brot backen, Ukulele für Mutige. Was darf es sein?“"
     antworten:
       - {punkte: 2, text: "„Ich arbeite tagsüber. Gibt es einen Deutschkurs am Abend? Und gibt es eine Ermäßigung?“", wirkung: "„Dienstag und Donnerstag um 18 Uhr. Und ja, für viele wird es billiger. Zeigen Sie mir einfach Ihren Bescheid.“"}
-      - {punkte: 1, text: "„Deutsch, bitte.“", wirkung: "„Gern! Morgens? Abends? B1? B2? Für die Arbeit?“ Herr Yilmaz hat viele Fragen und sehr viel Zeit."}
-      - {punkte: 0, text: "„Nichts, danke. Ich bin erwachsen. Ich bin fertig mit Lernen.“", wirkung: "Hinter Ihnen kichert jemand. Es ist Frau Wolke, 82. Sie lernt seit Montag Ukulele."}
+      - {punkte: 1, text: "„Deutsch, bitte.“", wirkung: "„Gern! Morgens? Abends? B1? B2? Für die Arbeit?“ Herr Lorenz hat viele Fragen und sehr viel Zeit."}
+      - {punkte: 0, text: "„Nichts, danke. Ich bin erwachsen. Ich bin fertig mit Lernen.“", wirkung: "Nebenan kichert jemand. Es ist Frau Wolke, 82. Sie lernt seit Montag Ukulele."}
     tipp: "Je genauer Ihre Frage ist, desto besser ist die Antwort: Was? Wann? Und was kostet es?"
     merke: "Erwachsene lernen in Deutschland ihr ganzes Leben weiter. Fragen Sie nach Zeit, Niveau und Preis und immer nach einer Ermäßigung."
     satz: "Gibt es eine Ermäßigung?"
   - id: elternabend
     bei: amsel
-    uhr: "12:10"
+    uhr: "18:30"
     auftrag: "Alle Fragen sind beantwortet! Auf dem Weg nach draußen winkt noch einmal Frau Amsel."
-    plaetze: {amsel: [10, 7]}
-    treff: [11, 7]
-    text: "„Ach, {anrede}! Nächsten Donnerstag um halb acht ist Elternabend für die neuen Kinder. Kommen Sie mit Ihrer Schwester?“"
+    plaetze: {amsel: [15, 10]}
+    treff: [14, 10]
+    ort: abend
+    text: "„Ach, {anrede}! Nächsten Donnerstag um halb acht ist Elternabend für die erste Klasse. Kommen Sie mit Ihrer Schwester?“"
     weiter: ende
     antworten:
       - {punkte: 2, text: "„Um 19:30 Uhr? Sehr gern! Dürfen wir dort auch Fragen stellen?“", wirkung: "„Unbedingt! Aber bitte nicht erst ganz am Ende. Dann wollen alle nach Hause, ich auch.“"}
@@ -183,11 +444,14 @@ szenen:
     merke: "Beim Elternabend sprechen Eltern und Lehrkräfte über die Klasse. Die Kinder bleiben zu Hause. Gehen Sie hin und fragen Sie!"
     satz: "Wann ist der nächste Elternabend?"
 entdeckungen:
-  - {bei: [10, 2], name: "Die Schultüte", text: "Oben liegen Schokolade, Buntstifte und ein Radiergummi. Ganz unten liegt ein Brokkoli. Das war Opa.\nWussten Sie das? Am ersten Schultag bekommen Kinder in Deutschland so eine Tüte. Der Brauch kommt aus Sachsen und Thüringen und ist mehr als 200 Jahre alt."}
-  - {bei: [6, 2], name: "Die Bauklötze", text: "Jemand hat daraus das Wort „PAUSE“ gebaut.\nWussten Sie das? „Kindergarten“ sagt man auch auf Englisch. So nannte Friedrich Fröbel 1840 in Thüringen sein Haus für kleine Kinder."}
-  - {bei: [14, 1], name: "Die Tafel", text: "Dort steht: „Hausaufgabe: keine!!!“ Es ist nicht die Schrift von Herrn Okafor.\nTipp: Viele Schulen schreiben die Hausaufgaben auch in eine App oder in ein Heft. Fragen Sie danach."}
-  - {bei: [15, 2], name: "Der Globus", text: "Auf Deutschland klebt ein Zettel: „16 Bundesländer, 16 Schulsysteme. Viel Glück beim Umziehen!“\nDas stimmt wirklich: Um die Schulen kümmert sich jedes Bundesland selbst."}
-  - {bei: [12, 6], name: "Die Schuluhr", text: "Unter der Uhr steht: „Noch 8 Minuten bis zur Pause.“ Das steht dort immer.\nWussten Sie das? Eine Schulstunde hat meistens nur 45 Minuten, keine 60."}
-  - {bei: [7, 9], name: "Die Werkbank", text: "Ein Schild: „Meisterin Krüger repariert alles. Außer Liebeskummer.“\nWussten Sie das? Der Meisterabschluss steht in Deutschland auf derselben Stufe wie ein Bachelor von der Uni."}
-  - {bei: [6, 11], name: "Das Regal", text: "Hier liegt ein dickes Buch: „Alle Ausbildungsberufe“. Man kann zum Beispiel lernen, Orgeln zu bauen oder Spielzeug herzustellen.\nBeim Spielzeug steckt ein Zettel im Buch: „Das will ich! Luca“"}
-  - {bei: [19, 11], name: "Der Kuchen", text: "Ein Schild: „Kuchen für die Klassenfahrt. Bitte geben Sie, was Sie möchten.“\nTipp: Sie möchten andere Eltern kennenlernen? Backen Sie einen Kuchen für das Schulfest. Das ist besser als jeder Small Talk."}
+  - {ort: schulhof, bei: [1, 3], name: "Der Schneemann", text: "Er trägt den Schal von Frau Amsel. Sie sucht ihn seit Montag.\nTipp: Bei viel Schnee fällt der Unterricht manchmal aus. Schauen Sie dann morgens auf die Website der Schule oder hören Sie Radio."}
+  - {ort: garten, bei: [13, 4], name: "Die Schultüte", text: "Sie ist fast so groß wie Mia. Mia hat schon hineingeschaut. Dann steckte ihr Kopf fest.\nWussten Sie das? Am ersten Schultag bekommen Kinder in Deutschland so eine Tüte. Der Brauch kommt aus Sachsen und Thüringen und ist mehr als 200 Jahre alt."}
+  - {ort: schule, bei: [20, 2], name: "Die Bauklötze", text: "Jemand hat daraus das Wort „PAUSE“ gebaut.\nWussten Sie das? „Kindergarten“ sagt man auch auf Englisch. So nannte Friedrich Fröbel 1840 in Thüringen sein Haus für kleine Kinder."}
+  - {ort: schule, bei: [4, 1], name: "Die Tafel", text: "Dort steht: „Hausaufgabe: keine!!!“ Es ist nicht die Schrift von Herrn Okafor.\nTipp: Viele Schulen schreiben die Hausaufgaben auch in eine App oder in ein Heft. Fragen Sie danach."}
+  - {ort: schule, bei: [11, 3], name: "Der Globus", text: "Auf Deutschland klebt ein Zettel: „16 Bundesländer, 16 Schulsysteme. Viel Glück beim Umziehen!“\nDas stimmt wirklich: Um die Schulen kümmert sich jedes Bundesland selbst."}
+  - {ort: schule, bei: [6, 9], name: "Die Schuluhr", text: "Unter der Uhr steht: „Noch 8 Minuten bis zur Pause.“ Das steht dort immer.\nWussten Sie das? Eine Schulstunde hat meistens nur 45 Minuten, keine 60."}
+  - {ort: werkstatt, bei: [7, 6], name: "Die Werkbank", text: "Ein Schild: „Meisterin Krüger repariert alles. Außer Liebeskummer.“\nWussten Sie das? Der Meisterabschluss steht in Deutschland auf derselben Stufe wie ein Bachelor von der Uni."}
+  - {ort: werkstatt, bei: [1, 8], name: "Das Regal", text: "Hier liegt ein dickes Buch: „Alle Ausbildungsberufe“. Man kann zum Beispiel lernen, Orgeln zu bauen oder Spielzeug herzustellen.\nBeim Spielzeug steckt ein Zettel im Buch: „Das will ich! Luca“"}
+  - {ort: abend, bei: [10, 7], name: "Der Kuchen", text: "Ein Schild: „Kuchen für die Klassenfahrt. Bitte geben Sie, was Sie möchten.“\nTipp: Sie möchten andere Eltern kennenlernen? Backen Sie einen Kuchen für das Schulfest. Das ist besser als jeder Small Talk."}
+  - {ort: campus, bei: [5, 9], name: "Der Teich", text: "Auf einem Schild steht: „Bitte keine Bachelorarbeiten hineinwerfen.“\nWussten Sie das? Im Semesterbeitrag ist oft ein Ticket für Bus und Bahn dabei."}
+  - {ort: abend, bei: [8, 2], name: "Der Automat", text: "Nummer 12 ist leer. Nummer 12 ist immer leer. Nummer 12 war die Schokolade.\nTipp: Viele Volkshochschulen haben auch Kurse online. Dann ist die Schokolade zu Hause."}

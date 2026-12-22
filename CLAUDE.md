@@ -37,7 +37,7 @@ site/
                               karten.js (card decks), quiz.js (quizzes and tests), uebung.js (exercises),
                               animation.js (slide-in and confetti), hinweis.js (short privacy notice once a day),
                               vorlesen.js (reading aloud), stand.js ("Weiter bei"), jetzt.js (teacher "Jetzt" bar),
-                              stillepost.js (Stille Post start in lesson 4), abenteuer.js (the game), uhr.js (setting a
+                              stillepost.js (Stille Post start in lesson 4), abenteuer*.js (the game), uhr.js (setting a
                               clock), worttipps.js (tips on words, help language)
   build.py                    builds everything into site/dist/ (git-ignored) and checks it
   pages.py                    builds the GitHub Pages copy into docs/ (see "Hosting and CI/CD")
@@ -82,8 +82,9 @@ and raise the example lesson first. All others are then due again by themselves.
    Lektion […]"), at least two; and one or two other lessons get a sentence with a link to this one.
 4. **Words ✓:** `worttipps: true`: glossary with pronunciation, tips on words, some `.plus` tips (facts, humour), complete
    translations into the eight help languages.
-5. **Activities ✓:** at least three different kinds (sort, order, gaps, mark, card deck, clock, game), from easy to hard,
-   one of them with new cases that are not in the text; tasks for the class with a time.
+5. **Activities ✓:** at least three different kinds (sort, order, gaps, mark, card deck, clock), from easy to hard,
+   one of them with new cases that are not in the text; tasks for the class with a time. **And an own game ✓** (see "The
+   game"): another world, other places and another main kind of play than the games of the lessons around it.
 6. **Pictures ✓:** at least one own drawing that explains something; its text also stands in the lesson.
 7. **Teacher notes ✓:** plan, a note at every picture, tips for every task.
 8. **Navigation ✓:** numbered sections (`abschnittsnummern: true`; computer lessons have them always).
@@ -91,7 +92,7 @@ and raise the example lesson first. All others are then due again by themselves.
 10. **Printouts** where people write or cut something: PDF, forms also as a Google Docs copy.
 
 Keep what is good: raising a lesson adds and improves, it does not drop facts, sections, anchors (`{#ids}`) or links others
-use. A game (`abenteuer`) only when the owner asks for it.
+use.
 
 **Morning job.** A scheduled Claude session raises one lesson every morning, the one the build names as next:
 `site/pruefen.sh` must pass completely, then one commit goes to `main` (live at once). If something does not pass or a fact
@@ -259,15 +260,35 @@ the hands: five random times per round.
 `[Words in square brackets]` become gaps to fill in; equal gaps fill each other. What is typed is copied, never stored or
 sent. After copying, a prompt shows links to several AIs. Without JavaScript the text is there as it is.
 
-**The game** (`abenteuer.js`; in `small-talk-und-puenktlichkeit` and `bildungssystem`). A small role-playing game in own pixel graphics,
-drawn in code: no image files, no copy of an existing game. A ` ```abenteuer ` block holds one line,
+**The game.** Every lesson gets one (owner's wish). A small role-playing game in own pixel graphics, drawn in code: no image
+files, no copy of an existing game (other games may inspire a kind of play, never names, figures or looks). `abenteuer.js`
+runs it, `abenteuer-bilder.js` draws, `abenteuer-spiele.js` holds the tasks between the talks.
+- **Variety across the programme:** never the same room, layout and kind of play twice in a row. Not everything in one lesson:
+  one main idea each. Some games are easy and come first in the lesson ("Spielen Sie zuerst"), some are **really hard** and
+  can only be won by those who have read the theory; these come after the text and say so.
+- **People:** interesting, funny, with own lines (`nebenbei` may be a list). A natural mix as in a German town: names and
+  looks vary from game to game, and no single background makes up a large part of the cast.
+- Games so far: `small-talk-und-puenktlichkeit` (one day in an office, talks), `bildungssystem` (six places in one year; collect,
+  catch, wire, cross a cycle path, side quests, epilogue).
+
+How it is written: a ` ```abenteuer ` block holds one line,
 `datei: <slug>.abenteuer.yaml`; the file next to the article holds the content, `abenteuer_html` in `build.py` checks it.
+- `orte`: the places by name, each with `titel`, `wann` (small line on the chapter card), `karte`, `start` and optional
+  `jahreszeit` (winter, fruehling, sommer, herbst), `licht` (tag, abend, nacht, dunkel = only a glow around the player),
+  `wetter`, `farben` (mauer, wand, boden, fassade), `tiere`, `verkehr` (bicycles or cars on a row; if one can walk there,
+  `warnung` and `klingeln` say what happens). People, things to discover and scenes belong to a place (`ort`). A game with one
+  place may keep `karte`, `start` and `wetter` at the top.
+- `art` in a scene makes it a task instead of a talk (`frage`, `wirkung` for 0, 1 and 2 points): `sammeln` (things on the
+  map: take or leave), `fangen` (catch the right falling words), `verbinden` (wire pairs; the light goes on). Every task can
+  be skipped, has no time limit for the answer, works by keyboard and without movement, and is in the text version.
+- `nebenaufgaben`: side quests (blue "?" over a person): somebody asks for help, a thing is found or carried, thanks.
+  `ende.epilog`: what became of everybody, depending on the points in a scene or the number of side quests.
 - `karte`: rows of letters, one tile each (`maleWelt` draws them; people walk on `BEGEHBAR`). Places are `[column, row]`
   from 0. `helden` (choice of figure), `personen` (`steht`, `treff` = where the player stops, `nebenbei` = small talk
   outside a scene), `stufen` (levels from `ab` points), `entdeckungen` (hidden jokes and facts to tap;
   they only sparkle briefly, on purpose: finding them is part of the fun, so no hints or markers).
-- `ende`: the texts of the last screen (`titel`, `ort`, `alle`). `wetter: schnee` lets it snow outside (default: rain); it always
-  falls on the first five columns. `klein: true` in `aussehen` draws a child.
+- `ende`: the texts of the last screen (`titel`, `ort`, `alle`). Rain, snow and leaves fall only outdoors. `klein: true` in
+  `aussehen` draws a child.
 - `szenen`: one talk each, with `uhr`, `auftrag`, `text`, three `antworten` worth 2, 1 and 0 points, each with a
   `wirkung`; `tipp` after a weak answer, `merke` (the rule), `satz` (the phrase the learner collects), optional `weiter`,
   `plaetze`, `treff`, `knopf`, `laune`. `{name}`, `{vorname}`, `{anrede}` stand for the chosen figure.

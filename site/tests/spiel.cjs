@@ -1,0 +1,115 @@
+// Plays one game (```abenteuer) from start to end in a page that is already open; used by browser.cjs.
+//   reihe: points of the answers given one after the other in every talk, e.g. [2] or [0, 2]; tasks are always solved
+//   vorher(p, scene, d): called before every scene (e.g. to take a picture)
+const T = t => t.replace(/\s+/g, ' ').trim();
+exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, fehler = [], vorher = async () => {}, nachher = async () => {} } = {}) => {
+  const held = d.helden[nr], fuell = t => T(t.replace(/\{(name|vorname|anrede)\}/g, (_, k) => held[k]));
+  const feld = p.locator('.ab-feld');
+  const mitte = ([x, y]) => p.evaluate(([x, y]) => {  // where a tile of the map is on the screen (whole map visible)
+    const r = document.querySelector('.ab-welt').getBoundingClientRect(), s = window.kursSpiel.sicht();
+    return [r.left + (x + 0.5 - s.x) * r.width / s.b, r.top + (y + 0.5 - s.y) * r.height / s.h];
+  }, [x, y]);
+  const tippe = async o => { const [x, y] = await mitte(o); await p.mouse.move(x, y); await p.waitForTimeout(60); await p.mouse.click(x, y); };
+  const weiterspielen = () => p.getByRole('button', { name: 'Weiterspielen' }).click();
+  const helfen = d.nebenaufgaben || [];
+
+  const gefunden = new Set(), geholfen = new Set();
+  const umsehen = async ort => {  // discoveries and side quests of the place we are in
+    for (const e of d.entdeckungen.filter(x => x.ort === ort && !gefunden.has(x.name))) {
+      gefunden.add(e.name);
+      await tippe(e.bei);
+      const t = await p.locator('.ab-fund .ab-urteil').textContent({ timeout: 12000 }).catch(() => '');
+      if (!t.includes(e.name)) { fehler.push('game: discovery cannot be tapped: ' + e.name); continue; }
+      await weiterspielen();
+    }
+    const wer = id => d.personen.find(x => x.id === id);
+    for (const q of helfen) {
+      if (wer(q.von).ort === ort && !geholfen.has(q.id)) {
+        geholfen.add(q.id);
+        await tippe(wer(q.von).steht);
+        await p.getByRole('button', { name: 'Ich helfe gern!' }).click({ timeout: 12000 });
+        await weiterspielen();
+        if (q.bei) {
+          await tippe(q.bei);
+          await p.getByText('Gefunden: ' + q.ding).waitFor({ timeout: 9000 });
+          await weiterspielen();
+        }
+      }
+      if (wer(q.an).ort === ort && geholfen.has(q.id) && !geholfen.has(q.id + '!')) {
+        geholfen.add(q.id + '!');
+        await tippe(wer(q.an).steht);
+        await p.getByText('Geholfen! ' + q.titel).waitFor({ timeout: 9000 });
+        await weiterspielen();
+      }
+    }
+  };
+
+  const aufgaben = {
+    sammeln: async s => {
+      for (let i = 0; i < s.dinge.length; i++) {
+        await p.getByRole('button', { name: 'Zum nächsten Ding' }).click();
+        const name = T(await feld.locator('.ab-name').textContent({ timeout: 9000 }));
+        await feld.locator(s.dinge.find(x => x.name === name).gut ? '.ab-ja' : '.ab-nein').click();
+        await feld.locator('.ab-steuer .ab-knopf').first().click();
+      }
+    },
+    fangen: async s => {
+      const karte = feld.locator('.ab-zettel');
+      if (await karte.isVisible()) {
+        for (let i = 0; i < s.faellt.length; i++) {
+          const t = T(await karte.textContent());
+          await feld.locator(s.faellt.find(x => x.text === t).gut ? '.ab-ja' : '.ab-nein').click();
+        }
+        return;
+      }
+      for (let i = 0; i < 600 && !(await feld.locator('.ab-merke').count()); i++) {  // follow the good ones, avoid the others
+        await p.evaluate(() => {
+          const cv = document.querySelector('.ab-welt'), r = cv.getBoundingClientRect(), z = parseFloat(cv.dataset.ziel);
+          if (z >= 0) cv.dispatchEvent(new PointerEvent('pointermove', { clientX: r.left + (18 + z * (window.kursSpiel.sicht().b * 16 - 36)) / (window.kursSpiel.sicht().b * 16) * r.width, clientY: r.top + 20 }));
+        });
+        await p.waitForTimeout(90);
+      }
+    },
+    verbinden: async s => {
+      for (const [a, b] of s.paare) {
+        await feld.locator('.ab-klemme.ab-l').filter({ hasText: a }).first().click();
+        await feld.locator('.ab-klemme.ab-r').filter({ hasText: b }).first().click();
+      }
+    },
+  };
+
+  await p.locator('.ab-held').nth(nr).click();
+  let id = d.szenen[0].id;
+  for (let n = 0; id !== 'ende' && n < 40; n++) {
+    const s = d.szenen.find(x => x.id === id);
+    await vorher(p, s, d);
+    if (entdecke) await umsehen(s.ort);
+    const an = s.art ? feld.getByRole('button', { name: 'Los geht’s!' }) : p.locator('.ab-antwort').first();
+    await feld.locator('.ab-knopf').first().click();
+    for (let i = 0; i < 80 && !(await an.isVisible()); i++) {  // on the way: cross the lanes, as often as it takes
+      const los = feld.getByRole('button', { name: 'Jetzt losgehen!' });
+      if (await los.isVisible()) await los.click({ timeout: 1000 }).catch(() => {});
+      await p.waitForTimeout(150);
+    }
+    if (!(await an.isVisible())) throw new Error('stuck on the way to scene ' + id);
+    if (s.art) {
+      await an.click();
+      await aufgaben[s.art](s);
+      await feld.locator('.ab-merke-2').waitFor({ timeout: 6000 });
+      id = s.weiter;
+    } else {
+      for (const punkte of reihe) {
+        const a = s.antworten.find(x => x.punkte === punkte);
+        const alle = await p.locator('.ab-antwort > span:last-child').allTextContents();
+        await p.locator('.ab-antwort').nth(alle.findIndex(x => T(x) === fuell(a.text))).click();
+        if (punkte !== reihe[reihe.length - 1]) await p.getByRole('button', { name: 'Noch einmal antworten' }).click();
+        else id = a.weiter || s.weiter;
+      }
+    }
+    await nachher(p, s, d);
+    id = id || (d.szenen[d.szenen.indexOf(s) + 1] || { id: 'ende' }).id;
+    await p.locator('.ab-steuer .ab-knopf', { hasText: 'Weiter' }).last().click();
+  }
+  await p.locator('.ab-ergebnis').waitFor({ timeout: 4000 });
+  if (entdecke && helfen.length && !(await p.locator('.ab-zahl[title^="Geholfen: ' + helfen.length + '/"]').count())) fehler.push('game: not every side quest could be finished');
+};

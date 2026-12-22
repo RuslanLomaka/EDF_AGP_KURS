@@ -69,38 +69,40 @@ dateien:
 :::
 
 ::: notiz
-**So gehen Sie vor** (ca. 100 Min.)
+**So gehen Sie vor** (ca. 105 Min.)
 
 | Zeit | Was |
 |---|-----------------|
 | 0:00 | Einstieg: Schreiben Sie eine große **1** an die Tafel. „Ein Kind kommt mit dieser Note nach Hause. Freuen Sie sich?“ Sammeln Sie, was die 1 in anderen Ländern bedeutet. Verraten Sie die Lösung noch nicht. |
 | 0:08 | Hilfssprache einstellen (Auswahl unter dem Titel). „Kurz gesagt“ lesen. |
 | 0:15 | **Das Spiel** (Abschnitt 1), jede Person am eigenen Handy oder PC, zu zweit geht es auch. |
-| 0:32 | Kurz sammeln: „Welche Frage aus dem Spiel stellen Sie morgen wirklich?“ |
-| 0:36 | Abschnitte 2 bis 5 mit den drei Bildern. Bei den Noten: Alle zeigen mit den Fingern die **beste** Note aus ihrem Heimatland. |
-| 0:56 | Abschnitte 6 bis 8: Ausbildung, Studium, Weiterbildung. Danach **Aufgabe C** (Stimmt das?) zum Aufstehen. |
-| 1:12 | **Aufgabe B** (Beratungsstand) in Paaren. |
-| 1:27 | **Aufgabe A** (Mein Bildungsplan) still und allein, dann eine KI ausprobieren (Abschnitt 11) oder als Hausaufgabe. |
+| 0:35 | Kurz sammeln: „Welche Frage aus dem Spiel stellen Sie morgen wirklich?“ |
+| 0:39 | Abschnitte 2 bis 5 mit den drei Bildern. Bei den Noten: Alle zeigen mit den Fingern die **beste** Note aus ihrem Heimatland. |
+| 0:58 | Abschnitte 6 bis 8: Ausbildung, Studium, Weiterbildung. Danach **Aufgabe C** (Stimmt das?) zum Aufstehen. |
+| 1:14 | **Aufgabe B** (Beratungsstand) in Paaren. |
+| 1:29 | **Aufgabe A** (Mein Bildungsplan) still und allein, dann eine KI ausprobieren (Abschnitt 11) oder als Hausaufgabe. |
 
 - **An der Tafel:** Tippen Sie unter dem Titel auf **Tafelansicht**. Die Gruppe kann das Spiel gemeinsam spielen und per Handzeichen für A, B oder C abstimmen.
 - **Wenn die Zeit knapp ist:** Abschnitt 9 (Eltern) und Abschnitt 11 (KI) als Hausaufgabe. In Kursen mit vielen Eltern lassen Sie lieber Abschnitt 7 (Studium) weg. **Nie streichen:** die Noten und Aufgabe A.
 - **Mindestziel für alle:** den Weg von der Kita bis zur Weiterbildung in fünf Wörtern nennen und **einen** eigenen nächsten Schritt aufschreiben.
-- **Lotsen:** Wer schnell fertig ist, sucht im Spiel die acht Geheimnisse und hilft danach bei Aufgabe A.
+- **Lotsen:** Wer schnell fertig ist, sucht im Spiel die elf Geheimnisse und die vier Nebenaufgaben und hilft danach bei Aufgabe A.
 - **Behutsam:** Viele Menschen haben in ihrem Heimatland einen Beruf, der hier noch nicht zählt. Andere durften nicht lange zur Schule gehen. Fragen Sie nie „Warum hast du keinen Abschluss?“, sondern „Was kannst du gut?“
 - **Vorbereitung:** Schauen Sie nach, wie die weiterführenden Schulen in **Ihrem** Bundesland heißen und wer nach der Grundschule entscheidet.
 :::
 
-## Das Spiel: Tag der offenen Tür {#spiel}
+## Das Spiel: Ein Jahr voller Fragen {#spiel}
 
-Spielen Sie zuerst, lesen Sie danach. Im Bildungshaus sind heute alle Türen offen. Finden Sie Antworten für Mia (5), Luca (9), Dana (17) und für sich selbst. Alle Personen sind erfunden, aber ihre Fragen sind echt.
+Spielen Sie zuerst, lesen Sie danach. Sie gehen ein Jahr lang mit: vom Schulhof im Schnee bis in die Volkshochschule am Abend. Finden Sie Antworten für Mia (5), Luca (9), Dana (17) und für sich selbst. Am Ende sehen Sie, was aus allen geworden ist. Das hängt von Ihren Antworten ab! Alle Personen sind erfunden, aber ihre Fragen sind echt.
 
 ::: notiz
 **Tipps zum Spiel**
 
 - **Ziel:** die ganze Reise einmal erleben, bevor die vielen neuen Wörter kommen. Und: gute Fragen sammeln.
-- **So läuft es:** etwa 15 Minuten. Auf den Weg tippen, die Figur läuft dorthin. Das gelbe Ausrufezeichen zeigt das nächste Ziel.
+- **So läuft es:** etwa 20 Minuten, sechs Orte. Auf den Weg tippen, die Figur läuft dorthin. Das gelbe Ausrufezeichen zeigt das nächste Ziel. Über manchen Personen steht ein blaues Fragezeichen: Sie bitten um Hilfe. Diese vier Nebenaufgaben sind freiwillig.
+- **Vier Aufgaben zwischen den Gesprächen:** Noten fangen, Kabel verbinden, den Radweg überqueren, die Schultüte packen. Niemand verliert Punkte, wenn ein Fahrrad klingelt. „Überspringen“ geht immer.
 - **Es gibt eine Szene, die nicht alle sehen:** Wer Herrn Okafor antwortet „Gymnasium! Sonst ist sein Leben vorbei!“, muss danach Luca trösten. Fragen Sie: „Wer hat mit Luca gesprochen? Was haben Sie gesagt?“
-- **Acht Dinge** haben ein Geheimnis: Schultüte, Bauklötze, Tafel, Globus, Schuluhr, Werkbank, Regal und Kuchen.
+- **Das Ende ist nicht bei allen gleich:** Lassen Sie „Ein Jahr später …“ vorlesen und vergleichen: „Bei wem hat Luca die Schule gewechselt?“ Sagen Sie dazu: Auch das andere Ende ist ein gutes Ende.
+- **Elf Dinge** haben ein Geheimnis: Schneemann, Schultüte, Bauklötze, Tafel, Globus, Schuluhr, Werkbank, Regal, Teich, Automat und Kuchen.
 - **Typisches Problem:** „Ich habe keine Kinder.“ Antworten Sie: „Dana und Sie selbst kommen auch noch dran. Und Neffen, Nachbarn oder Kollegen fragen Sie bestimmt einmal.“
 - **Frage an die Gruppe:** „Frau Petrovic sagt: ‚NUR?!‘ Warum ist sie so überrascht?“ – Antwort: **Die Figur hat ihre Erfahrung viel zu klein gemacht.**
 :::
