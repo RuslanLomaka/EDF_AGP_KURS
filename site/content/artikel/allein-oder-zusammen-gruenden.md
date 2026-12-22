@@ -24,7 +24,7 @@ stichwoerter:
   - Gewinnverteilung
   - Gesellschafter
 kurz: "Wer allein ein Gewerbe startet und keine Kapitalgesellschaft wählt, hat automatisch ein Einzelunternehmen; mit anderen oft eine GbR – in beiden Fällen haften Sie mit dem Privatvermögen. Ein schriftlicher Gesellschaftsvertrag regelt, wer wie viel Gewinn bekommt."
-quelle: "Eigener Artikel auf Wunsch der Kursleitung, geprüft an Gesetzestexten und offiziellen Seiten"
+quelle: "Eigene Lektion auf Wunsch der Kursleitung, geprüft an Gesetzestexten und offiziellen Seiten"
 ---
 
 ::: kurz

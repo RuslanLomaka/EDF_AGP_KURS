@@ -34,6 +34,9 @@ woerter:
   "sich verabschieden": {formen: [verabschiedet], uk: "прощатися", ar: "يودّع", fa: "خداحافظی کردن", tr: "vedalaşmak", bg: "сбогувам се", ro: "a-și lua rămas-bun", pl: "żegnać się", ku: "xatir xwestin"}
   "die Viertelstunde, die Viertelstunden": {uk: "чверть години", ar: "ربع ساعة", fa: "یک ربع", tr: "çeyrek saat", bg: "четвърт час", ro: "sfert de oră", pl: "kwadrans", ku: "çaryeka saetê"}
   "die Abmahnung, die Abmahnungen": {uk: "письмове попередження від роботодавця", ar: "إنذار خطي من صاحب العمل", fa: "اخطار کتبی کارفرما", tr: "işverenden yazılı ihtar", bg: "писмено предупреждение от работодателя", ro: "avertisment scris de la angajator", pl: "pisemne upomnienie od pracodawcy", ku: "hişyariya nivîskî ya kardêr"}
+  "der Verein, die Vereine": {formen: [Vereinen], uk: "клуб, спілка за інтересами", ar: "جمعية، نادٍ", fa: "انجمن، باشگاه", tr: "dernek, kulüp", bg: "сдружение, клуб", ro: "asociație, club", pl: "stowarzyszenie, klub", ku: "komele, klûb"}
+  "das Ehrenamt": {uk: "волонтерська праця без оплати", ar: "عمل تطوعي", fa: "کار داوطلبانه", tr: "gönüllü çalışma", bg: "доброволческа работа", ro: "voluntariat", pl: "wolontariat", ku: "karê dilxwazî"}
+  "der Prompt, die Prompts": {uk: "запит до штучного інтелекту", ar: "طلب مكتوب للذكاء الاصطناعي", fa: "درخواست نوشتاری از هوش مصنوعی", tr: "yapay zekâya yazılan istek", bg: "заявка към изкуствения интелект", ro: "cerere scrisă către inteligența artificială", pl: "polecenie dla sztucznej inteligencji", ku: "daxwaza nivîskî ji zekaya çêkirî"}
 
 knoepfe:
   "Prüfen": {uk: "Перевірити", ar: "تحقّق", fa: "بررسی", tr: "Kontrol et", bg: "Провери", ro: "Verifică", pl: "Sprawdź", ku: "Kontrol bike"}

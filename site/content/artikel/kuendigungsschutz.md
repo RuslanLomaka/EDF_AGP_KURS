@@ -50,7 +50,7 @@ quelle: "Arbeitsblatt aus dem Kurs (Text und Fragen, 2 Seiten)"
 
 Eine **Kündigung** ist für viele Menschen ein großer Einschnitt. In Deutschland gibt es deshalb viele Gesetze, die Arbeitnehmer schützen. Das wichtigste ist das **Kündigungsschutzgesetz (KSchG)**. Es soll verhindern, dass ein Arbeitgeber **willkürlich** kündigt – also ohne einen guten, sozialen Grund.
 
-Einen ersten Überblick über Arten, Gründe und Fristen gibt der Artikel [Kündigung – einfach erklärt](/artikel/kuendigung-einfach-erklaert/).
+Einen ersten Überblick über Arten, Gründe und Fristen gibt die Lektion [Kündigung – einfach erklärt](/artikel/kuendigung-einfach-erklaert/).
 
 ## Ordentlich oder außerordentlich? {#arten}
 
@@ -91,7 +91,7 @@ Gilt das Kündigungsschutzgesetz, muss eine ordentliche Kündigung **sozial gere
 
 Der Arbeitnehmer hat sich **schuldhaft falsch verhalten** – zum Beispiel durch **Diebstahl** oder weil er sich **weigert zu arbeiten**.
 
-In der Regel muss vorher eine **Abmahnung** kommen. Erst wenn sich das Verhalten danach nicht ändert, ist eine Kündigung möglich. Mehr dazu im Artikel [Abmahnung im Job](/artikel/abmahnung/).
+In der Regel muss vorher eine **Abmahnung** kommen. Erst wenn sich das Verhalten danach nicht ändert, ist eine Kündigung möglich. Mehr dazu in der Lektion [Abmahnung im Job](/artikel/abmahnung/).
 
 ### 2. Personenbedingte Kündigung {#person}
 

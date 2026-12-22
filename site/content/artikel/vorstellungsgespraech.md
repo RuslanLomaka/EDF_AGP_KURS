@@ -46,7 +46,7 @@ dateien:
     titel: "Beobachtungsbogen für das Rollenspiel"
     text: "Für die beobachtende Person – mit Platz für zwei gute Punkte und einen Tipp."
 kurz: "Was im Vorstellungsgespräch passiert, welche Fragen fast immer kommen und wie Sie gut antworten. Mit Ihren Rechten bei verbotenen Fragen, Tipps zu Geld und Probearbeit und Übungen für den Kurs."
-quelle: "Eigener Artikel auf Wunsch der Kursleitung, geprüft an Gesetzestexten und offiziellen Seiten"
+quelle: "Eigene Lektion auf Wunsch der Kursleitung, geprüft an Gesetzestexten und offiziellen Seiten"
 ---
 
 ::: kurz
@@ -149,7 +149,7 @@ Eine gute Vorbereitung macht ruhiger. Die **Checkliste** finden Sie [unten auf d
 - **Handy lautlos** und weg vom Tisch.
 - Seien Sie **freundlich zu allen** – auch am Empfang und an der Pforte.
 - Kein Kaugummi, kein starkes Parfüm.
-- **Ihr Körper spricht mit:** Was Sie mit Händen, Blick und Stimme sagen, steht im Artikel [Körpersprache im Job](/artikel/koerpersprache/#vorstellungsgespraech).
+- **Ihr Körper spricht mit:** Was Sie mit Händen, Blick und Stimme sagen, steht in der Lektion [Körpersprache im Job](/artikel/koerpersprache/#vorstellungsgespraech).
 
 ## Die 10 häufigsten Fragen {#typische-fragen}
 
@@ -237,7 +237,7 @@ Diese Fragen kommen sehr oft. Tippen Sie auf eine Frage: Dann sehen Sie, **warum
 
 **Darum fragt die Firma:** Sie möchte wissen, ob Ihr Wunsch zum Budget passt.
 
-**Tipp:** Informieren Sie sich **vorher** im **Entgeltatlas** der Bundesagentur für Arbeit (siehe Quellen): Was verdienen Menschen in diesem Beruf in Ihrer Region? Nennen Sie dann einen **Betrag oder eine kleine Spanne, brutto**, pro Monat oder pro Stunde. Was „brutto“ bedeutet, erklärt der Artikel [Brutto und Netto](/artikel/brutto-und-netto/). Der **Mindestlohn** [**Min**·dest·lohn]{.aussprache} beträgt ab 2027 **14,60 Euro pro Stunde** (2026: 13,90 Euro). Zahlt die Firma nach Tarif, ist der Lohn oft schon festgelegt.
+**Tipp:** Informieren Sie sich **vorher** im **Entgeltatlas** der Bundesagentur für Arbeit (siehe Quellen): Was verdienen Menschen in diesem Beruf in Ihrer Region? Nennen Sie dann einen **Betrag oder eine kleine Spanne, brutto**, pro Monat oder pro Stunde. Was „brutto“ bedeutet, erklärt die Lektion [Brutto und Netto](/artikel/brutto-und-netto/). Der **Mindestlohn** [**Min**·dest·lohn]{.aussprache} beträgt ab 2027 **14,60 Euro pro Stunde** (2026: 13,90 Euro). Zahlt die Firma nach Tarif, ist der Lohn oft schon festgelegt.
 
 **Beispiel:** „Ich habe mich informiert. Ich stelle mir etwa 2.700 Euro brutto im Monat vor, bei 40 Stunden in der Woche. Wie ist das bei Ihnen geregelt?“
 
@@ -397,7 +397,7 @@ Olena Koval
 **Ihre Erfahrung zählt – erklären Sie sie genau.** Berufsnamen sind in jedem Land anders. Sagen Sie deshalb nicht nur „Ich war Ingenieurin“, sondern: **wie viele Jahre**, **welche Aufgaben**, **wie viele Kolleginnen und Kollegen**, **welche Maschinen oder Programme**.
 :::
 
-- **Zeugnisse und Abschlüsse:** Bringen Sie **deutsche Übersetzungen** mit. Ist Ihr Abschluss schon anerkannt, nehmen Sie den **Bescheid** mit. Wie die Anerkennung geht, steht im Artikel [Ausbildung, Anerkennung und Förderung](/artikel/ausbildung-anerkennung-foerderung/#anerkennung).
+- **Zeugnisse und Abschlüsse:** Bringen Sie **deutsche Übersetzungen** mit. Ist Ihr Abschluss schon anerkannt, nehmen Sie den **Bescheid** mit. Wie die Anerkennung geht, steht in der Lektion [Ausbildung, Anerkennung und Förderung](/artikel/ausbildung-anerkennung-foerderung/#anerkennung).
 - **Nachfragen ist erlaubt – und ein gutes Zeichen.** Diese Sätze helfen:
   - „Entschuldigung, können Sie das bitte noch einmal sagen?“
   - „Können Sie bitte etwas langsamer sprechen?“
@@ -466,7 +466,7 @@ Du bist Personalerin in einer Firma in Deutschland. Ich bewerbe mich als [Beruf]
 :::
 
 ::: achtung
-Geben Sie **keine echten Daten** ein: keinen echten Namen, keine Adresse, keine Telefonnummer, keine Zeugnisse. Erfinden Sie einen Namen. Die KI kann sich auch irren – die Regeln in diesem Artikel gelten.
+Geben Sie **keine echten Daten** ein: keinen echten Namen, keine Adresse, keine Telefonnummer, keine Zeugnisse. Erfinden Sie einen Namen. Die KI kann sich auch irren – die Regeln in dieser Lektion gelten.
 :::
 
 **Das lernen Sie:** Antworten üben, Feedback bekommen und verbotene Fragen erkennen.

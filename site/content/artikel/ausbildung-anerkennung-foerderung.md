@@ -29,7 +29,7 @@ stichwoerter:
   - Berufsberatung
   - Migrationsberatung
 kurz: "Wie die Ausbildung in Deutschland funktioniert, wie Sie einen Abschluss aus dem Ausland anerkennen lassen und wer Kurse und Schulabschlüsse bezahlt. Mit den wichtigsten Stellen für kostenlose Beratung."
-quelle: "Eigener Artikel auf Wunsch der Kursleitung, geprüft an Gesetzestexten und offiziellen Seiten"
+quelle: "Eigene Lektion auf Wunsch der Kursleitung, geprüft an Gesetzestexten und offiziellen Seiten"
 ---
 
 ::: kurz

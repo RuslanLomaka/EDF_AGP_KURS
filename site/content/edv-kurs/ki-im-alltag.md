@@ -256,13 +256,13 @@ erklaerung: "An eine Praxis oder ein Amt schreiben Sie höflich und förmlich: m
 
 <p class="zeit">15 Minuten</p>
 
-Die KI ist Ihr Gegenüber im Vorstellungsgespräch. Sie antworten selbst – mit erfundenen Angaben. Gute Beispielantworten finden Sie im Artikel [Das Vorstellungsgespräch](/artikel/vorstellungsgespraech/#typische-fragen).
+Die KI ist Ihr Gegenüber im Vorstellungsgespräch. Sie antworten selbst – mit erfundenen Angaben. Gute Beispielantworten finden Sie in der Lektion [Das Vorstellungsgespräch](/artikel/vorstellungsgespraech/#typische-fragen).
 
 ::: prompt
 Du bist Personalchefin in einem Lager. Ich bewerbe mich als Lagerhelfer. Stelle mir nacheinander 5 typische Fragen. Warte nach jeder Frage auf meine Antwort. Gib mir am Ende ein kurzes, freundliches Feedback.
 :::
 
-**Das lernen Sie:** Mit Rollenspielen können Sie üben, ohne dass etwas passiert. Das Feedback zeigt Ihnen, was Sie verbessern können. Wie Sie Kritik gut annehmen, steht im Artikel [Feedback](/artikel/feedback/#annehmen).
+**Das lernen Sie:** Mit Rollenspielen können Sie üben, ohne dass etwas passiert. Das Feedback zeigt Ihnen, was Sie verbessern können. Wie Sie Kritik gut annehmen, steht in der Lektion [Feedback](/artikel/feedback/#annehmen).
 
 ::: profi
 „Sei jetzt eine strenge Personalchefin und frag auch nach einer Lücke im Lebenslauf.“ Wie antworten Sie?
@@ -307,26 +307,26 @@ Hier sind 5 Sätze von mir. Korrigiere sie auf Niveau B1 und erkläre jeden Fehl
 **Zum Bild**
 
 1. Links: „Das sagt eine KI zur Kündigungsfrist.“
-2. Rechts: „Das steht in unserem Artikel – einer geprüften Quelle.“
+2. Rechts: „Das steht in unserer Lektion – einer geprüften Quelle.“
 3. In der Mitte: „Das passt nicht zusammen!“
 4. Unten: „Wem glauben wir? Der sicheren Quelle. Und wir fragen die KI: Bist du sicher?“
 5. Lösungen: Nach 6 Jahren in der Firma beträgt die Frist **2 Monate zum Monatsende**, wenn der Arbeitgeber kündigt. Bei 8 Stunden Arbeit ist die Pause **mindestens 30 Minuten**.
-6. Frage: „Wo finden Sie sichere Quellen?“ (Gesetze, Ministerien, Agentur für Arbeit, Verbraucherzentrale, unsere Artikel mit Quellen.)
+6. Frage: „Wo finden Sie sichere Quellen?“ (Gesetze, Ministerien, Agentur für Arbeit, Verbraucherzentrale, unsere Lektionen mit Quellen.)
 :::
 
-Fragen Sie die KI. Vergleichen Sie die Antwort dann mit unseren Artikeln.
+Fragen Sie die KI. Vergleichen Sie die Antwort dann mit unseren Lektionen.
 
 ::: prompt
 Ich arbeite seit 6 Jahren in einer Firma. Wie lang ist die Kündigungsfrist, wenn mein Arbeitgeber kündigt?
 :::
 
-Vergleichen Sie mit dem Artikel [Kündigung einfach erklärt](/artikel/kuendigung-einfach-erklaert/#fristen).
+Vergleichen Sie mit der Lektion [Kündigung einfach erklärt](/artikel/kuendigung-einfach-erklaert/#fristen).
 
 ::: prompt
 Ich arbeite 8 Stunden am Tag. Wie lang muss meine Pause mindestens sein?
 :::
 
-Vergleichen Sie mit dem Artikel [Arbeitszeit und Pausen](/artikel/arbeitszeit-und-pausen/#pausen).
+Vergleichen Sie mit der Lektion [Arbeitszeit und Pausen](/artikel/arbeitszeit-und-pausen/#pausen).
 
 **Das lernen Sie:** Glauben Sie der KI nicht blind. Vergleichen Sie wichtige Fakten mit einer **sicheren Quelle**.
 
@@ -336,10 +336,10 @@ Fragen Sie die KI nach ihren Quellen. Öffnen Sie die Links: Gibt es die Seiten,
 
 ```uebung
 typ: luecken
-frage: "Was steht in unseren Artikeln? Füllen Sie die Lücken."
+frage: "Was steht in unseren Lektionen? Füllen Sie die Lücken."
 text: "Nach 6 Jahren in der Firma beträgt die Kündigungsfrist [[2 Monate]] zum Monatsende, wenn der Arbeitgeber kündigt. Bei 8 Stunden Arbeit am Tag ist die Pause mindestens [[30 Minuten]] lang."
 ablenker: ["4 Wochen", "3 Monate", "45 Minuten", "15 Minuten"]
-erklaerung: "So steht es in den Artikeln „Kündigung einfach erklärt“ und „Arbeitszeit und Pausen“ – mit Quellen aus dem Gesetz."
+erklaerung: "So steht es in den Lektionen „Kündigung einfach erklärt“ und „Arbeitszeit und Pausen“ – mit Quellen aus dem Gesetz."
 ```
 
 ## Erklär's mir in drei Stufen {#stufen}

@@ -487,7 +487,7 @@ gruppen:
     - "Die KI nennt ein Buch, das Sie nirgends finden."
     - "Sehr genaue Zahlen, aber keine Quelle."
   "Kein Warnzeichen":
-    - "Die Antwort stimmt mit unserem Artikel überein."
+    - "Die Antwort stimmt mit unserer Lektion überein."
     - "Die KI schreibt: Das weiß ich nicht sicher."
 erklaerung: "Eine falsche Frage, unauffindbare Quellen und genaue Zahlen ohne Beleg sind typische Zeichen für erfundene Antworten. Wenn die KI zugibt, dass sie unsicher ist, ist das ehrlich – kein Warnzeichen."
 ```

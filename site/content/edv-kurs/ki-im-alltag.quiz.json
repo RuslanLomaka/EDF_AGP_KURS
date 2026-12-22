@@ -130,10 +130,10 @@
   },
   {
    "area": "KI-Fehler erkennen",
-   "question": "Die KI sagt: Nach 6 Jahren in der Firma beträgt die Kündigungsfrist 4 Wochen. Unser Artikel mit Gesetzesquelle sagt: 2 Monate zum Monatsende. Was stimmt?",
+   "question": "Die KI sagt: Nach 6 Jahren in der Firma beträgt die Kündigungsfrist 4 Wochen. Unsere Lektion mit Gesetzesquelle sagt: 2 Monate zum Monatsende. Was stimmt?",
    "answers": [
     {
-     "text": "2 Monate zum Monatsende – der Artikel nennt das Gesetz als Quelle.",
+     "text": "2 Monate zum Monatsende – die Lektion nennt das Gesetz als Quelle.",
      "correct": true
     },
     {

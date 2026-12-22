@@ -97,7 +97,7 @@
       quellen(f.frage, rueck);
       const art = f.frage.artikel;
       if (art && /^\/artikel\/[a-z0-9-]+\/$/.test(art.url)) {
-        const p = el('p', 'quiz-quelle', 'Aus dem Artikel: ');
+        const p = el('p', 'quiz-quelle', 'Aus der Lektion: ');
         const a = el('a', '', art.title);
         a.href = art.url;
         p.append(a);

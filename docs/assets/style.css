@@ -606,6 +606,14 @@ h1, h2, h3, .liste a, .blaettern a, .card h2, .bereich strong { overflow-wrap: b
 .prompt > p:last-of-type, .vorlage > p:last-of-type { margin-bottom: 0.2rem; }
 .kopieren { position: absolute; right: 0.6rem; top: 0.45rem; font: inherit; font-size: 0.85rem; font-weight: 700; min-height: 2.75rem; padding: 0.3rem 0.9rem;
   border-radius: 999px; border: 1px solid var(--ton-rand); background: var(--ton-soft); color: var(--ton); cursor: pointer; }
+.prompt-gruppe { display: inline-flex; align-items: baseline; max-width: 100%; }
+.prompt-luecke { min-width: 0; max-width: 100%; min-height: 2.2rem; margin: 0.1rem 0; padding: 0.15rem 0.6rem; font: inherit; font-weight: 650; color: var(--fg);
+  background: var(--ton-soft); border: 1.5px solid var(--ton); border-radius: 9px; }
+.prompt-luecke::placeholder { color: var(--ton); opacity: 1; font-weight: 500; }
+.prompt-danach { margin: 0.7rem 0 0.1rem; padding-top: 0.6rem; border-top: 1px solid var(--line); font-size: 0.95rem; }
+.prompt-danach a { display: inline-block; padding: 0.5rem 0.15rem; font-weight: 650; }
+.prompt-hand { width: 100%; font: inherit; }
+@media print { .prompt-danach, .prompt-hand { display: none; } }
 .profi { margin: 0.8rem 0 1.2rem; padding: 0.55rem 0.9rem 0.6rem; border-left: 3px solid var(--erg-line); border-radius: 0 10px 10px 0;
   background: var(--erg-bg); font-size: 0.86rem; color: var(--muted); }
 .profi::before { content: "★ Für Profis – freiwillig"; display: block; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.06em;

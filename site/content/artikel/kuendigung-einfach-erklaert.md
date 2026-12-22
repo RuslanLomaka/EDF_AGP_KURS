@@ -97,7 +97,7 @@ Diese Kündigung gilt **sofort** oder nach sehr kurzer Zeit. Dafür braucht man 
 ::: ergaenzung
 - In Firmen mit **mehr als 10 Beschäftigten** gilt das **Kündigungsschutzgesetz** – wenn Sie dort **länger als 6 Monate** arbeiten. Dann darf der Arbeitgeber nur aus einem dieser drei Gründe kündigen.
 - In kleinen Firmen und in den ersten 6 Monaten braucht der Arbeitgeber für eine ordentliche Kündigung meistens keinen solchen Grund. Die Fristen gelten aber immer.
-- Mehr dazu lesen Sie in den Artikeln [Kündigung im Briefkasten: So schützt Sie das Kündigungsschutzgesetz](/artikel/kuendigungsschutz/) und [Abmahnung im Job](/artikel/abmahnung/).
+- Mehr dazu lesen Sie in den Lektionen [Kündigung im Briefkasten: So schützt Sie das Kündigungsschutzgesetz](/artikel/kuendigungsschutz/) und [Abmahnung im Job](/artikel/abmahnung/).
 :::
 
 ## Besonderer Kündigungsschutz {#besonderer-schutz}
@@ -113,7 +113,7 @@ Manche Menschen sind **besonders geschützt**. Ihnen darf der Arbeitgeber nur un
 **Wichtig:** Besonderer Schutz heißt nicht, dass eine Kündigung **immer unmöglich** ist. Es gibt Ausnahmen, aber die Hürden sind hoch.
 
 ::: ergaenzung
-Mehr zu Mutterschutz und Elternzeit lesen Sie im Artikel [Mutterschutz und Elternzeit](/artikel/mutterschutz-und-elternzeit/).
+Mehr zu Mutterschutz und Elternzeit lesen Sie in der Lektion [Mutterschutz und Elternzeit](/artikel/mutterschutz-und-elternzeit/).
 :::
 
 ## Kündigungsfrist und Betriebszugehörigkeit {#fristen}

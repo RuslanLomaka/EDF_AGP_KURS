@@ -84,11 +84,11 @@ Eine Abmahnung gibt es für Verhalten, das man **selbst steuern** kann. Typische
 
 **Keine** Abmahnung gibt es wegen **Krankheit**. Eine Grippe kann man nicht steuern – sie ist Schicksal.
 
-**Nicht jede Kritik ist eine Abmahnung.** Sagt Ihre Chefin: „Der Bericht hat noch Fehler“, ist das normale Kritik. Wie Sie gut damit umgehen, steht im Artikel [Feedback geben und annehmen](/artikel/feedback/#annehmen).
+**Nicht jede Kritik ist eine Abmahnung.** Sagt Ihre Chefin: „Der Bericht hat noch Fehler“, ist das normale Kritik. Wie Sie gut damit umgehen, steht in der Lektion [Feedback geben und annehmen](/artikel/feedback/#annehmen).
 
 ::: ergaenzung
 - Bei **sehr schweren** Verstößen, zum Beispiel Diebstahl oder Gewalt, darf der Arbeitgeber auch **ohne vorherige Abmahnung** kündigen – sogar fristlos.
-- Wer krank ist, sich aber **falsch verhält** (zum Beispiel mit Grippe feiern geht), kann dafür eine Abmahnung bekommen. Mehr dazu im Artikel [Krank im Job](/artikel/krank-im-job/).
+- Wer krank ist, sich aber **falsch verhält** (zum Beispiel mit Grippe feiern geht), kann dafür eine Abmahnung bekommen. Mehr dazu in der Lektion [Krank im Job](/artikel/krank-im-job/).
 :::
 
 ## Abmahnung und Kündigung {#kuendigung}
@@ -101,7 +101,7 @@ Vor einer **verhaltensbedingten Kündigung** braucht der Arbeitgeber in der Rege
 - Kommen Sie danach wieder zu spät, ist eine Kündigung möglich.
 - Machen Sie dagegen einen **ganz anderen** Fehler, zum Beispiel schlechte Arbeit, reicht die Abmahnung wegen Unpünktlichkeit dafür **nicht** aus.
 
-Mehr zu den Gründen für eine Kündigung lesen Sie im Artikel [Kündigung im Briefkasten: So schützt Sie das Kündigungsschutzgesetz](/artikel/kuendigungsschutz/).
+Mehr zu den Gründen für eine Kündigung lesen Sie in der Lektion [Kündigung im Briefkasten: So schützt Sie das Kündigungsschutzgesetz](/artikel/kuendigungsschutz/).
 
 ## Was können Sie tun? {#reaktion}
 

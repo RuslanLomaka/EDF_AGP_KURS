@@ -610,6 +610,38 @@ karten:
         self.assertIn("Lektion 1: Demo Lektion", self.seite("artikel/a-seite"))
         self.assertNotIn("Passt dazu", self.seite("edv-kurs/demo-lektion"))  # nobody links to the lesson
 
+    def test_47_standard_is_checked(self):
+        for datum, fehler in (("2099-01-01", "'standard' must be"), ("2026-12-22", "at least 3 '::: prompt' boxes")):
+            self.site = SyntheticSite()
+            self.site.add_article(body=good_article().replace("reihenfolge: 1\n", f'reihenfolge: 1\nstandard: "{datum}"\n'))
+            self.site.add_lesson()
+            r = self.site.build(False)
+            self.assertIn(fehler, r.stderr + r.stdout)
+            self.site.cleanup()
+
+    def test_48_build_names_the_next_lesson(self):
+        self.site = SyntheticSite()
+        self.site.add_article()
+        self.site.add_lesson()
+        self.site.programm(["demo-lektion", "demo-artikel"])
+        r = self.site.build(True)
+        self.assertIn("0 of 2 lessons; next: ", r.stdout)
+        self.assertIn("edv-kurs/demo-lektion.md", r.stdout)
+
+    def test_49_tips_work_in_computer_lessons(self):
+        self.site = SyntheticSite()
+        self.site.add_article()
+        self.site.add_lesson(body=good_lesson().replace("nummer: 1\n", "nummer: 1\nworttipps: true\n").replace("Heute üben wir.", "- Demo.")
+                             + "\nEin Demo im Text.\n\n## Wörter {#woerter}\n\nDemo\n:   Ein Testwort.\n")
+        write(self.site.site / "woerter.yaml", json.dumps({"sprachen": {"uk": "Українська"}, "woerter": {"Demo": {"uk": "демо"}}, "knoepfe": {"Weiter": {"uk": "Далі"}}}))
+        write(self.site.kurs / "demo-lektion.sprachen.yaml", json.dumps({"uk": {"kurz": ["Демо."]}}))
+        self.site.build(True)
+        html = self.seite("edv-kurs/demo-lektion")
+        self.assertIn('data-adresse="/edv-kurs/demo-lektion/hilfe-"', html)
+        self.assertIn('class="wort"', html)
+        self.assertIn("worttipps.js", html)
+        self.assertTrue((self.site.site / "dist" / "edv-kurs" / "demo-lektion" / "hilfe-uk.json").is_file())
+
     # ---- the game, the clock, tips on words and help languages
     SPIEL = {
         "titel": "Test", "einleitung": "Los.",

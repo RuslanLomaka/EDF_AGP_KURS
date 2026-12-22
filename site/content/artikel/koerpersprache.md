@@ -29,7 +29,7 @@ stichwoerter:
   - Mythen
   - Pantomime
 kurz: "Wie Ihr Körper im Job mitspricht – im Vorstellungsgespräch, mit Kundinnen und Kunden und im Team. Mit den üblichen Regeln in Deutschland, Unterschieden zwischen Branchen und Kulturen und Spielen für den Kurs."
-quelle: "Eigener Artikel auf Wunsch der Kursleitung, geprüft an Studien und offiziellen Seiten"
+quelle: "Eigene Lektion auf Wunsch der Kursleitung, geprüft an Studien und offiziellen Seiten"
 ---
 
 ::: kurz
@@ -158,7 +158,7 @@ Bei der Begrüßung entsteht der erste Eindruck. So geht es im Job in Deutschlan
 
 ## Im Vorstellungsgespräch {#vorstellungsgespraech}
 
-Wie das Gespräch abläuft und welche Fragen kommen, steht im Artikel [Das Vorstellungsgespräch – gut vorbereitet](/artikel/vorstellungsgespraech/). Hier geht es um den Körper:
+Wie das Gespräch abläuft und welche Fragen kommen, steht in der Lektion [Das Vorstellungsgespräch – gut vorbereitet](/artikel/vorstellungsgespraech/). Hier geht es um den Körper:
 
 - **Schon am Empfang** beginnt der erste Eindruck. Sitzen Sie aufrecht im Wartebereich, das Handy in der Tasche.
 - **Sitzen:** aufrecht, eher etwas nach vorn als nach hinten gelehnt, beide Füße auf dem Boden. Die Hände liegen locker auf dem Tisch oder auf den Oberschenkeln. Die Tasche steht auf dem Boden, nicht auf dem Tisch.
@@ -335,14 +335,14 @@ Spielen Sie eine Szene zweimal: einmal „alles falsch“ (Handy in der Hand, R�
 **Tipps zur Aufgabe C**
 
 - **Ziel:** die eigene Körpersprache von außen sehen – das überrascht fast alle.
-- **So läuft es:** Zu zweit. A filmt B mit dem Handy von B (60 Sekunden, der Pitch aus dem Artikel zum Vorstellungsgespräch). Dann schaut B das Video zuerst **ohne Ton** an. Danach tauschen.
+- **So läuft es:** Zu zweit. A filmt B mit dem Handy von B (60 Sekunden, der Pitch aus der Lektion zum Vorstellungsgespräch). Dann schaut B das Video zuerst **ohne Ton** an. Danach tauschen.
 - **Typisches Problem:** Manche wollen sich nicht filmen. Das ist in Ordnung: Dann übt die Person vor einem Spiegel oder mit einer Partnerin, die beobachtet.
 - **Frage an die Gruppe:** „Was haben Sie ohne Ton bemerkt, was Ihnen mit Ton nicht aufgefallen wäre?“
 :::
 
 So sehen Sie sich selbst mit den Augen der anderen:
 
-1. Nehmen Sie Ihren **60-Sekunden-Pitch** (aus dem Artikel [Das Vorstellungsgespräch](/artikel/vorstellungsgespraech/#pitch)) mit der Kamera Ihres Handys auf – oder lassen Sie sich filmen.
+1. Nehmen Sie Ihren **60-Sekunden-Pitch** (aus der Lektion [Das Vorstellungsgespräch](/artikel/vorstellungsgespraech/#pitch)) mit der Kamera Ihres Handys auf – oder lassen Sie sich filmen.
 2. Schauen Sie das Video **ohne Ton** an. Prüfen Sie: Schaue ich in die Kamera? Lächle ich am Anfang? Sind die Hände ruhig? Sitze ich aufrecht?
 3. Schauen Sie es dann **mit Ton** an: Spreche ich zu schnell? Mache ich Pausen? Klingt das Ende der Sätze sicher?
 4. Wählen Sie **eine** Sache, die Sie verbessern möchten, und nehmen Sie das Video noch einmal auf.

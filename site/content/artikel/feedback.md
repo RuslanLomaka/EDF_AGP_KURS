@@ -36,7 +36,7 @@ dateien:
     titel: "Beobachtungsbogen: Feedback-Gespräch"
     text: "Für die beobachtende Person im Rollenspiel – Feedback geben und annehmen."
 kurz: "Wie Sie im Job Lob und Kritik so sagen, dass sie ankommen – und wie Sie Feedback annehmen, ohne sich angegriffen zu fühlen. Mit den Regeln für gutes Feedback, ein wenig Psychologie, Ihren Rechten im Mitarbeitergespräch und Übungen für den Kurs."
-quelle: "Eigener Artikel auf Wunsch der Kursleitung, geprüft an Studien, Gesetzestexten und offiziellen Seiten"
+quelle: "Eigene Lektion auf Wunsch der Kursleitung, geprüft an Studien, Gesetzestexten und offiziellen Seiten"
 ---
 
 ::: kurz
@@ -133,7 +133,7 @@ Viele Missverständnisse entstehen, weil die eine Person auf der Sach-Seite spri
 - **Einen Wunsch nennen:** Was soll anders werden? Konkret und machbar.
 - **Zuhören:** Feedback ist kein Vortrag. Fragen Sie: „Wie siehst du das?“
 - **Auch das Gute sagen:** echt, konkret und nicht nur als „Verpackung“ für Kritik.
-- **Ruhig bleiben, auch mit dem Körper:** freundlich schauen, ruhig sprechen, Abstand halten. Mehr dazu im Artikel [Körpersprache im Job](/artikel/koerpersprache/#signale).
+- **Ruhig bleiben, auch mit dem Körper:** freundlich schauen, ruhig sprechen, Abstand halten. Mehr dazu in der Lektion [Körpersprache im Job](/artikel/koerpersprache/#signale).
 
 ## Feedback in drei Schritten {#drei-schritte}
 
@@ -230,10 +230,10 @@ In vielen Firmen gibt es einmal im Jahr ein **Mitarbeitergespräch** [Mit·**ar*
 - **Personalakte:** Sie dürfen Ihre Personalakte **ansehen** (§ 83 BetrVG).
 - **Beschwerde:** Fühlen Sie sich ungerecht behandelt, dürfen Sie sich im Betrieb **beschweren** – zum Beispiel bei Ihrer oder Ihrem Vorgesetzten oder beim Betriebsrat. Dadurch dürfen Ihnen **keine Nachteile** entstehen (§ 84 BetrVG).
 
-Mehr zum Betriebsrat lesen Sie im Artikel [Der Betriebsrat](/artikel/betriebsrat/).
+Mehr zum Betriebsrat lesen Sie in der Lektion [Der Betriebsrat](/artikel/betriebsrat/).
 :::
 
-**Eine besondere Form von Kritik** ist die **Abmahnung**: eine schriftliche Rüge mit Warnung, dass bei einem weiteren Verstoß die Kündigung droht. Was dann zu tun ist, steht im Artikel [Die Abmahnung](/artikel/abmahnung/).
+**Eine besondere Form von Kritik** ist die **Abmahnung**: eine schriftliche Rüge mit Warnung, dass bei einem weiteren Verstoß die Kündigung droht. Was dann zu tun ist, steht in der Lektion [Die Abmahnung](/artikel/abmahnung/).
 
 ## Üben im Kurs {#ueben}
 

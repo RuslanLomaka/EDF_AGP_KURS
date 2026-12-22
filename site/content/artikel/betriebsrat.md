@@ -113,7 +113,7 @@ Zwei Fälle haben eigene Regeln:
 
 ::: ergaenzung
 - Sagt der Betriebsrat innerhalb einer Woche **nichts**, gilt das so, als hätte er **zugestimmt**.
-- Mehr zum Schutz vor Kündigungen lesen Sie im Artikel [Kündigungsschutz](/artikel/kuendigungsschutz/).
+- Mehr zum Schutz vor Kündigungen lesen Sie in der Lektion [Kündigungsschutz](/artikel/kuendigungsschutz/).
 :::
 
 ## Ist ein Betriebsrat Pflicht? {#pflicht}
@@ -194,7 +194,7 @@ Die Arbeit im Betriebsrat ist ein **Ehrenamt**: Sie bekommen dafür **kein zusä
 Diese drei werden oft verwechselt:
 
 - **Betriebsrat:** vertritt **alle** Beschäftigten **eines Betriebs** – egal, ob sie in einer Gewerkschaft sind. Er hat **Mitbestimmungsrechte** und kann mit dem Arbeitgeber **Betriebsvereinbarungen** abschließen.
-- **Gewerkschaft:** vertritt ihre **Mitglieder** und verhandelt mit Arbeitgebern oder Arbeitgeberverbänden **Tarifverträge**. Mehr dazu im Artikel [Gewerkschaften](/artikel/gewerkschaften/).
+- **Gewerkschaft:** vertritt ihre **Mitglieder** und verhandelt mit Arbeitgebern oder Arbeitgeberverbänden **Tarifverträge**. Mehr dazu in der Lektion [Gewerkschaften](/artikel/gewerkschaften/).
 - **Personalrat:** Das ist der „Betriebsrat“ im **öffentlichen Dienst**, zum Beispiel in einer Stadtverwaltung. Für ihn gelten eigene Gesetze, nicht das BetrVG.
 
 Neben dem Betriebsrat gibt es im Betrieb noch zwei Vertretungen:

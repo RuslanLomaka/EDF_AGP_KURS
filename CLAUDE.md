@@ -9,6 +9,11 @@ Guidance for Claude (and other agents) working in this repository.
 - The owner writes to Claude in English or Ukrainian. **All site content is German, in simple language (about B1),
   formal "Sie".**
 - **This repository is PUBLIC.** Never commit secrets, real personal data, scans or photos of handouts.
+- **Every topic page is a "lesson" ("Lektion").** Visitors never read "Artikel" on the site (except laws: "Artikel 9
+  Grundgesetz"), and in the chat Claude says "lesson" too. When the owner says "article", they mean a lesson: understand
+  it that way and mention the right word briefly. Only code, folders and addresses keep the old word (`content/artikel/`,
+  `/artikel/…`), because addresses are permanent. In this file, "article" means a lesson in `content/artikel/`, and
+  "computer lesson" one of the numbered lessons of the EDV-Kurs in `content/edv-kurs/`.
 - Docs (this file, README, materials/*/README.md) describe the current state only. Solved problems live in git
   history, not here.
 - Work on `main`. **Every push to `main` deploys to the live site** (no staging), so run the build before pushing.
@@ -36,6 +41,8 @@ site/
                               clock), worttipps.js (tips on words, help language)
   build.py                    builds everything into site/dist/ (git-ignored) and checks it
   pages.py                    builds the GitHub Pages copy into docs/ (see "Hosting and CI/CD")
+  pruefen.sh                  one command: build, all tests, docs/ with the German voice (see "Build and check")
+  tests/                      test_build.py (build rules), browser.cjs (uses every page like a learner)
 docs/                         generated GitHub Pages copy of the site; never edit by hand
 materials/serienbrief/        files of lesson 1; README.md explains them; generator/build_kit.sh rebuilds them
 materials/bewerbungshelfer/   lesson 2: Go source of the Windows program (programm/), Excel list, Word template;
@@ -48,11 +55,52 @@ deploy/                       compose.yaml + nginx.conf for the web server on th
 .github/workflows/deploy.yml  build on every push, deploy from main
 ```
 
+## The standard for every lesson (2026-12-22)
+
+New lessons follow it from the start; older ones are brought up to it one by one. The date is `STANDARD` in `build.py`. A
+lesson that meets the standard says so with `standard: "2026-12-22"` in its front matter; the build then checks the
+countable parts (marked ✓) and prints how many lessons are done and which is next (in programme order).
+**When the owner asks for something that every lesson should have:** add it here, change the date here and in `build.py`,
+and raise the example lesson first. All others are then due again by themselves.
+
+**Example to follow: `small-talk-und-puenktlichkeit`** (text, notes, prompts, translations, exercises).
+
+1. **Text:** simple German (B1), short sections, each idea with an everyday example. "Kurz gesagt" first. Facts, numbers and
+   laws checked today against official sources, listed under "Quellen" (every address answers 200).
+2. **AI help ✓:** a section "KI hilft: … fertige Prompts" with **3 to 5 `::: prompt` boxes** for real problems people have
+   with this topic, not only for exercises. Each heading is the problem in the learner's own words („Ich kenne hier
+   niemanden.“). Between them they should explain something, let people practise, and help with a concrete next step (a
+   message, a plan, places nearby). Rules:
+   - `[words in square brackets]` become gaps to fill in on the page; `[meine Sprache]` fills itself from the help language;
+   - every prompt gives level (B1), role or situation, and says what the answer should look like; the AI should admit when it
+     does not know something ("Erfinde nichts");
+   - name no single AI as the only choice; copying shows links to several;
+   - a warning box: which personal data stays out, and what to check outside the AI (addresses, deadlines, laws);
+   - the last box names real help without AI (offices, advice centres, associations) with checked links.
+3. **Links ✓:** wherever a text touches the topic of another lesson, a natural sentence leads there ("Mehr dazu in der
+   Lektion […]"), at least two; and one or two other lessons get a sentence with a link to this one.
+4. **Words ✓:** `worttipps: true`: glossary with pronunciation, tips on words, some `.plus` tips (facts, humour), complete
+   translations into the eight help languages.
+5. **Activities ✓:** at least three different kinds (sort, order, gaps, mark, card deck, clock, game), from easy to hard,
+   one of them with new cases that are not in the text; tasks for the class with a time.
+6. **Pictures ✓:** at least one own drawing that explains something; its text also stands in the lesson.
+7. **Teacher notes ✓:** plan, a note at every picture, tips for every task.
+8. **Navigation ✓:** numbered sections (`abschnittsnummern: true`; computer lessons have them always).
+9. **Quiz ✓:** about 10 questions, wrong answers that real people believe.
+10. **Printouts** where people write or cut something: PDF, forms also as a Google Docs copy.
+
+Keep what is good: raising a lesson adds and improves, it does not drop facts, sections, anchors (`{#ids}`) or links others
+use. A game (`abenteuer`) only when the owner asks for it.
+
+**Morning job.** A scheduled Claude session raises one lesson every morning, the one the build names as next:
+`site/pruefen.sh` must pass completely, then one commit goes to `main` (live at once). If something does not pass or a fact
+stays unclear, the work goes to the branch `lektion-<slug>` instead. It sends no e-mails and starts no new topics.
+
 ## Site
 
 Top navigation: **Start · Programm** (at most three items, so it fits a phone; the third, "Deutsch", comes with the
-central word list). Lessons and articles belong to "Programm" (breadcrumbs name the area).
-- `/`: search box, one tile per programme area, every lesson (one tap each, with "Weiter bei Abschnitt n" from the
+central word list). Every lesson belongs to "Programm" (breadcrumbs name the area).
+- `/`: search box, one tile per programme area, every computer lesson (one tap each, with "Weiter bei Abschnitt n" from the
   visitor's progress), all articles added on the latest day ("Neu hinzugefügt").
 - `/programm/`: every lesson and article, sorted into areas, each split into "Das müssen Sie wissen" and "Gut zu
   wissen". The build reads `site/programm.yaml` and stops when a page is missing there or listed twice.
@@ -63,7 +111,7 @@ central word list). Lessons and articles belong to "Programm" (breadcrumbs name 
   - Area ids are part of the address (`/programm/#im-job`): never change them.
 - **Links work both ways:** when the text of page A links to page B, page B shows A under "Passt dazu" by itself (not when
   B already links to A, and not within a series). Besides, write a natural sentence with a link where it helps.
-- `/edv-kurs/`: all lessons in order. `/artikel/`: see below. Both are linked from the programme page and the footer.
+- `/edv-kurs/`: "EDV-Kurs", the computer lessons in order. `/artikel/`: "Alle Lektionen", see below. Both are linked from the programme page and the footer.
 - `/edv-kurs/<slug>/`: lesson with downloads (ZIP + single files), checkable steps (progress in the visitor's
   browser), help, self-test, files for teachers.
   - The build numbers every section (h2) of a lesson; help gets "?".
@@ -108,6 +156,7 @@ central word list). Lessons and articles belong to "Programm" (breadcrumbs name 
 ## Build and check
 
 ```bash
+site/pruefen.sh                                # before every push: installs what is missing, builds, runs all tests, rebuilds docs/
 materials/bewerbungshelfer/build_exe.sh       # once: builds the program lesson 2 offers (needs Go)
 python3 site/build.py                          # needs pandoc and PyYAML
 cd site/dist && python3 -m http.server 8000    # links are absolute (/artikel/...), so preview over HTTP
@@ -118,7 +167,11 @@ The build stops with `ERROR in <file>: <reason>` on content mistakes:
 - a date that is not a real `YYYY-MM-DD`, a slug that is not lowercase a-z/0-9/hyphens;
 - an unknown topic, duplicate lesson numbers;
 - a missing download file;
-- an unclosed or unknown `:::` box, `<script>`, `on…=` attributes or `javascript:` links in content.
+- an unclosed or unknown `:::` box, `<script>`, `on…=` attributes or `javascript:` links in content;
+- a lesson that claims the current standard but lacks a part of it.
+
+`site/tests/browser.cjs` opens every page on a phone and on the board, solves every exercise, copies every prompt, loads every
+help language and plays every game (about 25 seconds).
 
 Afterwards it checks every internal link and `#anchor` in the built site. Before pushing, also look at changed
 pages at phone width (390 px).
@@ -201,6 +254,10 @@ again. Covered decks hide the list of all cards; without JavaScript all cards ar
 steps, e.g. `"9:30"`). The page says the time in words ("halb zehn", `kurs.uhrGesagt` in `kern.js`) and the learner sets
 the hands: five random times per round.
 
+**Prompts** (`kopieren.js`): `::: prompt` is a text for an AI, `::: vorlage` one for people (e-mail). Both get a copy button.
+`[Words in square brackets]` become gaps to fill in; equal gaps fill each other. What is typed is copied, never stored or
+sent. After copying, a prompt shows links to several AIs. Without JavaScript the text is there as it is.
+
 **The game** (`abenteuer.js`; pilot: `small-talk-und-puenktlichkeit`). A small role-playing game in own pixel graphics,
 drawn in code: no image files, no copy of an existing game. A ` ```abenteuer ` block holds one line,
 `datei: <slug>.abenteuer.yaml`; the file next to the article holds the content, `abenteuer_html` in `build.py` checks it.
@@ -214,7 +271,7 @@ drawn in code: no image files, no copy of an existing game. A ` ```abenteuer ` b
 - Mouse, touch, arrow keys and Enter work; a button walks to the next person, so nobody has to find the way.
 - Points live only on the open page, nothing is stored. Without JavaScript the story is there as text.
 
-**Tips and help languages** (`worttipps: true` in an article's front matter; pilot: `small-talk-und-puenktlichkeit`).
+**Tips and help languages** (`worttipps: true` in the front matter of an article or a computer lesson with a "Wörter" section).
 - Every glossary word is underlined at its first use in a section. Mouse over, tap or Enter shows meaning, example,
   pronunciation and sound from the word list of the page. Other forms (`Verspätungen`) go into `formen` in `woerter.yaml`.
 - Extra tips in the text: `[Kaffeeküche]{#t-kaffee .plus art="spass" text="…"}`; `art` is `wissen` ("Wussten Sie das?"),
@@ -296,7 +353,7 @@ front matter.
   `<p id="fall-frau-k"></p>`, a question in `<details>` and a link to the next part.
 
 **Articles not based on a handout** (the owner asks for a topic):
-- `datum` is the day of the request; `quelle: "Eigener Artikel auf Wunsch der Kursleitung, …"`.
+- `datum` is the day of the request; `quelle: "Eigene Lektion auf Wunsch der Kursleitung, …"`.
 - There is no handout text to separate from additions, so use no `::: ergaenzung` boxes; use `::: info` for tips
   and `::: achtung` for warnings. Put deadlines and "what to do now" in an `::: achtung` box near the top.
 - Keep each part short for B1 readers: about 10 glossary words, 5 own questions, 10 quiz questions; split a big
@@ -326,7 +383,7 @@ front matter.
 - work slowly to save the owner's usage limits: about 3 articles per 5 hours, one push per batch;
 - delete each note when its article is published.
 
-## Adding a lesson
+## Adding a computer lesson
 
 Create `site/content/edv-kurs/<slug>.md` like `bewerbung-auf-knopfdruck.md` and add the slug to `site/programm.yaml`.
 - **Front matter:**

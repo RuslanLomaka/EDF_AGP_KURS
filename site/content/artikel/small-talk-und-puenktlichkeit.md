@@ -6,6 +6,7 @@ reihenfolge: 1
 thema: "Kommunikation im Job"
 abschnittsnummern: true
 worttipps: true
+standard: "2026-12-22"
 stichwoerter:
   - Small Talk
   - Smalltalk
@@ -26,8 +27,13 @@ stichwoerter:
   - Termin
   - erster Arbeitstag
   - Spiel
-kurz: "Wie Sie im Job nett ins Gespräch kommen, es höflich beenden und richtig reagieren, wenn der Bus zu spät ist. Mit einem Spiel: Ihr erster Arbeitstag."
-quelle: "Eigener Artikel auf Wunsch der Kursleitung, geprüft an Studien, Wörterbüchern und offiziellen Seiten"
+  - KI
+  - Prompt
+  - Leute kennenlernen
+  - Verein
+  - Ehrenamt
+kurz: "Wie Sie im Job nett ins Gespräch kommen, es höflich beenden und richtig reagieren, wenn der Bus zu spät ist. Mit einem Spiel und fünf KI-Prompts, auch zum Leute-Kennenlernen."
+quelle: "Eigene Lektion auf Wunsch der Kursleitung, geprüft an Studien, Wörterbüchern und offiziellen Seiten"
 dateien:
   - datei: materials/small-talk/small-talk-karten.pdf
     titel: "Small-Talk-Karten zum Ausschneiden"
@@ -43,6 +49,7 @@ dateien:
 - Im Job beginnen Sie mit **Sie**. Das **Du** bietet meistens die Person an, die in der Firma höher steht oder länger da ist.
 - Zu einer Besprechung kommen Sie etwa **fünf Minuten früher**. „Halb zehn“ ist **9:30 Uhr**.
 - Sie kommen zu spät? **Sofort anrufen**: Grund, neue Uhrzeit, kurze Entschuldigung.
+- Unsicher oder allein? Mit fünf fertigen **KI-Prompts** üben Sie Gespräche und finden Leute in Ihrer Nähe.
 :::
 
 ::: notiz
@@ -57,10 +64,10 @@ dateien:
 | 0:37 | Abschnitte 2 bis 4 mit den zwei Bildern, dann **Aufgabe A** (Speed-Small-Talk). |
 | 0:55 | Abschnitt 5 Sie oder du: kurz, mit der Frage „Wie ist das in Ihrem Land?“ |
 | 1:00 | Abschnitte 6 bis 8 Pünktlichkeit und Uhrzeiten. Die Uhr an der Tafel stellen lassen. **Aufgabe C** (Anruf). |
-| 1:20 | **Aufgabe B** (höflich beenden) als Abschluss, dann das Spiel noch einmal oder das Quiz zu Hause. |
+| 1:20 | **Aufgabe B** (höflich beenden) als Abschluss, dann Abschnitt 10 anfangen: Jede Person nimmt **einen** KI-Prompt mit nach Hause. |
 
 - **An der Tafel:** Tippen Sie unter dem Titel auf **Tafelansicht**. Das Spiel kann auch die ganze Gruppe gemeinsam spielen: Eine Person führt die Figur, alle stimmen per Handzeichen für A, B oder C.
-- **Wenn die Zeit knapp ist:** Aufgabe D und Abschnitt 8 als Hausaufgabe geben. **Nie streichen:** das Spiel und Aufgabe C – der Anruf bei Verspätung kann einen Arbeitsplatz retten.
+- **Wenn die Zeit knapp ist:** Abschnitt 8 und 10 als Hausaufgabe geben. **Nie streichen:** das Spiel und Aufgabe C – der Anruf bei Verspätung kann einen Arbeitsplatz retten.
 - **Mindestziel für alle:** eine Frage zurück stellen und am Telefon sagen: „Ich komme zehn Minuten später.“
 - **Lotsen:** Wer schnell fertig ist, sucht im Spiel alle sieben Geheimnisse und gibt anderen Tipps, wo man schauen muss.
 - **Behutsam:** Fragen nach Familie, Herkunft oder Flucht sind für manche Menschen schwer. Sagen Sie am Anfang: „Jede Person darf jede Frage freundlich ablehnen. Genau das üben wir auch.“
@@ -374,31 +381,6 @@ Setzen Sie sich zu zweit **Rücken an Rücken**. Person A steht an der Haltestel
 Es ist laut an der Haltestelle! Eine dritte Person macht Lärm. Buchstabieren Sie Ihren Namen.
 :::
 
-### Aufgabe D: Small Talk mit der KI {#ki}
-
-<p class="zeit">10 Minuten</p>
-
-::: notiz
-**Tipps zur Aufgabe D**
-
-- **Ziel:** allein üben, so oft man möchte – auch zu Hause.
-- **Achtung:** keine echten Namen, Adressen oder Firmen eingeben.
-- **Typisches Problem:** Die KI schreibt zu lange Texte. Tipp: „Bitte kürzer und einfacher.“
-- **Frage an die Gruppe:** „Welche Frage der KI war gut? Welche würde ein Mensch nie stellen?“
-:::
-
-Kopieren Sie den Text in eine KI, zum Beispiel Gemini oder ChatGPT. Schreiben Sie keine echten Namen und keine privaten Daten.
-
-::: prompt
-Du bist Frau Berger vom Empfang in einer deutschen Firma. Ich bin neu hier und lerne Deutsch (Niveau B1). Wir machen Small Talk am Montagmorgen. Schreibe immer nur ein oder zwei kurze Sätze und stelle mir eine einfache Frage. Warte dann auf meine Antwort. Verbessere mich nicht sofort. Wenn ich mich höflich verabschiede, beende das Gespräch und gib mir drei kurze Tipps: Was war freundlich? Welcher Satz geht besser? Welches Wort sollte ich lernen?
-:::
-
-**Das lernen Sie:** Sie können jeden Tag zwei Minuten Small Talk üben, ohne dass jemand zuhört.
-
-::: profi
-Schreiben Sie dazu: „Heute hat Frau Berger schlechte Laune.“ Schaffen Sie es, dass sie am Ende lacht?
-:::
-
 ### Allein üben {#uebungen}
 
 Drei Übungen zum Schluss – auch gut für zu Hause.
@@ -426,6 +408,104 @@ gruppen:
   "In Ordnung": ["Samir ruft um 7:40 Uhr an: „Ich komme um 8:10 Uhr.“", "Elif sagt zur Frage nach dem Gehalt: „Darüber spreche ich lieber nicht.“", "Olena sagt: „Danke, ich bleibe im Moment lieber beim Sie.“"]
   "Besser anders": ["Tomasz kommt zum Essen bei Freunden 20 Minuten zu früh.", "Aylin sagt am ersten Tag zur Chefin: „Hallo, wie heißt du?“", "Jonas hat den Termin um halb drei und kommt um 15:30 Uhr."]
 erklaerung: "Halb drei ist 14:30 Uhr: Jonas ist eine Stunde zu spät. Zum Essen kommt man nicht früher, und das Du bietet die Chefin an."
+```
+
+## KI hilft: fünf fertige Prompts {#ki}
+
+<p class="zeit">15 Minuten</p>
+
+::: notiz
+**Tipps zu diesem Abschnitt**
+
+- **Ziel:** Jede Person hat am Ende einen Prompt benutzt, der zu ihrem eigenen Problem passt – auch später zu Hause.
+- **So läuft es:** Alle lesen nur die fünf Überschriften. Jede Person wählt still eine aus, füllt die Lücken und probiert den Prompt. Danach zeigen zwei oder drei Freiwillige eine gute Antwort.
+- **Behutsam:** Niemand muss sagen, warum er eine Überschrift gewählt hat. „Ich kenne hier niemanden“ ist für viele kein leichter Satz.
+- **Typische Probleme:** Die KI schreibt zu lang. Tipp: „Bitte kürzer und einfacher.“ Oder sie nennt einen Verein, den es nicht gibt. Prüfen Sie einen Link gemeinsam.
+- **Frage an die Gruppe:** „Welche Information aus der Antwort würden Sie erst prüfen?“ – Antwort: **Adresse, Termin und Preis.**
+:::
+
+Small Talk wird leichter, wenn man ihn übt. Und manchmal fehlt nicht der Satz, sondern der Mensch zum Reden. Bei beidem kann eine KI [Ka·**i**]{.aussprache} helfen: Sie hat immer Zeit und lacht niemanden aus.
+
+1. Suchen Sie die Überschrift, die zu Ihnen passt. Füllen Sie im **Prompt** die farbigen Lücken aus. Diese Seite speichert davon nichts.
+2. Tippen Sie auf **Kopieren**. Danach erscheinen Links zu verschiedenen KIs.
+3. Öffnen Sie eine KI, fügen Sie den Text ein und senden Sie ihn.
+
+Sie haben noch nie mit einer KI geschrieben? [Lektion 4: KI-Spielplatz](/edv-kurs/ki-spielplatz/) zeigt die ersten Schritte.
+
+::: achtung
+**Das schreiben Sie nicht hinein:** Ihren vollen Namen, Ihre Adresse, Ihre Telefonnummer, den Namen Ihrer Firma und Krankheiten. Die Stadt und ein Hobby reichen.
+:::
+
+### „Ich weiß nie, was ich sagen soll.“ {#ki-anfangen}
+
+Sie bekommen fertige Sätze für genau Ihre Situation, der leichteste steht oben. Lernen Sie **einen** davon für morgen.
+
+::: prompt
+Ich lerne Deutsch (Niveau B1) und weiß bei Small Talk oft nicht, was ich sagen soll. Gib mir zehn kurze Sätze zum Anfangen für diese Situation: [zum Beispiel: Kaffeeküche am Montag]. Beginne mit dem leichtesten Satz. Schreibe zu jedem Satz eine mögliche Antwort und eine Frage, die ich danach stellen kann. Nimm nur leichte Themen wie Wetter, Essen oder Wochenende. Erkläre schwierige Wörter kurz auf [meine Sprache].
+:::
+
+### „Ich möchte üben, ohne dass jemand zuhört.“ {#ki-ueben}
+
+Die KI spielt eine Kollegin. Sie dürfen Fehler machen, so viele Sie wollen.
+
+::: prompt
+Du bist Frau Berger vom Empfang in einer deutschen Firma. Ich bin neu hier und lerne Deutsch (Niveau B1). Wir machen Small Talk am Montagmorgen. Schreibe immer nur ein oder zwei kurze Sätze und stelle mir eine einfache Frage. Warte dann auf meine Antwort. Verbessere mich nicht sofort. Wenn ich mich höflich verabschiede, beende das Gespräch und gib mir drei kurze Tipps: Was war freundlich? Welcher Satz geht besser? Welches Wort sollte ich lernen?
+:::
+
+::: profi
+Sprechen statt tippen: In vielen KI-Apps gibt es ein Mikrofon. Und wer es schwerer mag, schreibt dazu: „Heute hat Frau Berger schlechte Laune.“ Schaffen Sie es, dass sie am Ende lacht?
+:::
+
+### „Was hat mein Kollege gemeint?“ {#ki-verstehen}
+
+„Na, auch schon da?“ – Ist das ein Scherz oder Kritik? Fragen Sie nach. Bei einer KI ist keine Frage peinlich.
+
+::: prompt
+Ich arbeite in Deutschland und lerne Deutsch (Niveau B1). Jemand hat bei der Arbeit zu mir gesagt: „[der Satz]“. Die Situation war so: [was vorher passiert ist]. Erkläre mir in einfacher Sprache: Was bedeutet der Satz? Ist er eher freundlich, neutral oder unfreundlich gemeint? Wenn man das nicht sicher wissen kann, sage es ehrlich. Gib mir dann drei kurze Antworten: eine freundliche, eine lustige und eine, mit der ich das Thema wechsle.
+:::
+
+### „Ich kenne hier niemanden.“ {#ki-leute}
+
+Gemeinsame Interessen sind der einfachste Anfang: Wer zusammen kocht oder Fußball spielt, hat sofort ein Thema. Oft gibt es dafür schon einen [Verein]{#t-verein .plus art="spass" text="Ein alter Witz sagt: Treffen sich drei Deutsche, gründen sie einen Verein. Das stimmt nicht – für einen eingetragenen Verein braucht man normalerweise sieben Mitglieder. Trotzdem gibt es mehr als 600.000 davon."} in Ihrer Nähe. Nehmen Sie für diesen Prompt eine KI, die im Internet sucht, zum Beispiel Gemini, ChatGPT oder Copilot.
+
+::: prompt
+Ich wohne in [Stadt oder Landkreis] und kenne hier noch wenige Menschen. Ich möchte Leute treffen, die sich auch für [mein Hobby] interessieren. Ich spreche Deutsch auf dem Niveau [zum Beispiel B1] und habe Zeit: [zum Beispiel abends]. Es soll wenig oder nichts kosten. Suche im Internet fünf echte Möglichkeiten in meiner Nähe, zum Beispiel Vereine, offene Treffs, Sprachcafés, Kurse oder ein Ehrenamt. Schreibe zu jeder Möglichkeit: Was ist es? Wo und wann? Was kostet es? Wie ist die Internetseite? Erfinde nichts. Wenn du etwas nicht findest, sage es. Frage mich zum Schluss, was mir am besten gefällt, und hilf mir beim ersten Schritt.
+:::
+
+::: achtung
+**Erst prüfen, dann hingehen**
+
+- Eine KI kann Termine, Adressen und sogar ganze Vereine **erfinden**. Öffnen Sie immer die echte Internetseite oder rufen Sie dort an.
+- Sie treffen eine fremde Person zum ersten Mal? Dann an einem **öffentlichen Ort**, und eine Person weiß, wo Sie sind.
+- Jemand möchte vorher Geld oder ein Foto von Ihrem Ausweis? Gehen Sie nicht hin. Mehr dazu zeigt [Lektion 7: Echt oder Fake?](/edv-kurs/echt-oder-fake/)
+:::
+
+### „Ich traue mich nicht, dort hinzugehen.“ {#ki-erster-besuch}
+
+Der erste Besuch ist der schwerste. Mit einer kurzen Nachricht und einem kleinen Plan geht es leichter.
+
+::: prompt
+Ich möchte zum ersten Mal hierhin gehen: [Verein, Kurs oder Treffen]. Ich bin nervös und lerne Deutsch (Niveau B1). Schreibe mir zuerst eine freundliche Nachricht mit höchstens fünf kurzen Sätzen: was mich interessiert und ob ich einmal zum Ausprobieren kommen darf. Mache dann einen kleinen Plan für den ersten Besuch: Was sage ich, wenn ich hereinkomme? Welche drei einfachen Fragen kann ich stellen? Wie verabschiede ich mich freundlich, wenn es mir nach 30 Minuten zu viel wird?
+:::
+
+**Das lernen Sie:** Eine KI löst das Problem nicht allein, aber sie macht den ersten Schritt kleiner.
+
+::: info
+**Auch ohne KI: Hier sind neue Leute willkommen**
+
+- **Mehrgenerationenhaus:** ein offener Treffpunkt für Jung und Alt, über 520-mal in Deutschland. [Häuser in der Nähe](https://www.mehrgenerationenhaeuser.de/mehrgenerationenhaeuser/haeuser-in-ihrer-naehe)
+- **Volkshochschule (VHS):** Kurse für Sprachen, Kochen, Sport und mehr. [Kurse suchen](https://www.volkshochschule.de/)
+- **Sportverein:** Fragen Sie nach einem Probetraining. Viele Vereine machen beim Programm [Integration durch Sport](https://integration.dosb.de/) mit.
+- **Ehrenamt:** Eine Freiwilligenagentur sucht mit Ihnen eine Aufgabe, die zu Ihnen passt. [Mehr bei der bagfa](https://bagfa.de/)
+- **Migrationsberatung:** kostenlos für Erwachsene. Die Leute dort kennen die Angebote in Ihrer Stadt. [Beratung beim BAMF](https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/BeratungErwachsene/beratung-erwachsene-node.html)
+- **Stadtbibliothek:** Fragen Sie nach einem Sprachcafé.
+:::
+
+```uebung
+typ: markieren
+frage: "Karim sucht mit einer KI neue Leute. Vier Angaben sollte er nicht schreiben. Tippen Sie sie an."
+text: "Ich heiße [[Karim Beispielmann]] und wohne in Köln, [[Gartenweg 5]]. Ich spiele gern Fußball und lerne Deutsch. Abends habe ich Zeit. Meine Nummer ist [[0221 4710123]]. Ich habe [[Probleme mit dem Herzen]]. Suche bitte fünf Vereine in meiner Nähe und nenne mir die Internetseiten."
+erklaerung: "Name, Adresse, Telefonnummer und Krankheiten braucht die KI nicht. Die Stadt, das Hobby und die freie Zeit reichen für eine gute Antwort."
 ```
 
 ## Wörter {#woerter}
@@ -468,8 +548,11 @@ Die wichtigsten Wörter zuerst. Mehr Wörter finden Sie darunter. **Tipp:** Wäh
 **der Feierabend** [**Fei**·er·a·bend]{.aussprache}
 :   Das Ende der Arbeit am Tag und die freie Zeit danach. *Ich habe um 17 Uhr Feierabend.*
 
+**der Verein, die Vereine** [Ver·**ein**]{.aussprache}
+:   Eine Gruppe von Menschen, die zusammen etwas machen, zum Beispiel Sport oder Musik. *Samir spielt im Verein Fußball.*
+
 <details class="weitere-woerter">
-<summary>Weitere Wörter (9)</summary>
+<summary>Weitere Wörter (11)</summary>
 
 **der Termin, die Termine** [Ter·**min**]{.aussprache}
 :   Ein Treffen mit festem Tag und fester Uhrzeit. *Ich habe um 10 Uhr einen Termin beim Arzt.*
@@ -497,6 +580,12 @@ Die wichtigsten Wörter zuerst. Mehr Wörter finden Sie darunter. **Tipp:** Wäh
 
 **die Abmahnung, die Abmahnungen** [**Ab**·mah·nung]{.aussprache}
 :   Eine ernste Warnung der Firma, meistens als Brief: „So geht das nicht weiter.“ *Er kam oft zu spät und bekam eine Abmahnung.*
+
+**das Ehrenamt** [**Eh**·ren·amt]{.aussprache}
+:   Eine Arbeit, die man freiwillig und ohne Lohn macht. *Im Ehrenamt hilft sie einmal pro Woche in der Bibliothek.*
+
+**der Prompt, die Prompts** [**Prommt**]{.aussprache}
+:   Der Text, den man einer KI schreibt: eine Frage oder ein Auftrag. *Ein guter Prompt sagt genau, was man braucht.*
 
 </details>
 
@@ -552,3 +641,4 @@ Halb zwölf ist 11:30 Uhr. Sie sind etwa fünf Minuten früher da, also um 11:25
 - [Einladungen: Wann kommt man?](https://www.beobachter.ch/konsum/knigge-einladungen-und-ihre-tucken) (Beobachter, Schweiz)
 - [„Viertel zehn“ oder „Viertel nach neun“? Karte der Regionen](https://www.atlas-alltagssprache.de/uhrzeit/) (Atlas zur deutschen Alltagssprache)
 - [Die Geschichte der Uhrzeit](https://www.dhm.de/journal/beitrag/die-geschichte-der-uhrzeit) (Deutsches Historisches Museum)
+- [Vereine in Deutschland: Zahlen](https://www.ziviz.de/ziviz-survey) (ZiviZ) und [Verein gründen: mindestens sieben Mitglieder, § 56 BGB](https://www.gesetze-im-internet.de/bgb/__56.html) (Gesetz)

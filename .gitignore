@@ -11,3 +11,6 @@ node_modules/
 site/.audio-cache/
 # Windows program of the Bewerbungshelfer, built by materials/bewerbungshelfer/build_exe.sh (CI does this)
 materials/bewerbungshelfer/Bewerbungen_erstellen.exe
+# tools that site/pruefen.sh installs
+.venv/
+.piper/

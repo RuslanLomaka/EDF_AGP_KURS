@@ -25,7 +25,7 @@ stichwoerter:
   - Mitarbeiter einstellen
   - Mindestlohn
 kurz: "Als Unternehmer müssen Sie Einnahmen und Ausgaben aufschreiben, Belege 8 Jahre aufbewahren, Steuern pünktlich zahlen, korrekte Rechnungen schreiben und E-Rechnungen schon jetzt empfangen können. Wer Mitarbeiter hat, hat weitere Pflichten."
-quelle: "Eigener Artikel auf Wunsch der Kursleitung, geprüft an Gesetzestexten und offiziellen Seiten"
+quelle: "Eigene Lektion auf Wunsch der Kursleitung, geprüft an Gesetzestexten und offiziellen Seiten"
 ---
 
 ::: kurz

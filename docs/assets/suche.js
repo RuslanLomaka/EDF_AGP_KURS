@@ -80,7 +80,7 @@
     lektionenBox.innerHTML = treffer.length ? '<h2 class="treffer-kopf">' + (treffer.length === 1 ? '1 Lektion' : treffer.length + ' Lektionen')
       + ' im EDV-Kurs</h2><ul class="liste">' + treffer.map(l => '<li style="--t:#0e7490"><a href="' + l.url + '">Lektion ' + l.nummer + ': '
       + markiere(l.title, begriffe) + '</a><br><span class="hinweis">' + markiere(l.kurz, begriffe) + '</span></li>').join('')
-      + '</ul><h2 class="treffer-kopf">Artikel</h2>' : '';
+      + '</ul><h2 class="treffer-kopf">Weitere Lektionen</h2>' : '';
   }
 
   function zeige() {
@@ -98,12 +98,12 @@
       });
       if (alle) treffer.push({ a, punkte });
     }
-    zahl.textContent = (treffer.length === 1 ? '1 Artikel' : treffer.length + ' Artikel')
+    zahl.textContent = (treffer.length === 1 ? '1 Lektion' : treffer.length + ' Lektionen')
       + (begriffe.length ? ' gefunden' : '') + (thema ? ' zum Thema „' + thema + '“' : '')
       + (begriffe.length && volltext === 'laedt' ? ' – Volltext wird geladen …' : '');
     if (!treffer.length) {
       liste.innerHTML = '<p class="empty">Nichts gefunden. Versuchen Sie ein einzelnes, kurzes Wort, zum Beispiel „Kündigung“, '
-        + 'oder wählen Sie oben ein Thema.</p><p><a href="' + (document.documentElement.dataset.basis || '') + '/artikel/">Alle Artikel ansehen</a></p>';
+        + 'oder wählen Sie oben ein Thema.</p><p><a href="' + (document.documentElement.dataset.basis || '') + '/artikel/">Alle Lektionen ansehen</a></p>';
     } else if (begriffe.length) {
       treffer.sort((p, q) => q.punkte - p.punkte);
       liste.innerHTML = '<ul class="liste">' + treffer.map(({ a }) => {

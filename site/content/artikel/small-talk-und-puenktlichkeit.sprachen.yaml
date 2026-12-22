@@ -9,6 +9,7 @@ uk:
     - "На роботі починайте з «Sie» (Ви). Перейти на «du» (ти) зазвичай пропонує той, хто має вищу посаду або працює довше."
     - "На нараду приходьте приблизно на п’ять хвилин раніше. «Halb zehn» – це 9:30."
     - "Запізнюєтеся? Одразу телефонуйте: причина, новий час, коротке вибачення."
+    - "Невпевнені чи нікого не знаєте? З п’ятьма готовими запитами до штучного інтелекту Ви потренуєте розмови й знайдете людей поруч."
   plus:
     t-kaffee: "Найважливіше місце у фірмі. Тут дізнаєшся все – часто швидше, ніж з офіційного листа. Це називають «Flurfunk» – «радіо в коридорі»."
     t-moegen: "Учені це дослідили: після першої розмови ми подобаємося іншим більше, ніж думаємо. І вони думають про себе так само, як Ви."
@@ -18,6 +19,7 @@ uk:
     t-deutsche: "В опитуванні в грудні 2025 року понад 90 відсотків сказали: «Я пунктуальна людина». А 70 відсотків сказали: раніше люди були пунктуальнішими. Хтось тут помиляється."
     t-bahn: "До того ж залізниця вважає поїзд вчасним, якщо він запізнився менш ніж на шість хвилин. До речі, скаржитися на залізницю – дуже добра тема для Small Talk."
     t-viertel: "«Академічна чверть»: якщо в університеті написано «9 Uhr c. t.», заняття починається о 9:15. Якщо «9 Uhr s. t.» – рівно о 9:00."
+    t-verein: "Старий жарт: якщо зустрічаються троє німців, вони засновують клуб. Це неправда – для зареєстрованого клубу зазвичай потрібно семеро. І все ж їх понад 600 000."
   spiel:
     start: ["Сьогодні Ваш перший день у новій фірмі. Ходіть офісом, розмовляйте з людьми – і прийдіть вчасно на нараду."]
     bus: ["Ви стоїте на зупинці. О 8:00 починається Ваша робота. Раптом вібрує телефон.", "Запізнюєтеся? Одразу зателефонуйте. Назвіть причину й новий час і коротко вибачтеся.", "Мій автобус запізнюється. Я прийду приблизно на десять хвилин пізніше."]
@@ -39,6 +41,7 @@ ar:
     - "في العمل ابدأ بصيغة «Sie» (حضرتك). عادةً يعرض صيغة «du» (أنت) من له منصب أعلى أو من يعمل في الشركة منذ مدة أطول."
     - "تعال إلى الاجتماع قبل الموعد بخمس دقائق تقريبًا. «Halb zehn» تعني الساعة 9:30."
     - "ستتأخر؟ اتصل فورًا: السبب، والوقت الجديد، واعتذار قصير."
+    - "غير واثق أو لا تعرف أحدًا؟ بخمسة طلبات جاهزة للذكاء الاصطناعي تتدرّب على الحديث وتجد أشخاصًا قريبين منك."
   plus:
     t-kaffee: "أهم غرفة في كل شركة. هنا تعرف كل شيء، وغالبًا أسرع من البريد الرسمي. يسمّون ذلك «Flurfunk» أي «إذاعة الممر»."
     t-moegen: "درس باحثون هذا الأمر: بعد أول حديث يحبنا الآخرون أكثر مما نظن. وهم يفكرون في أنفسهم مثلك تمامًا."
@@ -48,6 +51,7 @@ ar:
     t-deutsche: "في استطلاع في ديسمبر 2025 قال أكثر من 90 بالمئة: «أنا ملتزم بالمواعيد». وقال 70 بالمئة: كان الناس في الماضي أكثر التزامًا. يبدو أن أحدًا ما مخطئ."
     t-bahn: "وشركة القطارات تعتبر القطار في موعده إذا تأخر أقل من ست دقائق. بالمناسبة: الشكوى من القطارات موضوع ممتاز للـ Small Talk."
     t-viertel: "«الربع الأكاديمي»: إذا كُتب في الجامعة «9 Uhr c. t.» يبدأ الدرس الساعة 9:15. وإذا كُتب «9 Uhr s. t.» يبدأ الساعة 9 تمامًا."
+    t-verein: "نكتة قديمة تقول: إذا التقى ثلاثة ألمان أسّسوا جمعية. هذا غير صحيح، فالجمعية المسجّلة تحتاج عادةً إلى سبعة أعضاء. ومع ذلك يوجد منها أكثر من 600 ألف."
   spiel:
     start: ["اليوم هو يومك الأول في شركة جديدة. تجوّل في المكتب وتحدّث مع الناس، واحضر الاجتماع في الموعد."]
     bus: ["أنت في موقف الحافلة. يبدأ عملك الساعة 8. فجأة يهتز هاتفك.", "ستتأخر؟ اتصل فورًا. اذكر السبب والوقت الجديد واعتذر باختصار.", "حافلتي متأخرة. سأصل متأخرًا نحو عشر دقائق."]
@@ -69,6 +73,7 @@ fa:
     - "در محل کار با «Sie» (شما) شروع کنید. معمولاً کسی «du» (تو) را پیشنهاد می‌کند که مقام بالاتری دارد یا مدت بیشتری در شرکت است."
     - "برای جلسه حدود پنج دقیقه زودتر بیایید. «Halb zehn» یعنی ساعت ۹:۳۰."
     - "دیر می‌رسید؟ فوراً زنگ بزنید: دلیل، ساعت جدید و یک عذرخواهی کوتاه."
+    - "مطمئن نیستید یا کسی را نمی‌شناسید؟ با پنج درخواست آماده برای هوش مصنوعی گفت‌وگو را تمرین می‌کنید و در نزدیکی خود آدم‌های تازه پیدا می‌کنید."
   plus:
     t-kaffee: "مهم‌ترین اتاق هر شرکت. اینجا همه چیز را می‌فهمید، اغلب زودتر از ایمیل رسمی. به آن «Flurfunk» می‌گویند، یعنی «رادیوی راهرو»."
     t-moegen: "پژوهشگران این را بررسی کرده‌اند: بعد از اولین گفت‌وگو، دیگران ما را بیشتر از آنچه فکر می‌کنیم دوست دارند. آن‌ها هم دربارهٔ خودشان مثل شما فکر می‌کنند."
@@ -78,6 +83,7 @@ fa:
     t-deutsche: "در نظرسنجی دسامبر ۲۰۲۵ بیش از ۹۰ درصد گفتند: «من وقت‌شناس هستم.» و ۷۰ درصد گفتند: مردم در گذشته وقت‌شناس‌تر بودند. اینجا یک نفر اشتباه می‌کند."
     t-bahn: "تازه راه‌آهن قطاری را که کمتر از شش دقیقه تأخیر دارد، هنوز سر وقت حساب می‌کند. راستی، گله از راه‌آهن موضوع خیلی خوبی برای Small Talk است."
     t-viertel: "«یک ربع دانشگاهی»: اگر در دانشگاه نوشته باشد «9 Uhr c. t.»، کلاس ساعت ۹:۱۵ شروع می‌شود. اگر «9 Uhr s. t.» باشد، دقیقاً ساعت ۹."
+    t-verein: "یک شوخی قدیمی می‌گوید: اگر سه آلمانی به هم برسند، یک انجمن تأسیس می‌کنند. درست نیست؛ برای یک انجمن ثبت‌شده معمولاً هفت عضو لازم است. با این حال بیش از ۶۰۰ هزار انجمن وجود دارد."
   spiel:
     start: ["امروز اولین روز شما در یک شرکت جدید است. در دفتر راه بروید، با آدم‌ها حرف بزنید و سر وقت به جلسه برسید."]
     bus: ["شما در ایستگاه هستید. کارتان ساعت ۸ شروع می‌شود. ناگهان گوشی شما می‌لرزد.", "دیر می‌رسید؟ فوراً زنگ بزنید. دلیل و ساعت جدید را بگویید و کوتاه عذرخواهی کنید.", "اتوبوس من تأخیر دارد. حدود ده دقیقه دیرتر می‌رسم."]
@@ -99,6 +105,7 @@ tr:
     - "İşte “Sie” (siz) ile başlayın. “Du” (sen) demeyi genellikle daha üst konumdaki ya da daha uzun süredir çalışan kişi önerir."
     - "Toplantıya yaklaşık beş dakika erken gelin. “Halb zehn” saat 9.30 demektir."
     - "Geç mi kalıyorsunuz? Hemen arayın: neden, yeni saat, kısa bir özür."
+    - "Emin değil misiniz ya da kimseyi tanımıyor musunuz? Yapay zekâ için beş hazır istekle konuşmayı çalışır ve yakınınızda insanlar bulursunuz."
   plus:
     t-kaffee: "Her şirketin en önemli odası. Burada her şeyi öğrenirsiniz, çoğu zaman resmî e-postadan daha hızlı. Buna “Flurfunk” yani “koridor radyosu” denir."
     t-moegen: "Araştırmacılar bunu inceledi: İlk sohbetten sonra insanlar bizi sandığımızdan daha çok seviyor. Onlar da kendileri hakkında sizin gibi düşünüyor."
@@ -108,6 +115,7 @@ tr:
     t-deutsche: "Aralık 2025’teki bir ankette yüzde 90’dan fazlası “Ben dakikim” dedi. Yüzde 70 ise eskiden insanların daha dakik olduğunu söyledi. Burada biri yanılıyor."
     t-bahn: "Üstelik demiryolu, altı dakikadan az geciken treni hâlâ zamanında sayıyor. Bu arada trenlerden yakınmak çok iyi bir Small Talk konusudur."
     t-viertel: "“Akademik çeyrek”: Üniversitede “9 Uhr c. t.” yazıyorsa ders 9.15’te başlar. “9 Uhr s. t.” yazıyorsa tam 9’da."
+    t-verein: "Eski bir şaka: Üç Alman bir araya gelirse dernek kurar. Doğru değil – kayıtlı bir dernek için normalde yedi üye gerekir. Yine de 600.000’den fazla dernek var."
   spiel:
     start: ["Bugün yeni bir şirkette ilk gününüz. Ofiste dolaşın, insanlarla konuşun ve toplantıya zamanında yetişin."]
     bus: ["Duraktasınız. İşiniz saat 8’de başlıyor. Birden telefonunuz titriyor.", "Geç mi kalıyorsunuz? Hemen arayın. Nedeni ve yeni saati söyleyin, kısaca özür dileyin.", "Otobüsüm gecikti. Yaklaşık on dakika geç geleceğim."]
@@ -129,6 +137,7 @@ bg:
     - "На работа започвайте с „Sie“ (Вие). Преминаването на „du“ (ти) обикновено предлага човекът с по-висока длъжност или с повече време във фирмата."
     - "На съвещание идвайте около пет минути по-рано. „Halb zehn“ е 9:30 часа."
     - "Закъснявате? Обадете се веднага: причина, нов час, кратко извинение."
+    - "Несигурни сте или не познавате никого? С пет готови заявки към изкуствения интелект упражнявате разговори и намирате хора наблизо."
   plus:
     t-kaffee: "Най-важната стая във всяка фирма. Тук се научава всичко – често по-бързо от официалния имейл. Наричат го „Flurfunk“, „радио коридор“."
     t-moegen: "Учени са го изследвали: след първия разговор другите ни харесват повече, отколкото мислим. А те мислят за себе си същото като вас."
@@ -138,6 +147,7 @@ bg:
     t-deutsche: "В анкета от декември 2025 г. над 90 процента казаха: „Аз съм точен.“ А 70 процента казаха: преди хората бяха по-точни. Някой тук греши."
     t-bahn: "При това железницата смята влака за навременен, ако закъснее с по-малко от шест минути. Между другото, оплакването от влаковете е чудесна тема за Small Talk."
     t-viertel: "„Академична четвърт“: ако в университета пише „9 Uhr c. t.“, занятието започва в 9:15. Ако пише „9 Uhr s. t.“, започва точно в 9."
+    t-verein: "Стара шега: срещнат ли се трима германци, основават сдружение. Не е вярно – за регистрирано сдружение обикновено трябват седем души. Въпреки това има повече от 600 000."
   spiel:
     start: ["Днес е първият ви ден в нова фирма. Разходете се из офиса, говорете с хората и отидете навреме на съвещанието."]
     bus: ["Вие сте на спирката. Работата ви започва в 8 часа. Изведнъж телефонът ви бръмчи.", "Закъснявате? Обадете се веднага. Кажете причината и новия час и се извинете кратко.", "Автобусът ми закъснява. Ще дойда около десет минути по-късно."]
@@ -159,6 +169,7 @@ ro:
     - "La serviciu începeți cu „Sie” (dumneavoastră). De obicei propune „du” (tu) persoana cu funcție mai mare sau care lucrează de mai mult timp în firmă."
     - "La o ședință veniți cu aproximativ cinci minute mai devreme. „Halb zehn” este ora 9:30."
     - "Întârziați? Sunați imediat: motivul, ora nouă, o scurtă scuză."
+    - "Aveți emoții sau nu cunoașteți pe nimeni? Cu cinci cereri gata scrise pentru inteligența artificială exersați conversații și găsiți oameni în apropiere."
   plus:
     t-kaffee: "Cea mai importantă cameră din orice firmă. Aici afli totul, adesea mai repede decât din e-mailul oficial. I se spune „Flurfunk”, „radio hol”."
     t-moegen: "Cercetătorii au studiat acest lucru: după prima discuție, ceilalți ne plac mai mult decât credem. Iar ei gândesc despre ei înșiși la fel ca dumneavoastră."
@@ -168,6 +179,7 @@ ro:
     t-deutsche: "Într-un sondaj din decembrie 2025, peste 90 la sută au spus: „Eu sunt punctual.” Iar 70 la sută au spus că înainte oamenii erau mai punctuali. Cineva se înșală aici."
     t-bahn: "În plus, căile ferate consideră un tren punctual dacă întârzie mai puțin de șase minute. Apropo, plângerile despre trenuri sunt o temă foarte bună de Small Talk."
     t-viertel: "„Sfertul academic”: dacă la universitate scrie „9 Uhr c. t.”, cursul începe la 9:15. Dacă scrie „9 Uhr s. t.”, începe exact la 9."
+    t-verein: "O glumă veche spune: dacă se întâlnesc trei germani, înființează o asociație. Nu e adevărat – pentru o asociație înregistrată e nevoie, de regulă, de șapte membri. Și totuși există peste 600.000."
   spiel:
     start: ["Astăzi este prima dumneavoastră zi într-o firmă nouă. Plimbați-vă prin birou, vorbiți cu oamenii și ajungeți la timp la ședință."]
     bus: ["Sunteți în stație. Munca începe la ora 8. Deodată vibrează telefonul.", "Întârziați? Sunați imediat. Spuneți motivul și ora nouă și cereți-vă scurt scuze.", "Autobuzul meu întârzie. Ajung cu aproximativ zece minute mai târziu."]
@@ -189,6 +201,7 @@ pl:
     - "W pracy zaczynaj od „Sie” (Pan/Pani). Przejście na „du” (ty) proponuje zwykle osoba na wyższym stanowisku albo dłużej pracująca w firmie."
     - "Na zebranie przychodź około pięciu minut wcześniej. „Halb zehn” to godzina 9:30."
     - "Spóźniasz się? Od razu zadzwoń: powód, nowa godzina, krótkie przeprosiny."
+    - "Brak pewności albo znajomych? Z pięcioma gotowymi poleceniami dla sztucznej inteligencji poćwiczysz rozmowy i znajdziesz ludzi w okolicy."
   plus:
     t-kaffee: "Najważniejsze pomieszczenie w każdej firmie. Tu dowiesz się wszystkiego, często szybciej niż z oficjalnego maila. Mówi się na to „Flurfunk”, czyli „radio korytarz”."
     t-moegen: "Naukowcy to zbadali: po pierwszej rozmowie inni lubią nas bardziej, niż myślimy. A oni myślą o sobie to samo co ty."
@@ -198,6 +211,7 @@ pl:
     t-deutsche: "W ankiecie z grudnia 2025 ponad 90 procent powiedziało: „Jestem punktualny”. A 70 procent stwierdziło, że dawniej ludzie byli bardziej punktualni. Ktoś tu się myli."
     t-bahn: "Przy tym kolej uznaje pociąg za punktualny, jeśli spóźni się mniej niż sześć minut. Narzekanie na kolej to zresztą bardzo dobry temat na Small Talk."
     t-viertel: "„Kwadrans akademicki”: jeśli na uczelni napisano „9 Uhr c. t.”, zajęcia zaczynają się o 9:15. Jeśli „9 Uhr s. t.”, dokładnie o 9."
+    t-verein: "Stary żart: gdy spotka się trzech Niemców, zakładają stowarzyszenie. To nieprawda – do zarejestrowanego stowarzyszenia potrzeba zwykle siedmiu osób. A jednak jest ich ponad 600 000."
   spiel:
     start: ["Dziś jest twój pierwszy dzień w nowej firmie. Chodź po biurze, rozmawiaj z ludźmi i przyjdź punktualnie na zebranie."]
     bus: ["Stoisz na przystanku. Praca zaczyna się o 8. Nagle wibruje telefon.", "Spóźniasz się? Od razu zadzwoń. Podaj powód i nową godzinę i krótko przeproś.", "Mój autobus ma opóźnienie. Przyjdę około dziesięciu minut później."]
@@ -219,6 +233,7 @@ ku:
     - "Li kar bi “Sie” (hûn) dest pê bikin. “Du” (tu) bi gelemperî kesê ku payeya wî bilindtir e an demeke dirêjtir li wir e, pêşniyar dike."
     - "Ji bo civînê bi qasî pênc deqeyan zûtir werin. “Halb zehn” saet 9:30 e."
     - "Hûn dereng dimînin? Tavilê telefon bikin: sedem, saeta nû, lêborîneke kurt."
+    - "Hûn ne ewle ne an kesî nas nakin? Bi pênc daxwazên amade ji bo zekaya çêkirî hûn axaftinê hîn dibin û li nêzîkî xwe mirovan dibînin."
   plus:
     t-kaffee: "Odeya herî girîng a her şirketê. Li vir mirov her tiştî hîn dibe, pir caran ji e-nameya fermî zûtir. Jê re “Flurfunk” dibêjin, ango “radyoya korîdorê”."
     t-moegen: "Lêkolîneran ev yek vekolandiye: Piştî axaftina yekem kesên din ji me bêtir hez dikin ji ya ku em difikirin. Ew jî der barê xwe de wekî we difikirin."
@@ -228,6 +243,7 @@ ku:
     t-deutsche: "Di rapirsiyeke Kanûna 2025an de ji sedî 90 zêdetir gotin: “Ez di wextê xwe de me.” Û ji sedî 70 gotin: Berê mirov bêtir di wextê xwe de bûn. Li vir yek şaş e."
     t-bahn: "Û rêhesin trênekê hîn jî di wextê xwe de dihesibîne, eger ji şeş deqeyan kêmtir dereng bimîne. Bi rastî gilîkirina ji trênan mijareke pir baş a Small Talkê ye."
     t-viertel: "“Çaryeka akademîk”: Eger li zanîngehê “9 Uhr c. t.” hatibe nivîsandin, ders saet 9:15 dest pê dike. Eger “9 Uhr s. t.” be, tam saet 9."
+    t-verein: "Henekeke kevn dibêje: Eger sê alman hevdu bibînin, komeleyekê ava dikin. Ne rast e – ji bo komeleyeke qeydkirî bi gelemperî heft endam lazim in. Dîsa jî zêdetirî 600.000 komele hene."
   spiel:
     start: ["Îro roja we ya yekem li şirketeke nû ye. Di ofîsê de bigerin, bi mirovan re biaxivin û di wextê xwe de biçin civînê."]
     bus: ["Hûn li rawestgehê ne. Karê we saet 8 dest pê dike. Ji nişka ve telefona we dilerize.", "Hûn dereng dimînin? Tavilê telefon bikin. Sedem û saeta nû bibêjin û bi kurtî lêborînê bixwazin.", "Otobusa min dereng maye. Ez ê bi qasî deh deqeyan derengtir bêm."]

@@ -110,7 +110,7 @@ Eine schwangere Frau ist besonders gut vor einer **Kündigung** geschützt:
 
 In dieser Zeit darf der Arbeitgeber nur **in ganz seltenen Ausnahmen** kündigen. Dafür braucht er die **Zustimmung einer Behörde** (zuständig für Arbeitsschutz). Der Grund darf nichts mit der Schwangerschaft zu tun haben.
 
-Welcher Schutz für alle anderen Beschäftigten gilt, lesen Sie im Artikel [Kündigung im Briefkasten](/artikel/kuendigungsschutz/).
+Welcher Schutz für alle anderen Beschäftigten gilt, lesen Sie in der Lektion [Kündigung im Briefkasten](/artikel/kuendigungsschutz/).
 
 ::: ergaenzung
 - Der Schutz gilt, wenn der Arbeitgeber von der Schwangerschaft **weiß**. Er gilt auch, wenn die Frau es ihm **innerhalb von 2 Wochen** nach der Kündigung sagt.

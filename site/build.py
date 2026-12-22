@@ -877,7 +877,7 @@ def worttipps(path, a, woerter, fertig):
     a["hilfe"] = texte
     version = hashlib.sha256("".join(texte.values()).encode()).hexdigest()[:8]
     optionen = "".join(f'<option value="{c}" lang="{"kmr" if c == "ku" else c}">{esc(n)}</option>' for c, n in woerter["sprachen"].items())
-    a["sprachwahl"] = (f'<div class="hilfesprache" data-adresse="/artikel/{a["slug"]}/hilfe-" data-version="{version}" hidden>'
+    a["sprachwahl"] = (f'<div class="hilfesprache" data-adresse="{a["url"]}hilfe-" data-version="{version}" hidden>'
                        '<p><label for="hilfe-sprache">Hilfe in meiner Sprache:</label> '
                        f'<select id="hilfe-sprache"><option value="">nur Deutsch</option>{optionen}</select></p>'
                        '<p class="hinweis"><span class="wort-muster">Unterstrichene Wörter</span> und <span class="plus-muster">Stellen mit Stern</span>: '
@@ -999,7 +999,7 @@ def layout(title, active, main, description="", scripts=(), noindex=False, farbe
 <main id="inhalt"{f' style="--t:{farbe}"' if farbe else ''}>
 {main}
 </main>
-<footer class="site-footer"><a href="/">{BRAND}</a> · <a href="/programm/">Programm</a> · <a href="/edv-kurs/">Alle Lektionen</a> · <a href="/artikel/">Alle Artikel</a> · <a href="/hinweis/">Hinweise</a>{RECHT_LINKS if BETREIBER else ""}</footer>
+<footer class="site-footer"><a href="/">{BRAND}</a> · <a href="/programm/">Programm</a> · <a href="/artikel/">Alle Lektionen</a> · <a href="/edv-kurs/">EDV-Kurs</a> · <a href="/hinweis/">Hinweise</a>{RECHT_LINKS if BETREIBER else ""}</footer>
 {HINWEIS_DIALOG}
 {script_tags}
 </body>
@@ -1129,15 +1129,15 @@ def build_aufwaermen(articles):
     fragen = [{**q, "artikel": {"title": a["title"], "url": a["url"]}} for a in articles for q in a["quiz"]["questions"]]
     daten = json.dumps({"title": "Aufwärmen", "auswahl": 5, "questions": fragen}, ensure_ascii=False).replace("<", "\\u003c")
     main = f"""<header class="kopf"><h1>Aufwärmen</h1>
-<p class="lead">5 Fragen aus 5 verschiedenen Artikeln – zum Wiederholen am Anfang des Tages.
+<p class="lead">5 Fragen aus 5 verschiedenen Lektionen – zum Wiederholen am Anfang des Tages.
 Bei jedem Laden kommen neue Fragen. Ihre Antworten werden nirgends gespeichert.</p></header>
 <section class="quiz" aria-label="Aufwärmen">
 <div class="quiz-box" data-quiz></div>
 <noscript><p class="hinweis">Für das Aufwärmen muss JavaScript eingeschaltet sein.</p></noscript>
 <script id="quiz-daten" type="application/json">{daten}</script>
 </section>
-<p><a href="/artikel/">Alle Artikel</a></p>"""
-    write("aufwaermen/index.html", layout("Aufwärmen", "", main, "5 gemischte Fragen aus allen Artikeln.", ["quiz.js"]))
+<p><a href="/artikel/">Alle Lektionen</a></p>"""
+    write("aufwaermen/index.html", layout("Aufwärmen", "", main, "5 gemischte Fragen aus allen Lektionen.", ["quiz.js"]))
 
 
 def build_hinweis():
@@ -1183,6 +1183,49 @@ def load_themen():
     return themen
 
 
+# The date of the current standard for every lesson (what it asks for: CLAUDE.md, "The standard for every lesson"). A page that
+# meets it says so in its front matter: standard: "<date>". When the standard changes, change this date together with the
+# text in CLAUDE.md: every page is then due again, and the morning job brings one page a day up to date.
+STANDARD = "2026-12-22"
+
+
+def standard_of(path, meta):
+    s = meta.get("standard", "")
+    if s and (not isinstance(s, str) or not re.fullmatch(r"\d{4}-\d\d-\d\d", s) or s > STANDARD):
+        fail(path, f"'standard' must be the date in quotes of a standard this page meets, at most \"{STANDARD}\"")
+    return s
+
+
+def pruefe_standard(x):
+    """A page that claims the current standard must have at least its countable parts."""
+    if x["standard"] != STANDARD:
+        return
+    body = x["body"]
+    arten = set(re.findall(r'class="uebung"[^>]*?data-typ="([a-z]+)"', body)) | {
+        k for k in ("karten", "abenteuer", "uhr-uebung", "stillepost") if f'class="{k}"' in body}
+    andere = {m for m in re.findall(r'href="(/(?:artikel|edv-kurs)/[a-z0-9-]+/)', body) if m != x["url"]}
+    fehlt = [was for da, was in (
+        (len(re.findall(r'class="prompt"', body)) >= 3, "at least 3 '::: prompt' boxes"),
+        (x["worttipps"], "'worttipps: true' (tips on words, help languages)"),
+        (x.get("nummern", True), "'abschnittsnummern: true'"),
+        (len(arten) >= 3, f"at least 3 kinds of activities (found: {', '.join(sorted(arten)) or 'none'})"),
+        (len(andere) >= 2, "links to at least 2 other lessons in the text"),
+        ("<img " in body, "an own drawing"),
+        (x["body_lehrer"].count('<div class="notiz">') >= 3, "at least 3 teacher notes"),
+        (x["quiz"], "a quiz"),
+    ) if not da]
+    if fehlt:
+        fail(x["path"], f"does not meet the standard {STANDARD} yet, missing: " + "; ".join(fehlt))
+
+
+def standard_stand(programm):
+    """One line at the end of the build: how many pages meet the current standard, and which one is next (in programme order)."""
+    seiten = [x for b in programm for key in ("wissen", "gut") for x in b[key] if not isinstance(x, str)]
+    offen = [x for x in seiten if x["standard"] < STANDARD]
+    return (f"standard {STANDARD}: {len(seiten) - len(offen)} of {len(seiten)} lessons"
+            + (f"; next: {offen[0]['path'].relative_to(CONTENT.parent.parent)}" if offen else ""))
+
+
 def _load_one_article(path, themen, vorleser, woerter):
     meta, body = read_source(path)
     a = {
@@ -1195,6 +1238,8 @@ def _load_one_article(path, themen, vorleser, woerter):
         "stichwoerter": text_list(path, meta, "stichwoerter"),
         "reihenfolge": meta.get("reihenfolge", 0),
         "bereich": "artikel",
+        "path": path,
+        "standard": standard_of(path, meta),
         "dateien": download_list(path, meta, "dateien"),
         "nummern": meta.get("abschnittsnummern", False),
         "worttipps": meta.get("worttipps", False),
@@ -1239,6 +1284,7 @@ def _load_one_article(path, themen, vorleser, woerter):
     check_body(path, a["body"])
     check_body(path, a["body_lehrer"])
     a["body"], a["body_lehrer"] = add_vorlesen(a["body"], vorleser), add_vorlesen(a["body_lehrer"], vorleser)
+    a["url"] = f"/artikel/{a['slug']}/"
     if a["worttipps"]:
         worttipps(path, a, woerter, fertig)
     a["body"], a["body_lehrer"] = uebungen_einsetzen(a["body"], fertig), uebungen_einsetzen(a["body_lehrer"], fertig)
@@ -1248,7 +1294,6 @@ def _load_one_article(path, themen, vorleser, woerter):
         fail(path, "article needs a 'Fragen zum Text' section with {#fragen}")
     # Drop ASCII table borders and lone pipes from the plain search text.
     a["text"] = " ".join(re.sub(r"[-=+|]+", " ", plain).split())
-    a["url"] = f"/artikel/{a['slug']}/"
     a["minuten"] = max(1, math.ceil(len(a["text"].split()) / 100))
     a["quiz"] = load_quiz(path.with_name(f"{a['slug']}.quiz.json"))
     return a
@@ -1403,7 +1448,7 @@ def build_article_pages(articles):
         if others:
             items = "".join(f'<li><a href="{b["url"]}">{esc(b["title"])}</a></li>' for b in others[:5])
             mehr = (f'<section class="mehr"><h2>Mehr zum Thema „{esc(a["thema"])}“</h2><ul class="liste">{items}</ul>'
-                    f'<p><a href="{thema_link(a["thema"])}">Alle Artikel zum Thema</a></p></section>')
+                    f'<p><a href="{thema_link(a["thema"])}">Alle Lektionen zum Thema</a></p></section>')
         nav, serie, weiter = "", "", ""
         if a["serie"]:
             teile, n = a["serie_teile"], a["teil"]
@@ -1424,7 +1469,7 @@ def build_article_pages(articles):
             i = dated.index(a)
             prev = dated[i - 1] if i else None
             nxt = dated[i + 1] if i + 1 < len(dated) else None
-            nav = blaettern("Weitere Artikel", prev, nxt, "Vorheriger Artikel" if prev else "", "Nächster Artikel" if nxt else "")
+            nav = blaettern("Weitere Lektionen", prev, nxt, "Vorherige Lektion" if prev else "", "Nächste Lektion" if nxt else "")
         for lehrer in (False, True):
             write_article(a, lehrer, serie, weiter, mehr, nav)
     bilder = CONTENT / "artikel" / "bilder"
@@ -1573,10 +1618,10 @@ def build_article_index(articles, themen, lessons):
                           "farben": {th: THEMEN_FARBE[th] for th in used}},
                          ensure_ascii=False).replace("<", "\\u003c")
     main = f"""<p class="crumbs"><a href="/programm/">Programm</a></p>
-<header class="kopf"><h1>Artikel</h1>
-<p class="lead">Arbeitsblätter aus dem Kurs – einfach erklärt. {anzahl(len(articles), "Artikel", "Artikel")}.</p></header>
+<header class="kopf"><h1>Alle Lektionen</h1>
+<p class="lead">{anzahl(len(articles), "Lektion", "Lektionen")} aus dem Kurs, einfach erklärt. Die {len(lessons)} Lektionen zum Mitmachen am Computer finden Sie im <a href="/edv-kurs/">EDV-Kurs</a>.</p></header>
 <form class="suchfeld" action="/artikel/" method="get" role="search">
-  <input id="suche" class="search" type="search" name="q" placeholder="Suchen: Titel, Stichwort oder Text …" aria-label="Artikel und Lektionen durchsuchen" autocomplete="off">
+  <input id="suche" class="search" type="search" name="q" placeholder="Suchen: Titel, Stichwort oder Text …" aria-label="Lektionen durchsuchen" autocomplete="off">
   <noscript><button type="submit">Suchen</button></noscript>
 </form>
 <ul id="themen" class="chips themen" aria-label="Themen">{chips}</ul>
@@ -1584,7 +1629,7 @@ def build_article_index(articles, themen, lessons):
 <div id="lektionen-treffer"></div>
 <div id="liste">{grouped_list(ordered, open_days=2)}</div>
 <script id="daten" type="application/json">{payload}</script>"""
-    write("artikel/index.html", layout("Artikel", "programm", main, "Alle Arbeitsblätter aus dem Kurs, mit Suche.",
+    write("artikel/index.html", layout("Alle Lektionen", "programm", main, "Alle Lektionen aus dem Kurs, mit Suche.",
                                        ["suche.js"]))
 
 
@@ -1601,14 +1646,14 @@ def build_topic_pages(articles, themen):
                           + "".join(f'<li{stil(b["thema"])}><a href="{b["url"]}">{esc(b["title"])}</a><br><span class="hinweis">{esc(b["kurz"])}</span></li>'
                                     for b in teile) + "</ol></section>" for teile in serien)
         rest = [a for a in items if not a["serie"]]
-        weitere = (("<h2>Weitere Artikel</h2>" if serien else "") + grouped_list(rest, open_days=None, show_topic=False)) if rest else ""
-        main = f"""<p class="crumbs"><a href="/programm/">Programm</a> › <a href="/artikel/">Alle Artikel</a></p>
+        weitere = (("<h2>Weitere Lektionen</h2>" if serien else "") + grouped_list(rest, open_days=None, show_topic=False)) if rest else ""
+        main = f"""<p class="crumbs"><a href="/programm/">Programm</a> › <a href="/artikel/">Alle Lektionen</a></p>
 <header class="kopf"><h1>{esc(t)}</h1>
-<p class="lead">{anzahl(len(items), "Artikel", "Artikel")} zu diesem Thema.</p></header>
+<p class="lead">{anzahl(len(items), "Lektion", "Lektionen")} zu diesem Thema.</p></header>
 {bloecke}
 {weitere}
-<p><a href="/artikel/">Alle Artikel und Suche</a></p>"""
-        write(f"artikel/thema/{thema_slug(t)}/index.html", layout(t, "programm", main, f"Alle Artikel zum Thema {t}.",
+<p><a href="/artikel/">Alle Lektionen und Suche</a></p>"""
+        write(f"artikel/thema/{thema_slug(t)}/index.html", layout(t, "programm", main, f"Alle Lektionen zum Thema {t}.",
                                                                  farbe=THEMEN_FARBE.get(t)))
 
 
@@ -1706,7 +1751,7 @@ def build_programm(bereiche):
     def zeile(x):
         if isinstance(x, str):  # upcoming: plain text, nothing to click
             return f'<li class="bald"><span class="prog-titel">{esc(x)}</span><small>Kommt bald</small></li>'
-        art = f"Lektion {x['nummer']}" if "nummer" in x else "Artikel"
+        art = f"Lektion {x['nummer']} · EDV-Kurs" if "nummer" in x else f"Lektion · {esc(x['thema'])}"
         return (f'<li><a href="{x["url"]}"><span class="prog-titel">{esc(x["title"])}</span><small>{art}</small></a>'
                 + (stand_platz(x) if "nummer" in x else "") + "</li>")
     teile = ""
@@ -1717,11 +1762,11 @@ def build_programm(bereiche):
                   f'{esc(b["titel"])}</h2><p class="prog-kurz">{esc(b["kurz"])}</p><div class="prog-spalten">{listen}</div></section>\n')
     chips = "".join(f'<li><a href="#{b["id"]}">{esc(b["titel"])}</a></li>' for b in bereiche)
     main = f"""<header class="kopf"><h1>Programm</h1>
-<p class="lead">Alle Lektionen und Artikel auf einen Blick. <strong>Grau</strong> heißt: Dieses Thema kommt bald.</p></header>
+<p class="lead">Alle Lektionen auf einen Blick. <strong>Grau</strong> heißt: Dieses Thema kommt bald.</p></header>
 {SUCHFORMULAR}
 <ul class="chips" aria-label="Bereiche">{chips}</ul>
-{teile}<p>Andere Listen: <a href="/edv-kurs/">Alle Lektionen in ihrer Reihenfolge</a> · <a href="/artikel/">Alle Artikel nach Datum</a></p>"""
-    write("programm/index.html", layout("Programm", "programm", main, "Alle Lektionen und Artikel des Kurses, nach Bereichen sortiert.",
+{teile}<p>Andere Listen: <a href="/artikel/">Alle Lektionen nach Datum, mit Suche</a> · <a href="/edv-kurs/">EDV-Kurs, Lektion 1 bis {sum("nummer" in x for b in bereiche for k in ("wissen", "gut") for x in b[k] if not isinstance(x, str))}</a></p>"""
+    write("programm/index.html", layout("Programm", "programm", main, "Alle Lektionen des Kurses, nach Bereichen sortiert.",
                                         ["stand.js"]))
 
 
@@ -1746,7 +1791,7 @@ def download_list(path, meta, key):
     return result
 
 
-def _load_one_lesson(path):
+def _load_one_lesson(path, vorleser, woerter):
     meta, body = read_source(path)
     l = {
         "path": path,
@@ -1763,7 +1808,13 @@ def _load_one_lesson(path):
         "dateien": download_list(path, meta, "dateien"),
         "lehrkraft": download_list(path, meta, "lehrkraft"),
         "paket": None,
+        "standard": standard_of(path, meta),
+        "worttipps": meta.get("worttipps", False),
+        "sprachwahl": "", "hilfe": {},
+        "url": f"/edv-kurs/{path.stem}/",
     }
+    if not isinstance(l["worttipps"], bool):
+        fail(path, "'worttipps' must be true or false (tips on words and translations, see CLAUDE.md)")
     if not isinstance(l["nummer"], int) or isinstance(l["nummer"], bool) or l["nummer"] < 1:
         fail(path, "'nummer' must be a whole number from 1 (the lesson number)")
     if meta.get("paket") is not None:
@@ -1788,22 +1839,25 @@ def _load_one_lesson(path):
         l["body"] = f_html.result()
         # the teacher page lives one folder deeper: relative download links must still reach dateien/
         l["body_lehrer"] = f_lehrer.result().replace('href="dateien/', 'href="../dateien/')
-    check_body(path, l["body"])
-    l["body"] = uebungen_einsetzen(l["body"], fertig)
-    check_body(path, l["body_lehrer"])
-    l["body_lehrer"] = uebungen_einsetzen(l["body_lehrer"], fertig)
-    l["url"] = f"/edv-kurs/{l['slug']}/"
+    for key in ("body", "body_lehrer"):
+        check_body(path, l[key])
+        l[key] = add_vorlesen(l[key], vorleser)
+    if l["worttipps"]:
+        worttipps(path, l, woerter, fertig)
+    for key in ("body", "body_lehrer"):
+        l[key] = uebungen_einsetzen(l[key], fertig)
     quizdatei = path.with_name(f"{l['slug']}.quiz.json")
     l["quiz"] = load_quiz(quizdatei) if quizdatei.is_file() else None
     return l
 
 
-def load_lessons():
+def load_lessons(vorleser):
+    woerter = load_woerter()
     paths = sorted((CONTENT / "edv-kurs").glob("*.md"))
     workers = min(8, max(1, len(paths)))
     lessons = []
     with ThreadPoolExecutor(max_workers=workers) as pool:
-        futs = {pool.submit(_load_one_lesson, p): p for p in paths}
+        futs = {pool.submit(_load_one_lesson, p, vorleser, woerter): p for p in paths}
         for fut in as_completed(futs):
             lessons.append(fut.result())
     nummern = [l["nummer"] for l in lessons]
@@ -1968,6 +2022,7 @@ und halten Sie das Handy hoch.</p>
   <div class="balken"><span></span></div>
   <p class="zahl"></p>
 </div>
+{l["sprachwahl"]}
 {toc(body, [("quiz", eintraege[-1][0] + " " + eintraege[-1][2])] if l["quiz"] else ())}
 {schnellnav(eintraege)}
 <article class="inhalt lektion">
@@ -1986,6 +2041,8 @@ und halten Sie das Handy hoch.</p>
         write(f"edv-kurs/{l['slug']}/{LEHRER}/index.html",
               layout(f"Lehrkraft: {l['title']}", "programm", main, l["kurz"], skripte, noindex=True, farbe=KURS_FARBE))
     else:
+        for code, daten in l["hilfe"].items():
+            write(f"edv-kurs/{l['slug']}/hilfe-{code}.json", daten)
         write(f"edv-kurs/{l['slug']}/index.html", layout(l["title"], "programm", main, l["kurz"], skripte, farbe=KURS_FARBE))
 
 
@@ -1999,10 +2056,10 @@ def build_lehrer_index(articles, lessons):
     artikel = "".join(zeile(a, a["title"]) for a in newest_first(articles))
     main = f"""<p class="lehrer-banner"><strong>Ansicht für die Lehrkraft</strong> · nirgends verlinkt</p>
 <h1>Seiten mit Notizen für die Lehrkraft</h1>
-<p>Hängen Sie an die Adresse einer Lektion oder eines Artikels <strong>{LEHRER}/</strong> an, zum Beispiel
+<p>Hängen Sie an die Adresse einer Lektion <strong>{LEHRER}/</strong> an, zum Beispiel
 <code>/edv-kurs/google-docs/{LEHRER}/</code>. Die Notizen stehen in den lila Kästen.</p>
 <h2>EDV-Kurs</h2><ul class="liste">{kurs}</ul>
-<h2>Artikel</h2><ul class="liste">{artikel}</ul>"""
+<h2>Weitere Lektionen</h2><ul class="liste">{artikel}</ul>"""
     write(f"{LEHRER}/index.html", layout("Lehrkraft", "", main, "Notizen für die Lehrkraft.", noindex=True))
 
 
@@ -2052,7 +2109,7 @@ def build_lesson_index(lessons):
 # ---------------------------------------------------------------- start + 404
 
 SUCHFORMULAR = """<form class="startsuche" action="/artikel/" method="get" role="search">
-  <input class="search" type="search" name="q" placeholder="Suchen in Lektionen und Artikeln …" aria-label="Lektionen und Artikel durchsuchen">
+  <input class="search" type="search" name="q" placeholder="Suchen in allen Lektionen …" aria-label="Lektionen durchsuchen">
 </form>"""
 
 
@@ -2064,7 +2121,7 @@ def build_start(articles, lessons, programm):
         ueberschrift = f"Neu hinzugefügt: {datum_lang(letzter)}"
     else:
         neu = newest_first(articles)[:5]
-        ueberschrift = "Neueste Artikel"
+        ueberschrift = "Neueste Lektionen"
     items = "".join(f'<li{stil(a["thema"])}><a href="{a["url"]}">{esc(a["title"])}</a>{teil_badge(a)} '
                     f'<span class="badge thema">{esc(a["thema"])}</span></li>' for a in neu)
     lektionen = "".join(f'<li><a href="{l["url"]}"><span class="nummer" aria-hidden="true">{l["nummer"]}</span>'
@@ -2081,13 +2138,13 @@ def build_start(articles, lessons, programm):
 <div class="bereiche">{kacheln}</div>
 <p><a href="/programm/">Ganzes Programm ansehen</a></p>
 <section class="start-lektionen" style="--t:{KURS_FARBE}">
-<h2>Die Lektionen</h2>
+<h2>EDV-Kurs: Lektionen am Computer</h2>
 <ol class="lektionsliste">{lektionen}</ol>
 </section>
-<p class="aufwaermen-link"><a class="btn" href="/aufwaermen/">Aufwärmen <span>5 Fragen aus allen Artikeln</span></a></p>
+<p class="aufwaermen-link"><a class="btn" href="/aufwaermen/">Aufwärmen <span>5 Fragen aus allen Lektionen</span></a></p>
 <h2>{esc(ueberschrift)}</h2>
 <ul class="liste">{items}</ul>
-<p><a href="/artikel/">Alle Artikel</a></p>"""
+<p><a href="/artikel/">Alle Lektionen</a></p>"""
     write("index.html", layout(BRAND, "start", main, "Unterlagen und Übungen aus unserem Kurs.", ["stand.js"]))
     write("404.html", layout("Seite nicht gefunden", "", f"""<h1>Seite nicht gefunden</h1>
 <p class="lead">Diese Seite gibt es nicht. Vielleicht finden Sie sie mit der Suche:</p>
@@ -2165,10 +2222,12 @@ def main():
     THEMEN_FARBE.update({th: FARBEN[i % len(FARBEN)] for i, th in enumerate(themen)})
     vorleser = Vorleser()
     articles = load_articles(themen, vorleser)
-    lessons = load_lessons()
+    lessons = load_lessons(vorleser)
     nachlesen_aufloesen(lessons)
     SEITEN.update(x["url"] for x in articles + lessons)
     link_passt_dazu(lessons + newest_first(articles))
+    for x in lessons + articles:
+        pruefe_standard(x)
     programm = load_programm(lessons + articles)
     build_article_pages(articles)
     build_article_index(articles, themen, lessons)
@@ -2186,6 +2245,7 @@ def main():
     check_public_no_notiz()
     audio = f"{len(vorleser.files)} audio file(s)" if vorleser.voice else "no audio (PIPER_MODEL not set: browser voice only)"
     print(f"built {len(articles)} article(s), {len(lessons)} lesson(s), {audio} into {DIST}; all links checked")
+    print(standard_stand(programm))
 
 
 if __name__ == "__main__":

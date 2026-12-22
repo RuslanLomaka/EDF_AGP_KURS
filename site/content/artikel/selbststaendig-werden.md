@@ -23,7 +23,7 @@ stichwoerter:
   - Einstiegsgeld
   - Businessplan
 kurz: "Wer selbstständig arbeitet, ist sein eigener Chef und trägt das Risiko selbst. Die erste Frage ist Gewerbe oder freier Beruf – danach prüfen Sie Erlaubnis, Beratung und Förderung vor dem Start."
-quelle: "Eigener Artikel auf Wunsch der Kursleitung, geprüft an Gesetzestexten und offiziellen Seiten"
+quelle: "Eigene Lektion auf Wunsch der Kursleitung, geprüft an Gesetzestexten und offiziellen Seiten"
 ---
 
 ::: kurz

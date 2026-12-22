@@ -3,12 +3,12 @@
 **https://edv.ruslanlomaka.org** – Unterlagen, Übungen und Anleitungen in einfacher Sprache.
 
 A small, read-only website with learning material for adults in job training in Germany: interactive computer
-lessons and short articles about work, money and labour law, each with a glossary, questions and a quiz. All
+lessons about work, money and labour law, each with a glossary, questions and a quiz. All
 content is German at about level B1 and works on phones.
 
 ## Features
 
-- **Programm:** one page with every lesson and article, sorted by what it helps with (finding a job, life in Germany, at
+- **Programm:** one page with every lesson, sorted by what it helps with (finding a job, life in Germany, at
   work …), split into "must know" and "good to know". Upcoming topics are shown in grey. Pages link to each other in both
   directions by themselves ("Passt dazu").
 - **EDV-Kurs:** step-by-step computer lessons with downloadable exercise files (single files or one ZIP),
@@ -18,13 +18,16 @@ content is German at about level B1 and works on phones.
   turns the same kind of Excel list into one ready cover letter per company. Lesson 3, *Gemeinsam arbeiten mit
   Google Docs*, introduces the browser, the cloud, sharing, comments, suggestions and converting Word ↔ Google Docs
   ↔ PDF, with a shared class project.
-- **Artikel:** handouts from the course rewritten in plain German. Each article has:
+- **Lektionen:** handouts from the course and topics on request, explained in plain German. In code and addresses they are
+  called `artikel`. Each one has:
   - a short summary;
   - clearly marked additions;
   - a glossary;
   - the questions from the handout with answers to reveal;
   - a list of official sources;
   - a quiz.
+- **The newest standard** (see [`CLAUDE.md`](CLAUDE.md)) adds ready AI prompts with gaps to fill in, tips on words, help in
+  eight languages and links between lessons. Older lessons are raised to it one by one.
 - **Read aloud:**
   - every word in an article's glossary has a speaker button that says it in German;
   - the audio is pre-rendered during the build with the open-source TTS engine [Piper](https://github.com/OHF-Voice/piper1-gpl)
