@@ -161,7 +161,7 @@
           "correct": false
         }
       ],
-      "explanation": "Ab mehr als 9 Stunden Arbeit sind es mindestens 45 Minuten.",
+      "explanation": "Bei mehr als 9 Stunden Arbeit sind es mindestens 45 Minuten.",
       "sources": [
         {
           "title": "Arbeitszeitgesetz (ArbZG)",

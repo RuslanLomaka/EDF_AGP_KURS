@@ -122,10 +122,10 @@ Ein **Gesetz** mit einer festen Frist, nach der eine Abmahnung gelöscht wird, g
 ::: fall
 **Der Fall Frau K. – Teil 3 von 4** (erfunden)
 
-[Teil 2](/artikel/kuendigungsschutz/#fall-frau-k): Die Kündigung auf Papier kann sie anfechten. Warum kam es so weit? Im März war Frau K. dreimal zu spät, weil ihr Bus ausfiel – sie sagte nicht Bescheid. Im April bekam sie eine Abmahnung: mit Datum und Uhrzeit jeder Verspätung und dem Satz „Beim nächsten Mal droht die Kündigung“.
+[Teil 2](/artikel/kuendigungsschutz/#fall-frau-k): Die Kündigung auf Papier kann sie anfechten. Warum kam es so weit? Im März war Frau K. dreimal zu spät, weil ihr Bus ausfiel – sie sagte nicht Bescheid. Im April bekam sie eine Abmahnung: mit Datum und Uhrzeit jeder Verspätung und dem Satz „Beim nächsten Mal droht die Kündigung“. Anfang Juni kam sie **wieder** zu spät und sagte wieder nicht Bescheid. Dann kam die Kündigung.
 
 <details><summary>Ist die Abmahnung in Ordnung? Was hätte Frau K. tun können?</summary>
-Ja: Die Abmahnung beschreibt die Fehler genau und warnt vor der Kündigung. Frau K. hätte eine **Gegendarstellung** schreiben können (der Bus ist ausgefallen) – sie kommt in die Personalakte. Und: Bei jeder Verspätung **sofort** anrufen.
+Ja: Die Abmahnung beschreibt die Fehler genau und warnt vor der Kündigung. Frau K. hätte eine **Gegendarstellung** schreiben können (der Bus ist ausgefallen) – sie kommt in die Personalakte. Und: Bei jeder Verspätung **sofort** anrufen. Der **gleiche Fehler nach der Abmahnung** macht es dem Arbeitgeber leichter, wegen des Verhaltens zu kündigen. Ob der Grund wirklich reicht, entscheidet am Ende das Arbeitsgericht.
 </details>
 
 <a class="weiter" href="/edv-kurs/ki-im-alltag/#fall-frau-k">Weiter mit Teil 4: ein Brief von der Agentur für Arbeit →</a>

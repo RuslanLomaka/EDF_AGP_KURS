@@ -5,7 +5,7 @@ slug: ki-spielplatz
 nummer: 4
 dauer: "1 Vormittag (8:30–11:45 Uhr)"
 niveau: "Für alle – mit freiwilligen Profi-Aufgaben"
-kurz: "Heute probieren wir KI-Chats aus: mit verrückten, lustigen Aufgaben und einem Wettbewerb. Ganz nebenbei lernen Sie, wie man richtig mit einer KI spricht."
+kurz: "In dieser Lektion probieren wir KI-Chats aus: mit verrückten, lustigen Aufgaben und einem Wettbewerb. Ganz nebenbei lernen Sie, wie man richtig mit einer KI spricht."
 ziele:
   - "einen KI-Chat öffnen und einen Prompt (eine Frage oder einen Auftrag) schreiben"
   - "der KI eine Rolle, einen Ton und ein Format geben"
@@ -17,7 +17,7 @@ ziele:
 ::: kurz
 **Die Idee**
 
-- Heute ist **Spieltag**: kurze, verrückte Aufgaben mit einer KI, jede etwa **15 Minuten**. Sie arbeiten **zu zweit**.
+- Diese Lektion ist ein **Spieltag**: kurze, verrückte Aufgaben mit einer KI, jede etwa **15 Minuten**. Sie arbeiten **zu zweit**.
 - Nach jeder Aufgabe lesen einige Teams ihr bestes Ergebnis vor. Alle stimmen ab: Was ist am lustigsten?
 - Wir **speichern nichts**. Lesen, lachen, weiter – so lernen Sie die KI kennen.
 :::
@@ -48,7 +48,7 @@ Jede Aufgabe: 2 Min. erklären, 8 Min. ausprobieren, 5 Min. vorlesen und abstimm
 ::: achtung
 **Nur zum Lernen und zum Spaß**
 
-Alles, was wir heute mit KI machen, dient **nur dem Lernen und der Unterhaltung**. Wir geben **keine persönlichen Daten** ein: keinen Lebenslauf, keine Namen, keine Adressen, keine Telefonnummern, keine Daten über andere Menschen. Wir speichern nichts.
+Alles, was wir hier mit KI machen, dient **nur dem Lernen und der Unterhaltung**. Wir geben **keine persönlichen Daten** ein: keinen Lebenslauf, keine Namen, keine Adressen, keine Telefonnummern, keine Daten über andere Menschen. Wir speichern nichts.
 
 Wir melden uns mit unserem **Google-Konto** an. Bei „Mit Google anmelden“ bekommt der KI-Anbieter Ihren Namen und Ihre E-Mail-Adresse von Google. Die Nutzung ist **freiwillig** und erfolgt mit **Ihrem privaten Konto**, auf Ihre eigene Verantwortung.
 :::
@@ -83,8 +83,8 @@ Eine **KI** (künstliche Intelligenz) zum Chatten funktioniert wie ein Chat mit 
 **Gut zu wissen**
 
 - Die kostenlosen Versionen haben ein **Limit**: Nach vielen Fragen müssen Sie warten. Dann nehmen Sie einfach ein anderes Werkzeug.
-- Die Anbieter ändern ihre Regeln oft (Stand: November 2026). Ihre Lehrkraft sagt Ihnen, womit wir heute arbeiten.
-- Am Schulungs-PC: Nutzen Sie ein **privates Fenster** (Inkognito, **Strg + Umschalt + N**). Wenn Sie es schließen, sind Sie überall abgemeldet und auf dem PC bleibt nichts gespeichert.
+- Die Anbieter ändern ihre Regeln oft (Stand: November 2026). Ihre Lehrkraft sagt Ihnen, womit Sie im Kurs arbeiten.
+- Am Kurs-PC: Nutzen Sie ein **privates Fenster** (Inkognito, **Strg + Umschalt + N**). Wenn Sie es schließen, sind Sie überall abgemeldet und auf dem PC bleibt nichts gespeichert.
 - **Neuer Chat** heißt: neues Gespräch. Aber viele KI-Dienste haben eine **Erinnerung** (Memory): Sie merken sich Dinge über Sie, auch über mehrere Chats hinweg. Ein Grund mehr, nichts Persönliches einzugeben.
 :::
 
@@ -127,6 +127,16 @@ Eine **KI** (künstliche Intelligenz) zum Chatten funktioniert wie ein Chat mit 
 4. Alle schauen auf den grünen Kasten: „Wir üben mit erfundenen Beispielen. Max Mustermann hat nichts dagegen.“
 5. Frage: „Darf ich den Namen meiner Chefin in die KI schreiben?“ (Nein – auch keine Daten über andere.)
 :::
+
+**Das bleibt immer draußen:**
+
+- Ihr **Name**
+- **Adresse**, Telefonnummer und E-Mail
+- **Geburtsdatum** und Ausweis
+- **Lebenslauf** und Zeugnisse
+- Daten über **andere Menschen**
+
+**Erlaubt** sind erfundene Beispiele, zum Beispiel Max Mustermann.
 
 **Die goldene Regel:** Was Sie nicht auf ein Plakat am Bahnhof schreiben würden, gehört auch nicht in eine KI.
 
@@ -425,7 +435,7 @@ Würfeln Sie neue Sprachen und schicken Sie **denselben Satz** noch einmal auf d
 
 <p class="zeit">15 Minuten</p>
 
-Die KI erzählt ein Märchen oder einen bekannten Film **nur mit Emojis**. Zeigen Sie es Ihrer Nachbarin – kann sie es erraten?
+Die KI erzählt ein Märchen oder einen bekannten Film **nur mit Emojis**. Zeigen Sie es der Person neben Ihnen: Kann sie es erraten?
 
 ::: prompt
 Erzähle das Märchen „Hänsel und Gretel“ nur mit Emojis, ohne Wörter. Höchstens 12 Emojis.
@@ -567,7 +577,7 @@ Lassen Sie danach eine strenge Kritik von einem Sterne-Koch schreiben – über 
 
 **Abschlussrunde:** Jede Person sagt einen Satz:
 
-- „Was hat die KI heute falsch gemacht?“
+- „Was hat die KI falsch gemacht?“
 - „Was hat Sie überrascht?“
 
 ::: notiz
@@ -575,7 +585,7 @@ Sammeln Sie die Antworten kurz an der Tafel – besonders die Fehler der KI. Mor
 :::
 
 ::: info
-**Morgen:** In [Lektion 5](/edv-kurs/ki-im-alltag/) wird es nützlich: Briefe verstehen, E-Mails schreiben, ein Vorstellungsgespräch üben – und am Ende gibt es einen Abschlusstest.
+**So geht es weiter:** In [Lektion 5](/edv-kurs/ki-im-alltag/) wird es nützlich: Briefe verstehen, E-Mails schreiben, ein Vorstellungsgespräch üben – und am Ende gibt es einen Abschlusstest.
 
 **Zum Schluss:** Melden Sie sich überall ab – bei den KI-Werkzeugen und bei Google – und schließen Sie das Browserfenster.
 :::
@@ -613,13 +623,13 @@ Das ist eine Sicherheitsprüfung. Klicken Sie das Kästchen an oder lösen Sie d
 <details>
 <summary>Ich weiß mein Google-Passwort nicht mehr.</summary>
 
-Nehmen Sie heute ein Werkzeug ohne Konto, zum Beispiel **duck.ai**. Das Passwort setzen Sie später in Ruhe zu Hause zurück (auf der Google-Anmeldeseite: **Passwort vergessen?**).
+Nehmen Sie erst einmal ein Werkzeug ohne Konto, zum Beispiel **duck.ai**. Das Passwort setzen Sie später in Ruhe zu Hause zurück (auf der Google-Anmeldeseite: **Passwort vergessen?**).
 
 </details>
 
 <details>
 <summary>Google fragt nach einem Code auf dem Handy.</summary>
 
-Das ist die Bestätigung in zwei Schritten. Nehmen Sie Ihr Handy und tippen Sie auf **Ja** oder geben Sie den Code ein. Ohne Handy: Arbeiten Sie heute mit **duck.ai**.
+Das ist die Bestätigung in zwei Schritten. Nehmen Sie Ihr Handy und tippen Sie auf **Ja** oder geben Sie den Code ein. Ohne Handy: Arbeiten Sie mit **duck.ai**.
 
 </details>

@@ -35,7 +35,7 @@ quelle: "Eigener Artikel auf Wunsch der Kursleitung, geprüft an Gesetzestexten 
 ::: kurz
 **Kurz gesagt**
 
-- Die **duale Ausbildung** dauert meistens **3 Jahre**: im **Betrieb** und in der **Berufsschule**. Sie bekommen Geld – 2026 mindestens **724 Euro** im ersten Jahr.
+- Die **duale Ausbildung** dauert meistens **3 Jahre**: im **Betrieb** und in der **Berufsschule**. Sie bekommen Geld – im ersten Jahr mindestens **764 Euro** im Monat, wenn Sie 2027 beginnen.
 - Auch **ohne Ausbildung** kann man einen Berufsabschluss bekommen: mit viel **Berufserfahrung**, über die **Externenprüfung** oder das **Validierungsverfahren**.
 - Einen **Abschluss aus dem Ausland** können Sie **anerkennen** lassen. Die Beratung dazu ist **kostenlos**.
 - Für Kurse und Schulabschlüsse gibt es oft **Geld**: Bildungsgutschein, BAföG oder Aufstiegs-BAföG.
@@ -72,7 +72,7 @@ quelle: "Eigener Artikel auf Wunsch der Kursleitung, geprüft an Gesetzestexten 
 2. „Im Betrieb arbeiten und lernen Sie die meiste Zeit. In der Berufsschule lernen Sie die Theorie – oft 1 bis 2 Tage pro Woche.“
 3. „Darum heißt es **dual**: zwei Orte zur gleichen Zeit.“
 4. Unten: „Am Ende machen Sie eine **Prüfung**. Dann haben Sie einen **Berufsabschluss**.“
-5. Frage: „Bekommen Auszubildende Geld?“ (Ja, eine Ausbildungsvergütung – 2026 mindestens 724 Euro im ersten Jahr.)
+5. Frage: „Bekommen Auszubildende Geld?“ (Ja, eine Ausbildungsvergütung – im ersten Jahr mindestens 764 Euro im Monat, wenn man 2027 beginnt.)
 :::
 
 In Deutschland lernen die meisten Menschen ihren Beruf in einer **dualen Ausbildung** [**du**·a·le **Aus**·bil·dung]{.aussprache}. Dual heißt: Sie lernen an **zwei Orten**.
@@ -82,16 +82,16 @@ In Deutschland lernen die meisten Menschen ihren Beruf in einer **dualen Ausbild
 
 Die Ausbildung dauert **2 bis 3,5 Jahre**, meistens **3 Jahre**. Sie schließen mit dem Betrieb einen **Ausbildungsvertrag** und bekommen jeden Monat eine **Ausbildungsvergütung** [**Aus**·bil·dungs·ver·gü·tung]{.aussprache}. Am Ende machen Sie eine Prüfung und haben einen **Berufsabschluss**.
 
-**So viel Geld gibt es mindestens** (für eine Ausbildung, die 2026 beginnt, brutto im Monat):
+**So viel Geld gibt es mindestens** (brutto im Monat). Es zählt das Jahr, in dem Sie **beginnen**:
 
-| Ausbildungsjahr | mindestens |
-|---|---|
-| 1. Jahr | 724 Euro |
-| 2. Jahr | 854 Euro |
-| 3. Jahr | 977 Euro |
-| 4. Jahr | 1.014 Euro |
+| Ausbildungsjahr | Beginn 2027 | Beginn 2026 |
+|---|---|---|
+| 1. Jahr | **764 Euro** | 724 Euro |
+| 2. Jahr | **902 Euro** | 854 Euro |
+| 3. Jahr | **1.031 Euro** | 977 Euro |
+| 4. Jahr | **1.070 Euro** | 1.014 Euro |
 
-Viele Betriebe zahlen mehr, besonders wenn es einen Tarifvertrag gibt. Wer **2027** beginnt, bekommt mindestens 764 Euro im ersten Jahr.
+Viele Betriebe zahlen mehr, besonders wenn es einen Tarifvertrag gibt.
 
 ::: info
 - **Brauche ich einen Schulabschluss?** Das Gesetz schreibt keinen vor. Die meisten Betriebe wünschen aber mindestens den Ersten Schulabschluss. Wer ohne Abschluss eine Ausbildung schafft, bekommt mit der Berufsschule meistens auch den Ersten Schulabschluss.
@@ -280,7 +280,7 @@ Die **ZAB** mit einer **Zeugnisbewertung**. Sie kostet 208 Euro. Für reglementi
 
 ## Quellen {#quellen}
 
-- [§ 17 Berufsbildungsgesetz – Ausbildungsvergütung](https://www.gesetze-im-internet.de/bbig_2005/__17.html) und [Mindestvergütung 2026](https://www.bibb.de/de/pressemitteilung_212952.php) (Bundesinstitut für Berufsbildung)
+- [§ 17 Berufsbildungsgesetz – Ausbildungsvergütung](https://www.gesetze-im-internet.de/bbig_2005/__17.html) und [Mindestvergütung 2027](https://www.bibb.de/de/pressemitteilung_229684.php) (Bundesinstitut für Berufsbildung)
 - [Broschüre „Ausbildung & Beruf“](https://www.bmbfsfj.bund.de/resource/blob/267982/82613cfef323e7acaa3c51a4a55cf389/ausbildung-und-beruf-data.pdf) (Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend)
 - [§ 45 Berufsbildungsgesetz – Externenprüfung](https://www.gesetze-im-internet.de/bbig_2005/__45.html) und [§ 50b – Validierungsverfahren](https://www.gesetze-im-internet.de/bbig_2005/__50b.html)
 - [Anerkennung von Schulabschlüssen](https://www.anerkennung-in-deutschland.de/html/de/anerkennung-schulabschluesse.php), [Hochschulabschlüsse](https://www.anerkennung-in-deutschland.de/html/de/hochschule.php), [Anerkennungs-Finder](https://www.anerkennung-in-deutschland.de/html/de/anerkennungs-finder.php), [Beratung](https://www.anerkennung-in-deutschland.de/html/de/beratung.php) und [Förderung](https://www.anerkennung-in-deutschland.de/html/de/finanzielle-foerderung.php) (Portal „Anerkennung in Deutschland“)

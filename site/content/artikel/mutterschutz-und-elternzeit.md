@@ -186,7 +186,7 @@ typ: zuordnen
 frage: "Neue Fälle: Mutterschutz oder Elternzeit?"
 gruppen:
   "Mutterschutz":
-    - "Frau K. darf in den 8 Wochen nach der Geburt nicht arbeiten."
+    - "Frau S. darf in den 8 Wochen nach der Geburt nicht arbeiten."
     - "Frau N. bekommt ab 6 Wochen vor dem Termin ihr volles Netto weiter."
   "Elternzeit":
     - "Herr L. bleibt ein Jahr zu Hause bei seiner Tochter."

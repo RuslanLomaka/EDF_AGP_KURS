@@ -34,7 +34,7 @@ quelle: "Arbeitsblatt aus dem Kurs (Text, 2 Seiten, ohne Fragen)"
 - Ein Grund allein reicht nicht: Der Arbeitgeber muss auch die **gesetzlichen Regeln** einhalten.
 - Manche Menschen haben **besonderen Kündigungsschutz**, z. B. Schwangere oder Menschen in Elternzeit.
 - Je **länger** Sie in der Firma sind, desto **länger** ist die Frist, wenn der Arbeitgeber kündigt.
-- **Zwei Fristen für Sie:** Melden Sie sich innerhalb von **3 Tagen** bei der Agentur für Arbeit arbeitssuchend. Wenn Sie sich wehren wollen: Klage beim Arbeitsgericht innerhalb von **3 Wochen**.
+- **Zwei Fristen für Sie:** Melden Sie sich innerhalb von **3 Tagen** bei der Agentur für Arbeit arbeitsuchend. Wenn Sie sich wehren wollen: Klage beim Arbeitsgericht innerhalb von **3 Wochen**.
 :::
 
 ::: notiz
@@ -160,11 +160,12 @@ Wenn der **Arbeitgeber** kündigt, gilt: **Je länger Sie in der Firma sind, des
 - Lassen Sie eine echte Kündigung immer **prüfen**, z. B. vom Betriebsrat, von der Gewerkschaft oder von einer Anwältin. Dieser Text ersetzt **keine Rechtsberatung**.
 
 ::: ergaenzung
-**Sie haben eine Kündigung bekommen? Drei Fristen sind wichtig:**
+**Sie haben eine Kündigung bekommen? Zwei Fristen sind wichtig:**
 
 1. **Bei der Agentur für Arbeit melden:** Melden Sie sich **arbeitsuchend** – spätestens **3 Monate** vor dem Ende des Jobs. Ist die Zeit bis zum Ende kürzer, dann **innerhalb von 3 Tagen**, nachdem Sie von der Kündigung erfahren haben. Wer das zu spät macht, bekommt eine Woche lang kein Arbeitslosengeld.
 2. **Klage:** Wenn Sie die Kündigung für falsch halten, müssen Sie **innerhalb von 3 Wochen** beim **Arbeitsgericht** klagen. Danach gilt die Kündigung meistens als gültig.
-3. **Selbst kündigen?** Wer selbst kündigt, ohne einen wichtigen Grund zu haben, bekommt oft für **bis zu 12 Wochen kein Arbeitslosengeld** (Sperrzeit). Lassen Sie sich vorher beraten.
+
+**Sie möchten selbst kündigen?** Wer selbst kündigt, ohne einen wichtigen Grund zu haben, bekommt oft für **bis zu 12 Wochen kein Arbeitslosengeld** (Sperrzeit). Lassen Sie sich vorher beraten.
 :::
 
 <p id="fall-frau-k"></p>
@@ -175,7 +176,7 @@ Wenn der **Arbeitgeber** kündigt, gilt: **Je länger Sie in der Firma sind, des
 Frau K. arbeitet seit 4 Jahren als Verkäuferin in einem Supermarkt mit 25 Beschäftigten. Am 20. Juni liegt eine Kündigung auf Papier, mit Unterschrift, in ihrem Briefkasten. Darin steht: Ihr Arbeitsverhältnis endet. Sie war in den letzten Monaten mehrmals zu spät gekommen.
 
 <details><summary>Wann endet ihr Job? Was muss Frau K. jetzt sofort tun?</summary>
-Nach 4 Jahren gilt, wenn der Arbeitgeber kündigt: **1 Monat zum Monatsende**. Die Kündigung kam am 20. Juni, also endet der Job am **31. Juli**. Innerhalb von **3 Tagen** meldet sie sich bei der Agentur für Arbeit arbeitssuchend. Will sie sich wehren, muss sie innerhalb von **3 Wochen** klagen.
+Nach 4 Jahren gilt, wenn der Arbeitgeber kündigt: **1 Monat zum Monatsende**. Die Kündigung kam am 20. Juni, also endet der Job am **31. Juli**. Innerhalb von **3 Tagen** meldet sie sich bei der Agentur für Arbeit arbeitsuchend. Will sie sich wehren, muss sie innerhalb von **3 Wochen** klagen.
 </details>
 
 <a class="weiter" href="/artikel/kuendigungsschutz/#fall-frau-k">Weiter mit Teil 2: gilt der Kündigungsschutz? →</a>
@@ -308,7 +309,7 @@ Die Zeit, die man schon **bei derselben Firma** arbeitet.
 </details>
 
 <details>
-<summary>Frau K. arbeitet seit 10 Jahren in der Firma. Der Arbeitgeber kündigt. Wie lang ist die Frist?</summary>
+<summary>Herr D. arbeitet seit 10 Jahren in der Firma. Der Arbeitgeber kündigt. Wie lang ist die Frist?</summary>
 
 **4 Monate zum Monatsende.**
 

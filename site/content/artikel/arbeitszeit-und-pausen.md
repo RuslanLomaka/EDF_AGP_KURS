@@ -282,7 +282,7 @@ Wenn man im Durchschnitt von **6 Monaten (oder 24 Wochen)** wieder auf **8 Stund
 </details>
 
 <details>
-<summary>Ab wann ist eine Pause von 30 Minuten Pflicht? Was gilt ab 9 Stunden?</summary>
+<summary>Wann ist eine Pause von 30 Minuten Pflicht? Und wann sind es 45 Minuten?</summary>
 
 Bei **mehr als 6 Stunden** Arbeit: 30 Minuten. Bei **mehr als 9 Stunden**: 45 Minuten.
 

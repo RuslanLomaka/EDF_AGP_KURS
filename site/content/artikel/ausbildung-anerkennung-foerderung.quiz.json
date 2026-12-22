@@ -26,14 +26,14 @@
       ]
     },
     {
-      "question": "Wie viel Ausbildungsvergütung gibt es 2026 mindestens im ersten Jahr?",
+      "question": "Ihre Ausbildung beginnt 2027. Wie viel Ausbildungsvergütung bekommen Sie mindestens im ersten Jahr?",
       "answers": [
         {
-          "text": "724 Euro im Monat",
+          "text": "764 Euro im Monat",
           "correct": true
         },
         {
-          "text": "450 Euro im Monat",
+          "text": "724 Euro im Monat",
           "correct": false
         },
         {
@@ -41,7 +41,7 @@
           "correct": false
         }
       ],
-      "explanation": "Für eine Ausbildung, die 2026 beginnt, gilt im ersten Jahr mindestens 724 Euro brutto. Viele Betriebe zahlen mehr.",
+      "explanation": "Für eine Ausbildung, die 2027 beginnt, gelten im ersten Jahr mindestens 764 Euro brutto. 724 Euro ist der Wert für den Beginn 2026. Viele Betriebe zahlen mehr.",
       "sources": [
         {
           "title": "BIBB: Mindestvergütung 2026",

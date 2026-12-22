@@ -146,7 +146,7 @@
       ]
     },
     {
-      "question": "Sie bekommen eine Absage und glauben, es war Diskriminierung. Wie lange haben Sie Zeit, sich schriftlich bei der Firma zu beschweren (Stand 2026)?",
+      "question": "Sie bekommen eine Absage und glauben, es war Diskriminierung. Wie lange haben Sie Zeit, sich schriftlich bei der Firma zu beschweren (Stand Dezember 2026)?",
       "answers": [
         {
           "text": "2 Monate",
@@ -161,7 +161,7 @@
           "correct": false
         }
       ],
-      "explanation": "Die Frist ist kurz: 2 Monate ab Zugang der Absage. Eine Verlängerung auf 4 Monate ist geplant, aber noch nicht in Kraft.",
+      "explanation": "Die Frist ist kurz: 2 Monate ab Zugang der Absage. Der Bundestag hat 4 Monate beschlossen, aber das neue Gesetz ist noch nicht in Kraft.",
       "sources": [
         {
           "title": "§ 15 AGG",
@@ -194,10 +194,10 @@
       ]
     },
     {
-      "question": "Wie hoch ist der gesetzliche Mindestlohn im Jahr 2026?",
+      "question": "Wie hoch ist der gesetzliche Mindestlohn ab Januar 2027?",
       "answers": [
         {
-          "text": "13,90 Euro pro Stunde",
+          "text": "14,60 Euro pro Stunde",
           "correct": true
         },
         {
@@ -205,11 +205,11 @@
           "correct": false
         },
         {
-          "text": "14,60 Euro pro Stunde",
+          "text": "13,90 Euro pro Stunde",
           "correct": false
         }
       ],
-      "explanation": "Seit dem 1. Januar 2026 gilt 13,90 Euro brutto. 12,82 Euro galten 2025, 14,60 Euro gelten ab 2027.",
+      "explanation": "Ab dem 1. Januar 2027 gelten 14,60 Euro brutto. 13,90 Euro ist der Wert von 2026, 12,82 Euro der Wert von 2025.",
       "sources": [
         {
           "title": "Bundesregierung: Mindestlohn steigt",
@@ -218,7 +218,7 @@
       ]
     },
     {
-      "question": "Eine Bäckerei lädt Sie zur Probearbeit ein. Sie bekommen Bürgergeld. Was ist wichtig?",
+      "question": "Eine Bäckerei lädt Sie zur Probearbeit ein. Sie bekommen Grundsicherungsgeld. Was ist wichtig?",
       "answers": [
         {
           "text": "Die Probearbeit vorher beim Jobcenter genehmigen lassen",
@@ -233,7 +233,7 @@
           "correct": false
         }
       ],
-      "explanation": "Mit Arbeitslosengeld oder Bürgergeld muss die Probearbeit vorher genehmigt werden. Dann sind Sie versichert, und das Geld läuft weiter.",
+      "explanation": "Mit Arbeitslosengeld oder Grundsicherungsgeld muss die Probearbeit vorher genehmigt werden. Dann sind Sie versichert, und das Geld läuft weiter.",
       "sources": [
         {
           "title": "Bundesagentur für Arbeit: Förderung einer Probearbeit",

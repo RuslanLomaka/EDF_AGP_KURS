@@ -84,7 +84,14 @@ quelle: "Eigener Artikel auf Wunsch der Kursleitung, geprüft an Studien, Gesetz
 
 **Feedback** [**Fied**·bäck]{.aussprache} ist ein englisches Wort. Es heißt **Rückmeldung** [**Rück**·mel·dung]{.aussprache}: Eine Person sagt Ihnen, wie Ihr Verhalten oder Ihre Arbeit bei ihr ankommt. Feedback kann **Lob** sein („Das hast du sehr gut erklärt.“) oder **Kritik** („Der Bericht kam zwei Tage zu spät.“).
 
-**Warum ist das wichtig?** Jeder Mensch hat einen **blinden Fleck**: Dinge, die andere an uns sehen, wir selbst aber nicht. Zwei Psychologen aus den USA, Joseph Luft und Harry Ingham, haben dafür 1955 das **Johari-Fenster** gezeichnet (Jo + Hari, aus ihren Vornamen). Feedback macht den blinden Fleck kleiner – so lernen wir.
+**Warum ist das wichtig?** Jeder Mensch hat einen **blinden Fleck**: Dinge, die andere an uns sehen, wir selbst aber nicht. Zwei Psychologen aus den USA, Joseph Luft und Harry Ingham, haben dafür 1955 das **Johari-Fenster** gezeichnet (Jo + Hari, aus ihren Vornamen). Es hat vier Felder:
+
+- **Öffentlich:** Das wissen alle – ich und die anderen.
+- **Blinder Fleck:** Andere sehen es, ich nicht.
+- **Geheim:** Das weiß nur ich.
+- **Unbekannt:** Das weiß niemand.
+
+Feedback macht den blinden Fleck kleiner – so lernen wir.
 
 **Feedback ist selten.** In einer Umfrage von Gallup (2022) sagten **71 Prozent** der Beschäftigten in Deutschland: Meine Chefin oder mein Chef gibt mir **nicht regelmäßig** Feedback, das mir bei meiner Entwicklung hilft. Warten Sie also nicht nur – Sie dürfen auch **fragen**: „Wie fanden Sie meine Arbeit an dem Projekt? Was kann ich besser machen?“
 

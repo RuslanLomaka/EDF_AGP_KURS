@@ -120,7 +120,14 @@ Im Job heißt das: **Was Sie sagen, ist wichtig.** Ihre Körpersprache hilft, da
 4. Frage an die Gruppe: „Eine Kundin geht einen Schritt zurück. Was bedeutet das?“ – Antwort: **Ich stehe zu nah. Ich gebe ihr mehr Platz.**
 :::
 
-Jeder Mensch hat einen unsichtbaren Raum um sich. Kommt jemand zu nah, fühlen wir uns unwohl. Der Forscher Edward T. Hall hat dafür vier **Zonen** beschrieben – von „intim“ (sehr nah) bis „öffentlich“ (weit weg).
+Jeder Mensch hat einen unsichtbaren Raum um sich. Kommt jemand zu nah, fühlen wir uns unwohl. Der Forscher Edward T. Hall hat dafür in den USA vier **Zonen** beschrieben:
+
+- **intim**, bis 45 Zentimeter: Familie, Partnerin oder Partner
+- **persönlich**, 45 Zentimeter bis 1,2 Meter: Freunde
+- **sozial**, 1,2 bis 3,6 Meter: Kundschaft, Team
+- **öffentlich**, ab 3,6 Meter: Vortrag, Rede
+
+In anderen Kulturen kann der Abstand kleiner oder größer sein. Für Deutschland gilt:
 
 - **Im Job** bewegen Sie sich meistens in der **sozialen Zone**: mit Kundschaft, im Team, im Vorstellungsgespräch. Eine gute Regel ist: **mindestens eine Armlänge** Abstand, bei Fremden eher mehr.
 - Geht eine Person einen Schritt **zurück**, stehen Sie zu nah. Geben Sie ihr Platz.

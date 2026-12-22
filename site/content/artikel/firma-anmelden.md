@@ -52,9 +52,9 @@ quelle: "Eigener Artikel auf Wunsch der Kursleitung, geprüft an Gesetzestexten 
 
 - **Vor dem Start:** Gründungszuschuss und Gründerkredit beantragen; Erlaubnis oder Handwerksrolle, wenn nötig.
 - **Beim Start:** Gewerbe anmelden.
+- **Innerhalb von 1 Woche nach dem Start:** Ihre Firma bei der Berufsgenossenschaft (Unfallversicherung) melden. Bei einem Gewerbe erledigt das die Gewerbeanmeldung, wenn Sie sie rechtzeitig machen. Freie Berufe melden sich selbst.
 - **Innerhalb von 1 Monat:** Fragebogen zur steuerlichen Erfassung ans Finanzamt.
 - **Innerhalb von 3 Monaten:** Antrag auf Arbeitslosenversicherung; Meldung an die Rentenversicherung, wenn Sie dort pflichtversichert sind.
-- **Innerhalb von 1 Woche nach dem Start:** Ihre Firma bei der Berufsgenossenschaft (Unfallversicherung) melden. Bei einem Gewerbe erledigt das die Gewerbeanmeldung, wenn Sie sie rechtzeitig machen. Freie Berufe melden sich selbst.
 :::
 
 ## Das Gewerbeamt {#gewerbeamt}
@@ -124,7 +124,7 @@ Als Selbstständige oder Selbstständiger zahlt kein Arbeitgeber mehr für Ihre 
 
 - **Krankenversicherung und Pflegeversicherung:** **Pflicht** für alle. Wenn Sie vorher gesetzlich versichert waren, bleiben Sie meistens als **freiwilliges Mitglied** in Ihrer Krankenkasse. Sagen Sie Ihrer Krankenkasse Bescheid, dass Sie selbstständig sind. Sie können auch eine private Versicherung wählen.
 - **Rentenversicherung:** Für manche Selbstständige ist sie **Pflicht**, zum Beispiel für Handwerker in der Handwerksrolle, für selbstständige Lehrkräfte und für Menschen, die fast nur für einen Auftraggeber arbeiten. Sie müssen sich innerhalb von **3 Monaten** melden. Alle anderen können freiwillig einzahlen.
-- **Arbeitslosenversicherung:** Sie können sie innerhalb von **3 Monaten** nach dem Start **beantragen**, wenn Sie vorher versichert waren oder Arbeitslosengeld bekommen haben. 2026 kostet sie in den ersten zwei Jahren rund **51 Euro** im Monat.
+- **Arbeitslosenversicherung:** Sie können sie innerhalb von **3 Monaten** nach dem Start **beantragen**, wenn Sie vorher versichert waren oder Arbeitslosengeld bekommen haben. Im Startjahr und im Jahr danach kostet sie nur die Hälfte: 2027 voraussichtlich rund **54 Euro** im Monat (2026: rund 51 Euro).
 - **Haftpflichtversicherung:** Eine **Betriebshaftpflicht** zahlt, wenn Sie bei der Arbeit einen Schaden verursachen. Für manche Berufe ist eine Versicherung Pflicht, zum Beispiel für Bewachungsdienste.
 
 ::: info
@@ -143,7 +143,7 @@ gruppen:
     - "Sie schicken den Fragebogen zur steuerlichen Erfassung."
   "Notar und Handelsregister":
     - "Sie gründen mit einem Partner eine GmbH."
-erklaerung: "Ein Gewerbe beginnt beim Gewerbeamt. Freie Berufe melden sich nur beim Finanzamt, und den Fragebogen bekommen alle vom Finanzamt. Eine GmbH braucht den Notar und den Eintrag ins Handelsregister."
+erklaerung: "Ein Gewerbe beginnt beim Gewerbeamt. Freie Berufe melden sich nur beim Finanzamt. Den Fragebogen schicken alle selbst über ELSTER an das Finanzamt. Eine GmbH braucht den Notar und den Eintrag ins Handelsregister."
 ```
 
 ## Wörter {#woerter}

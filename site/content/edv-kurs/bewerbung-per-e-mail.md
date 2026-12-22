@@ -19,7 +19,7 @@ ziele:
 - Viele Firmen wollen Bewerbungen **per E-Mail** oder über ein Online-Formular.
 - Eine gute Bewerbungs-E-Mail hat einen klaren **Betreff**, eine **Anrede mit Namen**, wenige Sätze Text und **ein PDF im Anhang**.
 - Prüfen Sie alles mit **5 Fragen** – und schicken Sie die E-Mail **zuerst an sich selbst**.
-- Heute üben wir mit **Max Mustermann**. Ihre echten Unterlagen schicken Sie später zu Hause.
+- Im Kurs üben wir mit **Max Mustermann**. Ihre echten Unterlagen schicken Sie später zu Hause.
 :::
 
 ::: notiz
@@ -130,16 +130,16 @@ erklaerung: "Gut: ein PDF mit Ihrem Namen und dem Inhalt. Schlecht: kein Name, k
 ::: notiz
 **Tipps zur Aufgabe**
 
-1. Alle öffnen Gmail im Browser. Am Schulungs-PC im privaten Fenster (Strg + Umschalt + N).
+1. Alle öffnen Gmail im Browser. Am Kurs-PC im privaten Fenster (Strg + Umschalt + N).
 2. Wir schicken die E-Mail **an uns selbst**: Jede Person trägt ihre eigene Adresse bei „An“ ein.
 3. Typisches Problem: Gmail fragt nach einem Bestätigungscode. Handys bereithalten.
 4. Frage: „Warum steht in der E-Mail so wenig?“ (Das ausführliche Anschreiben ist im PDF. Die E-Mail ist wie ein Umschlag.)
 :::
 
 ::: schritte
-1. Öffnen Sie **Gmail**: [mail.google.com](https://mail.google.com). Am Schulungs-PC im **privaten Fenster**.
+1. Öffnen Sie **Gmail**: [mail.google.com](https://mail.google.com). Am Kurs-PC nehmen Sie dafür ein **privates Fenster**: Drücken Sie im Browser **Strg + Umschalt + N**. Wenn Sie es schließen, sind Sie automatisch abgemeldet.
 2. Klicken Sie oben links auf **Schreiben**. Ein Fenster „Neue Nachricht“ öffnet sich.
-3. **An:** Heute Ihre **eigene** E-Mail-Adresse – wir üben.
+3. **An:** Zum Üben schreiben Sie hier Ihre **eigene** E-Mail-Adresse.
 4. **Betreff:** Bewerbung als Lagerhelfer, Nr. 4711
 5. **Text:** Kopieren Sie die Vorlage unten und fügen Sie sie ein (**Strg + V**).
 :::
@@ -232,9 +232,17 @@ erklaerung: "Jede Firma bekommt eine eigene E-Mail mit eigener Anrede, kurzem Te
 5. Frage: „Was machen Sie, wenn die echte E-Mail schon ohne Anhang weg ist?“ (Sofort eine zweite E-Mail mit Anhang und einer kurzen Entschuldigung schicken.)
 :::
 
+**Die 5 Fragen vor dem Senden:**
+
+1. Steht die **Stelle** im Betreff?
+2. Stimmt die **Anrede** mit Namen?
+3. Ist der **Anhang** wirklich dabei?
+4. Ist es **ein PDF** mit Ihrem Namen, höchstens 5 MB groß?
+5. Haben Sie die E-Mail zuerst **an sich selbst** geschickt?
+
 ::: schritte
-1. Prüfen Sie Ihre E-Mail mit den 5 Fragen im Bild.
-2. Klicken Sie auf **Senden**. Heute geht sie an Sie selbst.
+1. Prüfen Sie Ihre E-Mail mit den Fragen 1 bis 4.
+2. Klicken Sie auf **Senden**. Zur Übung geht die E-Mail an Sie selbst – das ist die Antwort auf Frage 5.
 3. Öffnen Sie Ihren **Posteingang**. Ist die E-Mail da?
 4. Öffnen Sie den **Anhang**. Lässt er sich lesen?
 5. Zum Schluss: Probe-E-Mail löschen, abmelden, privates Fenster schließen.

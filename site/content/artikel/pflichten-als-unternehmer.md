@@ -35,7 +35,7 @@ quelle: "Eigener Artikel auf Wunsch der Kursleitung, geprüft an Gesetzestexten 
 - **Aufbewahren:** Rechnungen und Belege **8 Jahre**, Bücher und Jahresabschlüsse **10 Jahre**.
 - **Steuern:** Legen Sie regelmäßig Geld zur Seite – für **Einkommensteuer**, **Gewerbesteuer** und **Umsatzsteuer**.
 - **Rechnungen** brauchen bestimmte Angaben. **E-Rechnungen** müssen Sie seit 2025 empfangen können.
-- **Mitarbeiter:** Anmeldung bei der Krankenkasse, Mindestlohn (2026: **13,90 Euro** pro Stunde) und weitere Pflichten.
+- **Mitarbeiter:** Anmeldung bei der Krankenkasse, Mindestlohn (ab 2027: **14,60 Euro** pro Stunde) und weitere Pflichten.
 :::
 
 ::: notiz
@@ -89,7 +89,7 @@ Viele Gründer nutzen ein **Buchhaltungsprogramm** oder lassen sich von einem **
 
 Welche Steuern Sie zahlen, hängt von der Rechtsform ab:
 
-- **Einkommensteuer:** auf Ihren Gewinn, wenn Sie Einzelunternehmer oder Gesellschafter einer GbR, OHG oder KG sind. Bis zum **Grundfreibetrag** (2026: **12.348 Euro** im Jahr) ist das Einkommen steuerfrei.
+- **Einkommensteuer:** auf Ihren Gewinn, wenn Sie Einzelunternehmer oder Gesellschafter einer GbR, OHG oder KG sind. Bis zum **Grundfreibetrag** (2026: **12.348 Euro** im Jahr) ist das Einkommen steuerfrei. Für 2027 ist eine kleine Erhöhung geplant, aber noch nicht beschlossen (Stand Dezember 2026).
 - **Körperschaftsteuer:** zahlen GmbH, UG und AG auf ihren Gewinn ([Teil 3](/artikel/gmbh-ug-ag/)).
 - **Gewerbesteuer:** zahlen alle Gewerbe an die Gemeinde. Einzelunternehmen und Personengesellschaften haben einen Freibetrag von **24.500 Euro** Gewinn. Freie Berufe zahlen keine Gewerbesteuer.
 - **Umsatzsteuer:** Sie schlagen sie auf Ihre Preise auf (meistens **19 Prozent**, für manche Waren wie Lebensmittel **7 Prozent**) und zahlen sie an das Finanzamt. **Kleinunternehmer** müssen das nicht ([Teil 4](/artikel/firma-anmelden/)).
@@ -119,8 +119,7 @@ Eine Rechnung an andere Firmen muss bestimmte Angaben enthalten, zum Beispiel:
 Eine **E-Rechnung** ist eine Rechnung in einem besonderen Datenformat, das ein Computer lesen kann. Eine **PDF per E-Mail ist keine E-Rechnung**.
 
 - **Seit 2025:** Jede Firma muss E-Rechnungen von anderen Firmen **empfangen** können – auch Kleinunternehmer. Ein E-Mail-Postfach reicht dafür.
-- **Bis Ende 2026:** Sie dürfen eigene Rechnungen an Firmen noch auf Papier oder als PDF schicken.
-- **2027:** Das geht nur noch, wenn Ihr Umsatz im Vorjahr höchstens 800.000 Euro war.
+- **2027:** Eigene Rechnungen an Firmen dürfen Sie nur noch dann auf Papier oder als PDF schicken, wenn Ihr Umsatz im Vorjahr höchstens **800.000 Euro** war. (Bis Ende 2026 dürfen das noch alle.)
 - **Ab 2028:** Rechnungen an andere Firmen in Deutschland müssen **E-Rechnungen** sein.
 
 ## Weitere Pflichten {#weitere-pflichten}
@@ -132,8 +131,8 @@ Eine **E-Rechnung** ist eine Rechnung in einem besonderen Datenformat, das ein C
 
 - Sie brauchen eine **Betriebsnummer** von der **Bundesagentur für Arbeit** (online beantragen).
 - Sie melden jeden Mitarbeiter bei seiner **Krankenkasse** an und zahlen jeden Monat die **Sozialversicherungsbeiträge**.
-- Sie zahlen mindestens den **Mindestlohn**: **13,90 Euro** pro Stunde (2026), ab 2027 **14,60 Euro**.
-- Ein **Minijob** ist 2026 bis **603 Euro** im Monat möglich.
+- Sie zahlen mindestens den **Mindestlohn**: ab 2027 **14,60 Euro** pro Stunde (2026: 13,90 Euro).
+- Ein **Minijob** ist ab 2027 bis **633 Euro** im Monat möglich (2026: 603 Euro).
 - Bei Mitarbeitern aus Nicht-EU-Ländern müssen Sie prüfen, ob ihr **Aufenthaltstitel** die Arbeit erlaubt.
 
 Dabei gelten alle Regeln des Arbeitsrechts – zum Beispiel für [Arbeitszeit und Pausen](/artikel/arbeitszeit-und-pausen/) und für [Krankheit](/artikel/krank-im-job/).
@@ -166,8 +165,8 @@ gruppen:
     - "Eine Friseurin schickt ein PDF per E-Mail und nennt es E-Rechnung."
     - "Eine GmbH macht nur eine EÜR statt einer Bilanz."
     - "Ein Maler wirft seine Belege nach 2 Jahren weg."
-    - "Eine Firma zahlt 2026 einer Aushilfe 12 Euro pro Stunde."
-erklaerung: "Kleine Einzelunternehmen dürfen die EÜR machen, eine GmbH braucht eine Bilanz. Freie Berufe zahlen keine Gewerbesteuer. Ein PDF ist keine E-Rechnung. Belege heben Sie 8 Jahre auf. Der Mindestlohn 2026 ist 13,90 Euro."
+    - "Eine Firma zahlt einer Aushilfe auch 2027 noch 13,90 Euro pro Stunde."
+erklaerung: "Kleine Einzelunternehmen dürfen die EÜR machen, eine GmbH braucht eine Bilanz. Freie Berufe zahlen keine Gewerbesteuer. Ein PDF ist keine E-Rechnung. Belege heben Sie 8 Jahre auf. Der Mindestlohn ist ab 2027 14,60 Euro – 13,90 Euro reichen dann nicht mehr."
 ```
 
 ## Wörter {#woerter}
@@ -267,3 +266,4 @@ Weil das Finanzamt später **Steuern nachfordert** und **Vorauszahlungen** verla
 - [§ 5 Digitale-Dienste-Gesetz – Impressum](https://www.gesetze-im-internet.de/ddg/__5.html)
 - [Betriebsnummern-Service](https://www.arbeitsagentur.de/unternehmen/betriebsnummern-service) (Bundesagentur für Arbeit)
 - [Fünfte Mindestlohnanpassungsverordnung](https://www.gesetze-im-internet.de/milov5/BJNR10C0A0025.html)
+- [Minijob-Grenze ab 2027: 633 Euro](https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Meldungen/2026/261209_minijob_grenze_erhoeht.html) (Deutsche Rentenversicherung)

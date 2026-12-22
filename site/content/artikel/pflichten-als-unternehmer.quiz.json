@@ -222,10 +222,10 @@
       ]
     },
     {
-      "question": "Wie hoch ist der Mindestlohn 2026?",
+      "question": "Wie hoch ist der Mindestlohn ab Januar 2027?",
       "answers": [
         {
-          "text": "13,90 Euro pro Stunde",
+          "text": "14,60 Euro pro Stunde",
           "correct": true
         },
         {
@@ -233,11 +233,11 @@
           "correct": false
         },
         {
-          "text": "14,60 Euro pro Stunde",
+          "text": "13,90 Euro pro Stunde",
           "correct": false
         }
       ],
-      "explanation": "Ab 2027 steigt er auf 14,60 Euro.",
+      "explanation": "Ab dem 1. Januar 2027 gelten 14,60 Euro. 13,90 Euro ist der Wert von 2026, 12,82 Euro der Wert von 2025.",
       "sources": [
         {
           "title": "Mindestlohnanpassungsverordnung",

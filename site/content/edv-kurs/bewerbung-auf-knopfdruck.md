@@ -114,7 +114,7 @@ Häufigster Fehler: Die ZIP-Datei wird nicht entpackt. Gehen Sie herum und prüf
 :::
 
 ::: achtung
-**Ihre Daten:** Gleich tippen Sie Ihre eigenen Daten ein. Am Ende speichern Sie alles auf **Ihrem USB-Stick** oder schicken es **per E-Mail an sich selbst** – und löschen es dann vom Schulungs-PC.
+**Welche Daten?** Am Kurs-PC tippen Sie nur **Beispieldaten** ein (Max Mustermann). Am Ende speichern Sie alles auf **Ihrem USB-Stick** oder schicken es **per E-Mail an sich selbst** – und löschen es dann vom Kurs-PC. Zu Hause ersetzen Sie die Beispieldaten durch Ihre echten Daten.
 :::
 
 ## Excel: die Adressliste {#excel}
@@ -174,7 +174,7 @@ Kurz halten. Wichtig ist der Unterschied: **[Ihr …]** tippen alle selbst ein, 
 
 ::: schritte
 1. Öffnen Sie die Datei **Anschreiben_Uebung** (blaues Word-Symbol). Wenn nötig: **Bearbeitung aktivieren**.
-2. Machen Sie einen **Doppelklick oben** auf den Briefkopf (**Kopfzeile**). Ersetzen Sie **[Ihr Vorname Nachname]** und **[Ihre …]** durch Ihre Daten.
+2. Machen Sie einen **Doppelklick oben** auf den Briefkopf (**Kopfzeile**). Ersetzen Sie **[Ihr Vorname Nachname]** und **[Ihre …]**: am Kurs-PC durch die Beispieldaten (Max Mustermann), zu Hause durch Ihre Daten.
 3. Unten auf der Seite (**Fußzeile**): Telefon und E-Mail eintragen. Mit einem Doppelklick in den Brief kommen Sie zurück.
 4. Ersetzen Sie **[Ihr Wohnort]** vor dem Datum und **[Ihr Vorname Nachname]** unter dem Gruß.
 5. Speichern mit **Strg + S**.
@@ -362,5 +362,5 @@ Firma in Excel eintragen, speichern, schließen. In Word mit **Vorschau Ergebnis
 
 ::: schritte
 1. Speichern Sie Ihre Dateien auf **Ihrem USB-Stick** oder schicken Sie sie **per E-Mail an sich selbst**.
-2. Löschen Sie Ihre Dateien vom Schulungs-PC – auch aus dem **Papierkorb**.
+2. Löschen Sie Ihre Dateien vom Kurs-PC – auch aus dem **Papierkorb**.
 :::

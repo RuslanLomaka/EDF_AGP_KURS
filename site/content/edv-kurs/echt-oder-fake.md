@@ -88,6 +88,15 @@ Wer Geld weiterleitet, verliert oft eigenes Geld: Die Bank holt das gestohlene G
 7. Frage: „Welche Daten braucht ein echter Arbeitgeber – und wann?“ (Kontodaten und Steuer-ID erst **nach** dem Vertrag, für den Lohn.)
 :::
 
+**Die 6 Warnzeichen:**
+
+1. **Sehr viel Geld** für wenig Arbeit, zum Beispiel 3.000 Euro für 2 Stunden am Tag
+2. **Keine Firma**, keine Adresse
+3. Kontakt **nur per WhatsApp** oder Telegram
+4. Sie sollen **Geld oder Pakete** weiterleiten – über Ihr Konto oder Ihre Adresse
+5. **Ausweis und Kontodaten** schon vor dem Gespräch
+6. **Druck:** „Nur heute!“
+
 Ein einziges Warnzeichen heißt noch nicht „Betrug“. Aber je mehr Sie finden, desto vorsichtiger sind Sie. Und bei **Geld weiterleiten**, **Pakete annehmen** oder **Ausweis vorab**: immer Finger weg.
 
 ```uebung
@@ -103,7 +112,7 @@ erklaerung: "Viel Geld für wenig Arbeit, Zahlungen über Ihr Konto, Ausweis vor
 **Tipps zur Aufgabe**
 
 1. Zu zweit lösen. Danach fragen: „Bei welcher Karte waren Sie sich nicht einig?“
-2. Wichtig: „Lagerhelfer, 14 Euro pro Stunde, Bewerbung per E-Mail an die Personalabteilung“ ist ein **normales** Angebot. Nicht alles ist Betrug.
+2. Wichtig: „Lagerhelfer, 16 Euro pro Stunde, Bewerbung per E-Mail an die Personalabteilung“ ist ein **normales** Angebot. Nicht alles ist Betrug.
 3. Frage: „Woran haben Sie die echten Anzeigen erkannt?“ (Firma mit Adresse, normaler Lohn, normaler Weg der Bewerbung.)
 :::
 
@@ -112,7 +121,7 @@ typ: zuordnen
 frage: "Wirkt das echt – oder sehen Sie Warnzeichen?"
 gruppen:
   "Wirkt echt":
-    - "Lagerhelfer, 14 Euro pro Stunde, Bewerbung per E-Mail an die Personalabteilung einer Firma mit Adresse"
+    - "Lagerhelfer, 16 Euro pro Stunde, Bewerbung per E-Mail an die Personalabteilung einer Firma mit Adresse"
     - "Verkäuferin in Teilzeit, Vorstellungsgespräch in der Filiale, Vertrag vor dem ersten Arbeitstag"
     - "Pflegehelferin gesucht, Anzeige auch in der Jobbörse der Arbeitsagentur, Telefonnummer der Firma angegeben"
   "Warnzeichen!":

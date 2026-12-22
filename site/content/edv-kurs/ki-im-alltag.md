@@ -5,7 +5,7 @@ slug: ki-im-alltag
 nummer: 5
 dauer: "1 Vormittag (8:30–11:45 Uhr)"
 niveau: "Für alle – mit freiwilligen Profi-Aufgaben"
-kurz: "Heute wird es nützlich: Mit der KI verstehen Sie Briefe, schreiben E-Mails, üben ein Vorstellungsgespräch und prüfen Fakten. Alles mit erfundenen Beispielen – und am Ende gibt es einen Abschlusstest."
+kurz: "Jetzt wird es nützlich: Mit der KI verstehen Sie Briefe, schreiben E-Mails, üben ein Vorstellungsgespräch und prüfen Fakten. Alles mit erfundenen Beispielen – und am Ende gibt es einen Abschlusstest."
 ziele:
   - "einen guten Prompt nach R-Z-F-L schreiben"
   - "sich einen Brief einfach erklären lassen und Fristen prüfen"
@@ -17,7 +17,7 @@ ziele:
 ::: kurz
 **Die Idee**
 
-- Gestern haben wir mit der KI gespielt. Heute nutzen wir sie für **echte Aufgaben aus dem Alltag**.
+- In [Lektion 4](/edv-kurs/ki-spielplatz/) haben wir mit der KI gespielt. Jetzt nutzen wir sie für **echte Aufgaben aus dem Alltag**.
 - Wir üben nur mit **erfundenen Beispielen**. Nichts wird gespeichert, nichts abgegeben.
 - Am Ende: ein **Abschlusstest** mit Punkten und einer Auswertung Ihrer Stärken.
 :::
@@ -51,16 +51,16 @@ Heute gibt es keinen Wettbewerb. Lassen Sie stattdessen nach jeder Aufgabe 2 bis
 ::: achtung
 **Nur zum Lernen**
 
-Alles, was wir heute mit KI machen, dient **nur dem Lernen**. Wir geben **keine persönlichen Daten** ein: keinen Lebenslauf, keine Namen, keine Adressen, keine Telefonnummern, keine Daten über andere Menschen. Alle Briefe und Personen auf dieser Seite sind **erfunden**. Wir speichern nichts.
+Alles, was wir hier mit KI machen, dient **nur dem Lernen**. Wir geben **keine persönlichen Daten** ein: keinen Lebenslauf, keine Namen, keine Adressen, keine Telefonnummern, keine Daten über andere Menschen. Alle Briefe und Personen auf dieser Seite sind **erfunden**. Wir speichern nichts.
 
-Wir melden uns wie gestern mit dem **Google-Konto** an. Die Nutzung ist **freiwillig** und erfolgt mit **Ihrem privaten Konto**, auf Ihre eigene Verantwortung. Die Werkzeuge und die Anmeldung finden Sie in [Lektion 4](/edv-kurs/ki-spielplatz/#start).
+Wir melden uns wie in Lektion 4 mit dem **Google-Konto** an. Die Nutzung ist **freiwillig** und erfolgt mit **Ihrem privaten Konto**, auf Ihre eigene Verantwortung. Die Werkzeuge und die Anmeldung finden Sie in [Lektion 4](/edv-kurs/ki-spielplatz/#start).
 :::
 
 ## Rückblick und der gute Prompt {#prompt}
 
 <p class="zeit">15 Minuten</p>
 
-Gestern haben Sie gesehen: Die KI kann viel – aber sie **erfindet manchmal Dinge**. Heute lernen Sie, wie Sie **gute Prompts** schreiben. Ein guter Prompt hat vier Bausteine:
+In Lektion 4 haben Sie gesehen: Die KI kann viel – aber sie **erfindet manchmal Dinge**. Jetzt lernen Sie, wie Sie **gute Prompts** schreiben. Ein guter Prompt hat vier Bausteine:
 
 <p class="bild"><img src="/edv-kurs/bilder/rzfl.svg" alt="Ein guter Prompt hat vier Bausteine, R-Z-F-L: Rolle – „Du bist Bewerbungstrainerin.“ Ziel – „Hilf mir, eine E-Mail zu schreiben.“ Format – „als kurze Liste“. Länge – „höchstens 5 Sätze“." width="400" height="400"></p>
 
@@ -75,7 +75,14 @@ Gestern haben Sie gesehen: Die KI kann viel – aber sie **erfindet manchmal Din
 6. Frage: „Welcher Baustein fehlt in ‚Schreib eine E-Mail‘?“ (Rolle, genaues Ziel, Format und Länge – fast alles.)
 :::
 
-**R-Z-F-L** – Rolle, Ziel, Format, Länge. Sie müssen nicht immer alle vier nutzen. Aber je mehr, desto besser wird die Antwort.
+**R-Z-F-L** heißt:
+
+- **Rolle:** Wer soll die KI sein? „Du bist Bewerbungstrainerin.“
+- **Ziel:** Was soll herauskommen? „Hilf mir, eine E-Mail zu schreiben.“
+- **Format:** Wie soll es aussehen? „Als kurze Liste.“
+- **Länge:** Wie lang? „Höchstens 5 Sätze.“
+
+Sie müssen nicht immer alle vier nutzen. Aber je mehr, desto besser wird die Antwort.
 
 ```uebung
 typ: zuordnen
@@ -194,7 +201,7 @@ erklaerung: "Zuerst die Daten entfernen – und am Ende immer mit dem Original v
 ::: fall
 **Der Fall Frau K. – Teil 4 von 4** (erfunden)
 
-[Teil 3](/artikel/abmahnung/#fall-frau-k): Die Abmahnung war formell in Ordnung. Frau K. hat sich arbeitssuchend gemeldet. Jetzt bekommt sie einen langen Brief von der Agentur für Arbeit: eine Einladung zu einem Termin. Sie versteht nicht alles.
+[Teil 3](/artikel/abmahnung/#fall-frau-k): Die Abmahnung war formell in Ordnung. Frau K. hat sich arbeitsuchend gemeldet. Jetzt bekommt sie einen langen Brief von der Agentur für Arbeit: eine Einladung zu einem Termin. Sie versteht nicht alles.
 
 <details><summary>Wie nutzt Frau K. die KI dafür sicher?</summary>
 Sie tippt nur den Text ab – **ohne** Namen, Adresse und Kundennummer. Die KI erklärt den Brief und macht eine Liste: Was muss ich tun, bis wann? Datum und Uhrzeit prüft Frau K. **selbst im Original**. Kann sie nicht kommen, sagt sie **vorher** Bescheid.
@@ -361,7 +368,7 @@ Erkläre das Wort „Tarifvertrag“ dreimal: 1. für ein Kind mit 8 Jahren, 2. 
 **Das lernen Sie:** Sie bestimmen das **Niveau** der Antwort.
 
 ::: profi
-Lassen Sie die KI 3 Quizfragen zu dem Wort machen. Testen Sie damit Ihre Nachbarin oder Ihren Nachbarn.
+Lassen Sie die KI 3 Quizfragen zu dem Wort machen. Testen Sie damit die Person neben Ihnen.
 :::
 
 ## Gleicher Prompt, verschiedene KIs {#vergleich}

@@ -86,7 +86,7 @@ Die **GmbH** (Gesellschaft mit beschränkter Haftung) ist die häufigste Kapital
 
 Die **UG** ist eine GmbH mit weniger als 25.000 Euro Kapital – man nennt sie auch „Mini-GmbH“.
 
-- Sie können sie schon mit **1 Euro** Stammkapital gründen. Das Geld muss **vollständig in bar** eingezahlt werden.
+- Sie können sie schon mit **1 Euro** Stammkapital gründen. Sie müssen den **ganzen Betrag als Geld** einzahlen, zum Beispiel mit einer Überweisung auf das Konto der Firma. Sachen wie ein Auto oder ein Computer zählen nicht.
 - Der Name muss **„UG (haftungsbeschränkt)“** enthalten.
 - **25 Prozent** des Gewinns jedes Jahres müssen in der Firma bleiben (Rücklage), bis das Kapital 25.000 Euro erreicht. Dann kann die UG eine GmbH werden.
 - Kosten für eine Gründung mit Musterprotokoll: etwa **250 Euro**.

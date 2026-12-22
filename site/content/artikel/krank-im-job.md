@@ -107,7 +107,7 @@ Seit **2023** gibt es die **elektronische Arbeitsunfähigkeitsbescheinigung (eAU
 ::: ergaenzung
 - Das **Krankengeld** ist **70 Prozent vom Bruttolohn**, aber höchstens **90 Prozent vom Nettolohn**. Es ist also weniger als Ihr normaler Lohn.
 - Für **dieselbe Krankheit** gibt es Krankengeld höchstens **78 Wochen** innerhalb von 3 Jahren.
-- **Ihr Kind ist krank?** Für Kinder unter 12 Jahren gibt es **Kinderkrankengeld** von der Krankenkasse (90 Prozent vom ausgefallenen Netto). Im Jahr **2026** gilt: bis zu **15 Arbeitstage pro Kind** und Elternteil, für Alleinerziehende bis zu **30 Tage**. Dafür brauchen Sie eine Bescheinigung vom Kinderarzt.
+- **Ihr Kind ist krank?** Für Kinder unter 12 Jahren gibt es **Kinderkrankengeld** von der Krankenkasse (90 Prozent vom ausgefallenen Netto). Ab **2027** gilt wieder: bis zu **10 Arbeitstage pro Kind** und Elternteil, für Alleinerziehende bis zu **20 Tage** (2026 waren es 15 und 30 Tage; Stand Dezember 2026). Dafür brauchen Sie eine Bescheinigung vom Kinderarzt.
 :::
 
 ## Krank im Urlaub {#urlaub}
@@ -325,7 +325,7 @@ Mit einem **Attest ab dem ersten Krankheitstag** werden die Krankheitstage **nic
 
 - [Entgeltfortzahlungsgesetz (EntgFG)](https://www.gesetze-im-internet.de/entgfg/) (Bundesministerium der Justiz), vor allem § 3 und § 5
 - [§ 9 Bundesurlaubsgesetz – Krank im Urlaub](https://www.gesetze-im-internet.de/burlg/__9.html)
-- [§ 45 SGB V – Krankengeld bei Erkrankung des Kindes](https://www.gesetze-im-internet.de/sgb_5/__45.html)
+- [§ 45 SGB V – Krankengeld bei Erkrankung des Kindes](https://www.gesetze-im-internet.de/sgb_5/__45.html) und [Kinderkrankentage ab 2027](https://www.dihk.de/de/serviceportal/fuer-gewerbetreibende-unternehmer/recht-regeln-und-sicherheit/kinderkrankentage-ab-2027-wieder-reduziert-194638) (Deutsche Industrie- und Handelskammer)
 - [§ 47 SGB V – Höhe des Krankengeldes](https://www.gesetze-im-internet.de/sgb_5/__47.html)
 - [Krankengeld](https://www.bundesgesundheitsministerium.de/krankengeld) (Bundesministerium für Gesundheit)
 - [Ratgeber Krankheit](https://www.dgb.de/service/ratgeber/krankheit/) (Deutscher Gewerkschaftsbund)

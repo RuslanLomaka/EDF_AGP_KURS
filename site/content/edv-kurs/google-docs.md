@@ -33,7 +33,7 @@ ziele:
 5. Pause.
 6. Abschnitte 5 und 6 (60 Min.): Kommentieren, Vorschlagen, Umwandeln.
 7. Abschnitt 7 (45 Min.): die Job-Mappe. Hier wenden alle alles an.
-8. Abschluss (15 Min.): „Testen Sie sich“ gemeinsam. Am Schulungs-PC melden sich alle ab.
+8. Abschluss (15 Min.): „Testen Sie sich“ gemeinsam. Am Kurs-PC melden sich alle ab.
 
 **Lotsen:** Wer schon ein Google-Konto hat und angemeldet ist, hilft zuerst Nachbarn bei der Anmeldung.
 :::
@@ -155,7 +155,7 @@ Hier brauchen Anfänger am meisten Hilfe: Passwort vergessen, kein Konto, Bestä
 **Ihr Konto, Ihre Daten**
 
 - Ihr **Passwort** sagen Sie niemandem.
-- Am Schulungs-PC melden Sie sich am Ende **ab**: oben rechts auf Ihr **Profilbild** klicken → **Abmelden**.
+- Am Kurs-PC melden Sie sich am Ende **ab**: oben rechts auf Ihr **Profilbild** klicken → **Abmelden**.
 - Speichern Sie in Google Drive **keine sensiblen Daten** (Ausweis, Gesundheit, Kontodaten).
 :::
 
@@ -319,6 +319,10 @@ Jetzt probieren Sie alles zusammen aus. Ihre Lehrkraft hat einen Ordner **Job-Ma
 - das Dokument **Tipps fürs Vorstellungsgespräch** – hier schreibt jeder einen Tipp,
 - der Ordner **Unsere Texte** – für Ihre eigenen Dokumente.
 
+::: info
+**Sie lernen allein zu Hause?** Dann legen Sie die Mappe selbst an: In Google Drive **Neu** → **Neuer Ordner** → **Job-Mappe**. Darin erstellen Sie eine Google-Tabelle **Stellenbörse**, ein Google-Dokument **Tipps fürs Vorstellungsgespräch** und einen Ordner **Unsere Texte**. Teilen Sie die Mappe mit einer Person, die Sie gut kennen. Oder machen Sie allein nur die Schritte 2, 3, 6, 7 und 8.
+:::
+
 ::: schritte
 1. Öffnen Sie den Ordner **Job-Mappe** (Link von Ihrer Lehrkraft oder in Google Drive unter **Für mich freigegeben**).
 2. **Stellenbörse:** Tragen Sie in eine freie Zeile eine echte Stellenanzeige ein: Firma, Stelle, Ort, Link. Bei **Gefunden von** schreiben Sie Ihren Vornamen.
@@ -326,7 +330,7 @@ Jetzt probieren Sie alles zusammen aus. Ihre Lehrkraft hat einen Ordner **Job-Ma
 4. **Kommentar:** Markieren Sie den Tipp einer anderen Person und schreiben Sie einen Kommentar dazu.
 5. **Vorschlag:** Wechseln Sie zu **Vorschlagen** und verbessern Sie einen Tipp – zum Beispiel einen Tippfehler. Die Person nimmt Ihren Vorschlag an oder lehnt ihn ab.
 6. **Versionsverlauf:** Schauen Sie im Tipps-Dokument nach: Wer hat wann was geschrieben?
-7. **Umwandeln:** Laden Sie eine Word-Datei in den Ordner **Unsere Texte** hoch, zum Beispiel Ihr Anschreiben aus [Lektion 2](/edv-kurs/bewerbungshelfer/). Speichern Sie sie als Google-Dokument. Bitten Sie Ihre Nachbarin oder Ihren Nachbarn um einen Kommentar.
+7. **Umwandeln:** Laden Sie eine Word-Datei in den Ordner **Unsere Texte** hoch, zum Beispiel Ihr Anschreiben aus [Lektion 2](/edv-kurs/bewerbungshelfer/). Speichern Sie sie als Google-Dokument. Bitten Sie die Person neben Ihnen um einen Kommentar.
 8. Laden Sie Ihr verbessertes Dokument als **PDF** herunter.
 :::
 

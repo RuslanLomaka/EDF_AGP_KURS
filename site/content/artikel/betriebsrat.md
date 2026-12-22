@@ -159,6 +159,18 @@ Der Betriebsrat ist **4 Jahre** im Amt. Die normale Betriebsratswahl findet **ü
 
 Wie viele Mitglieder der Betriebsrat hat, hängt davon ab, **wie viele Menschen im Betrieb arbeiten**. In kleinen Betrieben ist es **eine Person**, in großen Betrieben sind es viele. Je mehr Beschäftigte, desto größer der Betriebsrat.
 
+| Beschäftigte im Betrieb | Mitglieder im Betriebsrat |
+|---|---|
+| 5 bis 20 | 1 |
+| 21 bis 50 | 3 |
+| 51 bis 100 | 5 |
+| 101 bis 200 | 7 |
+| 201 bis 400 | 9 |
+| 401 bis 700 | 11 |
+| 701 bis 1.000 | 13 |
+
+In noch größeren Betrieben sind es mehr.
+
 ## Was gilt für Mitglieder des Betriebsrats? {#mitglieder}
 
 Die Arbeit im Betriebsrat ist ein **Ehrenamt**: Sie bekommen dafür **kein zusätzliches Geld**. Sie dürfen wegen des Amts aber **nicht benachteiligt** werden – auch nicht bei Ihrer **beruflichen Entwicklung**.

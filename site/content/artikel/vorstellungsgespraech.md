@@ -56,7 +56,7 @@ quelle: "Eigener Artikel auf Wunsch der Kursleitung, geprüft an Gesetzestexten 
 - Die meisten Fragen kann man **vorher üben**: „Erzählen Sie etwas über sich“, Stärken, Schwächen, „Warum wir?“.
 - Erzählen Sie **Beispiele** aus Ihrer Arbeit – am besten mit der **STAR-Methode**.
 - **Verbotene Fragen** (zum Beispiel nach Schwangerschaft, Kinderwunsch oder Religion) müssen Sie **nicht** beantworten – auch nicht ehrlich.
-- **Fahrtkosten** bei der Agentur für Arbeit oder beim Jobcenter immer **vor** dem Gespräch beantragen. Wer sich diskriminiert fühlt, hat (Stand November 2026) nur **2 Monate** Zeit, sich schriftlich zu beschweren.
+- **Fahrtkosten** bei der Agentur für Arbeit oder beim Jobcenter immer **vor** dem Gespräch beantragen. Wer sich diskriminiert fühlt, hat (Stand Dezember 2026) nur **2 Monate** Zeit, sich schriftlich zu beschweren.
 :::
 
 ::: notiz
@@ -88,8 +88,8 @@ quelle: "Eigener Artikel auf Wunsch der Kursleitung, geprüft an Gesetzestexten 
 **Das Wichtigste zuerst**
 
 - **Fahrtkosten vorher beantragen:** Sind Sie bei der Agentur für Arbeit oder beim Jobcenter gemeldet? Dann fragen Sie **vor** der Fahrt nach Geld für die Reise. Für **jedes** Gespräch braucht es einen eigenen Antrag. Nachträglich geht es nicht.
-- **Hingehen, wenn das Amt Sie schickt:** Kommt die Einladung über einen Vorschlag der Agentur für Arbeit oder des Jobcenters? Wer ohne wichtigen Grund nicht hingeht – oder das Gespräch mit Absicht verhindert –, kann eine **Sperrzeit** [**Sperr**·zeit]{.aussprache} beim Arbeitslosengeld oder **weniger Bürgergeld** bekommen.
-- **Probearbeit vorher melden:** Bekommen Sie Arbeitslosengeld oder Bürgergeld, lassen Sie eine Probearbeit **vorher** genehmigen.
+- **Hingehen, wenn das Amt Sie schickt:** Kommt die Einladung über einen Vorschlag der Agentur für Arbeit oder des Jobcenters? Wer ohne wichtigen Grund nicht hingeht – oder das Gespräch mit Absicht verhindert –, kann eine **Sperrzeit** [**Sperr**·zeit]{.aussprache} beim Arbeitslosengeld oder **weniger Grundsicherungsgeld** (früher: Bürgergeld) bekommen.
+- **Probearbeit vorher melden:** Bekommen Sie Arbeitslosengeld oder Grundsicherungsgeld, lassen Sie eine Probearbeit **vorher** genehmigen.
 - **Krank oder verhindert?** Sagen Sie **so früh wie möglich** ab – am besten per Telefon und zusätzlich per E-Mail.
 :::
 
@@ -234,7 +234,7 @@ Diese Fragen kommen sehr oft. Tippen Sie auf eine Frage: Dann sehen Sie, **warum
 
 **Darum fragt die Firma:** Sie möchte wissen, ob Ihr Wunsch zum Budget passt.
 
-**Tipp:** Informieren Sie sich **vorher** im **Entgeltatlas** der Bundesagentur für Arbeit (siehe Quellen): Was verdienen Menschen in diesem Beruf in Ihrer Region? Nennen Sie dann einen **Betrag oder eine kleine Spanne, brutto**, pro Monat oder pro Stunde. Was „brutto“ bedeutet, erklärt der Artikel [Brutto und Netto](/artikel/brutto-und-netto/). Der **Mindestlohn** [**Min**·dest·lohn]{.aussprache} beträgt 2026 **13,90 Euro pro Stunde** (ab 2027: 14,60 Euro). Zahlt die Firma nach Tarif, ist der Lohn oft schon festgelegt.
+**Tipp:** Informieren Sie sich **vorher** im **Entgeltatlas** der Bundesagentur für Arbeit (siehe Quellen): Was verdienen Menschen in diesem Beruf in Ihrer Region? Nennen Sie dann einen **Betrag oder eine kleine Spanne, brutto**, pro Monat oder pro Stunde. Was „brutto“ bedeutet, erklärt der Artikel [Brutto und Netto](/artikel/brutto-und-netto/). Der **Mindestlohn** [**Min**·dest·lohn]{.aussprache} beträgt ab 2027 **14,60 Euro pro Stunde** (2026: 13,90 Euro). Zahlt die Firma nach Tarif, ist der Lohn oft schon festgelegt.
 
 **Beispiel:** „Ich habe mich informiert. Ich stelle mir etwa 2.700 Euro brutto im Monat vor, bei 40 Stunden in der Woche. Wie ist das bei Ihnen geregelt?“
 
@@ -328,7 +328,7 @@ In Deutschland schützt das **Allgemeine Gleichbehandlungsgesetz (AGG)** vor **D
 4. **Hilfe holen:** Die **Antidiskriminierungsstelle des Bundes** und viele Beratungsstellen beraten **kostenlos** (siehe Quellen).
 
 ::: achtung
-**Frist: nur 2 Monate.** Sie bekommen eine Absage und glauben, es war Diskriminierung? Dann müssen Sie Ihre Ansprüche **innerhalb von 2 Monaten schriftlich** bei der Firma geltend machen. Die Frist beginnt mit dem Zugang der Absage. Wenn es Hinweise auf Diskriminierung gibt, muss die Firma beweisen, dass sie **nicht** diskriminiert hat. Sie können dann eine **Entschädigung** [Ent·**schä**·di·gung]{.aussprache} in Geld bekommen – einen Anspruch auf die Stelle haben Sie nicht. (Stand November 2026: Eine Verlängerung der Frist auf 4 Monate ist geplant, aber noch nicht in Kraft.)
+**Frist: nur 2 Monate.** Sie bekommen eine Absage und glauben, es war Diskriminierung? Dann müssen Sie Ihre Ansprüche **innerhalb von 2 Monaten schriftlich** bei der Firma geltend machen. Die Frist beginnt mit dem Zugang der Absage. Wenn es Hinweise auf Diskriminierung gibt, muss die Firma beweisen, dass sie **nicht** diskriminiert hat. Sie können dann eine **Entschädigung** [Ent·**schä**·di·gung]{.aussprache} in Geld bekommen – einen Anspruch auf die Stelle haben Sie nicht. (Stand Dezember 2026: Der Bundestag hat eine längere Frist von 4 Monaten beschlossen. Sie gilt aber erst, wenn das neue Gesetz in Kraft ist. Bis dahin: 2 Monate.)
 :::
 
 ## Geld und Regeln {#geld}
@@ -341,14 +341,14 @@ In Deutschland schützt das **Allgemeine Gleichbehandlungsgesetz (AGG)** vor **D
 ### Gehalt {#gehalt}
 
 - Im **Entgeltatlas** der Bundesagentur für Arbeit sehen Sie, was Menschen in einem Beruf **in Ihrer Region** verdienen – kostenlos und ohne Anmeldung.
-- Der **gesetzliche Mindestlohn** liegt 2026 bei **13,90 Euro** brutto pro Stunde, ab 2027 bei **14,60 Euro**.
+- Der **gesetzliche Mindestlohn** liegt ab 2027 bei **14,60 Euro** brutto pro Stunde (2026: 13,90 Euro).
 
 ### Probearbeit {#probearbeit}
 
 Manche Firmen laden nach dem Gespräch zur **Probearbeit** [**Pro**·be·ar·beit]{.aussprache} ein. Sie arbeiten dann einen Tag oder ein paar Tage im Betrieb mit.
 
 - Die Bundesagentur für Arbeit sagt: Probearbeit dauert **normalerweise höchstens 3 Tage**. Weil es noch **kein Arbeitsverhältnis** ist, gibt es dafür meistens **kein Geld**.
-- **Wichtig bei Arbeitslosengeld oder Bürgergeld:** Lassen Sie die Probearbeit **vorher** von der Agentur für Arbeit oder vom Jobcenter **genehmigen**. Dann sind Sie versichert, und das Geld vom Amt läuft weiter. Oft werden auch Fahrtkosten bezahlt.
+- **Wichtig bei Arbeitslosengeld oder Grundsicherungsgeld:** Lassen Sie die Probearbeit **vorher** von der Agentur für Arbeit oder vom Jobcenter **genehmigen**. Dann sind Sie versichert, und das Geld vom Amt läuft weiter. Oft werden auch Fahrtkosten bezahlt.
 - Sie arbeiten richtig mit, volle Schichten, über viele Tage? Dann ist das vielleicht keine Probearbeit mehr, sondern **Arbeit** – und Arbeit muss bezahlt werden. Fragen Sie im Zweifel bei einer Beratungsstelle oder einer Gewerkschaft nach.
 
 ## Gespräch per Video oder Telefon {#video}
@@ -619,7 +619,7 @@ Die wichtigsten Wörter zuerst. Mehr Wörter finden Sie darunter.
 :   Ein Dokument: Sie dürfen in Deutschland leben – und oft auch arbeiten. *In ihrem Aufenthaltstitel steht „Erwerbstätigkeit erlaubt“.*
 
 **der Mindestlohn** [**Min**·dest·lohn]{.aussprache}
-:   Der kleinste Lohn pro Stunde, den das Gesetz erlaubt. *2026 beträgt der Mindestlohn 13,90 Euro pro Stunde.*
+:   Der kleinste Lohn pro Stunde, den das Gesetz erlaubt. *Ab 2027 beträgt der Mindestlohn 14,60 Euro pro Stunde.*
 
 **die Kündigungsfrist, die Kündigungsfristen** [**Kün**·di·gungs·frist]{.aussprache}
 :   Die Zeit zwischen Kündigung und letztem Arbeitstag. *Wegen meiner Kündigungsfrist kann ich erst im März anfangen.*
@@ -698,6 +698,7 @@ Nicht persönlich nehmen, aus dem Gespräch **lernen** (Notizen) und höflich na
 - [Was Arbeitgeber fragen (dürfen) – unzulässige Fragen im Vorstellungsgespräch](https://www.antidiskriminierungsstelle.gov.de/SharedDocs/downloads/DE/publikationen/Expertisen/was_arbeitgeber_fragen_duerfen.pdf?__blob=publicationFile&v=5) (Antidiskriminierungsstelle des Bundes)
 - [Diskriminierung im Arbeitsleben](https://www.antidiskriminierungsstelle.gov.de/DE/ueber-diskriminierung/lebensbereiche/arbeitsleben/arbeitsleben-node.html) und [Beratungsstellen in Ihrer Nähe finden](https://www.antidiskriminierungsstelle.gov.de/DE/wir-beraten-sie/andere_beratungsstellen_finden_advd/beratungsstellenlandkarte_advd_node.html) (Antidiskriminierungsstelle des Bundes)
 - [§ 15 AGG – Entschädigung, Frist von 2 Monaten](https://www.gesetze-im-internet.de/agg/__15.html) und [§ 22 AGG – Beweislast](https://www.gesetze-im-internet.de/agg/__22.html)
+- [Bundestag beschließt längere Frist im AGG, Dezember 2026](https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/agg-reform-bundestag-schutz-diskriminierung-fristen-ki-2026-12-18) (beck-aktuell)
 - [§ 4a AufenthG – Arbeitgeber prüfen die Erlaubnis zur Arbeit](https://www.gesetze-im-internet.de/aufenthg_2004/__4a.html)
 - [Vermittlungsbudget – Fahrtkosten vor dem Gespräch beantragen](https://www.arbeitsagentur.de/vermittlungsbudget) (Bundesagentur für Arbeit) und [§ 44 SGB III](https://www.gesetze-im-internet.de/sgb_3/__44.html)
 - [§ 159 SGB III – Sperrzeit, auch wenn ein Vorstellungsgespräch verhindert wird](https://www.gesetze-im-internet.de/sgb_3/__159.html)
