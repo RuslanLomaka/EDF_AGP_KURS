@@ -187,7 +187,7 @@ Jeder Schulabschluss öffnet bestimmte Türen. Meistens gilt:
 ::: ergaenzung
 Man nennt es manchmal den „**3. Bildungsweg**“: Auch **ohne Abitur** können Sie studieren – mit Ihrer Erfahrung aus dem Beruf.
 
-- **Mit einer Aufstiegsfortbildung**, zum Beispiel als **Meisterin** oder **Meister** [**Meis**·ter]{.aussprache}, als Technikerin, Fachwirt oder Erzieherin: Sie dürfen **jedes Fach** studieren.
+- **Mit einer Aufstiegsfortbildung**, zum Beispiel als **Meisterin** oder **Meister** [**Meis**·ter]{.aussprache}, als Technikerin, Fachwirt oder Erzieherin: Sie dürfen **jedes Fach** studieren. Mit dem Meister können Sie auch eine eigene Firma gründen: [Selbstständig werden](/artikel/selbststaendig-werden/).
 - **Mit Ausbildung und Berufserfahrung:** Sie haben eine Ausbildung von mindestens 2 Jahren und danach mindestens **3 Jahre** im Beruf gearbeitet. Dann dürfen Sie ein **passendes** Fach studieren, zum Beispiel als Krankenpfleger Pflegewissenschaft. Vorher machen Sie eine **Prüfung** an der Hochschule oder ein **Probestudium** von einem Jahr.
 - Die Bundesländer dürfen großzügigere Regeln haben. Fragen Sie direkt bei der Hochschule nach.
 :::

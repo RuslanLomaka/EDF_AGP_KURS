@@ -326,7 +326,7 @@ Jetzt probieren Sie alles zusammen aus. Ihre Lehrkraft hat einen Ordner **Job-Ma
 ::: schritte
 1. Öffnen Sie den Ordner **Job-Mappe** (Link von Ihrer Lehrkraft oder in Google Drive unter **Für mich freigegeben**).
 2. **Stellenbörse:** Tragen Sie in eine freie Zeile eine echte Stellenanzeige ein: Firma, Stelle, Ort, Link. Bei **Gefunden von** schreiben Sie Ihren Vornamen.
-3. **Tipps:** Schreiben Sie im Dokument **einen eigenen Tipp** fürs Vorstellungsgespräch. Achten Sie auf die Cursor der anderen – alle schreiben gleichzeitig!
+3. **Tipps:** Schreiben Sie im Dokument **einen eigenen Tipp** fürs Vorstellungsgespräch. Ideen finden Sie im Artikel [Das Vorstellungsgespräch](/artikel/vorstellungsgespraech/#vorbereitung). Achten Sie auf die Cursor der anderen – alle schreiben gleichzeitig!
 4. **Kommentar:** Markieren Sie den Tipp einer anderen Person und schreiben Sie einen Kommentar dazu.
 5. **Vorschlag:** Wechseln Sie zu **Vorschlagen** und verbessern Sie einen Tipp – zum Beispiel einen Tippfehler. Die Person nimmt Ihren Vorschlag an oder lehnt ihn ab.
 6. **Versionsverlauf:** Schauen Sie im Tipps-Dokument nach: Wer hat wann was geschrieben?

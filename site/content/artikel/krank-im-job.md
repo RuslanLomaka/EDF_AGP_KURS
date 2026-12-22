@@ -61,7 +61,7 @@ quelle: "Arbeitsblatt aus dem Kurs (Text und Fragen, 2 Seiten)"
 
 Wer krank ist, kann nicht arbeiten. Damit Sie dann nicht ohne Geld dastehen, gibt es das **Entgeltfortzahlungsgesetz (EntgFG)**. Es sichert Ihr Einkommen, wenn Sie krank sind.
 
-Wichtig ist aber: Sie müssen die **Regeln kennen und einhalten**. Wer sie nicht beachtet, kann Ärger bekommen – im schlimmsten Fall eine **Abmahnung** oder sogar die **Kündigung**.
+Wichtig ist aber: Sie müssen die **Regeln kennen und einhalten**. Wer sie nicht beachtet, kann Ärger bekommen – im schlimmsten Fall eine **Abmahnung** oder sogar die **Kündigung**. Wann eine Kündigung erlaubt ist, lesen Sie im Artikel [Kündigung im Briefkasten](/artikel/kuendigungsschutz/).
 
 ::: ergaenzung
 Achten Sie auf das Wort: Es heißt **Entgelt**fortzahlungsgesetz. **Entgelt** ist ein anderes Wort für Lohn oder Gehalt. Im Alltag sagt man auch **Lohnfortzahlung**.
@@ -105,7 +105,7 @@ Seit **2023** gibt es die **elektronische Arbeitsunfähigkeitsbescheinigung (eAU
 - Sind Sie **länger als 6 Wochen** krank, zahlt ebenfalls die **Krankenkasse Krankengeld**.
 
 ::: ergaenzung
-- Das **Krankengeld** ist **70 Prozent vom Bruttolohn**, aber höchstens **90 Prozent vom Nettolohn**. Es ist also weniger als Ihr normaler Lohn.
+- Das **Krankengeld** ist **70 Prozent vom Bruttolohn**, aber höchstens **90 Prozent vom Nettolohn**. Es ist also weniger als Ihr normaler Lohn. Was der Unterschied ist, steht im Artikel [Brutto und Netto](/artikel/brutto-und-netto/).
 - Für **dieselbe Krankheit** gibt es Krankengeld höchstens **78 Wochen** innerhalb von 3 Jahren.
 - **Ihr Kind ist krank?** Für Kinder unter 12 Jahren gibt es **Kinderkrankengeld** von der Krankenkasse (90 Prozent vom ausgefallenen Netto). Ab **2027** gilt wieder: bis zu **10 Arbeitstage pro Kind** und Elternteil, für Alleinerziehende bis zu **20 Tage** (2026 waren es 15 und 30 Tage; Stand Dezember 2026). Dafür brauchen Sie eine Bescheinigung vom Kinderarzt.
 :::

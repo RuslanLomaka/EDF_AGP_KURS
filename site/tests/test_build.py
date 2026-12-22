@@ -122,7 +122,17 @@ class SyntheticSite:
     def add_lesson(self, slug="demo-lektion", nummer=1, body=None):
         write(self.kurs / f"{slug}.md", body or good_lesson(slug, nummer))
 
+    def programm(self, eintraege=None):
+        """Writes programm.yaml: every page of the mini site, or exactly the given YAML list lines."""
+        if eintraege is None:
+            eintraege = [p.stem for p in sorted(self.artikel.glob("*.md")) + sorted(self.kurs.glob("*.md"))] or ["bald: Thema"]
+        zeilen = "".join(f"    - {e}\n" for e in eintraege)
+        write(self.site / "programm.yaml",
+              f"- id: alles\n  titel: Alles\n  kurz: Alle Seiten\n  symbol: haus\n  wissen:\n{zeilen}")
+
     def build(self, expect_ok=True):
+        if not (self.site / "programm.yaml").exists():
+            self.programm()
         env = os.environ.copy()
         env["KURS_SITE"] = str(self.site)
         env.pop("PIPER_MODEL", None)
@@ -553,6 +563,51 @@ karten:
         html = (self.site.site / "dist" / "artikel" / "demo-artikel" / "index.html").read_text()
         self.assertIn("data-tipps-verdeckt", html)
         self.assertNotIn("data-verdeckt", html)
+
+    def seite(self, rel):
+        return (self.site.site / "dist" / rel / "index.html").read_text(encoding="utf-8")
+
+    def test_38_programme_lists_pages_and_upcoming_topics(self):
+        self.site = SyntheticSite()
+        self.site.add_article()
+        self.site.add_lesson()
+        self.site.programm(["demo-artikel", "bald: Der Lebenslauf", "demo-lektion"])
+        self.site.build(True)
+        html = self.seite("programm")
+        self.assertIn('href="/artikel/demo-artikel/"', html)
+        self.assertIn('href="/edv-kurs/demo-lektion/"', html)
+        self.assertIn('<li class="bald"><span class="prog-titel">Der Lebenslauf</span><small>Kommt bald</small></li>', html)
+        self.assertIn('href="/programm/#alles"', self.seite("artikel/demo-artikel"))  # breadcrumb
+
+    def test_39_page_missing_in_programme_fails(self):
+        self.site = SyntheticSite()
+        self.site.add_article()
+        self.site.add_lesson()
+        self.site.programm(["demo-artikel"])
+        r = self.site.build(False)
+        self.assertIn("not in the programme yet: demo-lektion", r.stderr + r.stdout)
+
+    def test_40_unknown_or_double_programme_entry_fails(self):
+        for eintraege, fehler in ((["demo-artikel", "gibt-es-nicht"], "is no lesson or article"),
+                                  (["demo-artikel", "demo-artikel"], "is listed twice")):
+            self.site = SyntheticSite()
+            self.site.add_article()
+            self.site.programm(eintraege)
+            r = self.site.build(False)
+            self.assertIn(fehler, r.stderr + r.stdout)
+            self.site.cleanup()
+
+    def test_41_links_work_both_ways(self):
+        self.site = SyntheticSite()
+        self.site.add_article(slug="a-seite", body=good_article("a-seite").replace("Text ohne Notiz", "Siehe [B](/artikel/b-seite/#eins)."))
+        self.site.add_article(slug="b-seite", body=good_article("b-seite"))
+        self.site.add_lesson(body=good_lesson().replace("Heute üben wir.", "Mehr im [Artikel A](/artikel/a-seite/)."))
+        self.site.build(True)
+        b = self.seite("artikel/b-seite")
+        self.assertIn("<h2>Passt dazu</h2>", b)
+        self.assertIn('href="/artikel/a-seite/"', b[b.index("Passt dazu"):])
+        self.assertIn("Lektion 1: Demo Lektion", self.seite("artikel/a-seite"))
+        self.assertNotIn("Passt dazu", self.seite("edv-kurs/demo-lektion"))  # nobody links to the lesson
 
 
 if __name__ == "__main__":

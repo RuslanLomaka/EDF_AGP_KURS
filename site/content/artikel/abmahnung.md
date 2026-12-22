@@ -84,6 +84,8 @@ Eine Abmahnung gibt es für Verhalten, das man **selbst steuern** kann. Typische
 
 **Keine** Abmahnung gibt es wegen **Krankheit**. Eine Grippe kann man nicht steuern – sie ist Schicksal.
 
+**Nicht jede Kritik ist eine Abmahnung.** Sagt Ihre Chefin: „Der Bericht hat noch Fehler“, ist das normale Kritik. Wie Sie gut damit umgehen, steht im Artikel [Feedback geben und annehmen](/artikel/feedback/#annehmen).
+
 ::: ergaenzung
 - Bei **sehr schweren** Verstößen, zum Beispiel Diebstahl oder Gewalt, darf der Arbeitgeber auch **ohne vorherige Abmahnung** kündigen – sogar fristlos.
 - Wer krank ist, sich aber **falsch verhält** (zum Beispiel mit Grippe feiern geht), kann dafür eine Abmahnung bekommen. Mehr dazu im Artikel [Krank im Job](/artikel/krank-im-job/).
@@ -110,7 +112,7 @@ Mehr zu den Gründen für eine Kündigung lesen Sie im Artikel [Kündigung im Br
 ::: ergaenzung
 - Sie haben das Recht, Ihre **Personalakte einzusehen**. Dabei kann ein Mitglied des Betriebsrats Sie begleiten.
 - Eine Abmahnung muss nicht unbedingt schriftlich sein. Die meisten Arbeitgeber schreiben sie aber auf, damit sie sie später beweisen können.
-- Holen Sie sich Rat, bevor Sie reagieren – zum Beispiel beim **Betriebsrat** oder bei Ihrer **Gewerkschaft**.
+- Holen Sie sich Rat, bevor Sie reagieren – zum Beispiel beim [Betriebsrat](/artikel/betriebsrat/) oder bei Ihrer [Gewerkschaft](/artikel/gewerkschaften/).
 :::
 
 ## Verfällt eine Abmahnung? {#verfall}

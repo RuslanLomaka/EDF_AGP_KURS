@@ -256,13 +256,13 @@ erklaerung: "An eine Praxis oder ein Amt schreiben Sie höflich und förmlich: m
 
 <p class="zeit">15 Minuten</p>
 
-Die KI ist Ihr Gegenüber im Vorstellungsgespräch. Sie antworten selbst – mit erfundenen Angaben.
+Die KI ist Ihr Gegenüber im Vorstellungsgespräch. Sie antworten selbst – mit erfundenen Angaben. Gute Beispielantworten finden Sie im Artikel [Das Vorstellungsgespräch](/artikel/vorstellungsgespraech/#typische-fragen).
 
 ::: prompt
 Du bist Personalchefin in einem Lager. Ich bewerbe mich als Lagerhelfer. Stelle mir nacheinander 5 typische Fragen. Warte nach jeder Frage auf meine Antwort. Gib mir am Ende ein kurzes, freundliches Feedback.
 :::
 
-**Das lernen Sie:** Mit Rollenspielen können Sie üben, ohne dass etwas passiert. Das Feedback zeigt Ihnen, was Sie verbessern können.
+**Das lernen Sie:** Mit Rollenspielen können Sie üben, ohne dass etwas passiert. Das Feedback zeigt Ihnen, was Sie verbessern können. Wie Sie Kritik gut annehmen, steht im Artikel [Feedback](/artikel/feedback/#annehmen).
 
 ::: profi
 „Sei jetzt eine strenge Personalchefin und frag auch nach einer Lücke im Lebenslauf.“ Wie antworten Sie?

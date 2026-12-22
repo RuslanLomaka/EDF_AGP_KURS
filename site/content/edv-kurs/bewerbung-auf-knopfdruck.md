@@ -364,3 +364,10 @@ Firma in Excel eintragen, speichern, schließen. In Word mit **Vorschau Ergebnis
 1. Speichern Sie Ihre Dateien auf **Ihrem USB-Stick** oder schicken Sie sie **per E-Mail an sich selbst**.
 2. Löschen Sie Ihre Dateien vom Kurs-PC – auch aus dem **Papierkorb**.
 :::
+
+::: info
+**So geht es weiter**
+
+- Briefe als PDF verschicken: [Lektion 6 – Bewerbung per E-Mail](/edv-kurs/bewerbung-per-e-mail/)
+- Die Firma lädt Sie ein? Bereiten Sie sich vor: [Das Vorstellungsgespräch](/artikel/vorstellungsgespraech/)
+:::

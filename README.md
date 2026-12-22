@@ -8,6 +8,9 @@ content is German at about level B1 and works on phones.
 
 ## Features
 
+- **Programm:** one page with every lesson and article, sorted by what it helps with (finding a job, life in Germany, at
+  work …), split into "must know" and "good to know". Upcoming topics are shown in grey. Pages link to each other in both
+  directions by themselves ("Passt dazu").
 - **EDV-Kurs:** step-by-step computer lessons with downloadable exercise files (single files or one ZIP),
   tick-off steps with a progress bar, a help section and a self-test. Lesson 1, *Bewerbung auf Knopfdruck*, teaches
   mail merge: an Excel list of job offers becomes finished Word cover letters with one click.
@@ -73,6 +76,7 @@ site/
   content/artikel/          articles (*.md) and their quizzes (*.quiz.json); images in bilder/
   content/edv-kurs/         lessons (*.md); images in bilder/
   themen.yaml               allowed article topics
+  programm.yaml             programme page: areas, order and upcoming topics
   assets/                   style.css, suche.js, lektion.js, quiz.js, hinweis.js
   build.py                  static site generator and checker
 materials/serienbrief/      files of lesson 1 and the generator that rebuilds them (see its README)

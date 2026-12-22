@@ -152,7 +152,7 @@ Ob die Regeln eingehalten werden, kontrollieren die **Gewerbeaufsichtsämter**. 
 
 ::: ergaenzung
 - Ein Bußgeld kann bis zu **30.000 Euro** hoch sein.
-- **Wenn Sie Probleme haben:** Sprechen Sie mit dem **Betriebsrat** (wenn es einen gibt) oder mit Ihrer **Gewerkschaft**. Sie können sich auch direkt an das **Gewerbeaufsichtsamt** wenden.
+- **Wenn Sie Probleme haben:** Sprechen Sie mit dem [Betriebsrat](/artikel/betriebsrat/) (wenn es einen gibt) oder mit Ihrer [Gewerkschaft](/artikel/gewerkschaften/). Sie können sich auch direkt an das **Gewerbeaufsichtsamt** wenden.
 :::
 
 ```uebung

@@ -133,6 +133,7 @@ Viele Missverständnisse entstehen, weil die eine Person auf der Sach-Seite spri
 - **Einen Wunsch nennen:** Was soll anders werden? Konkret und machbar.
 - **Zuhören:** Feedback ist kein Vortrag. Fragen Sie: „Wie siehst du das?“
 - **Auch das Gute sagen:** echt, konkret und nicht nur als „Verpackung“ für Kritik.
+- **Ruhig bleiben, auch mit dem Körper:** freundlich schauen, ruhig sprechen, Abstand halten. Mehr dazu im Artikel [Körpersprache im Job](/artikel/koerpersprache/#signale).
 
 ## Feedback in drei Schritten {#drei-schritte}
 

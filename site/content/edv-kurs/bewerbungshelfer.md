@@ -125,6 +125,8 @@ Prüfen Sie: Ist jedes gelbe Feld gefüllt? Sonst meldet das Programm einen Fehl
 5. Speichern mit **Strg + S**. Dann **Excel schließen**.
 :::
 
+**Ist die Stelle echt?** Im Internet gibt es auch falsche Jobangebote. Die 6 Warnzeichen lernen Sie in [Lektion 7](/edv-kurs/echt-oder-fake/#warnzeichen).
+
 ## Doppelklick {#programm}
 
 ::: notiz
@@ -189,6 +191,8 @@ Das Programm liest die Excel-Liste und setzt die Daten in die Datei **Anschreibe
 Sie können die Vorlage in Word ändern, zum Beispiel einen anderen Satz am Anfang. Wichtig: Die Platzhalter in eckigen Klammern müssen bleiben, und die Vorlage muss im gleichen Ordner liegen.
 
 </details>
+
+**So geht es weiter:** Wie Sie Ihre Briefe als PDF mit einer guten E-Mail verschicken, lernen Sie in [Lektion 6](/edv-kurs/bewerbung-per-e-mail/).
 
 ## Wenn etwas nicht klappt {#hilfe}
 

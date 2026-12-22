@@ -188,6 +188,8 @@ Fragen Sie die KI: „Schreibe mir eine Antwort, mit der ich höflich ablehne un
 **Welche Daten will ein echter Arbeitgeber?**
 
 Ihre Kontodaten, Ihre Steuer-ID und die Sozialversicherungsnummer braucht die Firma für den Lohn – aber erst **nach** dem Arbeitsvertrag. Vorher schicken Sie Lebenslauf und Zeugnisse, sonst nichts.
+
+**Die Firma ist echt?** Dann bewerben Sie sich: [Lektion 6 – Bewerbung per E-Mail](/edv-kurs/bewerbung-per-e-mail/).
 :::
 
 ```uebung

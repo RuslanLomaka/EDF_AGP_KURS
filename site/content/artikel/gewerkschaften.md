@@ -165,7 +165,7 @@ Viele verwechseln die beiden:
 - er wird von **allen Beschäftigten** der Firma **gewählt**;
 - er redet bei Entscheidungen in der Firma **mit**, z. B. bei Arbeitszeiten oder Kündigungen.
 
-Einen Betriebsrat können die Beschäftigten wählen, wenn die Firma **mindestens 5 Beschäftigte** hat. Oft arbeiten Betriebsrat und Gewerkschaft eng zusammen.
+Einen Betriebsrat können die Beschäftigten wählen, wenn die Firma **mindestens 5 Beschäftigte** hat. Oft arbeiten Betriebsrat und Gewerkschaft eng zusammen. Mehr dazu im Artikel [Was ist ein Betriebsrat?](/artikel/betriebsrat/)
 :::
 
 ## Ein Blick in die Geschichte {#geschichte}

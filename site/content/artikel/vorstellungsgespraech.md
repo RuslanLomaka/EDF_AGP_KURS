@@ -125,6 +125,8 @@ Manchmal gibt es zusätzlich einen kleinen **Test**, eine **Arbeitsprobe** oder 
 
 Eine gute Vorbereitung macht ruhiger. Die **Checkliste** finden Sie [unten auf dieser Seite](#ausdrucken) – zum Ausdrucken oder zum Ausfüllen am Handy oder PC.
 
+**Sie haben noch keine Einladung?** Das Anschreiben üben Sie in der Lektion [Bewerbung auf Knopfdruck](/edv-kurs/bewerbung-auf-knopfdruck/), das Verschicken in der Lektion [Bewerbung per E-Mail](/edv-kurs/bewerbung-per-e-mail/).
+
 ### Die Firma kennenlernen {#firma}
 
 - Lesen Sie die **Stellenanzeige** noch einmal. Markieren Sie: Was **muss** ich können? Was ist **gewünscht**?
@@ -147,6 +149,7 @@ Eine gute Vorbereitung macht ruhiger. Die **Checkliste** finden Sie [unten auf d
 - **Handy lautlos** und weg vom Tisch.
 - Seien Sie **freundlich zu allen** – auch am Empfang und an der Pforte.
 - Kein Kaugummi, kein starkes Parfüm.
+- **Ihr Körper spricht mit:** Was Sie mit Händen, Blick und Stimme sagen, steht im Artikel [Körpersprache im Job](/artikel/koerpersprache/#vorstellungsgespraech).
 
 ## Die 10 häufigsten Fragen {#typische-fragen}
 

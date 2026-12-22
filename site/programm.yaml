@@ -1,0 +1,72 @@
+# The programme: one page (/programm/) with every lesson and article, sorted by what it helps with.
+# - wissen: "Das müssen Sie wissen", gut: "Gut zu wissen". Order here = order on the page.
+# - An entry is the slug of a lesson or article. Every page must be listed exactly once; the build checks it.
+# - "bald: <Titel>" is an upcoming topic: grey, "Kommt bald", not a link. When its page is ready, replace the line
+#   with the slug.
+# - id is part of the address (/programm/#id) and must not change.
+- id: arbeit-finden
+  titel: Arbeit finden
+  kurz: Von der Anzeige bis zum Gespräch
+  symbol: lupe
+  wissen:
+    - bald: Der Lebenslauf
+    - bewerbung-auf-knopfdruck
+    - bewerbung-per-e-mail
+    - echt-oder-fake
+    - vorstellungsgespraech
+  gut:
+    - bewerbungshelfer
+    - koerpersprache
+- id: leben-in-deutschland
+  titel: Leben in Deutschland
+  kurz: Ämter, Alltag, Kultur
+  symbol: haus
+  wissen:
+    - bald: Briefe von Behörden
+    - bald: Small Talk und Pünktlichkeit
+  gut:
+    - bald: Feste und Traditionen
+- id: im-job
+  titel: Im Job
+  kurz: Geld, Rechte und Pflichten
+  symbol: koffer
+  wissen:
+    - bald: Arbeitsvertrag und Lohnabrechnung
+    - brutto-und-netto
+    - arbeitszeit-und-pausen
+    - krank-im-job
+    - kuendigung-einfach-erklaert
+  gut:
+    - kuendigungsschutz
+    - abmahnung
+    - feedback
+    - betriebsrat
+    - gewerkschaften
+    - mutterschutz-und-elternzeit
+- id: computer-und-ki
+  titel: Computer und KI
+  kurz: Sicher am PC und am Handy
+  symbol: computer
+  wissen:
+    - google-docs
+  gut:
+    - ki-spielplatz
+    - ki-im-alltag
+- id: bildung-und-beruf
+  titel: Bildung und Beruf
+  kurz: Abschlüsse und Ausbildung
+  symbol: hut
+  wissen:
+    - ausbildung-anerkennung-foerderung
+  gut:
+    - bildungswege
+- id: selbststaendig-werden
+  titel: Selbstständig werden
+  kurz: Für alle, die eine Firma gründen möchten
+  symbol: laden
+  gut:
+    - selbststaendig-werden
+    - allein-oder-zusammen-gruenden
+    - gmbh-ug-ag
+    - firma-anmelden
+    - pflichten-als-unternehmer

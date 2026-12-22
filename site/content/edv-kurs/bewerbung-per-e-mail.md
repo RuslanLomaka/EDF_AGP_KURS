@@ -160,6 +160,8 @@ Tel. 0123 456789
 Schreiben Sie den Text für eine andere Stelle um: Verkäuferin, Nr. 815, Ansprechpartnerin Frau Yilmaz. Was müssen Sie alles ändern?
 :::
 
+**Der Text fällt Ihnen schwer?** Eine KI kann Ihnen beim richtigen Ton helfen. Wie das geht, üben Sie in [Lektion 5](/edv-kurs/ki-im-alltag/#email).
+
 ## Den Anhang anfügen {#anhang}
 
 ::: notiz
@@ -252,6 +254,9 @@ erklaerung: "Jede Firma bekommt eine eigene E-Mail mit eigener Anrede, kurzem Te
 **Zu Hause mit echten Unterlagen**
 
 Mit Ihren echten Unterlagen machen Sie es genauso – an Ihrem eigenen Gerät. Laden Sie Ihren echten Lebenslauf nicht auf fremden oder öffentlichen Computern hoch.
+
+- **Vor dem Senden:** Ist das Jobangebot echt? Prüfen Sie es mit [Lektion 7](/edv-kurs/echt-oder-fake/#pruefen).
+- **Nach dem Senden:** Sie bekommen eine Einladung? Hier steht, was Sie erwartet: [Das Vorstellungsgespräch](/artikel/vorstellungsgespraech/).
 :::
 
 ## Wenn etwas nicht klappt {#hilfe}

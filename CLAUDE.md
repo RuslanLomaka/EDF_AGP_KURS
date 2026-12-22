@@ -21,6 +21,7 @@ site/
   content/artikel/bilder/     article images (served at /artikel/bilder/)
   content/edv-kurs/*.md       interactive lessons; content/edv-kurs/bilder/ holds their images
   themen.yaml                 allowed article topics, in display order
+  programm.yaml               programme page: areas, order, must-know / good-to-know, upcoming topics
   content/artikel/*.quiz.json  one quiz per article (Quiz Forger JSON format)
   assets/                     style.css, suche.js (article list + search), lektion.js (lesson steps, quick
                               navigation), kopieren.js (copy buttons of prompt/vorlage boxes), abschnitte.js
@@ -44,9 +45,18 @@ deploy/                       compose.yaml + nginx.conf for the web server on th
 
 ## Site
 
-Top navigation, fixed at three items: **Start · EDV-Kurs · Artikel**.
-- `/`: search box, the two sections, every lesson (one tap each, with "Weiter bei Abschnitt n" from the visitor's
-  progress), all articles added on the latest day ("Neu hinzugefügt").
+Top navigation: **Start · Programm** (at most three items, so it fits a phone; the third, "Deutsch", comes with the
+central word list). Lessons and articles belong to "Programm" (breadcrumbs name the area).
+- `/`: search box, one tile per programme area, every lesson (one tap each, with "Weiter bei Abschnitt n" from the
+  visitor's progress), all articles added on the latest day ("Neu hinzugefügt").
+- `/programm/`: every lesson and article, sorted into areas, each split into "Das müssen Sie wissen" and "Gut zu
+  wissen". The build reads `site/programm.yaml` and stops when a page is missing there or listed twice.
+  - Upcoming topics are `bald: <Titel>` entries: grey, "Kommt bald", plain text, never a link. When the page is ready,
+    replace the entry with its slug.
+  - Area ids are part of the address (`/programm/#im-job`): never change them.
+- **Links work both ways:** when the text of page A links to page B, page B shows A under "Passt dazu" by itself (not when
+  B already links to A, and not within a series). Besides, write a natural sentence with a link where it helps.
+- `/edv-kurs/`: all lessons in order. `/artikel/`: see below. Both are linked from the programme page and the footer.
 - `/edv-kurs/<slug>/`: lesson with downloads (ZIP + single files), checkable steps (progress in the visitor's
   browser), help, self-test, files for teachers.
   - The build numbers every section (h2) of a lesson; help gets "?".
@@ -233,7 +243,9 @@ The owner sends photos of a handout (often several per day; several pages can be
    Every hard word used in the text (Handelsregister, Sperrzeit …) gets a glossary entry; deadlines go into "Kurz gesagt".
 8. Pictures: the owner wants information shown visually, so give every article at least one own drawing (see
    "Pictures" below), never photos of the handout. Put them in `site/content/artikel/bilder/`.
-9. Build, check, commit, push. Lists, search, topic pages, "Mehr zum Thema" and previous/next update by themselves.
+9. Add the slug to one area of `site/programm.yaml` (replace its `bald:` entry if there is one), and add a sentence with a
+   link in one or two older pages where it helps.
+10. Build, check, commit, push. Lists, search, topic pages, "Mehr zum Thema" and previous/next update by themselves.
 
 **Series.** Articles that build on each other form a series: add `serie: "<name>"` and `teil: <1, 2, 3 …>` to the
 front matter.
@@ -280,7 +292,7 @@ front matter.
 
 ## Adding a lesson
 
-Create `site/content/edv-kurs/<slug>.md` like `bewerbung-auf-knopfdruck.md`.
+Create `site/content/edv-kurs/<slug>.md` like `bewerbung-auf-knopfdruck.md` and add the slug to `site/programm.yaml`.
 - **Front matter:**
   - required: `title`, `slug`, `nummer` (unique whole number), `kurz`;
   - optional: `untertitel`, `dauer`, `niveau`, `ziele`;
