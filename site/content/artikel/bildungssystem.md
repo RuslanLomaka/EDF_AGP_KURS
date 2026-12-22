@@ -225,14 +225,14 @@ erklaerung: "In Deutschland ist 1 die beste Note. Bei den Punkten vor dem Abitur
 
 ## Ausbildung: lernen und Geld verdienen {#ausbildung}
 
-<p class="bild"><img src="/artikel/bilder/ausbildung-studium.svg" alt="Ausbildung und Studium im Vergleich. Ausbildung: im Betrieb und in der Berufsschule, meistens 2 bis 3,5 Jahre, Geld jeden Monat, Ergebnis ist ein Beruf, zum Beispiel Elektronikerin. Studium: an Universität oder Hochschule, Bachelor 3 bis 4 Jahre, Master 1 bis 2 Jahre mehr, kein Lohn, aber oft ist BAföG möglich, Ergebnis ist ein Hochschulabschluss, zum Beispiel Bachelor. In der Mitte: Beides zusammen heißt duales Studium." width="400" height="400"></p>
+<p class="bild"><img src="/artikel/bilder/ausbildung-studium.svg" alt="Zwei gute Wege zum Beruf: Ausbildung und Studium im Vergleich. Links eine Auszubildende mit Helm und Warnweste. Ausbildung: im Betrieb und in der Berufsschule, meistens 2 bis 3,5 Jahre, Geld jeden Monat, Ergebnis ist ein Beruf, zum Beispiel Elektronikerin. Rechts ein Student mit Absolventenhut und Buch. Studium: an Universität oder Hochschule, Bachelor 3 bis 4 Jahre, Master 1 bis 2 Jahre mehr, kein Lohn, aber oft ist BAföG möglich, Ergebnis ist ein Hochschulabschluss, zum Beispiel Bachelor. Unten: Beides zusammen heißt duales Studium." width="400" height="400"></p>
 
 ::: notiz
 **So erklären Sie das Bild**
 
-1. „Alle schauen auf die linke Seite. Ausbildung: zwei Orte, Geld ab dem ersten Monat.“
-2. „Rechte Seite, das Studium: ein Ort, viel Theorie, am Anfang meistens kein Lohn.“
-3. „In der Mitte steht das duale Studium: beides zusammen. Das ist gut bezahlt und anstrengend.“
+1. „Alle schauen auf die linke Seite, auf die Frau mit dem Helm. Ausbildung: zwei Orte, Geld ab dem ersten Monat.“
+2. „Rechte Seite, der Mann mit dem Hut. Das ist das Studium: ein Ort, viel Theorie, am Anfang meistens kein Lohn.“
+3. „Ganz unten steht das duale Studium: beides zusammen. Das ist gut bezahlt und anstrengend.“
 4. Frage an die Gruppe: „Dana repariert gern Lampen und möchte bald Geld verdienen. Was passt?“ – Antwort: **die Ausbildung. Studieren kann sie später immer noch.**
 :::
 
