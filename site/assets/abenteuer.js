@@ -344,7 +344,7 @@
     const uhr = el('span', 'ab-uhr'), stufe = el('span', 'ab-stufe'), balken = el('span', 'ab-balken'), fuell = el('i');
     balken.append(fuell);
     const tasche = knopf('ab-zahl', '', () => { if (z.modus !== 'ende') zeigeTasche(); });
-    const suche = knopf('ab-zahl', '', () => { if (z.modus === 'laufen') zeigeSuche(); });
+    const suche = knopf('ab-zahl', '', () => { if (z.modus !== 'ende') zeigeTasche(); });
     kopf.append(uhr, stufe, balken, tasche, suche);
     const buehne = el('div', 'ab-buehne');
     const cv = el('canvas', 'ab-welt');
@@ -418,23 +418,15 @@
         g.drawImage(figur(held.aussehen, z.blick, laeuft && !ruhig.matches ? [0, 1, 0, 2][Math.floor(t / 110) % 4] : 0), Math.round(z.px) - 1 - ox, Math.round(z.py) - 9 - oy);
       } });
       alle.sort((a, b) => a.y - b.y).forEach(x => x.zeichne());
-      // a twinkling star over every undiscovered thing
-      if (z.modus === 'laufen') d.entdeckungen.forEach((e, i) => {
-        if (z.entdeckt.has(i)) return;
-        const r = ruhig.matches ? 3 : Math.round(2.6 + 1.6 * Math.sin(t / 260 + i * 1.7));
-        const X = e.bei[0] * T + 8 - ox, Y = e.bei[1] * T + 2 - oy;
-        const strahlen = (k, dick) => {
-          g.fillRect(X - k, Y - dick, 2 * k + 1, 2 * dick + 1);
-          g.fillRect(X - dick, Y - k, 2 * dick + 1, 2 * k + 1);
-        };
-        g.fillStyle = DUNKEL;
-        strahlen(r + 1, 1);
-        g.fillRect(X - 2, Y - 2, 5, 5);
-        g.fillStyle = '#ffd34d';
-        strahlen(r, 0);
-        g.fillRect(X - 1, Y - 1, 3, 3);
-        g.fillStyle = '#ffffff';
-        g.fillRect(X, Y, 1, 1);
+      // undiscovered things sparkle now and then
+      d.entdeckungen.forEach((e, i) => {
+        if (z.entdeckt.has(i) || ruhig.matches) return;
+        const phase = (t / 1000 + i * 0.7) % 3.2;
+        if (phase > 0.5) return;
+        const X = e.bei[0] * T + 11 - ox, Y = e.bei[1] * T + 2 - oy;
+        g.fillStyle = '#fff6c9';
+        g.fillRect(X - 2, Y, 5, 1);
+        g.fillRect(X, Y - 2, 1, 5);
       });
       const s = szenen.get(z.szene);
       if (s && z.modus === 'laufen') {  // the marker over the next person
@@ -540,7 +532,6 @@
         z.px = z.x * T;
         z.py = z.y * T;
         z.weg = [];
-        zeigeNaehe();
         angekommen();
       }
       weiter();
@@ -562,7 +553,6 @@
         z.x = nx;
         z.y = ny;
         z.weg.shift();
-        zeigeNaehe();
         if (!z.weg.length) angekommen();
       } else {
         z.px += Math.sign(dx) * Math.min(s, Math.abs(dx));
@@ -576,12 +566,11 @@
     }
     function zurPerson(p) {
       const s = szenen.get(z.szene);
-      const dran = s && s.bei === p.id;
-      const treff = dran && s.treff ? s.treff : p.treff;
+      const treff = s.bei === p.id && s.treff ? s.treff : p.treff;
       gehe(treff[0], treff[1], () => {
         const blick = dreheZu([p.x, p.y]);
         if (p.aussehen) p.blick = blick;
-        if (dran) zeigeSzene(s); else zeigeNebenbei(p);
+        if (s.bei === p.id) zeigeSzene(s); else zeigeNebenbei(p);
       });
     }
     function zurEntdeckung(i) {
@@ -622,7 +611,7 @@
       e.preventDefault();
       if (!z || z.modus !== 'laufen' || z.weg.length > 1) return;
       if (!r) {  // Enter: talk to whoever is next to us, otherwise go to the next person
-        const nah = personen.find(p => Math.abs(p.x - z.x) + Math.abs(p.y - z.y) <= 2 && (szenen.get(z.szene) || {}).bei === p.id);
+        const nah = personen.find(p => Math.abs(p.x - z.x) + Math.abs(p.y - z.y) <= 2 && szenen.get(z.szene).bei === p.id);
         const i = d.entdeckungen.findIndex(x => Math.abs(x.bei[0] - z.x) + Math.abs(x.bei[1] - z.y) === 1);
         if (nah) zurPerson(nah); else if (i >= 0) zeigeEntdeckung(i); else hingehen();
         return;
@@ -634,7 +623,7 @@
         else { z.weg = z.weg.length ? [z.weg[0], [nx, ny]] : [[nx, ny]]; z.danach = null; weiter(); }
       } else z.blick = r[0] < 0 ? 'links' : r[0] > 0 ? 'rechts' : r[1] < 0 ? 'oben' : 'unten';
     });
-    const hingehen = () => { if (szenen.has(z.szene)) zurPerson(person(szenen.get(z.szene).bei)); };
+    const hingehen = () => zurPerson(person(szenen.get(z.szene).bei));
 
     // -------- the panel under the world
     function zeigeKopf() {
@@ -654,38 +643,15 @@
       groesse();
       weiter();
     }
-    /** A button for the undiscovered thing next to the figure: on a phone the map is small, and a star is easy to miss. */
-    const naehe = el('span', 'ab-naehe');
-    function zeigeNaehe() {
-      const weit = e => Math.abs(e.bei[0] - z.x) + Math.abs(e.bei[1] - z.y);
-      let nah = -1;
-      d.entdeckungen.forEach((e, i) => { if (!z.entdeckt.has(i) && weit(e) <= 3 && (nah < 0 || weit(e) < weit(d.entdeckungen[nah]))) nah = i; });
-      if (naehe.dataset.i === String(nah)) return;
-      naehe.dataset.i = nah;
-      setze(naehe, nah >= 0 && knopf('ab-knopf ab-zweit', 'Hier glitzert etwas – ansehen', () => zurEntdeckung(nah)));
-    }
-    const offeneRaetsel = () => d.entdeckungen.length - z.entdeckt.size;
     function zeigeAuftrag(zusatz) {
       const s = szenen.get(z.szene);
       modus('laufen');
       zeigeKopf();
-      delete naehe.dataset.i;
-      zeigeNaehe();
-      const steuer = el('p', 'ab-steuer');
-      const stern = offeneRaetsel() ? el('p', 'ab-tipp') : null;
-      if (stern) stern.append(el('b', 'ab-stern', '✦'), ' Sehen Sie einen Stern im Büro? Tippen Sie darauf: Dort steckt ein Geheimnis. ', knopf('ab-link', 'Rätsel lesen', zeigeSuche));
-      if (!s) {  // the day is over, the office stays open for the search
-        cv.setAttribute('aria-label', 'Spielfeld. Der Arbeitstag ist vorbei. Mit den Pfeiltasten gehen, mit Enter etwas ansehen.');
-        steuer.append(naehe, knopf('ab-knopf', 'Zurück zum Ergebnis', zeigeEnde));
-        setze(feld, zusatz, el('p', 'ab-auftrag', offeneRaetsel() ? 'Ihr Arbeitstag ist vorbei. Im Büro ist es jetzt ruhig: Zeit für die Geheimnisse!'
-          : 'Sie haben alle Geheimnisse gefunden. Günther ist stolz auf Sie.'), steuer, stern);
-        return;
-      }
       const p = person(s.bei);
       cv.setAttribute('aria-label', 'Spielfeld. Nächstes Ziel: ' + p.name + '. Mit den Pfeiltasten gehen, mit Enter hingehen und sprechen.');
       setze(feld, zusatz, el('p', 'ab-auftrag', ersetze(s.auftrag)), hilfe(s.id, 0),
-        steuer, el('p', 'ab-tipp', 'Oder tippen Sie auf den Weg: Ihre Figur läuft dorthin.'), stern);
-      steuer.append(knopf('ab-knopf', s.knopf || 'Hingehen: ' + p.name, hingehen), naehe);
+        knopf('ab-knopf', s.knopf || 'Hingehen: ' + p.name, hingehen),
+        el('p', 'ab-tipp', 'Oder klicken Sie auf den Weg: Ihre Figur läuft dorthin. Schauen Sie sich um – manche Dinge haben ein Geheimnis.'));
     }
     function sprecher(p, miene, name) {
       const kopfBild = p.aussehen ? portrait(p.aussehen, miene) : handyBild();
@@ -828,21 +794,6 @@
       setze(feld, k, zurueck());
       zeigeAlles();
     }
-    /** The list of secrets: a riddle for each one, and a button for everyone who gives up. */
-    function zeigeSuche() {
-      modus('reden');
-      const liste = el('ol', 'ab-raetsel');
-      d.entdeckungen.forEach((e, i) => {
-        const li = el('li', z.entdeckt.has(i) ? 'gefunden' : '');
-        if (z.entdeckt.has(i)) li.append(el('strong', '', '✓ ' + e.name));
-        else li.append(el('span', '', e.raetsel), hilfe('suche', i + 1) || '', knopf('ab-link', 'Zeigen', () => { zeigeAuftrag(); zeigeAlles(); zurEntdeckung(i); }));
-        liste.append(li);
-      });
-      setze(feld, el('p', 'ab-urteil', '🔍 Geheimnisse im Büro: ' + z.entdeckt.size + ' von ' + d.entdeckungen.length),
-        el('p', '', 'Wo Sie einen Stern sehen, steckt ein Geheimnis. Tippen Sie darauf, dann geht Ihre Figur hin. Die Rätsel helfen beim Suchen.'),
-        hilfe('suche', 0), liste, zurueck());
-      zeigeAlles();
-    }
     function saetzeListe() {
       const l = el('div', 'ab-saetze');
       z.saetze.forEach(id => l.append(satzKarte(szenen.get(id))));
@@ -870,16 +821,14 @@
       oben.append(b, rede);
       fertig.append(oben);
       if (z.saetze.length) fertig.append(el('p', 'ab-urteil', '🎒 Ihre Sätze zum Mitnehmen'), saetzeListe());
-      const offen = offeneRaetsel();
-      fertig.append(el('p', '', offen ? '🔍 ' + (offen === 1 ? 'Ein Ding im Büro hat' : offen + ' Dinge im Büro haben') + ' noch ein Geheimnis. Möchten Sie noch suchen?' : '🔍 Sie haben alle Geheimnisse gefunden. Günther ist stolz auf Sie.'));
+      const offen = d.entdeckungen.length - z.entdeckt.size;
+      fertig.append(el('p', '', offen ? '🔍 ' + (offen === 1 ? 'Ein Ding im Büro hat' : offen + ' Dinge im Büro haben') + ' noch ein Geheimnis. Finden Sie es beim nächsten Mal?' : '🔍 Sie haben alle Geheimnisse gefunden. Günther ist stolz auf Sie.'));
       const steuer = el('p', 'ab-steuer');
-      if (offen) steuer.append(knopf('ab-knopf', 'Geheimnisse suchen', () => { z.szene = 'ende'; zeigeAuftrag(); zeigeAlles(); }));
-      steuer.append(knopf('ab-knopf' + (offen ? ' ab-zweit' : ''), 'Noch einmal spielen', waehle));
+      steuer.append(knopf('ab-knopf', 'Noch einmal spielen', waehle));
       fertig.append(steuer);
       setze(feld, fertig);
       zeigeAlles();
-      if (z.punkte >= maxPunkte * 0.75 && window.kursKonfetti && !z.gefeiert) window.kursKonfetti(fertig);
-      z.gefeiert = true;
+      if (z.punkte >= maxPunkte * 0.75 && window.kursKonfetti) window.kursKonfetti(fertig);
     }
 
     // -------- start: choose a character

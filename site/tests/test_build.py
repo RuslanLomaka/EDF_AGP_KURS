@@ -653,7 +653,7 @@ karten:
                       "aussehen": {"frisur": "kurz", "haut": "#aaaaaa", "haar": "#111111", "hemd": "#222222", "hose": "#333333"}}],
         "szenen": [{"id": i, "bei": "uwe", "uhr": "8:00", "auftrag": "Gehen Sie.", "text": "Hallo {name}!", "tipp": "Tipp", "merke": "Merke", "satz": "Satz " + i,
                     "antworten": [{"text": f"Antwort {q}", "wirkung": "Oh.", "punkte": q} for q in (2, 1, 0)]} for i in ("eins", "zwei")],
-        "entdeckungen": [{"bei": [2, 2], "name": "Pflanze", "raetsel": "Ich trinke nur Wasser.", "text": "Grün."}],
+        "entdeckungen": [{"bei": [2, 2], "name": "Pflanze", "text": "Grün."}],
     }
 
     def spiel(self, **anders):
@@ -674,7 +674,6 @@ karten:
     def test_43_game_mistakes_fail(self):
         szene = self.SPIEL["szenen"]
         for anders, fehler in ((dict(start=[0, 0]), "nobody can walk there"),
-                               (dict(entdeckungen=[{"bei": [2, 2], "name": "Pflanze", "text": "Grün."}]), "raetsel"),
                                (dict(karte=["WWWWWW", "W....W", "W..?.W", "W....W", "WWWWWW"]), "unknown letters"),
                                (dict(szenen=[szene[0], {**szene[1], "weiter": "eins"}]), "later scene"),
                                (dict(szenen=[szene[0], {**szene[1], "antworten": szene[1]["antworten"][:2]}]), "3 'antworten'"),

@@ -441,7 +441,6 @@ def abenteuer_html(path, block, vorleser=None):
     for e in liste("entdeckungen", 0, 12):
         ort(e.get("bei"), f"entdeckungen: {e.get('name')}")
         txt(e.get("name"), "entdeckungen: 'name'")
-        txt(e.get("raetsel"), "entdeckungen: 'raetsel' (a riddle that helps to find the thing)")
         txt(e.get("text"), "entdeckungen: 'text'")
     d["begehbar"] = BEGEHBAR
 
@@ -850,9 +849,7 @@ def worttipps(path, a, woerter, fertig):
     for h in fertig:
         m = re.search(r'data-abenteuer="([^"]*)"', h)
         if m:
-            spieldaten = json.loads(html.unescape(m.group(1)))
-            funde = len(spieldaten.get("entdeckungen") or [])  # "suche": how to search, then one line per riddle
-            szenen = {"start": 1, **{s["id"]: 3 for s in spieldaten["szenen"]}, **({"suche": funde + 1} if funde else {})}
+            szenen = {"start": 1, **{s["id"]: 3 for s in json.loads(html.unescape(m.group(1)))["szenen"]}}
     texte = {}
     for c in woerter["sprachen"]:
         t = sprachen.get(c)

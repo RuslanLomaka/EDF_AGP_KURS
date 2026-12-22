@@ -1031,13 +1031,6 @@ button[data-u]::after { content: attr(data-u); display: block; width: 100%; font
 .ab-zweit { color: var(--fg); background: transparent; border-color: var(--control); }
 .ab-zweit:hover { background: var(--ton-soft); }
 .ab-steuer { display: flex; flex-wrap: wrap; gap: 0.6rem; }
-.ab-naehe:empty { display: none; }
-.ab-naehe .ab-knopf::before { content: "✦ "; color: #d99a00; }
-.ab-stern { color: #d99a00; }
-.ab-link { min-height: 2.75rem; padding: 0.2rem 0.5rem; font: inherit; font-weight: 700; color: var(--ton); background: none; border: 0; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
-.ab-raetsel { padding-left: 1.5rem; }
-.ab-raetsel li { margin: 0.45rem 0; }
-.ab-raetsel li.gefunden { color: var(--muted); }
 .ab-helden { display: grid; grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr)); gap: 0.7rem; }
 .ab-held { display: grid; justify-items: center; gap: 0.4rem; padding: 0.7rem 0.4rem; font: inherit; font-weight: 700; color: var(--fg); background: var(--ton-soft); border: 2px solid transparent; border-radius: 14px; cursor: pointer; transition: transform 0.15s, border-color 0.15s; }
 .ab-held canvas { grid-area: 1 / 1; width: 6rem; height: 6rem; image-rendering: pixelated; }
