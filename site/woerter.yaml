@@ -51,3 +51,8 @@ knoepfe:
   "Noch einmal spielen": {uk: "Зіграти ще раз", ar: "العب مرة أخرى", fa: "دوباره بازی کنید", tr: "Tekrar oyna", bg: "Играй отново", ro: "Joacă din nou", pl: "Zagraj jeszcze raz", ku: "Careke din bilîze"}
   "Nächste Uhrzeit": {uk: "Наступний час", ar: "الوقت التالي", fa: "ساعت بعدی", tr: "Sonraki saat", bg: "Следващ час", ro: "Ora următoare", pl: "Następna godzina", ku: "Saeta din"}
   "Neue Runde": {uk: "Новий раунд", ar: "جولة جديدة", fa: "دور جدید", tr: "Yeni tur", bg: "Нов рунд", ro: "Rundă nouă", pl: "Nowa runda", ku: "Gera nû"}
+  "Hier glitzert etwas – ansehen": {uk: "Тут щось блищить – подивитися", ar: "شيء يلمع هنا – انظر إليه", fa: "اینجا چیزی برق می‌زند – ببینید", tr: "Burada bir şey parlıyor – bak", bg: "Тук нещо блести – виж", ro: "Aici strălucește ceva – vezi", pl: "Coś tu błyszczy – zobacz", ku: "Li vir tiştek dibiriqe – lê binêre"}
+  "Rätsel lesen": {uk: "Читати загадки", ar: "اقرأ الألغاز", fa: "خواندن معماها", tr: "Bilmeceleri oku", bg: "Прочети гатанките", ro: "Citește ghicitorile", pl: "Czytaj zagadki", ku: "Mamikan bixwîne"}
+  "Zeigen": {uk: "Показати", ar: "أرِني", fa: "نشان بده", tr: "Göster", bg: "Покажи", ro: "Arată", pl: "Pokaż", ku: "Nîşan bide"}
+  "Geheimnisse suchen": {uk: "Шукати секрети", ar: "ابحث عن الأسرار", fa: "جست‌وجوی رازها", tr: "Sırları ara", bg: "Търси тайните", ro: "Caută secretele", pl: "Szukaj tajemnic", ku: "Li razan bigere"}
+  "Zurück zum Ergebnis": {uk: "Назад до результату", ar: "العودة إلى النتيجة", fa: "بازگشت به نتیجه", tr: "Sonuca dön", bg: "Обратно към резултата", ro: "Înapoi la rezultat", pl: "Wróć do wyniku", ku: "Vegere encamê"}

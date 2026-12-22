@@ -75,7 +75,7 @@ dateien:
 
 ## Das Spiel: Ihr erster Arbeitstag {#spiel}
 
-Spielen Sie zuerst, lesen Sie danach. Sie arbeiten heute zum ersten Mal in einer neuen Firma. Wählen Sie eine Figur und sprechen Sie mit den Leuten im Büro. Alle Personen sind erfunden – aber die Sätze können Sie morgen wirklich benutzen.
+Spielen Sie zuerst, lesen Sie danach. Sie arbeiten heute zum ersten Mal in einer neuen Firma. Wählen Sie eine Figur und sprechen Sie mit den Leuten im Büro. Alle Personen sind erfunden – aber die Sätze können Sie morgen wirklich benutzen. Sehen Sie im Büro einen **Stern**? Tippen Sie darauf: Dort steckt ein Geheimnis.
 
 ::: notiz
 **Tipps zum Spiel**
@@ -83,7 +83,7 @@ Spielen Sie zuerst, lesen Sie danach. Sie arbeiten heute zum ersten Mal in einer
 - **Ziel:** ausprobieren, ohne dass etwas passiert. Falsche Antworten sind hier die lustigsten.
 - **So läuft es:** etwa 15 Minuten. Mit der Maus oder dem Finger auf den Weg tippen, die Figur läuft dorthin. Das gelbe Ausrufezeichen zeigt das nächste Ziel. Der Knopf „Hingehen“ macht dasselbe.
 - **Die Uhr zählt:** Wer Herrn Vogel zu lange zuhört, kommt zu spät zur Besprechung und erlebt eine andere Szene. Lassen Sie beide Wege vergleichen.
-- **Sieben Dinge** im Büro haben ein Geheimnis: Kopierer, Pflanze, Kuchen, Kühlschrank, Wanduhr, Regal und Tafel.
+- **Sieben Dinge** im Büro haben ein Geheimnis: Kopierer, Pflanze, Kuchen, Kühlschrank, Wanduhr, Regal und Tafel. Über ihnen blinkt ein Stern. „🔍 Entdeckt“ über dem Spielfeld öffnet zu jedem Ding ein Rätsel. Auch nach dem Feierabend kann man noch suchen.
 - **Typisches Problem:** Jemand klickt nur auf „Weiter“. Fragen Sie: „Lesen Sie mir den Satz aus Ihrer Tasche vor?“
 - **Frage an die Gruppe:** „Welchen Satz nehmen Sie mit nach Hause?“
 :::

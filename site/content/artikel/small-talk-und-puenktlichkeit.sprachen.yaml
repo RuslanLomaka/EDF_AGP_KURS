@@ -1,6 +1,6 @@
 # Translations of small-talk-und-puenktlichkeit.md, made by computer. The German text is the original.
 # kurz: one line per point of "Kurz gesagt". plus: the tips with a star. spiel: per scene of the game
-# [task, rule, phrase] ("auftrag", "merke", "satz" in the .abenteuer.yaml), start: the introduction.
+# [task, rule, phrase] ("auftrag", "merke", "satz" in the .abenteuer.yaml), start: the introduction, suche: how to search and one line per riddle.
 uk:
   kurz:
     - "Small Talk – це коротка легка розмова. Вона каже: «Я доброзичлива людина»."
@@ -22,6 +22,7 @@ uk:
     t-verein: "Старий жарт: якщо зустрічаються троє німців, вони засновують клуб. Це неправда – для зареєстрованого клубу зазвичай потрібно семеро. І все ж їх понад 600 000."
   spiel:
     start: ["Сьогодні Ваш перший день у новій фірмі. Ходіть офісом, розмовляйте з людьми – і прийдіть вчасно на нараду."]
+    suche: ["Де Ви бачите зірку, там є секрет. Натисніть на неї, і Ваша фігура піде туди. Загадки допоможуть шукати.", "У мене часто затор, але я не автомобіль.", "Я не працюю і п’ю тільки воду. І все ж мене тут усі люблять.", "Я буваю тут, лише коли в когось день народження.", "У мені завжди зима, навіть у серпні.", "Я йду цілий день, але завжди вишу на стіні.", "Я тримаю багато папок і ніколи не втомлююся.", "На мені написано, що сьогодні важливо. Сама я читати не вмію."]
     bus: ["Ви стоїте на зупинці. О 8:00 починається Ваша робота. Раптом вібрує телефон.", "Запізнюєтеся? Одразу зателефонуйте. Назвіть причину й новий час і коротко вибачтеся.", "Мій автобус запізнюється. Я прийду приблизно на десять хвилин пізніше."]
     empfang: ["Ви на місці! Зайдіть у фірму й підійдіть до рецепції.", "«Ви легко нас знайшли?» – це початок Small Talk. Відповідайте коротко й привітно і запитайте щось у відповідь.", "Так, дякую. А як Ваші справи?"]
     du: ["В офісі Вам махає колега. Підійдіть до нього й представтеся.", "Якщо Вам пропонують перейти на «ти», погодьтеся й назвіть своє ім’я. Можна також ввічливо залишитися на «Ви».", "Так, залюбки! Дуже приємно."]
@@ -54,6 +55,7 @@ ar:
     t-verein: "نكتة قديمة تقول: إذا التقى ثلاثة ألمان أسّسوا جمعية. هذا غير صحيح، فالجمعية المسجّلة تحتاج عادةً إلى سبعة أعضاء. ومع ذلك يوجد منها أكثر من 600 ألف."
   spiel:
     start: ["اليوم هو يومك الأول في شركة جديدة. تجوّل في المكتب وتحدّث مع الناس، واحضر الاجتماع في الموعد."]
+    suche: ["حيث ترى نجمة يوجد سرّ. اضغط عليها فتذهب شخصيتك إلى هناك. الألغاز تساعدك في البحث.", "عندي ازدحام كثيرًا، لكنني لست سيارة.", "لا أعمل ولا أشرب إلا الماء، ومع ذلك يحبني الجميع هنا.", "أوجد فقط عندما يكون عيد ميلاد أحدهم.", "في داخلي شتاء دائم، حتى في شهر أغسطس.", "أمشي طوال اليوم، لكنني معلّقة دائمًا على الحائط.", "أحمل ملفات كثيرة ولا أتعب أبدًا.", "مكتوب عليّ ما هو مهم اليوم، أما أنا فلا أعرف القراءة."]
     bus: ["أنت في موقف الحافلة. يبدأ عملك الساعة 8. فجأة يهتز هاتفك.", "ستتأخر؟ اتصل فورًا. اذكر السبب والوقت الجديد واعتذر باختصار.", "حافلتي متأخرة. سأصل متأخرًا نحو عشر دقائق."]
     empfang: ["لقد وصلت! ادخل الشركة واذهب إلى الاستقبال.", "«هل وجدتم الطريق بسهولة؟» هي بداية الـ Small Talk. أجب باختصار وبود، ثم اسأل أنت أيضًا.", "نعم، شكرًا. وكيف حال حضرتك؟"]
     du: ["في المكتب يلوّح لك زميل. اذهب إليه وعرّف بنفسك.", "إذا عرض عليك أحد صيغة «du» فقل نعم واذكر اسمك الأول. ويمكنك أيضًا أن تبقى بأدب على صيغة «Sie».", "نعم، بكل سرور! تشرّفنا."]
@@ -86,6 +88,7 @@ fa:
     t-verein: "یک شوخی قدیمی می‌گوید: اگر سه آلمانی به هم برسند، یک انجمن تأسیس می‌کنند. درست نیست؛ برای یک انجمن ثبت‌شده معمولاً هفت عضو لازم است. با این حال بیش از ۶۰۰ هزار انجمن وجود دارد."
   spiel:
     start: ["امروز اولین روز شما در یک شرکت جدید است. در دفتر راه بروید، با آدم‌ها حرف بزنید و سر وقت به جلسه برسید."]
+    suche: ["هر جا ستاره‌ای می‌بینید، رازی هست. روی آن بزنید تا شخصیت شما به آنجا برود. معماها در جست‌وجو کمک می‌کنند.", "من اغلب گیر می‌کنم و راه‌بندان دارم، اما ماشین نیستم.", "کار نمی‌کنم و فقط آب می‌نوشم. با این حال همه اینجا مرا دوست دارند.", "من فقط وقتی هستم که تولد کسی باشد.", "درون من همیشه زمستان است، حتی در ماه اوت.", "تمام روز راه می‌روم و با این حال همیشه به دیوار آویزانم.", "پوشه‌های زیادی را نگه می‌دارم و هرگز خسته نمی‌شوم.", "روی من نوشته شده امروز چه چیزی مهم است. خودم خواندن بلد نیستم."]
     bus: ["شما در ایستگاه هستید. کارتان ساعت ۸ شروع می‌شود. ناگهان گوشی شما می‌لرزد.", "دیر می‌رسید؟ فوراً زنگ بزنید. دلیل و ساعت جدید را بگویید و کوتاه عذرخواهی کنید.", "اتوبوس من تأخیر دارد. حدود ده دقیقه دیرتر می‌رسم."]
     empfang: ["رسیدید! وارد شرکت شوید و به پذیرش بروید.", "«راحت پیدا کردید؟» شروع Small Talk است. کوتاه و دوستانه جواب بدهید و شما هم سؤالی بپرسید.", "بله، ممنون. حال شما چطور است؟"]
     du: ["در دفتر یک همکار برایتان دست تکان می‌دهد. پیش او بروید و خودتان را معرفی کنید.", "اگر کسی «du» را پیشنهاد کرد، قبول کنید و اسم کوچکتان را بگویید. می‌توانید مؤدبانه با «Sie» هم بمانید.", "بله، با کمال میل! خوشوقتم."]
@@ -118,6 +121,7 @@ tr:
     t-verein: "Eski bir şaka: Üç Alman bir araya gelirse dernek kurar. Doğru değil – kayıtlı bir dernek için normalde yedi üye gerekir. Yine de 600.000’den fazla dernek var."
   spiel:
     start: ["Bugün yeni bir şirkette ilk gününüz. Ofiste dolaşın, insanlarla konuşun ve toplantıya zamanında yetişin."]
+    suche: ["Yıldız gördüğünüz yerde bir sır var. Üzerine dokunun, figürünüz oraya gider. Bilmeceler aramanıza yardım eder.", "Sık sık sıkışıklık yaşarım ama araba değilim.", "Çalışmam, sadece su içerim. Yine de burada herkes beni sever.", "Ben yalnızca birinin doğum günü olduğunda varım.", "İçimde her zaman kış vardır, ağustosta bile.", "Bütün gün yürürüm ama hep duvarda asılıyım.", "Çok klasör taşırım ve hiç yorulmam.", "Üzerimde bugün neyin önemli olduğu yazar. Ben ise okuma bilmem."]
     bus: ["Duraktasınız. İşiniz saat 8’de başlıyor. Birden telefonunuz titriyor.", "Geç mi kalıyorsunuz? Hemen arayın. Nedeni ve yeni saati söyleyin, kısaca özür dileyin.", "Otobüsüm gecikti. Yaklaşık on dakika geç geleceğim."]
     empfang: ["Geldiniz! Şirkete girin ve danışmaya gidin.", "“Bizi kolay buldunuz mu?” Small Talk’un başlangıcıdır. Kısa ve güler yüzlü cevap verin, siz de bir şey sorun.", "Evet, teşekkürler. Siz nasılsınız?"]
     du: ["Ofiste bir iş arkadaşınız el sallıyor. Yanına gidin ve kendinizi tanıtın.", "Biri “du” (sen) önerirse kabul edin ve adınızı söyleyin. Nazikçe “siz”de kalabilirsiniz de.", "Evet, memnuniyetle! Tanıştığımıza sevindim."]
@@ -150,6 +154,7 @@ bg:
     t-verein: "Стара шега: срещнат ли се трима германци, основават сдружение. Не е вярно – за регистрирано сдружение обикновено трябват седем души. Въпреки това има повече от 600 000."
   spiel:
     start: ["Днес е първият ви ден в нова фирма. Разходете се из офиса, говорете с хората и отидете навреме на съвещанието."]
+    suche: ["Където видите звезда, има тайна. Докоснете я и Вашата фигура отива там. Гатанките помагат при търсенето.", "Често имам задръстване, но не съм кола.", "Не работя и пия само вода. Въпреки това всички тук ме харесват.", "Има ме само когато някой има рожден ден.", "В мен винаги е зима, дори през август.", "Вървя цял ден, а все вися на стената.", "Нося много папки и никога не се уморявам.", "На мен пише какво е важно днес. Аз самата не мога да чета."]
     bus: ["Вие сте на спирката. Работата ви започва в 8 часа. Изведнъж телефонът ви бръмчи.", "Закъснявате? Обадете се веднага. Кажете причината и новия час и се извинете кратко.", "Автобусът ми закъснява. Ще дойда около десет минути по-късно."]
     empfang: ["Пристигнахте! Влезте във фирмата и отидете на рецепцията.", "„Лесно ли ни намерихте?“ е началото на Small Talk. Отговорете кратко и любезно и задайте и вие въпрос.", "Да, благодаря. А вие как сте?"]
     du: ["В офиса ви маха колега. Отидете при него и се представете.", "Ако някой ви предложи „ти“, съгласете се и кажете малкото си име. Може и учтиво да останете на „Вие“.", "Да, с удоволствие! Приятно ми е."]
@@ -182,6 +187,7 @@ ro:
     t-verein: "O glumă veche spune: dacă se întâlnesc trei germani, înființează o asociație. Nu e adevărat – pentru o asociație înregistrată e nevoie, de regulă, de șapte membri. Și totuși există peste 600.000."
   spiel:
     start: ["Astăzi este prima dumneavoastră zi într-o firmă nouă. Plimbați-vă prin birou, vorbiți cu oamenii și ajungeți la timp la ședință."]
+    suche: ["Unde vedeți o stea, se ascunde un secret. Atingeți-o și personajul merge acolo. Ghicitorile vă ajută să căutați.", "Am des blocaje, dar nu sunt mașină.", "Nu lucrez și beau doar apă. Și totuși toți mă plac aici.", "Exist doar când e ziua cuiva.", "În mine e mereu iarnă, chiar și în august.", "Merg toată ziua și totuși stau mereu pe perete.", "Duc multe dosare și nu obosesc niciodată.", "Pe mine scrie ce e important astăzi. Eu însămi nu știu să citesc."]
     bus: ["Sunteți în stație. Munca începe la ora 8. Deodată vibrează telefonul.", "Întârziați? Sunați imediat. Spuneți motivul și ora nouă și cereți-vă scurt scuze.", "Autobuzul meu întârzie. Ajung cu aproximativ zece minute mai târziu."]
     empfang: ["Ați ajuns! Intrați în firmă și mergeți la recepție.", "„Ne-ați găsit ușor?” este începutul unui Small Talk. Răspundeți scurt și prietenos și puneți și dumneavoastră o întrebare.", "Da, mulțumesc. Și dumneavoastră ce mai faceți?"]
     du: ["În birou vă face cu mâna un coleg. Mergeți la el și prezentați-vă.", "Dacă cineva vă propune „tu”, acceptați și spuneți prenumele. Puteți rămâne politicos și la „dumneavoastră”.", "Da, cu plăcere! Mă bucur."]
@@ -214,6 +220,7 @@ pl:
     t-verein: "Stary żart: gdy spotka się trzech Niemców, zakładają stowarzyszenie. To nieprawda – do zarejestrowanego stowarzyszenia potrzeba zwykle siedmiu osób. A jednak jest ich ponad 600 000."
   spiel:
     start: ["Dziś jest twój pierwszy dzień w nowej firmie. Chodź po biurze, rozmawiaj z ludźmi i przyjdź punktualnie na zebranie."]
+    suche: ["Tam, gdzie widać gwiazdkę, kryje się tajemnica. Dotknij jej, a postać tam pójdzie. Zagadki pomagają szukać.", "Często mam zator, ale nie jestem samochodem.", "Nie pracuję i piję tylko wodę. A jednak wszyscy mnie tu lubią.", "Jestem tu tylko wtedy, gdy ktoś ma urodziny.", "We mnie zawsze jest zima, nawet w sierpniu.", "Chodzę cały dzień, a jednak zawsze wiszę na ścianie.", "Dźwigam wiele segregatorów i nigdy się nie męczę.", "Jest na mnie napisane, co dziś jest ważne. Sama nie umiem czytać."]
     bus: ["Stoisz na przystanku. Praca zaczyna się o 8. Nagle wibruje telefon.", "Spóźniasz się? Od razu zadzwoń. Podaj powód i nową godzinę i krótko przeproś.", "Mój autobus ma opóźnienie. Przyjdę około dziesięciu minut później."]
     empfang: ["Jesteś na miejscu! Wejdź do firmy i zgłoś się w recepcji.", "„Łatwo było do nas trafić?” to początek Small Talku. Odpowiedz krótko i miło i też o coś zapytaj.", "Tak, dziękuję. A co u Pani słychać?"]
     du: ["W biurze macha do ciebie kolega. Podejdź i przedstaw się.", "Jeśli ktoś proponuje ci „ty”, zgódź się i podaj swoje imię. Możesz też uprzejmie zostać przy „Pan/Pani”.", "Tak, chętnie! Miło mi."]
@@ -246,6 +253,7 @@ ku:
     t-verein: "Henekeke kevn dibêje: Eger sê alman hevdu bibînin, komeleyekê ava dikin. Ne rast e – ji bo komeleyeke qeydkirî bi gelemperî heft endam lazim in. Dîsa jî zêdetirî 600.000 komele hene."
   spiel:
     start: ["Îro roja we ya yekem li şirketeke nû ye. Di ofîsê de bigerin, bi mirovan re biaxivin û di wextê xwe de biçin civînê."]
+    suche: ["Li ku hûn stêrkekê dibînin, li wir razek heye. Pê lê bikin, fîgura we diçe wir. Mamik di lêgerînê de alîkar in.", "Gelek caran li cem min qerebalix çêdibe, lê ez ne erebe me.", "Ez naxebitim û tenê avê vedixwim. Dîsa jî li vir her kes ji min hez dike.", "Ez tenê dema rojbûna kesekî hebe heme.", "Di nava min de her tim zivistan e, di Tebaxê de jî.", "Ez tevahiya rojê dimeşim, lê her tim bi dîwêr ve me.", "Ez gelek dosyeyan hildigirim û qet nawestim.", "Li ser min tiştên îro girîng nivîsandî ne. Ez bi xwe nikarim bixwînim."]
     bus: ["Hûn li rawestgehê ne. Karê we saet 8 dest pê dike. Ji nişka ve telefona we dilerize.", "Hûn dereng dimînin? Tavilê telefon bikin. Sedem û saeta nû bibêjin û bi kurtî lêborînê bixwazin.", "Otobusa min dereng maye. Ez ê bi qasî deh deqeyan derengtir bêm."]
     empfang: ["Hûn gihîştin! Bikevin şirketê û biçin resepsiyonê.", "“We em bi hêsanî dîtin?” destpêka Small Talkê ye. Kurt û dostane bersiv bidin û hûn jî bipirsin.", "Erê, spas. Û hûn çawa ne?"]
     du: ["Li ofîsê hevkarek destê xwe ji we re hildide. Biçin cem wî û xwe bidin nasîn.", "Eger kesek “tu” pêşniyar bike, bibêjin erê û navê xwe yê pêşîn bibêjin. Hûn dikarin bi rêzdarî li ser “hûn” jî bimînin.", "Erê, bi kêfxweşî! Ez kêfxweş bûm."]

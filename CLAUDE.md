@@ -263,7 +263,9 @@ drawn in code: no image files, no copy of an existing game. A ` ```abenteuer ` b
 `datei: <slug>.abenteuer.yaml`; the file next to the article holds the content, `abenteuer_html` in `build.py` checks it.
 - `karte`: rows of letters, one tile each (`maleWelt` draws them; people walk on `BEGEHBAR`). Places are `[column, row]`
   from 0. `helden` (choice of figure), `personen` (`steht`, `treff` = where the player stops, `nebenbei` = small talk
-  outside a scene), `stufen` (levels from `ab` points), `entdeckungen` (hidden jokes and facts to tap).
+  outside a scene), `stufen` (levels from `ab` points), `entdeckungen` (hidden jokes
+  and facts: a star twinkles over each; `raetsel` is the riddle in the list behind "🔍 Entdeckt"; after the last scene the
+  search can go on).
 - `szenen`: one talk each, with `uhr`, `auftrag`, `text`, three `antworten` worth 2, 1 and 0 points, each with a
   `wirkung`; `tipp` after a weak answer, `merke` (the rule), `satz` (the phrase the learner collects), optional `weiter`,
   `plaetze`, `treff`, `knopf`, `laune`. `{name}`, `{vorname}`, `{anrede}` stand for the chosen figure.

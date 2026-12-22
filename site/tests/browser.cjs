@@ -157,6 +157,17 @@ async function verteilt(liste, n, tu) {  // n pages at the same time
         await p.locator('.ab-steuer .ab-knopf', { hasText: 'Weiter' }).click();
       }
       await p.locator('.ab-ergebnis').waitFor({ timeout: 4000 });
+      if (!sammeln && d.entdeckungen.length) {  // the search goes on after the last scene: the riddle list leads to every secret
+        await p.getByRole('button', { name: 'Geheimnisse suchen' }).click();
+        for (const e of d.entdeckungen) {
+          await p.locator('.ab-zahl', { hasText: 'Entdeckt' }).click();
+          await p.getByRole('button', { name: 'Zeigen' }).first().click();
+          await p.locator('.ab-fund', { hasText: e.name }).waitFor({ timeout: 4000 });
+          await p.getByRole('button', { name: 'Weiterspielen' }).click();
+        }
+        await p.locator('.ab-zahl', { hasText: d.entdeckungen.length + '/' + d.entdeckungen.length }).waitFor({ timeout: 2000 });
+        await p.getByRole('button', { name: 'Zurück zum Ergebnis' }).click();
+      }
       await c.close();
     };
     await Promise.all([spielen(PC, [2], true), spielen(PHONE, [0, 2], false)]).catch(e => fehler.push(s.url + ' game: ' + e.message.split('\n')[0]));
