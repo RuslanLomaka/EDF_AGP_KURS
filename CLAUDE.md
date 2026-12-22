@@ -257,7 +257,7 @@ front matter.
 - Slugs carry no part numbers: the order may change, URLs may not.
 - Current series: "Rund um die Kündigung" (Arbeitsrecht, 3 parts), "Eine Firma gründen" (Selbstständigkeit, 5 parts),
   "Bildung in Deutschland" (Bildung & Beruf, 2 parts: bildungswege → ausbildung-anerkennung-foerderung);
-  the upcoming overview "Das Bildungssystem in Deutschland" becomes part 1 and moves these to parts 2 and 3).
+  the upcoming overview "Das Bildungssystem in Deutschland" becomes part 1 and moves these to parts 2 and 3.
 - **Running case:** `::: fall` boxes tell one invented person's story across pages ("Der Fall Frau K.", 4 parts:
   abmahnung → kuendigungsschutz → kuendigung-einfach-erklaert → lesson ki-im-alltag), each with an anchor
   `<p id="fall-frau-k"></p>`, a question in `<details>` and a link to the next part.
