@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="t" font-family="Arial, Helvetica, sans-serif">
+<title id="t">Das Haus der Bildung: Kita, Grundschule, weiterführende Schule, Ausbildung oder Studium, Weiterbildung</title>
+<rect width="400" height="400" fill="#ffffff"/>
+<text x="200" y="26" font-size="20" fill="#161a2e" text-anchor="middle" font-weight="bold">Das Haus der Bildung</text>
+<path d="M70 116 L225 42 L380 116 Z" fill="#f8dcd8" stroke="#b42318" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="225" y="86" font-size="17" fill="#b42318" text-anchor="middle" font-weight="bold">Weiterbildung</text>
+<text x="225" y="106" font-size="15" fill="#161a2e" text-anchor="middle">das ganze Leben lang</text>
+<rect x="85" y="116" width="280" height="62" fill="#ffffff" stroke="#1f4e79" stroke-width="2.5"/>
+<rect x="85" y="116" width="140" height="62" fill="#dff3e4" stroke="#15803d" stroke-width="2.5"/><rect x="225" y="116" width="140" height="62" fill="#e8f0f8" stroke="#1f4e79" stroke-width="2.5"/>
+<rect x="211" y="143" width="28" height="35" fill="#ffffff" stroke="#5b6672" stroke-width="2"/><circle cx="233" cy="161" r="2" fill="#5b6672"/>
+<text x="148" y="144" font-size="17" fill="#15803d" text-anchor="middle" font-weight="bold">Ausbildung</text>
+<text x="148" y="165" font-size="15" fill="#161a2e" text-anchor="middle">mit Vertrag</text>
+<text x="302" y="144" font-size="17" fill="#1f4e79" text-anchor="middle" font-weight="bold">Studium</text>
+<text x="302" y="165" font-size="15" fill="#161a2e" text-anchor="middle">an der Uni</text>
+<rect x="85" y="178" width="280" height="62" fill="#fff3dc" stroke="#8a5a00" stroke-width="2.5"/>
+<text x="225" y="206" font-size="17" fill="#8a5a00" text-anchor="middle" font-weight="bold">Weiterführende Schule</text>
+<text x="225" y="227" font-size="15" fill="#161a2e" text-anchor="middle">ab Klasse 5, mit Abschluss</text>
+<rect x="85" y="240" width="280" height="62" fill="#fff3dc" stroke="#8a5a00" stroke-width="2.5"/>
+<text x="225" y="268" font-size="17" fill="#8a5a00" text-anchor="middle" font-weight="bold">Grundschule</text>
+<text x="225" y="289" font-size="15" fill="#161a2e" text-anchor="middle">meistens Klasse 1 bis 4</text>
+<rect x="85" y="302" width="280" height="62" fill="#f3e8fb" stroke="#7e3fa8" stroke-width="2.5"/>
+<text x="225" y="330" font-size="17" fill="#7e3fa8" text-anchor="middle" font-weight="bold">Kita</text>
+<text x="225" y="351" font-size="15" fill="#161a2e" text-anchor="middle">bis etwa 6 Jahre, freiwillig</text>
+<rect x="98" y="312" width="22" height="26" rx="2" fill="#fff3c4" stroke="#8a5a00" stroke-width="1.5"/><path d="M109 312v26M98 325h22" stroke="#8a5a00" stroke-width="1"/>
+<rect x="330" y="312" width="22" height="26" rx="2" fill="#fff3c4" stroke="#8a5a00" stroke-width="1.5"/><path d="M341 312v26M330 325h22" stroke="#8a5a00" stroke-width="1"/>
+<path d="M66 182 h-14 v114 h14" fill="none" stroke="#8a5a00" stroke-width="3"/>
+<g transform="translate(38 239) rotate(-90)"><text x="0" y="0" font-size="17" fill="#8a5a00" text-anchor="middle" font-weight="bold">Schulpflicht</text></g>
+<path d="M20 364 H390" stroke="#15803d" stroke-width="5" stroke-linecap="round"/>
+<text x="205" y="388" font-size="15" fill="#5b6672" text-anchor="middle">In jedem Bundesland ein bisschen anders</text>
+</svg>

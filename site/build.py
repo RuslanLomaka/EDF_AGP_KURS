@@ -325,7 +325,7 @@ def karten_html(path, d):
 # Things: c counter, M desk, S chair, t table, K kitchen, Q fridge, B birthday cake, R shelf, P plant, C copier,
 # H bus stop, b bicycle, A tree, L lamp.
 BEGEHBAR = ".,:pgD"
-KACHELN = set(BEGEHBAR + "s#WFUwcMStKQBRPCHbAL")
+KACHELN = set(BEGEHBAR + "s#WFUwTcMStKQBRPCHbALkeGy")
 FRISUREN = {"kurz", "lang", "locken", "dutt", "glatze", "tuch"}
 
 
@@ -354,6 +354,13 @@ def abenteuer_html(path, block, vorleser=None):
         fail(quelle, "must be 'key: value' lines")
     for key in ("titel", "einleitung"):
         txt(d.get(key), f"'{key}'")
+    if d.get("wetter", "regen") not in ("regen", "schnee"):
+        fail(quelle, "'wetter' must be regen or schnee")
+    ende = d.get("ende")
+    if not isinstance(ende, dict):
+        fail(quelle, "'ende' needs titel (headline at the end), ort (e.g. \"im Büro\") and alle (all secrets found)")
+    for key in ("titel", "ort", "alle"):
+        txt(ende.get(key), f"ende: '{key}'")
     karte = d.get("karte")
     if not isinstance(karte, list) or len(karte) < 5 or not all(isinstance(z, str) and len(z) == len(karte[0]) for z in karte):
         fail(quelle, "'karte' needs at least 5 rows of the same length")
@@ -443,6 +450,27 @@ def abenteuer_html(path, block, vorleser=None):
         txt(e.get("name"), "entdeckungen: 'name'")
         txt(e.get("text"), "entdeckungen: 'text'")
     d["begehbar"] = BEGEHBAR
+
+    # every scene and every discovery can be reached on foot from the start
+    def erreichbar(steht):
+        frei = lambda x, y: 0 <= y < len(karte) and 0 <= x < len(karte[0]) and karte[y][x] in BEGEHBAR and (x, y) not in steht
+        offen, da = [tuple(d["start"])], {tuple(d["start"])}
+        while offen:
+            x, y = offen.pop()
+            neu = {n for n in ((x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)) if frei(*n)} - da
+            da |= neu
+            offen += neu
+        return da
+    steht = {pid: tuple(p["steht"]) for pid, p in personen.items() if "aussehen" in p}
+    for i, s in enumerate(szenen):
+        steht.update({pid: tuple(o) for pid, o in (s.get("plaetze") or {}).items()})
+        da = erreichbar(set(steht.values()))
+        if tuple(s.get("treff") or personen[s["bei"]]["treff"]) not in da:
+            fail(quelle, f"scene '{s['id']}': nobody can walk to {personen[s['bei']]['name']}, the way is blocked")
+        for e in d["entdeckungen"] if i == 0 else []:
+            x, y = e["bei"]
+            if not {(x, y + 1), (x - 1, y), (x + 1, y), (x, y - 1)} & da:
+                fail(quelle, f"entdeckungen: nobody can get close to {e['name']}")
 
     held = d["helden"][0]
     def lesbar(t):

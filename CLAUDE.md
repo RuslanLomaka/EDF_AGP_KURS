@@ -50,6 +50,7 @@ materials/bewerbungshelfer/   lesson 2: Go source of the Windows program (progra
 materials/vorstellungsgespraech/  printouts of the article on job interviews; generator/erstellen.cjs rebuilds them
 materials/feedback/           forms of the article on feedback; generator/erstellen.cjs rebuilds them
 materials/small-talk/         cards of the article on small talk; generator/erstellen.cjs rebuilds them
+materials/bildungssystem/     form of the lesson on the education system; generator/erstellen.cjs rebuilds it
 entwuerfe/                    own-words notes on handouts not yet turned into articles (not published)
 deploy/                       compose.yaml + nginx.conf for the web server on the Pi
 .github/workflows/deploy.yml  build on every push, deploy from main
@@ -258,13 +259,15 @@ the hands: five random times per round.
 `[Words in square brackets]` become gaps to fill in; equal gaps fill each other. What is typed is copied, never stored or
 sent. After copying, a prompt shows links to several AIs. Without JavaScript the text is there as it is.
 
-**The game** (`abenteuer.js`; pilot: `small-talk-und-puenktlichkeit`). A small role-playing game in own pixel graphics,
+**The game** (`abenteuer.js`; in `small-talk-und-puenktlichkeit` and `bildungssystem`). A small role-playing game in own pixel graphics,
 drawn in code: no image files, no copy of an existing game. A ` ```abenteuer ` block holds one line,
 `datei: <slug>.abenteuer.yaml`; the file next to the article holds the content, `abenteuer_html` in `build.py` checks it.
 - `karte`: rows of letters, one tile each (`maleWelt` draws them; people walk on `BEGEHBAR`). Places are `[column, row]`
   from 0. `helden` (choice of figure), `personen` (`steht`, `treff` = where the player stops, `nebenbei` = small talk
   outside a scene), `stufen` (levels from `ab` points), `entdeckungen` (hidden jokes and facts to tap;
   they only sparkle briefly, on purpose: finding them is part of the fun, so no hints or markers).
+- `ende`: the texts of the last screen (`titel`, `ort`, `alle`). `wetter: schnee` lets it snow outside (default: rain); it always
+  falls on the first five columns. `klein: true` in `aussehen` draws a child.
 - `szenen`: one talk each, with `uhr`, `auftrag`, `text`, three `antworten` worth 2, 1 and 0 points, each with a
   `wirkung`; `tipp` after a weak answer, `merke` (the rule), `satz` (the phrase the learner collects), optional `weiter`,
   `plaetze`, `treff`, `knopf`, `laune`. `{name}`, `{vorname}`, `{anrede}` stand for the chosen figure.
@@ -347,8 +350,7 @@ front matter.
   within the series. Lists keep the parts together; topic pages show series first.
 - Slugs carry no part numbers: the order may change, URLs may not.
 - Current series: "Rund um die Kündigung" (Arbeitsrecht, 3 parts), "Eine Firma gründen" (Selbstständigkeit, 5 parts),
-  "Bildung in Deutschland" (Bildung & Beruf, 2 parts: bildungswege → ausbildung-anerkennung-foerderung);
-  the upcoming overview "Das Bildungssystem in Deutschland" becomes part 1 and moves these to parts 2 and 3.
+  "Bildung in Deutschland" (Bildung & Beruf, 3 parts: bildungssystem → bildungswege → ausbildung-anerkennung-foerderung).
 - **Running case:** `::: fall` boxes tell one invented person's story across pages ("Der Fall Frau K.", 4 parts:
   abmahnung → kuendigungsschutz → kuendigung-einfach-erklaert → lesson ki-im-alltag), each with an anchor
   `<p id="fall-frau-k"></p>`, a question in `<details>` and a link to the next part.
@@ -374,7 +376,7 @@ front matter.
   "Am Handy oder PC" (own copy in Google Drive, Google account needed), followed by step-by-step instructions.
   Printouts only for reading or cutting out stay PDF only, under "Nur zum Ausdrucken". The masters live in the owner's
   Drive folder "Compi Dompi GmbH", one subfolder per topic ("Vorstellungsgespräch – Vorlagen",
-  "Kommunikation im Job – Vorlagen"): inherited sharing is off (course members are editors of the parent folder),
+  "Kommunikation im Job – Vorlagen", "Bildungssystem – Vorlagen"): inherited sharing is off (course members are editors of the parent folder),
   anyone with the link can view, only the owner edits. Change a master there, not
   by re-creating it, so the links stay the same; keep the PDF in `materials/` in step with it.
 

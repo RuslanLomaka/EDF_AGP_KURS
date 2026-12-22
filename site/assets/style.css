@@ -730,6 +730,11 @@ html.ampel-offen { overflow: hidden; }
   html:has(.schnellnav) { scroll-padding-bottom: calc(var(--schnellnav-h, 5rem) + 0.8rem); }
   body:has(.schnellnav) .hinweis-dialog { bottom: calc(var(--schnellnav-h, 5rem) + 0.6rem); }
 }
+@media (max-width: 30rem) {
+  /* 15 or 16 sections: eight in a row, so that the bar needs two rows on a phone, not three */
+  .schnellnav:not(:has(.ampel-knopf:not([hidden]))) ol:has(li:nth-child(15)):not(:has(li:nth-child(17))) { grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 0.25rem 0.1rem; }
+  .schnellnav:not(:has(.ampel-knopf:not([hidden]))) ol:has(li:nth-child(15)):not(:has(li:nth-child(17))) .nr { min-width: 0; width: 100%; max-width: 2.75rem; padding: 0; }
+}
 @media (min-width: 80rem) {
   html:not(.tafel) .schnellnav { position: fixed; top: 5.5rem; left: max(1rem, calc(50% - 23rem - 15rem)); width: 13.5rem; max-height: calc(100vh - 7rem); overflow-y: auto; }
   html:not(.tafel) .schnellnav li { margin: 0.1rem 0; }
@@ -988,6 +993,7 @@ button.karte:not(.offen) { background: repeating-linear-gradient(45deg, var(--to
 .hilfesprache label { font-weight: 700; margin-right: 0.4rem; }
 .hilfesprache select { min-height: 2.75rem; padding: 0.3rem 0.7rem; font: inherit; font-weight: 600; color: var(--fg); background: var(--bg); border: 1.5px solid var(--control); border-radius: 12px; }
 .wort, .wort-muster { text-decoration: underline dotted 2px var(--ton); text-underline-offset: 0.22em; cursor: help; }
+.ganz, th .wort { white-space: nowrap; }  /* short words in narrow table columns stay in one piece */
 .plus, .plus-muster { background: linear-gradient(transparent 74%, var(--mark) 74%); cursor: help; }
 .plus::after, .plus-muster::after { content: "\202F★"; font-size: 0.7em; vertical-align: 0.35em; color: var(--erg-line); }
 .wort-muster, .plus-muster { cursor: default; }

@@ -1,0 +1,267 @@
+# Translations of bildungssystem.md, made by computer. The German text is the original.
+# kurz: one line per point of "Kurz gesagt". plus: the tips with a star. spiel: per scene of the game
+# [task, rule, phrase] ("auftrag", "merke", "satz" in the .abenteuer.yaml), start: the introduction.
+uk:
+  kurz:
+    - "Шлях майже всюди однаковий: дитячий садок → початкова школа → середня школа → професійне навчання або університет → підвищення кваліфікації. Деталі кожна федеральна земля визначає сама."
+    - "Навчання в школі обов’язкове для всіх дітей – зазвичай з того року, коли дитині виповнюється шість."
+    - "Шкільні оцінки: 1 – найкраща, 6 – найгірша."
+    - "Під час дуального навчання Ви вчитеся на підприємстві та в професійній школі – і отримуєте за це гроші."
+    - "У державних університетах навчання зазвичай безоплатне. Ви сплачуєте лише внесок за кожен семестр."
+    - "Жоден шлях не є глухим кутом: можна змінити школу, отримати атестат пізніше й навіть вчитися в університеті без Abitur."
+    - "З п’ятьма готовими запитами до штучного інтелекту Ви зрозумієте листи зі школи, потренуєте розмови й знайдете власний шлях."
+  plus:
+    t-laender: "Кожна федеральна земля має свої правила, свої навчальні плани й свої шкільні канікули. Хто переїжджає з дітьми з Кіля до Мюнхена, трохи знайомиться з новою країною."
+    t-kindergarten: "Цю назву дав Фрідріх Фребель 1840 року своєму будинку для малят у Тюрингії. Слово зробило кар’єру: англійською теж кажуть «kindergarten»."
+    t-ferien: "«Моя дитина хворіла. На авіаційну гарячку». Таке вчителі чують щороку перед літніми канікулами. Але дешевий квиток – не причина пропускати школу. Це може навіть коштувати грошей."
+    t-schultuete: "Звичай походить із Саксонії та Тюрингії. Один хлопчик отримав там такий кульок ще близько 1781 року. Пізніше він написав: думав, що тепер так буде щодня. Другого дня він був дуже розчарований."
+    t-sitzen: "Стілець тут ні до чого: інші переходять у наступний клас, а ти «залишаєшся сидіти» в старому. Неприємно, але не кінець світу."
+    t-berufe: "Стільки професій в офіційному списку 2026 року – від кравчині до майстра з ремонту велосипедів і мотоциклів. Можна навіть навчитися будувати органи, видувати скло чи робити іграшки."
+    t-semester: "Офіційно це «час без лекцій». Не дуже схоже на пляж – і це, на жаль, правда: багато хто тоді складає іспити, пише роботи або працює."
+    t-meister: "У Німеччині майстер офіційно стоїть на тому самому рівні, що й бакалавр з університету. Тому можна казати також «Bachelor Professional»."
+    t-urlaub: "Багато хто просто не знає про це право. Запитайте у виробничій раді або у відділі кадрів: «Чи є у нас Bildungsurlaub?» Залежно від землі є навіть визнані курси мов, йоги чи кулінарії."
+    t-stuhl: "Стільці зроблено для дітей. Через 90 хвилин усі батьки добре розуміють, чому дитина на шостому уроці вже не може сидіти спокійно."
+  spiel:
+    start: ["Сьогодні в Домі освіти день відчинених дверей. У Вас чотири запитання: для племінниці Мії, племінника Луки, сусідки Дани – і для себе. Ходіть із кімнати в кімнату й шукайте відповіді."]
+    schulpflicht: ["Ви стоїте перед Домом освіти. Іде сніг. Раптом вібрує телефон.", "Навчання в школі обов’язкове зазвичай з того року, коли дитині виповнюється шість. Заздалегідь запитайте в початковій школі про запис.", "Коли мені треба записати дитину?"]
+    grundschule: ["Спершу Мія: зайдіть у першу кімнату, до початкової школи.", "Чесно розкажіть школі, якими мовами говорить Ваша дитина. Запитайте про допомогу з німецькою.", "Чи є в школі допомога з вивченням німецької?"]
+    ganztag: ["Пані Амзель має ще одне запитання про Мію.", "Ganztag означає: дитина може залишатися в школі й після обіду. Діти, які пішли в перший клас із серпня 2026 року, мають на це право.", "Чи є місце в групі подовженого дня?"]
+    note: ["Тепер Ваш племінник Лука, четвертий клас. У другій кімнаті чекає його вчитель.", "У Німеччині 1 – найкраща оцінка, а 6 – найгірша. Запитайте також, як дитині ведеться в класі.", "Як справи в моєї дитини в класі?"]
+    schulwahl: ["Пан Окафор хоче ще поговорити про наступну школу Луки.", "Обговоріть зі школою наступний крок. Запитайте про рекомендацію та чи зможе дитина пізніше змінити школу.", "Що Ви порадите? І чи зможе моя дитина пізніше змінити школу?"]
+    luca: ["Ой. Лука сидить у глибині кімнати й дивиться на свої черевики. Підійдіть до нього.", "Жоден шкільний шлях не є глухим кутом: після кожного атестата є наступний крок. Запитайте й саму дитину, чого вона хоче.", "А яка школа подобається тобі?"]
+    ausbildung: ["Тепер Ваша сусідка Дана, 17 років. Вона любить ремонтувати лампи. У великій залі стоїть одна фірма.", "Дуальне навчання: Ви вчитеся на підприємстві та в професійній школі. За це щомісяця отримуєте гроші.", "Чи можна мені спершу пройти у Вас практику?"]
+    studium: ["Дана думає також про університет. Запитайте в третій кімнаті.", "Вчитися в університеті можна й без Abitur: наприклад, з професійною освітою та кількома роками роботи або зі званням майстра.", "Чи можу я вчитися в університеті без Abitur?"]
+    beratung: ["Тепер Ви! За останнім столом у залі – консультація з навчання для дорослих.", "Ваш досвід важливий. Розкажіть на консультації все, чого Ви навчилися й де працювали, і запитайте про визнання диплома.", "Чи можу я визнати тут свій диплом?"]
+    vhs: ["Пані Петрович каже: «Запитайте одразу поруч, у народному університеті (Volkshochschule)!»", "Дорослі в Німеччині вчаться все життя. Запитуйте про час, рівень і ціну – і завжди про знижку.", "Чи є знижка?"]
+    elternabend: ["На всі запитання є відповіді! Дорогою до виходу Вам ще раз махає пані Амзель.", "На батьківських зборах батьки й учителі говорять про клас. Діти залишаються вдома. Приходьте й запитуйте!", "Коли наступні батьківські збори?"]
+ar:
+  kurz:
+    - "الطريق متشابه في كل مكان تقريبًا: روضة ← مدرسة ابتدائية ← مدرسة ثانوية ← تدريب مهني أو جامعة ← تعليم مستمر. أما التفاصيل فتحددها كل ولاية بنفسها."
+    - "التعليم إلزامي: على كل الأطفال الذهاب إلى المدرسة، غالبًا من السنة التي يبلغون فيها السادسة."
+    - "في العلامات المدرسية: 1 هي الأفضل و6 هي الأسوأ."
+    - "في التدريب المهني المزدوج تتعلّم في الشركة وفي المدرسة المهنية، وتحصل على راتب مقابل ذلك."
+    - "في الجامعات الحكومية لا توجد غالبًا رسوم دراسية، بل مبلغ يُدفع كل فصل فقط."
+    - "لا يوجد طريق مسدود: يمكن تغيير المدرسة، والحصول على الشهادة لاحقًا، وحتى الدراسة في الجامعة بدون Abitur."
+    - "بخمسة طلبات جاهزة للذكاء الاصطناعي تفهم رسائل المدرسة وتتدرّب على الحديث وتجد طريقك."
+  plus:
+    t-laender: "لكل ولاية قواعدها ومناهجها وعطلها المدرسية. من ينتقل مع أطفاله من كيل إلى ميونخ يتعرّف قليلًا على بلد جديد."
+    t-kindergarten: "أطلق فريدريش فروبل هذا الاسم عام 1840 على بيته للأطفال الصغار في تورينغن. ونجحت الكلمة كثيرًا: في الإنجليزية أيضًا يقولون «kindergarten»."
+    t-ferien: "«كان طفلي مريضًا بحمّى الطيران». هذا ما يسمعه المعلمون كل سنة قبل العطلة الصيفية. لكن التذكرة الرخيصة ليست سببًا للغياب، وقد يكلّف ذلك مالًا."
+    t-schultuete: "العادة من ساكسونيا وتورينغن. حصل صبي هناك على قمع حلوى منذ نحو عام 1781. وكتب لاحقًا أنه ظنّ أنه سيحصل على واحد كل يوم. في اليوم الثاني كان محبطًا جدًا."
+    t-sitzen: "لا علاقة للأمر بالكرسي: ينتقل الآخرون إلى الصف التالي و«تبقى جالسًا» في الصف القديم. ليس جميلًا، لكنه ليس نهاية العالم."
+    t-berufe: "هذا عدد المهن في القائمة الرسمية لعام 2026، من الخياطة إلى تصليح الدراجات. ويمكن أيضًا تعلّم بناء آلة الأرغن أو نفخ الزجاج أو صناعة الألعاب."
+    t-semester: "اسمها الرسمي «الوقت الخالي من المحاضرات». لا يبدو ذلك مثل الشاطئ، وهو للأسف صحيح: كثيرون يقدّمون فيها الامتحانات أو يكتبون الأبحاث أو يعملون."
+    t-meister: "شهادة المعلّم المهني (Meister) في ألمانيا رسميًا في مستوى البكالوريوس نفسه. لذلك يمكن تسميتها أيضًا «Bachelor Professional»."
+    t-urlaub: "كثيرون لا يعرفون هذا الحق. اسأل في مجلس الموظفين أو قسم الموارد البشرية: «هل لدينا Bildungsurlaub؟» وفي بعض الولايات توجد حتى دورات معترف بها للغات أو اليوغا أو الطبخ."
+    t-stuhl: "الكراسي مصنوعة للأطفال. بعد 90 دقيقة يفهم كل الآباء جيدًا لماذا لا يستطيع الطفل الجلوس بهدوء في الحصة السادسة."
+  spiel:
+    start: ["اليوم هو يوم الباب المفتوح في بيت التعليم. معك أربعة أسئلة: لابنة أختك ميا، ولابن أخيك لوكا، ولجارتك دانا، ولنفسك. تنقّل من غرفة إلى غرفة وابحث عن الأجوبة."]
+    schulpflicht: ["أنت أمام بيت التعليم والثلج يتساقط. فجأة يهتز هاتفك.", "يبدأ التعليم الإلزامي غالبًا في السنة التي يبلغ فيها الطفل السادسة. اسأل المدرسة الابتدائية مبكرًا عن التسجيل.", "متى يجب أن أسجّل طفلي؟"]
+    grundschule: ["أولًا ميا: ادخل الغرفة الأولى، المدرسة الابتدائية.", "أخبر المدرسة بصراحة ما اللغات التي يتكلمها طفلك. واسأل عن المساعدة في تعلّم الألمانية.", "هل توجد في المدرسة مساعدة لتعلّم الألمانية؟"]
+    ganztag: ["لدى السيدة أمزل سؤال آخر عن ميا.", "‏Ganztag يعني أن الطفل يمكنه البقاء في المدرسة بعد الظهر أيضًا. الأطفال الذين دخلوا الصف الأول منذ أغسطس 2026 لهم حق في ذلك.", "هل يوجد مكان في الدوام الكامل؟"]
+    note: ["الآن ابن أخيك لوكا في الصف الرابع. معلّمه ينتظر في الغرفة الثانية.", "في ألمانيا 1 هي أفضل علامة و6 هي الأسوأ. اسأل أيضًا كيف حال الطفل في الصف.", "كيف حال طفلي في الصف؟"]
+    schulwahl: ["يريد السيد أوكافور أن يتحدث أيضًا عن مدرسة لوكا القادمة.", "تحدّث مع المدرسة عن الخطوة التالية. اسأل عن التوصية وهل يمكن لطفلك تغيير المدرسة لاحقًا.", "بماذا تنصح؟ وهل يمكن لطفلي تغيير المدرسة لاحقًا؟"]
+    luca: ["يا إلهي. لوكا يجلس في آخر الغرفة وينظر إلى حذائه. اذهب إليه.", "لا يوجد طريق مدرسي مسدود: بعد كل شهادة توجد خطوة تالية. اسأل الطفل أيضًا ماذا يريد.", "أي مدرسة تعجبك أنت؟"]
+    ausbildung: ["الآن جارتك دانا، عمرها 17 سنة، وتحب تصليح المصابيح. في القاعة الكبيرة توجد شركة.", "التدريب المهني المزدوج يعني: تتعلّم في الشركة وفي المدرسة المهنية، وتحصل كل شهر على مال.", "هل يمكنني أن أتدرّب عندكم أولًا لفترة قصيرة؟"]
+    studium: ["دانا تفكر أيضًا في الجامعة. اسأل في الغرفة الثالثة.", "يمكن الدراسة في الجامعة بدون Abitur أيضًا: مثلًا بتدريب مهني وعدة سنوات من العمل أو بشهادة Meister.", "هل يمكنني الدراسة في الجامعة بدون Abitur؟"]
+    beratung: ["الآن دورك! في آخر طاولة في القاعة توجد استشارة التعليم المستمر.", "خبرتك مهمة. احكِ في الاستشارة كل ما تعلّمته وعملته، واسأل عن الاعتراف بشهادتك.", "هل يمكن الاعتراف بشهادتي هنا؟"]
+    vhs: ["تقول السيدة بتروفيتش: «اسأل أيضًا هنا بجانبنا في مركز تعليم الكبار (Volkshochschule)!»", "الكبار في ألمانيا يتعلمون طوال حياتهم. اسأل عن الوقت والمستوى والسعر، واسأل دائمًا عن التخفيض.", "هل يوجد تخفيض؟"]
+    elternabend: ["حصلت على كل الأجوبة! في طريقك إلى الخارج تلوّح لك السيدة أمزل مرة أخرى.", "في اجتماع أولياء الأمور يتحدث الأهل والمعلمون عن الصف. الأطفال يبقون في البيت. اذهب واسأل!", "متى اجتماع أولياء الأمور القادم؟"]
+fa:
+  kurz:
+    - "مسیر تقریباً همه‌جا یکی است: مهدکودک ← دبستان ← مدرسهٔ متوسطه ← آموزش حرفه‌ای یا دانشگاه ← آموزش تکمیلی. جزئیات را هر ایالت خودش تعیین می‌کند."
+    - "مدرسه اجباری است: همهٔ کودکان باید به مدرسه بروند، معمولاً از سالی که شش‌ساله می‌شوند."
+    - "در نمره‌های مدرسه ۱ بهترین و ۶ بدترین نمره است."
+    - "در آموزش حرفه‌ای دوگانه هم در شرکت و هم در مدرسهٔ حرفه‌ای یاد می‌گیرید و برای آن پول می‌گیرید."
+    - "در دانشگاه‌های دولتی معمولاً شهریه‌ای نیست و فقط برای هر ترم مبلغی می‌پردازید."
+    - "هیچ راهی بن‌بست نیست: می‌توان مدرسه را عوض کرد، مدرک را بعداً گرفت و حتی بدون Abitur به دانشگاه رفت."
+    - "با پنج درخواست آماده برای هوش مصنوعی نامه‌های مدرسه را می‌فهمید، گفت‌وگو را تمرین می‌کنید و راه خودتان را پیدا می‌کنید."
+  plus:
+    t-laender: "هر ایالت قانون‌ها، برنامهٔ درسی و تعطیلات مدرسهٔ خودش را دارد. کسی که با بچه‌ها از کیل به مونیخ می‌رود، انگار کمی با کشور تازه‌ای آشنا می‌شود."
+    t-kindergarten: "این نام را فریدریش فروبل در سال ۱۸۴۰ روی خانه‌اش برای کودکان در تورینگن گذاشت. این کلمه خیلی موفق شد: در انگلیسی هم می‌گویند «kindergarten»."
+    t-ferien: "«بچه‌ام مریض بود. تبِ پرواز داشت.» معلم‌ها هر سال پیش از تعطیلات تابستان این را می‌شنوند. ولی بلیت ارزان دلیل غیبت نیست و حتی ممکن است جریمه داشته باشد."
+    t-schultuete: "این رسم از زاکسن و تورینگن می‌آید. پسری آنجا حدود سال ۱۷۸۱ یک پاکت شیرینی گرفت. بعدها نوشت: فکر می‌کرد از این به بعد هر روز یکی می‌گیرد. روز دوم خیلی ناامید شد."
+    t-sitzen: "ربطی به صندلی ندارد: بقیه به کلاس بعد می‌روند و آدم در کلاس قبلی «نشسته می‌ماند». خوشایند نیست، ولی آخر دنیا هم نیست."
+    t-berufe: "این تعداد شغل در فهرست رسمی ۲۰۲۶ هست، از خیاطی تا تعمیر دوچرخه و موتور. حتی می‌توان ساختن ارگ، شیشه‌گری یا اسباب‌بازی‌سازی یاد گرفت."
+    t-semester: "اسم رسمی آن «زمان بدون کلاس» است. شبیه ساحل به نظر نمی‌رسد و متأسفانه درست هم هست: خیلی‌ها در این مدت امتحان می‌دهند، مقاله می‌نویسند یا کار می‌کنند."
+    t-meister: "مدرک استادکاری (Meister) در آلمان رسماً هم‌سطح لیسانس دانشگاه است. برای همین می‌توان به آن «Bachelor Professional» هم گفت."
+    t-urlaub: "خیلی‌ها این حق را نمی‌شناسند. از شورای کارکنان یا بخش منابع انسانی بپرسید: «ما Bildungsurlaub داریم؟» در بعضی ایالت‌ها حتی دوره‌های زبان، یوگا یا آشپزی هم پذیرفته می‌شود."
+    t-stuhl: "صندلی‌ها برای بچه‌ها ساخته شده‌اند. بعد از ۹۰ دقیقه همهٔ پدر و مادرها خوب می‌فهمند چرا بچه در زنگ ششم دیگر نمی‌تواند آرام بنشیند."
+  spiel:
+    start: ["امروز در خانهٔ آموزش روز درهای باز است. چهار سؤال دارید: برای خواهرزاده‌تان میا، برادرزاده‌تان لوکا، همسایه‌تان دانا و برای خودتان. از اتاقی به اتاق دیگر بروید و جواب‌ها را پیدا کنید."]
+    schulpflicht: ["جلوی خانهٔ آموزش ایستاده‌اید. برف می‌بارد. ناگهان گوشی‌تان می‌لرزد.", "مدرسه معمولاً از سالی اجباری است که کودک شش‌ساله می‌شود. زودتر از دبستان دربارهٔ ثبت‌نام بپرسید.", "کِی باید بچه‌ام را ثبت‌نام کنم؟"]
+    grundschule: ["اول میا: به اتاق اول، یعنی دبستان بروید.", "روراست به مدرسه بگویید فرزندتان به چه زبان‌هایی حرف می‌زند. بپرسید برای یادگیری آلمانی چه کمکی هست.", "آیا مدرسه برای یادگیری آلمانی کمک می‌کند؟"]
+    ganztag: ["خانم آمزل یک سؤال دیگر هم دربارهٔ میا دارد.", "‏Ganztag یعنی: کودک می‌تواند بعدازظهر هم در مدرسه بماند. کودکانی که از اوت ۲۰۲۶ به کلاس اول رفته‌اند، این حق را دارند.", "آیا برای مدرسهٔ تمام‌وقت جا هست؟"]
+    note: ["حالا برادرزاده‌تان لوکا، کلاس چهارم. معلمش در اتاق دوم منتظر است.", "در آلمان ۱ بهترین و ۶ بدترین نمره است. این را هم بپرسید که حال کودک در کلاس چطور است.", "حال بچه‌ام در کلاس چطور است؟"]
+    schulwahl: ["آقای اوکافور می‌خواهد دربارهٔ مدرسهٔ بعدی لوکا هم صحبت کند.", "با مدرسه دربارهٔ قدم بعدی حرف بزنید. دربارهٔ توصیهٔ مدرسه بپرسید و اینکه آیا کودک بعداً می‌تواند مدرسه را عوض کند.", "شما چه پیشنهادی دارید؟ و آیا فرزندم بعداً می‌تواند مدرسه را عوض کند؟"]
+    luca: ["ای وای. لوکا ته اتاق نشسته و به کفش‌هایش نگاه می‌کند. پیش او بروید.", "هیچ مدرسه‌ای بن‌بست نیست: بعد از هر مدرک یک قدم بعدی هست. از خود کودک هم بپرسید چه می‌خواهد.", "خودت کدام مدرسه را دوست داری؟"]
+    ausbildung: ["حالا همسایه‌تان دانا، ۱۷ ساله. او دوست دارد لامپ تعمیر کند. در سالن بزرگ یک شرکت هست.", "آموزش حرفه‌ای دوگانه یعنی: در شرکت و در مدرسهٔ حرفه‌ای یاد می‌گیرید و هر ماه پول می‌گیرید.", "می‌توانم اول پیش شما کارآموزی کنم؟"]
+    studium: ["دانا به دانشگاه هم فکر می‌کند. در اتاق سوم بپرسید.", "بدون Abitur هم می‌توان به دانشگاه رفت: مثلاً با آموزش حرفه‌ای و چند سال کار یا با مدرک استادکاری.", "می‌توانم بدون Abitur هم به دانشگاه بروم؟"]
+    beratung: ["حالا نوبت شماست! در آخرین میز سالن، مشاورهٔ آموزش بزرگسالان نشسته است.", "تجربهٔ شما ارزش دارد. در مشاوره همهٔ چیزهایی را که یاد گرفته‌اید و کار کرده‌اید بگویید و دربارهٔ تأیید مدرک بپرسید.", "آیا مدرک من اینجا به رسمیت شناخته می‌شود؟"]
+    vhs: ["خانم پتروویچ می‌گوید: «همین کنار، از مرکز آموزش بزرگسالان (Volkshochschule) هم بپرسید!»", "بزرگسالان در آلمان همهٔ عمر یاد می‌گیرند. زمان، سطح و قیمت را بپرسید و همیشه دربارهٔ تخفیف هم سؤال کنید.", "آیا تخفیف هست؟"]
+    elternabend: ["جواب همهٔ سؤال‌ها را گرفتید! در راه بیرون خانم آمزل دوباره دست تکان می‌دهد.", "در جلسهٔ والدین، پدر و مادرها و معلم‌ها دربارهٔ کلاس حرف می‌زنند. بچه‌ها خانه می‌مانند. بروید و سؤال بپرسید!", "جلسهٔ والدین بعدی کِی است؟"]
+tr:
+  kurz:
+    - "Yol neredeyse her yerde aynı: kreş → ilkokul → ortaokul/lise → meslek eğitimi veya üniversite → ileri eğitim. Ayrıntıları her eyalet kendisi belirler."
+    - "Okul zorunludur: Bütün çocuklar okula gitmek zorundadır, çoğunlukla altı yaşına girdikleri yıldan itibaren."
+    - "Okul notlarında 1 en iyi, 6 en kötü nottur."
+    - "İkili meslek eğitiminde hem işyerinde hem meslek okulunda öğrenirsiniz ve bunun için para alırsınız."
+    - "Devlet üniversitelerinde çoğunlukla öğrenim ücreti yoktur, yalnızca her dönem için bir katkı payı ödersiniz."
+    - "Hiçbir yol çıkmaz sokak değildir: Okul değiştirilebilir, diploma sonradan alınabilir ve Abitur olmadan da üniversite okunabilir."
+    - "Beş hazır yapay zekâ komutuyla okul mektuplarını anlar, konuşma alıştırması yapar ve kendi yolunuzu bulursunuz."
+  plus:
+    t-laender: "Her eyaletin kendi kuralları, ders programları ve okul tatilleri vardır. Çocuklarıyla Kiel’den Münih’e taşınan biri bu yüzden biraz yeni bir ülke tanımış gibi olur."
+    t-kindergarten: "Bu adı Friedrich Fröbel 1840’ta Thüringen’deki küçük çocuklar evine verdi. Kelime kariyer yaptı: İngilizcede de «kindergarten» denir."
+    t-ferien: "«Çocuğum hastaydı. Uçuş ateşi vardı.» Öğretmenler bunu her yıl yaz tatilinden önce duyar. Ama ucuz bilet okula gelmemek için sebep değildir. Hatta para cezası bile olabilir."
+    t-schultuete: "Bu gelenek Saksonya ve Thüringen’den gelir. Bir çocuk orada daha 1781 civarında böyle bir külah almış. Sonra şöyle yazmış: Artık her gün bir tane gelecek sanmış. İkinci gün çok hayal kırıklığına uğramış."
+    t-sitzen: "Sandalyeyle ilgisi yok: Diğerleri üst sınıfa geçer, siz eski sınıfta «oturup kalırsınız». Güzel değil ama dünyanın sonu da değil."
+    t-berufe: "2026 resmî listesinde bu kadar meslek var; terzilikten bisiklet ve motosiklet tamirciliğine kadar. Org yapmayı, cam üflemeyi veya oyuncak üretmeyi bile öğrenebilirsiniz."
+    t-semester: "Resmî adı «derssiz dönem». Kulağa plaj gibi gelmiyor ve ne yazık ki doğru: Birçok kişi bu sürede sınava girer, ödev yazar veya çalışır."
+    t-meister: "Ustalık diploması (Meister) Almanya’da resmî olarak üniversitedeki lisansla aynı düzeydedir. Bu yüzden «Bachelor Professional» da denebilir."
+    t-urlaub: "Birçok kişi bu hakkını bilmiyor. İşyeri temsilciliğine veya personel bölümüne sorun: «Bizde Bildungsurlaub var mı?» Eyalete göre dil, yoga veya yemek kursları bile tanınıyor."
+    t-stuhl: "Sandalyeler çocuklar için yapılmış. 90 dakika sonra bütün veliler, bir çocuğun altıncı derste neden artık rahat oturamadığını çok iyi anlar."
+  spiel:
+    start: ["Bugün Eğitim Evi’nde açık kapı günü. Cebinizde dört soru var: yeğeniniz Mia, yeğeniniz Luca, komşunuz Dana ve kendiniz için. Oda oda gezin ve cevapları bulun."]
+    schulpflicht: ["Eğitim Evi’nin önündesiniz. Kar yağıyor. Birden telefonunuz titriyor.", "Okul zorunluluğu çoğunlukla çocuğun altı yaşına girdiği yıl başlar. Kayıt için ilkokula erkenden sorun.", "Çocuğumu ne zaman kaydettirmeliyim?"]
+    grundschule: ["Önce Mia: İlk odaya, ilkokula gidin.", "Çocuğunuzun hangi dilleri konuştuğunu okula açıkça anlatın. Almanca öğrenme desteğini sorun.", "Okulda Almanca öğrenmek için destek var mı?"]
+    ganztag: ["Bayan Amsel’in Mia hakkında bir sorusu daha var.", "Ganztag şu demek: Çocuk öğleden sonra da okulda kalabilir. Ağustos 2026’dan beri birinci sınıfa başlayan çocukların buna hakkı var.", "Tam gün programında yer var mı?"]
+    note: ["Şimdi yeğeniniz Luca, dördüncü sınıf. Öğretmeni ikinci odada bekliyor.", "Almanya’da 1 en iyi, 6 en kötü nottur. Çocuğun sınıfta nasıl olduğunu da sorun.", "Çocuğum sınıfta nasıl?"]
+    schulwahl: ["Bay Okafor, Luca’nın bir sonraki okulu hakkında da konuşmak istiyor.", "Bir sonraki adımı okulla konuşun. Okulun tavsiyesini ve çocuğunuzun sonradan okul değiştirip değiştiremeyeceğini sorun.", "Siz ne tavsiye edersiniz? Çocuğum sonra okul değiştirebilir mi?"]
+    luca: ["Eyvah. Luca odanın arkasında oturmuş, ayakkabılarına bakıyor. Yanına gidin.", "Hiçbir okul yolu çıkmaz sokak değildir: Her diplomadan sonra bir adım daha vardır. Çocuğa da ne istediğini sorun.", "Peki sen hangi okulu beğeniyorsun?"]
+    ausbildung: ["Şimdi komşunuz Dana, 17 yaşında. Lamba tamir etmeyi seviyor. Büyük salonda bir firma var.", "İkili meslek eğitimi: İşyerinde ve meslek okulunda öğrenirsiniz. Bunun için her ay para alırsınız.", "Önce sizde staj yapabilir miyim?"]
+    studium: ["Dana üniversiteyi de düşünüyor. Üçüncü odada yüksekokula sorun.", "Abitur olmadan da üniversite okunabilir: örneğin meslek eğitimi ve birkaç yıl iş deneyimiyle ya da usta olarak.", "Abitur olmadan da üniversite okuyabilir miyim?"]
+    beratung: ["Şimdi sıra sizde! Salondaki son masada ileri eğitim danışmanlığı var.", "Deneyiminiz değerlidir. Danışmanlıkta öğrendiğiniz ve çalıştığınız her şeyi anlatın ve diplomanızın tanınmasını sorun.", "Diplomam burada tanınabilir mi?"]
+    vhs: ["Bayan Petrovic diyor ki: «Hemen yandaki halk eğitim merkezine (Volkshochschule) de sorun!»", "Almanya’da yetişkinler hayat boyu öğrenir. Saati, seviyeyi ve fiyatı sorun; indirimi de her zaman sorun.", "İndirim var mı?"]
+    elternabend: ["Bütün sorular cevaplandı! Çıkarken Bayan Amsel bir kez daha el sallıyor.", "Veli toplantısında veliler ve öğretmenler sınıf hakkında konuşur. Çocuklar evde kalır. Gidin ve soru sorun!", "Bir sonraki veli toplantısı ne zaman?"]
+bg:
+  kurz:
+    - "Пътят е почти навсякъде еднакъв: детска градина → начално училище → следващо училище → професионално обучение или университет → допълнително обучение. Подробностите определя всяка провинция сама."
+    - "Училището е задължително за всички деца – обикновено от годината, в която навършват шест."
+    - "При училищните оценки 1 е най-добрата, а 6 – най-лошата."
+    - "При дуалното обучение учите във фирмата и в професионалното училище и получавате пари за това."
+    - "В държавните университети обикновено няма такса за обучение, а само вноска за всеки семестър."
+    - "Никой път не е задънена улица: може да се смени училището, да се завърши по-късно и дори да се следва без Abitur."
+    - "С пет готови заявки към изкуствения интелект разбирате писмата от училище, упражнявате разговори и намирате своя път."
+  plus:
+    t-laender: "Всяка провинция има свои правила, свои учебни планове и свои ваканции. Който се мести с деца от Кил в Мюнхен, опознава малко и нова страна."
+    t-kindergarten: "Името дава Фридрих Фрьобел през 1840 г. на своя дом за малки деца в Тюрингия. Думата прави кариера: и на английски се казва «kindergarten»."
+    t-ferien: "«Детето ми беше болно. Имаше самолетна треска.» Учителите чуват това всяка година преди лятната ваканция. Но евтиният билет не е причина за отсъствие. Може дори да струва пари."
+    t-schultuete: "Обичаят идва от Саксония и Тюрингия. Едно момче получава там такава фуния още около 1781 г. По-късно пише: мислел, че вече ще има по една всеки ден. На втория ден бил много разочарован."
+    t-sitzen: "Столът няма нищо общо: другите минават в следващия клас, а ти «оставаш да седиш» в стария. Не е приятно, но не е и краят на света."
+    t-berufe: "Толкова професии има в официалния списък за 2026 г. – от шивачка до техник на велосипеди и мотоциклети. Може да се учи дори за майстор на органи, стъклар или производител на играчки."
+    t-semester: "Официално това е «време без лекции». Не звучи като плаж и за съжаление е вярно: много хора тогава имат изпити, пишат курсови работи или работят."
+    t-meister: "В Германия майсторът официално е на същото ниво като бакалавъра от университета. Затова може да се казва и «Bachelor Professional»."
+    t-urlaub: "Много хора просто не знаят за това право. Попитайте в работническия съвет или в отдел «Персонал»: «Имаме ли Bildungsurlaub?» Според провинцията има дори признати курсове по езици, йога или готвене."
+    t-stuhl: "Столовете са направени за деца. След 90 минути всички родители много добре разбират защо едно дете в шестия час вече не може да седи мирно."
+  spiel:
+    start: ["Днес в Дома на образованието е ден на отворените врати. Имате четири въпроса: за племенницата си Мия, племенника си Лука, съседката си Дана – и за себе си. Ходете от стая в стая и намерете отговорите."]
+    schulpflicht: ["Стоите пред Дома на образованието. Вали сняг. Изведнъж телефонът ви вибрира.", "Училището е задължително обикновено от годината, в която детето навършва шест. Попитайте рано в началното училище за записването.", "Кога трябва да запиша детето си?"]
+    grundschule: ["Първо Мия: влезте в първата стая, при началното училище.", "Кажете открито на училището какви езици говори детето ви. Попитайте за помощ с немския.", "Има ли в училището помощ за учене на немски?"]
+    ganztag: ["Госпожа Амзел има още един въпрос за Мия.", "Ganztag означава: детето може да остане в училище и следобед. Децата, които са в първи клас от август 2026 г., имат право на това.", "Има ли място в целодневната група?"]
+    note: ["Сега племенникът ви Лука, четвърти клас. Учителят му чака във втората стая.", "В Германия 1 е най-добрата, а 6 – най-лошата оценка. Попитайте и как се чувства детето в класа.", "Как е детето ми в класа?"]
+    schulwahl: ["Господин Окафор иска да говори и за следващото училище на Лука.", "Говорете с училището за следващата стъпка. Попитайте каква е препоръката и дали детето може по-късно да смени училището.", "Какво препоръчвате? И може ли детето ми по-късно да смени училището?"]
+    luca: ["О, не. Лука седи в дъното на стаята и гледа обувките си. Идете при него.", "Никой училищен път не е задънена улица: след всяка диплома има следваща стъпка. Попитайте и детето какво иска.", "А на теб кое училище ти харесва?"]
+    ausbildung: ["Сега съседката ви Дана, на 17. Тя обича да поправя лампи. В голямата зала има една фирма.", "Дуално обучение означава: учите във фирмата и в професионалното училище. За това получавате пари всеки месец.", "Може ли първо да направя стаж при вас?"]
+    studium: ["Дана мисли и за университет. Попитайте в третата стая.", "И без Abitur може да се следва: например с професионално обучение и няколко години работа или като майстор.", "Мога ли да следвам и без Abitur?"]
+    beratung: ["Сега вие! На последната маса в залата е консултацията за обучение на възрастни.", "Вашият опит е важен. Разкажете на консултацията всичко, което сте учили и работили, и попитайте за признаването.", "Може ли дипломата ми да бъде призната тук?"]
+    vhs: ["Госпожа Петрович казва: «Попитайте и тук до нас, в народния университет (Volkshochschule)!»", "Възрастните в Германия учат цял живот. Попитайте за час, ниво и цена – и винаги за намаление.", "Има ли намаление?"]
+    elternabend: ["Всички въпроси имат отговор! На излизане госпожа Амзел пак ви маха.", "На родителската среща родители и учители говорят за класа. Децата остават вкъщи. Идете и питайте!", "Кога е следващата родителска среща?"]
+ro:
+  kurz:
+    - "Drumul este aproape peste tot la fel: grădiniță → școală primară → gimnaziu/liceu → formare profesională sau facultate → formare continuă. Detaliile le stabilește fiecare land."
+    - "Școala este obligatorie pentru toți copiii, de obicei din anul în care împlinesc șase ani."
+    - "La notele școlare, 1 este cea mai bună, iar 6 cea mai slabă."
+    - "În formarea profesională duală învățați în firmă și la școala profesională și primiți bani pentru asta."
+    - "La universitățile de stat, de obicei nu există taxe de studiu, ci doar o contribuție pe semestru."
+    - "Niciun drum nu este o fundătură: se poate schimba școala, se poate obține diploma mai târziu și se poate studia chiar și fără Abitur."
+    - "Cu cinci cereri gata făcute pentru inteligența artificială înțelegeți scrisorile de la școală, exersați discuții și vă găsiți drumul."
+  plus:
+    t-laender: "Fiecare land are propriile reguli, propriile programe și propriile vacanțe școlare. Cine se mută cu copiii de la Kiel la München descoperă puțin o țară nouă."
+    t-kindergarten: "Numele a fost dat în 1840 de Friedrich Fröbel casei sale pentru copii mici din Turingia. Cuvântul a făcut carieră: și în engleză se spune «kindergarten»."
+    t-ferien: "«Copilul meu a fost bolnav. A avut febră de avion.» Profesorii aud asta în fiecare an înainte de vacanța de vară. Dar un bilet ieftin nu este motiv de absență. Poate chiar să coste bani."
+    t-schultuete: "Obiceiul vine din Saxonia și Turingia. Un băiat a primit acolo un astfel de cornet încă pe la 1781. Mai târziu a scris: credea că va primi unul în fiecare zi. A doua zi a fost foarte dezamăgit."
+    t-sitzen: "Nu are legătură cu scaunul: ceilalți trec în clasa următoare, iar tu «rămâi așezat» în cea veche. Nu e plăcut, dar nu e nici sfârșitul lumii."
+    t-berufe: "Atâtea meserii sunt pe lista oficială din 2026, de la croitoreasă la mecanic de biciclete și motociclete. Se poate învăța chiar să construiești orgi, să sufli sticlă sau să faci jucării."
+    t-semester: "Oficial se numește «perioada fără cursuri». Nu sună a plajă și, din păcate, așa și este: mulți dau atunci examene, scriu lucrări sau muncesc."
+    t-meister: "În Germania, maistrul (Meister) este oficial la același nivel cu licența de la universitate. De aceea i se poate spune și «Bachelor Professional»."
+    t-urlaub: "Mulți pur și simplu nu își cunosc dreptul. Întrebați la consiliul angajaților sau la personal: «Avem Bildungsurlaub?» În funcție de land există chiar cursuri recunoscute de limbi, yoga sau gătit."
+    t-stuhl: "Scaunele sunt făcute pentru copii. După 90 de minute, toți părinții înțeleg foarte bine de ce un copil nu mai poate sta liniștit în ora a șasea."
+  spiel:
+    start: ["Astăzi este ziua porților deschise la Casa Educației. Aveți patru întrebări: pentru nepoata Mia, nepotul Luca, vecina Dana – și pentru dumneavoastră. Mergeți din cameră în cameră și găsiți răspunsurile."]
+    schulpflicht: ["Sunteți în fața Casei Educației. Ninge. Deodată vă vibrează telefonul.", "Școala este obligatorie de obicei din anul în care copilul împlinește șase ani. Întrebați din timp la școala primară despre înscriere.", "Când trebuie să îmi înscriu copilul?"]
+    grundschule: ["Mai întâi Mia: mergeți în prima cameră, la școala primară.", "Spuneți deschis școlii ce limbi vorbește copilul. Întrebați de ajutor pentru limba germană.", "Există la școală ajutor pentru învățarea limbii germane?"]
+    ganztag: ["Doamna Amsel mai are o întrebare despre Mia.", "Ganztag înseamnă: copilul poate rămâne la școală și după-amiaza. Copiii care au intrat în clasa întâi din august 2026 au acest drept.", "Există un loc la programul prelungit?"]
+    note: ["Acum nepotul Luca, clasa a patra. Învățătorul lui așteaptă în a doua cameră.", "În Germania 1 este cea mai bună notă, iar 6 cea mai slabă. Întrebați și cum se simte copilul în clasă.", "Cum se descurcă copilul meu în clasă?"]
+    schulwahl: ["Domnul Okafor vrea să vorbească și despre următoarea școală a lui Luca.", "Vorbiți cu școala despre pasul următor. Întrebați ce recomandă și dacă copilul poate schimba școala mai târziu.", "Ce recomandați? Și poate copilul meu să schimbe școala mai târziu?"]
+    luca: ["Vai! Luca stă în fundul camerei și se uită la pantofi. Mergeți la el.", "Nicio școală nu este o fundătură: după fiecare diplomă există un pas următor. Întrebați și copilul ce își dorește.", "Ție ce școală îți place?"]
+    ausbildung: ["Acum vecina Dana, 17 ani. Îi place să repare lămpi. În sala mare este o firmă.", "Formare duală înseamnă: învățați în firmă și la școala profesională. Pentru asta primiți bani în fiecare lună.", "Pot să fac mai întâi un stagiu de practică la dumneavoastră?"]
+    studium: ["Dana se gândește și la facultate. Întrebați în a treia cameră.", "Se poate studia și fără Abitur: de exemplu, cu o formare profesională și câțiva ani de muncă sau ca maistru.", "Pot studia și fără Abitur?"]
+    beratung: ["Acum dumneavoastră! La ultima masă din sală este consilierea pentru formarea adulților.", "Experiența dumneavoastră contează. Povestiți la consiliere tot ce ați învățat și lucrat și întrebați de recunoașterea diplomei.", "Îmi pot recunoaște diploma aici?"]
+    vhs: ["Doamna Petrovic spune: «Întrebați și alături, la universitatea populară (Volkshochschule)!»", "Adulții din Germania învață toată viața. Întrebați de oră, nivel și preț – și întotdeauna de o reducere.", "Există o reducere?"]
+    elternabend: ["Toate întrebările au răspuns! Spre ieșire, doamna Amsel vă face din nou cu mâna.", "La ședința cu părinții, părinții și profesorii vorbesc despre clasă. Copiii rămân acasă. Mergeți și întrebați!", "Când este următoarea ședință cu părinții?"]
+pl:
+  kurz:
+    - "Droga jest prawie wszędzie taka sama: przedszkole → szkoła podstawowa → szkoła ponadpodstawowa → nauka zawodu lub studia → dalsze kształcenie. Szczegóły ustala każdy land sam."
+    - "Obowiązek szkolny: wszystkie dzieci muszą chodzić do szkoły, zwykle od roku, w którym kończą sześć lat."
+    - "Przy ocenach szkolnych 1 jest najlepsza, a 6 najgorsza."
+    - "W dualnej nauce zawodu uczą się Państwo w zakładzie pracy i w szkole zawodowej i dostają za to pieniądze."
+    - "Na państwowych uczelniach studia są zwykle bez czesnego, płaci się tylko składkę za semestr."
+    - "Żadna droga nie jest ślepą uliczką: można zmienić szkołę, zdobyć świadectwo później, a nawet studiować bez matury."
+    - "Z pięcioma gotowymi poleceniami dla sztucznej inteligencji zrozumieją Państwo listy ze szkoły, przećwiczą rozmowy i znajdą własną drogę."
+  plus:
+    t-laender: "Każdy land ma własne zasady, własne programy nauczania i własne ferie. Kto przeprowadza się z dziećmi z Kilonii do Monachium, poznaje trochę nowy kraj."
+    t-kindergarten: "Tę nazwę nadał w 1840 roku Friedrich Fröbel swojemu domowi dla małych dzieci w Turyngii. Słowo zrobiło karierę: po angielsku też mówi się «kindergarten»."
+    t-ferien: "«Moje dziecko było chore. Miało gorączkę samolotową.» Nauczyciele słyszą to co roku przed wakacjami. Tani lot nie jest jednak powodem nieobecności. Może to nawet kosztować."
+    t-schultuete: "Zwyczaj pochodzi z Saksonii i Turyngii. Pewien chłopiec dostał tam taką tutkę już około 1781 roku. Później napisał: myślał, że teraz będzie jedna codziennie. Drugiego dnia był bardzo rozczarowany."
+    t-sitzen: "Z krzesłem nie ma to nic wspólnego: inni idą do następnej klasy, a my «zostajemy siedzieć» w starej. Niemiłe, ale to nie koniec świata."
+    t-berufe: "Tyle zawodów jest na oficjalnej liście z 2026 roku, od krawcowej po mechanika rowerów i motocykli. Można się nawet nauczyć budować organy, dmuchać szkło albo robić zabawki."
+    t-semester: "Oficjalnie to «czas wolny od wykładów». Nie brzmi jak plaża i niestety to prawda: wiele osób zdaje wtedy egzaminy, pisze prace albo pracuje."
+    t-meister: "Mistrz w zawodzie jest w Niemczech oficjalnie na tym samym poziomie co licencjat z uczelni. Dlatego można też mówić «Bachelor Professional»."
+    t-urlaub: "Wiele osób po prostu nie zna tego prawa. Proszę zapytać w radzie zakładowej albo w dziale kadr: «Czy mamy Bildungsurlaub?» Zależnie od landu są nawet uznane kursy językowe, jogi czy gotowania."
+    t-stuhl: "Krzesła są zrobione dla dzieci. Po 90 minutach wszyscy rodzice bardzo dobrze rozumieją, dlaczego dziecko na szóstej lekcji nie może już spokojnie siedzieć."
+  spiel:
+    start: ["Dziś w Domu Edukacji jest dzień otwarty. Mają Państwo cztery pytania: dla siostrzenicy Mii, bratanka Luki, sąsiadki Dany – i dla siebie. Proszę chodzić od pokoju do pokoju i szukać odpowiedzi."]
+    schulpflicht: ["Stoją Państwo przed Domem Edukacji. Pada śnieg. Nagle wibruje telefon.", "Obowiązek szkolny zaczyna się zwykle w roku, w którym dziecko kończy sześć lat. Proszę wcześnie zapytać w szkole podstawowej o zapisy.", "Kiedy muszę zapisać dziecko?"]
+    grundschule: ["Najpierw Mia: proszę wejść do pierwszego pokoju, do szkoły podstawowej.", "Proszę otwarcie powiedzieć szkole, jakimi językami mówi dziecko, i zapytać o pomoc w nauce niemieckiego.", "Czy w szkole jest pomoc w nauce niemieckiego?"]
+    ganztag: ["Pani Amsel ma jeszcze jedno pytanie o Mię.", "Ganztag znaczy: dziecko może zostać w szkole także po południu. Dzieci, które od sierpnia 2026 poszły do pierwszej klasy, mają do tego prawo.", "Czy jest miejsce na zajęciach popołudniowych?"]
+    note: ["Teraz bratanek Luca, czwarta klasa. Jego nauczyciel czeka w drugim pokoju.", "W Niemczech 1 to najlepsza, a 6 najgorsza ocena – odwrotnie niż w Polsce. Proszę zapytać też, jak dziecko czuje się w klasie.", "Jak moje dziecko radzi sobie w klasie?"]
+    schulwahl: ["Pan Okafor chce jeszcze porozmawiać o następnej szkole Luki.", "Proszę porozmawiać ze szkołą o następnym kroku. Proszę zapytać o zalecenie i o to, czy dziecko może później zmienić szkołę.", "Co Pan poleca? I czy moje dziecko może później zmienić szkołę?"]
+    luca: ["O nie. Luca siedzi z tyłu pokoju i patrzy na swoje buty. Proszę do niego podejść.", "Żadna szkoła nie jest ślepą uliczką: po każdym świadectwie jest następny krok. Proszę zapytać też dziecko, czego chce.", "A która szkoła podoba się tobie?"]
+    ausbildung: ["Teraz sąsiadka Dana, 17 lat. Lubi naprawiać lampy. W dużej hali jest pewna firma.", "Dualna nauka zawodu: uczą się Państwo w zakładzie i w szkole zawodowej. Co miesiąc dostają za to pieniądze.", "Czy mogę najpierw odbyć u Państwa praktykę?"]
+    studium: ["Dana myśli też o studiach. Proszę zapytać w trzecim pokoju, na uczelni.", "Studiować można także bez matury: na przykład po nauce zawodu i kilku latach pracy albo jako mistrz.", "Czy mogę studiować także bez matury?"]
+    beratung: ["Teraz Państwo! Przy ostatnim stoliku w hali jest poradnia kształcenia dorosłych.", "Państwa doświadczenie się liczy. Proszę opowiedzieć w poradni o wszystkim, czego się Państwo nauczyli i co robili, i zapytać o uznanie dyplomu.", "Czy mogę tu uznać mój dyplom?"]
+    vhs: ["Pani Petrovic mówi: «Proszę zapytać od razu obok, w uniwersytecie ludowym (Volkshochschule)!»", "Dorośli w Niemczech uczą się przez całe życie. Proszę pytać o godziny, poziom i cenę – i zawsze o zniżkę.", "Czy jest zniżka?"]
+    elternabend: ["Wszystkie pytania mają odpowiedź! W drodze do wyjścia pani Amsel macha jeszcze raz.", "Na zebraniu rodzice i nauczyciele rozmawiają o klasie. Dzieci zostają w domu. Proszę iść i pytać!", "Kiedy jest następne zebranie rodziców?"]
+ku:
+  kurz:
+    - "Rê hema li her derê yek e: zarokxane → dibistana seretayî → dibistana navîn → perwerdeya pîşeyî an zanîngeh → perwerdeya berdewam. Hûrgiliyan her eyalet bi xwe diyar dike."
+    - "Dibistan mecbûrî ye: divê hemû zarok biçin dibistanê, bi piranî ji wê salê ve ku dibin şeş salî."
+    - "Di notên dibistanê de 1 ya herî baş e û 6 ya herî xirab e."
+    - "Di perwerdeya pîşeyî ya dualî de hûn li kargehê û li dibistana pîşeyî hîn dibin û ji bo wê pere distînin."
+    - "Li zanîngehên dewletê bi piranî heqê xwendinê tune ye, tenê ji bo her semesterê beşdariyek tê dayîn."
+    - "Tu rê ne kolana bêderî ye: mirov dikare dibistanê biguherîne, bawernameyê paşê bistîne û bêyî Abitur jî bixwîne."
+    - "Bi pênc promptên amade yên ji bo jîriya destkird hûn nameyên dibistanê fêm dikin, axaftinê hîn dibin û rêya xwe dibînin."
+  plus:
+    t-laender: "Her eyalet xwedî rêzik, bernameyên dersan û betlaneyên xwe ye. Yê ku bi zarokan re ji Kielê diçe Munchenê, hinekî welatekî nû nas dike."
+    t-kindergarten: "Ev nav Friedrich Fröbel di sala 1840 de li mala xwe ya zarokên biçûk li Thuringenê kir. Peyvê kariyer kir: bi îngilîzî jî dibêjin «kindergarten»."
+    t-ferien: "«Zarokê min nexweş bû. Taya balafirê pê girtibû.» Mamoste vê her sal berî betlaneya havînê dibihîzin. Lê bilêteke erzan ne sedem e ku zarok neçe dibistanê. Dibe ku ceza jî hebe."
+    t-schultuete: "Ev adet ji Saksonya û Thuringenê tê. Kurekî li wir hîn di dora 1781 de kîsekî şîraniyan stend. Paşê nivîsî: wî digot qey êdî her roj yek tê. Roja duyem gelek dilşikestî bû."
+    t-sitzen: "Têkiliya wê bi kursiyê re tune: yên din diçin pola din û mirov di ya kevin de «rûniştî dimîne». Ne xweş e, lê ne dawiya dinyayê ye jî."
+    t-berufe: "Di lîsteya fermî ya 2026 de ewqas pîşe hene, ji terzîtiyê heta tamîrkirina bisiklet û motosîkletan. Mirov dikare hînî çêkirina orgê, camê an pêlîstokan jî bibe."
+    t-semester: "Navê fermî «dema bê ders» e. Ne wek deryayê ye û mixabin rast e: gelek kes di wê demê de îmtîhanan didin, nivîsan dinivîsin an dixebitin."
+    t-meister: "Hostetî (Meister) li Almanyayê bi fermî di heman astê de ye wek lîsansa zanîngehê. Ji ber vê mirov dikare bibêje «Bachelor Professional» jî."
+    t-urlaub: "Gelek kes vî mafê xwe nas nakin. Li meclîsa karkeran an li beşa karmendan bipirsin: «Li cem me Bildungsurlaub heye?» Li gorî eyaletê kursên zimanan, yogayê an xwarinçêkirinê jî hene."
+    t-stuhl: "Kursî ji bo zarokan hatine çêkirin. Piştî 90 deqeyan hemû dê û bav baş fêm dikin çima zarok di dersa şeşem de êdî nikare bêdeng rûne."
+  spiel:
+    start: ["Îro li Mala Perwerdeyê roja deriyên vekirî ye. Çar pirsên we hene: ji bo xwarziya we Mia, birazayê we Luca, cîrana we Dana û ji bo we bi xwe. Ji odeyekê biçin odeya din û bersivan bibînin."]
+    schulpflicht: ["Hûn li ber Mala Perwerdeyê ne. Berf dibare. Ji nişka ve telefona we dilerize.", "Dibistan bi piranî ji wê salê ve mecbûrî ye ku zarok dibe şeş salî. Zû li dibistana seretayî li qeydkirinê bipirsin.", "Divê ez kengî zarokê xwe qeyd bikim?"]
+    grundschule: ["Pêşî Mia: biçin odeya yekem, dibistana seretayî.", "Bi eşkereyî ji dibistanê re bibêjin zarokê we bi kîjan zimanan diaxive. Li alîkariya hînbûna almanî bipirsin.", "Li dibistanê ji bo hînbûna almanî alîkarî heye?"]
+    ganztag: ["Pirseke din a xanim Amsel li ser Mia heye.", "Ganztag tê wê wateyê: zarok dikare piştî nîvro jî li dibistanê bimîne. Zarokên ku ji tebaxa 2026an ve çûne pola yekem, mafê wan heye.", "Ji bo roja tevahî cih heye?"]
+    note: ["Niha birazayê we Luca, pola çarem. Mamosteyê wî li odeya duyem li bendê ye.", "Li Almanyayê 1 nota herî baş û 6 ya herî xirab e. Bipirsin jî ku zarok di polê de çawa ye.", "Zarokê min di polê de çawa ye?"]
+    schulwahl: ["Birêz Okafor dixwaze li ser dibistana din a Luca jî biaxive.", "Bi dibistanê re li ser gava din biaxivin. Li pêşniyarê bipirsin û gelo zarok paşê dikare dibistanê biguherîne.", "Hûn çi pêşniyar dikin? Û zarokê min paşê dikare dibistanê biguherîne?"]
+    luca: ["Ax na. Luca li paş odeyê rûniştiye û li pêlavên xwe dinêre. Biçin cem wî.", "Tu rêya dibistanê ne kolana bêderî ye: piştî her bawernameyê gaveke din heye. Ji zarok bi xwe jî bipirsin ew çi dixwaze.", "Tu ji kîjan dibistanê hez dikî?"]
+    ausbildung: ["Niha cîrana we Dana, 17 salî. Ew ji tamîrkirina lampeyan hez dike. Li salona mezin şirketek heye.", "Perwerdeya dualî: hûn li kargehê û li dibistana pîşeyî hîn dibin. Ji bo wê her meh pere distînin.", "Ez dikarim pêşî li cem we stajê bikim?"]
+    studium: ["Dana li zanîngehê jî difikire. Li odeya sêyem bipirsin.", "Bêyî Abitur jî mirov dikare bixwîne: wek mînak bi perwerdeya pîşeyî û çend salên kar an wek hoste.", "Ez dikarim bêyî Abitur jî li zanîngehê bixwînim?"]
+    beratung: ["Niha hûn! Li maseya dawî ya salonê şêwirmendiya perwerdeya mezinan heye.", "Tecrubeya we girîng e. Li şêwirmendiyê her tiştê ku hûn hîn bûne û xebitîne bibêjin û li naskirina bawernameyê bipirsin.", "Bawernameya min dikare li vir bê naskirin?"]
+    vhs: ["Xanim Petrovic dibêje: «Li kêlekê, li Volkshochschule (dibistana gel ji bo mezinan) jî bipirsin!»", "Mezin li Almanyayê hemû jiyana xwe hîn dibin. Li dem, ast û bihayê bipirsin û her tim li daxistinê jî.", "Daxistin heye?"]
+    elternabend: ["Hemû pirs hatin bersivandin! Dema derketinê xanim Amsel dîsa destê xwe li we dihejîne.", "Di civîna dê û bavan de dê, bav û mamoste li ser polê diaxivin. Zarok li malê dimînin. Biçin û bipirsin!", "Civîna dê û bavan a din kengî ye?"]

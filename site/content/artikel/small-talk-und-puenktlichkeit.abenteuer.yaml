@@ -4,6 +4,10 @@
 # small-talk-und-puenktlichkeit.sprachen.yaml under the same scene ids.
 titel: "Ihr erster Arbeitstag"
 einleitung: "Heute ist Ihr erster Tag in einer neuen Firma. Gehen Sie durch das Büro, sprechen Sie mit den Menschen – und kommen Sie pünktlich zur Besprechung."
+ende:
+  titel: "Ihr erster Tag ist geschafft!"
+  ort: "im Büro"
+  alle: "Sie haben alle Geheimnisse gefunden. Günther ist stolz auf Sie."
 karte:
   - "sspgA#################"
   - "sspgg#FWUWF#WFFW#WwwF#"

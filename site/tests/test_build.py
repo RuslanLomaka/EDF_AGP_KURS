@@ -644,7 +644,7 @@ karten:
 
     # ---- the game, the clock, tips on words and help languages
     SPIEL = {
-        "titel": "Test", "einleitung": "Los.",
+        "titel": "Test", "einleitung": "Los.", "ende": {"titel": "Geschafft!", "ort": "im Büro", "alle": "Alles gefunden."},
         "karte": ["WWWWWW", "W....W", "W....W", "W....W", "WWWWWW"], "start": [1, 1],
         "stufen": [{"ab": 0, "name": "Neu", "text": "Hallo."}, {"ab": 3, "name": "Profi", "text": "Toll."}],
         "helden": [{"name": n, "vorname": "A", "anrede": "Frau A",
@@ -674,6 +674,9 @@ karten:
     def test_43_game_mistakes_fail(self):
         szene = self.SPIEL["szenen"]
         for anders, fehler in ((dict(start=[0, 0]), "nobody can walk there"),
+                               (dict(ende={"titel": "Geschafft!"}), "ende: 'ort'"),
+                               (dict(wetter="hagel"), "regen or schnee"),
+                               (dict(karte=["WWWWWW", "W..W.W", "W..W.W", "WWWW.W", "WWWWWW"], personen=[{**self.SPIEL["personen"][0], "steht": [4, 2], "treff": [4, 3]}]), "the way is blocked"),
                                (dict(karte=["WWWWWW", "W....W", "W..?.W", "W....W", "WWWWWW"]), "unknown letters"),
                                (dict(szenen=[szene[0], {**szene[1], "weiter": "eins"}]), "later scene"),
                                (dict(szenen=[szene[0], {**szene[1], "antworten": szene[1]["antworten"][:2]}]), "3 'antworten'"),

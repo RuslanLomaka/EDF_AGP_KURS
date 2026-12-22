@@ -200,8 +200,10 @@
   // ------------------------------------------------------------------ the world
   const zufall = (x, y) => { const n = Math.sin(x * 127.1 + y * 311.7) * 43758.5453; return n - Math.floor(n); };
 
+  const WAND = 'WFUwT';  // tiles drawn as the front of a wall
+
   /** Draws every tile once into one big picture. karte: rows of characters, see KACHELN in build.py. */
-  function maleWelt(karte) {
+  function maleWelt(karte, schnee) {
     const h = karte.length, b = karte[0].length;
     const c = flaeche(b * T, h * T), g = c.getContext('2d');
     const an = (x, y) => (karte[y] || '')[x] || '#';
@@ -224,7 +226,7 @@
           p(0, 0, 16, 1, '#4b4370');
           continue;
         }
-        if ('WFUw'.includes(z)) {
+        if (WAND.includes(z)) {
           const innen = an(x, y + 1) !== '.' ? '#d9e2ea' : '#efe3cf';
           p(0, 0, 16, 16, innen);
           p(0, 0, 16, 1, '#ffffff');
@@ -238,13 +240,17 @@
             p(0, 1, 16, 10, '#8791a8'); p(0, 2, 16, 8, '#ffffff');
             if (an(x - 1, y) !== 'w') { p(0, 1, 1, 10, '#8791a8'); p(3, 4, 9, 1, '#2563eb'); p(3, 6, 6, 1, '#2563eb'); p(3, 8, 8, 1, '#a3a9ba'); }
             else { p(3, 8, 2, 1, '#15803d'); p(5, 6, 2, 3, '#15803d'); p(8, 4, 2, 5, '#15803d'); p(11, 3, 2, 6, '#d99a00'); }
+          } else if (z === 'T') {
+            p(0, 1, 16, 11, '#7a5a3c'); p(0, 2, 16, 8, '#2f6b4f');
+            if (an(x - 1, y) !== 'T') { p(0, 1, 1, 11, '#7a5a3c'); p(3, 4, 1, 4, '#ffffff'); p(2, 5, 1, 1, '#ffffff'); p(6, 5, 3, 1, '#cfe8da'); p(6, 7, 3, 1, '#cfe8da'); p(11, 4, 3, 1, '#ffd34d'); p(11, 6, 2, 1, '#ffd34d'); }
+            else { p(15, 1, 1, 11, '#7a5a3c'); p(2, 4, 8, 1, '#cfe8da'); p(2, 6, 6, 1, '#cfe8da'); p(3, 10, 3, 1, '#ffffff'); p(8, 10, 2, 1, '#ff8f7f'); }
           }
           continue;
         }
         const u = boden(x, y);
         if (u === 'g') {
-          p(0, 0, 16, 16, '#79b45f');
-          for (let i = 0; i < 5; i++) p(Math.floor(zufall(x + i, y * 3 + i) * 15), Math.floor(zufall(y + i, x * 5 + i) * 14), 1, 2, i % 2 ? '#8fc873' : '#5f9a4a');
+          p(0, 0, 16, 16, schnee ? '#eef3f8' : '#79b45f');
+          for (let i = 0; i < 5; i++) p(Math.floor(zufall(x + i, y * 3 + i) * 15), Math.floor(zufall(y + i, x * 5 + i) * 14), 1, 2, i % 2 ? (schnee ? '#ffffff' : '#8fc873') : (schnee ? '#c3d3e2' : '#5f9a4a'));
         } else if (u === 'p') {
           p(0, 0, 16, 16, '#c4c8d2'); p(0, 0, 16, 1, '#d6d9e1'); p(0, 15, 16, 1, '#a9aebb'); p(y % 2 ? 7 : 15, 0, 1, 16, '#a9aebb');
         } else if (u === 's') {
@@ -259,7 +265,7 @@
           p(0, 0, 16, 16, '#d6a873');
           for (let i = 0; i < 4; i++) { p(0, i * 4 + 3, 16, 1, '#bf8f5b'); p(Math.floor(zufall(x, y * 4 + i) * 15), i * 4, 1, 3, '#bf8f5b'); }
         }
-        if ('WFUw'.includes(an(x, y - 1)) && u !== 'g') { g.fillStyle = 'rgba(36,28,51,0.16)'; g.fillRect(X, Y, 16, 3); }
+        if (WAND.includes(an(x, y - 1)) && u !== 'g') { g.fillStyle = 'rgba(36,28,51,0.16)'; g.fillRect(X, Y, 16, 3); }
         if (an(x - 1, y) === '#' && u !== 'g') { g.fillStyle = 'rgba(36,28,51,0.10)'; g.fillRect(X, Y, 2, 16); }
 
         if (z === 'D' && an(x, y - 1) === '#' && an(x, y + 1) === '#') {  // entrance in an outside wall
@@ -311,6 +317,19 @@
         } else if (z === 'A') {
           p(6, 9, 4, 7, '#7b4a2a'); p(6, 9, 1, 7, '#5a3d27');
           p(1, -4, 14, 13, '#3f7a34'); p(3, -7, 10, 5, '#3f7a34'); p(3, -5, 7, 6, '#4f9a42'); p(5, -4, 3, 2, '#6cc25c'); p(2, 6, 12, 3, '#2f5f27');
+          if (schnee) { p(3, -8, 10, 3, '#ffffff'); p(2, -5, 4, 2, '#ffffff'); p(9, -5, 5, 1, '#ffffff'); p(1, 1, 5, 2, '#ffffff'); p(10, 2, 4, 1, '#ffffff'); }
+        } else if (z === 'k') {  // toy blocks
+          p(1, 8, 6, 7, '#d92d20'); p(1, 8, 6, 1, '#ff8f7f'); p(3, 10, 2, 3, '#ffffff'); p(8, 9, 6, 6, '#2563eb'); p(8, 9, 6, 1, '#8fb4ff'); p(10, 11, 2, 2, '#ffffff');
+          p(4, 2, 6, 6, '#ffd34d'); p(4, 2, 6, 1, '#fff0b3'); p(6, 4, 2, 2, '#8a5a00');
+        } else if (z === 'e') {  // work bench with tools
+          p(0, 4, 16, 9, '#b98550'); p(0, 4, 16, 1, '#e3b27d'); p(1, 13, 3, 3, '#6b4a2f'); p(12, 13, 3, 3, '#6b4a2f'); p(0, 12, 16, 1, '#8b5e3c');
+          if (an(x - 1, y) !== 'e') { p(2, 5, 7, 2, '#8791a8'); p(8, 4, 3, 4, '#3e4354'); p(3, 8, 1, 3, '#d99a00'); p(6, 9, 6, 1, '#d92d20'); p(12, 8, 2, 3, '#565c6e'); }
+          else { p(2, 1, 9, 6, '#d92d20'); p(2, 1, 9, 1, '#ff8f7f'); p(5, -1, 3, 2, '#3e4354'); p(2, 4, 9, 1, '#a01c12'); p(12, 7, 2, 4, '#ffd34d'); p(4, 9, 5, 1, '#8791a8'); }
+        } else if (z === 'G') {  // globe
+          p(3, 12, 10, 2, '#7a5a3c'); p(7, 10, 2, 3, '#7a5a3c'); p(3, 0, 10, 10, '#3b82f6'); p(2, 2, 12, 6, '#3b82f6'); p(4, 1, 4, 3, '#4f9a42'); p(8, 4, 4, 4, '#4f9a42'); p(3, 5, 3, 2, '#4f9a42'); p(5, 1, 2, 1, '#93c5fd'); p(13, 1, 1, 9, '#d99a00');
+        } else if (z === 'y') {  // the big paper cone for the first day at school
+          p(3, 1, 10, 3, '#db2777'); p(4, 0, 3, 1, '#ff9bc8'); p(9, 0, 2, 1, '#ff9bc8'); p(3, 4, 10, 1, '#ffffff');
+          p(3, 5, 10, 2, '#2563eb'); p(4, 7, 8, 2, '#ffd34d'); p(5, 9, 6, 2, '#2563eb'); p(6, 11, 4, 2, '#ffd34d'); p(7, 13, 2, 3, '#2563eb');
         } else if (z === 'L') {
           p(7, -8, 2, 24, '#3e4354'); p(4, -11, 8, 4, '#565c6e'); p(5, -8, 6, 2, '#ffe9a3'); p(5, 14, 6, 2, '#3e4354');
         }
@@ -329,7 +348,8 @@
     const personen = d.personen.map(p => ({ ...p, x: p.steht[0], y: p.steht[1], startPlatz: p.steht, herzen: 0, blick: p.blick || 'unten' }));
     const person = id => personen.find(p => p.id === id);
     const szenen = new Map(d.szenen.map(s => [s.id, s]));
-    const welt = maleWelt(karte);
+    const schnee = d.wetter === 'schnee';
+    const welt = maleWelt(karte, schnee);
     const maxPunkte = d.punkte_max;
     const STUFEN = d.stufen;
 
@@ -410,7 +430,9 @@
       const alle = personen.filter(p => p.aussehen).map(p => ({ y: p.y * T, zeichne: () => {
         const wippt = !ruhig.matches && Math.floor(t / 600 + p.x) % 4 === 0 ? 1 : 0;
         schattenFleck(p.x * T - ox, p.y * T - oy);
-        g.drawImage(figur(p.aussehen, p.blick, 0), p.x * T - 1 - ox, p.y * T - 9 - oy + wippt);
+        const bild = figur(p.aussehen, p.blick, 0);
+        if (p.aussehen.klein) g.drawImage(bild, p.x * T + 1 - ox, p.y * T - 3 - oy + wippt, 14, 20);  // a child
+        else g.drawImage(bild, p.x * T - 1 - ox, p.y * T - 9 - oy + wippt);
       } }));
       alle.push({ y: z.py, zeichne: () => {
         const laeuft = z.weg.length || z.zieht;
@@ -454,14 +476,14 @@
           g.fillRect(X - 30, Y - 30, 60, 60);
         }));
       }
-      if (!ruhig.matches) {  // rain outside, the first five columns
-        if (tropfen.length < 26) tropfen.push({ x: Math.random() * 5 * T, y: Math.random() * hoehe * T, v: 2.6 + Math.random() });
-        g.fillStyle = 'rgba(214,235,255,0.75)';
+      if (!ruhig.matches) {  // rain or snow outside, the first five columns
+        if (tropfen.length < 26) tropfen.push({ x: Math.random() * 5 * T, y: Math.random() * hoehe * T, v: schnee ? 0.3 + Math.random() * 0.3 : 2.6 + Math.random() });
+        g.fillStyle = schnee ? 'rgba(255,255,255,0.95)' : 'rgba(214,235,255,0.75)';
         tropfen.forEach(r => {
           r.y += r.v;
-          r.x -= 0.4;
+          r.x -= schnee ? Math.sin(t / 700 + r.v * 40) * 0.2 : 0.4;
           if (r.y > hoehe * T || r.x < 0) { r.y = -4; r.x = Math.random() * 5.4 * T; }
-          if (r.x < 5 * T) g.fillRect(Math.round(r.x - ox), Math.round(r.y - oy), 1, 3);
+          if (r.x < 5 * T) g.fillRect(Math.round(r.x - ox), Math.round(r.y - oy), 1, schnee ? 1 : 3);
         });
       }
       herzen = herzen.filter(h => t - h.t < 1400);
@@ -814,7 +836,7 @@
       const b = portrait(held.aussehen, 'froh');
       b.className = 'ab-portrait';
       const rede = el('div', 'ab-rede');
-      rede.append(el('p', 'ab-urteil', 'Ihr erster Tag ist geschafft!'),
+      rede.append(el('p', 'ab-urteil', d.ende.titel),
         el('p', 'ab-ergebnis', z.punkte + ' von ' + maxPunkte + ' Punkten – Level ' + (nr + 1) + ': ' + STUFEN[nr].name),
         el('p', '', STUFEN[nr].text));
       const oben = el('div', 'ab-dialog');
@@ -822,7 +844,7 @@
       fertig.append(oben);
       if (z.saetze.length) fertig.append(el('p', 'ab-urteil', '🎒 Ihre Sätze zum Mitnehmen'), saetzeListe());
       const offen = d.entdeckungen.length - z.entdeckt.size;
-      fertig.append(el('p', '', offen ? '🔍 ' + (offen === 1 ? 'Ein Ding im Büro hat' : offen + ' Dinge im Büro haben') + ' noch ein Geheimnis. Finden Sie es beim nächsten Mal?' : '🔍 Sie haben alle Geheimnisse gefunden. Günther ist stolz auf Sie.'));
+      fertig.append(el('p', '', '🔍 ' + (offen ? (offen === 1 ? 'Ein Ding ' + d.ende.ort + ' hat' : offen + ' Dinge ' + d.ende.ort + ' haben') + ' noch ein Geheimnis. Finden Sie es beim nächsten Mal?' : d.ende.alle)));
       const steuer = el('p', 'ab-steuer');
       steuer.append(knopf('ab-knopf', 'Noch einmal spielen', waehle));
       fertig.append(steuer);

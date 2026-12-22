@@ -5,7 +5,7 @@ datum: "2026-11-18"
 reihenfolge: 1
 thema: "Bildung & Beruf"
 serie: "Bildung in Deutschland"
-teil: 1
+teil: 2
 stichwoerter:
   - Bildungsweg
   - Erster Bildungsweg
@@ -62,7 +62,7 @@ quelle: "Arbeitsblatt aus dem Kurs (Text, Vergleich, Aufgaben und Test, 6 Seiten
 2. Lesen Sie „Kurz gesagt“ gemeinsam. Sprechen Sie schwere Wörter langsam vor; die Silben stehen grau hinter dem Wort.
 3. Alle schauen auf das Bild „Der 1. Bildungsweg“, danach auf „Der 2. Bildungsweg“. Dann gemeinsam die Tabelle „Vergleich“.
 4. Betonen Sie: Ein Abschluss aus dem 2. Bildungsweg ist **genauso viel wert** wie aus dem 1. Bildungsweg.
-5. Danach „Welcher Abschluss öffnet welche Tür?“ und „Olenas Weg“: Fragen Sie, wer schon einen Abschluss aus dem Heimatland hat – Hinweis auf Teil 2 (Anerkennung, Förderung).
+5. Danach „Welcher Abschluss öffnet welche Tür?“ und „Olenas Weg“: Fragen Sie, wer schon einen Abschluss aus dem Heimatland hat – Hinweis auf Teil 3 (Anerkennung, Förderung).
 6. Zum Schluss das Beispiel „Dozentin oder Dozent“ mit dem Bild, die Übungen, „Fragen zum Text“ und das Quiz.
 
 **Lernziele** – die Teilnehmenden können danach:
@@ -79,6 +79,8 @@ Ein **Bildungsweg** [**Bil**·dungs·weg]{.aussprache} ist der Weg, auf dem Sie 
 
 - den **1. Bildungsweg**: die normale Schulzeit als Kind und Jugendlicher;
 - den **2. Bildungsweg**: einen Schulabschluss **später**, als Erwachsener, **nachholen** [**nach**·ho·len]{.aussprache}.
+
+Wie Kita, Schule, Ausbildung und Studium zusammengehören und was die Schulnoten bedeuten, zeigt der erste Teil: [Das Bildungssystem in Deutschland](/artikel/bildungssystem/).
 
 ## Der 1. Bildungsweg {#erster}
 
@@ -150,7 +152,7 @@ Der 2. Bildungsweg ist für **Erwachsene**. Sie können damit einen **Schulabsch
 ::: ergaenzung
 - Für das **Kolleg** und das **Abendgymnasium** braucht man oft eine abgeschlossene **Ausbildung** oder einige Jahre **Berufserfahrung**. Fragen Sie direkt bei der Schule nach.
 - Für **Abendschulen, Abendgymnasien und Kollegs** kann es **BAföG** geben – Geld vom Staat, das Schülerinnen und Schüler **nicht zurückzahlen** müssen. Beim Abendgymnasium und beim Kolleg zählt das Einkommen der Eltern **nicht**.
-- **Was kostet das?** Öffentliche Abendschulen und Kollegs nehmen meistens **kein Schulgeld**. Kurse an der Volkshochschule kosten oft Geld – fragen Sie nach einer Förderung (siehe Teil 2).
+- **Was kostet das?** Öffentliche Abendschulen und Kollegs nehmen meistens **kein Schulgeld**. Kurse an der Volkshochschule kosten oft Geld – fragen Sie nach einer Förderung (siehe Teil 3).
 - **Abschluss aus dem Ausland?** Lassen Sie ihn zuerst **anerkennen** [**an**·er·ken·nen]{.aussprache}. Vielleicht ist er schon so viel wert wie ein deutscher Abschluss. Informationen gibt es auf dem Portal [Anerkennung in Deutschland](https://www.anerkennung-in-deutschland.de/).
 :::
 
@@ -203,7 +205,7 @@ Olena ist 34 und kommt aus der Ukraine. Die Geschichte ist erfunden – aber so 
 4. **Aufstieg:** Mit dem Aufstiegs-BAföG macht sie eine Fortbildung zur Fachwirtin.
 5. **Studium:** Als Fachwirtin darf sie jetzt sogar **ohne Abitur** studieren.
 
-Wie die Anerkennung funktioniert und wer Kurse bezahlt, lesen Sie im zweiten Teil: [Ausbildung, Anerkennung und Förderung](/artikel/ausbildung-anerkennung-foerderung/).
+Wie die Anerkennung funktioniert und wer Kurse bezahlt, lesen Sie im dritten Teil: [Ausbildung, Anerkennung und Förderung](/artikel/ausbildung-anerkennung-foerderung/).
 :::
 
 ## Beispiel: Wie wird man Dozentin oder Dozent? {#dozent}

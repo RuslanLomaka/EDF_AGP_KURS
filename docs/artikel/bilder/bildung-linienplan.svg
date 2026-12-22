@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="t" font-family="Arial, Helvetica, sans-serif">
+<title id="t">Bildungswege als Plan einer U-Bahn mit drei Linien und Verbindungen zum Umsteigen</title>
+<rect width="400" height="400" fill="#ffffff"/>
+<text x="200" y="28" font-size="20" fill="#161a2e" text-anchor="middle" font-weight="bold">Viele Linien führen ans Ziel</text>
+<rect x="12" y="50" width="16" height="16" rx="3" fill="#1f6fc4"/>
+<text x="36" y="64" font-size="15" fill="#1f6fc4" text-anchor="start" font-weight="bold">Linie 1</text>
+<rect x="12" y="152" width="16" height="16" rx="3" fill="#15803d"/>
+<text x="36" y="166" font-size="15" fill="#15803d" text-anchor="start" font-weight="bold">Linie 2</text>
+<rect x="12" y="262" width="16" height="16" rx="3" fill="#c2560a"/>
+<text x="36" y="276" font-size="15" fill="#c2560a" text-anchor="start" font-weight="bold">Linie 3: für Erwachsene</text>
+<g stroke="#8b95a1" stroke-width="5" stroke-dasharray="7 6" fill="none" stroke-linecap="round"><path d="M160 184 L204 108"/><path d="M345 182 V112"/><path d="M280 292 L254 206"/></g>
+<path d="M50 98 H345" stroke="#1f6fc4" stroke-width="9" stroke-linecap="round"/><path d="M50 194 H345" stroke="#15803d" stroke-width="9" stroke-linecap="round"/><path d="M50 302 H285" stroke="#c2560a" stroke-width="9" stroke-linecap="round"/>
+<circle cx="50" cy="98" r="8" fill="#ffffff" stroke="#1f6fc4" stroke-width="4"/>
+<circle cx="208" cy="98" r="8" fill="#ffffff" stroke="#1f6fc4" stroke-width="4"/>
+<circle cx="345" cy="98" r="10" fill="#ffffff" stroke="#1f6fc4" stroke-width="4"/>
+<circle cx="50" cy="194" r="8" fill="#ffffff" stroke="#15803d" stroke-width="4"/>
+<circle cx="155" cy="194" r="8" fill="#ffffff" stroke="#15803d" stroke-width="4"/>
+<circle cx="250" cy="194" r="8" fill="#ffffff" stroke="#15803d" stroke-width="4"/>
+<circle cx="345" cy="194" r="10" fill="#ffffff" stroke="#15803d" stroke-width="4"/>
+<circle cx="50" cy="302" r="8" fill="#ffffff" stroke="#c2560a" stroke-width="4"/>
+<circle cx="155" cy="302" r="8" fill="#ffffff" stroke="#c2560a" stroke-width="4"/>
+<circle cx="285" cy="302" r="10" fill="#ffffff" stroke="#c2560a" stroke-width="4"/>
+<text x="56" y="127" font-size="15" fill="#161a2e" text-anchor="middle">Gymnasium</text>
+<text x="214" y="80" font-size="15" fill="#161a2e" text-anchor="middle">Abitur</text>
+<text x="345" y="80" font-size="15" fill="#161a2e" text-anchor="middle" font-weight="bold">Studium</text>
+<text x="50" y="222" font-size="15" fill="#161a2e" text-anchor="middle">andere</text>
+<text x="50" y="239" font-size="15" fill="#161a2e" text-anchor="middle">Schule</text>
+<text x="152" y="222" font-size="15" fill="#161a2e" text-anchor="middle">Mittlerer</text>
+<text x="152" y="239" font-size="15" fill="#161a2e" text-anchor="middle">Abschluss</text>
+<text x="262" y="176" font-size="15" fill="#161a2e" text-anchor="middle">Ausbildung</text>
+<text x="348" y="222" font-size="15" fill="#161a2e" text-anchor="middle" font-weight="bold">Meisterin</text>
+<text x="50" y="330" font-size="15" fill="#161a2e" text-anchor="middle">Arbeit</text>
+<text x="155" y="330" font-size="15" fill="#161a2e" text-anchor="middle">Abendschule</text>
+<text x="285" y="330" font-size="15" fill="#161a2e" text-anchor="middle" font-weight="bold">Schulabschluss</text>
+<rect x="70" y="346" width="260" height="38" rx="19" fill="#eef1f5" stroke="#8b95a1" stroke-width="2"/><path d="M92 365 h34" stroke="#8b95a1" stroke-width="5" stroke-dasharray="7 6" stroke-linecap="round"/>
+<text x="224" y="371" font-size="18" fill="#161a2e" text-anchor="middle" font-weight="bold">Umsteigen erlaubt!</text>
+</svg>

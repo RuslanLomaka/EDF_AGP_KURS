@@ -5,7 +5,7 @@ datum: "2026-11-18"
 reihenfolge: 2
 thema: "Bildung & Beruf"
 serie: "Bildung in Deutschland"
-teil: 2
+teil: 3
 stichwoerter:
   - Ausbildung
   - duale Ausbildung
@@ -75,7 +75,7 @@ quelle: "Eigene Lektion auf Wunsch der Kursleitung, geprüft an Gesetzestexten u
 5. Frage: „Bekommen Auszubildende Geld?“ (Ja, eine Ausbildungsvergütung – im ersten Jahr mindestens 764 Euro im Monat, wenn man 2027 beginnt.)
 :::
 
-In Deutschland lernen die meisten Menschen ihren Beruf in einer **dualen Ausbildung** [**du**·a·le **Aus**·bil·dung]{.aussprache}. Dual heißt: Sie lernen an **zwei Orten**.
+In Deutschland lernen die meisten Menschen ihren Beruf in einer **dualen Ausbildung** [**du**·a·le **Aus**·bil·dung]{.aussprache}. Dual heißt: Sie lernen an **zwei Orten**. Wo die Ausbildung im ganzen System steht, von der Kita bis zur Weiterbildung, zeigt [Das Bildungssystem in Deutschland](/artikel/bildungssystem/).
 
 - **Im Betrieb** [Be·**trieb**]{.aussprache}: Hier arbeiten und lernen Sie die meiste Zeit.
 - **In der Berufsschule** [Be·**rufs**·schu·le]{.aussprache}: Hier lernen Sie die Theorie – meistens an 1 bis 2 Tagen pro Woche oder in Blöcken von einigen Wochen.

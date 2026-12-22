@@ -58,9 +58,7 @@
   kurz: Schule, Abschlüsse und Ausbildung
   symbol: hut
   wissen:
-    # The overview: types of school, grades 1 to 6, Ausbildung, Studium, Weiterbildung. When it is written, it becomes
-    # part 1 of the series "Bildung in Deutschland"; the two pages below become parts 2 and 3.
-    - bald: Das Bildungssystem in Deutschland
+    - bildungssystem
     - bildungswege
     - ausbildung-anerkennung-foerderung
 - id: selbststaendig-werden

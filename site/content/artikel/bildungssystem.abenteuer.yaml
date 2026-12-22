@@ -1,0 +1,193 @@
+# The game "Tag der offenen Tür" in the lesson bildungssystem (```abenteuer block).
+# Rules and tile letters: abenteuer_html in site/build.py. All people are invented.
+# {name}, {vorname} and {anrede} become the chosen character. Translations of auftrag, merke and satz are in
+# bildungssystem.sprachen.yaml under the same scene ids.
+titel: "Tag der offenen Tür"
+einleitung: "Heute ist im Bildungshaus Tag der offenen Tür. Sie haben vier Fragen in der Tasche: für Ihre Nichte Mia, Ihren Neffen Luca, Ihre Nachbarin Dana – und für sich selbst. Gehen Sie von Raum zu Raum und finden Sie die Antworten."
+wetter: schnee
+ende:
+  titel: "Alle vier Fragen sind beantwortet!"
+  ort: "im Bildungshaus"
+  alle: "Sie haben alle Geheimnisse gefunden. Der Brokkoli in der Schultüte bleibt bitte unter uns."
+karte:
+  - "sspgA#################"
+  - "sspgg#FWWWF#WTTF#WwwF#"
+  - "sspgg#kk::y#,,,G#::::#"
+  - "ssppb#:::::#,,,,#:cc:#"
+  - "sspgA#:::tt#t,,,#::::#"
+  - "sspgg###D####D####D###"
+  - "ssppp#WWDWWWUDWWWWDWW#"
+  - "sspHpD...............#"
+  - "sspgg#...............#"
+  - "sspgL#.ee.P.cc.P.cc..#"
+  - "sspgg#...............#"
+  - "sspgA#RR...tt.....KBP#"
+  - "sspgg#################"
+start: [2, 10]
+helden:
+  - {name: "Olena Kovalenko", vorname: "Olena", anrede: "Frau Kovalenko", aussehen: {haut: "#f1c9a5", haar: "#d8a441", frisur: lang, hemd: "#2f7fd1", hose: "#39406b"}}
+  - {name: "Samir Haddad", vorname: "Samir", anrede: "Herr Haddad", aussehen: {haut: "#c98d5e", haar: "#2b2230", frisur: kurz, bart: true, hemd: "#1c8a5b", hose: "#4a4038"}}
+  - {name: "Elif Yildiz", vorname: "Elif", anrede: "Frau Yildiz", aussehen: {haut: "#e0ac7e", haar: "#b23a6b", frisur: tuch, hemd: "#5b4bb5", hose: "#2f3550"}}
+  - {name: "Tomasz Nowak", vorname: "Tomasz", anrede: "Herr Nowak", aussehen: {haut: "#f3d0b0", haar: "#7a4b2a", frisur: kurz, brille: true, hemd: "#c2502e", hose: "#39406b"}}
+personen:
+  - {id: handy, name: "Ihr Handy", rolle: "Nachricht von Ihrer Schwester", steht: [3, 7], treff: [2, 7], nebenbei: "Ihre Schwester hat noch einmal geschrieben: „Und bring Kuchen mit!“"}
+  - {id: amsel, name: "Frau Amsel", rolle: "Grundschule, seit 31 Jahren", steht: [8, 2], treff: [8, 3], blick: unten, nebenbei: "„Suchen Sie auch einen Handschuh? Ich habe 46 Stück. Alle für die linke Hand.“", aussehen: {haut: "#f3cdb4", haar: "#a9adba", frisur: locken, brille: true, hemd: "#d97706", hose: "#4a4038"}}
+  - {id: okafor, name: "Herr Okafor", rolle: "Klassenlehrer von Luca", steht: [13, 2], treff: [13, 3], blick: unten, nebenbei: "„Wenn Sie Kreide am Ärmel haben: Das ist hier ein Zeichen von Fleiß.“", aussehen: {haut: "#7a4d32", haar: "#1f191c", frisur: kurz, bart: true, hemd: "#2563eb", hose: "#2f3550", jacke: "#93c5fd"}}
+  - {id: luca, name: "Luca", rolle: "Ihr Neffe, vierte Klasse", steht: [15, 4], treff: [14, 4], blick: links, nebenbei: "„Gibt es hier auch Pommes?“", aussehen: {haut: "#e8b98f", haar: "#6b4a2f", frisur: kurz, hemd: "#d92d20", hose: "#2f4b7a", klein: true}}
+  - {id: krueger, name: "Frau Krüger", rolle: "Elektromeisterin, Firma Krüger", steht: [8, 8], treff: [8, 10], blick: unten, nebenbei: "„Bitte nichts anfassen, was summt.“", aussehen: {haut: "#eec3a0", haar: "#c2502e", frisur: dutt, hemd: "#1f4e79", hose: "#1f4e79"}}
+  - {id: yilmaz, name: "Herr Yilmaz", rolle: "Volkshochschule", steht: [13, 8], treff: [13, 10], blick: unten, nebenbei: "„Der Kurs ‚Endlich pünktlich‘ beginnt übrigens zehn Minuten später.“", aussehen: {haut: "#d9a273", haar: "#3a2a24", frisur: glatze, bart: true, hemd: "#15803d", hose: "#39406b"}}
+  - {id: petrovic, name: "Frau Petrovic", rolle: "Weiterbildungsberatung", steht: [18, 8], treff: [18, 10], blick: unten, nebenbei: "„Nehmen Sie ruhig einen Kugelschreiber. Oder zehn. Wir haben 5.000 Stück bestellt. Es sollten 50 sein.“", aussehen: {haut: "#f1c9a5", haar: "#5a2e22", frisur: lang, hemd: "#be185d", hose: "#2f3550"}}
+  - {id: sommer, name: "Professorin Sommer", rolle: "Hochschule", steht: [18, 2], treff: [18, 4], blick: unten, nebenbei: "„Pünktlich sind an der Hochschule nur die Studierenden, die Kaffee mitbringen.“", aussehen: {haut: "#c98d5e", haar: "#2b2230", frisur: kurz, brille: true, hemd: "#4338ca", hose: "#2f3550", jacke: "#fde68a"}}
+stufen:
+  - {ab: 0, name: "Erste Klasse", text: "Alle fangen in der ersten Klasse an. Lesen Sie weiter und spielen Sie noch einmal. Hier bleibt niemand sitzen!"}
+  - {ab: 7, name: "Mittelstufe", text: "Sie kennen schon viele Türen im Bildungshaus. Ein paar Antworten gehen noch besser."}
+  - {ab: 13, name: "Abschlussklasse", text: "Frau Amsel hat Ihnen einen Stern ins Heft geklebt. Sie macht das seit 31 Jahren, aber nicht bei jedem."}
+  - {ab: 18, name: "Bildungs-Profi", text: "Sie stellen genau die richtigen Fragen. Frau Petrovic schenkt Ihnen zum Abschied 200 Kugelschreiber."}
+szenen:
+  - id: schulpflicht
+    bei: handy
+    uhr: "10:00"
+    auftrag: "Sie stehen vor dem Bildungshaus. Es schneit. Da brummt Ihr Handy."
+    knopf: "Auf das Handy schauen"
+    text: "Ihre Schwester schreibt: „Danke, dass du hingehst! Mia wird im Mai sechs. Muss sie dann schon in die Schule?“\nWas antworten Sie?"
+    antworten:
+      - {punkte: 2, text: "„Ja, meistens in dem Jahr, in dem ein Kind sechs wird. Ich frage drinnen, wann wir Mia anmelden müssen.“", wirkung: "„Super, danke! Und frag bitte, was in eine Schultüte gehört. Mia sagt: nur Schokolade.“"}
+      - {punkte: 1, text: "„Ich glaube schon.“", wirkung: "Ihre Schwester schickt ein Fragezeichen. Dann noch eins. Dann elf."}
+      - {punkte: 0, text: "„Nein, sie kann auch zu Hause fernsehen. Da lernt man auch viel.“", wirkung: "„Mia findet deine Idee großartig“, schreibt Ihre Schwester. „Ich nicht. Und das Gesetz auch nicht.“"}
+    tipp: "In Deutschland müssen alle Kinder zur Schule gehen. Wann es losgeht, hängt vom Alter ab. Den genauen Termin sagt Ihnen die Grundschule."
+    merke: "Die Schulpflicht beginnt meistens in dem Jahr, in dem ein Kind sechs Jahre alt wird. Fragen Sie die Grundschule früh nach der Anmeldung."
+    satz: "Wann muss ich mein Kind anmelden?"
+  - id: grundschule
+    bei: amsel
+    uhr: "10:10"
+    auftrag: "Zuerst Mia: Gehen Sie in den ersten Raum, zur Grundschule."
+    text: "„Herzlich willkommen, {anrede}! Mia kommt also im Sommer zu uns. Wie gut spricht sie denn Deutsch?“"
+    antworten:
+      - {punkte: 2, text: "„Zu Hause spricht sie eine andere Sprache, in der Kita Deutsch. Gibt es an der Schule Hilfe beim Deutschlernen?“", wirkung: "„Ja, viele Kinder bekommen extra Deutschstunden. Und sprechen Sie zu Hause ruhig weiter Ihre Sprache. Zwei Sprachen sind ein Schatz!“"}
+      - {punkte: 1, text: "„Gut.“", wirkung: "Frau Amsel schreibt in ihr Heft: „Gut.“ Jetzt weiß sie genauso viel wie vorher."}
+      - {punkte: 0, text: "„Perfekt! Sie sagt den ganzen Tag: ‚Nein‘, ‚Meins‘ und ‚Noch fünf Minuten‘.“", wirkung: "„Wunderbar“, sagt Frau Amsel. „Dann kann sie schon alles, was man in der ersten Klasse braucht.“"}
+    tipp: "Die Lehrerin möchte Mia helfen, nicht prüfen. Sagen Sie, welche Sprachen Mia spricht – und fragen Sie nach Hilfe."
+    merke: "Erzählen Sie der Schule offen, welche Sprachen Ihr Kind spricht. Fragen Sie nach Hilfe beim Deutschlernen."
+    satz: "Gibt es an der Schule Hilfe beim Deutschlernen?"
+  - id: ganztag
+    bei: amsel
+    uhr: "10:15"
+    auftrag: "Frau Amsel hat noch eine Frage zu Mia."
+    knopf: "Weiter mit Frau Amsel sprechen"
+    text: "„Der Unterricht ist oft schon um 12 Uhr zu Ende. Wer ist denn nachmittags für Mia da?“"
+    antworten:
+      - {punkte: 2, text: "„Ihre Eltern arbeiten bis 16 Uhr. Gibt es für Mia einen Platz im Ganztag?“", wirkung: "„Ja! Auf so einen Platz haben die Erstklässler jetzt sogar ein Recht. Melden Sie Mia früh an. Die Nudeln am Mittwoch sind berühmt.“"}
+      - {punkte: 1, text: "„Das klappt schon irgendwie.“", wirkung: "„‚Irgendwie‘ ist leider kein Betreuungsplatz“, sagt Frau Amsel freundlich."}
+      - {punkte: 0, text: "„Sie natürlich! Sie sind doch die Lehrerin.“", wirkung: "Frau Amsel hat 24 Kinder in der Klasse. Sie muss sich kurz hinsetzen. Auf einen sehr kleinen Stuhl."}
+    tipp: "Viele Grundschulen haben auch am Nachmittag ein Angebot, mit Mittagessen und Spielen. Wie heißt das? Fragen Sie danach."
+    merke: "Ganztag heißt: Das Kind kann auch am Nachmittag in der Schule bleiben. Kinder, die seit August 2026 in die erste Klasse kommen, haben ein Recht darauf."
+    satz: "Gibt es einen Platz im Ganztag?"
+  - id: note
+    bei: okafor
+    uhr: "10:30"
+    auftrag: "Jetzt Ihr Neffe Luca, vierte Klasse. Im zweiten Raum wartet sein Lehrer."
+    text: "„Guten Tag, {anrede}! Ich habe Neuigkeiten von Luca: In Mathe hat er eine Eins!“\nIn Ihrem Kopf rechnet es. Eine Eins …"
+    antworten:
+      - {punkte: 2, text: "„Eine Eins? Das ist ja die beste Note! Und wie geht es ihm in der Klasse?“", wirkung: "Herr Okafor strahlt. „Sehr gut! Er erklärt den anderen Kindern die Aufgaben. Manchmal auch mir.“"}
+      - {punkte: 1, text: "„Ist das … gut?“", wirkung: "„Das ist die beste Note!“, lacht Herr Okafor. „Keine Sorge, das fragen hier viele.“"}
+      - {punkte: 0, text: "„Nur eine Eins?! Dann gibt es bis Ostern kein Handy!“", wirkung: "Herr Okafor wird blass. „Bitte nicht! Eine Eins ist wunderbar!“ Luca versteckt schnell sein Handy. Man weiß ja nie."}
+    tipp: "Nachfragen ist nie falsch. Aber merken Sie sich: In Deutschland ist die kleinste Zahl die beste."
+    merke: "In Deutschland ist 1 die beste und 6 die schlechteste Schulnote. Fragen Sie auch, wie es dem Kind in der Klasse geht."
+    satz: "Wie geht es meinem Kind in der Klasse?"
+  - id: schulwahl
+    bei: okafor
+    uhr: "10:40"
+    auftrag: "Herr Okafor möchte noch über Lucas nächste Schule sprechen."
+    knopf: "Weiter mit Herrn Okafor sprechen"
+    text: "„Nach der vierten Klasse wechselt Luca auf eine weiterführende Schule. An welche haben Sie denn gedacht?“"
+    antworten:
+      - {punkte: 2, weiter: ausbildung, text: "„Wir sind noch nicht sicher. Was empfehlen Sie? Und kann er später noch wechseln?“", wirkung: "„Gute Fragen! Ich gebe Ihnen eine Empfehlung mit. Und ja, wechseln geht: Zum Abitur führen mehrere Wege.“"}
+      - {punkte: 1, weiter: ausbildung, text: "„An die Schule, die am nächsten ist. Luca steht nicht gern früh auf.“", wirkung: "„Ein kurzer Schulweg ist viel wert“, sagt Herr Okafor. „Aber fragen wir auch Luca, was ihm Spaß macht?“"}
+      - {punkte: 0, weiter: luca, text: "„Gymnasium! Sonst ist sein Leben vorbei!“", wirkung: "Unter einem Tisch macht es „Plumps“. Luca hat alles gehört."}
+    tipp: "Niemand muss das allein entscheiden. Die Schule kennt Luca gut. Und keine Entscheidung ist für immer."
+    merke: "Sprechen Sie mit der Schule über den nächsten Schritt. Fragen Sie nach der Empfehlung und ob Ihr Kind später wechseln kann."
+    satz: "Was empfehlen Sie? Und kann mein Kind später noch wechseln?"
+  - id: luca
+    bei: luca
+    uhr: "10:45"
+    auftrag: "Oh nein. Luca sitzt hinten im Raum und schaut auf seine Schuhe. Gehen Sie zu ihm."
+    text: "„Wenn ich nicht aufs Gymnasium komme“, fragt Luca leise, „bin ich dann dumm?“"
+    antworten:
+      - {punkte: 2, text: "„Nein! Du bist klug, und es gibt viele gute Wege. Welche Schule gefällt dir denn?“", wirkung: "Luca denkt nach. „Die mit der Roboter-AG“, sagt er. „Und mit Pommes.“ Endlich jemand mit klaren Zielen!"}
+      - {punkte: 1, text: "„Nein, nein. Komm, wir müssen weiter.“", wirkung: "Luca steht auf. Er glaubt Ihnen zu 40 Prozent."}
+      - {punkte: 0, text: "„Dein Cousin war auf dem Gymnasium und ist jetzt Arzt.“", wirkung: "Luca rutscht unter den Tisch. Jetzt sieht man nur noch die Schuhe."}
+    tipp: "Luca braucht keinen Vergleich, sondern Mut. Und jemanden, der ihn fragt, was er selbst möchte."
+    merke: "Kein Schulweg ist eine Sackgasse: Nach jedem Abschluss gibt es einen nächsten Schritt. Fragen Sie auch das Kind, was es möchte."
+    satz: "Welche Schule gefällt dir denn?"
+  - id: ausbildung
+    bei: krueger
+    uhr: "11:00"
+    auftrag: "Jetzt Ihre Nachbarin Dana, 17. Sie repariert gern Lampen. In der großen Halle steht ein Betrieb."
+    text: "„Moin! Krüger, Elektro Krüger. Dana sucht eine Ausbildung? Dann lernt sie an zwei Orten: bei uns im Betrieb und – na?“"
+    antworten:
+      - {punkte: 2, text: "„In der Berufsschule! Darf Dana vorher ein Praktikum bei Ihnen machen?“", wirkung: "„Na klar! Eine Woche, und sie darf alles ausprobieren. Außer der Kaffeemaschine. Die gehört mir.“"}
+      - {punkte: 1, text: "„Und zu Hause?“", wirkung: "„Da auch, vor der Prüfung sogar sehr viel!“, lacht Frau Krüger. „Aber ich meine die Berufsschule.“"}
+      - {punkte: 0, text: "„Egal. Was muss Dana Ihnen dafür im Monat bezahlen?“", wirkung: "Frau Krüger legt die Zange weg. „Nix. Andersherum! Wir bezahlen Dana.“"}
+    tipp: "Diese Ausbildung heißt „dual“, das bedeutet „zweifach“: ein Teil im Betrieb, ein Teil in einer Schule."
+    merke: "Duale Ausbildung heißt: Sie lernen im Betrieb und in der Berufsschule. Dafür bekommen Sie jeden Monat Geld."
+    satz: "Darf ich vorher ein Praktikum bei Ihnen machen?"
+  - id: studium
+    bei: sommer
+    uhr: "11:20"
+    auftrag: "Dana denkt auch an ein Studium. Fragen Sie im dritten Raum bei der Hochschule nach."
+    text: "„Dana hat kein Abitur?“ Die Professorin nimmt langsam ihre Brille ab. „Dann ist ein Studium …“\nSie macht eine sehr lange Pause."
+    antworten:
+      - {punkte: 2, text: "„… später vielleicht trotzdem möglich? Zum Beispiel mit Ausbildung und Berufserfahrung?“", wirkung: "„Genau! Unser bester Student war vorher Koch. Seitdem ist auch das Essen hier besser.“"}
+      - {punkte: 1, text: "„… leider nichts für sie.“", wirkung: "„Nicht so schnell!“, sagt die Professorin. „Ich wollte nur meine Brille putzen. Später geht es vielleicht doch.“"}
+      - {punkte: 0, text: "„… verboten! Verstehe. Wir gehen leise. Bitte nicht die Polizei rufen.“", wirkung: "„Halt!“, ruft die Professorin. „Verboten ist hier nur eins: Suppe über dem Laptop.“"}
+    tipp: "Das Abitur ist die bekannteste Tür zur Hochschule, aber nicht die einzige. Was kann Dana vorher machen?"
+    merke: "Auch ohne Abitur kann man studieren: zum Beispiel mit einer Ausbildung und einigen Jahren im Beruf oder als Meisterin."
+    satz: "Kann ich auch ohne Abitur studieren?"
+  - id: beratung
+    bei: petrovic
+    uhr: "11:40"
+    auftrag: "Jetzt Sie! Am letzten Stand in der Halle sitzt die Weiterbildungsberatung."
+    text: "„Genug von Mia, Luca und Dana. Was ist mit Ihnen? Was haben Sie bisher gelernt und gearbeitet?“"
+    antworten:
+      - {punkte: 2, text: "„Ich habe in meinem Heimatland einen Beruf gelernt und zehn Jahre gearbeitet. Kann ich das hier anerkennen lassen?“", wirkung: "„Das prüfen wir gern, und die Beratung kostet nichts. Vielleicht fehlt Ihnen nur noch ein kleiner Kurs!“"}
+      - {punkte: 1, text: "„Ach, das ist alles schon lange her.“", wirkung: "„Berufserfahrung wird doch nicht schlecht“, sagt Frau Petrovic. „Das ist kein Joghurt.“"}
+      - {punkte: 0, text: "„Nichts Besonderes. Ich spreche nur vier Sprachen, repariere Motoren und hatte eine eigene Firma.“", wirkung: "Frau Petrovic fällt der Kugelschreiber aus der Hand. „NUR?!“"}
+    tipp: "Machen Sie sich nicht klein! Erzählen Sie, was Sie gelernt haben und wie lange Sie gearbeitet haben."
+    merke: "Ihre Erfahrung zählt. Erzählen Sie in der Beratung alles, was Sie gelernt und gearbeitet haben, und fragen Sie nach der Anerkennung."
+    satz: "Kann ich meinen Abschluss hier anerkennen lassen?"
+  - id: vhs
+    bei: yilmaz
+    uhr: "11:55"
+    auftrag: "Frau Petrovic sagt: „Fragen Sie doch gleich nebenan bei der Volkshochschule!“"
+    text: "„Hereinspaziert! Wir haben alles: Deutsch, Excel, Brot backen, Ukulele für Mutige. Was darf es sein?“"
+    antworten:
+      - {punkte: 2, text: "„Ich arbeite tagsüber. Gibt es einen Deutschkurs am Abend? Und gibt es eine Ermäßigung?“", wirkung: "„Dienstag und Donnerstag um 18 Uhr. Und ja, für viele wird es billiger. Zeigen Sie mir einfach Ihren Bescheid.“"}
+      - {punkte: 1, text: "„Deutsch, bitte.“", wirkung: "„Gern! Morgens? Abends? B1? B2? Für die Arbeit?“ Herr Yilmaz hat viele Fragen und sehr viel Zeit."}
+      - {punkte: 0, text: "„Nichts, danke. Ich bin erwachsen. Ich bin fertig mit Lernen.“", wirkung: "Hinter Ihnen kichert jemand. Es ist Frau Wolke, 82. Sie lernt seit Montag Ukulele."}
+    tipp: "Je genauer Ihre Frage ist, desto besser ist die Antwort: Was? Wann? Und was kostet es?"
+    merke: "Erwachsene lernen in Deutschland ihr ganzes Leben weiter. Fragen Sie nach Zeit, Niveau und Preis und immer nach einer Ermäßigung."
+    satz: "Gibt es eine Ermäßigung?"
+  - id: elternabend
+    bei: amsel
+    uhr: "12:10"
+    auftrag: "Alle Fragen sind beantwortet! Auf dem Weg nach draußen winkt noch einmal Frau Amsel."
+    plaetze: {amsel: [10, 7]}
+    treff: [11, 7]
+    text: "„Ach, {anrede}! Nächsten Donnerstag um halb acht ist Elternabend für die neuen Kinder. Kommen Sie mit Ihrer Schwester?“"
+    weiter: ende
+    antworten:
+      - {punkte: 2, text: "„Um 19:30 Uhr? Sehr gern! Dürfen wir dort auch Fragen stellen?“", wirkung: "„Unbedingt! Aber bitte nicht erst ganz am Ende. Dann wollen alle nach Hause, ich auch.“"}
+      - {punkte: 1, text: "„Ein Elternabend? Muss man da tanzen?“", wirkung: "„Nein“, sagt Frau Amsel. Sie denkt kurz nach. „Schade eigentlich.“"}
+      - {punkte: 0, text: "„Halb acht am Morgen? Da schlafen wir noch.“", wirkung: "„Ich auch“, sagt Frau Amsel. „Darum heißt es Eltern-ABEND.“"}
+    tipp: "Das Wort hilft: Eltern und Abend. Und „halb acht“ ist eine halbe Stunde vor acht."
+    merke: "Beim Elternabend sprechen Eltern und Lehrkräfte über die Klasse. Die Kinder bleiben zu Hause. Gehen Sie hin und fragen Sie!"
+    satz: "Wann ist der nächste Elternabend?"
+entdeckungen:
+  - {bei: [10, 2], name: "Die Schultüte", text: "Oben liegen Schokolade, Buntstifte und ein Radiergummi. Ganz unten liegt ein Brokkoli. Das war Opa.\nWussten Sie das? Am ersten Schultag bekommen Kinder in Deutschland so eine Tüte. Der Brauch kommt aus Sachsen und Thüringen und ist mehr als 200 Jahre alt."}
+  - {bei: [6, 2], name: "Die Bauklötze", text: "Jemand hat daraus das Wort „PAUSE“ gebaut.\nWussten Sie das? „Kindergarten“ sagt man auch auf Englisch. So nannte Friedrich Fröbel 1840 in Thüringen sein Haus für kleine Kinder."}
+  - {bei: [14, 1], name: "Die Tafel", text: "Dort steht: „Hausaufgabe: keine!!!“ Es ist nicht die Schrift von Herrn Okafor.\nTipp: Viele Schulen schreiben die Hausaufgaben auch in eine App oder in ein Heft. Fragen Sie danach."}
+  - {bei: [15, 2], name: "Der Globus", text: "Auf Deutschland klebt ein Zettel: „16 Bundesländer, 16 Schulsysteme. Viel Glück beim Umziehen!“\nDas stimmt wirklich: Um die Schulen kümmert sich jedes Bundesland selbst."}
+  - {bei: [12, 6], name: "Die Schuluhr", text: "Unter der Uhr steht: „Noch 8 Minuten bis zur Pause.“ Das steht dort immer.\nWussten Sie das? Eine Schulstunde hat meistens nur 45 Minuten, keine 60."}
+  - {bei: [7, 9], name: "Die Werkbank", text: "Ein Schild: „Meisterin Krüger repariert alles. Außer Liebeskummer.“\nWussten Sie das? Der Meisterabschluss steht in Deutschland auf derselben Stufe wie ein Bachelor von der Uni."}
+  - {bei: [6, 11], name: "Das Regal", text: "Hier liegt ein dickes Buch: „Alle Ausbildungsberufe“. Man kann zum Beispiel lernen, Orgeln zu bauen oder Spielzeug herzustellen.\nBeim Spielzeug steckt ein Zettel im Buch: „Das will ich! Luca“"}
+  - {bei: [19, 11], name: "Der Kuchen", text: "Ein Schild: „Kuchen für die Klassenfahrt. Bitte geben Sie, was Sie möchten.“\nTipp: Sie möchten andere Eltern kennenlernen? Backen Sie einen Kuchen für das Schulfest. Das ist besser als jeder Small Talk."}
