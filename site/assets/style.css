@@ -1031,7 +1031,7 @@ button[data-u]::after { content: attr(data-u); display: block; width: 100%; font
 .ab-schild { position: absolute; transform: translateX(-50%); padding: 0.2rem 0.5rem; border-radius: 6px; background: rgb(22 26 46 / 0.88); color: #ffffff; font-size: 0.8rem; font-weight: 650; line-height: 1.2; white-space: nowrap; pointer-events: none; }
 .ab-ort { position: absolute; top: 0.4rem; left: 0.4rem; padding: 0.2rem 0.55rem; border-radius: 6px; background: rgb(22 26 46 / 0.78); color: #ffffff; font-size: 0.78rem; font-weight: 650; line-height: 1.25; pointer-events: none; }
 .ab-vorhang { position: absolute; inset: 0; display: grid; place-content: center; gap: 0.5rem; padding: 1rem; text-align: center; line-height: 1.2; background: #14172b; color: #ffffff; pointer-events: none; animation: ab-vorhang 2.2s both; }
-.ab-vorhang[hidden], .ab-ort[hidden], .abenteuer[data-modus="spiel"] .ab-ort { display: none; }
+.ab-vorhang[hidden], .ab-ort[hidden], .abenteuer[data-modus="spiel"] :is(.ab-ort, .ab-vorhang) { display: none; }
 .ab-vorhang small { font-size: 0.95rem; font-weight: 650; color: #ffd34d; }
 .ab-vorhang strong { font-size: clamp(1.3rem, 5vw, 2rem); }
 @keyframes ab-vorhang { 0%, 72% { opacity: 1; } 100% { opacity: 0; } }
@@ -1084,6 +1084,35 @@ button[data-u]::after { content: attr(data-u); display: block; width: 100%; font
 .ab-dingbild { flex: none; width: 5.5rem; height: 5.5rem; padding: 0.4rem; border-radius: 12px; background: var(--ton-soft); image-rendering: pixelated; }
 .ab-drin { padding: 0.45rem 0.8rem; border-radius: 10px; background: var(--ton-soft); }
 .ab-spiel .ab-zettel { width: fit-content; margin: 0.8rem 0; padding: 0.7rem 1.4rem; border: 2px solid var(--control); border-radius: 4px; background: #fffdf2; color: #241c33; font-size: 1.5rem; font-weight: 750; }
+/* the defence game: a grid of places over the picture, sentences and helpers below */
+.abenteuer[data-art="verteidigen"] .ab-welt { cursor: default; touch-action: manipulation; }
+.ab-gitter { position: absolute; inset: 0; display: grid; grid-template: repeat(4, 1fr) / repeat(9, 1fr); }
+.ab-gitter[hidden] { display: none; }
+.ab-platz { margin: 1px; padding: 0; border: 2px dashed transparent; border-radius: 8px; background: transparent; cursor: pointer; }
+.waehlen .ab-platz { border-color: rgb(255 255 255 / 0.55); background: rgb(255 255 255 / 0.08); }
+.waehlen .ab-platz:disabled { border-color: transparent; background: transparent; cursor: default; }
+.ab-platz:focus-visible { border: 3px solid #ffd34d; outline: none; }
+@media (hover: hover) { .waehlen .ab-platz:enabled:hover { background: rgb(255 211 77 / 0.4); } }
+.ab-spiel .ab-lage { display: flex; flex-wrap: wrap; gap: 0.2rem 1rem; margin: 0; font-size: 0.93rem; }
+.ab-spiel .ab-meldung { margin: 0.5rem 0; font-weight: 650; line-height: 1.4; }
+.ab-spiel .ab-zweifel { display: grid; gap: 0.3rem; margin: 0.5rem 0; padding: 0; list-style: none; }
+.ab-zweifel li { display: grid; grid-template-columns: 1.7rem 1fr; column-gap: 0.55rem; align-items: start; margin: 0; padding: 0.3rem 0.6rem; border-left: 4px solid var(--control); border-radius: 0 8px 8px 0; background: var(--bg); line-height: 1.35; }
+.ab-zweifel li.nah { border-color: var(--warn-line); background: var(--warn-bg); }
+.ab-zweifel b { grid-row: span 2; display: grid; place-items: center; width: 1.7rem; height: 1.7rem; border-radius: 5px; background: #ffd34d; color: #241c33; }
+.ab-zweifel small { grid-column: 2; color: var(--muted); }
+.ab-helfer { display: grid; grid-template-columns: repeat(auto-fill, minmax(9.8rem, 1fr)); gap: 0.4rem; margin: 0.6rem 0; }
+.ab-wer { display: flex; align-items: center; gap: 0.45rem; min-height: 2.75rem; padding: 0.25rem 0.5rem; font: inherit; font-size: 0.93rem; font-weight: 650; line-height: 1.15; text-align: left; hyphens: auto; color: var(--fg); background: var(--ton-soft); border: 2px solid transparent; border-radius: 10px; cursor: pointer; }
+.ab-wer > span { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.ab-wer small { display: block; margin-top: 0.1rem; font-weight: 500; }
+.ab-wer.teuer { opacity: 0.62; }
+.ab-wer[aria-pressed="true"] { border-color: var(--ton); background: var(--card); box-shadow: 0 0 0 2px var(--ton); }
+.ab-wer:focus-visible { border-color: var(--ton); }
+@media (max-width: 34rem) {
+  .ab-helfer { grid-template-columns: repeat(3, 1fr); gap: 0.35rem; }
+  .ab-wer { flex-direction: column; justify-content: flex-start; gap: 0.15rem; padding: 0.3rem 0.15rem; font-size: 0.79rem; text-align: center; }
+  .ab-wer > span { flex: none; max-width: 100%; }
+}
+.ab-werbild { flex: none; width: 1.75rem; height: 1.75rem; image-rendering: pixelated; }
 .ab-kabel { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2.5rem, 14vw, 7rem); margin: 0.8rem 0; padding: 0.8rem; border-radius: 12px; background: #2b2e3a; }
 .ab-kabel svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
 .ab-kabel path { fill: none; stroke-width: 6; stroke-linecap: round; }

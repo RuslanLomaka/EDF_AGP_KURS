@@ -102,7 +102,7 @@ class SyntheticSite:
         # minimal assets the layout may reference
         for name in ("style.css", "kern.js", "hinweis.js", "animation.js", "quiz.js", "lektion.js",
                      "vorlesen.js", "stand.js", "suche.js", "uebung.js", "kopieren.js", "abschnitte.js", "karten.js",
-                     "abenteuer-bilder.js", "abenteuer-spiele.js", "abenteuer.js", "uhr.js", "worttipps.js"):
+                     "abenteuer-bilder.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer.js", "uhr.js", "worttipps.js"):
             write(self.site / "assets" / name, "/* test */\n")
         write(self.site / "themen.yaml", "- Arbeit & Geld\n- Arbeitsrecht\n- Selbstständigkeit\n")
         write(self.site / "betreiber.yaml",
@@ -716,6 +716,26 @@ karten:
                                (dict(orte={**orte, "hof": {**orte["hof"], "warnung": ""}}), "'warnung'"),
                                (dict(orte={**orte, "hof": {**orte["hof"], "start": [1, 2]}}), "middle of the traffic")):
             self.spiel(**{**gut, "ende": self.SPIEL["ende"], **anders})
+            r = self.site.build(False)
+            self.assertIn(fehler, r.stderr + r.stdout)
+            self.site.cleanup()
+
+    def test_51_game_with_a_defence_night(self):
+        karte = {"frage": "Wann?", "antworten": ["abends", "nie", "mittags"], "warum": "So ist es.", "stufe": 1}
+        wer = dict(boss={"name": "Der Große", "text": "Buh!"}, zweifel={"zeit": ["Keine Zeit am Tag."], "geld": ["Kein Geld."]}, karten=[karte] * 6,
+                   helfer={"abend": {"name": "Abendkurs", "bild": "mond", "gegen": "zeit", "preis": 3, "antwort": "Abends geht es."},
+                           "amt": {"name": "Amt", "bild": "muenzen", "gegen": "geld", "preis": 3, "antwort": "Es gibt Hilfe."}})
+        nacht = dict(id="nacht", art="verteidigen", bei="uwe", uhr="23:00", auftrag="Los.", text="Sie kommen!", tipp="Tipp", merke="Merke", satz="Satz", frage="Wer hilft?",
+                     wirkung=["a", "b", "c"], wissen=5, stufe=1, helfer=["abend", "amt"], plan=[[1, 0, "zeit"], [3, 1, "geld"], [5, 2, "zeit"], [6, 3, "boss"]])
+        self.spiel(verteidigung=wer, szenen=[self.SPIEL["szenen"][0], nacht])
+        self.site.build(True)
+        html = self.seite("artikel/demo-artikel")
+        self.assertIn("abenteuer-verteidigung.js", html)
+        self.assertIn("„Keine Zeit am Tag.“ – Abendkurs: Abends geht es.", html[html.index("ab-textfassung"):])
+        self.site.cleanup()
+        for anders, fehler in ((dict(helfer=["abend"] * 2), "no helper of this level stops 'geld'"), (dict(plan=[[3, 0, "zeit"], [1, 0, "zeit"], [4, 0, "geld"], [5, 0, "geld"]]), "in order of the turns"),
+                               (dict(stufe=2), "at least 6 cards"), (dict(helfer=["abend", "onkel"]), "unknown helper onkel")):
+            self.spiel(verteidigung=wer, szenen=[self.SPIEL["szenen"][0], {**nacht, **anders}])
             r = self.site.build(False)
             self.assertIn(fehler, r.stderr + r.stdout)
             self.site.cleanup()

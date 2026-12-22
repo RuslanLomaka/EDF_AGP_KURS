@@ -33,7 +33,7 @@ jobs:
       - name: Python and JS tests
         run: |
           .venv/bin/python -m unittest discover -s site/tests -p 'test_*.py' -v
-          node --test site/assets/kern.test.js
+          node --test site/assets/*.test.js
 
       # Voice model and rendered words: separate caches so a content change does not drop the model.
       - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0

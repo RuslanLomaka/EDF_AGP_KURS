@@ -208,6 +208,8 @@ Diese Fragen kommen sehr oft. Tippen Sie auf eine Frage: Dann sehen Sie, **warum
 
 **Beispiel:** „2022 bin ich nach Deutschland gekommen. Danach habe ich den Integrationskurs und einen Berufssprachkurs gemacht. Jetzt bin ich bereit für die Arbeit.“
 
+**Sie haben noch keinen Schulabschluss?** Den kann man auch als Erwachsener nachholen, zum Beispiel am Abend. Wie das geht, steht in der Lektion [Der 1. und 2. Bildungsweg](/artikel/bildungswege/#zweiter).
+
 </details>
 
 <details>

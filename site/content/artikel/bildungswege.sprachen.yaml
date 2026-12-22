@@ -1,0 +1,210 @@
+# Translations of bildungswege.md, made by computer. The German text is the original.
+# kurz: one line per point of "Kurz gesagt". plus: the tips with a star. spiel: per scene of the game [task, rule, phrase].
+uk:
+  kurz:
+    - "1-й освітній шлях – це звичайний шлях через школу: початкова школа → середня школа → атестат. Діти й підлітки проходять його без перерви."
+    - "2-й освітній шлях – для дорослих: вони отримують шкільний атестат пізніше, часто ввечері або неповний день, поруч із роботою й сім’єю."
+    - "Обома шляхами можна отримати всі шкільні атестати – аж до Abitur."
+    - "2-й освітній шлях – це другий шанс на кращу роботу, професійне навчання або університет."
+    - "Вчитися в університеті можна й без Abitur: наприклад, як майстер або з професійним навчанням і досвідом роботи."
+    - "Приклад викладачки чи викладача: щоб навчати дорослих, не завжди потрібен університет. Для державної школи потрібен Lehramt."
+  plus:
+    t-grundschule: "«Grund» тут означає основу. Але це слово означає й «причина». Тому діти в перший день залюбки питають: «А яка причина?»"
+    t-vhs: "Для Volkshochschule не потрібні ні Abitur, ні атестат. Ви просто записуєтеся на курс, наприклад німецької, Excel чи укулеле."
+    t-kolleg: "Не плутайте: der Kollege працює з Вами. Das Kolleg – це школа. Тож «я йду до Kolleg» і «я йду до Kollegen» – це два дуже різні вечори."
+    t-fachabitur: "Перепитайте, якщо хтось каже «Fachabi»: «Ви маєте на увазі Fachhochschulreife?» Для вступу до вишу ця різниця важлива."
+    t-ohneabitur: "25 років тому в Німеччині без Abitur і без Fachhochschulreife навчалося близько 8 500 людей. Сьогодні їх приблизно у вісім разів більше."
+    t-zweifel: "У слові «Zweifel» (сумнів) сховане «zwei» (два): бачиш дві можливості й не можеш вирішити. У грі їх, на жаль, набагато більше."
+  spiel:
+    start: ["Удень Ви працюєте, а тепер хочете отримати Abitur. На жаль, уночі приходять сумніви: маленькі сірі хмаринки з дурними фразами. Тричі Ви маєте захистити свій письмовий стіл. Обережно: ця гра складна. Допоможе лише те, що Ви прочитали в уроці!"]
+    dreher: ["Робочий день закінчено! Ви хочете додому. На зупинці стоїть автобус 7, але не їде. Запитайте водія.", "Abendgymnasium: Abitur увечері, поруч із роботою. Kolleg: Abitur удень. Обидва – школи для дорослих.", "Я хотів би / хотіла б отримати Abitur."]
+    krause: ["Удома на столі лежить анкета для запису. Уже пізно. Раптом стукають: у квартирі стоїть Ваша сусідка. Як завжди.", "Атестат 2-го освітнього шляху вартий стільки ж, скільки й атестат 1-го.", "Для цього ніколи не пізно."]
+    nacht1: ["Світло блимає. З коридору йдуть сірі хмари. Підійдіть до пані Краузе, вона це вже знає.", "Немає часу вдень: Abendgymnasium. Немає грошей: BAföG. Атестат з-за кордону: визнання.", "Я впораюся, крок за кроком."]
+    winkel: ["Січень. Перший шкільний вечір! У класі ліворуч чекає керівниця, пані доктор Вінкель.", "Для Abendgymnasium і Kolleg часто потрібне професійне навчання або кілька років досвіду роботи. Запитайте прямо в школі.", "Що мені потрібно для запису?"]
+    timo: ["Перерва! У коридорі сидить Тімо з Вашого класу. Його голова лежить на столі, поруч лежать 40 булочок.", "До того самого атестата часто веде другий шлях. Хто ввечері не може вчитися, питає про Kolleg. Там заняття вдень.", "Запитаємо разом?"]
+    nacht2: ["Світло в коридорі блимає. О ні: Тімо приніс свої сумніви до школи! Швидко до Тімо.", "Увечері: Abendgymnasium. Удень: Kolleg. Вчитися самому й лише скласти іспит: Externenprüfung.", "Чи можете Ви пояснити мені це ще раз?"]
+    dach: ["Червень. Завтра іспит! На кухні надто жарко, тож Ви вчитеся на даху. Пані Краузе теж там. З подушкою.", "BAföG для вечірньої школи, Abendgymnasium і Kolleg не треба повертати. В Abendgymnasium і Kolleg дохід батьків не враховується.", "Чи треба повертати ці гроші?"]
+    nacht3: ["Стає холодно. На вулиці одне за одним гасне все світло. Швидко до пані Краузе!", "Вчитися в університеті можна й без Abitur: майстер – на будь-якій спеціальності, з професійним навчанням і трьома роками досвіду – на відповідній.", "Я добре підготувався / підготувалася."]
+    pruefung: ["Великий день! Усі прийшли: пані Краузе, Тімо й пан Дреєр. Попереду чекає пані доктор Вінкель з останнім запитанням.", "З Abitur можна вивчати будь-який предмет у будь-якому виші. Для деяких потрібні добрі оцінки.", "Можна мені хвилинку подумати?"]
+ar:
+  kurz:
+    - "المسار التعليمي الأول هو الطريق العادي عبر المدرسة: مدرسة ابتدائية ← مدرسة ثانوية ← شهادة. يسلكه الأطفال والشباب دون انقطاع."
+    - "المسار التعليمي الثاني للكبار: يحصلون على الشهادة المدرسية لاحقًا، غالبًا مساءً أو بدوام جزئي، إلى جانب العمل والعائلة."
+    - "يمكن الحصول على كل الشهادات المدرسية عبر المسارين، حتى Abitur."
+    - "المسار الثاني فرصة ثانية لعمل أفضل أو تدريب مهني أو دراسة جامعية."
+    - "يمكن الدراسة في الجامعة بدون Abitur أيضًا: مثلًا لمن يحمل شهادة Meister أو لديه تدريب مهني وخبرة عمل."
+    - "مثال المدرّس أو المدرّسة: لتعليم الكبار لا تلزم دائمًا دراسة جامعية. أما المدرسة الحكومية فتحتاج إلى Lehramt."
+  plus:
+    t-grundschule: "كلمة «Grund» تعني هنا الأساس، وتعني أيضًا «السبب». لذلك يسأل الأطفال في اليوم الأول: «وما هو السبب؟»"
+    t-vhs: "لا تحتاج الـVolkshochschule إلى Abitur ولا إلى شهادة. تسجّل ببساطة في دورة، مثلًا في الألمانية أو Excel أو العزف على اليوكوليلي."
+    t-kolleg: "لا تخلط بينهما: der Kollege يعمل معك، وdas Kolleg مدرسة. لذلك «أذهب إلى Kolleg» و«أذهب إلى Kollegen» أمسيتان مختلفتان جدًا."
+    t-fachabitur: "اسأل إذا قال أحد «Fachabi»: «هل تقصد Fachhochschulreife؟» الفرق مهم عند التسجيل في الجامعة."
+    t-ohneabitur: "قبل 25 عامًا كان نحو 8500 شخص يدرسون في ألمانيا بدون Abitur وبدون Fachhochschulreife. اليوم عددهم نحو ثمانية أضعاف."
+    t-zweifel: "في كلمة «Zweifel» (الشك) يختبئ العدد «zwei» (اثنان): ترى احتمالين ولا تستطيع أن تقرر. في اللعبة هي للأسف أكثر بكثير من اثنين."
+  spiel:
+    start: ["أنت تعمل نهارًا وتريد الآن الحصول على Abitur. للأسف تأتي الشكوك ليلًا: غيوم رمادية صغيرة بجمل سخيفة. عليك أن تدافع عن مكتبك ثلاث مرات. انتبه: هذه اللعبة صعبة. لا ينفع إلا من قرأ الدرس!"]
+    dreher: ["انتهى العمل! تريد العودة إلى البيت. في الموقف تقف حافلة الخط 7 لكنها لا تتحرك. اسأل السائق.", "Abendgymnasium: شهادة Abitur مساءً إلى جانب العمل. Kolleg: شهادة Abitur نهارًا. كلاهما مدرسة للكبار.", "أريد الحصول على Abitur لاحقًا."]
+    krause: ["في البيت استمارة التسجيل على الطاولة. الوقت متأخر. يُطرق الباب: جارتك تقف في الشقة. كالعادة.", "شهادة المسار التعليمي الثاني لها قيمة شهادة المسار الأول نفسها.", "لم يفت الأوان على ذلك أبدًا."]
+    nacht1: ["الضوء يرتعش. تأتي غيوم رمادية من الممر. اذهب إلى السيدة Krause، فهي تعرف هذا الأمر.", "لا وقت نهارًا: Abendgymnasium. لا مال: BAföG. شهادة من الخارج: الاعتراف بالشهادة.", "سأنجح خطوة خطوة."]
+    winkel: ["يناير. أول مساء في المدرسة! في الصف إلى اليسار تنتظر المديرة، الدكتورة Winkel.", "يحتاج الـAbendgymnasium والـKolleg غالبًا إلى تدريب مهني أو بضع سنوات من الخبرة. اسأل المدرسة مباشرة.", "ماذا أحتاج للتسجيل؟"]
+    timo: ["استراحة! في الممر يجلس Timo من صفك. رأسه على الطاولة وبجانبه 40 رغيفًا صغيرًا.", "كثيرًا ما يوجد طريق ثانٍ إلى الشهادة نفسها. من لا يستطيع التعلّم مساءً يسأل عن الـKolleg، فالدروس هناك نهارًا.", "هل نسأل معًا؟"]
+    nacht2: ["يرتعش الضوء في الممر. يا إلهي: أحضر Timo شكوكه معه إلى المدرسة! بسرعة إلى Timo.", "مساءً: Abendgymnasium. نهارًا: Kolleg. التعلّم وحدك وأداء الامتحان فقط: Externenprüfung.", "هل يمكنك أن تشرح لي ذلك مرة أخرى من فضلك؟"]
+    dach: ["يونيو. غدًا الامتحان! المطبخ حار جدًا، لذلك تتعلّم على السطح. السيدة Krause هناك أيضًا، ومعها وسادة.", "لا يجب ردّ أموال BAföG للمدرسة المسائية والـAbendgymnasium والـKolleg. وفي الـAbendgymnasium والـKolleg لا يُحتسب دخل الوالدين.", "هل يجب أن أردّ المال؟"]
+    nacht3: ["يصبح الجو باردًا. تنطفئ كل أضواء الشارع واحدًا بعد الآخر. بسرعة إلى السيدة Krause!", "يمكن الدراسة في الجامعة بدون Abitur أيضًا: حامل شهادة Meister أي تخصص، ومن لديه تدريب مهني وثلاث سنوات خبرة تخصصًا مناسبًا.", "لقد استعددت جيدًا."]
+    pruefung: ["اليوم الكبير! حضر الجميع: السيدة Krause وTimo والسيد Dreher. في الأمام تنتظر الدكتورة Winkel ومعها السؤال الأخير.", "مع Abitur يمكنك دراسة أي تخصص في أي جامعة. بعض التخصصات تحتاج إلى علامات جيدة.", "هل يمكنني أن أفكر قليلًا؟"]
+fa:
+  kurz:
+    - "مسیر تحصیلی اول راه معمول مدرسه است: دبستان ← دبیرستان ← مدرک. کودکان و نوجوانان آن را بدون وقفه طی می‌کنند."
+    - "مسیر تحصیلی دوم برای بزرگسالان است: آن‌ها مدرک مدرسه را بعداً می‌گیرند، اغلب شب‌ها یا پاره‌وقت، در کنار کار و خانواده."
+    - "از هر دو مسیر می‌توان همهٔ مدرک‌های مدرسه را گرفت، تا Abitur."
+    - "مسیر دوم فرصت دوباره‌ای برای کار بهتر، آموزش حرفه‌ای یا دانشگاه است."
+    - "بدون Abitur هم می‌توان به دانشگاه رفت: مثلاً با مدرک Meister یا با آموزش حرفه‌ای و تجربهٔ کاری."
+    - "نمونهٔ مدرس: برای آموزش بزرگسالان همیشه تحصیل دانشگاهی لازم نیست. برای مدرسهٔ دولتی Lehramt لازم است."
+  plus:
+    t-grundschule: "«Grund» اینجا یعنی پایه، ولی «دلیل» هم معنی می‌دهد. برای همین بچه‌ها روز اول می‌پرسند: «خب، دلیلش چیست؟»"
+    t-vhs: "برای Volkshochschule نه Abitur لازم است و نه مدرک. فقط در یک دوره ثبت‌نام می‌کنید، مثلاً آلمانی، اکسل یا یوکللی."
+    t-kolleg: "اشتباه نگیرید: der Kollege با شما کار می‌کند، das Kolleg یک مدرسه است. پس «به Kolleg می‌روم» و «پیش Kollegen می‌روم» دو شب کاملاً متفاوت‌اند."
+    t-fachabitur: "اگر کسی گفت «Fachabi»، بپرسید: «منظورتان Fachhochschulreife است؟» این فرق برای ثبت‌نام در دانشگاه مهم است."
+    t-ohneabitur: "۲۵ سال پیش حدود ۸۵۰۰ نفر در آلمان بدون Abitur و بدون Fachhochschulreife دانشجو بودند. امروز تقریباً هشت برابرند."
+    t-zweifel: "در کلمهٔ «Zweifel» (شک) عدد «zwei» (دو) پنهان است: دو امکان می‌بینید و نمی‌توانید تصمیم بگیرید. در بازی متأسفانه خیلی بیشتر از دو تا هستند."
+  spiel:
+    start: ["روزها کار می‌کنید و حالا می‌خواهید Abitur بگیرید. متأسفانه شب‌ها شک‌ها می‌آیند: ابرهای کوچک خاکستری با حرف‌های بیهوده. سه بار باید از میز تحریرتان دفاع کنید. مواظب باشید: این بازی سخت است. فقط کسی موفق می‌شود که درس را خوانده باشد!"]
+    dreher: ["کار تمام شد! می‌خواهید به خانه بروید. اتوبوس خط ۷ در ایستگاه است ولی راه نمی‌افتد. از راننده بپرسید.", "Abendgymnasium: گرفتن Abitur در شب، در کنار کار. Kolleg: گرفتن Abitur در روز. هر دو مدرسهٔ بزرگسالان‌اند.", "می‌خواهم Abitur را بعداً بگیرم."]
+    krause: ["در خانه فرم ثبت‌نام روی میز است. دیروقت است. در می‌زنند: همسایه‌تان در آپارتمان ایستاده. مثل همیشه.", "مدرک مسیر تحصیلی دوم همان ارزش مدرک مسیر اول را دارد.", "برای این کار هیچ‌وقت دیر نیست."]
+    nacht1: ["چراغ سوسو می‌زند. از راهرو ابرهای خاکستری می‌آیند. پیش خانم Krause بروید، او این را می‌شناسد.", "روزها وقت ندارید: Abendgymnasium. پول ندارید: BAföG. مدرک از خارج: به رسمیت شناختن مدرک.", "قدم به قدم از پسش برمی‌آیم."]
+    winkel: ["ژانویه. اولین شب مدرسه! در کلاس سمت چپ مدیر، خانم دکتر Winkel، منتظر است.", "برای Abendgymnasium و Kolleg اغلب آموزش حرفه‌ای یا چند سال تجربهٔ کاری لازم است. مستقیم از مدرسه بپرسید.", "برای ثبت‌نام چه لازم دارم؟"]
+    timo: ["زنگ تفریح! در راهرو Timo از کلاس شما نشسته. سرش روی میز است و کنارش ۴۰ نان کوچک.", "اغلب راه دومی به همان مدرک هست. هر کس شب‌ها نمی‌تواند یاد بگیرد، سراغ Kolleg را بگیرد. کلاس‌های آنجا روزانه است.", "با هم بپرسیم؟"]
+    nacht2: ["چراغ راهرو سوسو می‌زند. ای وای: Timo شک‌هایش را به مدرسه آورده! زود پیش Timo بروید.", "شب: Abendgymnasium. روز: Kolleg. تنها درس خواندن و فقط امتحان دادن: Externenprüfung.", "می‌شود لطفاً یک بار دیگر برایم توضیح دهید؟"]
+    dach: ["ژوئن. فردا امتحان است! آشپزخانه خیلی گرم است، پس روی پشت‌بام درس می‌خوانید. خانم Krause هم هست. با بالش.", "BAföG برای مدرسهٔ شبانه، Abendgymnasium و Kolleg را لازم نیست پس بدهید. در Abendgymnasium و Kolleg درآمد والدین حساب نمی‌شود.", "باید این پول را پس بدهم؟"]
+    nacht3: ["هوا سرد می‌شود. چراغ‌های خیابان یکی‌یکی خاموش می‌شوند. زود پیش خانم Krause!", "بدون Abitur هم می‌توان به دانشگاه رفت: با مدرک Meister هر رشته‌ای، با آموزش حرفه‌ای و سه سال تجربه رشته‌ای مناسب.", "خودم را خوب آماده کرده‌ام."]
+    pruefung: ["روز بزرگ! همه آمده‌اند: خانم Krause، Timo و آقای Dreher. جلو، خانم دکتر Winkel با آخرین سؤال منتظر است.", "با Abitur می‌توانید هر رشته‌ای را در هر دانشگاهی بخوانید. برای بعضی رشته‌ها نمرهٔ خوب لازم است.", "می‌توانم کمی فکر کنم؟"]
+tr:
+  kurz:
+    - "1. eğitim yolu okuldaki normal yoldur: ilkokul → ortaöğretim → diploma. Çocuklar ve gençler bu yolu ara vermeden yürür."
+    - "2. eğitim yolu yetişkinler içindir: Okul diplomasını sonradan alırlar; çoğunlukla akşamları veya yarı zamanlı, iş ve ailenin yanında."
+    - "Her iki yolla da bütün okul diplomaları alınabilir, Abitur’a kadar."
+    - "2. eğitim yolu daha iyi bir iş, meslek eğitimi ya da üniversite için ikinci bir şanstır."
+    - "Abitur olmadan da üniversite okunabilir: örneğin usta (Meister) olarak veya meslek eğitimi ve iş deneyimiyle."
+    - "Eğitmen örneği: Yetişkin eğitimi için her zaman üniversite gerekmez. Devlet okulu için Lehramt gerekir."
+  plus:
+    t-grundschule: "“Grund” burada temel demek, ama “sebep” anlamına da gelir. Bu yüzden çocuklar ilk gün sorar: “Peki sebep ne?”"
+    t-vhs: "Volkshochschule için Abitur da diploma da gerekmez. Bir kursa yazılırsınız, o kadar: örneğin Almanca, Excel ya da ukulele."
+    t-kolleg: "Karıştırmayın: der Kollege sizinle çalışır, das Kolleg ise bir okuldur. Yani “Kolleg’e gidiyorum” ile “Kollegen’e gidiyorum” çok farklı iki akşamdır."
+    t-fachabitur: "Biri “Fachabi” derse sorun: “Fachhochschulreife mi demek istiyorsunuz?” Üniversiteye kayıtta bu fark önemlidir."
+    t-ohneabitur: "25 yıl önce Almanya’da yaklaşık 8.500 kişi Abitur ve Fachhochschulreife olmadan üniversite okuyordu. Bugün yaklaşık sekiz katı."
+    t-zweifel: "“Zweifel” (şüphe) kelimesinin içinde “zwei” (iki) vardır: İki olasılık görür, karar veremezsiniz. Oyunda ne yazık ki ikiden çok daha fazlalar."
+  spiel:
+    start: ["Gündüz çalışıyorsunuz ve şimdi Abitur yapmak istiyorsunuz. Ne yazık ki geceleri şüpheler geliyor: aptalca sözler söyleyen küçük gri bulutlar. Çalışma masanızı üç kez savunmanız gerekiyor. Dikkat: Bu oyun zor. Ancak dersi okuyan kazanır!"]
+    dreher: ["İş bitti! Eve gitmek istiyorsunuz. Durakta 7 numaralı otobüs var ama kalkmıyor. Şoföre sorun.", "Abendgymnasium: akşamları, işin yanında Abitur. Kolleg: gündüz Abitur. İkisi de yetişkin okuludur.", "Abitur’u sonradan yapmak istiyorum."]
+    krause: ["Evde kayıt formu masanın üstünde. Vakit geç. Kapı çalınıyor: Komşunuz dairenin içinde duruyor. Her zamanki gibi.", "2. eğitim yolundan alınan diploma, 1. yoldan alınanla aynı değerdedir.", "Bunun için hiçbir zaman geç değil."]
+    nacht1: ["Işık titriyor. Koridordan gri bulutlar geliyor. Bayan Krause’ye gidin, o bunu biliyor.", "Gündüz vakit yok: Abendgymnasium. Para yok: BAföG. Yurt dışından diploma: denklik/tanınma.", "Adım adım başaracağım."]
+    winkel: ["Ocak. İlk okul akşamı! Soldaki sınıfta müdire Dr. Winkel bekliyor.", "Abendgymnasium ve Kolleg için çoğunlukla meslek eğitimi ya da birkaç yıl iş deneyimi gerekir. Doğrudan okula sorun.", "Kayıt için neye ihtiyacım var?"]
+    timo: ["Mola! Koridorda sınıfınızdan Timo oturuyor. Başı masanın üstünde, yanında 40 küçük ekmek.", "Aynı diplomaya çoğu zaman ikinci bir yol vardır. Akşamları öğrenemeyen Kolleg’i sorsun. Orada dersler gündüzdür.", "Birlikte soralım mı?"]
+    nacht2: ["Koridorda ışık titriyor. Eyvah: Timo şüphelerini okula getirmiş! Çabuk Timo’ya.", "Akşam: Abendgymnasium. Gündüz: Kolleg. Tek başına öğrenip yalnızca sınava girmek: Externenprüfung.", "Bunu bana bir kez daha açıklar mısınız?"]
+    dach: ["Haziran. Yarın sınav var! Mutfak çok sıcak, bu yüzden çatıda çalışıyorsunuz. Bayan Krause de orada. Yastığıyla.", "Akşam okulu, Abendgymnasium ve Kolleg için alınan BAföG geri ödenmez. Abendgymnasium ve Kolleg’de anne babanın geliri hesaba katılmaz.", "Parayı geri ödemem gerekiyor mu?"]
+    nacht3: ["Hava soğuyor. Sokaktaki bütün ışıklar birer birer sönüyor. Çabuk Bayan Krause’ye!", "Abitur olmadan da üniversite okunabilir: usta her bölümü, meslek eğitimi ve üç yıl iş deneyimi olan uygun bir bölümü okuyabilir.", "Kendimi iyi hazırladım."]
+    pruefung: ["Büyük gün! Herkes geldi: Bayan Krause, Timo ve Bay Dreher. Önde Dr. Winkel son soruyla bekliyor.", "Abitur ile her üniversitede her bölümü okuyabilirsiniz. Bazı bölümler için iyi notlar gerekir.", "Kısaca düşünebilir miyim?"]
+bg:
+  kurz:
+    - "1. образователен път е обичайният път през училището: начално училище → средно училище → диплома. Децата и младежите го минават без прекъсване."
+    - "2. образователен път е за възрастни: те получават училищна диплома по-късно, често вечер или на непълно време, покрай работата и семейството."
+    - "И по двата пътя могат да се получат всички училищни дипломи, чак до Abitur."
+    - "2. образователен път е втори шанс за по-добра работа, професионално обучение или следване."
+    - "Може да се следва и без Abitur: например с диплома Meister или с професионално обучение и трудов опит."
+    - "Пример с преподавател: за обучението на възрастни не винаги трябва висше образование. За държавно училище е нужен Lehramt."
+  plus:
+    t-grundschule: "„Grund“ тук значи основа, но значи и „причина“. Затова децата в първия ден питат: „А каква е причината?“"
+    t-vhs: "За Volkshochschule не ви трябва нито Abitur, нито диплома. Просто се записвате на курс, например по немски, Excel или укулеле."
+    t-kolleg: "Не ги бъркайте: der Kollege работи с вас, а das Kolleg е училище. Затова „отивам в Kolleg“ и „отивам при Kollegen“ са две много различни вечери."
+    t-fachabitur: "Попитайте, ако някой каже „Fachabi“: „Имате предвид Fachhochschulreife ли?“ При записване във висше училище разликата е важна."
+    t-ohneabitur: "Преди 25 години в Германия са следвали около 8500 души без Abitur и без Fachhochschulreife. Днес са около осем пъти повече."
+    t-zweifel: "В думата „Zweifel“ (съмнение) се крие „zwei“ (две): виждате две възможности и не можете да решите. В играта за жалост са много повече от две."
+  spiel:
+    start: ["Денем работите, а сега искате да вземете Abitur. За жалост нощем идват съмненията: малки сиви облачета с глупави приказки. Три пъти трябва да защитите бюрото си. Внимание: играта е трудна. Помага само прочетеният урок!"]
+    dreher: ["Край на работния ден! Искате да се приберете. На спирката стои автобус 7, но не тръгва. Попитайте шофьора.", "Abendgymnasium: Abitur вечер, покрай работата. Kolleg: Abitur през деня. И двете са училища за възрастни.", "Искам да взема Abitur по-късно."]
+    krause: ["Вкъщи формулярът за записване е на масата. Късно е. Чука се: съседката ви стои в жилището. Както винаги.", "Дипломата от 2. образователен път струва точно колкото тази от 1. път.", "За това никога не е късно."]
+    nacht1: ["Светлината примигва. От коридора идват сиви облаци. Идете при г-жа Krause, тя вече ги познава.", "Няма време през деня: Abendgymnasium. Няма пари: BAföG. Диплома от чужбина: признаване.", "Ще се справя, стъпка по стъпка."]
+    winkel: ["Януари. Първата учебна вечер! В класната стая вляво чака директорката, д-р Winkel.", "За Abendgymnasium и Kolleg често е нужно професионално обучение или няколко години трудов опит. Попитайте направо в училището.", "Какво ми трябва за записването?"]
+    timo: ["Почивка! В коридора седи Timo от вашия клас. Главата му е на масата, до нея има 40 хлебчета.", "Често има втори път към същата диплома. Който не може да учи вечер, пита за Kolleg. Там се учи през деня.", "Да попитаме ли заедно?"]
+    nacht2: ["Светлината в коридора примигва. О, не: Timo е довел съмненията си в училище! Бързо при Timo.", "Вечер: Abendgymnasium. През деня: Kolleg. Учене сам и само изпит: Externenprüfung.", "Може ли да ми го обясните още веднъж?"]
+    dach: ["Юни. Утре е изпитът! В кухнята е твърде горещо, затова учите на покрива. И г-жа Krause е там. С възглавница.", "BAföG за вечерно училище, Abendgymnasium и Kolleg не се връща. При Abendgymnasium и Kolleg доходът на родителите не се брои.", "Трябва ли да върна парите?"]
+    nacht3: ["Застудява. Всички светлини на улицата угасват една след друга. Бързо при г-жа Krause!", "Може да се следва и без Abitur: с Meister всяка специалност, с професионално обучение и три години трудов опит подходяща специалност.", "Подготвих се добре."]
+    pruefung: ["Големият ден! Всички са дошли: г-жа Krause, Timo и г-н Dreher. Отпред чака д-р Winkel с последния въпрос.", "С Abitur можете да следвате всяка специалност във всяко висше училище. За някои са нужни добри оценки.", "Може ли да помисля за малко?"]
+ro:
+  kurz:
+    - "Primul traseu educațional este drumul obișnuit prin școală: școala primară → școala secundară → diplomă. Copiii și tinerii îl parcurg fără pauză."
+    - "Al doilea traseu educațional este pentru adulți: ei obțin diploma școlară mai târziu, adesea seara sau cu timp parțial, pe lângă muncă și familie."
+    - "Pe ambele trasee se pot obține toate diplomele școlare, până la Abitur."
+    - "Al doilea traseu este o a doua șansă pentru o muncă mai bună, o formare profesională sau studii."
+    - "Se poate studia și fără Abitur: de exemplu ca maistru (Meister) sau cu formare profesională și experiență de lucru."
+    - "Exemplul formatorului: pentru educația adulților nu sunt mereu necesare studii superioare. Pentru o școală de stat este nevoie de Lehramt."
+  plus:
+    t-grundschule: "„Grund” înseamnă aici bază, dar și „motiv”. De aceea copiii întreabă în prima zi: „Și care este motivul?”"
+    t-vhs: "Pentru Volkshochschule nu aveți nevoie de Abitur sau de diplomă. Vă înscrieți pur și simplu la un curs, de exemplu de germană, Excel sau ukulele."
+    t-kolleg: "Nu le confundați: der Kollege lucrează cu dumneavoastră, das Kolleg este o școală. Așadar „merg la Kolleg” și „merg la Kollegen” sunt două seri foarte diferite."
+    t-fachabitur: "Întrebați dacă cineva spune „Fachabi”: „Vă referiți la Fachhochschulreife?” Diferența contează la înscrierea la facultate."
+    t-ohneabitur: "Acum 25 de ani studiau în Germania circa 8.500 de oameni fără Abitur și fără Fachhochschulreife. Astăzi sunt de aproximativ opt ori mai mulți."
+    t-zweifel: "În „Zweifel” (îndoială) se ascunde „zwei” (doi): vedeți două posibilități și nu vă puteți hotărî. În joc sunt, din păcate, mult mai multe."
+  spiel:
+    start: ["Ziua lucrați, iar acum vreți să obțineți Abitur. Din păcate, noaptea vin îndoielile: nori mici și cenușii cu vorbe prostești. De trei ori trebuie să vă apărați biroul. Atenție: jocul este greu. Câștigă doar cine a citit lecția!"]
+    dreher: ["Gata cu munca! Vreți să mergeți acasă. În stație este autobuzul 7, dar nu pleacă. Întrebați șoferul.", "Abendgymnasium: Abitur seara, pe lângă muncă. Kolleg: Abitur ziua. Ambele sunt școli pentru adulți.", "Aș vrea să obțin Abitur mai târziu."]
+    krause: ["Acasă, formularul de înscriere este pe masă. E târziu. Bate cineva: vecina dumneavoastră este în apartament. Ca de obicei.", "O diplomă de pe al doilea traseu valorează la fel de mult ca una de pe primul.", "Nu este niciodată prea târziu."]
+    nacht1: ["Lumina pâlpâie. Din hol vin nori cenușii. Mergeți la doamna Krause, ea îi cunoaște deja.", "Fără timp ziua: Abendgymnasium. Fără bani: BAföG. O diplomă din străinătate: recunoașterea.", "Reușesc, pas cu pas."]
+    winkel: ["Ianuarie. Prima seară de școală! În clasa din stânga așteaptă directoarea, doamna dr. Winkel.", "Pentru Abendgymnasium și Kolleg este nevoie adesea de o formare profesională sau de câțiva ani de experiență. Întrebați direct la școală.", "De ce am nevoie pentru înscriere?"]
+    timo: ["Pauză! În hol stă Timo din clasa dumneavoastră. Are capul pe masă, iar lângă el sunt 40 de chifle.", "Adesea există un al doilea drum spre aceeași diplomă. Cine nu poate învăța seara întreabă de Kolleg. Acolo orele sunt ziua.", "Întrebăm împreună?"]
+    nacht2: ["Lumina din hol pâlpâie. O, nu: Timo și-a adus îndoielile la școală! Repede la Timo.", "Seara: Abendgymnasium. Ziua: Kolleg. Învăț singur și dau doar examenul: Externenprüfung.", "Îmi puteți explica încă o dată, vă rog?"]
+    dach: ["Iunie. Mâine este examenul! În bucătărie este prea cald, așa că învățați pe acoperiș. Și doamna Krause este acolo. Cu o pernă.", "BAföG pentru școala serală, Abendgymnasium și Kolleg nu se returnează. La Abendgymnasium și Kolleg venitul părinților nu contează.", "Trebuie să dau banii înapoi?"]
+    nacht3: ["Se face frig. Toate luminile de pe stradă se sting una după alta. Repede la doamna Krause!", "Se poate studia și fără Abitur: cu Meister orice domeniu, cu formare profesională și trei ani de experiență un domeniu potrivit.", "M-am pregătit bine."]
+    pruefung: ["Ziua cea mare! Au venit toți: doamna Krause, Timo și domnul Dreher. În față așteaptă doamna dr. Winkel cu ultima întrebare.", "Cu Abitur puteți studia orice domeniu la orice instituție de învățământ superior. Pentru unele domenii sunt necesare note bune.", "Pot să mă gândesc puțin?"]
+pl:
+  kurz:
+    - "Pierwsza droga kształcenia to zwykła droga przez szkołę: szkoła podstawowa → szkoła średnia → świadectwo. Dzieci i młodzież przechodzą ją bez przerwy."
+    - "Druga droga kształcenia jest dla dorosłych: zdobywają świadectwo później, często wieczorami lub w niepełnym wymiarze, obok pracy i rodziny."
+    - "Obiema drogami można zdobyć wszystkie świadectwa szkolne, aż do matury (Abitur)."
+    - "Druga droga to druga szansa na lepszą pracę, naukę zawodu albo studia."
+    - "Studiować można też bez matury: na przykład z tytułem mistrza (Meister) albo z wyuczonym zawodem i doświadczeniem."
+    - "Przykład wykładowcy: do uczenia dorosłych nie zawsze potrzebne są studia. Do pracy w szkole państwowej potrzebny jest Lehramt."
+  plus:
+    t-grundschule: "„Grund” znaczy tu podstawa, ale znaczy też „powód”. Dlatego dzieci pierwszego dnia pytają: „A jaki jest powód?”"
+    t-vhs: "Do Volkshochschule nie potrzeba matury ani świadectwa. Wystarczy zapisać się na kurs, na przykład niemieckiego, Excela albo gry na ukulele."
+    t-kolleg: "Proszę nie mylić: der Kollege pracuje z Państwem, a das Kolleg to szkoła. „Idę do Kolleg” i „idę do Kollegen” to więc dwa zupełnie różne wieczory."
+    t-fachabitur: "Gdy ktoś mówi „Fachabi”, warto zapytać: „Chodzi o Fachhochschulreife?” Przy zapisach na studia ta różnica jest ważna."
+    t-ohneabitur: "25 lat temu studiowało w Niemczech około 8500 osób bez matury i bez Fachhochschulreife. Dziś jest ich około osiem razy więcej."
+    t-zweifel: "W słowie „Zweifel” (wątpliwość) kryje się „zwei” (dwa): widać dwie możliwości i trudno wybrać. W grze jest ich niestety o wiele więcej."
+  spiel:
+    start: ["W dzień Państwo pracują, a teraz chcą zdobyć maturę. Niestety nocą przychodzą wątpliwości: małe szare chmurki z głupimi tekstami. Trzy razy trzeba obronić swoje biurko. Uwaga: ta gra jest trudna. Wygra tylko ten, kto przeczytał lekcję!"]
+    dreher: ["Koniec pracy! Chcą Państwo wracać do domu. Na przystanku stoi autobus linii 7, ale nie rusza. Proszę zapytać kierowcę.", "Abendgymnasium: matura wieczorami, obok pracy. Kolleg: matura w ciągu dnia. Obie to szkoły dla dorosłych.", "Chciałbym / chciałabym zdobyć maturę."]
+    krause: ["W domu na stole leży formularz zgłoszenia. Jest późno. Pukanie: w mieszkaniu stoi sąsiadka. Jak zawsze.", "Świadectwo z drugiej drogi kształcenia jest warte tyle samo co świadectwo z pierwszej.", "Na to nigdy nie jest za późno."]
+    nacht1: ["Światło miga. Z korytarza nadchodzą szare chmury. Proszę iść do pani Krause, ona już to zna.", "Brak czasu w dzień: Abendgymnasium. Brak pieniędzy: BAföG. Świadectwo z zagranicy: uznanie.", "Dam radę, krok po kroku."]
+    winkel: ["Styczeń. Pierwszy wieczór w szkole! W klasie po lewej czeka dyrektorka, dr Winkel.", "Do Abendgymnasium i Kolleg często potrzebny jest wyuczony zawód albo kilka lat pracy. Proszę zapytać bezpośrednio w szkole.", "Czego potrzebuję do zapisu?"]
+    timo: ["Przerwa! Na korytarzu siedzi Timo z Państwa klasy. Głowa leży na stole, a obok 40 bułek.", "Do tego samego świadectwa często prowadzi druga droga. Kto nie może uczyć się wieczorem, pyta o Kolleg. Tam lekcje są w dzień.", "Zapytamy razem?"]
+    nacht2: ["Światło na korytarzu miga. O nie: Timo przyniósł swoje wątpliwości do szkoły! Szybko do Tima.", "Wieczorem: Abendgymnasium. W dzień: Kolleg. Samodzielna nauka i tylko egzamin: Externenprüfung.", "Czy może mi Pan / Pani wyjaśnić to jeszcze raz?"]
+    dach: ["Czerwiec. Jutro egzamin! W kuchni jest za gorąco, więc nauka odbywa się na dachu. Pani Krause też tam jest. Z poduszką.", "BAföG na szkołę wieczorową, Abendgymnasium i Kolleg nie trzeba zwracać. W Abendgymnasium i Kolleg dochód rodziców się nie liczy.", "Czy muszę zwrócić te pieniądze?"]
+    nacht3: ["Robi się zimno. Wszystkie światła na ulicy gasną jedno po drugim. Szybko do pani Krause!", "Studiować można też bez matury: z tytułem mistrza każdy kierunek, z wyuczonym zawodem i trzema latami pracy kierunek pasujący do zawodu.", "Dobrze się przygotowałem / przygotowałam."]
+    pruefung: ["Wielki dzień! Wszyscy przyszli: pani Krause, Timo i pan Dreher. Z przodu czeka dr Winkel z ostatnim pytaniem.", "Z maturą można studiować każdy kierunek na każdej uczelni. Na niektóre potrzebne są dobre oceny.", "Czy mogę się chwilę zastanowić?"]
+ku:
+  kurz:
+    - "Rêya perwerdeyê ya 1emîn rêya asayî ya dibistanê ye: dibistana seretayî → dibistana navîn → bawername. Zarok û ciwan bêyî navber di wê re derbas dibin."
+    - "Rêya perwerdeyê ya 2yemîn ji bo mezinan e: ew bawernameya dibistanê paşê distînin, pir caran êvarê an nîvdem, li kêleka kar û malbatê."
+    - "Bi her du rêyan mirov dikare hemû bawernameyên dibistanê bistîne, heta Abitur."
+    - "Rêya 2yemîn şansekî duyem e ji bo karekî baştir, perwerdeya pîşeyî an zanîngehê."
+    - "Bêyî Abitur jî mirov dikare li zanîngehê bixwîne: wek mînak bi Meister an bi perwerdeya pîşeyî û tecrubeya kar."
+    - "Mînaka mamosteyê mezinan: ji bo perwerdeya mezinan her tim zanîngeh ne pêwîst e. Ji bo dibistana dewletê Lehramt pêwîst e."
+  plus:
+    t-grundschule: "“Grund” li vir tê wateya bingehê, lê wateya “sedem” jî heye. Ji ber vê yekê zarok roja yekem dipirsin: “Û sedem çi ye?”"
+    t-vhs: "Ji bo Volkshochschule ne Abitur û ne jî bawername pêwîst e. Hûn tenê xwe li kursekê qeyd dikin, wek Almanî, Excel an ukulele."
+    t-kolleg: "Tevlihev nekin: der Kollege bi we re dixebite, das Kolleg dibistanek e. Ji ber vê yekê “ez diçim Kolleg” û “ez diçim cem Kollegen” du êvarên pir cuda ne."
+    t-fachabitur: "Heke kesek bêje “Fachabi”, bipirsin: “Mebesta we Fachhochschulreife ye?” Ji bo qeydkirina zanîngehê ev cudahî girîng e."
+    t-ohneabitur: "Berî 25 salan li Almanyayê nêzîkî 8.500 kesan bêyî Abitur û bêyî Fachhochschulreife dixwend. Îro nêzîkî heşt qat zêdetir in."
+    t-zweifel: "Di peyva “Zweifel” (guman) de “zwei” (du) heye: mirov du îmkanan dibîne û nikare biryar bide. Di lîstikê de mixabin ji duyan pir zêdetir in."
+  spiel:
+    start: ["Bi roj hûn dixebitin û niha dixwazin Abitur bistînin. Mixabin bi şev guman tên: ewrên biçûk ên gewr bi gotinên bêaqil. Divê hûn sê caran maseya xwe biparêzin. Hişyar bin: ev lîstik dijwar e. Tenê yê ku ders xwendiye bi ser dikeve!"]
+    dreher: ["Kar qediya! Hûn dixwazin biçin malê. Li rawestgehê otobusa xeta 7 heye, lê naçe. Ji ajokar bipirsin.", "Abendgymnasium: Abitur êvarê, li kêleka kar. Kolleg: Abitur bi roj. Her du dibistanên mezinan in.", "Ez dixwazim Abitur paşê bistînim."]
+    krause: ["Li malê forma qeydkirinê li ser maseyê ye. Dereng e. Derî tê lêdan: cîrana we di malê de ye. Wek her car.", "Bawernameya rêya 2yemîn bi qasî ya rêya 1emîn bi nirx e.", "Ji bo vê yekê qet ne dereng e."]
+    nacht1: ["Ronahî dilerize. Ji korîdorê ewrên gewr tên. Biçin cem Xanim Krause, ew vê yekê nas dike.", "Bi roj dem tune: Abendgymnasium. Pere tune: BAföG. Bawernameya ji derveyî welêt: naskirin.", "Ez ê gav bi gav bi ser kevim."]
+    winkel: ["Çile. Êvara yekem a dibistanê! Di pola milê çepê de rêvebir, Dr. Winkel, li bendê ye.", "Ji bo Abendgymnasium û Kolleg pir caran perwerdeya pîşeyî an çend sal tecrubeya kar pêwîst e. Rasterast ji dibistanê bipirsin.", "Ji bo qeydkirinê çi ji min re lazim e?"]
+    timo: ["Bêhnvedan! Li korîdorê Timo ji pola we rûniştiye. Serê wî li ser maseyê ye, li kêlekê 40 nanên biçûk hene.", "Pir caran rêyeke duyem ber bi heman bawernameyê ve heye. Yê ku êvarê nikare hîn bibe, li Kolleg dipirse. Li wir ders bi roj in.", "Em bi hev re bipirsin?"]
+    nacht2: ["Ronahiya korîdorê dilerize. Ax: Timo gumanên xwe anîne dibistanê! Zû biçin cem Timo.", "Êvarê: Abendgymnasium. Bi roj: Kolleg. Bi tenê hînbûn û tenê ezmûn: Externenprüfung.", "Hûn dikarin careke din ji min re şirove bikin?"]
+    dach: ["Hezîran. Sibê ezmûn e! Metbex pir germ e, ji ber vê yekê hûn li ser banî hîn dibin. Xanim Krause jî li wir e. Bi balîf.", "BAföG ji bo dibistana êvarê, Abendgymnasium û Kolleg nayê vegerandin. Li Abendgymnasium û Kolleg dahata dê û bavan nayê hesibandin.", "Divê ez pere vegerînim?"]
+    nacht3: ["Hewa sar dibe. Hemû ronahiyên kolanê yek li dû yekê vedimirin. Zû biçin cem Xanim Krause!", "Bêyî Abitur jî mirov dikare bixwîne: bi Meister her beşî, bi perwerdeya pîşeyî û sê sal tecrube beşeke guncav.", "Min xwe baş amade kiriye."]
+    pruefung: ["Roja mezin! Hemû hatine: Xanim Krause, Timo û Birêz Dreher. Li pêş Dr. Winkel bi pirsa dawî li bendê ye.", "Bi Abitur hûn dikarin li her zanîngehê her beşî bixwînin. Ji bo hin beşan notên baş pêwîst in.", "Ez dikarim hinekî bifikirim?"]

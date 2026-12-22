@@ -166,6 +166,8 @@ Wenn der **Arbeitgeber** kündigt, gilt: **Je länger Sie in der Firma sind, des
 2. **Klage:** Wenn Sie die Kündigung für falsch halten, müssen Sie **innerhalb von 3 Wochen** beim **Arbeitsgericht** klagen. Danach gilt die Kündigung meistens als gültig.
 
 **Sie möchten selbst kündigen?** Wer selbst kündigt, ohne einen wichtigen Grund zu haben, bekommt oft für **bis zu 12 Wochen kein Arbeitslosengeld** (Sperrzeit). Lassen Sie sich vorher beraten.
+
+**Zeit für etwas Neues?** Nach einer Kündigung holen manche einen Schulabschluss nach oder lernen einen neuen Beruf. Mehr dazu in der Lektion [Der 1. und 2. Bildungsweg](/artikel/bildungswege/).
 :::
 
 <p id="fall-frau-k"></p>

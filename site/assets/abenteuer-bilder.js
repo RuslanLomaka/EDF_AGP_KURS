@@ -422,6 +422,12 @@
   const FARBEN = { k: DUNKEL, w: '#ffffff', r: '#d92d20', R: '#a01c12', b: '#2563eb', B: '#1f3f8f', g: '#4f9a42', G: '#2f5f27', y: '#ffd34d', Y: '#d99a00',
     o: '#e8762c', n: '#7b4a2a', N: '#5a3d27', h: '#c9d0da', d: '#565c6e', p: '#ec6ba6', s: '#f1c9a5' };
   const DINGE = {
+    mond: ['....yyyy....', '..yyyyy.....', '.yyyyy......', '.yyyy.....w.', 'yyyyy.......', 'yyyyy..w....', 'yyyyy.......', 'yyyyyy....y.', '.yyyyyyyyyy.', '.yyyyyyyyy..', '..yyyyyyy...', '....yyyy....'],
+    sonne: ['.....yy.....', '.y...yy...y.', '..y......y..', '....yyyy....', '...yyyyyy...', 'yy.yyyyyy.yy', 'yy.yyyyyy.yy', '...yyyyyy...', '....yyyy....', '..y......y..', '.y...yy...y.', '.....yy.....'],
+    muenzen: ['....yyyy....', '..yyYYYYyy..', '..yYyyyyYy..', '..yyYYYYyy..', '..YyyyyyyY..', '..yyYYYYyy..', '..YyyyyyyY..', '..yyYYYYyy..', '..YyyyyyyY..', '..yyYYYYyy..', '...YYYYYY...', '............'],
+    urkunde: ['wwwwwwwwwwww', 'whhhhhhhhhhw', 'wwwwwwwwwwww', 'wwhhhhhhhhww', 'wwwwwwwwwwww', 'wwhhhhhhhhww', 'wwwwwwwwwwww', 'wwwwwwwwrrww', 'whhhhwwrrrrw', 'wwwwwwwwrrww', 'wwwwwwwrwwrw', '.......r..r.'],
+    helm: ['............', '....yyyy....', '...yyYYyy...', '..yyyYYyyy..', '.yyyyYYyyyy.', '.yyyyYYyyyy.', '.yyyyYYyyyy.', 'YYYYYYYYYYYY', 'yyyyyyyyyyyy', '............', '............', '............'],
+    gruppe: ['............', '.nn......kk.', 'nnnn.yy.kkkk', 'npp.yyyy.ppk', '.pp.yppy.pp.', '.pp..pp..pp.', 'rrrr.pp.gggg', 'rrrrbbbbgggg', 'rrrrbbbbgggg', 'rrrbbbbbbggg', 'rrrbbbbbbggg', '............'],
     stifte: ['.k..k..k....', '.r..b..g....', 'rrRbbBggG...', 'rrRbbBggG...', 'rrRbbBggG...', 'rrRbbBggG...', 'rrRbbBggG...', 'rrRbbBggG...', 'yyyyyyyyyyyy', 'yYyyyyyyyyYy', 'yyyyyyyyyyyy', 'YYYYYYYYYYYY'],
     radierer: ['............', '......bbbb..', '.....bbbbBB.', '....bbbbBBB.', '...wwbbBBB..', '..ppwwBBB...', '.pppppwB....', 'ppppppp.....', 'pppppp......', '.pppp.......', '..pp....h.h.', '.........h..'],
     schokolade: ['............', '.nnNnnNnnN..', '.nnNnnNnnN..', '.NNNNNNNNN..', '.nnNnnNnnN..', '.nnNnnNnnN..', '.rrrrrrrrr..', '.rywywywyr..', '.rwywywywr..', '.rrrrrrrrr..', '.RRRRRRRRR..', '............'],

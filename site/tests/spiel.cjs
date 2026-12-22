@@ -70,6 +70,36 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
         await p.waitForTimeout(90);
       }
     },
+    /** Knows every answer: puts the right helper into the row of the nearest open doubt, otherwise takes a card. */
+    verteidigen: async s => {
+      const bereit = new Map();
+      for (let n = 0; n < 150 && !(await feld.locator('.ab-merke').count()); n++) {
+        const weiter = feld.locator('.ab-durch');  // the list of doubts that got through
+        if (await weiter.isVisible()) { await weiter.click(); break; }
+        if (!(await feld.locator('.ab-karte').isVisible())) { await p.waitForTimeout(80); continue; }
+        const lage = await feld.evaluate(f => ({ wissen: parseInt(f.querySelector('.ab-wissen').textContent.replace(/\D+/, ''), 10),
+          zweifel: [...f.querySelectorAll('.ab-zweifel li')].map(li => ({ nr: li.querySelector('b').textContent, satz: li.querySelector('span').textContent.replace(/[„“]/g, '').trim(), reihe: +li.dataset.reihe, x: +li.dataset.x })) }));
+        const helfer = Object.entries(s.helfer).map(([id, h]) => ({ id, ...h }));
+        let getan = false;
+        for (const q of lage.zweifel) {
+          const h = helfer.find(x => (s.zweifel[x.gegen] || []).some(t => T(t) === T(q.satz)));
+          if (!h || h.preis > lage.wissen || (bereit.get(q.reihe) || []).includes(h.id)) continue;
+          for (let c = 1; c < Math.min(q.x, 7) && !getan; c++) {
+            if ((bereit.get(q.reihe + ':' + c))) continue;
+            await feld.locator('.ab-wer[data-id="' + h.id + '"]').click();
+            await p.locator('.ab-platz[data-r="' + q.reihe + '"][data-c="' + c + '"]').click();
+            bereit.set(q.reihe + ':' + c, true);
+            bereit.set(q.reihe, [...(bereit.get(q.reihe) || []), h.id]);
+            getan = true;
+          }
+          if (getan) break;
+        }
+        if (getan) continue;
+        await feld.locator('.ab-karte').click();
+        const frage = T(await feld.locator('.ab-frage').textContent()), k = s.karten.find(x => T(x.frage) === frage);
+        await feld.locator('.ab-antwort').filter({ has: p.locator('span', { hasText: new RegExp('^' + T(k.antworten[0]).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '$') }) }).click();
+      }
+    },
     verbinden: async s => {
       for (const [a, b] of s.paare) {
         await feld.locator('.ab-klemme.ab-l').filter({ hasText: a }).first().click();

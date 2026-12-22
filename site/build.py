@@ -330,10 +330,10 @@ def karten_html(path, d):
 BEGEHBAR = ".,:pgDhva"
 KACHELN = set(BEGEHBAR + "s#WFUwTcMStKQBRPCHbALkeGyEfdZXzjimr~NlxVqu")
 FRISUREN = {"kurz", "lang", "locken", "dutt", "glatze", "tuch"}
-DINGE = set("handschuh stifte radierer schokolade seil ball kaffee hammer brokkoli brief buch schluessel ordner stempel".split())  # abenteuer-bilder.js
+DINGE = set("handschuh stifte radierer schokolade seil ball kaffee hammer brokkoli brief buch schluessel ordner stempel mond sonne muenzen urkunde helm gruppe".split())  # abenteuer-bilder.js
 
 
-def aufgabe_pruefen(s, wo, txt, ort, fail):
+def aufgabe_pruefen(s, wo, txt, ort, fail, gemeinsam=None):
     """The content of a task in a game (scene with "art"); returns its text version. The tasks run in abenteuer-spiele.js."""
     def paarliste(key, von, bis):
         x = s.get(key)
@@ -365,7 +365,45 @@ def aufgabe_pruefen(s, wo, txt, ort, fail):
             for t in x:
                 txt(t, f"{wo}: paare")
         return [f"{a} – {b}" for a, b in s["paare"]]
-    fail(f"{wo}: unknown 'art' (sammeln, fangen, verbinden)")
+    if s["art"] == "verteidigen":  # helpers, doubts and cards stand once in "verteidigung"; each level names what it uses
+        if not isinstance(gemeinsam, dict) or not all(isinstance(gemeinsam.get(k), dict) for k in ("boss", "helfer", "zweifel")) or not isinstance(gemeinsam.get("karten"), list):
+            fail(f"{wo}: the game needs 'verteidigung' with boss, helfer, zweifel and karten")
+        helfer, zweifel = gemeinsam["helfer"], gemeinsam["zweifel"]
+        for key in ("name", "text"):
+            txt(gemeinsam["boss"].get(key), f"verteidigung: boss: '{key}'")
+        for h in paarliste("helfer", 2, 8):
+            if h not in helfer:
+                fail(f"{wo}: unknown helper {h}")
+            for key in ("name", "antwort"):
+                txt(helfer[h].get(key), f"verteidigung: {h}: '{key}'")
+            if helfer[h].get("bild") not in DINGE or not isinstance(helfer[h].get("preis"), int) or helfer[h].get("gegen") not in (*zweifel, "alle"):
+                fail(f"verteidigung: {h} needs bild ({', '.join(sorted(DINGE))}), preis (number) and gegen (a kind of doubt, or alle)")
+        s["helfer"] = {h: helfer[h] for h in s["helfer"]}
+        arten = {h["gegen"] for h in s["helfer"].values()}
+        zuletzt = 0
+        for p in paarliste("plan", 4, 30):
+            if not isinstance(p, list) or len(p) != 3 or not isinstance(p[0], int) or p[0] < max(1, zuletzt) or p[1] not in range(4):
+                fail(f"{wo}: 'plan' needs [turn, row 0 to 3, kind of doubt], in order of the turns: {p}")
+            if p[2] != "boss" and p[2] not in arten:
+                fail(f"{wo}: no helper of this level stops '{p[2]}'")
+            zuletzt = p[0]
+        s["zweifel"] = {a: [txt(t, f"verteidigung: zweifel {a}") for t in zweifel[a]] for a in sorted(arten - {"alle"})}
+        if not isinstance(s.get("wissen"), int) or not isinstance(s.get("stufe"), int):
+            fail(f"{wo}: 'wissen' (knowledge at the start) and 'stufe' (which cards) must be numbers")
+        s["boss"] = gemeinsam["boss"]
+        s["karten"] = []
+        for k in gemeinsam["karten"]:
+            txt(k.get("frage"), "verteidigung: karten: 'frage'")
+            txt(k.get("warum"), "verteidigung: karten: 'warum'")
+            if not isinstance(k.get("antworten"), list) or len(k["antworten"]) != 3 or not all(isinstance(a, str) and a.strip() for a in k["antworten"]):
+                fail(f"verteidigung: '{k['frage']}' needs three 'antworten', the right one first")
+            if k.get("stufe") == s["stufe"]:
+                s["karten"].append({key: k[key] for key in ("frage", "antworten", "warum")})
+        if len(s["karten"]) < 6:
+            fail(f"{wo}: needs at least 6 cards with stufe: {s['stufe']}")
+        return ([f"„{t}“ – {h['name']}: {h['antwort']}" for h in s["helfer"].values() if h["gegen"] != "alle" for t in s["zweifel"][h["gegen"]][:2]]
+                + [f"{k['frage']} – {k['antworten'][0]}. {k['warum']}".replace("..", ".") for k in s["karten"]])
+    fail(f"{wo}: unknown 'art' (sammeln, fangen, verbinden, verteidigen)")
 
 
 def abenteuer_html(path, block, vorleser=None):
@@ -503,7 +541,7 @@ def abenteuer_html(path, block, vorleser=None):
         if "knopf" in s:
             txt(s["knopf"], f"{wo}: 'knopf'")
         if "art" in s:  # a task instead of a talk
-            s["lesen"] = aufgabe_pruefen(s, wo, txt, lambda o, w, frei: ort(o, w, frei, hier), lambda t: fail(quelle, t))
+            s["lesen"] = aufgabe_pruefen(s, wo, txt, lambda o, w, frei: ort(o, w, frei, hier), lambda t: fail(quelle, t), d.get("verteidigung"))
             if not isinstance(s.get("wirkung"), list) or len(s["wirkung"]) != 3 or not all(isinstance(t, str) and t.strip() for t in s["wirkung"]):
                 fail(quelle, f"{wo}: 'wirkung' needs three reactions: for 0, 1 and 2 points")
         antworten = s.get("antworten") if "art" not in s else [{"punkte": 2 - n, "text": "–", "wirkung": s["wirkung"][2 - n]} for n in range(3)]
@@ -616,6 +654,7 @@ def abenteuer_html(path, block, vorleser=None):
         text += (f'<li><p><strong>{esc(ende["spaeter"])}</strong> (so endet es, wenn alles gut geht)</p><ul>'
                  + "".join(f"<li>{lesbar(x['gut'])}</li>" for x in ende["epilog"]) + "</ul></li>")
     d["orte"] = list(orte.values())
+    d.pop("verteidigung", None)  # each level has its share
     daten = esc(json.dumps(d, ensure_ascii=False, separators=(",", ":")))
     text = f"<ol>{text}</ol>".replace("<ol></ol>", "")
     return (f'<div class="abenteuer" data-abenteuer="{daten}"><p class="ab-titel">{esc(d["titel"])}</p>'
@@ -886,7 +925,7 @@ def sprechtext(term_html):
     """What is read aloud for a glossary term: the words without grammar notes in brackets."""
     term_html = re.sub(r'<span class="aussprache"[^>]*>.*?</span>', "", term_html, flags=re.S)
     text = html.unescape(re.sub(r"<[^>]+>", "", term_html))
-    text = re.sub(r"\([^)]*\)", "", text).replace("/", ",")
+    text = re.sub(r"\([^)]*\)", "", text).replace(" /", ",").replace("/", ",")
     return " ".join(text.split()).strip(" ,")
 
 
@@ -1134,7 +1173,8 @@ def layout(title, active, main, description="", scripts=(), noindex=False, farbe
     if 'class="hilfesprache"' in main:
         scripts = (*scripts, "worttipps.js")  # before the game, which asks it for translations
     if 'class="abenteuer"' in main:
-        scripts = (*scripts, "abenteuer-bilder.js", "abenteuer-spiele.js", "abenteuer.js")
+        scripts = (*scripts, "abenteuer-bilder.js", "abenteuer-spiele.js",
+                   *(["abenteuer-verteidigung.js"] if "&quot;art&quot;:&quot;verteidigen&quot;" in main else []), "abenteuer.js")
     script_tags = "".join(f'<script src="{asset(s)}"></script>'
                           for s in ("kern.js", "hinweis.js", "animation.js", *scripts))
     return f"""<!doctype html>
@@ -2370,7 +2410,7 @@ def check_public_no_notiz():
 def main():
     if DIST.exists():
         shutil.rmtree(DIST)
-    shutil.copytree(SITE / "assets", DIST / "assets")
+    shutil.copytree(SITE / "assets", DIST / "assets", ignore=shutil.ignore_patterns("*.test.js"))
     for f in (SITE / "assets").iterdir():
         ASSET_VERSION[f.name] = hashlib.sha256(f.read_bytes()).hexdigest()[:8]
     global BETREIBER

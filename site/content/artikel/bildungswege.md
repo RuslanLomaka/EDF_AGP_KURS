@@ -6,6 +6,9 @@ reihenfolge: 1
 thema: "Bildung & Beruf"
 serie: "Bildung in Deutschland"
 teil: 2
+standard: "2026-12-22"
+worttipps: true
+abschnittsnummern: true
 stichwoerter:
   - Bildungsweg
   - Erster Bildungsweg
@@ -40,6 +43,9 @@ stichwoerter:
   - Fachabitur
   - Studieren ohne Abitur
   - Meister
+  - Spiel
+  - KI
+  - Prompts
 kurz: "Der 1. Bildungsweg ist der normale Weg durch die Schule – von der Grundschule bis zum Schulabschluss. Über den 2. Bildungsweg holen Erwachsene einen Schulabschluss nach, oft abends oder in Teilzeit."
 quelle: "Arbeitsblatt aus dem Kurs (Text, Vergleich, Aufgaben und Test, 6 Seiten)"
 ---
@@ -56,14 +62,25 @@ quelle: "Arbeitsblatt aus dem Kurs (Text, Vergleich, Aufgaben und Test, 6 Seiten
 :::
 
 ::: notiz
-**So gehen Sie vor** (ca. 60 Min.)
+**So gehen Sie vor** (ca. 135 Min. mit Spiel und Aufgaben)
 
-1. Einstieg: „Welche Schule haben Sie besucht – hier oder in Ihrem Heimatland? Wie viele Jahre?“ Sammeln Sie kurz an der Tafel.
-2. Lesen Sie „Kurz gesagt“ gemeinsam. Sprechen Sie schwere Wörter langsam vor; die Silben stehen grau hinter dem Wort.
-3. Alle schauen auf das Bild „Der 1. Bildungsweg“, danach auf „Der 2. Bildungsweg“. Dann gemeinsam die Tabelle „Vergleich“.
-4. Betonen Sie: Ein Abschluss aus dem 2. Bildungsweg ist **genauso viel wert** wie aus dem 1. Bildungsweg.
-5. Danach „Welcher Abschluss öffnet welche Tür?“ und „Olenas Weg“: Fragen Sie, wer schon einen Abschluss aus dem Heimatland hat – Hinweis auf Teil 3 (Anerkennung, Förderung).
-6. Zum Schluss das Beispiel „Dozentin oder Dozent“ mit dem Bild, die Übungen, „Fragen zum Text“ und das Quiz.
+| Zeit | Was passiert |
+|---|---|
+| 0:00 | Einstieg: „Welche Schule haben Sie besucht, hier oder in Ihrem Heimatland? Wie viele Jahre?“ Sammeln Sie kurz an der Tafel. |
+| 0:08 | „Kurz gesagt“ gemeinsam lesen. Schwere Wörter langsam vorsprechen; die Silben stehen grau hinter dem Wort. Wer möchte, stellt oben „Hilfe in meiner Sprache“ ein. |
+| 0:15 | Abschnitte 1 bis 4 mit den zwei Bildern und dem Vergleich. |
+| 0:35 | Abschnitte 5 bis 7. Betonen Sie: Ein Abschluss aus dem 2. Bildungsweg ist **genauso viel wert** wie aus dem 1. Bildungsweg. |
+| 0:50 | **Spiel** (Abschnitt 8). Es ist schwer, und das soll so sein: Es prüft, ob alle die Abschnitte 1 bis 7 verstanden haben. |
+| 1:15 | **Aufgabe A** mit den Karten. |
+| 1:30 | Beispiel „Dozentin oder Dozent“ (Abschnitt 10) mit dem Bild. |
+| 1:42 | **Aufgabe B** mit den Prompts. |
+| 2:00 | Übungen, „Fragen zum Text“ und Quiz. |
+
+**Wenn die Zeit knapp ist:** Lassen Sie zuerst Abschnitt 10 weg, dann die Übungen (Hausaufgabe). Nie weglassen: Abschnitte 2, 3 und das Spiel.
+
+**Mindestziel für alle:** Jede Person kann sagen, welcher Weg zu ihr passt und wo sie danach fragt.
+
+**Lotsen:** Wer die zweite Nacht im Spiel geschafft hat, hilft anderen. Aber nur mit Fragen („Was fehlt der Person?“), nicht mit Lösungen.
 
 **Lernziele** – die Teilnehmenden können danach:
 
@@ -100,7 +117,7 @@ Der 1. Bildungsweg ist der **normale** Weg durch die Schule. Kinder gehen ihn di
 
 So läuft er meistens ab:
 
-1. **Grundschule** [**Grund**·schu·le]{.aussprache}: Klasse 1 bis 4, in einigen Bundesländern bis Klasse 6.
+1. [**Grundschule**]{#t-grundschule .plus art="spass" text="„Grund“ heißt hier Basis. Trotzdem fragen Kinder am ersten Tag gern: „Und was ist der Grund?“"} [**Grund**·schu·le]{.aussprache}: Klasse 1 bis 4, in einigen Bundesländern bis Klasse 6.
 2. **Weiterführende Schule** [**wei**·ter·füh·ren·de]{.aussprache}, zum Beispiel:
    - **Hauptschule**,
    - **Realschule** [Re·**al**·schu·le]{.aussprache},
@@ -139,8 +156,8 @@ Der 2. Bildungsweg ist für **Erwachsene**. Sie können damit einen **Schulabsch
 **Typische Angebote:**
 
 - **Abendschule** [**A**·bend·schu·le]{.aussprache}: Unterricht am Abend, zum Beispiel für den Ersten oder den Mittleren Schulabschluss.
-- **Volkshochschule** [**Volks**·hoch·schu·le]{.aussprache} (VHS): Kurse für Erwachsene, auch Kurse zur Vorbereitung auf einen Schulabschluss.
-- **Kolleg** [Kol·**leg**]{.aussprache}: eine Schule für Erwachsene **am Tag**, meistens für das Abitur.
+- **Volkshochschule** [**Volks**·hoch·schu·le]{.aussprache} (VHS): Kurse für Erwachsene, auch Kurse zur Vorbereitung auf einen Schulabschluss. Das Wort „[Hochschule]{#t-vhs .plus art="tipp" text="Für die Volkshochschule brauchen Sie kein Abitur und kein Zeugnis. Sie melden sich einfach zu einem Kurs an, zum Beispiel für Deutsch, Excel oder Ukulele."}“ täuscht: Hier darf jeder lernen.
+- [**Kolleg**]{#t-kolleg .plus art="tipp" text="Nicht verwechseln: Der Kollege arbeitet mit Ihnen. Das Kolleg ist eine Schule. „Ich gehe zum Kolleg“ und „Ich gehe zum Kollegen“ sind also zwei sehr verschiedene Abende."} [Kol·**leg**]{.aussprache}: eine Schule für Erwachsene **am Tag**, meistens für das Abitur.
 - **Berufsoberschule** [Be·**rufs**·o·ber·schu·le]{.aussprache} (BOS): für Menschen mit **Mittlerem Schulabschluss** und einer **Ausbildung** (oder 5 Jahren Berufserfahrung), meistens zur Fachhochschulreife oder zum Abitur.
 - **Abendgymnasium** [**A**·bend·gym·na·si·um]{.aussprache}: Abitur **am Abend**, oft neben der Arbeit.
 - **Externenprüfung** [Ex·**ter**·nen·prü·fung]{.aussprache} (auch **Nichtschülerprüfung**): Sie lernen selbst oder in einem Kurs und machen nur die **Prüfung** an einer Schule – ohne diese Schule zu besuchen.
@@ -181,17 +198,17 @@ Jeder Schulabschluss öffnet bestimmte Türen. Meistens gilt:
 
 - **Für eine Ausbildung schreibt das Gesetz keinen Schulabschluss vor.** Die meisten Betriebe wünschen aber mindestens den Ersten Schulabschluss.
 - Wer ohne Schulabschluss eine Ausbildung schafft, bekommt mit dem Abschluss der Berufsschule meistens auch den Ersten Schulabschluss.
-- Das Wort „**Fachabitur**“ hören Sie oft. Offiziell gibt es dieses Wort nicht: Gemeint ist die Fachhochschulreife oder die fachgebundene Hochschulreife.
+- Das Wort „[**Fachabitur**]{#t-fachabitur .plus text="Fragen Sie nach, wenn jemand „Fachabi“ sagt: „Meinen Sie die Fachhochschulreife?“ Für die Anmeldung an der Hochschule ist der Unterschied wichtig."}“ hören Sie oft. Offiziell gibt es dieses Wort nicht: Gemeint ist die Fachhochschulreife oder die fachgebundene Hochschulreife.
 :::
 
 ## Studieren ohne Abitur {#ohne-abitur}
 
 ::: ergaenzung
-Man nennt es manchmal den „**3. Bildungsweg**“: Auch **ohne Abitur** können Sie studieren – mit Ihrer Erfahrung aus dem Beruf.
+Man nennt es manchmal den „**3. Bildungsweg**“: Auch **ohne Abitur** können Sie studieren – mit Ihrer Erfahrung aus dem Beruf. Das machen immer [mehr Menschen]{#t-ohneabitur .plus text="Vor 25 Jahren studierten in Deutschland rund 8.500 Menschen ohne Abitur und ohne Fachhochschulreife. Heute sind es rund achtmal so viele."}.
 
 - **Mit einer Aufstiegsfortbildung**, zum Beispiel als **Meisterin** oder **Meister** [**Meis**·ter]{.aussprache}, als Technikerin, Fachwirt oder Erzieherin: Sie dürfen **jedes Fach** studieren. Mit dem Meister können Sie auch eine eigene Firma gründen: [Selbstständig werden](/artikel/selbststaendig-werden/).
 - **Mit Ausbildung und Berufserfahrung:** Sie haben eine Ausbildung von mindestens 2 Jahren und danach mindestens **3 Jahre** im Beruf gearbeitet. Dann dürfen Sie ein **passendes** Fach studieren, zum Beispiel als Krankenpfleger Pflegewissenschaft. Vorher machen Sie eine **Prüfung** an der Hochschule oder ein **Probestudium** von einem Jahr.
-- Die Bundesländer dürfen großzügigere Regeln haben. Fragen Sie direkt bei der Hochschule nach.
+- Die Bundesländer dürfen großzügigere Regeln haben. Fragen Sie direkt bei der Hochschule nach, oder machen Sie den Check auf [studieren-ohne-abitur.de](https://www.studieren-ohne-abitur.de/).
 :::
 
 ## Ein Beispiel: Olenas Weg {#beispiel}
@@ -207,6 +224,74 @@ Olena ist 34 und kommt aus der Ukraine. Die Geschichte ist erfunden – aber so 
 
 Wie die Anerkennung funktioniert und wer Kurse bezahlt, lesen Sie im dritten Teil: [Ausbildung, Anerkennung und Förderung](/artikel/ausbildung-anerkennung-foerderung/).
 :::
+
+## Das Spiel: Die Nacht der Zweifel {#spiel}
+
+<p class="zeit">25 Minuten</p>
+
+**Achtung, dieses Spiel ist schwer!** Lesen Sie zuerst die Abschnitte 1 bis 7. Sie holen im Spiel das Abitur nach. Nachts kommen die [Zweifel]{#t-zweifel .plus art="spass" text="In „Zweifel“ steckt „zwei“: Man sieht zwei Möglichkeiten und kann sich nicht entscheiden. Im Spiel sind es leider viel mehr als zwei."} und wollen an Ihren Schreibtisch. Jeder sagt einen Satz, zum Beispiel: „Ich arbeite jeden Tag bis fünf.“ Welcher Helfer hat die richtige Antwort? Wer es weiß, gewinnt. Wer rät, verliert.
+
+::: notiz
+**Tipps zum Spiel**
+
+- **Ziel:** die Wege aus den Abschnitten 1 bis 7 auf echte Situationen anwenden. Das Spiel ist ein Test, der sich nicht so anfühlt.
+- **So läuft es:** fünf Orte und drei Nächte. In jeder Nacht laufen Zweifel in vier Reihen zum Schreibtisch. Lernkarten bringen Wissen, mit Wissen stellt man Helfer auf. Niemand muss schnell sein: Die Zweifel gehen nur dann einen Schritt, wenn man selbst etwas tut.
+- **Sagen Sie vorher:** „Verlieren ist normal. Danach steht da, welcher Helfer gepasst hätte. Lesen Sie das, schauen Sie noch einmal in die Lektion, und versuchen Sie es wieder.“
+- **Zu zweit spielen:** Eine Person liest den Satz laut vor, die andere nennt den Helfer und sagt, warum. So sprechen alle.
+- **Typischer Fehler:** Abendgymnasium und Kolleg verwechseln. Fragen Sie: „Wann hat die Person Zeit, am Tag oder am Abend?“
+- **Der große Zweifel** in der dritten Nacht wird nur durch richtige Lernkarten kleiner. Kein Helfer hält ihn auf.
+- **Zum Suchen:** acht Geheimnisse und drei Nebenaufgaben (blaues Fragezeichen über einer Person).
+- **Frage an die Gruppe:** „Was sagt der große Zweifel? Kennen Sie den Satz?“ – Lassen Sie die Gruppe antworten: **Was sagen Sie ihm?**
+:::
+
+```abenteuer
+datei: bildungswege.abenteuer.yaml
+```
+
+## Aufgabe A: Wer braucht welchen Weg? {#aufgabe-a}
+
+<p class="zeit">15 Minuten</p>
+
+::: notiz
+**Tipps zu dieser Aufgabe**
+
+- **Ziel:** beraten und begründen: „Ich empfehle …, weil …“
+- **So läuft es:** Zu dritt. Eine Person zieht eine Karte und **spielt** die Person darauf. Die zweite berät sie. Die dritte hört zu und prüft danach mit „Vorschlag zeigen“. Dann wechseln.
+- **Typisches Problem:** Die Beratung ist nach einem Satz fertig. Verlangen Sie mindestens zwei Fragen: „Wann haben Sie Zeit?“, „Welchen Abschluss haben Sie schon?“
+- **Betonen Sie:** Oft passen zwei Wege. Wichtig ist die Begründung.
+- **Frage an die Gruppe:** „Bei welcher Karte waren Sie sich nicht einig?“
+:::
+
+Bilden Sie Gruppen zu dritt. Eine Person zieht eine Karte und spielt sie. Die zweite Person berät: Stellen Sie **mindestens zwei Fragen**, bevor Sie etwas empfehlen. Die dritte Person prüft den Vorschlag.
+
+Diese Sätze helfen: „Welchen Abschluss haben Sie schon?“ · „Wann haben Sie Zeit zum Lernen?“ · „Ich empfehle Ihnen …, weil …“
+
+```karten
+titel: "Wer braucht welchen Weg?"
+hinweis: "Karte ziehen, Person spielen, beraten lassen. Erst danach den Vorschlag zeigen."
+tipps_verdeckt: true
+karten:
+  - text: "Sie sind Kellner und arbeiten jeden Abend. Sie möchten das Abitur machen."
+    tipp: "Kolleg: Schule für Erwachsene am Tag. Vorher fragen: Reicht die Berufserfahrung?"
+  - text: "Sie sind Buchhalterin, arbeiten von 9 bis 17 Uhr und möchten das Abitur nachholen."
+    tipp: "Abendgymnasium: Unterricht am Abend, neben der Arbeit."
+  - text: "Sie haben keinen Schulabschluss. Sie möchten zuerst wieder langsam ins Lernen kommen."
+    tipp: "Volkshochschule oder Abendschule: Kurse zur Vorbereitung auf den Ersten Schulabschluss."
+  - text: "Sie haben alles allein gelernt, mit Büchern und Videos. Sie brauchen nur noch das Zeugnis."
+    tipp: "Externenprüfung (Nichtschülerprüfung): nur die Prüfung an einer Schule machen."
+  - text: "Sie haben zwölf Jahre Schule im Ausland gemacht und denken, das zählt hier nicht."
+    tipp: "Zuerst das Zeugnis prüfen lassen (Anerkennung). Vielleicht ist kein neuer Abschluss nötig."
+  - text: "Sie sind Tischlermeister und möchten Architektur studieren. Abitur haben Sie nicht."
+    tipp: "Als Meister darf man jedes Fach studieren, auch ohne Abitur."
+  - text: "Sie sind Altenpflegerin mit Ausbildung und fünf Jahren Berufserfahrung. Sie möchten Pflegewissenschaft studieren."
+    tipp: "Studieren ohne Abitur in einem passenden Fach: mit einer Prüfung an der Hochschule oder einem Probestudium."
+  - text: "Sie haben den Mittleren Schulabschluss und eine Ausbildung als Elektriker. Sie möchten an einer Fachhochschule studieren."
+    tipp: "Berufsoberschule: zur Fachhochschulreife oder zum Abitur."
+  - text: "Sie möchten aufs Kolleg. Aber Ihre Eltern können Ihnen kein Geld geben, und Schulden möchten Sie nicht."
+    tipp: "BAföG: Am Kolleg muss man es nicht zurückzahlen, und das Einkommen der Eltern zählt nicht."
+  - text: "Sie sind 16 und gehen auf eine Realschule. Ihre Noten sind gut. Sie möchten später studieren."
+    tipp: "Das ist der 1. Bildungsweg: nach dem Mittleren Schulabschluss in die Oberstufe oder auf die Fachoberschule."
+```
 
 ## Beispiel: Wie wird man Dozentin oder Dozent? {#dozent}
 
@@ -273,6 +358,81 @@ Es gibt einen **großen Unterschied**:
 - An **staatlichen Berufsschulen** unterrichten deshalb meistens Lehrkräfte mit Lehramt.
 - Einen offiziellen „**Dozentenschein**“ gibt es nicht. Häufig verlangt werden aber Nachweise, zum Beispiel die **Ausbildereignung** (der „AdA-Schein“ bei der IHK) oder ein Zertifikat als Trainerin oder Dozent.
 :::
+
+## KI hilft: vier fertige Prompts {#ki}
+
+<p class="zeit">Aufgabe B · 18 Minuten</p>
+
+::: notiz
+**Tipps zu diesem Abschnitt (Aufgabe B)**
+
+- **Ziel:** Jede Person hat am Ende einen eigenen nächsten Schritt: eine Adresse, eine E-Mail oder eine Liste mit Fragen.
+- **So läuft es:** Alle lesen nur die vier Überschriften. Jede Person nimmt die, die zu ihr passt, füllt die Lücken aus und probiert den Prompt. Danach zeigen zwei Freiwillige ihre Antwort.
+- **Typisches Problem:** Die KI nennt Schulen, die es nicht gibt oder die in einem anderen Bundesland liegen. Lassen Sie jede Adresse auf der Internetseite der Schule prüfen.
+- **Ohne eigenen Wunsch:** Wer selbst keinen Abschluss braucht, sucht für ein Kind, eine Freundin oder für eine Person aus Aufgabe A.
+- **Frage an die Gruppe:** „Was hat die KI falsch gemacht oder erfunden?“ – Loben Sie jede gefundene Erfindung. **Genau das ist die Übung.**
+:::
+
+Der erste Schritt ist meistens der schwerste. Eine KI kann ihn kleiner machen: Sie fragt, sortiert und schreibt mit Ihnen. Entscheiden müssen Sie selbst. Wie das mit den Lücken und dem Kopieren geht, zeigt [Lektion 4: KI-Spielplatz](/edv-kurs/ki-spielplatz/).
+
+::: achtung
+**Das schreiben Sie nicht hinein:** Ihren Namen, Ihre Adresse, Ihr Geburtsdatum und Fotos von Zeugnissen. Schreiben Sie einfach „10 Jahre Schule in Rumänien“.
+:::
+
+### „Ich weiß nicht, welcher Weg zu mir passt.“ {#ki-weg}
+
+Abendgymnasium, Kolleg, Externenprüfung? Die KI stellt Ihnen die Fragen, die auch eine Beraterin stellt.
+
+::: prompt
+Ich lebe in Deutschland, bin erwachsen und möchte vielleicht einen Schulabschluss nachholen. Mein Deutsch: [zum Beispiel B1]. Ich wohne in [Bundesland]. Stelle mir nacheinander sechs einfache Fragen und warte jedes Mal auf meine Antwort: zu meiner Schulzeit, meiner Arbeit, meiner Zeit am Tag und am Abend, meinem Geld, meiner Familie und meinem Ziel. Vergleiche danach höchstens drei Wege, zum Beispiel Abendschule, Abendgymnasium, Kolleg, Volkshochschule, Berufsoberschule oder Externenprüfung. Schreibe zu jedem: Was passt gut zu mir? Was wird schwierig? Was muss ich noch fragen? Benutze einfache Sätze und erkläre schwierige Wörter auf [meine Sprache]. Wenn du eine Regel in meinem Bundesland nicht sicher weißt, sage es. Erfinde nichts.
+:::
+
+### „Ich finde keine Schule in meiner Nähe.“ {#ki-schule}
+
+Nehmen Sie dafür eine KI, die im Internet sucht, und prüfen Sie danach jede Adresse.
+
+::: prompt
+Suche im Internet nach echten Angeboten, mit denen Erwachsene in [Stadt oder Landkreis] diesen Abschluss nachholen können: [zum Beispiel: Mittlerer Schulabschluss]. Ich habe nur dann Zeit: [zum Beispiel: abends ab 18 Uhr]. Nenne höchstens fünf Angebote. Schreibe zu jedem: Name der Schule, Ort, Unterrichtszeiten, Voraussetzungen, Kosten, Beginn und den Link zur Internetseite der Schule. Schreibe „nicht gefunden“, wenn eine Information fehlt. Erfinde keine Schule und keine Telefonnummer. Schreibe mir danach eine kurze, höfliche E-Mail an die erste Schule: Ich möchte wissen, wie ich mich anmelde, welche Zeugnisse ich brauche und wann der nächste Kurs beginnt. Mein Name bleibt leer.
+:::
+
+### „Nach der Arbeit bin ich zu müde zum Lernen.“ {#ki-plan}
+
+Ein Plan für Übermenschen hält bis Mittwoch. Dieser hier rechnet mit Müdigkeit.
+
+::: prompt
+Ich möchte neben der Arbeit für [zum Beispiel: die Externenprüfung in Mathe] lernen. Meine Prüfung ist ungefähr in [Zahl] Monaten. Meine Woche sieht so aus: [Arbeitszeiten, Kinder, Wege]. Mache mir einen realistischen Lernplan für die nächsten zwei Wochen: höchstens 25 Minuten am Tag, ein freier Tag pro Woche und ein Plan B für Tage, an denen ich sehr müde bin (5 Minuten). Schreibe ihn als Tabelle in einfacher Sprache (Niveau B1). Gib mir dann die erste Lerneinheit sofort: drei kurze Aufgaben. Warte auf meine Antworten, und erkläre mir jeden Fehler freundlich.
+:::
+
+### „Alle sagen, ich bin zu alt für die Schule.“ {#ki-zweifel}
+
+Üben Sie die Antwort, bevor der Onkel beim Essen wieder fragt.
+
+::: prompt
+Wir machen ein Rollenspiel. Du bist [zum Beispiel: mein Onkel Karl], nett, aber voller Zweifel. Ich habe dir gerade erzählt, dass ich mit [Alter] Jahren [zum Beispiel: das Abitur] nachholen möchte. Sage immer nur einen kurzen Satz mit einem Zweifel und warte auf meine Antwort. Ich lerne Deutsch (Niveau B1), also sprich einfach. Bleib freundlich, werde nicht verletzend, und lass dich langsam überzeugen, wenn meine Gründe gut sind. Nach sechs Antworten hörst du auf und sagst mir: Welcher Satz war stark? Welchen Satz kann ich besser sagen? Schreibe mir dann drei Sätze, die ich mir merken kann.
+:::
+
+::: profi
+Tauschen Sie die Rollen: Sie sind der Zweifel, und die KI muss Sie überzeugen. Welches ihrer Argumente ist wirklich gut? Und welches klingt nur gut?
+:::
+
+::: achtung
+**Erst prüfen, dann entscheiden**
+
+- Ob es ein Angebot gibt, was es kostet und was Sie mitbringen müssen, steht nur auf der Internetseite der **Schule** sicher. Jedes Bundesland hat eigene Regeln.
+- Ein Abschluss zählt nur mit einer **staatlich anerkannten Prüfung**. Seien Sie vorsichtig bei Angeboten wie „Abitur in vier Wochen“.
+:::
+
+::: info
+**Hilfe von Menschen, kostenlos**
+
+- **Berufsberatung der Agentur für Arbeit**, auch für Erwachsene: [arbeitsagentur.de/bildung/berufsberatung](https://www.arbeitsagentur.de/bildung/berufsberatung)
+- **Wege zum Schulabschluss**, mit Adressen: [Schulabschluss nachholen](https://www.arbeitsagentur.de/bildung/schule/schulabschluss-nachholen) (Bundesagentur für Arbeit)
+- **Volkshochschule** in Ihrer Nähe: [volkshochschule.de](https://www.volkshochschule.de/)
+- **Online üben:** Das [vhs-Lernportal](https://www.vhs-lernportal.de/) hat Kurse für die Grundbildung und für Deutsch.
+- Wer berät zu Geld und Anerkennung? Das steht in der Lektion [Ausbildung, Anerkennung und Förderung](/artikel/ausbildung-anerkennung-foerderung/#beratung).
+:::
+
+## Übungen {#uebungen}
 
 ```uebung
 typ: reihenfolge
@@ -462,7 +622,8 @@ Er gibt eine **zweite Chance**: Wer früher keinen oder nur einen niedrigen Absc
 - [§ 11 BAföG – Einkommen der Eltern beim Abendgymnasium und Kolleg](https://www.gesetze-im-internet.de/baf_g/__11.html)
 - [Vereinbarung über den Sekundarbereich I – was die Abschlüsse öffnen](https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/1993/1993-12-03-VB-Sek-1.pdf) (Kultusministerkonferenz)
 - [Hochschulzugang über berufliche Bildung – Studieren ohne Abitur](https://www.kmk.org/themen/berufliche-schulen/hochschulzugang-ueber-berufliche-bildung.html) (Kultusministerkonferenz)
-- [Deutsche Hochschulreife: Abitur, Fachhochschulreife, fachgebundene Hochschulreife](https://www.hochschulkompass.de/studium/voraussetzungen-fuer-studium/hochschulzugangsberechtigung/deutsche-hochschulreife.html) (Hochschulrektorenkonferenz)
+- [Studieren ohne Abitur: Regeln, Zahlen und ein Check](https://www.studieren-ohne-abitur.de/) (CHE Centrum für Hochschulentwicklung)
+- [BAföG als Zuschuss oder Darlehen](https://www.xn--bafg-7qa.de/bafoeg/de/bafoeg-verstehen/art-und-hoehe-der-foerderung/zuschuss-und-darlehen/zuschuss-und-darlehen_node.html) (Bundesministerium, Stand Dezember 2026)
 - [Abschluss nachholen – Wege, Dauer, Kosten](https://www.arbeitsagentur.de/bildung/berufe-und-wege/abschluss-nachholen) (Bundesagentur für Arbeit)
 - [§ 1 Ausbilder-Eignungsverordnung](https://www.gesetze-im-internet.de/ausbeignv_2009/__1.html)
 - [Anerkennung in Deutschland](https://www.anerkennung-in-deutschland.de/) (Portal der Bundesregierung zur Anerkennung ausländischer Abschlüsse)

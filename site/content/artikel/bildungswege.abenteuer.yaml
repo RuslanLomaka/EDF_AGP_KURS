@@ -1,0 +1,384 @@
+# The game "Die Nacht der Zweifel" in the lesson bildungswege (```abenteuer block): five places from September to June.
+# Three evenings are a defence game in turns ("art: verteidigen", rules in assets/abenteuer-verteidigung.js): hard on purpose,
+# only those who know the lesson see which helper answers which doubt. All people are invented.
+# Translations of auftrag, merke and satz are in bildungswege.sprachen.yaml under the same scene ids.
+titel: "Die Nacht der Zweifel"
+einleitung: "Sie arbeiten am Tag, und jetzt möchten Sie das Abitur nachholen. Leider kommen nachts die Zweifel: kleine graue Wolken mit dummen Sprüchen. Dreimal müssen Sie Ihren Schreibtisch verteidigen. Vorsicht: Dieses Spiel ist schwer. Es hilft nur, wer die Lektion gelesen hat!"
+ende:
+  titel: "Geschafft: Sie haben Ihren Weg gefunden!"
+  ort: "unterwegs"
+  alle: "Sie haben alle Geheimnisse gefunden. Kater Komma nickt langsam. Mehr Lob gibt es bei ihm nicht."
+  spaeter: "Und dann …"
+  epilog:
+    - {szene: nacht3, gut: "Der große Zweifel war noch einmal da. Er wollte wissen, wie man sich an der Abendschule anmeldet. Er lernt jetzt selbst: für den Ersten Schulabschluss.", sonst: "Der große Zweifel wohnt noch bei Ihnen, aber er ist sehr klein geworden. Er sitzt auf dem Kühlschrank und ist meistens still."}
+    - {szene: timo, gut: "Timo hat alle Prüfungen bestanden. Er war immer der Erste: Als Bäcker ist er ja schon seit zwei Uhr wach.", sonst: "Timo macht eine Pause. Aber er hat sich für September wieder angemeldet. Das geht nämlich auch."}
+    - {szene: pruefung, gut: "Und Sie, {vorname}? Ihr Abiturzeugnis hängt im Bus der Linie 7, gleich neben dem von Herrn Dreher. Alle Fahrgäste müssen gratulieren.", sonst: "Und Sie, {vorname}? Eine Prüfung machen Sie im Herbst noch einmal. Herr Dreher sagt: „Ich habe Mathe auch zweimal gemacht. Es war so schön.“"}
+    - {aufgaben: 3, gut: "Beim Fest sind alle da, denen Sie geholfen haben. Herr Pohl hat extra aufgeschlossen. Mit dem richtigen Schlüssel."}
+verteidigung:
+  boss: {name: "Der große Zweifel", text: "Du bist zu alt. Du schaffst das nie."}
+  helfer:
+    abend: {name: "Abendgymnasium", bild: mond, gegen: zeit, preis: 3, antwort: "Arbeiten Sie ruhig am Tag. Zum Abitur kommen Sie abends."}
+    bafoeg: {name: "BAföG", bild: muenzen, gegen: geld, preis: 3, antwort: "Geld vom Staat. An der Abendschule oder am Kolleg zahlen Sie nichts zurück."}
+    anerkennung: {name: "Anerkennung", bild: stempel, gegen: papier, preis: 3, antwort: "Lassen Sie Ihr Zeugnis prüfen. Vielleicht zählt es schon."}
+    kolleg: {name: "Kolleg", bild: sonne, gegen: tag, preis: 4, antwort: "Schule für Erwachsene, am Tag."}
+    extern: {name: "Externenprüfung", bild: urkunde, gegen: allein, preis: 4, antwort: "Lernen Sie allein. Zur Schule kommen Sie nur für die Prüfung."}
+    meister: {name: "Meisterkurs", bild: helm, gegen: abitur, preis: 5, antwort: "Mit dem Meister dürfen Sie jedes Fach studieren. Ohne Abitur."}
+    gruppe: {name: "Lerngruppe", bild: gruppe, gegen: alle, preis: 2, antwort: "Wir halten jeden Zweifel kurz auf."}
+  zweifel:
+    zeit:
+      - "Ich arbeite jeden Tag bis fünf. Wann soll ich bitte zur Schule gehen?"
+      - "Meinen Job aufgeben? Niemals! Also kein Abitur."
+      - "Schule ist am Vormittag. Da verdiene ich mein Geld."
+      - "Tagsüber sitze ich im Büro. Fertig, aus."
+      - "Mein Chef gibt mir am Tag nie frei."
+    geld:
+      - "Und wer bezahlt dann meine Miete?"
+      - "Noch mehr Schulden? Nein, danke."
+      - "Meine Eltern können mir nichts dazugeben."
+      - "Lernen ist etwas für Reiche."
+      - "Im Portemonnaie sind drei Euro und ein Knopf."
+    papier:
+      - "Mein Zeugnis ist aus dem Ausland. Das zählt hier nicht."
+      - "Zehn Jahre war ich in der Schule, und hier fange ich bei null an."
+      - "Diesen Stempel kennt in Deutschland niemand."
+      - "Meinen Abschluss versteht hier keiner."
+      - "In meiner Heimat war ich gut in der Schule. Hier hilft mir das nichts."
+    tag:
+      - "Nach acht Uhr abends lerne ich nichts mehr."
+      - "Abends brauchen mich die Kinder. Vormittags sind sie in der Schule."
+      - "Um neun Uhr morgens bin ich klug. Um neun Uhr abends nicht."
+      - "Ein Abendkurs? Da schlafe ich mit offenen Augen."
+    allein:
+      - "Mit zwanzig Leuten in einer Klasse? Da werde ich verrückt."
+      - "Ich kann doch schon alles. Mir fehlt nur das Papier."
+      - "Die nächste Schule für Erwachsene ist 70 Kilometer weg."
+      - "Ich lerne am besten allein, mit Tee und Tür zu."
+    abitur:
+      - "Ohne Abitur bleibt die Uni für immer zu."
+      - "Zwanzig Jahre im Handwerk, und studieren darf ich nie."
+      - "Ich bin Malerin. Malerinnen studieren nicht."
+      - "Abitur oder gar nichts. So ist das."
+  karten:
+    - {stufe: 1, frage: "Für wen ist der 2. Bildungsweg?", antworten: ["für Erwachsene, die einen Schulabschluss nachholen", "für Kinder, die eine Klasse wiederholen", "für alle, die einen zweiten Beruf lernen"], warum: "Der 2. Bildungsweg ist für Erwachsene, die einen Schulabschluss nachholen."}
+    - {stufe: 1, frage: "Was ist ein Abschluss vom 2. Bildungsweg wert?", antworten: ["genauso viel wie einer vom 1. Bildungsweg", "ein bisschen weniger", "er gilt nur im eigenen Bundesland"], warum: "Es sind dieselben Abschlüsse, sie sind genauso viel wert."}
+    - {stufe: 1, frage: "Wie hieß der Erste Schulabschluss früher oft?", antworten: ["Hauptschulabschluss", "Realschulabschluss", "Grundschulabschluss"], warum: "Erster Schulabschluss: früher oft Hauptschulabschluss."}
+    - {stufe: 1, frage: "Mittlere Reife: Welcher Abschluss ist das heute?", antworten: ["der Mittlere Schulabschluss", "der Erste Schulabschluss", "die Fachhochschulreife"], warum: "Mittlere Reife, Realschulabschluss und Mittlerer Schulabschluss meinen dasselbe."}
+    - {stufe: 1, frage: "Wann ist am Kolleg Unterricht?", antworten: ["am Tag", "am Abend", "nur am Wochenende"], warum: "Das Kolleg ist am Tag, das Abendgymnasium am Abend."}
+    - {stufe: 1, frage: "Wie lange dauert die Grundschule meistens?", antworten: ["vier Jahre", "drei Jahre", "neun Jahre"], warum: "Meistens Klasse 1 bis 4, in einigen Bundesländern bis Klasse 6."}
+    - {stufe: 1, frage: "Sie haben ein Zeugnis aus dem Ausland. Was ist der erste Schritt?", antworten: ["es anerkennen lassen", "alle Prüfungen noch einmal machen", "es selbst übersetzen und abgeben"], warum: "Zuerst prüfen lassen: Vielleicht zählt der Abschluss schon."}
+    - {stufe: 1, frage: "Was machen Sie bei einer Externenprüfung?", antworten: ["nur die Prüfung, ohne diese Schule zu besuchen", "eine Prüfung in einem anderen Land", "eine Prüfung in Ihrer Firma"], warum: "Sie lernen selbst und kommen nur zur Prüfung."}
+    - {stufe: 1, frage: "Welcher ist der höchste Schulabschluss?", antworten: ["das Abitur", "die Fachhochschulreife", "der Mittlere Schulabschluss"], warum: "Mit dem Abitur dürfen Sie an jeder Hochschule studieren."}
+    - {stufe: 2, frage: "Was brauchen Sie meistens für die Berufsoberschule?", antworten: ["den Mittleren Schulabschluss und eine Ausbildung", "das Abitur und einen Job", "nur den Ersten Schulabschluss"], warum: "Mittlerer Schulabschluss plus Ausbildung – oder 5 Jahre Berufserfahrung."}
+    - {stufe: 2, frage: "Berufsoberschule ohne Ausbildung: Wie viele Jahre Berufserfahrung reichen auch?", antworten: ["fünf", "zwei", "zehn"], warum: "Statt der Ausbildung zählen auch 5 Jahre Berufserfahrung."}
+    - {stufe: 2, frage: "BAföG für die Abendschule: Müssen Sie es zurückzahlen?", antworten: ["nein", "ja, die Hälfte", "ja, alles"], warum: "Schülerinnen und Schüler zahlen ihr BAföG nicht zurück."}
+    - {stufe: 2, frage: "BAföG am Kolleg: Zählt das Einkommen Ihrer Eltern?", antworten: ["nein", "ja, immer", "ja, bis Sie 30 sind"], warum: "Beim Abendgymnasium und beim Kolleg zählt das Einkommen der Eltern nicht."}
+    - {stufe: 2, frage: "Wie viel Schulgeld nimmt eine öffentliche Abendschule meistens?", antworten: ["keins", "etwa 300 Euro im Monat", "etwa 1.000 Euro im Jahr"], warum: "Öffentliche Abendschulen und Kollegs nehmen meistens kein Schulgeld."}
+    - {stufe: 2, frage: "Wie heißt die Externenprüfung auch?", antworten: ["Nichtschülerprüfung", "Aufnahmeprüfung", "Eignungsprüfung"], warum: "Extern heißt: Sie sind an dieser Schule kein Schüler."}
+    - {stufe: 2, frage: "Fachhochschulreife: Wo dürfen Sie damit auf jeden Fall studieren?", antworten: ["an einer Fachhochschule", "an jeder Universität", "nur an einem Kolleg"], warum: "Fachhochschulreife: Fachhochschule. Abitur: alle Hochschulen."}
+    - {stufe: 2, frage: "Welchen Abschluss braucht man meistens für die Fachoberschule?", antworten: ["den Mittleren Schulabschluss", "den Ersten Schulabschluss", "das Abitur"], warum: "Fachoberschule: nach dem Mittleren Schulabschluss, bis zur Fachhochschulreife."}
+    - {stufe: 2, frage: "Schreibt das Gesetz für eine Ausbildung einen Schulabschluss vor?", antworten: ["nein, aber die meisten Betriebe wünschen einen", "ja, mindestens den Ersten", "ja, mindestens den Mittleren"], warum: "Das Gesetz schreibt keinen vor, die Betriebe wünschen aber oft einen."}
+    - {stufe: 3, frage: "Studieren ohne Abitur, mit Ausbildung: Wie lange müssen Sie danach mindestens gearbeitet haben?", antworten: ["drei Jahre", "ein Jahr", "zehn Jahre"], warum: "Ausbildung von mindestens 2 Jahren und danach mindestens 3 Jahre im Beruf."}
+    - {stufe: 3, frage: "Was darf eine Meisterin ohne Abitur studieren?", antworten: ["jedes Fach", "nur ein Fach, das zu ihrem Beruf passt", "nur an einer Fachhochschule"], warum: "Mit dem Meister dürfen Sie jedes Fach studieren."}
+    - {stufe: 3, frage: "Ein Krankenpfleger mit drei Jahren Berufserfahrung hat kein Abitur. Was darf er studieren?", antworten: ["ein Fach, das zu seinem Beruf passt", "jedes Fach", "gar nichts"], warum: "Mit Ausbildung und Berufserfahrung: ein passendes Fach, zum Beispiel Pflegewissenschaft."}
+    - {stufe: 3, frage: "Wie lange dauert ein Probestudium?", antworten: ["ein Jahr", "drei Monate", "drei Jahre"], warum: "Das Probestudium dauert ein Jahr. Es ersetzt die Prüfung an der Hochschule."}
+    - {stufe: 3, frage: "„Fachabitur“: Was ist damit gemeint?", antworten: ["die Fachhochschulreife oder die fachgebundene Hochschulreife", "das Abitur mit nur einem Fach", "die Prüfung am Ende der Ausbildung"], warum: "Offiziell gibt es das Wort nicht. Gemeint ist die Fachhochschulreife oder die fachgebundene Hochschulreife."}
+    - {stufe: 3, frage: "Was dürfen Sie mit der fachgebundenen Hochschulreife studieren?", antworten: ["bestimmte Fächer, auch an der Universität", "jedes Fach, aber nur an der Fachhochschule", "jedes Fach an jeder Hochschule"], warum: "Welche Fächer es sind, steht im Zeugnis."}
+    - {stufe: 3, frage: "Sie möchten Lehrerin an einer staatlichen Schule werden. Was brauchen Sie?", antworten: ["das Lehramt", "ein Zertifikat als Dozentin", "den Ausbilderschein der IHK"], warum: "Für staatliche Schulen gelten feste Regeln: Man braucht das Lehramt."}
+    - {stufe: 3, frage: "Welche Aussage über Dozentinnen in der Erwachsenenbildung stimmt?", antworten: ["Ein Studium ist nicht immer nötig.", "Sie brauchen immer das Lehramt.", "Sie brauchen den staatlichen Dozentenschein."], warum: "Oft reichen Ausbildung, Berufserfahrung und eine pädagogische Weiterbildung."}
+    - {stufe: 3, frage: "Seit wann gibt es für ganz Deutschland die Namen „Erster“ und „Mittlerer Schulabschluss“?", antworten: ["seit 2020", "seit 1990", "seit 2005"], warum: "Seit 2020. Die Länder dürfen daneben eigene Namen benutzen."}
+nebenaufgaben:
+  - id: urkunde
+    von: nachteule
+    titel: "Das Zeugnis im Wind"
+    bitte: "„Haben Sie das gesehen? Dem Busfahrer ist gerade sein Abiturzeugnis aus der Tür geflogen! Hinter die Hecke! Ich würde es ja holen, aber im Bademantel? Gehen Sie schnell?“"
+    wartet: "„Hinter der Hecke, irgendwo im Gras. Es hat einen roten Stempel. Und einen Kaffeefleck in Form von Italien.“"
+    ding: "Ein Abiturzeugnis"
+    bild: urkunde
+    bei: [7, 2]
+    fund: "Da liegt es! Deutsch: gut. Mathe: „Er war stets bemüht.“ Bringen Sie es der Frau im Bademantel."
+    dank: "„Danke! Ich gebe es ihm. Und dann frage ich gleich, wie das geht mit dem Abitur“, sagt sie. „Nachts bin ich ja sowieso wach.“"
+  - id: schluessel
+    von: pohl
+    titel: "Schlüssel Nummer 214"
+    bitte: "„Ich habe 214 Schlüssel“, sagt Herr Pohl. „Einer fehlt. Natürlich der für die Toilette.“ Er schaut auf die Schlange im Flur. „Es ist ein bisschen dringend.“"
+    wartet: "„Vielleicht liegt er im Klassenzimmer. Bitte beeilen Sie sich. Die Leute tanzen schon.“"
+    ding: "Schlüssel Nummer 214"
+    bild: schluessel
+    bei: [1, 6]
+    fund: "Er liegt unter einer Bank. Auf dem Schild steht: „WC. Wichtig. WIRKLICH.“ Bringen Sie ihn Herrn Pohl."
+    dank: "„Sie retten den zweiten Bildungsweg!“, ruft Herr Pohl. Im Flur wird geklatscht. Dann rennen alle."
+  - id: noten
+    von: kolja
+    titel: "Koljas Noten"
+    bitte: "„Ich soll gleich bei der Feier Tuba spielen“, sagt Kolja, „aber meine Noten sind weg. Ohne Noten kann ich nur ein Lied. Es ist sehr traurig. Es geht um einen Fisch.“"
+    wartet: "„Ein blauer Ordner. Bitte finden Sie ihn, bevor ich das Lied vom Fisch spielen muss.“"
+    ding: "Ein Ordner mit Noten"
+    bild: ordner
+    bei: [1, 8]
+    fund: "Der Ordner steht an der Wand. Auf der ersten Seite steht: „Fröhlich spielen! NICHT weinen!“ Bringen Sie ihn Kolja."
+    dank: "Kolja strahlt und spielt sofort. Es ist wirklich ein fröhliches Lied. Der Fisch kommt nur kurz darin vor."
+orte:
+  haltestelle:
+    titel: "An der Haltestelle"
+    wann: "September"
+    jahreszeit: herbst
+    licht: abend
+    start: [15, 2]
+    blick: unten
+    farben: {fassade: "#a9654f"}
+    karte:
+      - "XXXXXXgggAXXXXXXXXXg"
+      - "EfEdEfggggEfEfEdEfEg"
+      - "ggghggggggggggghgggg"
+      - "gAghgggiggggAgghggAg"
+      - "jjjhjjjjjjjjjjjhjjjj"
+      - "pppppppppppppppppppp"
+      - "ppLppHppppppppLppbpp"
+      - "pppppppppppppppppppp"
+      - "ssssssssssssssssssss"
+      - "ssssssssssssssssssss"
+      - "gggAgggggAggggggAggg"
+    verkehr:
+      - {art: auto, reihe: 8, richtung: links, tempo: 3, abstand: 18}
+      - {art: auto, reihe: 9, richtung: rechts, tempo: 4, abstand: 22}
+  kueche:
+    titel: "Nachts in Ihrer Küche"
+    wann: "September"
+    jahreszeit: herbst
+    licht: nacht
+    start: [9, 7]
+    blick: oben
+    farben: {wand: "#9fb3c8", mauer: "#39324f", boden: "#a9805c"}
+    karte:
+      - "##############"
+      - "#WWFWW#WFWWNW#"
+      - "#KKQ,,#.....R#"
+      - "#,,,,,#.....R#"
+      - "#,,tt,D.....P#"
+      - "#,,tt,#.....M#"
+      - "#,,,,,#....SM#"
+      - "#,,,,,#......#"
+      - "########DD####"
+    tiere:
+      - {art: katze, von: [1, 6], bis: [5, 6], name: "Kater Komma", text: "Er setzt sich immer genau auf die Seite, die Sie gerade lesen. Er meint es gut. Glauben Sie."}
+  schule:
+    titel: "Im Abendgymnasium"
+    wann: "Januar"
+    jahreszeit: winter
+    licht: abend
+    start: [11, 7]
+    blick: oben
+    farben: {wand: "#cfe0c3", mauer: "#2f4a44", boden: "#b7a58c"}
+    karte:
+      - "######################"
+      - "#WwwwwWF#WFWNWWUWWFWW#"
+      - "#,,,,,,,#V..........R#"
+      - "#,tS,tS,#...........R#"
+      - "#,,,,,,,#..tt....tt..#"
+      - "#,tS,tS,D..tt....tt..#"
+      - "#,,,,,,,#............#"
+      - "#,tS,tS,#P..........C#"
+      - "###########DD#########"
+  dach:
+    titel: "Die letzte Nacht, auf dem Dach"
+    wann: "Juni"
+    jahreszeit: sommer
+    licht: nacht
+    start: [4, 2]
+    blick: unten
+    farben: {fassade: "#7d6a8f"}
+    karte:
+      - "XXXXXXXXXXXXXXXX"
+      - "EfEEdEEfEEEfEEEE"
+      - "pppppppppppppppp"
+      - "pAppppttppppiipp"
+      - "pppppppppppppppp"
+      - "pLppppppppppppAp"
+      - "pppp~~~ppppppppp"
+      - "pppp~~~ppppppLpp"
+      - "pppppppppppppppp"
+      - "zzzzzzzzzzzzzzzz"
+    tiere:
+      - {art: ente, von: [4, 7], bis: [6, 7], name: "Eine Ente im Planschbecken", text: "Sie ist mit dem Aufzug gekommen. Seitdem fragt hier niemand mehr."}
+  aula:
+    titel: "In der Aula"
+    wann: "Ende Juni"
+    jahreszeit: sommer
+    start: [9, 8]
+    blick: oben
+    farben: {wand: "#f3d9b8", mauer: "#7a3b3b", boden: "#c79a63"}
+    karte:
+      - "####################"
+      - "#WWFWWwwwwWWFWWNWUW#"
+      - "#P..::::::::......P#"
+      - "#...::::::::.......#"
+      - "#..................#"
+      - "#.SSSSSS.SSSSSS..B.#"
+      - "#..................#"
+      - "#.SSSSSS.SSSSSS..t.#"
+      - "#..................#"
+      - "#########DD#########"
+helden:
+  - {name: "Iryna Melnyk", vorname: "Iryna", anrede: "Frau Melnyk", aussehen: {haut: "#f3cfae", haar: "#4a2c1e", frisur: dutt, hemd: "#c2502e", hose: "#2f3550"}}
+  - {name: "Luis Ferreira", vorname: "Luis", anrede: "Herr Ferreira", aussehen: {haut: "#e3b489", haar: "#2b2230", frisur: locken, hemd: "#1c8a5b", hose: "#3a3a44"}}
+  - {name: "Jana Weber", vorname: "Jana", anrede: "Frau Weber", aussehen: {haut: "#f6d7bd", haar: "#c8702f", frisur: lang, brille: true, hemd: "#2f7fd1", hose: "#4a3b57"}}
+  - {name: "Marek Zieliński", vorname: "Marek", anrede: "Herr Zieliński", aussehen: {haut: "#f1c9a5", haar: "#b98a4a", frisur: kurz, bart: true, hemd: "#5b4bb5", hose: "#39424f"}}
+personen:
+  - {id: dreher, ort: haltestelle, name: "Herr Dreher", rolle: "Busfahrer, Linie 7", steht: [6, 7], treff: [7, 7], blick: rechts, nebenbei: ["„Der Bus fährt erst, wenn ich mein Gedicht fertig habe.“", "„Was reimt sich auf ‚Bildungsweg‘? Ich habe nur ‚Butterbrotbeleg‘.“"], aussehen: {haut: "#efc3a0", haar: "#9a9a9a", frisur: kurz, bart: true, hemd: "#1f4e8c", hose: "#26304a"}}
+  - {id: nachteule, ort: haltestelle, name: "Eine Frau im Bademantel", steht: [12, 5], treff: [12, 6], blick: unten, nebenbei: ["„Ich warte nicht auf den Bus. Ich warte, dass mein Mann aufhört zu schnarchen.“", "„Hören Sie das? Das ist er. Dritter Stock.“"], aussehen: {haut: "#f3d0b0", haar: "#c23b5a", frisur: dutt, hemd: "#ec9ab8", hose: "#ec9ab8"}}
+  - {id: krause, ort: kueche, name: "Frau Krause", rolle: "Ihre Nachbarin, 71", steht: [8, 3], treff: [8, 4], blick: unten, nebenbei: ["„Die Wände sind hier sehr dünn. Ich höre sogar, was Sie denken.“", "„Haben Sie Kekse? Zweifel hassen Kekse.“"], aussehen: {haut: "#f2ccb0", haar: "#e6e6ee", frisur: dutt, brille: true, hemd: "#7b3fa0", hose: "#4a3b57"}}
+  - {id: winkel, ort: schule, name: "Frau Dr. Winkel", rolle: "Leiterin des Abendgymnasiums", steht: [4, 2], treff: [5, 2], blick: unten, nebenbei: "„Bei mir ist noch nie jemand eingeschlafen. Also, fast noch nie. Heute noch nicht.“", aussehen: {haut: "#eec2a0", haar: "#5b3a29", frisur: kurz, brille: true, hemd: "#b3344a", hose: "#26304a"}}
+  - {id: timo, ort: schule, name: "Timo", rolle: "Bäcker, seit 2 Uhr wach", steht: [13, 5], treff: [14, 5], blick: rechts, nebenbei: ["„Ich schlafe nicht. Ich denke mit geschlossenen Augen.“", "„Möchten Sie ein Brötchen? Ich habe 40 dabei.“"], aussehen: {haut: "#f5d3b8", haar: "#e0b25a", frisur: kurz, hemd: "#ffffff", hose: "#8f98a8"}}
+  - {id: jasmin, ort: schule, name: "Jasmin", rolle: "Altenpflegerin", steht: [19, 5], treff: [19, 6], blick: unten, nebenbei: ["„Meine Patienten machen meine Hausaufgaben mit. Herr Lenz, 94, ist besser in Latein als ich.“", "„Wenn ich hier fertig bin, studiere ich Medizin. Herr Lenz hat schon einen Termin bei mir.“"], aussehen: {haut: "#8d5b3c", haar: "#241c33", frisur: locken, hemd: "#0f8f8a", hose: "#2f3550"}}
+  - {id: pohl, ort: schule, name: "Herr Pohl", rolle: "Hausmeister", steht: [16, 2], treff: [16, 3], blick: unten, nebenbei: "„Klimper, klimper. Das bin ich. Sie hören mich, bevor Sie mich sehen.“", aussehen: {haut: "#efc6a0", haar: "#8b5a33", frisur: glatze, bart: true, hemd: "#4a6a8a", hose: "#3a3a44"}}
+  - {id: kolja, ort: aula, name: "Kolja", rolle: "spielt Tuba", steht: [15, 3], treff: [15, 4], blick: unten, nebenbei: "„Die Tuba ist nicht zu laut. Der Raum ist zu klein.“", aussehen: {haut: "#f3d0b0", haar: "#d8a441", frisur: lang, hemd: "#26304a", hose: "#26304a"}}
+stufen:
+  - {ab: 0, name: "Voller Zweifel", text: "Die Zweifel waren heute stark. Lesen Sie die Lektion noch einmal, dann gehören die Nächte Ihnen."}
+  - {ab: 6, name: "Mit Taschenlampe", text: "Sie finden schon den Weg im Dunkeln. Ein paar Zweifel kitzeln noch."}
+  - {ab: 11, name: "Mit Plan", text: "Sie wissen, welcher Weg zu wem passt. Die Zweifel machen lieber einen Bogen um Ihren Schreibtisch."}
+  - {ab: 16, name: "Zweifelschreck", text: "Kein Zweifel kommt an Ihnen vorbei. Frau Dr. Winkel sucht übrigens noch eine Lehrkraft."}
+entdeckungen:
+  - {ort: haltestelle, bei: [5, 6], name: "Der Fahrplan", text: "Linie 7, letzte Haltestelle: „Abitur“. Jemand hat das mit Filzstift geschrieben. Die Schrift sieht aus wie die von Herrn Dreher."}
+  - {ort: haltestelle, bei: [17, 6], name: "Das Fahrrad", text: "Am Lenker hängt eine Hupe, eine Klingel und eine Trillerpfeife. Bremsen hat es keine."}
+  - {ort: kueche, bei: [3, 2], name: "Der Kühlschrank", text: "Drinnen: ein Joghurt aus dem 1. Bildungsweg. Lassen Sie ihn lieber zu."}
+  - {ort: kueche, bei: [12, 2], name: "Das Bücherregal", text: "Zwischen zwei Krimis steht Ihr altes Schulheft. Unter dem letzten Aufsatz steht: „Da steckt mehr in dir!“ Na also."}
+  - {ort: schule, bei: [9, 2], name: "Der Automat", text: "Es gibt Kaffee, starken Kaffee und „Kaffee für die Matheprüfung“. Der letzte Knopf ist ganz abgenutzt."}
+  - {ort: schule, bei: [20, 7], name: "Der Kopierer", text: "Papierstau seit 2019. Herr Pohl hat ihm einen Namen gegeben: Günther. Bitte nicht wecken."}
+  - {ort: dach, bei: [6, 3], name: "Der Tisch", text: "Auf dem Tisch liegt ein Heft von Frau Krause: „Externenprüfung, Mathe“. Datum: vor drei Jahren. Note: 1."}
+  - {ort: aula, bei: [17, 5], name: "Der Kuchen", text: "Timo hat ihn gebacken. Darauf steht: „Abi geschaft!“ Deutsch war nicht sein bestes Fach."}
+szenen:
+  - id: dreher
+    bei: dreher
+    uhr: "18:40"
+    auftrag: "Feierabend! Sie möchten nach Hause. An der Haltestelle steht der Bus der Linie 7, aber er fährt nicht. Fragen Sie den Fahrer."
+    text: "„Sehen Sie das Zeugnis da vorne an der Scheibe? Abitur, mit 52! Neben der Arbeit!“, sagt der Fahrer. „Sie wollen auch? Sie arbeiten am Tag und haben nur abends Zeit. Also: Wo melden Sie sich an?“"
+    antworten:
+      - {punkte: 2, text: "„Beim Abendgymnasium.“", wirkung: "Er hupt vor Freude. Zwei Tauben fallen fast vom Dach. „Genau! Drei Jahre lang bin ich mit meinem eigenen Bus hingefahren.“"}
+      - {punkte: 1, text: "„Beim Kolleg.“", wirkung: "„Auch eine Schule für Erwachsene, auch gut für das Abitur! Aber am Tag. Und wer fährt dann meinen Bus?“"}
+      - {punkte: 0, text: "„Beim Gymnasium neben meiner Wohnung.“", wirkung: "„Zwischen lauter Zwölfjährigen? Die Stühle sind sehr klein. Ich habe es probiert.“"}
+    tipp: "Im Wort steckt schon die Antwort: Sie haben nur abends Zeit."
+    merke: "Abendgymnasium: Abitur am Abend, neben der Arbeit. Kolleg: Abitur am Tag. Beide sind Schulen für Erwachsene."
+    satz: "Ich möchte das Abitur nachholen."
+  - id: krause
+    bei: krause
+    uhr: "22:10"
+    auftrag: "Zu Hause liegt das Formular für die Anmeldung auf dem Tisch. Es ist spät. Da klopft es: Ihre Nachbarin steht in der Wohnung. Wie immer."
+    text: "„Ich höre Sie durch die Wand grübeln“, sagt Frau Krause. „Sie denken: ‚Ein Abschluss vom 2. Bildungsweg ist nur ein halber Abschluss.‘ Na? Stimmt das?“"
+    antworten:
+      - {punkte: 2, text: "„Nein. Er ist genauso viel wert.“", wirkung: "„Eben! Auf dem Zeugnis steht ja auch nicht: ‚hat geschlafen, kam später‘.“ Sie holt Kekse aus ihrer Jacke."}
+      - {punkte: 1, text: "„Ich glaube nicht. Oder?“", wirkung: "„Wer ‚Oder?‘ sagt, hat heute Nacht Besuch“, sagt sie und schaut in die dunkle Ecke."}
+      - {punkte: 0, text: "„Ja, leider. Ein halber.“", wirkung: "In der Ecke kichert etwas. Es ist klein, grau und sehr zufrieden."}
+    tipp: "Lesen Sie noch einmal: Auf dem 2. Bildungsweg bekommt man dieselben Abschlüsse."
+    merke: "Ein Abschluss vom 2. Bildungsweg ist genauso viel wert wie einer vom 1. Bildungsweg."
+    satz: "Dafür ist es nie zu spät."
+  - id: nacht1
+    art: verteidigen
+    bei: krause
+    uhr: "23:00"
+    auftrag: "Das Licht flackert. Aus dem Flur kommen graue Wolken. Gehen Sie zu Frau Krause, sie kennt das schon."
+    text: "„Da kommen Ihre Zweifel. Die wollen an Ihren Schreibtisch“, flüstert Frau Krause.\n„Jeder Zweifel sagt einen Satz. Stellen Sie in seine Reihe den Helfer, der die richtige Antwort hat. Die Helfer kosten Wissen. Wissen bekommen Sie mit Lernkarten. Sie haben Zeit: Die Zweifel gehen nur einen Schritt, wenn Sie etwas tun.“"
+    frage: "Verteidigen Sie Ihren Schreibtisch! Nehmen Sie zuerst eine Lernkarte."
+    wissen: 5
+    stufe: 1
+    helfer: [abend, bafoeg, anerkennung]
+    plan: [[1, 1, zeit], [4, 2, geld], [7, 0, papier], [9, 1, zeit], [11, 2, papier], [13, 3, geld], [15, 1, geld], [16, 0, papier]]
+    wirkung:
+      - "Die Zweifel sitzen auf Ihrem Formular und essen Ihre Kekse. „Noch einmal“, sagt Frau Krause. „Aber lesen Sie vorher die Lektion. Ich lese mit.“"
+      - "Das war knapp. Ein Zweifel hat Ihren Stift mitgenommen. „Den brauchen wir noch“, sagt Frau Krause und rennt ihm nach."
+      - "Alle weg! Sie unterschreiben das Formular. Frau Krause wischt die letzten grauen Krümel vom Tisch."
+    tipp: "Lesen Sie den Satz genau. Was fehlt der Person: Zeit am Tag, Geld oder ein Zeugnis, das hier zählt?"
+    merke: "Keine Zeit am Tag: Abendgymnasium. Kein Geld: BAföG. Ein Zeugnis aus dem Ausland: Anerkennung."
+    satz: "Ich schaffe das, Schritt für Schritt."
+  - id: winkel
+    bei: winkel
+    uhr: "18:00"
+    auftrag: "Januar. Der erste Schulabend! Im Klassenzimmer links wartet die Leiterin, Frau Dr. Winkel."
+    text: "„Guten Abend, {anrede}! Bevor Sie sich setzen: Was bringen Sie mit? Ohne geht es hier meistens nicht.“"
+    antworten:
+      - {punkte: 2, text: "„Eine abgeschlossene Ausbildung und vier Jahre Berufserfahrung.“", wirkung: "„Wunderbar. Dann sind Sie hier richtig.“ Sie macht einen sehr geraden Haken in ihre Liste."}
+      - {punkte: 1, text: "„Viel Motivation!“", wirkung: "„Die ist wichtig, und sie hält erfahrungsgemäß bis Mittwoch. Und eine Ausbildung? Oder Berufserfahrung?“"}
+      - {punkte: 0, text: "„Einen Joghurt und meinen Kater.“", wirkung: "Kater Komma schaut aus Ihrer Tasche. „Er darf bleiben“, sagt Frau Dr. Winkel. „Aber er muss auch die Klausur schreiben.“"}
+    tipp: "Für Abendgymnasium und Kolleg braucht man oft etwas aus dem Berufsleben. Was war das?"
+    merke: "Für das Abendgymnasium und das Kolleg braucht man oft eine Ausbildung oder einige Jahre Berufserfahrung. Fragen Sie direkt bei der Schule nach."
+    satz: "Was brauche ich für die Anmeldung?"
+  - id: timo
+    bei: timo
+    uhr: "21:15"
+    auftrag: "Pause! Im Flur sitzt Timo aus Ihrer Klasse. Sein Kopf liegt auf dem Tisch, daneben liegen 40 Brötchen."
+    text: "„Ich höre auf“, sagt Timo in den Tisch. „Ich stehe um zwei Uhr nachts auf. Abends um neun verstehe ich nicht einmal mehr meinen Namen. Dann also kein Abitur.“"
+    antworten:
+      - {punkte: 2, text: "„Dann passt vielleicht das Kolleg: gleicher Abschluss, aber am Tag. Fragen wir zusammen?“", wirkung: "Timo hebt den Kopf. An seiner Stirn klebt ein Brötchen. „Am Tag? Da bin ich ja schon fertig mit der Arbeit!“"}
+      - {punkte: 1, text: "„Halte durch! Es sind nur noch zwei Jahre.“", wirkung: "„Zwei Jahre“, sagt Timo leise. Das Brötchen an seiner Stirn fällt ab. Es sah auch traurig aus."}
+      - {punkte: 0, text: "„Trink einfach mehr Kaffee.“", wirkung: "„Das ist mein neunter“, sagt Timo. Sein linkes Auge zwinkert. Es hört nicht mehr auf."}
+    tipp: "Timo braucht keine Durchhalte-Sprüche. Er braucht eine Schule zu einer anderen Tageszeit."
+    merke: "Es gibt oft einen zweiten Weg zum gleichen Abschluss. Wer abends nicht lernen kann, fragt nach dem Kolleg. Der Unterricht ist dort am Tag."
+    satz: "Wollen wir zusammen fragen?"
+  - id: nacht2
+    art: verteidigen
+    bei: timo
+    uhr: "21:40"
+    auftrag: "Da flackert das Licht im Flur. Oh nein: Timo hat seine Zweifel mit in die Schule gebracht! Schnell, zu Timo."
+    text: "„Die sind mir nachgelaufen“, sagt Timo. „Und es sind auch neue dabei. Einer will immer allein sein, und einer schläft abends ein. Meine Lerngruppe hilft: Wir halten jeden auf, aber nur kurz.“"
+    frage: "Neue Zweifel, neue Helfer. Lesen Sie jeden Satz genau!"
+    wissen: 6
+    stufe: 2
+    helfer: [abend, kolleg, bafoeg, anerkennung, extern, gruppe]
+    plan: [[1, 0, geld], [3, 2, allein], [5, 1, zeit], [7, 3, tag], [8, 0, papier], [10, 2, allein], [11, 1, geld], [13, 3, zeit], [14, 0, tag], [15, 2, papier], [17, 1, allein], [18, 3, tag]]
+    wirkung:
+      - "Die Zweifel haben gewonnen und Timos Brötchen gegessen. Alle 40. Sie liegen jetzt satt im Flur. Das ist Ihre Chance für einen zweiten Versuch!"
+      - "Geschafft, aber knapp. Ein Zweifel sitzt noch auf der Lampe und macht dumme Geräusche."
+      - "Der Flur ist frei! Herr Pohl kehrt die grauen Reste zusammen. „Zweifel“, brummt er. „Gehen so schlecht aus dem Teppich.“"
+    tipp: "Abendgymnasium oder Kolleg? Fragen Sie: Wann hat die Person Zeit? Externenprüfung passt, wenn jemand allein lernen will und keine Klasse braucht."
+    merke: "Am Abend: Abendgymnasium. Am Tag: Kolleg. Allein lernen und nur die Prüfung machen: Externenprüfung."
+    satz: "Können Sie mir das bitte noch einmal erklären?"
+  - id: dach
+    bei: krause
+    ort: dach
+    plaetze: {krause: [8, 4]}
+    treff: [9, 4]
+    uhr: "22:30"
+    auftrag: "Juni. Morgen ist die Prüfung! In der Küche ist es zu heiß, also lernen Sie auf dem Dach. Frau Krause ist auch da. Mit Kissen."
+    text: "„Letzte Frage, dann lasse ich Sie in Ruhe“, sagt Frau Krause. „Mein Enkel möchte aufs Kolleg. Er sagt: ‚Oma, BAföG nehme ich nicht. Das muss ich ja alles zurückzahlen.‘ Was sage ich ihm?“"
+    antworten:
+      - {punkte: 2, text: "„Am Kolleg muss er nichts zurückzahlen. Und Ihr Einkommen zählt auch nicht.“", wirkung: "„Nichts? Dann rufe ich ihn sofort an!“ Es ist halb elf. Sie hat schon gewählt. Der ganze Hof hört mit."}
+      - {punkte: 1, text: "„Nur die Hälfte, glaube ich.“", wirkung: "„Die Hälfte, das ist im Studium so“, sagt Frau Krause. „Aber am Kolleg? Denken Sie noch einmal nach.“"}
+      - {punkte: 0, text: "„Er hat recht. Lieber nicht.“", wirkung: "Hinter dem Schornstein lacht etwas Großes. Etwas sehr Großes."}
+    tipp: "Schülerinnen und Schüler bekommen BAföG anders als Studierende. Steht da etwas von Zurückzahlen?"
+    merke: "BAföG für Abendschule, Abendgymnasium und Kolleg muss man nicht zurückzahlen. Beim Abendgymnasium und beim Kolleg zählt das Einkommen der Eltern nicht."
+    satz: "Muss ich das Geld zurückzahlen?"
+  - id: nacht3
+    art: verteidigen
+    bei: krause
+    ort: dach
+    plaetze: {krause: [8, 4]}
+    treff: [9, 4]
+    uhr: "23:30"
+    auftrag: "Es wird kalt. Alle Lichter in der Straße gehen aus, eins nach dem anderen. Schnell zu Frau Krause!"
+    text: "„Jetzt kommen sie alle“, sagt Frau Krause und nimmt ihr Kissen wie einen Schild. „Und der Große kommt auch. Den hält kein Helfer auf. Vor dem hilft nur eins: Sie wissen Bescheid! Jede richtige Lernkarte macht ihn kleiner.“"
+    frage: "Die letzte Nacht. Sparen Sie Wissen für den großen Zweifel!"
+    wissen: 8
+    stufe: 3
+    helfer: [abend, kolleg, bafoeg, anerkennung, extern, meister, gruppe]
+    plan: [[1, 2, abitur], [3, 0, zeit], [5, 1, geld], [6, 3, allein], [8, 2, papier], [9, 0, abitur], [11, 1, tag], [12, 3, geld], [13, 2, abitur], [15, 0, papier], [16, 1, boss], [18, 3, allein], [19, 2, tag], [21, 0, zeit], [22, 3, abitur]]
+    wirkung:
+      - "Der große Zweifel sitzt auf Ihren Büchern und schnurrt. „Er ist stark“, sagt Frau Krause. „Aber er kann nicht lesen. Sie schon! Schauen Sie noch einmal in die Lektion.“"
+      - "Der Große ist weg, aber Ihre Hände zittern. „Hauptsache, er ist weg“, sagt Frau Krause. Ihr Kissen verliert Federn."
+      - "PLOPP! Der große Zweifel zerplatzt. Es regnet graues Konfetti. Am Himmel wird es langsam hell. Sie sind bereit."
+    tipp: "Stellen Sie die Helfer weit links auf, dann treffen sie länger. Und nehmen Sie Lernkarten, sobald der Große da ist."
+    merke: "Auch ohne Abitur kann man studieren: mit dem Meister jedes Fach, mit Ausbildung und drei Jahren Berufserfahrung ein passendes Fach."
+    satz: "Ich habe mich gut vorbereitet."
+  - id: pruefung
+    bei: winkel
+    ort: aula
+    plaetze: {winkel: [8, 3], dreher: [13, 6], krause: [8, 6], timo: [16, 6]}
+    treff: [8, 4]
+    uhr: "10:00"
+    auftrag: "Der große Tag! Alle sind gekommen: Frau Krause, Timo und Herr Dreher. Vorne wartet Frau Dr. Winkel mit der letzten Frage."
+    text: "„Letzte Frage, {anrede}“, sagt Frau Dr. Winkel. Es ist ganz still. Nur die Tuba atmet. „Sie bekommen heute das Abitur. Was dürfen Sie damit?“"
+    antworten:
+      - {punkte: 2, text: "„An jeder Hochschule studieren, auch an der Universität. Für manche Fächer brauche ich aber gute Noten.“", wirkung: "„Bestanden!“ Kolja bläst in die Tuba. Drei Fenster gehen auf. Herr Dreher weint und sagt, es ist der Heuschnupfen."}
+      - {punkte: 1, text: "„An einer Fachhochschule studieren.“", wirkung: "„Das auch. Aber Sie können mehr! So viel dürfen Sie schon mit der Fachhochschulreife.“ Sie lächelt. „Denken Sie größer.“"}
+      - {punkte: 0, text: "„Endlich ausschlafen.“", wirkung: "Der ganze Saal nickt. „Menschlich richtig“, sagt Frau Dr. Winkel. „Fachlich leider null Punkte.“"}
+    tipp: "Das Abitur ist der höchste Schulabschluss. Welche Türen öffnet er?"
+    merke: "Mit dem Abitur dürfen Sie jedes Fach an jeder Hochschule studieren. Für manche Fächer braucht man gute Noten."
+    satz: "Darf ich kurz nachdenken?"

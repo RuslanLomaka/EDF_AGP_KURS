@@ -26,7 +26,7 @@ SUMS
 .venv/bin/python site/build.py
 # three independent test runs side by side; each one must succeed
 .venv/bin/python -m unittest discover -s site/tests -p 'test_*.py' 2>&1 | tail -25 & regeln=$!
-node --test site/assets/kern.test.js | grep -E '^(# (pass|fail)|not ok)' & js=$!
+node --test site/assets/*.test.js | grep -E '^(# (pass|fail)|not ok)' & js=$!
 node site/tests/browser.cjs & browser=$!
 wait $regeln; wait $js; wait $browser
 if [ "${1:-}" != "schnell" ]; then

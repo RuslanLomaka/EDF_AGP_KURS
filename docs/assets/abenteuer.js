@@ -120,7 +120,7 @@
       const schmal = w < 560;
       const gross = !z || darfGehen() || z.eigenesBild;
       sicht.b = Math.min(breite, schmal ? 11 : 22);
-      sicht.h = Math.min(hoehe, gross ? (schmal ? 9 : 13) : (schmal ? 5 : 8));
+      sicht.h = z && z.zeilen ? (schmal ? z.zeilen[0] : z.zeilen[1]) : Math.min(hoehe, gross ? (schmal ? 9 : 13) : (schmal ? 5 : 8));
       const f = Math.max(2, Math.min(6, Math.ceil(w * Math.min(window.devicePixelRatio || 1, 2) / (sicht.b * T))));
       cv.width = sicht.b * T * f;
       cv.height = sicht.h * T * f;
@@ -572,6 +572,13 @@
       else weg = Math.min(weg, ende - unten);
       kern.scrollSeite({ top: scrollY + weg });
     }
+    /** Keeps the picture in one place, turn after turn: its top stays under the bar at the top, unless all of it fits anyway. */
+    function zeigeBuehne() {
+      const oben = 58, leiste = document.querySelector('.schnellnav');
+      const unten = innerHeight - 8 - (leiste && getComputedStyle(leiste).bottom === '0px' ? leiste.offsetHeight : 0);
+      const o = buehne.getBoundingClientRect().top;
+      if (o < oben - 2 || (o > oben + 2 && feld.getBoundingClientRect().bottom > unten)) kern.scrollSeite({ top: scrollY + o - oben });
+    }
     const antworte = (s, i) => werte(s, s.antworten[i], s.antworten[i].text);
     /** Points, reaction and rule after an answer or a task. a: {punkte, wirkung, uhr, weiter}; gesagt: the answer, if it was one. */
     function werte(s, a, gesagt) {
@@ -631,13 +638,14 @@
       frei: (x, y) => frei(x, y),
       weit: (x, y) => { const w = kern.wegSuche(frei, [z.x, z.y], [x, y], breite, hoehe); return w ? w.length : Infinity; },
       zeigeAlles,
+      zeigeBuehne,
       ueberspringen: s => knopf('ab-knopf ab-zweit', 'Überspringen', () => { aufraeumen(); folge(s, {}); }),
       /** The task is over: fehler → points, then the usual reaction. */
       fertig: (s, punkte) => { aufraeumen(); werte(s, { punkte, wirkung: s.wirkung[punkte], weiter: s.weiter }); },
     };
     function aufraeumen() {
       if (z.ende) z.ende();
-      Object.assign(z, { sachen: null, eigenesBild: null, ende: null, gefunden: null, naechste: null, weg: [], danach: null });
+      Object.assign(z, { sachen: null, eigenesBild: null, zeilen: null, ende: null, gefunden: null, naechste: null, weg: [], danach: null });
       box.dataset.art = '';
     }
     function satzKarte(s, titel) {
