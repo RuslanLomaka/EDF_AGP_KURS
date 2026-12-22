@@ -53,6 +53,8 @@ central word list). Lessons and articles belong to "Programm" (breadcrumbs name 
   wissen". The build reads `site/programm.yaml` and stops when a page is missing there or listed twice.
   - Upcoming topics are `bald: <Titel>` entries: grey, "Kommt bald", plain text, never a link. When the page is ready,
     replace the entry with its slug.
+  - Order: topics that belong together stand next to each other, in the order in which one needs them. A new topic goes
+    where it fits, not at the end.
   - Area ids are part of the address (`/programm/#im-job`): never change them.
 - **Links work both ways:** when the text of page A links to page B, page B shows A under "Passt dazu" by itself (not when
   B already links to A, and not within a series). Besides, write a natural sentence with a link where it helps.
@@ -254,7 +256,8 @@ front matter.
   within the series. Lists keep the parts together; topic pages show series first.
 - Slugs carry no part numbers: the order may change, URLs may not.
 - Current series: "Rund um die Kündigung" (Arbeitsrecht, 3 parts), "Eine Firma gründen" (Selbstständigkeit, 5 parts),
-  "Bildung in Deutschland" (Bildung & Beruf, 2 parts: bildungswege → ausbildung-anerkennung-foerderung).
+  "Bildung in Deutschland" (Bildung & Beruf, 2 parts: bildungswege → ausbildung-anerkennung-foerderung);
+  the upcoming overview "Das Bildungssystem in Deutschland" becomes part 1 and moves these to parts 2 and 3).
 - **Running case:** `::: fall` boxes tell one invented person's story across pages ("Der Fall Frau K.", 4 parts:
   abmahnung → kuendigungsschutz → kuendigung-einfach-erklaert → lesson ki-im-alltag), each with an anchor
   `<p id="fall-frau-k"></p>`, a question in `<details>` and a link to the next part.

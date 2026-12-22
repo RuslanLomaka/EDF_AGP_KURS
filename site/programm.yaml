@@ -1,5 +1,6 @@
 # The programme: one page (/programm/) with every lesson and article, sorted by what it helps with.
-# - wissen: "Das müssen Sie wissen", gut: "Gut zu wissen". Order here = order on the page.
+# - wissen: "Das müssen Sie wissen", gut: "Gut zu wissen". Order here = order on the page: put
+#   topics that belong together next to each other, in the order in which one needs them.
 # - An entry is the slug of a lesson or article. Every page must be listed exactly once; the build checks it.
 # - "bald: <Titel>" is an upcoming topic: grey, "Kommt bald", not a link. When its page is ready, replace the line
 #   with the slug.
@@ -9,10 +10,10 @@
   kurz: Von der Anzeige bis zum Gespräch
   symbol: lupe
   wissen:
+    - echt-oder-fake
     - bald: Der Lebenslauf
     - bewerbung-auf-knopfdruck
     - bewerbung-per-e-mail
-    - echt-oder-fake
     - vorstellungsgespraech
   gut:
     - bewerbungshelfer
@@ -39,9 +40,9 @@
   gut:
     - kuendigungsschutz
     - abmahnung
-    - feedback
     - betriebsrat
     - gewerkschaften
+    - feedback
     - mutterschutz-und-elternzeit
 - id: computer-und-ki
   titel: Computer und KI
@@ -54,12 +55,14 @@
     - ki-im-alltag
 - id: bildung-und-beruf
   titel: Bildung und Beruf
-  kurz: Abschlüsse und Ausbildung
+  kurz: Schule, Abschlüsse und Ausbildung
   symbol: hut
   wissen:
-    - ausbildung-anerkennung-foerderung
-  gut:
+    # The overview: types of school, grades 1 to 6, Ausbildung, Studium, Weiterbildung. When it is written, it becomes
+    # part 1 of the series "Bildung in Deutschland"; the two pages below become parts 2 and 3.
+    - bald: Das Bildungssystem in Deutschland
     - bildungswege
+    - ausbildung-anerkennung-foerderung
 - id: selbststaendig-werden
   titel: Selbstständig werden
   kurz: Für alle, die eine Firma gründen möchten
