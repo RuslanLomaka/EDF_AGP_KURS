@@ -1,0 +1,393 @@
+# The game "Das Phantom vom Hafen" in the computer lesson echt-oder-fake (```abenteuer block): a detective story in one night.
+# Main kind of play: case files (art: akte). Rules and tile letters: abenteuer_html in site/build.py. All people and
+# companies are invented. Translations of auftrag, merke and satz: echt-oder-fake.sprachen.yaml, same scene ids.
+titel: "Das Phantom vom Hafen"
+einleitung: "In der Hafenstadt verschwinden Geld, Pakete und Ausweise. Immer beginnt es mit einem Jobangebot. Heute ist Ihre erste Nacht im Detektivbüro Adler. Suchen Sie Spuren, prüfen Sie Firmen und nehmen Sie den richtigen Stempel: ECHT oder FAKE. Aber Vorsicht: Nicht alles ist Betrug!"
+ende:
+  titel: "Der Fall ist gelöst!"
+  ort: "in der Hafenstadt"
+  alle: "Sie haben alle Geheimnisse gefunden. Frau Adler möchte Ihnen ihre zweitbeste Lupe schenken."
+  enden:
+    - {titel: "Das Phantom hat jetzt einen echten Job", szene: beweise, punkte: 2, geholfen: 3, text: "Mit Ihren Beweisen kommt das Phantom vor Gericht. Dort hilft kein „Nur noch heute!“ mehr. Später sitzt es in der Beratung der Polizei und erklärt anderen Menschen seine Tricks. Es bekommt einen ganz normalen Lohn und sagt: „Ehrlich ist viel ruhiger.“\nFrau Adler, Fiete und Frau Hoppe feiern Sie mit Fischbrötchen. Der Kater bekommt das größte.", tipp: "Das ist das beste Ende: alle Beweise gesichert und allen geholfen!"}
+    - {titel: "Das Phantom sitzt fest", szene: beweise, punkte: 2, text: "Ihre Beweise sind so gut, dass das Phantom nur noch „Oh“ sagt. Kommissar Brandt nimmt es mit. Unterwegs bietet es ihm einen Job im Homeoffice an. Der Kommissar lehnt höflich ab.", tipp: "Es gibt noch ein besseres Ende. Helfen Sie beim nächsten Mal auch allen Menschen mit einem blauen Fragezeichen."}
+    - {titel: "Das Phantom ist entwischt", text: "Es fehlen Beweise. Das Phantom geht durch die Hintertür und heißt ab morgen „Sabrina von der Traumjob GmbH“. Frau Adler legt eine neue Akte an. Sie schreibt darauf: „Fortsetzung folgt.“", tipp: "Sichern Sie beim nächsten Mal im Lagerhaus alle Beweise."}
+nebenaufgaben:
+  - id: lupe
+    von: adler
+    titel: "Die Lupe von Frau Adler"
+    bitte: "„Ohne Lupe bin ich nur eine alte Frau mit Hut. Und jetzt ist sie weg! Suchen Sie bitte mit? Leider sehe ich nichts. Mir fehlt ja die Lupe.“"
+    wartet: "„Sie muss hier im Büro sein. Fragen Sie nicht den Kater. Er redet nur mit seinem Anwalt.“"
+    ding: "Eine Lupe"
+    bild: lupe
+    bei: [16, 7]
+    fund: "Die Lupe liegt auf dem Boden. Daran kleben schwarze Haare. Der Kater schaut sehr lange aus dem Fenster. Bringen Sie die Lupe zurück."
+    dank: "„Meine Lupe!“ Frau Adler schaut Sie damit an. Ihr Auge ist jetzt so groß wie ein Teller. „Ja. Sie sind echt.“"
+  - id: broetchen
+    von: fiete
+    an: adler
+    titel: "Fischbrötchen für das Büro"
+    bitte: "„Nehmen Sie Frau Adler ein Päckchen mit? Zwei Fischbrötchen. Eins für sie und eins für den Kater. Der Kater bekommt das größere, sonst schreibt er schlechte Bewertungen.“"
+    wartet: "„Frau Adler sitzt oben in ihrem Büro. Bitte nicht unterwegs aufessen!“"
+    ding: "Ein Päckchen mit Fischbrötchen"
+    bild: paket
+    dank: "„Von Fiete? Das Paket nehme ich an“, sagt Frau Adler. „Den Absender kenne ich seit 30 Jahren.“ Der Kater ist schon fertig mit seinem. Und mit ihrem."
+  - id: schluessel
+    von: hoppe
+    titel: "Der Schlüssel im Paketberg"
+    bitte: "„Irgendwo zwischen den Paketen liegt mein Wohnungsschlüssel“, sagt Frau Hoppe. „Seit Dienstag schlafe ich bei meiner Schwester. Sie schnarcht. Können Sie suchen?“"
+    wartet: "„Vielleicht hinten bei den Briefkästen? Ich komme mit meinem Rücken nicht so tief hinunter.“"
+    ding: "Ein Wohnungsschlüssel"
+    bild: schluessel
+    bei: [2, 8]
+    fund: "Er liegt unter einem Prospekt: „Reich werden im Schlaf!“ Bringen Sie den Schlüssel zu Frau Hoppe."
+    dank: "„Endlich wieder mein eigenes Bett!“ Frau Hoppe umarmt Sie, den Schlüssel und aus Versehen auch ein Paket."
+orte:
+  buero:
+    titel: "Im Detektivbüro Adler"
+    wann: "abends"
+    licht: abend
+    start: [10, 9]
+    blick: oben
+    farben: {wand: "#7d8f86", boden: "#9a6b43", mauer: "#2e2a3d"}
+    karte:
+      - "####################"
+      - "#WFWNWNWFWUWFWNWFWW#"
+      - "#RRl............RRR#"
+      - "#..................#"
+      - "#....MM.......tt...#"
+      - "#.............tt...#"
+      - "#..................#"
+      - "#P...........KKQ...#"
+      - "#..................#"
+      - "#.................P#"
+      - "#########DD#########"
+    tiere:
+      - {art: katze, von: [3, 6], bis: [12, 6], name: "Der Kater Alibi", text: "Er heißt Alibi, weil er immer eins hat. Zur Tatzeit hat er geschlafen. Er schläft immer."}
+  hafen:
+    titel: "Am Hafen"
+    wann: "Montag, 19:30 Uhr"
+    licht: abend
+    jahreszeit: herbst
+    start: [1, 5]
+    farben: {fassade: "#8a4b3c"}
+    karte:
+      - "XXXXXXXXggAgXXXXXXXXXX"
+      - "EfEEdEfEggggEfEfZddZfE"
+      - "pppppppppppppppppppppp"
+      - "ppLppppppppppppppLpppp"
+      - "pppppppccccppppppppppp"
+      - "pppppppppppppppppppipp"
+      - "ppipppppppppppppbppppp"
+      - "ppppppppppppppppppLppp"
+      - "~~~~~oo~~~~~~~~~oo~~~~"
+      - "~~~~~oo~~~~~~~~~oo~~~~"
+      - "~~~~~~~~~~~~~~~~~~~~~~"
+    wetter: regen
+    tiere:
+      - {art: ente, von: [8, 9], bis: [14, 9], name: "Die Ente", text: "Sie wollte eine Möwe sein. Für den Hafen. Bei der Bewerbung war sie ehrlich, und jetzt hat sie den Job trotzdem."}
+      - {art: hund, von: [12, 6], bis: [15, 6], name: "Der Hafenhund", text: "Er bellt nur Leute an, die „garantiert seriös“ sagen."}
+  flur:
+    titel: "Im Haus von Frau Hoppe"
+    wann: "Montag, 20:15 Uhr"
+    start: [9, 9]
+    blick: oben
+    farben: {wand: "#e6cf9c", boden: "#b9b2a4", mauer: "#5b3a2e"}
+    karte:
+      - "##################"
+      - "#WdWFWdWNWdWFWdWW#"
+      - "#OO.........OO.OO#"
+      - "#O...O.........O.#"
+      - "#......O..O......#"
+      - "#.O.............O#"
+      - "#OO....O.........#"
+      - "#.....OO....O..O.#"
+      - "#l..........OO.OO#"
+      - "#P..............P#"
+      - "########DD########"
+  firma:
+    titel: "Bei der Firma Möwe & Meer"
+    wann: "Dienstag, 9 Uhr"
+    start: [2, 9]
+    farben: {wand: "#cfe3ee", boden: "#c4ccd6", mauer: "#1f3f5c"}
+    karte:
+      - "######################"
+      - "#WFWFWNWUWFWFW#WWFWWW#"
+      - "#............R#RR..RR#"
+      - "#..cccc.......#......#"
+      - "#.............#.OO.O.#"
+      - "#........MM...D......#"
+      - "#.tt..........#.O..O.#"
+      - "#.tt...MM...C.#......#"
+      - "#.............#RR..RR#"
+      - "#P..........KK#......#"
+      - "##DD##################"
+  lager:
+    titel: "Im dunklen Lagerhaus"
+    wann: "Dienstag, 22 Uhr"
+    licht: dunkel
+    start: [9, 10]
+    blick: oben
+    farben: {boden: "#8b8580", wand: "#7f8896", mauer: "#1d2130"}
+    karte:
+      - "####################"
+      - "#WWNWWWFWWWWFWWNWWW#"
+      - "#RR....MM...RR...OO#"
+      - "#.................O#"
+      - "#O...OO....ee......#"
+      - "#OO..O.........OO..#"
+      - "#..............O...#"
+      - "#...RR...tt........#"
+      - "#.........P....uu..#"
+      - "#OO..............OO#"
+      - "#..................#"
+      - "########DD##########"
+helden:
+  - {name: "Nadia Benali", vorname: "Nadia", anrede: "Frau Benali", aussehen: {haut: "#dba577", haar: "#2b2230", frisur: locken, hemd: "#b45309", hose: "#2f3550", jacke: "#d6b98c"}}
+  - {name: "Petar Dimitrov", vorname: "Petar", anrede: "Herr Dimitrov", aussehen: {haut: "#efc7a2", haar: "#4a3426", frisur: kurz, bart: true, hemd: "#374151", hose: "#4a4038", jacke: "#9aa58c"}}
+  - {name: "Linh Tran", vorname: "Linh", anrede: "Frau Tran", aussehen: {haut: "#f0cda6", haar: "#1f1a22", frisur: lang, brille: true, hemd: "#0f766e", hose: "#2f3550"}}
+  - {name: "Hannes Voss", vorname: "Hannes", anrede: "Herr Voss", aussehen: {haut: "#f4d3bb", haar: "#c98b3a", frisur: kurz, hemd: "#7c2d12", hose: "#39406b", jacke: "#64748b"}}
+personen:
+  - {id: adler, ort: buero, name: "Frau Adler", rolle: "Detektivin, 71", steht: [6, 3], treff: [7, 3], blick: rechts, nebenbei: ["„Ich war 38 Jahre beim Finanzamt. Ich höre es, wenn eine Zahl lügt.“", "„Der Hut ist wichtig. Ohne Hut fragen mich alle nach dem Weg.“"], aussehen: {haut: "#f3cdb4", haar: "#e4e6ee", frisur: dutt, brille: true, hemd: "#5b2a4a", hose: "#2f3550", jacke: "#b79b6c"}}
+  - {id: fiete, ort: hafen, name: "Fiete", rolle: "verkauft Fischbrötchen", steht: [8, 3], treff: [8, 5], blick: unten, nebenbei: ["„Fischbrötchen, 4 Euro. Mit Ehrlichkeit. Zwiebeln kosten extra.“", "„Sarah hat ein Herz hinter meinen Namen gemacht. Das macht meine Bank nie.“"], aussehen: {haut: "#f0bf9f", haar: "#d8a441", frisur: kurz, bart: true, hemd: "#1d4ed8", hose: "#2f3550", jacke: "#fef3c7"}}
+  - {id: hoppe, ort: flur, name: "Frau Hoppe", rolle: "Rentnerin mit 43 Paketen", steht: [8, 5], treff: [9, 5], blick: rechts, nebenbei: "„Der Paketbote und ich sagen jetzt du.“", aussehen: {haut: "#f1c9a5", haar: "#a9adba", frisur: locken, hemd: "#db2777", hose: "#4a4038"}}
+  - {id: arjun, ort: flur, name: "Arjun", rolle: "Nachbar, sucht einen Nebenjob", steht: [13, 4], treff: [12, 4], blick: links, nebenbei: ["„Ich traue nur noch meiner Zimmerpflanze.“", "„Gestern hat mir jemand einen guten Morgen gewünscht. Was wollte der?“"], aussehen: {haut: "#a8703f", haar: "#1f191c", frisur: kurz, brille: true, hemd: "#65a30d", hose: "#2f4b7a"}}
+  - {id: sari, ort: firma, name: "Frau Sari", rolle: "Personalabteilung", steht: [9, 4], treff: [10, 4], blick: rechts, nebenbei: "„Unser Kaffee hat eine schlechte Bewertung. Sie ist leider echt.“", aussehen: {haut: "#e5b78f", haar: "#5a2e22", frisur: lang, hemd: "#0369a1", hose: "#2f3550"}}
+  - {id: phantom, ort: lager, name: "Das Phantom", rolle: "auch: Sarah, Dr. Goldmann, Kevin", steht: [9, 3], treff: [9, 4], blick: unten, nebenbei: "„Kein Kommentar. Möchten Sie vielleicht Hotels bewerten?“", aussehen: {haut: "#f3d0b0", haar: "#3a2a24", frisur: glatze, bart: true, hemd: "#f8fafc", hose: "#111827", jacke: "#312e81"}}
+  - {id: brandt, ort: lager, name: "Kommissar Brandt", rolle: "Polizei", steht: [13, 7], treff: [13, 8], blick: unten, nebenbei: "„Ich habe Kekse dabei. Das steht in keiner Vorschrift, aber es hilft.“", aussehen: {haut: "#8a5a3c", haar: "#1f191c", frisur: kurz, hemd: "#1e3a5f", hose: "#1f2937"}}
+stufen:
+  - {ab: 0, name: "Mit Fragezeichen", text: "Das Phantom freut sich über Sie. Lesen Sie die Abschnitte 2 und 5 noch einmal und spielen Sie dann eine zweite Nacht."}
+  - {ab: 8, name: "Spurensucher", text: "Sie haben gute Augen! Manchmal fehlt noch der letzte Schritt: die Firma prüfen."}
+  - {ab: 14, name: "Ermittler", text: "Frau Adler hat Ihren Namen an die Bürotür geschrieben. Mit Bleistift, aber immerhin."}
+  - {ab: 19, name: "Meisterdetektiv", text: "Sie erkennen Betrug, und Sie erkennen auch die echten Jobs. Das ist die schwerere Kunst. Frau Adler zieht den Hut."}
+szenen:
+  - id: start
+    bei: adler
+    uhr: "19:00"
+    auftrag: "Es ist Montagabend, und im Detektivbüro brennt noch Licht. Gehen Sie zu Frau Adler."
+    text: "„Guten Abend, {anrede}! In dieser Stadt verschwinden Geld, Pakete und Ausweise. Dahinter steckt das Phantom, und es arbeitet mit falschen Jobanzeigen. Sagen Sie mal: Woran erkennt man die?“"
+    antworten:
+      - {punkte: 2, text: "„Am Inhalt: viel Geld für wenig Arbeit, keine Firma, Ausweis vorab, Druck.“", wirkung: "„Endlich!“ Frau Adler gibt Ihnen einen Stempel und einen halben Keks. „Sie fangen sofort an.“"}
+      - {punkte: 1, text: "„An den vielen Rechtschreibfehlern.“", wirkung: "„Das war einmal“, sagt Frau Adler. „Heute schreibt das Phantom mit KI. Es macht weniger Fehler als ich.“"}
+      - {punkte: 0, text: "„Am Geruch. Betrug riecht nach Käse.“", wirkung: "Der Kater hebt interessiert den Kopf. Frau Adler schreibt in ihr Heft: „Erst einmal nur Kaffee kochen lassen.“"}
+    tipp: "Perfekte Sprache beweist nichts, und Fehler beweisen auch nichts. Schauen Sie auf das, was die Leute von Ihnen wollen."
+    merke: "Achten Sie auf den Inhalt, nicht auf die Sprache: Geld, Firma, Ausweis und Druck verraten den Betrug."
+    satz: "Ich möchte das Angebot erst prüfen."
+  - id: sarah
+    art: akte
+    bei: adler
+    uhr: "19:10"
+    auftrag: "Ihr erster Fall liegt schon auf dem Tisch."
+    knopf: "Die erste Akte ansehen"
+    text: "„Diese Nachricht hat heute die halbe Stadt bekommen“, sagt Frau Adler. „Suchen Sie die Spuren, prüfen Sie, und dann: Stempel drauf!“"
+    frage: "Echt oder Fake? Tippen Sie auf alles, was verdächtig ist."
+    kopf: "Nachricht per WhatsApp, heute um 18:47 Uhr"
+    echt: false
+    zeit: 1
+    zeilen:
+      - {text: "Hallo! Ich bin Sarah 😊", grund: "Jemand stellt sich vor. Das allein ist nicht verdächtig."}
+      - {text: "Wir suchen nette Menschen für einen Nebenjob von zu Hause.", grund: "Nebenjobs und Homeoffice gibt es wirklich."}
+      - {text: "Sie arbeiten 2 Stunden am Tag und verdienen 3.000 Euro im Monat.", spur: true, grund: "Viel Geld für wenig Arbeit: Das sind fast 70 Euro pro Stunde."}
+      - {text: "Unsere Kunden zahlen auf Ihr Konto. Sie schicken das Geld nur weiter.", spur: true, grund: "Das Geld ist gestohlen. Wer es weiterschickt, bekommt selbst großen Ärger."}
+      - {text: "Den Namen der Firma sagen wir Ihnen später.", spur: true, grund: "Echte Firmen nennen ihren Namen sofort. Sie sind stolz darauf."}
+      - {text: "Das Angebot gilt nur heute!", spur: true, grund: "Druck! Sie sollen nicht nachdenken und niemanden fragen."}
+    wege:
+      - {name: "Im Internet suchen", fund: "Sie suchen die Telefonnummer und das Wort „Betrug“: 211 Treffer."}
+      - {name: "Impressum lesen", fund: "Es gibt keine Website. Also gibt es auch kein Impressum."}
+      - {name: "Anrufen", fund: "Sie haben nur die Nummer aus der Nachricht. „Sarah“ geht dran. Sarah hat eine sehr tiefe Stimme und hustet."}
+    loesung: "Vier Warnzeichen in einer Nachricht: viel Geld, fremdes Geld auf Ihrem Konto, keine Firma und Druck."
+    wirkung:
+      - "Frau Adler nimmt Ihnen den Stempel weg. „Sarah freut sich schon auf Sie“, sagt sie trocken."
+      - "„Der Stempel sitzt“, sagt Frau Adler. „Aber eine Spur haben Sie auf dem Teppich verloren.“"
+      - "„Sauber!“, sagt Frau Adler. „Mein letzter Assistent wollte Sarah heiraten.“"
+    tipp: "Denken Sie an die 6 Warnzeichen aus Abschnitt 2. Und prüfen Sie immer mindestens einmal, bevor Sie stempeln."
+    merke: "Geld für andere weiterleiten ist nie ein Job. Wer mitmacht, kann eine Anzeige wegen Geldwäsche bekommen."
+    satz: "Wie heißt Ihre Firma, und wo finde ich sie?"
+  - id: konto
+    bei: fiete
+    uhr: "19:30"
+    auftrag: "Am Hafen regnet es. Fiete verkauft dort Fischbrötchen und sieht heute gar nicht fröhlich aus."
+    text: "„Moin! Ich habe seit gestern einen Nebenjob bei Sarah. Jetzt sind 2.400 Euro auf meinem Konto, von einem Herrn, den ich nicht kenne! Sarah schreibt: ‚Schicken Sie 2.200 Euro weiter. Der Rest ist für Sie.‘ Das ist doch nett, oder?“"
+    antworten:
+      - {punkte: 2, text: "„Schicken Sie nichts weiter! Rufen Sie sofort Ihre Bank an.“", wirkung: "Fiete fällt ein Fischbrötchen aus der Hand. Der Hafenhund ist sehr dankbar. „Die Bank sagt: Gut, dass Sie nichts überwiesen haben!“"}
+      - {punkte: 1, text: "„Warten Sie ein paar Tage. Vielleicht löst sich das von allein.“", wirkung: "„Nicht weiterschicken ist schon mal gut“, sagt Fiete. „Aber mein Fisch wird vom Warten auch nicht besser.“ Die Bank muss es heute wissen."}
+      - {punkte: 0, text: "„200 Euro für nichts? Fragen Sie Sarah, ob ich auch mitmachen darf!“", wirkung: "In der Ferne hört man eine Polizeisirene. Sie kommt näher. Der Hafenhund rückt ein Stück von Ihnen weg."}
+    tipp: "Woher kommt das Geld? Es gehört einem Opfer. Wer kann es sicher zurückgeben und Fiete schützen?"
+    merke: "Unbekanntes Geld auf Ihrem Konto? Nicht weiterschicken, nicht ausgeben. Rufen Sie sofort Ihre Bank an."
+    satz: "Auf meinem Konto ist Geld, das ich nicht kenne."
+  - id: tester
+    art: akte
+    bei: fiete
+    uhr: "19:45"
+    auftrag: "Fiete zieht noch einen Zettel aus der Tasche. Er riecht nach Hering."
+    knopf: "Fietes zweites Angebot ansehen"
+    text: "„Dann nehme ich eben diesen Job hier!“, sagt Fiete. „Der ist bestimmt echt. Kein einziger Fehler drin!“"
+    frage: "Echt oder Fake? Dieses Mal ist die Nachricht perfekt geschrieben."
+    kopf: "E-Mail von der „TestFix Digital GmbH“"
+    echt: false
+    zeit: 2
+    zeilen:
+      - {text: "Sehr geehrter Herr Petersen, vielen Dank für Ihre Bewerbung.", grund: "Eine höfliche Anrede ist normal. Sie beweist aber auch nichts."}
+      - {text: "Sie haben die Stelle! Ein Gespräch ist nicht nötig.", spur: true, grund: "Eine Zusage ohne Gespräch: Echte Firmen möchten Sie erst kennenlernen."}
+      - {text: "Als App-Tester verdienen Sie 17 Euro pro Stunde.", grund: "Das ist ein normaler Lohn. Kluge Betrüger versprechen nicht zu viel."}
+      - {text: "Für den ersten Test eröffnen Sie ein Bankkonto und zeigen im Video Ihren Ausweis.", spur: true, grund: "So entsteht ein echtes Konto auf Ihren Namen. Die Betrüger benutzen es für gestohlenes Geld."}
+      - {text: "Das Konto löschen wir danach für Sie.", spur: true, grund: "Das glauben viele Opfer. Das Konto bleibt aber offen und gehört dann den Betrügern."}
+      - {text: "Die Arbeitszeit teilen Sie sich selbst ein.", grund: "Freie Arbeitszeit gibt es auch bei echten Jobs."}
+    wege:
+      - {name: "Im Internet suchen", fund: "„TestFix“ und „Erfahrungen“: „Seit diesem Job schreibt mir eine Bank, bei der ich nie war.“"}
+      - {name: "Impressum lesen", fund: "Die Website ist wunderschön. Im Impressum steht: „Musterstraße 1, Musterstadt“."}
+      - {name: "Handelsregister", fund: "Eine GmbH muss dort stehen. „TestFix Digital“ steht nicht dort."}
+    loesung: "Die Sprache ist perfekt und der Lohn normal. Aber kein echter Arbeitgeber will, dass Sie für ihn ein Konto eröffnen."
+    wirkung:
+      - "Fiete hält seinen Ausweis schon in die Kamera. Sie halten ein Fischbrötchen davor. Das war knapp."
+      - "„Also doch Betrug“, seufzt Fiete. „Und ich habe mir extra die Haare gekämmt.“"
+      - "„Donnerwetter!“, sagt Fiete. „Sie finden ja sogar die Gräten in einer E-Mail.“"
+    tipp: "Lassen Sie sich nicht von schöner Sprache täuschen. Was soll Fiete tun, bevor er einen Vertrag hat?"
+    merke: "Eröffnen Sie nie ein Konto „zum Testen“, und zeigen Sie nie im Video Ihren Ausweis für einen Job ohne Vertrag."
+    satz: "Meinen Ausweis zeige ich erst, wenn ich einen Vertrag habe."
+  - id: pakete
+    bei: hoppe
+    uhr: "20:15"
+    auftrag: "Die nächste Spur führt in ein Wohnhaus. Man sieht den Boden kaum. Überall Pakete! Suchen Sie Frau Hoppe."
+    text: "„Vorsicht, Stufe! Nein, Paket. Das hier ist mein neuer Job: Ich nehme Pakete an, klebe neue Adressen darauf und schicke sie ins Ausland. 43 Stück! Tragen Sie die schnell mit mir zur Post?“"
+    antworten:
+      - {punkte: 2, text: "„Stopp! Schicken Sie nichts mehr weg und nehmen Sie nichts mehr an. Das müssen wir der Polizei melden.“", wirkung: "Frau Hoppe setzt sich vor Schreck auf ein Paket. Es macht „Muh“. „Und ich habe allen erzählt, ich arbeite in der Logistik!“"}
+      - {punkte: 1, text: "„Schicken Sie lieber alles an die Absender zurück.“", wirkung: "„An welche denn? Hier stehen 43 verschiedene Namen. Und überall meine Adresse.“ Da kann nur die Polizei helfen."}
+      - {punkte: 0, text: "„Gern! Machen wir vorher eins auf? Vielleicht ist etwas Schönes drin.“", wirkung: "Im ersten Paket ist eine Bohrmaschine. Im zweiten auch. Im dritten liegt eine Rechnung über 1.900 Euro. An Frau Hoppe."}
+    tipp: "Wer hat die Waren bestellt, und wer hat sie bezahlt? Vermutlich weiß der echte Kunde nichts davon."
+    merke: "Pakete für Fremde annehmen und weiterschicken ist kein Job. Die Waren sind oft mit gestohlenen Daten bestellt."
+    satz: "Ich nehme keine Pakete für Fremde an."
+  - id: lagerjob
+    art: akte
+    bei: arjun
+    uhr: "20:30"
+    auftrag: "Hinter den Paketen steht noch jemand: der Nachbar Arjun. Er schaut Sie sehr misstrauisch an."
+    text: "„Ich glaube niemandem mehr“, sagt Arjun. „Gestern habe ich meine Oma nach ihrem Ausweis gefragt. Diese Anzeige hier ist bestimmt auch Betrug. Da ist sogar ein Fehler drin!“"
+    frage: "Echt oder Fake? Vorsicht: Tippen Sie nur auf Zeilen, die wirklich verdächtig sind."
+    kopf: "Stellenanzeige im Internet"
+    echt: true
+    zeit: 2
+    zeilen:
+      - {text: "Hilfe im Lager gesucht, Teilzeit, ab sofort", grund: "„Ab sofort“ heißt nur: Die Stelle ist frei. Das ist kein Druck."}
+      - {text: "16 Euro pro Stunde, 20 Stunden pro Woche", grund: "Ein normaler Lohn, etwas mehr als der Mindestlohn."}
+      - {text: "Möwe & Meer Lager GmbH, Hafenstraße 12", grund: "Name und Adresse: Diese Firma kann man prüfen."}
+      - {text: "Bitte schicken Sie uns Ihren Lebenslauf.", grund: "Den Lebenslauf braucht jede Firma."}
+      - {text: "Fragen? Sie können uns auch per WhatsApp schreiben.", grund: "Das Wort „auch“ ist wichtig. Verdächtig ist es, wenn man die Firma nur per WhatsApp erreicht."}
+      - {text: "Wir freun uns auf Sie!", grund: "Es heißt „freuen“. Aber Tippfehler machen auch ehrliche Menschen."}
+    wege:
+      - {name: "Im Internet suchen", fund: "Die Firma gibt es seit 1987. Eine Bewertung: „Nette Leute, furchtbarer Kaffee.“"}
+      - {name: "Impressum lesen", fund: "Adresse, Telefonnummer, Handelsregister-Nummer: alles da."}
+      - {name: "Anrufen", fund: "Sie wählen die Nummer von der Website. „Ja, die Stelle ist von uns“, sagt eine Frau. „Der Tippfehler leider auch.“"}
+    loesung: "Firma mit Adresse, normaler Lohn, normale Bewerbung. Ein Tippfehler und das Wort „WhatsApp“ machen noch keinen Betrug."
+    wirkung:
+      - "Arjun wirft die Anzeige weg. Es war der beste Job der Woche. Seine Oma schüttelt am Telefon den Kopf."
+      - "„Also echt?“, fragt Arjun. „Sind Sie echt?“ Er drückt vorsichtig auf Ihren Arm."
+      - "„Ein echter Job!“, ruft Arjun und umarmt ein Paket. „Ich muss sofort meine Oma anrufen und mich entschuldigen!“"
+    tipp: "Nicht alles ist Betrug! Welche der 6 Warnzeichen finden Sie hier wirklich? Prüfen Sie die Firma, bevor Sie stempeln."
+    merke: "Ein Tippfehler ist kein Beweis. Nennt die Firma Name, Adresse und normalen Lohn, prüfen Sie sie und bewerben Sie sich."
+    satz: "Ich habe Ihre Anzeige gelesen. Ist die Stelle noch frei?"
+  - id: daten
+    bei: sari
+    uhr: "9:00"
+    auftrag: "Am nächsten Morgen besuchen Sie die Firma Möwe & Meer. Fragen Sie in der Personalabteilung nach."
+    text: "„Guten Morgen! Ja, die Anzeige ist von uns, mit Tippfehler“, sagt Frau Sari. „Möchten Sie sich vielleicht auch bewerben, {anrede}? Was schicken Sie mir dann zuerst?“"
+    antworten:
+      - {punkte: 2, text: "„Meinen Lebenslauf und meine Zeugnisse. Meine Kontonummer bekommen Sie nach dem Vertrag.“", wirkung: "„Genau richtig! Vorher will ich die gar nicht haben“, sagt Frau Sari. „Möchten Sie einen Kaffee? Nein? Klug.“"}
+      - {punkte: 1, text: "„Alles auf einmal: Lebenslauf, Kontonummer, Steuer-ID und meine Schuhgröße.“", wirkung: "„Die Schuhgröße brauche ich wirklich, für die Sicherheitsschuhe“, sagt Frau Sari. „Aber die Kontonummer bitte erst nach dem Vertrag.“"}
+      - {punkte: 0, text: "„Nichts! Zeigen Sie mir zuerst IHREN Ausweis!“", wirkung: "Frau Sari zeigt ihn. Auf dem Foto hat sie die Augen zu. Danach möchte sie heute niemanden mehr einstellen."}
+    tipp: "Was braucht eine Firma, um Sie kennenzulernen? Und was braucht sie erst, wenn sie Ihnen Lohn bezahlt?"
+    merke: "Vor dem Vertrag: Lebenslauf und Zeugnisse. Nach dem Vertrag: Kontonummer, Steuer-ID und Sozialversicherungsnummer."
+    satz: "Meine Kontodaten bekommen Sie nach dem Vertrag."
+  - id: doppel
+    art: akte
+    bei: sari
+    uhr: "9:15"
+    auftrag: "Frau Sari zeigt auf ihren Bildschirm. Etwas stimmt dort nicht. Oder doch?"
+    knopf: "Die Anzeige auf dem Bildschirm ansehen"
+    text: "„Ich war zwei Wochen im Urlaub“, sagt Frau Sari, „und jetzt finde ich im Internet diese Anzeige mit unserem Namen. Ist die von uns? Meine Chefin fragen wir zuletzt. Sie hatte noch keinen Kaffee.“"
+    frage: "Der schwerste Fall: Die Firma gibt es wirklich. Aber ist auch die Anzeige echt?"
+    kopf: "Stellenanzeige mit dem Namen „Möwe & Meer“"
+    echt: false
+    zeit: 1
+    zeilen:
+      - {text: "Hilfe im Büro gesucht, Teilzeit, 17 Euro pro Stunde", grund: "Eine normale Stelle mit normalem Lohn."}
+      - {text: "Möwe & Meer Lager GmbH, Hafenstraße 12", grund: "Die Adresse stimmt. Aber jeder kann sie von der Website abschreiben."}
+      - {text: "Bewerbung an: moewe.meer.jobs@gratispost.example", spur: true, grund: "Die Firma hat eine eigene Website. Dann hat sie meistens auch eine eigene E-Mail-Adresse. Diese hier ist fremd."}
+      - {text: "Am Anfang gibt es eine Schulung von zwei Tagen.", grund: "Eine Schulung am Anfang ist normal."}
+      - {text: "Für die Unterlagen zahlen Sie vorher 49 Euro.", spur: true, grund: "Echte Arbeitgeber verlangen kein Geld von Ihnen."}
+      - {text: "Das Geld bekommen Sie mit dem ersten Lohn zurück.", spur: true, grund: "Das soll nur beruhigen. Einen ersten Lohn gibt es nie."}
+    wege:
+      - {name: "Im Internet suchen", fund: "Die Firma hat einen guten Ruf. Das hilft Ihnen hier aber nicht: Wer hat die Anzeige geschrieben?"}
+      - {name: "Impressum lesen", fund: "Das Impressum ist in Ordnung. Aber auf der echten Website steht keine Stelle im Büro."}
+      - {name: "Anrufen", fund: "Sie wählen die Nummer von der Website. Im Zimmer nebenan klingelt es. „Diese Stelle kennen wir nicht!“, ruft die Chefin."}
+    loesung: "Die Firma ist echt, die Anzeige ist ein Fake. Das Phantom hat den guten Namen einfach kopiert."
+    wirkung:
+      - "Frau Sari überweist 49 Euro an ihre eigene Firma. Dort kommt nie etwas an. Die Chefin braucht jetzt doch einen Kaffee."
+      - "„Puh, ein Fake!“, sagt Frau Sari. „Und fast hätte ich mich selbst beworben.“"
+      - "„Sie sind gut!“, sagt Frau Sari. „Die Anzeige melde ich sofort beim Jobportal. Und danach kaufe ich neuen Kaffee.“"
+    tipp: "Ein echter Firmenname reicht nicht. Schauen Sie auf die E-Mail-Adresse, und fragen Sie bei der echten Firma nach."
+    merke: "Betrüger benutzen auch Namen von echten Firmen. Fragen Sie nach, mit der Nummer von der echten Website."
+    satz: "Guten Tag, ist diese Stelle wirklich von Ihnen?"
+  - id: phantom
+    bei: phantom
+    uhr: "22:00"
+    auftrag: "Die fremde E-Mail-Adresse führt zu einem alten Lagerhaus. Es ist stockdunkel. Irgendwo piepsen Handys. Finden Sie das Phantom!"
+    text: "„Willkommen! Ich bin Sarah.“ Ein Mann mit vierzehn Handys verbeugt sich. „Und Dr. Goldmann. Und Kevin. Sie sind klug, {anrede}. Arbeiten Sie für mich! 5.000 Euro im Monat. Ich brauche nur ein Foto von Ihrem Ausweis. Schnell, das Angebot gilt noch zehn Sekunden!“"
+    antworten:
+      - {punkte: 2, text: "„Zehn Sekunden sind mir egal. Ich schicke nichts, bevor ich geprüft habe.“", wirkung: "„Zehn, neun, acht …“ Das Phantom zählt bis null. Nichts passiert. „Das hat sonst immer funktioniert“, sagt es leise."}
+      - {punkte: 1, text: "„Nein, danke.“", wirkung: "„6.000! 7.000! Und ein Dienstfahrrad!“, ruft das Phantom. Wer nur „Nein“ sagt, bekommt noch 40 Nachrichten. Brechen Sie den Kontakt ab."}
+      - {punkte: 0, text: "„5.000? Hier ist mein Ausweis! Das Foto ist leider nicht so schön.“", wirkung: "Klick! Sie haben jetzt drei Bankkonten, zwei Handyverträge und ein Abo für Katzenfutter. Der Kater Alibi findet das Ermittlungsergebnis hervorragend."}
+    tipp: "Das Phantom hat nur einen Trick: Zeitdruck. Was passiert wohl, wenn die zehn Sekunden vorbei sind?"
+    merke: "Druck ist ein Warnzeichen. Ein echtes Angebot gilt auch morgen noch, wenn Sie in Ruhe geprüft haben."
+    satz: "Ich lasse mich nicht unter Druck setzen."
+  - id: beweise
+    art: sammeln
+    bei: brandt
+    uhr: "22:20"
+    auftrag: "Taschenlampe an! Kommissar Brandt ist da."
+    text: "„Guten Abend, Brandt, Polizei. Das Phantom sagt, es wohnt hier nur zufällig. Ohne Beweise kann ich wenig machen. Was nehmen wir mit?“"
+    frage: "Was ist ein Beweis? Suchen Sie im dunklen Lagerhaus."
+    wahl: "Ist das ein Beweis?"
+    ja: "Mitnehmen"
+    nein: "Liegen lassen"
+    tasche: "Beweise"
+    dinge:
+      - {bild: handy, name: "Ein Handy", bei: [4, 3], gut: true, text: "Darauf sind alle Nachrichten von „Sarah“. Nachrichten sind die besten Beweise. Machen auch Sie immer Screenshots!"}
+      - {bild: kaffee, name: "Eine Tasse Kaffee", bei: [8, 8], text: "Der Kaffee ist kalt und beweist nur schlechten Geschmack."}
+      - {bild: ordner, name: "Ein roter Ordner", bei: [14, 3], gut: true, text: "Darin sind Kopien von 61 Ausweisen. Diese Menschen muss die Polizei jetzt warnen."}
+      - {bild: ball, name: "Ein Ball", bei: [2, 6], text: "Ein bunter Ball. Das Phantom hat auch Pausen."}
+      - {bild: stempel, name: "Ein Stempel", bei: [13, 5], gut: true, text: "Auf dem Stempel steht: „Sehr echte Firma GmbH“. Damit hat das Phantom falsche Verträge gemacht."}
+      - {bild: brief, name: "Eine Liste", bei: [6, 9], gut: true, text: "Eine Liste mit Kontonummern und Beträgen. So findet die Polizei den Weg des Geldes."}
+      - {bild: brokkoli, name: "Ein Brokkoli", bei: [17, 7], text: "Gesund, aber unschuldig."}
+      - {bild: paket, name: "Ein Paket", bei: [15, 10], gut: true, text: "Als Empfängerin steht Frau Hoppe darauf. Die Adresse verbindet das Phantom mit ihrem „Job“."}
+    wirkung:
+      - "„Mit einem Brokkoli gewinnen wir vor Gericht leider nicht“, sagt der Kommissar. Das Phantom lächelt."
+      - "„Fast alles dabei“, sagt der Kommissar. „Den Rest hole ich morgen. Hoffentlich ist er dann noch da.“"
+      - "„Perfekt!“, sagt der Kommissar. Das Phantom fragt, ob es auch einen Screenshot haben kann. Als Erinnerung."
+    tipp: "Beweise zeigen, was das Phantom getan hat: Nachrichten, Kopien, Listen, falsche Verträge."
+    merke: "Löschen Sie nichts! Nachrichten, Anzeigen, Kontonummern und Adressen sind Beweise. Machen Sie Screenshots davon."
+    satz: "Ich habe Screenshots von allen Nachrichten."
+  - id: anzeige
+    bei: arjun
+    ort: buero
+    plaetze: {arjun: [10, 4], brandt: [11, 7]}
+    treff: [10, 5]
+    uhr: "23:00"
+    auftrag: "Zurück im Detektivbüro. Arjun wartet dort auf Sie. Er ist ganz rot im Gesicht."
+    text: "„Ich muss etwas sagen“, flüstert Arjun. „Vor einer Woche habe ich dem Phantom ein Foto von meinem Ausweis geschickt. Das ist mir so peinlich! Was mache ich jetzt?“"
+    weiter: ende
+    antworten:
+      - {punkte: 2, text: "„Das kann jedem passieren. Sichern Sie die Nachrichten, und erstatten Sie heute noch Anzeige. Sagen Sie dabei, dass es um Ihren Ausweis geht.“", wirkung: "Arjun atmet aus. „Und niemand schimpft mit mir?“ – „Nein“, sagt Kommissar Brandt. „Setzen Sie sich. Möchten Sie einen Keks?“"}
+      - {punkte: 1, text: "„Gehen Sie irgendwann mal zur Polizei.“", wirkung: "„Irgendwann?“, fragt Kommissar Brandt und hustet. „Ich stehe hier. Mit Keksen.“"}
+      - {punkte: 0, text: "„Löschen Sie schnell den ganzen Chat! Dann hat es niemand gesehen.“", wirkung: "„NEIN!“, ruft Frau Adler so laut, dass der Kater ohne Alibi vom Schrank fällt. „Das sind doch die Beweise!“"}
+    tipp: "Arjun braucht keinen Ärger, sondern einen Plan: erst die Beweise, dann die Polizei. Und das schnell."
+    merke: "Ausweis geschickt? Beweise sichern und sofort Anzeige erstatten. Niemand muss sich dafür schämen: Die Betrüger sind Profis."
+    satz: "Ich möchte Anzeige erstatten."
+entdeckungen:
+  - {ort: buero, bei: [4, 1], name: "Die Pinnwand", text: "Rote Fäden verbinden alle Fotos. Ein Faden führt direkt zum Futternapf.\nWussten Sie das? Der Job mit dem fremden Geld heißt oft „Finanzagent“, aber auch „Zahlungsmanager“ oder „Treuhandagent“. Der Trick ist immer derselbe."}
+  - {ort: buero, bei: [15, 7], name: "Der Kühlschrank", text: "Darin liegen drei Joghurts mit der Aufschrift „BEWEIS, NICHT ESSEN“. Einer ist leer.\nTipp: Schreiben Sie zu jedem Screenshot auch Datum und Uhrzeit auf."}
+  - {ort: hafen, bei: [2, 6], name: "Die nasse Bank", text: "In die Bank hat jemand geschrieben: „Hier saß Dr. Goldmann, reich und schön.“\nTipp: Einen Doktortitel kann jeder in eine Nachricht schreiben."}
+  - {ort: hafen, bei: [16, 6], name: "Das Fahrrad", text: "Daran hängt ein Zettel: „Zu verkaufen. Bitte erst Geld schicken, dann Rad ansehen.“\nTipp: Bei fremden Leuten gilt überall dieselbe Regel: erst prüfen, dann zahlen."}
+  - {ort: flur, bei: [8, 1], name: "Das Brett im Hausflur", text: "„Gesucht: mein Paket. Gefunden: sechs andere.“\nTipp: Für die Nachbarin dürfen Sie natürlich ein Paket annehmen. Gefährlich sind Pakete für Menschen, die Sie nur aus dem Internet kennen."}
+  - {ort: flur, bei: [1, 8], name: "Die Briefkästen", text: "Bei Arjun klebt ein Schild: „Keine Werbung, keine Prinzen, keine Erbschaften.“\nTipp: Bekommen Sie Rechnungen oder Mahnungen für Dinge, die Sie nie bestellt haben? Dann benutzt vielleicht jemand Ihre Daten."}
+  - {ort: firma, bei: [12, 7], name: "Der Kopierer", text: "Er druckt seit heute Morgen die Katze der Chefin. 200-mal.\nTipp: Geben Sie nie die Kopie von Ihrem Ausweis aus der Hand, nur weil jemand im Chat danach fragt."}
+  - {ort: lager, bei: [1, 2], name: "Das Regal", text: "Hier liegt ein Buch: „Freunde finden für Anfänger“. Es sieht viel gelesen aus.\nTipp: Mehr Geduld mit sich selbst! Auf Betrüger fallen kluge Menschen herein, oft an einem müden Tag."}

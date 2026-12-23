@@ -69,23 +69,43 @@
   },
   {
    "area": "Warnzeichen",
-   "question": "Welches Angebot hat die meisten Warnzeichen?",
+   "question": "In der Anzeige einer Firma mit Adresse und normalem Lohn ist ein Tippfehler. Was ist richtig?",
    "answers": [
     {
-     "text": "„Lagerhelfer, 16 Euro pro Stunde, Bewerbung an die Personalabteilung“",
-     "correct": false
-    },
-    {
-     "text": "„Verkäuferin, Vorstellungsgespräch in der Filiale“",
-     "correct": false
-    },
-    {
-     "text": "„300 Euro am Tag für Likes, nur per Telegram, heute melden!“",
+     "text": "Die Firma prüfen und sich dann bewerben",
      "correct": true
+    },
+    {
+     "text": "Finger weg: Echte Firmen machen keine Fehler",
+     "correct": false
+    },
+    {
+     "text": "Antworten und zuerst den Ausweis schicken, damit es schneller geht",
+     "correct": false
     }
    ],
-   "explanation": "Viel Geld für wenig Arbeit, nur Messenger und Druck – drei Warnzeichen auf einmal.",
-   "nachlesen": "#echt-oder-fake"
+   "explanation": "Ein Tippfehler ist kein Beweis für Betrug. Wichtig ist der Inhalt. Prüfen Sie die Firma wie immer.",
+   "nachlesen": "#warnzeichen"
+  },
+  {
+   "area": "Warnzeichen",
+   "question": "Sie sollen als „App-Tester“ ein Bankkonto eröffnen. Die Firma will es danach löschen. Was passiert wirklich?",
+   "answers": [
+    {
+     "text": "Das Konto wird nach 14 Tagen automatisch gelöscht",
+     "correct": false
+    },
+    {
+     "text": "Betrüger benutzen das Konto, und es läuft auf Ihren Namen",
+     "correct": true
+    },
+    {
+     "text": "Nichts, solange Sie selbst kein Geld einzahlen",
+     "correct": false
+    }
+   ],
+   "explanation": "Das Konto ist echt und gehört rechtlich Ihnen. Die Betrüger schicken gestohlenes Geld darüber.",
+   "nachlesen": "#warum"
   },
   {
    "area": "Warnzeichen",
@@ -145,6 +165,26 @@
     }
    ],
    "explanation": "Die Nummer aus der Nachricht kann den Betrügern gehören.",
+   "nachlesen": "#pruefen"
+  },
+  {
+   "area": "Prüfen",
+   "question": "Name und Adresse in der Anzeige gehören zu einer echten Firma. Was wissen Sie jetzt sicher?",
+   "answers": [
+    {
+     "text": "Dass die Stelle echt ist, denn die Firma steht im Handelsregister",
+     "correct": false
+    },
+    {
+     "text": "Dass das Jobportal die Anzeige schon geprüft hat",
+     "correct": false
+    },
+    {
+     "text": "Nur, dass es die Firma gibt",
+     "correct": true
+    }
+   ],
+   "explanation": "Betrüger kopieren auch Namen von echten Firmen. Rufen Sie die Nummer von der Website an und fragen Sie nach der Stelle.",
    "nachlesen": "#pruefen"
   },
   {

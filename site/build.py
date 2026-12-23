@@ -327,12 +327,12 @@ def karten_html(path, d):
 # Outside: E brick wall, f window, d closed door, Z pillar, X roof, h gravel path, v cycle path, a crossing, z fence, j hedge,
 # i bench, m snowman, r slide (two tiles), ~ pond. Inside: N notice board, l lockers, x fuse box, d closed door, V vending
 # machine, q machine, u cable drum, k toys, e work bench, G globe, y school cone.
-# Fairy tale: _ stone floor, o wooden bridge, I wall with a torch, J forge, n toadstool, Y heap of forms.
+# Fairy tale: _ stone floor, o wooden bridge, I wall with a torch, J forge, n toadstool, Y heap of forms. Detective story: O pile of parcels.
 BEGEHBAR = ".,:_pgDhvao"
-KACHELN = set(BEGEHBAR + "s#WFUwTcMStKQBRPCHbALkeGyEfdZXzjimr~NlxVquIJnY")
+KACHELN = set(BEGEHBAR + "s#WFUwTcMStKQBRPCHbALkeGyEfdZXzjimr~NlxVquIJnYO")
 KRAEFTE = ("mut", "geduld", "ordnung")
 FRISUREN = {"kurz", "lang", "locken", "dutt", "glatze", "tuch"}
-DINGE = set("handschuh stifte radierer schokolade seil ball kaffee hammer brokkoli brief buch schluessel ordner stempel mond sonne muenzen urkunde helm gruppe".split())  # abenteuer-bilder.js
+DINGE = set("handschuh stifte radierer schokolade seil ball kaffee hammer brokkoli brief buch schluessel ordner stempel mond sonne muenzen urkunde helm gruppe paket handy lupe".split())  # abenteuer-bilder.js
 
 
 def aufgabe_pruefen(s, wo, txt, ort, fail, gemeinsam=None):
@@ -424,7 +424,21 @@ def aufgabe_pruefen(s, wo, txt, ort, fail, gemeinsam=None):
                     fail(f"{wo}: 'hilft' names something that is not in the backpack: {h}")
             lesen.append(f"{r['sagt']} – {next(w['text'] for w in wege if w['gut'] == 2)} {r['darum']}")
         return lesen
-    fail(f"{wo}: unknown 'art' (sammeln, fangen, verbinden, verteidigen, wuerfeln)")
+    if s["art"] == "akte":  # an advert or message: find the clues, check the company, stamp it ECHT or FAKE
+        for key in ("kopf", "loesung"):
+            txt(s.get(key), f"{wo}: '{key}'")
+        for z in paarliste("zeilen", 4, 9):
+            for key in ("text", "grund"):
+                txt(z.get(key), f"{wo}: zeilen: '{key}'")
+        for q in paarliste("wege", 2, 4):
+            for key in ("name", "fund"):
+                txt(q.get(key), f"{wo}: wege: '{key}'")
+        if not isinstance(s.get("echt"), bool) or not isinstance(s.get("zeit"), int) or not 1 <= s["zeit"] <= len(s["wege"]):
+            fail(f"{wo}: needs 'echt' (true or false) and 'zeit' (how many of the 'wege' one may use)")
+        return ([f"{s['kopf']}: „" + " ".join(z["text"] for z in s["zeilen"]) + "“"]
+                + [f"Spur: {z['text']} – {z['grund']}" for z in s["zeilen"] if z.get("spur")]
+                + [f"{q['name']}: {q['fund']}" for q in s["wege"]] + [f"Stempel: {'ECHT' if s['echt'] else 'FAKE'}. {s['loesung']}"])
+    fail(f"{wo}: unknown 'art' (sammeln, fangen, verbinden, verteidigen, wuerfeln, akte)")
 
 
 def abenteuer_html(path, block, vorleser=None):
@@ -1217,7 +1231,8 @@ def layout(title, active, main, description="", scripts=(), noindex=False, farbe
     if 'class="abenteuer"' in main:
         scripts = (*scripts, "abenteuer-bilder.js", "abenteuer-spiele.js",
                    *(["abenteuer-verteidigung.js"] if "&quot;art&quot;:&quot;verteidigen&quot;" in main else []),
-                   *(["abenteuer-wuerfel.js"] if "&quot;art&quot;:&quot;wuerfeln&quot;" in main else []), "abenteuer.js")
+                   *(["abenteuer-wuerfel.js"] if "&quot;art&quot;:&quot;wuerfeln&quot;" in main else []),
+                   *(["abenteuer-akte.js"] if "&quot;art&quot;:&quot;akte&quot;" in main else []), "abenteuer.js")
     script_tags = "".join(f'<script src="{asset(s)}"></script>'
                           for s in ("kern.js", "hinweis.js", "animation.js", *scripts))
     return f"""<!doctype html>
@@ -2071,7 +2086,7 @@ def _load_one_lesson(path, vorleser, woerter):
     dupes = sorted({n for n in names if names.count(n) > 1})
     if dupes:
         fail(path, f"two downloads would have the same file name: {', '.join(dupes)}")
-    body, fertig = uebungen(path, body)
+    body, fertig = uebungen(path, body, vorleser)
     body, voll = split_notizen(path, body)
     with ThreadPoolExecutor(max_workers=2) as pool:
         f_html = pool.submit(pandoc, path, body, "html5")

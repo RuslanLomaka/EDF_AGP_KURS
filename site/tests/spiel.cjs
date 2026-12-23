@@ -112,6 +112,13 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
       }
       if (s.aufstieg) await feld.locator('.ab-wachsen .ab-antwort').first().click();
     },
+    /** Taps every clue, uses all the time for checking and takes the right stamp. */
+    akte: async s => {
+      for (const z of s.zeilen.filter(x => x.spur)) await feld.locator('.ab-zeile').nth(s.zeilen.indexOf(z)).click();
+      for (let i = 0; i < s.zeit; i++) await feld.locator('.ab-weg-pruefen:enabled').first().click();
+      await feld.locator(s.echt ? '.ab-stempel-echt' : '.ab-stempel-fake').click();
+      await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
+    },
     verbinden: async s => {
       for (const [a, b] of s.paare) {
         await feld.locator('.ab-klemme.ab-l').filter({ hasText: a }).first().click();

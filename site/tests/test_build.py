@@ -102,7 +102,7 @@ class SyntheticSite:
         # minimal assets the layout may reference
         for name in ("style.css", "kern.js", "hinweis.js", "animation.js", "quiz.js", "lektion.js",
                      "vorlesen.js", "stand.js", "suche.js", "uebung.js", "kopieren.js", "abschnitte.js", "karten.js",
-                     "abenteuer-bilder.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer.js", "uhr.js", "worttipps.js"):
+                     "abenteuer-bilder.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer.js", "uhr.js", "worttipps.js"):
             write(self.site / "assets" / name, "/* test */\n")
         write(self.site / "themen.yaml", "- Arbeit & Geld\n- Arbeitsrecht\n- Selbstständigkeit\n")
         write(self.site / "betreiber.yaml",
@@ -763,6 +763,24 @@ karten:
                                (dict(ende={**gut["ende"], "enden": enden[:1]}), "the last ending must fit"),
                                (dict(personen=[{**gut["personen"][0], "aussehen": {"wesen": "einhorn"}}]), "'wesen' can be")):
             self.spiel(**{**gut, **anders})
+            r = self.site.build(False)
+            self.assertIn(fehler, r.stderr + r.stdout)
+            self.site.cleanup()
+
+    def test_53_game_with_a_case_file(self):
+        akte = dict(id="fall", art="akte", bei="uwe", uhr="23:00", auftrag="Los.", text="Hm.", tipp="Tipp", merke="Merke", satz="Satz", frage="Echt?", wirkung=["a", "b", "c"],
+                    kopf="Anzeige", loesung="Es fehlt die Firma.", echt=False, zeit=1, wege=[{"name": "Anrufen", "fund": "Niemand da."}, {"name": "Suchen", "fund": "Nichts."}],
+                    zeilen=[{"text": f"Zeile {n}.", "grund": f"Grund {n}.", "spur": n == 1} for n in range(4)])
+        self.spiel(szenen=[self.SPIEL["szenen"][0], akte])
+        self.site.build(True)
+        html = self.seite("artikel/demo-artikel")
+        self.assertIn("abenteuer-akte.js", html)
+        for t in ("Spur: Zeile 1. – Grund 1.", "Anrufen: Niemand da.", "Stempel: FAKE. Es fehlt die Firma."):
+            self.assertIn(t, html[html.index("ab-textfassung"):])
+        self.site.cleanup()
+        for anders, fehler in ((dict(zeit=3), "how many of the 'wege'"), (dict(echt="nein"), "needs 'echt'"), (dict(zeilen=akte["zeilen"][:3]), "'zeilen' needs 4 to 9"),
+                               (dict(loesung=""), "'loesung'")):
+            self.spiel(szenen=[self.SPIEL["szenen"][0], {**akte, **anders}])
             r = self.site.build(False)
             self.assertIn(fehler, r.stderr + r.stdout)
             self.site.cleanup()
