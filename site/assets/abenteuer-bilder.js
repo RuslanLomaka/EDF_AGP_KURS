@@ -402,6 +402,10 @@
           p(6, 8, 4, 7, '#fff9e8'); p(2, 4, 12, 5, '#d92d20'); p(4, 2, 8, 3, '#d92d20'); p(4, 5, 2, 2, '#ffffff'); p(9, 3, 2, 2, '#ffffff'); p(11, 6, 2, 2, '#ffffff'); p(2, 8, 12, 1, '#a01c12');
         } else if (z === 'Y') {  // a heap of forms
           p(1, 9, 14, 6, '#e6dfcc'); p(2, 4, 11, 6, '#fffdf2'); p(4, 0, 9, 5, '#f3ecd9'); p(3, -3, 8, 3, '#fffdf2'); [[2, 11, 11], [4, 13, 9], [3, 6, 8], [5, 8, 6], [5, 2, 6]].forEach(([dx, dy, bb]) => p(dx, dy, bb, 1, '#a9b0bf')); p(10, 6, 3, 3, '#d92d20'); p(1, 14, 14, 1, '#b8b09a');
+        } else if (z === 'O') {  // a pile of parcels
+          const karton = (dx, dy, b, hh, f) => { p(dx, dy, b, hh, f); p(dx, dy, b, 2, schatten(f, 1.2)); p(dx, dy + hh - 1, b, 1, schatten(f, 0.7)); p(dx + Math.floor(b / 2) - 1, dy, 2, hh, '#f0d9a8'); };
+          if ((x * 3 + y) % 2) { karton(0, 6, 9, 9, '#b98550'); karton(9, 8, 7, 7, '#a06f3e'); karton(3, -2, 10, 8, '#c9975f'); p(4, 2, 3, 2, '#ffffff'); }
+          else { karton(1, 4, 14, 11, '#b98550'); karton(4, -3, 8, 7, '#a06f3e'); p(3, 8, 4, 3, '#ffffff'); p(3, 9, 3, 1, '#8791a8'); }
         } else if (z === 'S') {
           p(3, 0, 10, 9, '#3f4a7a'); p(4, 1, 8, 6, '#5a68a8'); p(7, 9, 2, 4, '#2f3550'); p(4, 13, 8, 1, '#2f3550');
         } else if (z === 't') {
@@ -521,6 +525,9 @@
     schluessel: ['............', '...yyy......', '..y...y.....', '..y...y.....', '..y...y.....', '...yyy......', '....y.......', '....y.......', '....yyy.....', '....y.......', '....yyy.....', '............'],
     ordner: ['rrrrrrrr....', 'rrrrrrrrr...', 'rwwwwwwrr...', 'rwkkkkwrr...', 'rwwwwwwrr...', 'rrrrrrrrr...', 'rrrkkrrrr...', 'rrkwwkrrr...', 'rrkwwkrrr...', 'rrrkkrrrr...', 'rrrrrrrrr...', 'RRRRRRRRR...'],
     handschuh: ['............', '...r.r.r....', '...r.r.r.r..', '...rrrrr.r..', '.r.rrrrrrr..', '.rrrrrrrrr..', '..rrrrrrrr..', '...rrrrrr...', '...rrrrr....', '...wwwww....', '...wwwww....', '............'],
+    paket: ['............', '.nnnnyynnnn.', '.nnnnyynnnn.', '.nnnnyynnnn.', '.NNNNYYNNNN.', '.nnnnyynnnn.', '.nnnnnnnnnn.', '.nwwwwnnnnn.', '.nwhhwnnnnn.', '.nwwwwnnnnn.', '.NNNNNNNNNN.', '............'],
+    handy: ['..kkkkkkk...', '..kbbbbbk...', '..kbwwbbk...', '..kbbbbbk...', '..kbbwwbk...', '..kbbbbbk...', '..kbwwbbk...', '..kbbbbbk...', '..kkkkkkk...', '..kkkhkkk...', '..kkkkkkk...', '............'],
+    lupe: ['...dddd.....', '..dwwbbd....', '.dwwbbbbd...', '.dwbbbbbd...', '.dbbbbbbd...', '.dbbbbbwd...', '..dbbbwd....', '...ddddnn...', '........nn..', '.........nn.', '..........nn', '............'],
     stempel: ['....nnn.....', '...nnnnn....', '...nnnnn....', '....nnn.....', '....NNN.....', '....NNN.....', '...nnnnn....', '..nnnnnnn...', '..NNNNNNN...', '..kkkkkkk...', '............', '.rrrrrrrrr..'],
   };
   const lager = new Map();

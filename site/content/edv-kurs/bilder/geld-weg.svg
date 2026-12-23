@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Der Weg des gestohlenen Geldes in vier Schritten: 1. Betrüger stehlen Geld von einem Opfer. 2. Das Geld kommt auf Ihr Konto. 3. Sie schicken es weiter, und die Betrüger sind weg. 4. Die Bank holt das Geld bei Ihnen zurück. Dann fehlt Ihr eigenes Geld, und die Polizei fragt Sie.</title>
+<defs><marker id="p" markerWidth="8" markerHeight="8" refX="5" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#56616e"/></marker></defs>
+<rect width="400" height="400" fill="#ffffff"/>
+<text x="200" y="32" font-size="21" fill="#1f4e79" text-anchor="middle" font-weight="700">Der Weg des Geldes</text>
+<rect x="16" y="52" width="160" height="112" rx="14" fill="#e8f0f8"/>
+<circle cx="38" cy="74" r="14" fill="#1f4e79"/><text x="38" y="80" font-size="17" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+<circle cx="96" cy="84" r="12" fill="#f1c9a5"/><path d="M74 122q0-22 22-22t22 22z" fill="#1f4e79"/>
+<text x="96" y="144" font-size="16" fill="#1d232b" text-anchor="middle" font-weight="700">Ein Opfer</text>
+<text x="96" y="160" font-size="15" fill="#1d232b" text-anchor="middle">verliert Geld</text>
+<path d="M182 108H214" stroke="#56616e" stroke-width="4" marker-end="url(#p)"/>
+<rect x="224" y="52" width="160" height="112" rx="14" fill="#fff4da"/>
+<circle cx="246" cy="74" r="14" fill="#9a5b00"/><text x="246" y="80" font-size="17" fill="#fff" text-anchor="middle" font-weight="700">2</text>
+<rect x="272" y="76" width="64" height="42" rx="6" fill="#9a5b00"/><rect x="272" y="86" width="64" height="8" fill="#3b2a10"/><rect x="280" y="102" width="26" height="6" rx="2" fill="#fff4da"/>
+<text x="304" y="144" font-size="16" fill="#1d232b" text-anchor="middle" font-weight="700">Ihr Konto</text>
+<text x="304" y="160" font-size="15" fill="#1d232b" text-anchor="middle">Geld kommt an</text>
+<path d="M304 170V200" stroke="#56616e" stroke-width="4" marker-end="url(#p)"/>
+<rect x="224" y="210" width="160" height="112" rx="14" fill="#ececf1"/>
+<circle cx="246" cy="232" r="14" fill="#3d4452"/><text x="246" y="238" font-size="17" fill="#fff" text-anchor="middle" font-weight="700">3</text>
+<circle cx="304" cy="246" r="12" fill="#f1c9a5"/><path d="M282 284q0-22 22-22t22 22z" fill="#3d4452"/><path d="M286 240h36l-6-13h-24z" fill="#1d232b"/><rect x="293" y="243" width="22" height="5" rx="2" fill="#1d232b"/>
+<text x="304" y="302" font-size="16" fill="#1d232b" text-anchor="middle" font-weight="700">Die Betrüger</text>
+<text x="304" y="318" font-size="15" fill="#1d232b" text-anchor="middle">sind weg</text>
+<rect x="16" y="210" width="160" height="112" rx="14" fill="#fdecea"/>
+<circle cx="38" cy="232" r="14" fill="#c0392b"/><text x="38" y="238" font-size="17" fill="#fff" text-anchor="middle" font-weight="700">4</text>
+<path d="M66 248L98 230L130 248z" fill="#c0392b"/><path d="M74 252v24M90 252v24M106 252v24M122 252v24" stroke="#c0392b" stroke-width="7"/><rect x="66" y="277" width="64" height="7" fill="#c0392b"/>
+<text x="96" y="302" font-size="16" fill="#1d232b" text-anchor="middle" font-weight="700">Die Bank</text>
+<text x="96" y="318" font-size="15" fill="#1d232b" text-anchor="middle">holt es zurück</text>
+<path d="M232 172L172 204" stroke="#c0392b" stroke-width="4" stroke-dasharray="7 5"/>
+<rect x="16" y="338" width="368" height="50" rx="12" fill="#c0392b"/>
+<text x="200" y="359" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">Am Ende fehlt Ihr eigenes Geld.</text>
+<text x="200" y="379" font-size="15" fill="#ffffff" text-anchor="middle">Und die Polizei fragt Sie.</text>
+</svg>

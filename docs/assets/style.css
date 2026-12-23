@@ -1112,6 +1112,30 @@ button[data-u]::after { content: attr(data-u); display: block; width: 100%; font
   .ab-wer { flex-direction: column; justify-content: flex-start; gap: 0.15rem; padding: 0.3rem 0.15rem; font-size: 0.79rem; text-align: center; }
   .ab-wer > span { flex: none; max-width: 100%; }
 }
+/* the case file: paper with lines to tap, findings, stamp */
+.ab-akte { position: relative; display: grid; gap: 0.35rem; margin: 0.8rem 0; padding: 0.8rem; border: 1px solid #cfc7ad; border-radius: 4px; background: #fffdf2; color: #241c33; box-shadow: 0 2px 8px rgb(0 0 0 / 0.18); }
+.ab-spiel .ab-akte-kopf { margin: 0 0 0.3rem; padding-bottom: 0.4rem; border-bottom: 2px solid #241c33; font-weight: 750; }
+.ab-zeile { min-height: 2.75rem; padding: 0.4rem 0.7rem; font: inherit; line-height: 1.35; text-align: left; color: inherit; background: transparent; border: 1.5px dashed #a59d86; border-radius: 6px; cursor: pointer; }
+.ab-zeile:focus-visible { outline: 3px solid #4338ca; outline-offset: 1px; }
+.ab-zeile:disabled { color: inherit; opacity: 1; cursor: default; }
+@media (hover: hover) { .ab-zeile:not([aria-disabled]):enabled:hover { background: #fff3c4; } }
+.ab-zeile small { display: block; margin-top: 0.25rem; font-weight: 650; }
+.ab-zeile.spur { border: 2px solid #c0392b; background: #fdecea; }
+.ab-zeile.spur small { color: #97271b; }
+.ab-zeile.normal { border-style: solid; background: #eef3ee; }
+.ab-zeile.normal small { color: #2c5e30; }
+.ab-befund { margin: 0.5rem 0; padding: 0.55rem 0.9rem; border-left: 5px solid var(--ton); border-radius: 0 10px 10px 0; background: var(--ton-soft); }
+.ab-weg-pruefen:disabled { opacity: 0.5; cursor: default; }
+.ab-wege { margin-bottom: 0.9rem; }
+.ab-stempel-echt { background: #1f6b2a; border-color: #1f6b2a; }
+.ab-stempel-echt:hover { background: #185521; }
+.ab-stempel-fake { background: #b3261a; border-color: #b3261a; }
+.ab-stempel-fake:hover { background: #8f1d13; }
+.ab-stempel { position: absolute; right: 0.6rem; top: 45%; padding: 0.1rem 0.8rem; border: 5px solid; border-radius: 10px; background: rgb(255 253 242 / 0.82); font-size: 2.3rem; font-weight: 800; letter-spacing: 0.08em; transform: rotate(-12deg); animation: ab-stempeln 0.3s ease-in; }
+.ab-echt { color: #1f6b2a; }
+.ab-fake { color: #b3261a; }
+@keyframes ab-stempeln { from { opacity: 0; transform: rotate(-12deg) scale(2.4); } }
+@media (prefers-reduced-motion: reduce) { .ab-stempel { animation: none; } }
 /* the dice game */
 .ab-held { align-content: start; }
 .ab-kraefte { font-weight: 550; font-size: 0.85rem; line-height: 1.1; }

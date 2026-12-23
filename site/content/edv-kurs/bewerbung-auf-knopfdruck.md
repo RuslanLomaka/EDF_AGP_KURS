@@ -369,5 +369,6 @@ Firma in Excel eintragen, speichern, schließen. In Word mit **Vorschau Ergebnis
 **So geht es weiter**
 
 - Briefe als PDF verschicken: [Lektion 6 – Bewerbung per E-Mail](/edv-kurs/bewerbung-per-e-mail/)
+- Eine Anzeige klingt zu gut? Prüfen Sie die Firma, bevor Sie schreiben: [Lektion 7 – Echt oder Fake?](/edv-kurs/echt-oder-fake/)
 - Die Firma lädt Sie ein? Bereiten Sie sich vor: [Das Vorstellungsgespräch](/artikel/vorstellungsgespraech/)
 :::

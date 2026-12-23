@@ -270,7 +270,8 @@ runs it, `abenteuer-bilder.js` draws, `abenteuer-spiele.js` holds the tasks betw
   looks vary from game to game, and no single background makes up a large part of the cast.
 - Games so far: `small-talk-und-puenktlichkeit` (one day in an office, talks), `bildungssystem` (six places in one year; collect,
   catch, wire, cross a cycle path, side quests, epilogue), `bildungswege` (hard: three nights of a defence game in turns), `ausbildung-anerkennung-foerderung`
-  (hard: a fairy tale with dice, strengths, backpack and four endings).
+  (hard: a fairy tale with dice, strengths, backpack and four endings), `echt-oder-fake` (hard: a detective story in a harbour
+  town; case files with traces, checks and a stamp, three endings).
 
 How it is written: a ` ```abenteuer ` block holds one line,
 `datei: <slug>.abenteuer.yaml`; the file next to the article holds the content, `abenteuer_html` in `build.py` checks it.
@@ -288,6 +289,10 @@ How it is written: a ` ```abenteuer ` block holds one line,
   scene names `helfer`, `plan` (`[turn, row, kind]`), `wissen` and `stufe`. The page never tells before which helper fits; after
   a night it lists what got through and who would have helped. Rules are tested in `assets/verteidigung.test.js`: someone who
   knows the lesson should nearly always win, someone who guesses should not.
+- `art: akte` (`abenteuer-akte.js`): a case file. The player marks suspicious lines of a message or advert, checks the firm and stamps it
+  ECHT or FAKE. The scene has `kopf`, `echt` (true or false), 4 to 9 `zeilen` (`text`, `grund`, `spur: true` for a trace), 2 to 4
+  `wege` (`name`, `fund`), of which only `zeit` can be used, and `loesung`. Two points need the right stamp, one check and at most
+  one line wrong or missed. Rules are tested in `assets/akte.test.js`.
 - `art: wuerfeln` (`abenteuer-wuerfel.js`): rounds against somebody with a die of 20. Each of the 3 to 7 `runden` has `sagt`, three
   `wege` (`text`, `kraft`: mut, geduld or ordnung, `gut`: 2 right, 1 possible, 0 wrong; the better the answer, the lower the number
   needed), `hilft` (things from the backpack), `klappt`, `daneben` and `darum` (the reason, always shown). `kulisse`: wald, fluss, burg;
