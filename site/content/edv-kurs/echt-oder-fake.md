@@ -5,6 +5,7 @@ slug: echt-oder-fake
 nummer: 7
 dauer: "ca. 3 Stunden"
 worttipps: true
+standard: "2026-12-22"
 niveau: "Für alle"
 kurz: "Manche Jobangebote sind Betrug: Sie sollen Geld weiterleiten, Pakete annehmen oder Ihren Ausweis schicken. Sie lernen die Warnzeichen kennen und prüfen Anzeigen selbst: mit drei Schritten, mit KI-Prompts und in einem Detektivspiel."
 ziele:
@@ -251,7 +252,7 @@ Das passiert auch klugen Menschen: Die Betrüger sind Profis. Schämen Sie sich 
 5. Holen Sie sich Rat, zum Beispiel bei der **Verbraucherzentrale**. Ihr [Notfall-Check](https://www.verbraucherzentrale.de/jobscamming-was-tun-wenn-das-traumangebot-zur-falle-wird-110906) zeigt Ihnen Schritt für Schritt, was Sie tun können.
 :::
 
-**Sie haben Ihren Ausweis geschickt?** Dann prüfen Sie in den nächsten Monaten: Kommen Rechnungen, Mahnungen oder Briefe von einer fremden Bank? Bei der **Schufa** können Sie kostenlos fragen, welche Daten und Verträge dort zu Ihrem Namen gespeichert sind. Das Wort dafür ist „Datenkopie“.
+**Sie haben Ihren Ausweis geschickt?** Dann prüfen Sie in den nächsten Monaten: Kommen Rechnungen, Mahnungen oder Briefe von einer fremden Bank? Bei der [Schufa](https://www.meineschufa.de/de/datenkopie) können Sie kostenlos fragen, welche Daten und Verträge dort zu Ihrem Namen gespeichert sind. Das Wort dafür ist „Datenkopie“.
 
 **Eine Anzeige gegen Sie?** Gehen Sie sofort zu einer Rechtsanwältin oder einem Rechtsanwalt. Sagen Sie bei der Polizei nichts zum Fall, bevor Sie beraten sind. Dieses Recht haben alle Menschen, die beschuldigt werden.
 
@@ -280,7 +281,7 @@ erklaerung: "Erst stoppen, dann die Beweise sichern, dann Bank und Polizei. Bank
 - **So läuft es:** zu zweit an einem Gerät. Vor jedem Stempel müssen sich beide einig sein. Gemeinsam an der Tafel geht es auch: Alle heben die Hand für ECHT oder FAKE.
 - **Punkte:** Zwei Punkte gibt es nur, wenn der Stempel stimmt, die Firma geprüft ist und höchstens ein Fehler passiert. Wer alle Zeilen antippt, verliert.
 - **Acht Dinge** haben ein Geheimnis: im Büro Pinnwand und Kühlschrank, am Hafen Bank und Fahrrad, im Haus Brett und Briefkästen, in der Firma der Kopierer, im Lagerhaus das Regal oben links.
-- **Drei Nebenaufgaben:** Frau Adlers Lupe, Fietes Fischbrötchen, Frau Hoppes Schlüssel. Wer alle schafft und alle Beweise findet, sieht das beste von drei Enden.
+- **Drei Nebenaufgaben:** im Büro bei Mila (Lupe), am Hafen bei Kapitän Olsen (Fischbrötchen, abzugeben bei Frau Adler am Schluss), im Haus bei Frau Hoppe (Schlüssel). Wer eine blaue Frage sieht, spricht die Person **vor** der Hauptaufgabe an. Wer alle schafft und alle Beweise findet, sieht das beste von drei Enden.
 - **Typisches Problem:** Viele stempeln Arjuns Anzeige als FAKE, weil ein Tippfehler darin ist. Genau das ist der Lernmoment.
 - **Frage an die Gruppe:** „Welcher Fall war der schwerste?“ – Meistens der letzte: **Die Firma war echt, aber die Anzeige nicht.**
 :::
@@ -326,7 +327,7 @@ karten:
   - text: "„Küchenhilfe ab sofort. Rufen Sie an oder fragen Sie im Restaurant nach Herrn Rossi.“"
     tipp: "Prüfen und bewerben: Das Restaurant gibt es, Sie können hingehen."
   - text: "„Mein Cousin schickt dir Geld. Hebst du es ab und gibst es mir? Du bist doch mein Freund!“"
-    tipp: "Finger weg: Auch Bekannte darf man das ablehnen. Ihr Konto ist nur für Sie."
+    tipp: "Finger weg: Auch bei guten Bekannten dürfen Sie Nein sagen. Ihr Konto ist nur für Sie."
   - text: "„Wir freuen uns auf das Gespräch! Bitte bringen Sie Lebenslauf und Zeugnisse mit.“"
     tipp: "Prüfen und bewerben: Genau das braucht eine echte Firma."
   - text: "„Nach 20 Likes haben Sie 12 Euro verdient. Zahlen Sie 100 Euro ein, dann bekommen Sie 400.“"
@@ -585,6 +586,7 @@ Sie sind Beweise. Bank und Polizei können damit besser helfen. Machen Sie Scree
 - [Impressum: Was muss darin stehen?](https://www.ihk-muenchen.de/ratgeber/recht/internetrecht/impressum/) (IHK für München und Oberbayern)
 - [Handelsregister](https://www.handelsregister.de/) (Gemeinsames Registerportal der Länder)
 - [Mindestlohn: 13,90 Euro](https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-steigt-2391010) (Bundesregierung)
+- [Schufa-Auskunft: So bekommen Sie die kostenlose Datenkopie](https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/schufa-auskunft-so-verlangen-sie-auskunft-bei-schufa-co-12756) (Verbraucherzentrale)
 - [Sperr-Notruf 116 116](https://www.sperr-notruf.de/)
 - [Steuerliche Identifikationsnummer](https://www.bzst.de/DE/Privatpersonen/SteuerlicheIdentifikationsnummer/steuerlicheidentifikationsnummer_node.html) (Bundeszentralamt für Steuern)
 

@@ -14,7 +14,7 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
   const helfen = d.nebenaufgaben || [];
 
   const gefunden = new Set(), geholfen = new Set();
-  const umsehen = async ort => {  // discoveries and side quests of the place we are in
+  const umsehen = async (ort, bei) => {  // discoveries and side quests of the place we are in; not with the person of the scene (bei)
     for (const e of d.entdeckungen.filter(x => x.ort === ort && !gefunden.has(x.name))) {
       gefunden.add(e.name);
       await tippe(e.bei);
@@ -24,7 +24,7 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
     }
     const wer = id => d.personen.find(x => x.id === id);
     for (const q of helfen) {
-      if (wer(q.von).ort === ort && !geholfen.has(q.id)) {
+      if (wer(q.von).ort === ort && q.von !== bei && !geholfen.has(q.id)) {
         geholfen.add(q.id);
         await tippe(wer(q.von).steht);
         await p.getByRole('button', { name: 'Ich helfe gern!' }).click({ timeout: 12000 });
@@ -35,7 +35,7 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
           await weiterspielen();
         }
       }
-      if (wer(q.an).ort === ort && geholfen.has(q.id) && !geholfen.has(q.id + '!')) {
+      if (wer(q.an).ort === ort && q.an !== bei && geholfen.has(q.id) && !geholfen.has(q.id + '!')) {
         geholfen.add(q.id + '!');
         await tippe(wer(q.an).steht);
         await p.getByText('Geholfen! ' + q.titel).waitFor({ timeout: 9000 });
@@ -132,7 +132,7 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
   for (let n = 0; id !== 'ende' && n < 40; n++) {
     const s = d.szenen.find(x => x.id === id);
     await vorher(p, s, d);
-    if (entdecke) await umsehen(s.ort);
+    if (entdecke) await umsehen(s.ort, s.bei);
     const an = s.art ? feld.getByRole('button', { name: 'Los geht’s!' }) : p.locator('.ab-antwort').first();
     await feld.locator('.ab-knopf').first().click();
     for (let i = 0; i < 80 && !(await an.isVisible()); i++) {  // on the way: cross the lanes, as often as it takes

@@ -1,0 +1,234 @@
+# Translations of echt-oder-fake.md, made by computer. The German text is the original.
+# kurz: one line per point of "Kurz gesagt". plus: the tips with a star. spiel: per scene of the game [task, rule, phrase].
+uk:
+  kurz:
+    - "Шахраї за допомогою фальшивих вакансій шукають людей, які пересилатимуть для них гроші чи посилки або надішлють їм своє посвідчення особи."
+    - "Хто погоджується, часто втрачає власні гроші й навіть може отримати заяву в поліцію через відмивання грошей."
+    - "Тривожні ознаки: багато грошей за малу роботу, немає фірми, контакт лише через месенджер, посвідчення наперед, тиск."
+    - "Бездоганна німецька нічого не доводить: зі ШІ шахраї теж пишуть без помилок."
+    - "Якщо сумніваєтеся: нічого не надсилайте, перевірте фірму, перепитайте. Телефонуйте за номером зі справжнього сайту."
+    - "Уже сталося? Нічого не видаляйте. Негайно подзвоніть у банк і подайте заяву в поліцію."
+    - "Не все є шахрайством: у детективній грі Ви вчитеся розпізнавати й справжні вакансії."
+  plus:
+    t-agent: "Фальшива робота має багато назв: менеджер платежів, довірчий агент, координатор проєктів або «Financial Agent». Що гарніше звучить посада, то уважніше читайте, що Ви маєте робити."
+    t-ident: "Банки справді перевіряють нових клієнтів через відео. Це називається Video-Ident-Verfahren. Це нормально, якщо Ви самі хочете відкрити рахунок. Для заявки на роботу це завжди тривожна ознака."
+    t-lohn: "Порахуйте: 2 години 5 днів на тиждень – це приблизно 43 години на місяць. Вийшло б майже 70 євро за годину. Мінімальна зарплата – 13,90 євро (2026) і 14,60 євро (із січня 2027 року)."
+    t-fehler: "І навпаки теж правда: маленька помилка ще не робить людину шахраєм. Інакше підозрілим був би й не один лист від установи."
+    t-impressum: "Його майже завжди видно в самому низу сайту, дрібним шрифтом. Скопіюйте адресу в застосунок із картами: там справді фірма – чи басейн?"
+    t-sperr: "Збережіть номер 116 116 у телефоні вже зараз. З німецького стаціонарного телефону дзвінок безкоштовний. Тримайте напоготові свій IBAN."
+  spiel:
+    start: ["У портовому місті зникають гроші, посилки й посвідчення. Усе завжди починається з пропозиції роботи. Сьогодні Ваша перша ніч у детективному бюро Адлер. Шукайте сліди, перевіряйте фірми й беріть правильну печатку: ECHT (справжнє) або FAKE (фальшиве). Але обережно: не все є шахрайством!"]
+    auftakt: ["Вечір понеділка, а в детективному бюро ще горить світло. Підійдіть до пані Адлер.", "Звертайте увагу на зміст, а не на мову: гроші, фірма, посвідчення й тиск видають шахрайство.", "Я хотів би / хотіла б спочатку перевірити пропозицію."]
+    sarah: ["Ваша перша справа вже лежить на столі.", "Пересилати гроші для інших – це ніколи не робота. Хто погоджується, може отримати заяву через відмивання грошей.", "Як називається Ваша фірма і де я можу її знайти?"]
+    konto: ["У порту йде дощ. Фіте продає там булочки з рибою й сьогодні має зовсім не веселий вигляд.", "Незнайомі гроші на Вашому рахунку? Не пересилайте й не витрачайте їх. Негайно подзвоніть у свій банк.", "На моєму рахунку є гроші, про які я нічого не знаю."]
+    tester: ["Фіте витягує з кишені ще одну записку. Вона пахне оселедцем.", "Ніколи не відкривайте рахунок «для тесту» й ніколи не показуйте на відео посвідчення заради роботи без договору.", "Своє посвідчення я покажу лише тоді, коли матиму договір."]
+    pakete: ["Наступний слід веде в житловий будинок. Підлоги майже не видно. Усюди посилки! Знайдіть пані Гоппе.", "Приймати й пересилати посилки для незнайомців – це не робота. Товари часто замовлені за вкраденими даними.", "Я не приймаю посилок для незнайомих людей."]
+    lagerjob: ["За посилками стоїть ще хтось: сусід Арджун. Він дивиться на Вас дуже недовірливо.", "Одруківка – не доказ. Якщо фірма вказує назву, адресу й звичайну зарплату, перевірте її та подавайте заявку.", "Я прочитав / прочитала Ваше оголошення. Місце ще вільне?"]
+    daten: ["Наступного ранку Ви йдете до фірми «Möwe & Meer». Запитайте у відділі кадрів.", "До договору: резюме та свідоцтва. Після договору: номер рахунку, податковий номер і номер соціального страхування.", "Дані мого рахунку Ви отримаєте після договору."]
+    doppel: ["Пані Сарі показує на свій екран. Щось там не так. Чи все-таки так?", "Шахраї використовують і назви справжніх фірм. Перепитайте за номером зі справжнього сайту.", "Добрий день, ця вакансія справді від Вас?"]
+    phantom: ["Чужа електронна адреса веде до старого складу. Там темно, хоч в око стрель. Десь пищать телефони. Знайдіть Фантома!", "Тиск – це тривожна ознака. Справжня пропозиція чинна й завтра, коли Ви все спокійно перевірите.", "Я не дозволю на себе тиснути."]
+    beweise: ["Увімкніть ліхтарик! Комісар Брандт уже тут.", "Нічого не видаляйте! Повідомлення, оголошення, номери рахунків і адреси – це докази. Зробіть їхні знімки екрана.", "У мене є знімки екрана всіх повідомлень."]
+    anzeige: ["Знову в детективному бюро. Там на Вас чекає Арджун. Він увесь червоний.", "Надіслали посвідчення? Збережіть докази й негайно подайте заяву. Соромитися нема чого: шахраї – професіонали.", "Я хочу подати заяву в поліцію."]
+ar:
+  kurz:
+    - "يبحث المحتالون بوظائف مزيفة عن أشخاص يحوّلون لهم المال أو الطرود، أو يرسلون إليهم بطاقة هويتهم."
+    - "من يشارك يخسر غالبًا ماله الخاص، وقد يتلقى حتى بلاغًا جنائيًا بسبب غسل الأموال."
+    - "علامات التحذير: مال كثير مقابل عمل قليل، لا توجد شركة، التواصل عبر تطبيق المراسلة فقط، طلب الهوية مسبقًا، الضغط."
+    - "اللغة الألمانية المثالية لا تثبت شيئًا: فالمحتالون أيضًا يكتبون بلا أخطاء بمساعدة الذكاء الاصطناعي."
+    - "عند الشك: لا ترسلوا شيئًا، تحققوا من الشركة، واسألوا. اتصلوا بالرقم الموجود على الموقع الحقيقي."
+    - "حدث الأمر بالفعل؟ لا تحذفوا شيئًا. اتصلوا فورًا بالبنك وقدّموا بلاغًا لدى الشرطة."
+    - "ليس كل شيء احتيالًا: في لعبة التحري تتدربون أيضًا على معرفة الوظائف الحقيقية."
+  plus:
+    t-agent: "للوظيفة المزيفة أسماء كثيرة: مدير مدفوعات، وكيل ائتماني، منسق مشاريع أو «Financial Agent». كلما كان اللقب أجمل، اقرؤوا بدقة أكبر ما المطلوب منكم."
+    t-ident: "البنوك تتحقق فعلًا من العملاء الجدد عبر الفيديو. يسمى ذلك Video-Ident-Verfahren. لا بأس به إذا أردتم أنتم فتح حساب. أما في طلب وظيفة فهو دائمًا علامة تحذير."
+    t-lohn: "احسبوا: ساعتان في 5 أيام أسبوعيًا تساوي نحو 43 ساعة في الشهر. أي ما يقارب 70 يورو في الساعة. الحد الأدنى للأجر هو 13,90 يورو (2026) و14,60 يورو (من يناير 2027)."
+    t-fehler: "والعكس صحيح أيضًا: خطأ صغير لا يجعل أحدًا محتالًا. وإلا لكانت بعض رسائل الدوائر الرسمية مشبوهة أيضًا."
+    t-impressum: "تجدونه غالبًا في أسفل الموقع تمامًا بخط صغير. انسخوا العنوان إلى تطبيق خرائط: هل توجد هناك شركة فعلًا، أم مسبح؟"
+    t-sperr: "احفظوا الرقم 116 116 في هاتفكم الآن. الاتصال من الهاتف الأرضي الألماني مجاني. جهّزوا رقم الآيبان (IBAN)."
+  spiel:
+    start: ["في مدينة الميناء تختفي أموال وطرود وبطاقات هوية. ويبدأ الأمر دائمًا بعرض عمل. اليوم ليلتكم الأولى في مكتب أدلر للتحري. ابحثوا عن الآثار، وتحققوا من الشركات، وخذوا الختم الصحيح: ECHT (حقيقي) أو FAKE (مزيف). لكن انتبهوا: ليس كل شيء احتيالًا!"]
+    auftakt: ["إنه مساء الاثنين، وما زال الضوء مضاءً في مكتب التحري. اذهبوا إلى السيدة أدلر.", "انتبهوا إلى المضمون لا إلى اللغة: المال والشركة والهوية والضغط تكشف الاحتيال.", "أريد أن أتحقق من العرض أولًا."]
+    sarah: ["قضيتكم الأولى موجودة على الطاولة.", "تحويل المال لأشخاص آخرين ليس وظيفة أبدًا. ومن يشارك قد يتلقى بلاغًا بسبب غسل الأموال.", "ما اسم شركتكم، وأين أجدها؟"]
+    konto: ["المطر يهطل في الميناء. يبيع فيته هناك شطائر السمك، ولا يبدو سعيدًا اليوم أبدًا.", "مال مجهول في حسابكم؟ لا تحوّلوه ولا تنفقوه. اتصلوا فورًا ببنككم.", "في حسابي مال لا أعرف مصدره."]
+    tester: ["يُخرج فيته ورقة أخرى من جيبه. رائحتها رنجة.", "لا تفتحوا أبدًا حسابًا «للتجربة»، ولا تُظهروا هويتكم في الفيديو من أجل وظيفة بلا عقد.", "لن أُظهر هويتي إلا عندما يكون لدي عقد."]
+    pakete: ["الأثر التالي يقود إلى مبنى سكني. الأرض لا تكاد تُرى. طرود في كل مكان! ابحثوا عن السيدة هوبه.", "استلام طرود للغرباء وإعادة إرسالها ليس وظيفة. غالبًا ما طُلبت البضائع ببيانات مسروقة.", "لا أستلم طرودًا لأشخاص غرباء."]
+    lagerjob: ["خلف الطرود يقف شخص آخر: الجار أرجون. ينظر إليكم بارتياب شديد.", "الخطأ المطبعي ليس دليلًا. إذا ذكرت الشركة اسمها وعنوانها وأجرًا عاديًا، فتحققوا منها وقدّموا طلبكم.", "قرأتُ إعلانكم. هل ما زالت الوظيفة شاغرة؟"]
+    daten: ["في صباح اليوم التالي تزورون شركة «Möwe & Meer». اسألوا في قسم شؤون الموظفين.", "قبل العقد: السيرة الذاتية والشهادات. بعد العقد: رقم الحساب والرقم الضريبي ورقم التأمين الاجتماعي.", "ستحصلون على بيانات حسابي بعد العقد."]
+    doppel: ["تشير السيدة ساري إلى شاشتها. هناك شيء غير صحيح. أم أنه صحيح؟", "يستخدم المحتالون أيضًا أسماء شركات حقيقية. اسألوا الشركة عبر الرقم الموجود على الموقع الحقيقي.", "مرحبًا، هل هذه الوظيفة منكم فعلًا؟"]
+    phantom: ["عنوان البريد الإلكتروني الغريب يقود إلى مستودع قديم. الظلام دامس. وفي مكان ما ترنّ هواتف. اعثروا على الشبح!", "الضغط علامة تحذير. العرض الحقيقي يبقى قائمًا غدًا أيضًا، بعد أن تتحققوا بهدوء.", "لن أسمح لأحد بالضغط عليّ."]
+    beweise: ["أضيئوا المصباح! المفتش براندت هنا.", "لا تحذفوا شيئًا! الرسائل والإعلانات وأرقام الحسابات والعناوين أدلة. التقطوا لها صورًا للشاشة.", "لدي لقطات شاشة لكل الرسائل."]
+    anzeige: ["العودة إلى مكتب التحري. أرجون ينتظركم هناك ووجهه أحمر تمامًا.", "أرسلتم هويتكم؟ احفظوا الأدلة وقدّموا بلاغًا فورًا. لا داعي للخجل: المحتالون محترفون.", "أريد تقديم بلاغ لدى الشرطة."]
+fa:
+  kurz:
+    - "کلاهبرداران با شغل‌های دروغین دنبال کسانی هستند که برایشان پول یا بسته بفرستند یا کارت شناسایی خود را برایشان ارسال کنند."
+    - "کسی که همکاری کند، اغلب پول خودش را از دست می‌دهد و حتی ممکن است به‌خاطر پول‌شویی از او شکایت شود."
+    - "نشانه‌های هشدار: پول زیاد برای کار کم، نبودن شرکت، تماس فقط با پیام‌رسان، خواستن کارت شناسایی از قبل، فشار."
+    - "آلمانیِ بی‌نقص چیزی را ثابت نمی‌کند: کلاهبرداران هم با هوش مصنوعی بدون غلط می‌نویسند."
+    - "اگر شک دارید: چیزی نفرستید، شرکت را بررسی کنید و بپرسید. به شماره‌ای زنگ بزنید که در وب‌سایت واقعی است."
+    - "اتفاق افتاده؟ چیزی را پاک نکنید. فوراً به بانک زنگ بزنید و نزد پلیس شکایت کنید."
+    - "همه چیز کلاهبرداری نیست: در بازی کارآگاهی تمرین می‌کنید که شغل‌های واقعی را هم بشناسید."
+  plus:
+    t-agent: "شغل دروغین نام‌های زیادی دارد: مدیر پرداخت، نماینده‌ی امانی، هماهنگ‌کننده‌ی پروژه یا «Financial Agent». هرچه عنوان زیباتر باشد، دقیق‌تر بخوانید که چه کاری باید بکنید."
+    t-ident: "بانک‌ها واقعاً مشتریان تازه را با ویدئو بررسی می‌کنند. نام آن Video-Ident-Verfahren است. اگر خودتان حساب می‌خواهید، اشکالی ندارد. اما برای درخواست کار همیشه نشانه‌ی هشدار است."
+    t-lohn: "حساب کنید: ۲ ساعت در ۵ روز هفته تقریباً ۴۳ ساعت در ماه می‌شود. یعنی نزدیک ۷۰ یورو در ساعت. حداقل دستمزد ۱۳٫۹۰ یورو (۲۰۲۶) و ۱۴٫۶۰ یورو (از ژانویه‌ی ۲۰۲۷) است."
+    t-fehler: "برعکسش هم درست است: یک غلط کوچک کسی را کلاهبردار نمی‌کند. وگرنه بعضی نامه‌های اداره‌ها هم مشکوک بود."
+    t-impressum: "تقریباً همیشه پایین‌ترین قسمت وب‌سایت و با خط ریز است. نشانی را در برنامه‌ی نقشه وارد کنید: آنجا واقعاً شرکتی هست یا یک استخر؟"
+    t-sperr: "شماره‌ی 116 116 را همین حالا در گوشی خود ذخیره کنید. تماس از تلفن ثابت آلمان رایگان است. شماره‌ی IBAN خود را آماده داشته باشید."
+  spiel:
+    start: ["در شهر بندری پول، بسته و کارت شناسایی ناپدید می‌شود. همیشه با یک پیشنهاد کار شروع می‌شود. امشب اولین شب شما در دفتر کارآگاهی آدلر است. دنبال سرنخ بگردید، شرکت‌ها را بررسی کنید و مُهر درست را بردارید: ECHT (واقعی) یا FAKE (دروغین). اما مراقب باشید: همه چیز کلاهبرداری نیست!"]
+    auftakt: ["دوشنبه‌شب است و چراغ دفتر کارآگاهی هنوز روشن است. نزد خانم آدلر بروید.", "به محتوا توجه کنید، نه به زبان: پول، شرکت، کارت شناسایی و فشار کلاهبرداری را لو می‌دهند.", "می‌خواهم اول پیشنهاد را بررسی کنم."]
+    sarah: ["اولین پرونده‌ی شما روی میز است.", "فرستادن پول برای دیگران هرگز شغل نیست. کسی که همکاری کند، ممکن است به‌خاطر پول‌شویی از او شکایت شود.", "نام شرکت شما چیست و کجا پیدایش کنم؟"]
+    konto: ["در بندر باران می‌بارد. فیته آنجا ساندویچ ماهی می‌فروشد و امروز اصلاً خوشحال به نظر نمی‌رسد.", "پول ناشناس در حساب شما؟ آن را نفرستید و خرج نکنید. فوراً به بانک خود زنگ بزنید.", "در حسابم پولی هست که نمی‌دانم از کجاست."]
+    tester: ["فیته کاغذ دیگری از جیبش بیرون می‌آورد. بوی شاه‌ماهی می‌دهد.", "هرگز «برای آزمایش» حساب باز نکنید و برای کاری بدون قرارداد، کارت شناسایی خود را در ویدئو نشان ندهید.", "کارت شناسایی‌ام را فقط وقتی نشان می‌دهم که قرارداد داشته باشم."]
+    pakete: ["سرنخ بعدی به یک ساختمان مسکونی می‌رسد. کف زمین تقریباً دیده نمی‌شود. همه جا بسته است! خانم هوپه را پیدا کنید.", "گرفتن و فرستادن بسته برای غریبه‌ها شغل نیست. کالاها اغلب با اطلاعات دزدیده‌شده سفارش داده شده‌اند.", "من برای غریبه‌ها بسته تحویل نمی‌گیرم."]
+    lagerjob: ["پشت بسته‌ها یک نفر دیگر هم ایستاده است: همسایه، آرجون. خیلی با بدگمانی به شما نگاه می‌کند.", "غلط تایپی مدرک نیست. اگر شرکت نام، نشانی و دستمزد معمولی را می‌نویسد، آن را بررسی کنید و درخواست بدهید.", "آگهی شما را خوانده‌ام. آیا این کار هنوز خالی است؟"]
+    daten: ["صبح روز بعد به شرکت «Möwe & Meer» می‌روید. در بخش کارکنان بپرسید.", "پیش از قرارداد: رزومه و مدارک. پس از قرارداد: شماره‌ی حساب، شماره‌ی مالیاتی و شماره‌ی بیمه‌ی اجتماعی.", "اطلاعات حسابم را پس از قرارداد می‌گیرید."]
+    doppel: ["خانم ساری به صفحه‌ی نمایشش اشاره می‌کند. چیزی آنجا درست نیست. یا شاید هست؟", "کلاهبرداران از نام شرکت‌های واقعی هم استفاده می‌کنند. با شماره‌ی وب‌سایت واقعی زنگ بزنید و بپرسید.", "سلام، آیا این آگهی کار واقعاً از شماست؟"]
+    phantom: ["نشانی ایمیل بیگانه به یک انبار قدیمی می‌رسد. تاریکِ تاریک است. جایی صدای گوشی‌ها می‌آید. شبح را پیدا کنید!", "فشار نشانه‌ی هشدار است. پیشنهاد واقعی فردا هم، بعد از بررسی آرام شما، پابرجاست.", "نمی‌گذارم کسی به من فشار بیاورد."]
+    beweise: ["چراغ‌قوه را روشن کنید! کمیسر برانت آمده است.", "چیزی را پاک نکنید! پیام‌ها، آگهی‌ها، شماره‌حساب‌ها و نشانی‌ها مدرک هستند. از آن‌ها عکس صفحه بگیرید.", "از همه‌ی پیام‌ها عکس صفحه دارم."]
+    anzeige: ["دوباره در دفتر کارآگاهی. آرجون آنجا منتظر شماست. صورتش کاملاً سرخ شده است.", "کارت شناسایی فرستاده‌اید؟ مدارک را نگه دارید و فوراً شکایت کنید. خجالت ندارد: کلاهبرداران حرفه‌ای هستند.", "می‌خواهم نزد پلیس شکایت کنم."]
+tr:
+  kurz:
+    - "Dolandırıcılar sahte işlerle, kendileri için para veya paket gönderecek ya da kimliğini yollayacak insanlar arar."
+    - "Bunu yapan kişi çoğu zaman kendi parasını kaybeder ve hakkında kara para aklamadan suç duyurusu bile yapılabilir."
+    - "Uyarı işaretleri: az işe çok para, ortada firma yok, yalnızca mesajlaşma uygulamasından iletişim, önceden kimlik isteme, baskı."
+    - "Kusursuz Almanca hiçbir şeyi kanıtlamaz: Yapay zekâyla dolandırıcılar da hatasız yazar."
+    - "Şüphedeyseniz: hiçbir şey göndermeyin, firmayı kontrol edin, sorun. Gerçek web sitesindeki numarayı arayın."
+    - "Oldu bile mi? Hiçbir şeyi silmeyin. Hemen bankayı arayın ve polise suç duyurusunda bulunun."
+    - "Her şey dolandırıcılık değil: Dedektif oyununda gerçek işleri tanımayı da öğrenirsiniz."
+  plus:
+    t-agent: "Sahte işin çok adı vardır: ödeme yöneticisi, emanet temsilcisi, proje koordinatörü veya “Financial Agent”. Unvan ne kadar güzelse, ne yapmanız gerektiğini o kadar dikkatli okuyun."
+    t-ident: "Bankalar yeni müşterileri gerçekten videoyla kontrol eder. Buna Video-Ident-Verfahren denir. Kendiniz hesap açmak istiyorsanız sorun yok. İş başvurusunda ise her zaman bir uyarı işaretidir."
+    t-lohn: "Hesaplayın: haftada 5 gün 2 saat, ayda yaklaşık 43 saat eder. Bu, saatte neredeyse 70 avro olurdu. Asgari ücret 13,90 avro (2026), Ocak 2027’den itibaren 14,60 avrodur."
+    t-fehler: "Tersi de doğru: Küçük bir hata kimseyi dolandırıcı yapmaz. Yoksa resmî dairelerden gelen bazı mektuplar da şüpheli olurdu."
+    t-impressum: "Neredeyse her zaman sitenin en altında, küçük yazıyla bulunur. Adresi bir harita uygulamasına kopyalayın: Orada gerçekten bir firma mı var, yoksa bir yüzme havuzu mu?"
+    t-sperr: "116 116’yı şimdi telefonunuza kaydedin. Almanya’da sabit hattan arama ücretsizdir. IBAN’ınızı hazır tutun."
+  spiel:
+    start: ["Liman kentinde para, paket ve kimlikler kayboluyor. Her şey hep bir iş teklifiyle başlıyor. Bugün Adler dedektiflik bürosunda ilk geceniz. İzleri arayın, firmaları kontrol edin ve doğru damgayı seçin: ECHT (gerçek) veya FAKE (sahte). Ama dikkat: Her şey dolandırıcılık değil!"]
+    auftakt: ["Pazartesi akşamı, dedektiflik bürosunda ışık hâlâ yanıyor. Adler Hanım’ın yanına gidin.", "Dile değil, içeriğe bakın: Para, firma, kimlik ve baskı dolandırıcılığı ele verir.", "Teklifi önce kontrol etmek istiyorum."]
+    sarah: ["İlk dosyanız masada bile.", "Başkaları için para göndermek asla bir iş değildir. Bunu yapan hakkında kara para aklamadan suç duyurusu yapılabilir.", "Firmanızın adı ne ve onu nerede bulabilirim?"]
+    konto: ["Limanda yağmur yağıyor. Fiete orada balık ekmek satıyor ve bugün hiç neşeli görünmüyor.", "Hesabınızda bilmediğiniz bir para mı var? Göndermeyin, harcamayın. Hemen bankanızı arayın.", "Hesabımda nereden geldiğini bilmediğim para var."]
+    tester: ["Fiete cebinden bir kâğıt daha çıkarıyor. Ringa balığı kokuyor.", "Asla “test için” hesap açmayın ve sözleşmesiz bir iş için videoda kimliğinizi göstermeyin.", "Kimliğimi ancak sözleşmem olunca gösteririm."]
+    pakete: ["Sonraki iz bir apartmana götürüyor. Yer neredeyse görünmüyor. Her yer paket! Hoppe Hanım’ı bulun.", "Yabancılar için paket alıp göndermek iş değildir. Ürünler çoğu zaman çalıntı bilgilerle sipariş edilmiştir.", "Yabancılar için paket almıyorum."]
+    lagerjob: ["Paketlerin arkasında biri daha duruyor: komşu Arjun. Size çok kuşkulu bakıyor.", "Yazım hatası kanıt değildir. Firma adını, adresini ve normal bir ücreti yazıyorsa onu kontrol edin ve başvurun.", "İlanınızı okudum. İş hâlâ boş mu?"]
+    daten: ["Ertesi sabah “Möwe & Meer” firmasına gidiyorsunuz. Personel bölümünde sorun.", "Sözleşmeden önce: özgeçmiş ve belgeler. Sözleşmeden sonra: hesap numarası, vergi numarası ve sosyal sigorta numarası.", "Hesap bilgilerimi sözleşmeden sonra alırsınız."]
+    doppel: ["Sari Hanım ekranını gösteriyor. Orada bir şey doğru değil. Yoksa doğru mu?", "Dolandırıcılar gerçek firmaların adlarını da kullanır. Gerçek web sitesindeki numarayı arayıp sorun.", "İyi günler, bu iş ilanı gerçekten sizin mi?"]
+    phantom: ["Yabancı e-posta adresi eski bir depoya götürüyor. Zifiri karanlık. Bir yerlerde telefonlar ötüyor. Hayaleti bulun!", "Baskı bir uyarı işaretidir. Gerçek bir teklif, siz rahatça kontrol ettikten sonra yarın da geçerlidir.", "Bana baskı yapılmasına izin vermem."]
+    beweise: ["El fenerini açın! Komiser Brandt geldi.", "Hiçbir şeyi silmeyin! Mesajlar, ilanlar, hesap numaraları ve adresler kanıttır. Ekran görüntülerini alın.", "Bütün mesajların ekran görüntüleri bende var."]
+    anzeige: ["Yeniden dedektiflik bürosundasınız. Arjun orada sizi bekliyor. Yüzü kıpkırmızı.", "Kimliğinizi mi gönderdiniz? Kanıtları saklayın ve hemen suç duyurusunda bulunun. Utanacak bir şey yok: Dolandırıcılar profesyoneldir.", "Suç duyurusunda bulunmak istiyorum."]
+bg:
+  kurz:
+    - "С фалшиви работни места измамниците търсят хора, които да препращат за тях пари или пратки или да им изпратят личната си карта."
+    - "Който участва, често губи собствени пари и дори може да получи жалба в полицията за пране на пари."
+    - "Предупредителни знаци: много пари за малко работа, няма фирма, контакт само през месинджър, лична карта предварително, натиск."
+    - "Перфектният немски не доказва нищо: с ИИ и измамниците пишат без грешки."
+    - "Ако се съмнявате: не изпращайте нищо, проверете фирмата, попитайте. Обадете се на номера от истинския уебсайт."
+    - "Вече се е случило? Не изтривайте нищо. Веднага се обадете на банката и подайте жалба в полицията."
+    - "Не всичко е измама: в детективската игра се упражнявате да разпознавате и истинските работни места."
+  plus:
+    t-agent: "Фалшивата работа има много имена: мениджър плащания, доверителен агент, координатор на проекти или „Financial Agent“. Колкото по-красиво звучи титлата, толкова по-внимателно четете какво трябва да правите."
+    t-ident: "Банките наистина проверяват новите клиенти по видео. Това се нарича Video-Ident-Verfahren. То е в реда на нещата, ако сами искате сметка. При кандидатстване за работа винаги е предупредителен знак."
+    t-lohn: "Пресметнете: 2 часа в 5 дни от седмицата са около 43 часа на месец. Това биха били почти 70 евро на час. Минималната заплата е 13,90 евро (2026) и 14,60 евро (от януари 2027)."
+    t-fehler: "Важи и обратното: малка грешка още не прави никого измамник. Иначе и някои писма от службите биха били подозрителни."
+    t-impressum: "Почти винаги е най-долу на уебсайта, с дребен шрифт. Копирайте адреса в приложение с карти: там наистина ли има фирма – или плувен басейн?"
+    t-sperr: "Запазете 116 116 в телефона си още сега. От немски стационарен телефон обаждането е безплатно. Дръжте IBAN-а си подръка."
+  spiel:
+    start: ["В пристанищния град изчезват пари, пратки и лични карти. Винаги започва с предложение за работа. Днес е първата Ви нощ в детективското бюро „Адлер“. Търсете следи, проверявайте фирми и вземете правилния печат: ECHT (истинско) или FAKE (фалшиво). Но внимавайте: не всичко е измама!"]
+    auftakt: ["Понеделник вечер е, а в детективското бюро още свети. Отидете при г-жа Адлер.", "Гледайте съдържанието, а не езика: пари, фирма, лична карта и натиск издават измамата.", "Искам първо да проверя предложението."]
+    sarah: ["Първият Ви случай вече е на масата.", "Да препращате пари за други никога не е работа. Който участва, може да получи жалба за пране на пари.", "Как се казва Вашата фирма и къде мога да я намеря?"]
+    konto: ["На пристанището вали. Фите продава там хлебчета с риба и днес съвсем не изглежда весел.", "Непознати пари в сметката Ви? Не ги препращайте и не ги харчете. Веднага се обадете на банката си.", "В сметката ми има пари, които не познавам."]
+    tester: ["Фите вади още една бележка от джоба си. Мирише на херинга.", "Никога не откривайте сметка „за тест“ и никога не показвайте на видео личната си карта за работа без договор.", "Ще покажа личната си карта едва когато имам договор."]
+    pakete: ["Следващата следа води в жилищна сграда. Подът почти не се вижда. Навсякъде пратки! Намерете г-жа Хопе.", "Да приемате и препращате пратки за непознати не е работа. Стоките често са поръчани с откраднати данни.", "Не приемам пратки за непознати."]
+    lagerjob: ["Зад пратките стои още някой: съседът Арджун. Гледа Ви много недоверчиво.", "Печатната грешка не е доказателство. Ако фирмата посочва име, адрес и нормална заплата, проверете я и кандидатствайте.", "Прочетох обявата Ви. Свободно ли е още мястото?"]
+    daten: ["На следващата сутрин отивате във фирма „Möwe & Meer“. Попитайте в отдел „Персонал“.", "Преди договора: автобиография и свидетелства. След договора: номер на сметка, данъчен номер и осигурителен номер.", "Данните за сметката ми ще получите след договора."]
+    doppel: ["Г-жа Сари сочи екрана си. Там нещо не е наред. Или все пак е?", "Измамниците използват и имена на истински фирми. Попитайте на номера от истинския уебсайт.", "Добър ден, това място наистина ли е от Вас?"]
+    phantom: ["Чуждият имейл адрес води до стар склад. Тъмно е като в рог. Някъде пиукат телефони. Намерете Фантома!", "Натискът е предупредителен знак. Истинското предложение важи и утре, когато спокойно сте проверили.", "Няма да позволя да ме притискат."]
+    beweise: ["Включете фенерчето! Комисар Брандт е тук.", "Не изтривайте нищо! Съобщения, обяви, номера на сметки и адреси са доказателства. Направете им снимки на екрана.", "Имам снимки на екрана на всички съобщения."]
+    anzeige: ["Отново в детективското бюро. Арджун Ви чака там. Лицето му е съвсем червено.", "Изпратихте личната си карта? Запазете доказателствата и веднага подайте жалба. Няма от какво да се срамувате: измамниците са професионалисти.", "Искам да подам жалба."]
+ro:
+  kurz:
+    - "Cu locuri de muncă false, escrocii caută oameni care să trimită mai departe bani sau colete pentru ei ori să le trimită actul de identitate."
+    - "Cine participă pierde adesea bani proprii și poate primi chiar o plângere penală pentru spălare de bani."
+    - "Semne de avertizare: mulți bani pentru puțină muncă, nicio firmă, contact doar prin mesagerie, act de identitate cerut în avans, presiune."
+    - "Germana perfectă nu dovedește nimic: cu IA, și escrocii scriu fără greșeli."
+    - "Dacă aveți îndoieli: nu trimiteți nimic, verificați firma, întrebați. Sunați la numărul de pe site-ul adevărat."
+    - "S-a întâmplat deja? Nu ștergeți nimic. Sunați imediat la bancă și depuneți plângere la poliție."
+    - "Nu totul este înșelătorie: în jocul cu detectivi exersați să recunoașteți și locurile de muncă adevărate."
+  plus:
+    t-agent: "Jobul fals are multe nume: manager de plăți, agent fiduciar, coordonator de proiect sau „Financial Agent”. Cu cât sună titlul mai frumos, cu atât citiți mai atent ce trebuie să faceți."
+    t-ident: "Băncile chiar verifică clienții noi prin video. Se numește Video-Ident-Verfahren. Este în regulă dacă dumneavoastră doriți un cont. La o candidatură pentru un job este întotdeauna un semn de avertizare."
+    t-lohn: "Calculați: 2 ore în 5 zile pe săptămână înseamnă cam 43 de ore pe lună. Ar fi aproape 70 de euro pe oră. Salariul minim este de 13,90 euro (2026) și 14,60 euro (din ianuarie 2027)."
+    t-fehler: "Și invers este adevărat: o mică greșeală nu face pe nimeni escroc. Altfel ar fi suspecte și unele scrisori de la autorități."
+    t-impressum: "Îl găsiți aproape mereu chiar în josul site-ului, cu litere mici. Copiați adresa într-o aplicație de hărți: chiar este acolo o firmă – sau o piscină?"
+    t-sperr: "Salvați acum 116 116 în telefon. Din rețeaua fixă germană apelul este gratuit. Țineți IBAN-ul la îndemână."
+  spiel:
+    start: ["În orașul-port dispar bani, colete și acte de identitate. Totul începe mereu cu o ofertă de muncă. Astăzi este prima dumneavoastră noapte la biroul de detectivi Adler. Căutați urme, verificați firme și luați ștampila corectă: ECHT (adevărat) sau FAKE (fals). Dar atenție: nu totul este înșelătorie!"]
+    auftakt: ["Este luni seara, iar la biroul de detectivi încă arde lumina. Mergeți la doamna Adler.", "Fiți atenți la conținut, nu la limbă: banii, firma, actul de identitate și presiunea trădează înșelătoria.", "Aș vrea să verific mai întâi oferta."]
+    sarah: ["Primul dumneavoastră caz este deja pe masă.", "A trimite mai departe bani pentru alții nu este niciodată un job. Cine participă poate primi o plângere pentru spălare de bani.", "Cum se numește firma dumneavoastră și unde o găsesc?"]
+    konto: ["În port plouă. Fiete vinde acolo chifle cu pește și astăzi nu pare deloc vesel.", "Bani necunoscuți în contul dumneavoastră? Nu îi trimiteți mai departe, nu îi cheltuiți. Sunați imediat la bancă.", "În contul meu sunt bani pe care nu îi cunosc."]
+    tester: ["Fiete mai scoate un bilet din buzunar. Miroase a hering.", "Nu deschideți niciodată un cont „de test” și nu vă arătați niciodată actul de identitate în video pentru un job fără contract.", "Îmi arăt actul de identitate abia când am un contract."]
+    pakete: ["Următoarea urmă duce într-un bloc. Podeaua abia se vede. Peste tot colete! Căutați-o pe doamna Hoppe.", "A primi și a trimite mai departe colete pentru necunoscuți nu este un job. Marfa este adesea comandată cu date furate.", "Nu primesc colete pentru necunoscuți."]
+    lagerjob: ["În spatele coletelor mai stă cineva: vecinul Arjun. Vă privește foarte neîncrezător.", "O greșeală de scriere nu este o dovadă. Dacă firma își spune numele, adresa și un salariu normal, verificați-o și candidați.", "V-am citit anunțul. Postul mai este liber?"]
+    daten: ["A doua zi dimineață mergeți la firma „Möwe & Meer”. Întrebați la departamentul de personal.", "Înainte de contract: CV și certificate. După contract: numărul de cont, codul fiscal și numărul de asigurare socială.", "Datele contului meu le primiți după contract."]
+    doppel: ["Doamna Sari arată spre ecranul ei. Ceva nu este în regulă acolo. Sau totuși este?", "Escrocii folosesc și nume de firme adevărate. Întrebați la numărul de pe site-ul adevărat.", "Bună ziua, postul acesta este într-adevăr de la dumneavoastră?"]
+    phantom: ["Adresa de e-mail străină duce la un depozit vechi. Este întuneric beznă. Undeva piuie telefoane. Găsiți-l pe Fantomă!", "Presiunea este un semn de avertizare. O ofertă adevărată este valabilă și mâine, după ce ați verificat în liniște.", "Nu mă las pus / pusă sub presiune."]
+    beweise: ["Aprindeți lanterna! Comisarul Brandt este aici.", "Nu ștergeți nimic! Mesajele, anunțurile, numerele de cont și adresele sunt dovezi. Faceți capturi de ecran.", "Am capturi de ecran cu toate mesajele."]
+    anzeige: ["Înapoi la biroul de detectivi. Arjun vă așteaptă acolo. Este roșu ca focul la față.", "Ați trimis actul de identitate? Păstrați dovezile și depuneți imediat plângere. Nimeni nu trebuie să se rușineze: escrocii sunt profesioniști.", "Vreau să depun plângere."]
+pl:
+  kurz:
+    - "Oszuści szukają przez fałszywe oferty pracy ludzi, którzy będą dla nich przekazywać pieniądze lub paczki albo wyślą im swój dowód."
+    - "Kto się na to zgodzi, często traci własne pieniądze, a nawet może zostać zgłoszony na policję za pranie pieniędzy."
+    - "Znaki ostrzegawcze: dużo pieniędzy za mało pracy, brak firmy, kontakt tylko przez komunikator, dowód z góry, presja."
+    - "Perfekcyjny niemiecki niczego nie dowodzi: dzięki AI oszuści też piszą bez błędów."
+    - "W razie wątpliwości: nic nie wysyłać, sprawdzić firmę, zapytać. Proszę dzwonić pod numer z prawdziwej strony internetowej."
+    - "Już się stało? Niczego nie usuwać. Proszę natychmiast zadzwonić do banku i złożyć zawiadomienie na policji."
+    - "Nie wszystko jest oszustwem: w grze detektywistycznej ćwiczą Państwo także rozpoznawanie prawdziwych ofert."
+  plus:
+    t-agent: "Fałszywa praca ma wiele nazw: menedżer płatności, agent powierniczy, koordynator projektu albo „Financial Agent”. Im ładniej brzmi stanowisko, tym dokładniej warto czytać, co trzeba robić."
+    t-ident: "Banki naprawdę sprawdzają nowych klientów przez wideo. Nazywa się to Video-Ident-Verfahren. To w porządku, jeśli sami chcą Państwo założyć konto. Przy staraniu się o pracę to zawsze znak ostrzegawczy."
+    t-lohn: "Policzmy: 2 godziny przez 5 dni w tygodniu to około 43 godziny w miesiącu. Dałoby to prawie 70 euro za godzinę. Płaca minimalna to 13,90 euro (2026) i 14,60 euro (od stycznia 2027)."
+    t-fehler: "Działa to też w drugą stronę: mały błąd nie robi jeszcze z nikogo oszusta. Inaczej podejrzany byłby i niejeden list z urzędu."
+    t-impressum: "Prawie zawsze jest na samym dole strony, małym drukiem. Proszę skopiować adres do aplikacji z mapami: czy naprawdę jest tam firma – czy basen?"
+    t-sperr: "Proszę już teraz zapisać 116 116 w telefonie. Z niemieckiego telefonu stacjonarnego połączenie jest bezpłatne. Proszę mieć pod ręką swój IBAN."
+  spiel:
+    start: ["W portowym mieście znikają pieniądze, paczki i dowody. Zawsze zaczyna się od oferty pracy. Dziś jest Państwa pierwsza noc w biurze detektywistycznym Adler. Proszę szukać śladów, sprawdzać firmy i wziąć właściwą pieczątkę: ECHT (prawdziwe) lub FAKE (fałszywe). Ale uwaga: nie wszystko jest oszustwem!"]
+    auftakt: ["Jest poniedziałkowy wieczór, a w biurze detektywistycznym wciąż pali się światło. Proszę podejść do pani Adler.", "Proszę zwracać uwagę na treść, nie na język: pieniądze, firma, dowód i presja zdradzają oszustwo.", "Chciałbym / Chciałabym najpierw sprawdzić tę ofertę."]
+    sarah: ["Pierwsza sprawa leży już na stole.", "Przekazywanie pieniędzy dla innych to nigdy nie jest praca. Kto się zgodzi, może zostać zgłoszony za pranie pieniędzy.", "Jak nazywa się Państwa firma i gdzie ją znajdę?"]
+    konto: ["W porcie pada deszcz. Fiete sprzedaje tam bułki z rybą i wcale nie wygląda dziś wesoło.", "Nieznane pieniądze na koncie? Nie przesyłać dalej, nie wydawać. Proszę natychmiast zadzwonić do swojego banku.", "Na moim koncie są pieniądze, których nie znam."]
+    tester: ["Fiete wyciąga z kieszeni jeszcze jedną kartkę. Pachnie śledziem.", "Nigdy nie otwierać konta „na próbę” i nigdy nie pokazywać dowodu na wideo dla pracy bez umowy.", "Dowód pokażę dopiero wtedy, gdy będę mieć umowę."]
+    pakete: ["Następny ślad prowadzi do bloku. Podłogi prawie nie widać. Wszędzie paczki! Proszę znaleźć panią Hoppe.", "Odbieranie i odsyłanie paczek dla obcych to nie praca. Towary są często zamówione na skradzione dane.", "Nie przyjmuję paczek dla obcych."]
+    lagerjob: ["Za paczkami stoi ktoś jeszcze: sąsiad Arjun. Patrzy na Państwa bardzo nieufnie.", "Literówka to nie dowód. Jeśli firma podaje nazwę, adres i normalną płacę, proszę ją sprawdzić i się zgłosić.", "Czytałem / Czytałam Państwa ogłoszenie. Czy to miejsce jest jeszcze wolne?"]
+    daten: ["Następnego ranka idą Państwo do firmy „Möwe & Meer”. Proszę zapytać w dziale kadr.", "Przed umową: życiorys i świadectwa. Po umowie: numer konta, numer podatkowy i numer ubezpieczenia społecznego.", "Dane mojego konta dostaną Państwo po podpisaniu umowy."]
+    doppel: ["Pani Sari pokazuje na swój ekran. Coś się tam nie zgadza. A może jednak?", "Oszuści używają też nazw prawdziwych firm. Proszę zapytać pod numerem z prawdziwej strony.", "Dzień dobry, czy ta oferta naprawdę jest od Państwa?"]
+    phantom: ["Obcy adres e-mail prowadzi do starego magazynu. Jest ciemno choć oko wykol. Gdzieś piszczą telefony. Proszę znaleźć Fantoma!", "Presja to znak ostrzegawczy. Prawdziwa oferta jest aktualna i jutro, gdy wszystko spokojnie Państwo sprawdzą.", "Nie dam na siebie naciskać."]
+    beweise: ["Włączyć latarkę! Komisarz Brandt już jest.", "Niczego nie usuwać! Wiadomości, ogłoszenia, numery kont i adresy to dowody. Proszę zrobić ich zrzuty ekranu.", "Mam zrzuty ekranu wszystkich wiadomości."]
+    anzeige: ["Znów w biurze detektywistycznym. Arjun tam na Państwa czeka. Jest cały czerwony na twarzy.", "Dowód wysłany? Zabezpieczyć dowody oszustwa i od razu złożyć zawiadomienie. Nie ma się czego wstydzić: oszuści to zawodowcy.", "Chcę złożyć zawiadomienie na policji."]
+ku:
+  kurz:
+    - "Sextekar bi karên derewîn li mirovan digerin ku ji bo wan pere an pakêtan bişînin an jî nasnameya xwe ji wan re bişînin."
+    - "Yê ku beşdar dibe, gelek caran pereyê xwe winda dike û dikare heta ji ber spîkirina pereyan giliyek li ser were kirin."
+    - "Nîşanên hişyariyê: pereyekî zêde ji bo karekî kêm, şîrket tune, têkilî tenê bi mesajan, nasname ji berê ve, zext."
+    - "Almaniya bêkêmasî tiştekî îspat nake: bi zekaya sûnî sextekar jî bê şaşî dinivîsin."
+    - "Heke guman hebe: tiştekî neşînin, şîrketê kontrol bikin, bipirsin. Li hejmara ji malpera rastîn bigerin."
+    - "Jixwe qewimî? Tiştekî jê nebin. Tavilê li bankê bigerin û li cem polîs gilî bikin."
+    - "Her tişt sextekarî nîne: di lîstika dedektîfan de hûn hîn dibin ku karên rastîn jî nas bikin."
+  plus:
+    t-agent: "Navên karê derewîn gelek in: rêveberê dayînan, nûnerê emanetê, koordînatorê projeyê an «Financial Agent». Nav çiqas xweştir be, ewqas bi baldarî bixwînin ka hûn ê çi bikin."
+    t-ident: "Bank bi rastî jî mişteriyên nû bi vîdyoyê kontrol dikin. Navê wê Video-Ident-Verfahren e. Heke hûn bi xwe hesabekî bixwazin, ev normal e. Lê ji bo serlêdana kar ew her tim nîşana hişyariyê ye."
+    t-lohn: "Hesab bikin: 2 saet di 5 rojên hefteyê de dibe nêzîkî 43 saet di mehê de. Ew ê bibûya hema hema 70 euro ji bo saetekê. Mûçeyê herî kêm 13,90 euro (2026) û 14,60 euro (ji çileya 2027an) ye."
+    t-fehler: "Berevajiyê wê jî rast e: şaşiyeke biçûk kesî nake sextekar. Na, wê hin nameyên daîreyan jî bi guman bûna."
+    t-impressum: "Hûn wê hema hema her tim li jêra malperê, bi tîpên biçûk dibînin. Navnîşanê têxin sepaneke nexşeyê: li wir bi rastî şîrketek heye – an hewzeke avjeniyê?"
+    t-sperr: "116 116 niha di telefona xwe de tomar bikin. Ji telefona sabît a Almanyayê gerîn belaş e. IBANa xwe amade bikin."
+  spiel:
+    start: ["Li bajarê benderê pere, pakêt û nasname winda dibin. Her tim bi pêşniyareke kar dest pê dike. Îro şeva we ya yekem e li buroya dedektîfan a Adler. Li şopan bigerin, şîrketan kontrol bikin û mohra rast hilbijêrin: ECHT (rastîn) an FAKE (derewîn). Lê baldar bin: her tişt sextekarî nîne!"]
+    auftakt: ["Êvara duşemê ye û li buroya dedektîfan hê ronahî heye. Herin cem Adler Xanimê.", "Li naverokê binêrin, ne li zimên: pere, şîrket, nasname û zext sextekariyê eşkere dikin.", "Ez dixwazim pêşî pêşniyarê kontrol bikim."]
+    sarah: ["Doza we ya yekem jixwe li ser maseyê ye.", "Şandina pereyan ji bo kesên din qet ne kar e. Yê ku beşdar bibe, dikare ji ber spîkirina pereyan were gilîkirin.", "Navê şîrketa we çi ye û ez wê li ku bibînim?"]
+    konto: ["Li benderê baran dibare. Fiete li wir nanê bi masî difiroşe û îro qet kêfxweş xuya nake.", "Pereyê nenas di hesabê we de? Neşînin û xerc nekin. Tavilê li banka xwe bigerin.", "Di hesabê min de pere heye ku ez nizanim ji ku ye."]
+    tester: ["Fiete kaxezeke din ji berîka xwe derdixe. Bêhna masiyê ringa jê tê.", "Qet hesabekî «ji bo ceribandinê» venekin û ji bo karekî bê peyman nasnameya xwe di vîdyoyê de nîşan nedin.", "Ez nasnameya xwe tenê wê gavê nîşan didim ku peymana min hebe."]
+    pakete: ["Şopa din ber bi avahiyeke niştecihbûnê ve diçe. Erd hema hema xuya nake. Li her derê pakêt! Hoppe Xanimê bibînin.", "Wergirtin û şandina pakêtan ji bo biyaniyan ne kar e. Tişt gelek caran bi daneyên dizî hatine xwestin.", "Ez ji bo biyaniyan pakêtan wernagirim."]
+    lagerjob: ["Li pişt pakêtan kesek din jî heye: cîran Arjun. Ew bi gumaneke mezin li we dinêre.", "Şaşiyeke nivîsînê ne delîl e. Heke şîrket nav, navnîşan û mûçeyekî normal binivîse, wê kontrol bikin û serlêdanê bikin.", "Min îlana we xwend. Ma kar hê vala ye?"]
+    daten: ["Sibeha din hûn diçin şîrketa «Möwe & Meer». Li beşa karmendan bipirsin.", "Berî peymanê: CV û belge. Piştî peymanê: hejmara hesabê, hejmara bacê û hejmara sîgorteya civakî.", "Hûn ê daneyên hesabê min piştî peymanê bistînin."]
+    doppel: ["Sari Xanim ekrana xwe nîşan dide. Tiştek li wir ne rast e. An rast e?", "Sextekar navên şîrketên rastîn jî bi kar tînin. Li hejmara ji malpera rastîn bigerin û bipirsin.", "Rojbaş, ma ev kar bi rastî ji we ye?"]
+    phantom: ["Navnîşana e-nameyê ya biyanî ber bi embareke kevn ve diçe. Tarîtiyeke reş e. Li derekê dengê telefonan tê. Xeyaletê bibînin!", "Zext nîşana hişyariyê ye. Pêşniyareke rastîn sibê jî derbasdar e, piştî ku we bi aramî kontrol kir.", "Ez nahêlim ku kes zextê li min bike."]
+    beweise: ["Fenerê vêxin! Komîser Brandt li vir e.", "Tiştekî jê nebin! Peyam, îlan, hejmarên hesaban û navnîşan delîl in. Wêneyên ekranê jê bigirin.", "Wêneyên ekranê yên hemû peyaman li cem min in."]
+    anzeige: ["Dîsa li buroya dedektîfan. Arjun li wir li benda we ye. Rûyê wî sor bûye.", "We nasname şand? Delîlan biparêzin û tavilê gilî bikin. Şerm tune: sextekar profesyonel in.", "Ez dixwazim gilî bikim."]

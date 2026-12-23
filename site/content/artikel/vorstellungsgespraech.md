@@ -370,6 +370,8 @@ Viele Firmen machen das erste Gespräch **per Video** oder **am Telefon**. Berei
 - **Am Telefon:** Stehen Sie auf und lächeln Sie – man hört es an der Stimme.
 - **Verbindung weg?** Ruhig bleiben, sich neu einwählen oder anrufen: „Entschuldigung, die Verbindung war kurz weg.“
 
+**Vorsicht bei Ausweis und App:** Sollen Sie im Video Ihren Ausweis zeigen oder „zum Test“ ein Konto eröffnen? Dann ist es kein echtes Vorstellungsgespräch. Wie Sie falsche Angebote erkennen, üben Sie in der Lektion [Echt oder Fake?](/edv-kurs/echt-oder-fake/)
+
 ## Nach dem Gespräch {#danach}
 
 - **Notizen machen:** Welche Fragen kamen? Was lief gut? Was möchte ich beim nächsten Mal besser machen?

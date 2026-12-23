@@ -13,24 +13,24 @@ ende:
     - {titel: "Das Phantom ist entwischt", text: "Es fehlen Beweise. Das Phantom geht durch die Hintertür und heißt ab morgen „Sabrina von der Traumjob GmbH“. Frau Adler legt eine neue Akte an. Sie schreibt darauf: „Fortsetzung folgt.“", tipp: "Sichern Sie beim nächsten Mal im Lagerhaus alle Beweise."}
 nebenaufgaben:
   - id: lupe
-    von: adler
+    von: mila
     titel: "Die Lupe von Frau Adler"
-    bitte: "„Ohne Lupe bin ich nur eine alte Frau mit Hut. Und jetzt ist sie weg! Suchen Sie bitte mit? Leider sehe ich nichts. Mir fehlt ja die Lupe.“"
-    wartet: "„Sie muss hier im Büro sein. Fragen Sie nicht den Kater. Er redet nur mit seinem Anwalt.“"
+    bitte: "„Psst! Ich sollte die Lupe von Frau Adler putzen“, flüstert Mila. „Jetzt ist die Lupe sehr sauber. Und sehr weg. Suchen Sie bitte mit?“"
+    wartet: "„Sie muss hier im Büro sein. Der Kater weiß etwas. Aber er redet nur mit seinem Anwalt.“"
     ding: "Eine Lupe"
     bild: lupe
     bei: [16, 7]
     fund: "Die Lupe liegt auf dem Boden. Daran kleben schwarze Haare. Der Kater schaut sehr lange aus dem Fenster. Bringen Sie die Lupe zurück."
-    dank: "„Meine Lupe!“ Frau Adler schaut Sie damit an. Ihr Auge ist jetzt so groß wie ein Teller. „Ja. Sie sind echt.“"
+    dank: "„Sie haben mein Praktikum gerettet!“ Mila schaut Sie durch die Lupe an. Ihr Auge ist jetzt so groß wie ein Teller. „Ja. Sie sind echt.“"
   - id: broetchen
-    von: fiete
+    von: olsen
     an: adler
     titel: "Fischbrötchen für das Büro"
-    bitte: "„Nehmen Sie Frau Adler ein Päckchen mit? Zwei Fischbrötchen. Eins für sie und eins für den Kater. Der Kater bekommt das größere, sonst schreibt er schlechte Bewertungen.“"
+    bitte: "„Nehmen Sie Frau Adler ein Päckchen von Fiete und mir mit? Zwei Fischbrötchen. Eins für sie und eins für den Kater. Der Kater bekommt das größere, sonst schreibt er schlechte Bewertungen.“"
     wartet: "„Frau Adler sitzt oben in ihrem Büro. Bitte nicht unterwegs aufessen!“"
     ding: "Ein Päckchen mit Fischbrötchen"
     bild: paket
-    dank: "„Von Fiete? Das Paket nehme ich an“, sagt Frau Adler. „Den Absender kenne ich seit 30 Jahren.“ Der Kater ist schon fertig mit seinem. Und mit ihrem."
+    dank: "„Von Fiete und dem Kapitän? Das Paket nehme ich an“, sagt Frau Adler. „Die Absender kenne ich seit 30 Jahren.“ Der Kater ist schon fertig mit seinem. Und mit ihrem."
   - id: schluessel
     von: hoppe
     titel: "Der Schlüssel im Paketberg"
@@ -149,6 +149,8 @@ helden:
 personen:
   - {id: adler, ort: buero, name: "Frau Adler", rolle: "Detektivin, 71", steht: [6, 3], treff: [7, 3], blick: rechts, nebenbei: ["„Ich war 38 Jahre beim Finanzamt. Ich höre es, wenn eine Zahl lügt.“", "„Der Hut ist wichtig. Ohne Hut fragen mich alle nach dem Weg.“"], aussehen: {haut: "#f3cdb4", haar: "#e4e6ee", frisur: dutt, brille: true, hemd: "#5b2a4a", hose: "#2f3550", jacke: "#b79b6c"}}
   - {id: fiete, ort: hafen, name: "Fiete", rolle: "verkauft Fischbrötchen", steht: [8, 3], treff: [8, 5], blick: unten, nebenbei: ["„Fischbrötchen, 4 Euro. Mit Ehrlichkeit. Zwiebeln kosten extra.“", "„Sarah hat ein Herz hinter meinen Namen gemacht. Das macht meine Bank nie.“"], aussehen: {haut: "#f0bf9f", haar: "#d8a441", frisur: kurz, bart: true, hemd: "#1d4ed8", hose: "#2f3550", jacke: "#fef3c7"}}
+  - {id: mila, ort: buero, name: "Mila", rolle: "Praktikantin, 17", steht: [11, 3], treff: [11, 4], blick: links, nebenbei: ["„Ich darf noch nicht ermitteln. Ich darf ablegen. Von A bis Z. Gerade bin ich bei B wie Betrug.“", "„Frau Adler liest E-Mails nur auf Papier. Ich drucke alles aus.“"], aussehen: {haut: "#f3cdb4", haar: "#7a3f1d", frisur: lang, hemd: "#0f766e", hose: "#2f3550"}}
+  - {id: olsen, ort: hafen, name: "Kapitän Olsen", rolle: "Rentner, fährt nur noch Tretboot", steht: [5, 5], treff: [6, 5], blick: rechts, nebenbei: ["„Ich kenne alle Meere. Und alle Ausreden.“", "„Mir wollte jemand einen Job als Kapitän geben. Ohne Schiff. Aber mit meiner IBAN!“"], aussehen: {haut: "#eebd9a", haar: "#e4e6ee", frisur: kurz, bart: true, hemd: "#e8ecf4", hose: "#1f2937", jacke: "#1e3a5f"}}
   - {id: hoppe, ort: flur, name: "Frau Hoppe", rolle: "Rentnerin mit 43 Paketen", steht: [8, 5], treff: [9, 5], blick: rechts, nebenbei: "„Der Paketbote und ich sagen jetzt du.“", aussehen: {haut: "#f1c9a5", haar: "#a9adba", frisur: locken, hemd: "#db2777", hose: "#4a4038"}}
   - {id: arjun, ort: flur, name: "Arjun", rolle: "Nachbar, sucht einen Nebenjob", steht: [13, 4], treff: [12, 4], blick: links, nebenbei: ["„Ich traue nur noch meiner Zimmerpflanze.“", "„Gestern hat mir jemand einen guten Morgen gewünscht. Was wollte der?“"], aussehen: {haut: "#a8703f", haar: "#1f191c", frisur: kurz, brille: true, hemd: "#65a30d", hose: "#2f4b7a"}}
   - {id: sari, ort: firma, name: "Frau Sari", rolle: "Personalabteilung", steht: [9, 4], treff: [10, 4], blick: rechts, nebenbei: "„Unser Kaffee hat eine schlechte Bewertung. Sie ist leider echt.“", aussehen: {haut: "#e5b78f", haar: "#5a2e22", frisur: lang, hemd: "#0369a1", hose: "#2f3550"}}
@@ -160,7 +162,7 @@ stufen:
   - {ab: 14, name: "Ermittler", text: "Frau Adler hat Ihren Namen an die Bürotür geschrieben. Mit Bleistift, aber immerhin."}
   - {ab: 19, name: "Meisterdetektiv", text: "Sie erkennen Betrug, und Sie erkennen auch die echten Jobs. Das ist die schwerere Kunst. Frau Adler zieht den Hut."}
 szenen:
-  - id: start
+  - id: auftakt
     bei: adler
     uhr: "19:00"
     auftrag: "Es ist Montagabend, und im Detektivbüro brennt noch Licht. Gehen Sie zu Frau Adler."
