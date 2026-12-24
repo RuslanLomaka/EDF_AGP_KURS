@@ -119,7 +119,7 @@ Lesen Sie die Tabelle Zeile für Zeile mit der Gruppe. Fragen Sie bei jeder Zeil
 
 - Sie brauchen **Internet** und ein **Google-Konto**.
 - Ihre Dateien liegen **bei Google**, einer Firma in den USA. Private Daten wie Ausweis, Gesundheit oder Kontodaten gehören dort nicht hin.
-- Word hat **mehr Funktionen**, zum Beispiel für den Serienbrief.
+- Word hat **mehr Funktionen**, zum Beispiel für den Serienbrief. Den üben Sie in der Lektion [Bewerbung auf Knopfdruck](/edv-kurs/bewerbung-auf-knopfdruck/).
 - Viele Firmen arbeiten mit **Word**. Für Bewerbungen schicken Sie darum meistens ein **PDF**.
 
 ::: info

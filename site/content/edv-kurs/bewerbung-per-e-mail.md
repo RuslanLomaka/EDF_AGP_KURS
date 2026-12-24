@@ -62,7 +62,7 @@ Wichtig: Im Kurs werden **keine echten Unterlagen** hochgeladen. Wir üben mit d
 
 - **An:** die E-Mail-Adresse aus der Stellenanzeige. Kopieren Sie sie, dann gibt es keinen Tippfehler.
 - **Betreff:** „Bewerbung als …“ und die Kennziffer der Stelle, wenn es eine gibt.
-- **Text:** eine Anrede mit Namen, 3 bis 5 kurze Sätze, ein Gruß und Ihre Telefonnummer. Das ausführliche Anschreiben steckt im PDF.
+- **Text:** eine Anrede mit Namen, 3 bis 5 kurze Sätze, ein Gruß und Ihre Telefonnummer. Das ausführliche Anschreiben steckt im PDF. Wie Sie gute eigene Sätze dafür finden, steht in der Lektion [Bewerbung auf Knopfdruck](/edv-kurs/bewerbung-auf-knopfdruck/#eigener-text).
 - **Anhang:** **ein** PDF mit Anschreiben, Lebenslauf und Zeugnissen, höchstens **5 MB** groß.
 - **Ihre Absender-Adresse:** am besten Vorname.Nachname@… – keine Spitznamen.
 

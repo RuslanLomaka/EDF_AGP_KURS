@@ -1,0 +1,210 @@
+# Translations of bewerbung-auf-knopfdruck.md, made by computer. The German text is the original.
+# kurz: one line per point of "Kurz gesagt". plus: the tips with a star. spiel: per scene of the game [task, rule, phrase].
+uk:
+  kurz:
+    - "Те, що в кожному листі однакове – Ваше ім’я, Ваша адреса, прощання – Ви пишете один раз у Word."
+    - "Те, що змінюється – фірма, адреса, контактна особа, посада – стоїть в Excel, один рядок на фірму."
+    - "Word бере дані з Excel і робить із них готові листи. Це називається Serienbrief (серійний лист)."
+    - "Автоматично з’являються лише адреса, тема й звертання. Два-три речення для кожної фірми Ви пишете самі."
+    - "Перевірте кожен лист у попередньому перегляді, перш ніж надсилати."
+  plus:
+    t-strg: "«Strg» означає «Steuerung» (керування). Багато хто каже «String» або «Strong». Комп’ютер розуміє всіх, якщо натиснути правильну клавішу."
+    t-plz: "01067 – поштовий індекс у Дрездені. Індекси з нулем на початку є на сході Німеччини, наприклад також у Лейпцигу й Котбусі. Саме там заявки без нуля в небезпеці."
+    t-feld: "Знаки « » не можна просто надрукувати самому. Тоді це лише схоже на поле, але залишається порожнім. Справжнє поле стає сірим, коли на нього натиснути."
+    t-hiermit: "Так радить і Федеральне агентство з праці. Речення не хибне, але нудне: про те, що Ви подаєте заявку, вже сказано в темі листа."
+    t-email: "Адреса на кшталт partytiger99, можливо, чесна, але вона приходить раніше за Ваше резюме. Нова серйозна адреса нічого не коштує й готова за п’ять хвилин."
+    t-kosten: "Спочатку заява, потім марки: хто спершу платить, а питає пізніше, грошей не отримає. Бракує ще якогось чека? Його можна донести пізніше."
+  spiel:
+    start: ["О 22-й годині вирушає останній поштовий поїзд. На борту: 100 листів, яких ще ніхто не написав. О 6-й вони мають бути готові. Ідіть від вагона до вагона й запустіть велику машину для листів!"]
+    "abfahrt": ["На колії 9 дощ. Біля поїзда чекає начальниця поїзда, пані Штурм. Підійдіть до неї.", "Серійний лист складається з двох частин: списку й шаблону. Разом із них виходить багато листів.", "Я хочу написати серійний лист."]
+    "anders": ["Поїзд їде! У першому вагоні панує порядок: усюди списки. Знайдіть майстра списків Ферхата.", "У список Excel входить те, що змінюється: фірма, адреса, контактна особа, посада. Один рядок – одна фірма.", "Кожна фірма отримує власний рядок."]
+    "null": ["Ферхат щось шукає під столом. Він у відчаї.", "Зберігайте поштовий індекс як текст. Інакше нуль на початку зникне, і лист, можливо, не дійде.", "Будь ласка, встановіть для стовпця формат «Текст»."]
+    "felder": ["У другому вагоні пахне чорнилом. Між столами стоїть поет листів Валентин.", "Поле на кшталт «Firma» – це заповнювач. Word бере вміст зі стовпця з такою самою назвою.", "У цьому місці ще бракує поля."]
+    "anfang": ["Валентин ходить вагоном туди й сюди. Йому ще бракує першого речення.", "Адреса й звертання з’являються автоматично. Речення посередині Ви пишете для кожної фірми самі.", "Ваша фірма мені подобається, бо Ви самі печете."]
+    "knoepfe": ["У третьому вагоні темно, хоч в око стрель. Десь тут стоїть велика машина для листів. Знайдіть механіка Зофію.", "Порядок у Word: вибрати одержувачів, вставити поля, перевірити попередній перегляд, завершити.", "Де знайти вкладку «Sendungen»?"]
+    "pruefen": ["Машина викидає перші рядки. Зофія швидко кличе Вас до себе.", "Перевірте кожен лист у попередньому перегляді: нуль в індексі, пробіли, звертання, жодних дужок.", "Спершу я перевірю попередній перегляд."]
+    "mappe": ["У вагоні-ресторані пахне супом. У кухаря Кофі проблема з підлогою.", "Заявка на роботу здебільшого має три частини: супровідний лист, резюме та копії свідоцтв.", "Мої свідоцтва Ви знайдете в додатку."]
+    "ziel": ["Кінцева станція! Випав сніг. Пані Клеє з пекарні «Sonnenkorn» уже чекає на свою пошту.", "Ніколи не надсилайте всюди той самий текст. Два-три речення лише для цієї фірми мають велике значення.", "Цю частину я написав / написала лише для Вас."]
+    "neu": ["Пані Штурм біжить крізь сніг. Вона махає папірцем.", "Нова вакансія? Додайте один рядок в Excel, збережіть і створіть у Word лише цей один лист.", "Мені потрібен лише один новий лист."]
+ar:
+  kurz:
+    - "ما يتكرر في كل رسالة – اسمكم وعنوانكم والتحية الختامية – تكتبونه مرة واحدة في Word."
+    - "وما يتغير – الشركة والعنوان وجهة الاتصال والوظيفة – يكون في Excel، سطر واحد لكل شركة."
+    - "يأخذ Word البيانات من Excel ويصنع منها رسائل جاهزة. هذا يسمى Serienbrief (رسالة متسلسلة)."
+    - "تأتي تلقائيًا فقط العناوين والموضوع والمخاطبة. أما جملتان أو ثلاث لكل شركة فتكتبونها بأنفسكم."
+    - "راجعوا كل رسالة في المعاينة قبل إرسالها."
+  plus:
+    t-strg: "«Strg» تعني «Steuerung» أي التحكم. كثيرون يقولون «String» أو «Strong». الحاسوب يفهم الجميع ما دمتم تضغطون الزر الصحيح."
+    t-plz: "01067 رمز بريدي في دريسدن. الرموز التي تبدأ بصفر موجودة في شرق ألمانيا، مثلًا أيضًا في لايبزيغ وكوتبوس. هناك بالذات تكون الطلبات بلا صفر في خطر."
+    t-feld: "لا يمكن كتابة العلامتين « » بأنفسكم. عندها يبدو الأمر كحقل فقط ويبقى فارغًا. الحقل الحقيقي يصبح رماديًا عند النقر عليه."
+    t-hiermit: "هذا ما تنصح به أيضًا وكالة العمل الاتحادية. الجملة ليست خاطئة لكنها مملة: فتقديمكم للوظيفة مذكور أصلًا في سطر الموضوع."
+    t-email: "عنوان مثل partytiger99 قد يكون صادقًا، لكنه يصل قبل سيرتكم الذاتية. عنوان جديد وجاد لا يكلف شيئًا ويجهز في خمس دقائق."
+    t-kosten: "الطلب أولًا ثم الطوابع: من يدفع أولًا ويسأل لاحقًا لا يسترد المال. ينقصكم إيصال؟ يمكنكم تقديمه لاحقًا."
+  spiel:
+    start: ["في الساعة 22 ينطلق آخر قطار بريد. على متنه 100 رسالة لم يكتبها أحد بعد. يجب أن تكون جاهزة في الساعة 6. انتقلوا من عربة إلى عربة وشغّلوا آلة الرسائل الكبيرة!"]
+    "abfahrt": ["المطر يهطل على الرصيف 9. بجانب القطار تنتظر رئيسة القطار السيدة شتورم. اذهبوا إليها.", "تتكون الرسالة المتسلسلة من جزأين: قائمة ونموذج. ومنهما معًا تنتج رسائل كثيرة.", "أريد أن أكتب رسالة متسلسلة."]
+    "anders": ["القطار يسير! في العربة الأولى يسود النظام: قوائم في كل مكان. ابحثوا عن خبير القوائم فرهات.", "في قائمة Excel يوضع ما يتغير: الشركة والعنوان وجهة الاتصال والوظيفة. كل سطر شركة واحدة.", "كل شركة تحصل على سطر خاص بها."]
+    "null": ["يبحث فرهات عن شيء تحت الطاولة. يبدو يائسًا.", "احفظوا الرمز البريدي كنص. وإلا يختفي الصفر في البداية، وقد لا تصل الرسالة.", "من فضلكم، اجعلوا تنسيق العمود نصًا."]
+    "felder": ["في العربة الثانية رائحة حبر. بين المكاتب يقف شاعر الرسائل فالنتين.", "الحقل مثل «Firma» عنصر نائب. يأخذ Word المحتوى من العمود الذي يحمل الاسم نفسه.", "هنا ما زال ينقص حقل."]
+    "anfang": ["يمشي فالنتين ذهابًا وإيابًا في العربة. ما زالت تنقصه الجملة الأولى.", "العنوان والمخاطبة يأتيان تلقائيًا. أما الجمل في الوسط فتكتبونها لكل شركة بأنفسكم.", "تعجبني شركتكم لأنكم تخبزون بأنفسكم."]
+    "knoepfe": ["العربة الثالثة مظلمة تمامًا. في مكان ما هنا تقف آلة الرسائل الكبيرة. ابحثوا عن عاملة الآلة صوفيا.", "الترتيب في Word: اختيار المستلمين، إدراج الحقول، مراجعة المعاينة، الإنهاء.", "أين أجد علامة التبويب «Sendungen»؟"]
+    "pruefen": ["الآلة تقذف الأسطر الأولى. تلوّح لكم صوفيا كي تأتوا بسرعة.", "راجعوا كل رسالة في المعاينة: الصفر في الرمز البريدي، المسافات، المخاطبة، ولا أقواس متبقية.", "أراجع المعاينة أولًا."]
+    "mappe": ["تفوح رائحة الحساء في عربة المطعم. لدى الطباخ كوفي مشكلة مع أرضيته.", "يتكون طلب الوظيفة غالبًا من ثلاثة أجزاء: رسالة التقديم والسيرة الذاتية ونسخ من الشهادات.", "تجدون شهاداتي في المرفقات."]
+    "ziel": ["المحطة الأخيرة! لقد تساقط الثلج. السيدة كليه من مخبز «Sonnenkorn» تنتظر بريدها.", "لا ترسلوا أبدًا النص نفسه إلى الجميع. جملتان أو ثلاث لهذه الشركة وحدها تصنع الفرق.", "كتبتُ هذا الجزء لكم وحدكم."]
+    "neu": ["تركض السيدة شتورم في الثلج وتلوّح بورقة.", "وظيفة جديدة؟ أضيفوا سطرًا في Excel، احفظوا، وأنشئوا في Word هذه الرسالة فقط.", "أحتاج إلى رسالة جديدة واحدة فقط."]
+fa:
+  kurz:
+    - "آنچه در هر نامه یکسان است – نام شما، نشانی شما، جمله‌ی پایانی – را یک بار در Word می‌نویسید."
+    - "آنچه تغییر می‌کند – شرکت، نشانی، شخص رابط، شغل – در Excel است، برای هر شرکت یک سطر."
+    - "Word اطلاعات را از Excel می‌گیرد و نامه‌های آماده می‌سازد. به این Serienbrief (نامه‌ی سری) می‌گویند."
+    - "فقط نشانی، موضوع و خطاب خودکار می‌آیند. دو تا سه جمله را برای هر شرکت خودتان می‌نویسید."
+    - "هر نامه را پیش از فرستادن در پیش‌نمایش بررسی کنید."
+  plus:
+    t-strg: "«Strg» یعنی «Steuerung» (کنترل). خیلی‌ها می‌گویند «String» یا «Strong». کامپیوتر همه را می‌فهمد، اگر کلید درست را فشار دهید."
+    t-plz: "01067 یک کد پستی در درسدن است. کدهای پستی با صفر در آغاز در شرق آلمان هستند، مثلاً در لایپزیگ و کوتبوس هم. درست همان‌جا درخواست‌های بدون صفر در خطرند."
+    t-feld: "علامت‌های « » را نمی‌توان خودتان تایپ کنید. آن وقت فقط شبیه فیلد است و خالی می‌ماند. فیلد واقعی با کلیک خاکستری می‌شود."
+    t-hiermit: "آژانس فدرال کار هم همین را توصیه می‌کند. جمله غلط نیست، اما خسته‌کننده است: اینکه درخواست می‌دهید، از قبل در موضوع آمده است."
+    t-email: "نشانی‌ای مثل partytiger99 شاید صادقانه باشد، اما پیش از رزومه‌ی شما می‌رسد. یک نشانی تازه و جدی رایگان است و در پنج دقیقه آماده می‌شود."
+    t-kosten: "اول درخواست، بعد تمبر: کسی که اول پول می‌دهد و بعد می‌پرسد، پولش را پس نمی‌گیرد. رسیدی کم است؟ می‌توانید بعداً بیاورید."
+  spiel:
+    start: ["ساعت ۲۲ آخرین قطار پستی راه می‌افتد. در آن ۱۰۰ نامه است که هنوز کسی ننوشته. ساعت ۶ باید آماده باشند. از واگن به واگن بروید و ماشین بزرگ نامه را راه بیندازید!"]
+    "abfahrt": ["در سکوی ۹ باران می‌بارد. کنار قطار رئیس قطار، خانم اشتورم، منتظر است. نزد او بروید.", "نامه‌ی سری دو بخش دارد: یک فهرست و یک الگو. با هم نامه‌های زیادی می‌سازند.", "می‌خواهم یک نامه‌ی سری بنویسم."]
+    "anders": ["قطار راه افتاد! در واگن اول نظم برقرار است: همه جا فهرست. استاد فهرست، فرهات، را پیدا کنید.", "در فهرست Excel چیزی می‌آید که تغییر می‌کند: شرکت، نشانی، شخص رابط، شغل. هر سطر یک شرکت است.", "هر شرکت یک سطر جداگانه می‌گیرد."]
+    "null": ["فرهات زیر میز دنبال چیزی می‌گردد. درمانده به نظر می‌رسد.", "کد پستی را به‌صورت متن ذخیره کنید. وگرنه صفر اول ناپدید می‌شود و شاید نامه نرسد.", "لطفاً قالب ستون را متن کنید."]
+    "felder": ["در واگن دوم بوی جوهر می‌آید. میان میزها شاعر نامه‌ها، والنتین، ایستاده است.", "فیلدی مثل «Firma» یک جانگه‌دار است. Word محتوا را از ستونی با همان نام می‌آورد.", "اینجا هنوز یک فیلد کم است."]
+    "anfang": ["والنتین در واگن بالا و پایین می‌رود. هنوز جمله‌ی اول را ندارد.", "نشانی و خطاب خودکار می‌آیند. جمله‌های وسط را برای هر شرکت خودتان می‌نویسید.", "شرکت شما را دوست دارم، چون خودتان می‌پزید."]
+    "knoepfe": ["واگن سوم تاریکِ تاریک است. جایی اینجا ماشین بزرگ نامه ایستاده. مسئول ماشین، زوفیا، را پیدا کنید.", "ترتیب در Word: انتخاب گیرنده‌ها، گذاشتن فیلدها، بررسی پیش‌نمایش، پایان دادن.", "زبانه‌ی «Sendungen» را کجا پیدا کنم؟"]
+    "pruefen": ["ماشین اولین سطرها را بیرون می‌اندازد. زوفیا با عجله شما را صدا می‌زند.", "هر نامه را در پیش‌نمایش بررسی کنید: صفر کد پستی، فاصله‌ها، خطاب، و هیچ کروشه‌ای نمانده باشد.", "اول پیش‌نمایش را بررسی می‌کنم."]
+    "mappe": ["در واگن رستوران بوی سوپ می‌آید. کوفیِ آشپز با کف واگنش مشکل دارد.", "درخواست کار معمولاً سه بخش دارد: نامه‌ی درخواست، رزومه و کپی مدارک.", "مدارک من را در پیوست می‌بینید."]
+    "ziel": ["ایستگاه آخر! برف باریده است. خانم کله از نانوایی «Sonnenkorn» منتظر نامه‌اش است.", "هرگز همه جا یک متن نفرستید. دو یا سه جمله فقط برای این شرکت تفاوت را می‌سازد.", "این بخش را فقط برای شما نوشته‌ام."]
+    "neu": ["خانم اشتورم در برف می‌دود و کاغذی تکان می‌دهد.", "شغل تازه؟ یک سطر در Excel وارد کنید، ذخیره کنید و در Word فقط همین یک نامه را بسازید.", "فقط یک نامه‌ی تازه لازم دارم."]
+tr:
+  kurz:
+    - "Her mektupta aynı olanı – adınız, adresiniz, kapanış sözü – Word’de bir kez yazarsınız."
+    - "Değişen şeyler – firma, adres, ilgili kişi, iş – Excel’dedir, her firma için bir satır."
+    - "Word verileri Excel’den alır ve hazır mektuplar yapar. Buna Serienbrief (seri mektup) denir."
+    - "Otomatik gelen yalnızca adres, konu ve hitaptır. Her firma için iki üç cümleyi kendiniz yazarsınız."
+    - "Göndermeden önce her mektubu önizlemede kontrol edin."
+  plus:
+    t-strg: "“Strg”, “Steuerung” (kontrol) demektir. Birçok kişi “String” ya da “Strong” der. Doğru tuşa bastığınız sürece bilgisayar herkesi anlar."
+    t-plz: "01067, Dresden’de bir posta kodudur. Sıfırla başlayan posta kodları Almanya’nın doğusundadır, örneğin Leipzig ve Cottbus’ta da. Sıfırı olmayan başvurular tam orada tehlikededir."
+    t-feld: "« » işaretlerini kendiniz yazamazsınız. O zaman yalnızca alana benzer ama boş kalır. Gerçek alan, tıklayınca gri olur."
+    t-hiermit: "Federal İş Ajansı da bunu öneriyor. Cümle yanlış değil ama sıkıcı: Başvurduğunuz zaten konu satırında yazıyor."
+    t-email: "partytiger99 gibi bir adres belki dürüsttür, ama özgeçmişinizden önce varır. Yeni, ciddi bir adres ücretsizdir ve beş dakikada hazır olur."
+    t-kosten: "Önce dilekçe, sonra pul: Önce ödeyip sonra soran, parasını geri alamaz. Bir belge mi eksik? Onu sonra verebilirsiniz."
+  spiel:
+    start: ["Saat 22’de son posta treni kalkıyor. İçinde: henüz kimsenin yazmadığı 100 mektup. Saat 6’da hazır olmalılar. Vagondan vagona gidin ve büyük mektup makinesini çalıştırın!"]
+    "abfahrt": ["9. peronda yağmur yağıyor. Trenin yanında tren şefi Sturm Hanım bekliyor. Yanına gidin.", "Seri mektup iki parçadan oluşur: bir liste ve bir şablon. İkisi birlikte birçok mektup yapar.", "Seri mektup yazmak istiyorum."]
+    "anders": ["Tren gidiyor! Birinci vagonda düzen var: her yer liste. Liste ustası Ferhat’ı bulun.", "Excel listesine değişenler girer: firma, adres, ilgili kişi, iş. Bir satır bir firmadır.", "Her firmanın kendi satırı olur."]
+    "null": ["Ferhat masanın altında bir şey arıyor. Çaresiz görünüyor.", "Posta kodunu metin olarak kaydedin. Yoksa baştaki sıfır kaybolur ve mektup belki ulaşmaz.", "Lütfen sütunu metin olarak biçimlendirin."]
+    "felder": ["İkinci vagon mürekkep kokuyor. Masaların arasında mektup şairi Valentin duruyor.", "«Firma» gibi bir alan yer tutucudur. Word içeriği aynı adlı sütundan alır.", "Burada hâlâ bir alan eksik."]
+    "anfang": ["Valentin vagonda bir ileri bir geri yürüyor. İlk cümlesi hâlâ eksik.", "Adres ve hitap otomatik gelir. Ortadaki cümleleri her firma için kendiniz yazarsınız.", "Firmanızı beğeniyorum, çünkü kendiniz pişiriyorsunuz."]
+    "knoepfe": ["Üçüncü vagon zifiri karanlık. Büyük mektup makinesi burada bir yerde. Makinist Zofia’yı bulun.", "Word’deki sıra: alıcıları seç, alanları ekle, önizlemeyi kontrol et, tamamla.", "“Sendungen” sekmesini nerede bulurum?"]
+    "pruefen": ["Makine ilk satırları dışarı atıyor. Zofia sizi hızla yanına çağırıyor.", "Her mektubu önizlemede kontrol edin: posta kodundaki sıfır, boşluklar, hitap, hiç köşeli parantez kalmasın.", "Önce önizlemeyi kontrol ediyorum."]
+    "mappe": ["Yemekli vagon çorba kokuyor. Aşçı Kofi’nin yerlerle bir sorunu var.", "Bir başvuru çoğunlukla üç bölümdür: başvuru mektubu, özgeçmiş ve belgelerin kopyaları.", "Belgelerimi ekte bulabilirsiniz."]
+    "ziel": ["Son durak! Kar yağmış. “Sonnenkorn” fırınından Klee Hanım postasını bekliyor.", "Asla her yere aynı metni göndermeyin. Yalnızca bu firma için iki üç cümle fark yaratır.", "Bu bölümü yalnızca sizin için yazdım."]
+    "neu": ["Sturm Hanım karda koşuyor. Elinde bir kâğıt sallıyor.", "Yeni iş mi? Excel’e bir satır ekleyin, kaydedin ve Word’de yalnızca bu mektubu oluşturun.", "Yalnızca bir yeni mektuba ihtiyacım var."]
+bg:
+  kurz:
+    - "Това, което е еднакво във всяко писмо – Вашето име, Вашият адрес, поздравът – пишете веднъж в Word."
+    - "Това, което се променя – фирма, адрес, лице за контакт, длъжност – е в Excel, по един ред на фирма."
+    - "Word взима данните от Excel и прави от тях готови писма. Това се нарича Serienbrief (серийно писмо)."
+    - "Автоматично идват само адресът, темата и обръщението. Две-три изречения за всяка фирма пишете сами."
+    - "Проверете всяко писмо във визуализацията, преди да го изпратите."
+  plus:
+    t-strg: "„Strg“ означава „Steuerung“ (управление). Много хора казват „String“ или „Strong“. Компютърът разбира всички, стига да натиснете правилния клавиш."
+    t-plz: "01067 е пощенски код в Дрезден. Пощенски кодове с нула отпред има в източната част на Германия, например и в Лайпциг и Котбус. Точно там кандидатурите без нулата са в опасност."
+    t-feld: "Знаците « » не може да напишете сами. Тогава само прилича на поле, но остава празно. Истинското поле става сиво, когато щракнете върху него."
+    t-hiermit: "Това съветва и Федералната агенция по труда. Изречението не е грешно, но е скучно: че кандидатствате, вече пише в темата."
+    t-email: "Адрес като partytiger99 може да е честен, но пристига преди автобиографията Ви. Нов, сериозен адрес не струва нищо и е готов за пет минути."
+    t-kosten: "Първо заявлението, после марките: който първо плати и после пита, не получава парите обратно. Липсва още някоя бележка? Можете да я донесете по-късно."
+  spiel:
+    start: ["В 22 часа тръгва последният пощенски влак. На борда: 100 писма, които още никой не е написал. В 6 часа трябва да са готови. Вървете от вагон във вагон и пуснете голямата машина за писма!"]
+    "abfahrt": ["На 9-и коловоз вали. До влака чака началничката на влака, г-жа Щурм. Отидете при нея.", "Серийното писмо има две части: списък и шаблон. Заедно от тях стават много писма.", "Искам да напиша серийно писмо."]
+    "anders": ["Влакът пътува! В първия вагон цари ред: навсякъде списъци. Намерете майстора на списъци Ферхат.", "В списъка в Excel влиза това, което се променя: фирма, адрес, лице за контакт, длъжност. Един ред е една фирма.", "Всяка фирма получава собствен ред."]
+    "null": ["Ферхат търси нещо под масата. Изглежда отчаян.", "Запазете пощенския код като текст. Иначе нулата отпред изчезва и писмото може да не пристигне.", "Моля, форматирайте колоната като текст."]
+    "felder": ["Във втория вагон мирише на мастило. Между бюрата стои поетът на писма Валентин.", "Поле като «Firma» е заместител. Word взима съдържанието от колоната със същото име.", "На това място още липсва поле."]
+    "anfang": ["Валентин ходи напред-назад из вагона. Още му липсва първото изречение.", "Адресът и обръщението идват автоматично. Изреченията в средата пишете сами за всяка фирма.", "Вашата фирма ми харесва, защото сами печете."]
+    "knoepfe": ["В третия вагон е тъмно като в рог. Някъде тук е голямата машина за писма. Намерете машинистката Зофия.", "Редът в Word: избор на получатели, вмъкване на полета, проверка на визуализацията, завършване.", "Къде е разделът „Sendungen“?"]
+    "pruefen": ["Машината изхвърля първите редове. Зофия бързо Ви маха да дойдете.", "Проверете всяко писмо във визуализацията: нулата в пощенския код, интервалите, обръщението, никакви скоби.", "Първо проверявам визуализацията."]
+    "mappe": ["Във вагон-ресторанта ухае на супа. Готвачът Кофи има проблем с пода си.", "Кандидатурата обикновено има три части: мотивационно писмо, автобиография и копия на свидетелствата.", "Свидетелствата ми ще намерите в приложението."]
+    "ziel": ["Последна спирка! Навалял е сняг. Г-жа Клее от пекарна „Sonnenkorn“ вече чака пощата си.", "Никога не изпращайте навсякъде един и същ текст. Две-три изречения само за тази фирма правят разликата.", "Тази част написах само за Вас."]
+    "neu": ["Г-жа Щурм тича през снега и маха с една бележка.", "Ново място? Добавете ред в Excel, запазете и създайте в Word само това едно писмо.", "Трябва ми само едно ново писмо."]
+ro:
+  kurz:
+    - "Ce este la fel în fiecare scrisoare – numele, adresa, formula de încheiere – scrieți o singură dată în Word."
+    - "Ce se schimbă – firma, adresa, persoana de contact, postul – stă în Excel, câte un rând pentru fiecare firmă."
+    - "Word ia datele din Excel și face din ele scrisori gata. Aceasta se numește Serienbrief (scrisoare în serie)."
+    - "Automat vin doar adresa, subiectul și formula de adresare. Două-trei propoziții pentru fiecare firmă le scrieți dumneavoastră."
+    - "Verificați fiecare scrisoare în previzualizare înainte de a o trimite."
+  plus:
+    t-strg: "„Strg” înseamnă „Steuerung” (control). Mulți spun „String” sau „Strong”. Calculatorul îi înțelege pe toți, dacă apăsați tasta corectă."
+    t-plz: "01067 este un cod poștal din Dresda. Coduri poștale cu zero la început există în estul Germaniei, de exemplu și în Leipzig și Cottbus. Exact acolo candidaturile fără zero sunt în pericol."
+    t-feld: "Semnele « » nu le puteți tasta singur. Atunci doar arată ca un câmp, dar rămâne gol. Un câmp adevărat devine gri când faceți clic pe el."
+    t-hiermit: "Așa recomandă și Agenția Federală pentru Muncă. Propoziția nu este greșită, dar este plictisitoare: că vă candidați scrie deja la subiect."
+    t-email: "O adresă ca partytiger99 este poate sinceră, dar ajunge înaintea CV-ului. O adresă nouă și serioasă nu costă nimic și este gata în cinci minute."
+    t-kosten: "Întâi cererea, apoi timbrele: cine plătește întâi și întreabă mai târziu nu primește banii înapoi. Mai lipsește o dovadă? O puteți aduce ulterior."
+  spiel:
+    start: ["La ora 22 pleacă ultimul tren poștal. La bord: 100 de scrisori pe care încă nu le-a scris nimeni. La ora 6 trebuie să fie gata. Mergeți din vagon în vagon și porniți marea mașină de scrisori!"]
+    "abfahrt": ["Plouă la linia 9. Lângă tren așteaptă șefa de tren, doamna Sturm. Mergeți la ea.", "O scrisoare în serie are două părți: o listă și un șablon. Împreună fac multe scrisori.", "Vreau să scriu o scrisoare în serie."]
+    "anders": ["Trenul merge! În primul vagon e ordine: peste tot liste. Căutați-l pe maestrul listelor, Ferhat.", "În lista Excel intră ce se schimbă: firma, adresa, persoana de contact, postul. Un rând este o firmă.", "Fiecare firmă primește un rând propriu."]
+    "null": ["Ferhat caută ceva sub masă. Pare disperat.", "Salvați codul poștal ca text. Altfel dispare zeroul de la început și scrisoarea poate nu ajunge.", "Vă rog să formatați coloana ca text."]
+    "felder": ["În al doilea vagon miroase a cerneală. Între birouri stă poetul scrisorilor, Valentin.", "Un câmp ca «Firma» este un substituent. Word ia conținutul din coloana cu același nume.", "În acest loc mai lipsește un câmp."]
+    "anfang": ["Valentin se plimbă încoace și încolo prin vagon. Îi mai lipsește prima propoziție.", "Adresa și formula de adresare vin automat. Propozițiile din mijloc le scrieți singur pentru fiecare firmă.", "Firma dumneavoastră îmi place, pentru că faceți singuri pâinea."]
+    "knoepfe": ["Al treilea vagon este în întuneric beznă. Undeva aici este marea mașină de scrisori. Găsiți-o pe mașinista Zofia.", "Ordinea în Word: selectați destinatarii, inserați câmpurile, verificați previzualizarea, finalizați.", "Unde găsesc fila „Sendungen”?"]
+    "pruefen": ["Mașina aruncă primele rânduri. Zofia vă face semn să veniți repede.", "Verificați fiecare scrisoare în previzualizare: zeroul din codul poștal, spațiile, formula de adresare, nicio paranteză rămasă.", "Verific mai întâi previzualizarea."]
+    "mappe": ["În vagonul-restaurant miroase a supă. Bucătarul Kofi are o problemă cu podeaua.", "O candidatură are de obicei trei părți: scrisoarea de intenție, CV-ul și copii ale certificatelor.", "Certificatele mele le găsiți în anexă."]
+    "ziel": ["Capăt de linie! A nins. Doamna Klee de la brutăria „Sonnenkorn” își așteaptă deja poșta.", "Nu trimiteți niciodată peste tot același text. Două-trei propoziții doar pentru această firmă fac diferența.", "Partea aceasta am scris-o doar pentru dumneavoastră."]
+    "neu": ["Doamna Sturm aleargă prin zăpadă. Flutură un bilet.", "Un post nou? Adăugați un rând în Excel, salvați și creați în Word doar această scrisoare.", "Am nevoie doar de o scrisoare nouă."]
+pl:
+  kurz:
+    - "To, co w każdym liście jest takie samo – imię i nazwisko, adres, pozdrowienie – piszą Państwo raz w Wordzie."
+    - "To, co się zmienia – firma, adres, osoba kontaktowa, stanowisko – jest w Excelu, jeden wiersz na firmę."
+    - "Word bierze dane z Excela i robi z nich gotowe listy. To się nazywa Serienbrief (list seryjny)."
+    - "Automatycznie pojawiają się tylko adres, temat i zwrot grzecznościowy. Dwa–trzy zdania dla każdej firmy piszą Państwo sami."
+    - "Przed wysłaniem proszę sprawdzić każdy list w podglądzie."
+  plus:
+    t-strg: "„Strg” to „Steuerung” (sterowanie). Wielu ludzi mówi „String” albo „Strong”. Komputer rozumie wszystkich, byle nacisnąć właściwy klawisz."
+    t-plz: "01067 to kod pocztowy w Dreźnie. Kody z zerem na początku są na wschodzie Niemiec, na przykład także w Lipsku i Cottbus. Właśnie tam zgłoszenia bez zera są zagrożone."
+    t-feld: "Znaków « » nie można wpisać samemu. Wtedy to tylko wygląda jak pole, ale pozostaje puste. Prawdziwe pole robi się szare po kliknięciu."
+    t-hiermit: "Tak radzi też Federalna Agencja Pracy. Zdanie nie jest błędne, ale nudne: to, że się Państwo zgłaszają, jest już w temacie."
+    t-email: "Adres taki jak partytiger99 jest może szczery, ale dociera przed życiorysem. Nowy, poważny adres nic nie kosztuje i jest gotowy w pięć minut."
+    t-kosten: "Najpierw wniosek, potem znaczki: kto najpierw płaci, a później pyta, nie dostanie zwrotu. Brakuje jeszcze rachunku? Można go donieść później."
+  spiel:
+    start: ["O 22 odjeżdża ostatni pociąg pocztowy. Na pokładzie: 100 listów, których nikt jeszcze nie napisał. O 6 muszą być gotowe. Proszę iść od wagonu do wagonu i uruchomić wielką maszynę do listów!"]
+    "abfahrt": ["Na torze 9 pada deszcz. Obok pociągu czeka kierowniczka pociągu, pani Sturm. Proszę do niej podejść.", "List seryjny składa się z dwóch części: listy i szablonu. Razem powstaje z nich wiele listów.", "Chcę napisać list seryjny."]
+    "anders": ["Pociąg jedzie! W pierwszym wagonie panuje porządek: wszędzie listy. Proszę znaleźć mistrza list Ferhata.", "Do listy w Excelu trafia to, co się zmienia: firma, adres, osoba kontaktowa, stanowisko. Jeden wiersz to jedna firma.", "Każda firma dostaje własny wiersz."]
+    "null": ["Ferhat szuka czegoś pod stołem. Wygląda na zrozpaczonego.", "Kod pocztowy proszę zapisać jako tekst. Inaczej zniknie zero na początku i list może nie dojść.", "Proszę sformatować kolumnę jako tekst."]
+    "felder": ["W drugim wagonie pachnie atramentem. Między biurkami stoi poeta listów Valentin.", "Pole takie jak «Firma» to symbol zastępczy. Word bierze treść z kolumny o tej samej nazwie.", "W tym miejscu brakuje jeszcze pola."]
+    "anfang": ["Valentin chodzi po wagonie tam i z powrotem. Brakuje mu jeszcze pierwszego zdania.", "Adres i zwrot grzecznościowy pojawiają się automatycznie. Zdania w środku piszą Państwo sami dla każdej firmy.", "Podoba mi się Państwa firma, bo sami Państwo pieką."]
+    "knoepfe": ["W trzecim wagonie jest ciemno choć oko wykol. Gdzieś tu stoi wielka maszyna do listów. Proszę znaleźć maszynistkę Zofię.", "Kolejność w Wordzie: wybrać adresatów, wstawić pola, sprawdzić podgląd, zakończyć.", "Gdzie znajdę kartę „Sendungen”?"]
+    "pruefen": ["Maszyna wyrzuca pierwsze wiersze. Zofia szybko przywołuje Państwa do siebie.", "Proszę sprawdzić każdy list w podglądzie: zero w kodzie, spacje, zwrot grzecznościowy, żadnych nawiasów.", "Najpierw sprawdzam podgląd."]
+    "mappe": ["W wagonie restauracyjnym pachnie zupą. Kucharz Kofi ma problem z podłogą.", "Zgłoszenie do pracy ma zwykle trzy części: list motywacyjny, życiorys i kopie świadectw.", "Moje świadectwa znajdą Państwo w załączniku."]
+    "ziel": ["Stacja końcowa! Spadł śnieg. Pani Klee z piekarni „Sonnenkorn” już czeka na pocztę.", "Nigdy nie wysyłać wszędzie tego samego tekstu. Dwa–trzy zdania tylko dla tej firmy robią różnicę.", "Tę część napisałem / napisałam tylko dla Państwa."]
+    "neu": ["Pani Sturm biegnie przez śnieg. Macha kartką.", "Nowa oferta? Dodać wiersz w Excelu, zapisać i utworzyć w Wordzie tylko ten jeden list.", "Potrzebuję tylko jednego nowego listu."]
+ku:
+  kurz:
+    - "Tiştê ku di her nameyê de yek e – navê we, navnîşana we, silava dawî – hûn carekê di Wordê de dinivîsin."
+    - "Tiştê ku diguhere – şîrket, navnîşan, kesê têkiliyê, kar – di Excelê de ye, ji bo her şîrketê rêzek."
+    - "Word daneyan ji Excelê digire û nameyên amade çêdike. Navê vê Serienbrief (nameya rêzî) ye."
+    - "Bi xweber tenê navnîşan, mijar û gotina destpêkê tên. Du-sê hevokan ji bo her şîrketê hûn bi xwe dinivîsin."
+    - "Berî şandinê her nameyê di pêşdîtinê de kontrol bikin."
+  plus:
+    t-strg: "«Strg» tê wateya «Steuerung» (kontrol). Gelek kes dibêjin «String» an «Strong». Komputer ji her kesî fêm dike, bes hûn bişkoja rast bitikînin."
+    t-plz: "01067 koda posteyê ya Dresdenê ye. Kodên ku bi sifirê dest pê dikin li rojhilatê Almanyayê ne, mînak li Leipzig û Cottbusê jî. Tam li wir serlêdanên bê sifir di xeterê de ne."
+    t-feld: "Nîşanên « » hûn nikarin bi xwe binivîsin. Wê demê ew tenê dişibe qadekê, lê vala dimîne. Qada rastîn gewr dibe dema hûn lê bitikînin."
+    t-hiermit: "Ajansa Federal a Kar jî wisa şîret dike. Hevok ne şaş e, lê bêzar e: ku hûn serlêdanê dikin, jixwe di mijarê de nivîsandî ye."
+    t-email: "Navnîşaneke wek partytiger99 belkî rastgo ye, lê berî CVya we digihîje. Navnîşaneke nû û cidî belaş e û di pênc deqeyan de amade ye."
+    t-kosten: "Pêşî daxwazname, paşê pûl: yê ku pêşî bide û paşê bipirse, pereyê xwe paş nagire. Belgeyek kêm e? Hûn dikarin wê paşê bînin."
+  spiel:
+    start: ["Di saet 22an de trêna posteyê ya dawî diçe. Tê de: 100 name ku hê kesî nenivîsandine. Di saet 6an de divê amade bin. Ji vagonê biçin vagonê û makîneya mezin a nameyan bixebitînin!"]
+    "abfahrt": ["Li ser rêya 9an baran dibare. Li kêleka trênê serokê trênê, Sturm Xanim, li bendê ye. Herin cem wê.", "Nameya rêzî ji du beşan pêk tê: lîsteyek û şablonek. Bi hev re ji wan gelek name çêdibin.", "Ez dixwazim nameyeke rêzî binivîsim."]
+    "anders": ["Trên diçe! Di vagona yekem de rêkûpêkî heye: li her derê lîste. Hosteyê lîsteyan Ferhat bibînin.", "Tiştê ku diguhere dikeve lîsteya Excelê: şîrket, navnîşan, kesê têkiliyê, kar. Rêzek şîrketek e.", "Her şîrket rêza xwe digire."]
+    "null": ["Ferhat li binê maseyê li tiştekî digere. Ew bêhêvî xuya dike.", "Koda posteyê wek nivîs tomar bikin. Na, sifira destpêkê winda dibe û dibe ku name negihîje.", "Ji kerema xwe stûnê wek nivîs format bikin."]
+    "felder": ["Di vagona duyem de bêhna hubrê tê. Di navbera maseyan de helbestvanê nameyan Valentin heye.", "Qadeke wek «Firma» cihgirek e. Word naverokê ji stûna bi heman navî digire.", "Li vir hê qadek kêm e."]
+    "anfang": ["Valentin di vagonê de diçe û tê. Hevoka yekem hê kêm e.", "Navnîşan û gotina destpêkê bi xweber tên. Hevokên navîn hûn ji bo her şîrketê bi xwe dinivîsin.", "Şîrketa we li xweşa min diçe, ji ber ku hûn bi xwe dipêjin."]
+    "knoepfe": ["Vagona sêyem tarîtiyeke reş e. Makîneya mezin a nameyan li vir li derekê ye. Makînîst Zofiayê bibînin.", "Rêza di Wordê de: wergiran hilbijêrin, qadan têxin, pêşdîtinê kontrol bikin, biqedînin.", "Ez beşa «Sendungen» li ku bibînim?"]
+    "pruefen": ["Makîne rêzên yekem davêje derve. Zofia zû bangî we dike.", "Her nameyê di pêşdîtinê de kontrol bikin: sifira koda posteyê, valahî, gotina destpêkê, bila tu kevanek nemîne.", "Ez pêşî pêşdîtinê kontrol dikim."]
+    "mappe": ["Di vagona xwarinê de bêhna şorbeyê tê. Aşpêj Kofi bi erdê re pirsgirêkek heye.", "Serlêdana kar piranî sê beş in: nameya serlêdanê, CV û kopiyên belgeyan.", "Hûn ê belgeyên min di pêvekê de bibînin."]
+    "ziel": ["Rawestgeha dawî! Berf bariye. Klee Xanim ji nanpêjxaneya «Sonnenkorn» jixwe li benda posteya xwe ye.", "Qet heman nivîsê ji her derê re neşînin. Du-sê hevok tenê ji bo vê şîrketê ferqê çêdikin.", "Min ev beş tenê ji bo we nivîsî."]
+    "neu": ["Sturm Xanim di berfê de direve. Ew kaxezekê dihejîne.", "Karekî nû? Rêzekê li Excelê zêde bikin, tomar bikin û di Wordê de tenê vê nameyê çêkin.", "Ji min re tenê nameyeke nû lazim e."]
