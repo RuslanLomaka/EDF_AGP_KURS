@@ -33,7 +33,7 @@
 <text x="368" y="314" font-size="15" fill="#1d232b" text-anchor="end">Mit freundlichen Grüßen</text>
 <rect x="14" y="344" width="118" height="46" rx="8" fill="#1f4e79"/>
 <text x="73" y="363" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">Blau: Word</text>
-<text x="73" y="381" font-size="15" fill="#fff" text-anchor="middle" textLength="93.6" lengthAdjust="spacingAndGlyphs">bleibt gleich</text>
+<text x="73" y="381" font-size="15" fill="#fff" text-anchor="middle">bleibt gleich</text>
 <rect x="141" y="344" width="118" height="46" rx="8" fill="#2e7d32"/>
 <text x="200" y="363" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">Grün: Excel</text>
 <text x="200" y="381" font-size="15" fill="#fff" text-anchor="middle" textLength="110" lengthAdjust="spacingAndGlyphs">kommt automatisch</text>

@@ -122,7 +122,7 @@ orte:
     karte:
       - "##########################"
       - "#WFWWFWWFWWFWWFWWFWKKKKKQ#"
-      - "#.......................V#"
+      - "#............V...........#"
       - "#..tt....tt....tt..cccc..#"
       - "#........................#"
       - "#P.....................P.#"
@@ -354,5 +354,5 @@ entdeckungen:
   - {ort: liste, bei: [6, 1], name: "Das Listenbrett", text: "Hier hängt die Liste der Listen. Sie steht auch auf der Liste.\nWussten Sie das? In einer Adressliste darf keine Zeile leer sein. Excel denkt sonst manchmal, die Liste ist zu Ende."}
   - {ort: schreiben, bei: [5, 1], name: "Die Tafel", text: "Valentin hat 40 Reime auf „Lebenslauf“ gesucht. Er hat einen: „Schlussverkauf“.\nTipp: Lesen Sie Ihren Brief laut vor. Dann hören Sie Fehler, die Sie nicht sehen."}
   - {ort: maschine, bei: [11, 2], name: "Der rote Knopf", text: "Darunter klebt ein Zettel: „Nicht drücken. Wirklich nicht. Auch nicht Sie.“\nTipp: Etwas ist in Word schiefgegangen? Strg + Z macht den letzten Schritt rückgängig."}
-  - {ort: speise, bei: [24, 2], name: "Der Automat", text: "Er verkauft Briefmarken mit Käsegeschmack. Niemand weiß, warum.\nTipp: Porto und Bewerbungsfotos kosten Geld. Fragen Sie bei der Agentur für Arbeit oder im Jobcenter nach Hilfe, bevor Sie etwas kaufen."}
+  - {ort: speise, bei: [13, 2], name: "Der Automat", text: "Er verkauft Briefmarken mit Käsegeschmack. Niemand weiß, warum.\nTipp: Porto und Bewerbungsfotos kosten Geld. Fragen Sie bei der Agentur für Arbeit oder im Jobcenter nach Hilfe, bevor Sie etwas kaufen."}
   - {ort: ziel, bei: [11, 3], name: "Der Schneemann", text: "Er hat einen Briefkasten im Bauch. Darin liegt nur Werbung für Sonnencreme.\nTipp: Schreiben Sie das Datum in die Liste, an dem Sie sich beworben haben. Dann wissen Sie, wann Sie nachfragen können."}

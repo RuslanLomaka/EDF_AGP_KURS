@@ -428,7 +428,7 @@ Der Serienbrief spart Ihnen das Abtippen. Eine KI hilft Ihnen beim schwierigen T
 ### „Mir fällt kein Text ein.“ {#ki-text}
 
 ::: prompt
-Hilf mir bei einem Anschreiben für eine Bewerbung in Deutschland. Ich lerne Deutsch (Niveau B1). Die Stelle: [Text der Anzeige, ohne Namen]. Das habe ich schon gemacht: [zum Beispiel: zwei Jahre Verkauf]. Stelle mir zuerst drei kurze Fragen, immer nur eine auf einmal, und warte auf meine Antwort. Schreibe dann drei kurze Absätze: Warum diese Stelle? Was kann ich, mit einem Beispiel? Ab wann kann ich anfangen? Benutze einfache Sätze, die ich auch im Gespräch sagen kann. Beginne nicht mit „Hiermit bewerbe ich mich“. Erfinde nichts über mich oder die Firma. Schreibe „[bitte ergänzen]“, wenn etwas fehlt.
+Hilf mir bei einem Anschreiben für eine Bewerbung in Deutschland. Ich lerne Deutsch (Niveau B1). Die Stelle: [Text der Anzeige, ohne Namen]. Das habe ich schon gemacht: [zum Beispiel: zwei Jahre Verkauf]. Stelle mir zuerst drei kurze Fragen, immer nur eine auf einmal, und warte auf meine Antwort. Schreibe dann drei kurze Absätze: Warum diese Stelle? Was kann ich, mit einem Beispiel? Ab wann kann ich anfangen? Benutze einfache Sätze, die ich auch im Gespräch sagen kann. Beginne nicht mit „Hiermit bewerbe ich mich“. Erfinde nichts über mich oder die Firma. Schreibe „(bitte ergänzen)“, wenn etwas fehlt.
 :::
 
 ### „Ich habe keine passende Erfahrung.“ {#ki-erfahrung}
