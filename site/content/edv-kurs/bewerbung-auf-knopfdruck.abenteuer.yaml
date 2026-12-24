@@ -1,0 +1,358 @@
+# The game "Der Nachtzug der Briefe" in the lesson bewerbung-auf-knopfdruck: a mail train through one night, five places.
+# Rules and tile letters: abenteuer_html in site/build.py. All people and firms are invented.
+# {name}, {vorname} and {anrede} become the chosen character. Translations of auftrag, merke and satz are in
+# bewerbung-auf-knopfdruck.sprachen.yaml under the same scene ids.
+titel: "Der Nachtzug der Briefe"
+einleitung: "Um 22 Uhr fährt der letzte Postzug ab. An Bord: 100 Briefe, die noch niemand geschrieben hat. Um 6 Uhr müssen sie fertig sein. Gehen Sie von Wagen zu Wagen und bringen Sie die große Briefmaschine zum Laufen!"
+ende:
+  titel: "100 Briefe, pünktlich um 6!"
+  ort: "im Nachtzug"
+  alle: "Sie haben alle Geheimnisse gefunden. Der Zug hupt einmal nur für Sie."
+  spaeter: "Drei Wochen später …"
+  epilog:
+    - {szene: "null", gut: "Ferhat zählt weiter. Alle Briefe nach Dresden sind angekommen. Er hat die Null einrahmen lassen.", sonst: "Vier Briefe nach Dresden sind verschwunden. Ferhat sucht noch heute die Null. Er schaut auch unter dem Sofa nach."}
+    - {szene: knoepfe, gut: "Die Briefmaschine läuft so gut, dass Zofia endlich Urlaub macht. Sie schreibt 40 Postkarten. Natürlich als Serienbrief.", sonst: "Die Briefmaschine macht noch komische Geräusche. Zofia nennt es Musik."}
+    - {szene: ziel, gut: "Und Sie, {vorname}? Frau Klee hat Sie zum Gespräch eingeladen. Es gab Kuchen. Sie sind fast nicht zum Reden gekommen.", sonst: "Und Sie, {vorname}? Sie haben einen neuen Brief geschrieben, dieses Mal mit eigenen Sätzen. Frau Klee hat ihn zweimal gelesen."}
+    - {aufgaben: 3, gut: "Tuan, Jonas und Frau Wackernagel haben Ihnen zusammen einen Brief geschickt. Ohne Vorlage. Mit elf Fehlern. Es ist der schönste von allen."}
+nebenaufgaben:
+  - id: post
+    von: tuan
+    an: oma
+    titel: "Ein Brief für Oma"
+    bitte: "„Fährst du mit dem Zug? Dieser Brief ist für meine Oma!“, sagt Tuan. „Sie wartet am letzten Bahnhof. Ich habe ihn selbst geschrieben. Nimmst du ihn mit?“"
+    wartet: "„Oma steht immer am letzten Bahnhof. Sie hat einen lila Mantel. Und Bonbons!“"
+    ding: "Ein Brief mit sehr viel Glitzer"
+    bild: brief
+    dank: "Die Oma liest laut: „Liebe Oma, bitte schick Bonbons. Dein Tuan.“ Sie wischt sich die Augen. „Kurz, klar, mit Anrede und Gruß. Der Junge kann schreiben!“"
+  - id: hammer
+    von: jonas
+    titel: "Der verschwundene Hammer"
+    bitte: "„Ich bin seit gestern Lehrling“, flüstert Jonas. „Und seit heute ist der Hammer weg. Zofia redet mit ihm wie mit einem Freund. Suchen Sie mit?“"
+    wartet: "„Er muss hier im Wagen sein. Bitte leise. Zofia hört alles, auch bei Maschinenlärm.“"
+    ding: "Zofias Hammer"
+    bild: hammer
+    bei: [18, 6]
+    fund: "Der Hammer liegt hinter der Kabeltrommel. Auf dem Griff steht: „Bitte nur leicht klopfen.“ Bringen Sie ihn zu Jonas."
+    dank: "„Danke! Sie haben meine Ausbildung gerettet.“ Jonas legt den Hammer zurück. Der Hammer fällt auf seinen Fuß. „Alles gut“, sagt Jonas sehr hoch."
+  - id: krimi
+    von: wackernagel
+    titel: "Die letzte Seite"
+    bitte: "„Mein Krimi ist weg!“, ruft Frau Wackernagel. „Ich war auf der vorletzten Seite. Ich kann so nicht schlafen. Und wenn ich nicht schlafe, singe ich.“"
+    wartet: "„Ohne den Krimi singe ich gleich. Oper. Alle vier Akte.“"
+    ding: "Ein dicker Krimi"
+    bild: buch
+    bei: [18, 5]
+    fund: "Das Buch liegt unter einem Tisch und riecht nach Suppe. Titel: „Mord im Großraumwagen“. Bringen Sie es zurück."
+    dank: "Frau Wackernagel liest die letzte Seite. „Der Schaffner war es! Ich wusste es!“ Sie schaut sehr streng in Richtung Lokomotive."
+orte:
+  bahnsteig:
+    titel: "Auf Gleis 9"
+    wann: "21:50 Uhr"
+    licht: abend
+    jahreszeit: herbst
+    wetter: regen
+    start: [1, 5]
+    blick: rechts
+    farben: {fassade: "#7a5c58"}
+    karte:
+      - "XXXXXXXXXXXXXXXXXXXXXX"
+      - "EfEEdEfEEZddZEfEEdEfEE"
+      - "pppppppppppppppppppppp"
+      - "ppLppppppppppppppppLpp"
+      - "pppppipppppppppippPppp"
+      - "pppppppppppppppppppppp"
+      - "pppppppppppppppppppppp"
+      - "ssssssssssssssssssssss"
+      - "ssssssssssssssssssssss"
+    tiere:
+      - {art: hund, von: [4, 6], bis: [17, 6], name: "Der Hund Expresso", text: "Er heißt Expresso und kommt immer eine Stunde zu spät. Trotzdem hat ihn jeder gern."}
+  liste:
+    titel: "Wagen 1: der Listenwagen"
+    wann: "22:30 Uhr"
+    licht: nacht
+    start: [1, 4]
+    blick: rechts
+    farben: {wand: "#cfe3cf", boden: "#a9825a", mauer: "#1e4028"}
+    karte:
+      - "##########################"
+      - "#lllFWNWFWNWUWNWFWNWFWlll#"
+      - "#RR....................RR#"
+      - "#......MM.......MM.......#"
+      - "#........................#"
+      - "#..tt.........tt.....C..P#"
+      - "##########################"
+  schreiben:
+    titel: "Wagen 2: der Schreibwagen"
+    wann: "0:15 Uhr"
+    licht: nacht
+    start: [1, 4]
+    blick: rechts
+    farben: {wand: "#c9d8ee", boden: "#8d5f48", mauer: "#1d2f55"}
+    karte:
+      - "##########################"
+      - "#WFWwwWFWWFWWFWWFWwwWFWWW#"
+      - "#P..................RRRRR#"
+      - "#...MM....MM....MM.......#"
+      - "#........................#"
+      - "#.......................P#"
+      - "##########################"
+  maschine:
+    titel: "Wagen 3: die Briefmaschine"
+    wann: "2:00 Uhr"
+    licht: dunkel
+    start: [1, 4]
+    blick: rechts
+    farben: {wand: "#8f8a99", boden: "#76727f", mauer: "#26222f"}
+    karte:
+      - "##########################"
+      - "#WxWqqqWxWqqqWxWqqqWxWWWW#"
+      - "#..........q............u#"
+      - "#........................#"
+      - "#........................#"
+      - "#.uu.......ee....uu......#"
+      - "#.......................u#"
+      - "##########################"
+  speise:
+    titel: "Wagen 4: der Speisewagen"
+    wann: "4:10 Uhr"
+    licht: abend
+    start: [1, 4]
+    blick: rechts
+    farben: {wand: "#f0d3a8", boden: "#a24b3d", mauer: "#4a1f1a"}
+    karte:
+      - "##########################"
+      - "#WFWWFWWFWWFWWFWWFWKKKKKQ#"
+      - "#............V...........#"
+      - "#..tt....tt....tt..cccc..#"
+      - "#........................#"
+      - "#P.....................P.#"
+      - "##########################"
+  ziel:
+    titel: "Endstation Morgenrot"
+    wann: "6:00 Uhr"
+    jahreszeit: winter
+    start: [1, 6]
+    blick: rechts
+    farben: {fassade: "#b8734f"}
+    karte:
+      - "AgXXXXXXXXgggAgXXXXXXA"
+      - "ggEfEZdZfEgAgggEfEdEfg"
+      - "gghhhhhhhhggggghhhhhhg"
+      - "gghgggggghgmggghgggghg"
+      - "gghgAggggghhhhhhggAghg"
+      - "gghhLhhhhhhhhhhhLhhhhg"
+      - "hhhhhhhhhhhhhhhhhhhhhh"
+      - "ssssssssssssssssssssss"
+helden:
+  - {name: "Rosa Lehmann", vorname: "Rosa", anrede: "Frau Lehmann", aussehen: {haut: "#f3cdb4", haar: "#a33b20", frisur: dutt, brille: true, hemd: "#1d4ed8", hose: "#2f3550"}}
+  - {name: "Dawit Tesfay", vorname: "Dawit", anrede: "Herr Tesfay", aussehen: {haut: "#8a5a3c", haar: "#1f191c", frisur: kurz, hemd: "#ca8a04", hose: "#39406b"}}
+  - {name: "Samira Haddad", vorname: "Samira", anrede: "Frau Haddad", aussehen: {haut: "#e0b088", haar: "#4b2e83", frisur: tuch, hemd: "#4b2e83", hose: "#2f3550", jacke: "#8b5cf6"}}
+  - {name: "Marek Wolny", vorname: "Marek", anrede: "Herr Wolny", aussehen: {haut: "#f1c9a5", haar: "#d8a441", frisur: kurz, bart: true, hemd: "#166534", hose: "#4a4038"}}
+personen:
+  - {id: sturm, ort: bahnsteig, name: "Ingeborg Sturm", rolle: "Zugchefin", steht: [12, 5], treff: [11, 5], blick: links, nebenbei: "„Wir haben keine Verspätung. Die Uhr ist nur zu schnell.“", aussehen: {haut: "#f3cdb4", haar: "#e4e6ee", frisur: kurz, hemd: "#7f1d1d", hose: "#1f2937", jacke: "#991b1b"}}
+  - {id: tuan, ort: bahnsteig, name: "Tuan", rolle: "8 Jahre, winkt gern Zügen", steht: [7, 3], treff: [7, 4], blick: unten, nebenbei: "„Der Zug hat 28 Räder. Ich habe zweimal gezählt.“", aussehen: {klein: true, haut: "#f0cda6", haar: "#1f1a22", frisur: kurz, hemd: "#ea580c", hose: "#1e3a8a"}}
+  - {id: ferhat, ort: liste, name: "Ferhat", rolle: "Listenmeister", steht: [12, 3], treff: [12, 4], blick: unten, nebenbei: ["„Ich habe eine Liste mit allen meinen Listen.“", "„Leere Zeilen machen mich traurig.“"], aussehen: {haut: "#dba577", haar: "#2b2230", frisur: kurz, brille: true, hemd: "#15803d", hose: "#374151"}}
+  - {id: valentin, ort: schreiben, name: "Valentin Rosner", rolle: "Briefdichter", steht: [13, 3], treff: [13, 4], blick: unten, nebenbei: ["„Ich reime nur nachts. Tagsüber bin ich vernünftig.“", "„Mein bester Satz war ‚Mit freundlichen Grüßen‘. Leider kannte ihn schon jeder.“"], aussehen: {haut: "#f4d3bb", haar: "#5a2e22", frisur: lang, hemd: "#f8fafc", hose: "#3b0764", jacke: "#6b21a8"}}
+  - {id: zofia, ort: maschine, name: "Zofia Nowak", rolle: "Maschinistin", steht: [13, 3], treff: [13, 4], blick: unten, nebenbei: ["„Die Maschine ist nicht kaputt. Sie ist beleidigt.“", "„Erst prüfen, dann drücken. Das gilt auch bei der Kaffeemaschine.“"], aussehen: {haut: "#efc7a2", haar: "#c98b3a", frisur: dutt, hemd: "#0e7490", hose: "#164e63"}}
+  - {id: jonas, ort: maschine, name: "Jonas", rolle: "Lehrling seit gestern", steht: [6, 3], treff: [6, 4], blick: unten, nebenbei: "„Ich habe schon viel gelernt: Der rote Knopf ist nicht für mich.“", aussehen: {haut: "#f1c9a5", haar: "#3a2a24", frisur: locken, hemd: "#64748b", hose: "#1e293b"}}
+  - {id: kofi, ort: speise, name: "Kofi Mensah", rolle: "Koch", steht: [17, 4], treff: [16, 4], blick: links, nebenbei: ["„Meine Suppe hat schon Verspätungen verhindert. Alle wollten schnell nach Hause.“", "„Heute gibt es Buchstabensuppe. Das Q ist aus.“"], aussehen: {haut: "#6f4529", haar: "#1f191c", frisur: glatze, bart: true, hemd: "#f8fafc", hose: "#334155"}}
+  - {id: wackernagel, ort: speise, name: "Frau Wackernagel", rolle: "Fahrgast, 82", steht: [7, 2], treff: [7, 3], blick: unten, nebenbei: "„Ich fahre immer mit dem Nachtzug. Zu Hause schnarcht der Kühlschrank.“", aussehen: {haut: "#f3d0b0", haar: "#cbd5e1", frisur: locken, brille: true, hemd: "#be185d", hose: "#4a4038"}}
+  - {id: klee, ort: ziel, name: "Anna Klee", rolle: "Bäckerei Sonnenkorn", steht: [12, 5], treff: [11, 5], blick: links, nebenbei: "„Ich stehe um zwei Uhr auf. Fragen Sie mich nicht, wie es mir geht.“", aussehen: {haut: "#f0bf9f", haar: "#7a3f1d", frisur: lang, hemd: "#fde68a", hose: "#92400e"}}
+  - {id: oma, ort: ziel, name: "Oma Hanh", rolle: "wartet auf Post", steht: [6, 5], treff: [6, 6], blick: unten, nebenbei: "„Um sechs Uhr kommt der Zug. Um fünf bin ich da. Sicher ist sicher.“", aussehen: {haut: "#f0cda6", haar: "#d1d5db", frisur: dutt, hemd: "#7e22ce", hose: "#581c87"}}
+stufen:
+  - {ab: 0, name: "Fahrgast", text: "Sie sind mitgefahren, und das ist ein Anfang. Lesen Sie noch einmal den Kasten „Kurz gesagt“ und fahren Sie dann eine zweite Runde."}
+  - {ab: 7, name: "Briefträger", text: "Die meisten Briefe sind angekommen. Einige sind jetzt in Dänemark."}
+  - {ab: 13, name: "Briefprofi", text: "Frau Sturm hat Ihnen auf die Schulter geklopft. Das macht sie sonst nur bei der Lokomotive."}
+  - {ab: 18, name: "Chef der Briefmaschine", text: "Liste, Vorlage, Felder, Prüfen: Sie können alles. Am PC geht es genauso, nur ohne Rauch."}
+szenen:
+  - id: abfahrt
+    bei: sturm
+    uhr: "21:50"
+    auftrag: "Es regnet auf Gleis 9. Neben dem Zug wartet die Zugchefin, Frau Sturm. Gehen Sie zu ihr."
+    text: "„{anrede}, endlich! 100 Firmen warten morgen auf einen Brief. Und wir haben null Briefe. Mein letzter Helfer wollte alle mit der Hand schreiben. Bei Nummer vier ist er eingeschlafen. Wie machen Sie das?“"
+    antworten:
+      - {punkte: 2, text: "„Ich mache eine Liste mit den Firmen und eine einzige Vorlage.“", wirkung: "„Eine Liste. Eine Vorlage. Hundert Briefe.“ Frau Sturm nimmt die Mütze ab. „Steigen Sie sofort ein!“"}
+      - {punkte: 1, text: "„Ich schreibe einen Brief und ändere ihn dann 99-mal.“", wirkung: "„Das geht“, sagt Frau Sturm. „Aber bei Brief 30 steht oben noch die Firma von Brief 29. Glauben Sie mir. Es gab Tränen.“"}
+      - {punkte: 0, text: "„Ich rufe alle 100 Firmen an und lese den Brief vor.“", wirkung: "„Um zehn Uhr abends?“, fragt Frau Sturm. Der Hund setzt sich vor Schreck hin."}
+    tipp: "Was in jedem Brief gleich ist, schreibt man nur einmal. Was sich ändert, kommt in eine Liste."
+    merke: "Ein Serienbrief besteht aus zwei Teilen: einer Liste und einer Vorlage. Zusammen werden daraus viele Briefe."
+    satz: "Ich möchte einen Serienbrief schreiben."
+  - id: anders
+    art: fangen
+    bei: ferhat
+    uhr: "22:30"
+    auftrag: "Der Zug fährt! Im ersten Wagen herrscht Ordnung: überall Listen. Suchen Sie den Listenmeister Ferhat."
+    text: "„Vorsicht, die Kurve!“, ruft Ferhat. Zu spät. Alle Zettel fliegen durch die Luft. „In meine Liste kommt nur, was in jedem Brief anders ist. Fangen Sie die richtigen!“"
+    frage: "Fangen Sie alles, was in jedem Brief anders ist."
+    bild: ordner
+    faellt:
+      - {text: "die Firma", gut: true}
+      - {text: "die Straße", gut: true}
+      - {text: "die PLZ", gut: true}
+      - {text: "der Ort", gut: true}
+      - {text: "die Stelle", gut: true}
+      - {text: "Frau oder Herr", gut: true}
+      - {text: "Ihr Name"}
+      - {text: "Ihre Adresse"}
+      - {text: "Ihre E-Mail"}
+      - {text: "der Gruß"}
+      - {text: "Ihr Handy"}
+    wirkung:
+      - "Ferhat schaut in die Liste. „Hier steht 100-mal Ihre Handynummer. Das ist keine Liste. Das ist Werbung.“"
+      - "„Fast alles da“, sagt Ferhat. „Den Rest hat bestimmt der Hund.“"
+      - "„Perfekt! Jede Information in ihrer Spalte!“ Ferhat streichelt die Tabelle."
+    tipp: "Fragen Sie sich: Steht das bei Firma 1 genauso wie bei Firma 2? Dann gehört es in die Vorlage. Ist es anders? Dann gehört es in die Liste."
+    merke: "In die Excel-Liste kommt, was sich ändert: Firma, Adresse, Ansprechperson, Stelle. Eine Zeile ist eine Firma."
+    satz: "Jede Firma bekommt eine eigene Zeile."
+  - id: "null"
+    bei: ferhat
+    uhr: "23:40"
+    auftrag: "Ferhat sucht etwas unter dem Tisch. Er sieht verzweifelt aus."
+    text: "„Sie ist weg! Die Null!“, ruft Ferhat. „Ich habe 01067 für Dresden getippt. Jetzt steht hier nur noch 1067. Excel hat meine Null gegessen! Was tun wir?“"
+    antworten:
+      - {punkte: 2, text: "„Wir stellen die Spalte auf Text und tippen die PLZ noch einmal.“", wirkung: "Ferhat tippt. Die Null bleibt stehen. „Da bist du ja, meine Kleine“, sagt er und meint die Null."}
+      - {punkte: 1, text: "„Wir schreiben die Null am Ende mit dem Stift auf den Brief.“", wirkung: "„Hundert Briefe, ein Stift“, sagt Ferhat. „Das hat mein Opa auch so gemacht. Er ist heute noch nicht fertig.“"}
+      - {punkte: 0, text: "„Eine Null ist nichts. Die braucht niemand.“", wirkung: "Ferhat muss sich setzen. „Sagen Sie das nie wieder vor den Listen.“"}
+    tipp: "Excel denkt: Das ist eine Zahl. Und Zahlen beginnen nicht mit einer Null. Sagen Sie Excel, dass es Text ist."
+    merke: "Speichern Sie die Postleitzahl als Text. Sonst verschwindet die Null am Anfang, und der Brief kommt vielleicht nicht an."
+    satz: "Bitte formatieren Sie die Spalte als Text."
+  - id: felder
+    art: verbinden
+    bei: valentin
+    uhr: "0:15"
+    auftrag: "Im zweiten Wagen riecht es nach Tinte. Zwischen den Schreibtischen steht der Briefdichter Valentin."
+    text: "„Ich habe die schönste Vorlage der Welt geschrieben!“, sagt Valentin. „Aber da sind Lücken: «Firma», «Ort», «Stelle» … Man nennt sie Felder. Das Licht über meinem Tisch geht erst an, wenn jedes Feld seinen Inhalt hat.“"
+    frage: "Welcher Inhalt gehört in welches Feld?"
+    paare:
+      - ["«Firma»", "Bäckerei Sonnenkorn"]
+      - ["«PLZ»", "01067"]
+      - ["«Ort»", "Dresden"]
+      - ["«Stelle»", "Verkäufer"]
+      - ["«Briefanrede»", "Sehr geehrte Frau Klee"]
+    fertig: "💡 Das Licht geht an. Der Brief ist komplett!"
+    wirkung:
+      - "Valentin liest vor: „Sehr geehrte 01067, …“ Er schweigt lange. „Modern“, sagt er dann."
+      - "„Sehr schön!“, sagt Valentin. „Nur kurz wollte die Bäckerei Verkäufer heißen.“"
+      - "„Jedes Wort am richtigen Platz.“ Valentin wischt eine Träne weg. Sie fällt auf das Feld «Ort»."
+    tipp: "Lesen Sie den Namen vom Feld laut: Er sagt genau, was hineinkommt."
+    merke: "Ein Feld wie «Firma» ist ein Platzhalter. Word holt den Inhalt aus der Spalte mit demselben Namen."
+    satz: "An dieser Stelle fehlt noch ein Feld."
+  - id: anfang
+    bei: valentin
+    uhr: "1:05"
+    auftrag: "Valentin geht im Wagen hin und her. Ihm fehlt noch der erste Satz."
+    text: "„Der Brief geht an die Bäckerei Sonnenkorn, für die Stelle im Verkauf. Aber wie fange ich an? Der erste Satz ist wie der erste Biss von einem Brötchen!“"
+    antworten:
+      - {punkte: 2, text: "„In Ihrer Bäckerei backen Sie nachts noch selbst. Genau dort möchte ich verkaufen, denn ich berate gern Kunden.“", wirkung: "„Man riecht das Brot!“, ruft Valentin. „Und man weiß, warum Sie dorthin wollen. Das schreibe ich sofort auf.“"}
+      - {punkte: 1, text: "„Hiermit bewerbe ich mich bei Ihnen.“", wirkung: "„Richtig ist es“, sagt Valentin. „Aber das schreiben alle anderen auch. Frau Klee schläft schon beim H ein.“"}
+      - {punkte: 0, text: "„Hallo Leute, ich brauche Geld. Wann kann ich anfangen?“", wirkung: "„Das ist sehr ehrlich“, sagt Valentin. „So ehrlich, dass wir es bitte verbrennen.“"}
+    tipp: "Sagen Sie am Anfang: Warum diese Firma? Warum diese Stelle? Ein Satz, der nur zu dieser Firma passt, ist Gold wert."
+    merke: "Adresse und Anrede kommen automatisch. Die Sätze in der Mitte schreiben Sie für jede Firma selbst."
+    satz: "Ihre Firma gefällt mir, weil Sie selbst backen."
+  - id: knoepfe
+    art: verbinden
+    bei: zofia
+    uhr: "2:00"
+    auftrag: "Der dritte Wagen ist stockdunkel. Irgendwo hier steht die große Briefmaschine. Finden Sie die Maschinistin Zofia."
+    text: "„Bleiben Sie stehen, da liegt mein Werkzeug!“, ruft Zofia. „Die Maschine hat vier Knöpfe, genau wie Word. Aber die Kabel sind heraus. Welcher Knopf macht was?“"
+    frage: "Verbinden Sie jeden Knopf mit seiner Aufgabe."
+    paare:
+      - ["Empfänger auswählen", "die Excel-Liste holen"]
+      - ["Seriendruckfeld einfügen", "einen Platzhalter in den Brief setzen"]
+      - ["Vorschau Ergebnisse", "alle Briefe ansehen und prüfen"]
+      - ["Fertig stellen und zusammenführen", "aus allem fertige Briefe machen"]
+    fertig: "💡 Rumms! Die Briefmaschine läuft."
+    wirkung:
+      - "Die Maschine druckt hundertmal das Wort „Hilfe“. „Sie hat Gefühle“, sagt Zofia."
+      - "Die Maschine rattert los. Ein Brief kommt als Papierflieger heraus. „Fast normal“, sagt Zofia."
+      - "Alle Lampen leuchten, die Maschine schnurrt wie eine Katze. „So höflich war sie noch nie“, sagt Zofia."
+    tipp: "Denken Sie an die Reihenfolge: erst die Liste holen, dann Felder setzen, dann ansehen, dann fertig machen."
+    merke: "Die Reihenfolge in Word: Empfänger auswählen, Felder einfügen, Vorschau prüfen, fertig stellen."
+    satz: "Wo finde ich die Registerkarte „Sendungen“?"
+  - id: pruefen
+    art: fangen
+    bei: zofia
+    uhr: "3:20"
+    auftrag: "Die Maschine wirft die ersten Zeilen aus. Zofia winkt Sie schnell zu sich."
+    text: "„Niemals ohne Prüfung!“, sagt Zofia. „Manche Zeilen sind gut, andere sind Unsinn. Die guten in den Sack, die schlechten auf den Boden. Fegen muss Jonas.“"
+    frage: "Fangen Sie nur die Zeilen, die richtig sind."
+    bild: brief
+    faellt:
+      - {text: "01067 Dresden", gut: true}
+      - {text: "04109 Leipzig", gut: true}
+      - {text: "20095 Hamburg", gut: true}
+      - {text: "Frau Anna Klee", gut: true}
+      - {text: "als Verkäufer", gut: true}
+      - {text: "1067 Dresden"}
+      - {text: "4109 Leipzig"}
+      - {text: "20095Hamburg"}
+      - {text: "Herr Anna Klee"}
+      - {text: "als «Stelle»"}
+      - {text: "[Firma]"}
+    wirkung:
+      - "„Herr Anna Klee aus [Firma]“, liest Zofia. „Den möchte ich gern kennenlernen.“"
+      - "„Gut!“, sagt Zofia. „Ein Brief geht nach 20095Hamburg. Der Ort ist neu. Ohne Leerzeichen, ohne Bäume.“"
+      - "„Augen wie ein Adler!“, sagt Zofia. Sogar der rote Knopf ist beeindruckt."
+    tipp: "Achten Sie auf drei Dinge: Ist die Null da? Steht ein Leerzeichen zwischen PLZ und Ort? Ist noch eine Klammer übrig?"
+    merke: "Prüfen Sie jeden Brief in der Vorschau: Null in der Postleitzahl, Leerzeichen, Anrede, keine Klammern mehr."
+    satz: "Ich prüfe erst die Vorschau."
+  - id: mappe
+    art: sammeln
+    bei: kofi
+    uhr: "4:10"
+    auftrag: "Im Speisewagen duftet es nach Suppe. Der Koch Kofi hat ein Problem mit seinem Fußboden."
+    text: "„In der letzten Kurve ist die Bewerbungsmappe aufgegangen“, sagt Kofi. „Jetzt liegt alles auf dem Boden, zwischen meinen Sachen. Was gehört in die Mappe? Und bitte nicht in die Suppe treten.“"
+    frage: "Was kommt in die Bewerbungsmappe? Gehen Sie zu den Dingen im Wagen."
+    wahl: "Gehört das in die Mappe?"
+    ja: "In die Mappe"
+    nein: "Liegen lassen"
+    tasche: "In der Mappe"
+    dinge:
+      - {bild: brief, name: "Das Anschreiben", bei: [5, 5], gut: true, text: "Es kommt nach oben, denn es wird zuerst gelesen. Ein kleiner Suppenfleck. Wir drucken es noch einmal."}
+      - {bild: ordner, name: "Der Lebenslauf", bei: [9, 5], gut: true, text: "Er zeigt auf einen Blick, was Sie gemacht haben. Ohne ihn geht es nicht."}
+      - {bild: urkunde, name: "Die Zeugnisse", bei: [13, 5], gut: true, text: "Als Kopie! Die Originale bleiben zu Hause, weit weg von jeder Suppe."}
+      - {bild: muenzen, name: "Fünf Euro", bei: [11, 2], text: "Geld gehört nie in eine Bewerbung. Kofi steckt es ein. „Für die Suppe“, sagt er."}
+      - {bild: schokolade, name: "Eine Tafel Schokolade", bei: [2, 5], text: "Die Idee ist nett. Aber nach drei Tagen in der Post ist das keine Tafel mehr."}
+      - {bild: handy, name: "Ein Handy", bei: [15, 2], text: "Es klingelt. Kofis Mutter fragt, ob er genug isst. Er ist Koch."}
+    wirkung:
+      - "Kofi schaut in die Mappe. „Das ist keine Bewerbung. Das ist ein Picknick.“"
+      - "„Fast“, sagt Kofi und nimmt etwas heraus. „Der Rest ist lecker. Ich meine: richtig.“"
+      - "„Anschreiben, Lebenslauf, Zeugnisse. Drei Zutaten, ein gutes Rezept!“ Kofi gibt Ihnen einen Teller Suppe."
+    tipp: "Drei Dinge gehören fast immer dazu: das Anschreiben, der Lebenslauf und Kopien von den Zeugnissen."
+    merke: "Eine Bewerbung hat meistens drei Teile: Anschreiben, Lebenslauf und Zeugnisse als Kopie."
+    satz: "Meine Zeugnisse finden Sie im Anhang."
+  - id: ziel
+    bei: klee
+    uhr: "6:00"
+    auftrag: "Endstation! Es hat geschneit. Frau Klee von der Bäckerei Sonnenkorn wartet schon auf ihre Post."
+    text: "Frau Klee liest Ihren Brief. „Schön! Adresse richtig, Name richtig. Aber sagen Sie mal: Haben Sie den Brief auch an 99 andere Firmen geschickt?“"
+    antworten:
+      - {punkte: 2, text: "„Nur Adresse und Anrede kommen aus der Liste. Die Sätze über Ihre Bäckerei habe ich nur für Sie geschrieben.“", wirkung: "„Das merkt man“, sagt Frau Klee. „Sie wissen, dass wir nachts backen. Kommen Sie morgen vorbei? Es gibt auch Kuchen.“"}
+      - {punkte: 1, text: "„Ja, der Text ist überall gleich. Aber die Adresse stimmt!“", wirkung: "„Das ist ehrlich“, sagt Frau Klee. „Aber schreiben Sie mir noch zwei Sätze: Warum meine Bäckerei?“"}
+      - {punkte: 0, text: "„Welche Firma sind Sie noch mal?“", wirkung: "Frau Klee faltet aus dem Brief ein Schiff. Es ist ein schönes Schiff."}
+    tipp: "Eine Vorlage spart Zeit bei Adresse und Anrede. Diese Zeit brauchen Sie für zwei oder drei eigene Sätze pro Firma."
+    merke: "Schicken Sie nie überall denselben Text. Zwei oder drei Sätze nur für diese Firma machen den Unterschied."
+    satz: "Diesen Teil habe ich nur für Sie geschrieben."
+  - id: neu
+    bei: sturm
+    ort: ziel
+    plaetze: {sturm: [18, 6]}
+    treff: [17, 6]
+    uhr: "6:15"
+    auftrag: "Frau Sturm läuft durch den Schnee. Sie winkt mit einem Zettel."
+    text: "„Halt! Hier ist noch eine Firma, die Nummer 101! Müssen wir jetzt alle Briefe noch einmal machen? Die Maschine schläft schon.“"
+    antworten:
+      - {punkte: 2, text: "„Nein. Ich trage die Firma in die Liste ein und mache nur diesen einen Brief.“", wirkung: "„Nur einen!“ Frau Sturm umarmt Sie. Aus Versehen drückt sie auf ihre Pfeife. Im ganzen Ort gehen die Lichter an."}
+      - {punkte: 1, text: "„Ja, alle noch einmal. Dann nehme ich den letzten und lösche den Rest.“", wirkung: "„Das geht auch“, sagt Frau Sturm. „Aber 100 Blätter in den Müll? Die Bäume dort drüben schauen Sie an.“"}
+      - {punkte: 0, text: "„Nummer 101 hat Pech gehabt.“", wirkung: "„Das war vielleicht genau Ihre Stelle“, sagt Frau Sturm. Sogar der Schneemann schüttelt den Kopf."}
+    tipp: "Die Liste und die Vorlage sind schon fertig. Es fehlt nur eine neue Zeile. In Word wählen Sie dann „Aktueller Datensatz“."
+    merke: "Neue Stelle? Eine Zeile in Excel eintragen, speichern und in Word nur diesen einen Brief erstellen."
+    satz: "Ich brauche nur einen neuen Brief."
+entdeckungen:
+  - {ort: bahnsteig, bei: [5, 4], name: "Die Bank", text: "Darunter liegt ein alter Brief: „An den Finder. Bitte gießen Sie die Pflanze.“\nTipp: Auch ein kurzer Brief hat eine Anrede, einen Text und einen Gruß."}
+  - {ort: liste, bei: [21, 5], name: "Der Kopierer", text: "Er kopiert seit 1998 dasselbe Blatt: „Bitte Papier nachfüllen“.\nTipp: Kopieren Sie Ihre Liste einmal pro Woche auf den USB-Stick. Dann ist nichts weg, wenn der PC streikt."}
+  - {ort: liste, bei: [6, 1], name: "Das Listenbrett", text: "Hier hängt die Liste der Listen. Sie steht auch auf der Liste.\nWussten Sie das? In einer Adressliste darf keine Zeile leer sein. Excel denkt sonst manchmal, die Liste ist zu Ende."}
+  - {ort: schreiben, bei: [5, 1], name: "Die Tafel", text: "Valentin hat 40 Reime auf „Lebenslauf“ gesucht. Er hat einen: „Schlussverkauf“.\nTipp: Lesen Sie Ihren Brief laut vor. Dann hören Sie Fehler, die Sie nicht sehen."}
+  - {ort: maschine, bei: [11, 2], name: "Der rote Knopf", text: "Darunter klebt ein Zettel: „Nicht drücken. Wirklich nicht. Auch nicht Sie.“\nTipp: Etwas ist in Word schiefgegangen? Strg + Z macht den letzten Schritt rückgängig."}
+  - {ort: speise, bei: [13, 2], name: "Der Automat", text: "Er verkauft Briefmarken mit Käsegeschmack. Niemand weiß, warum.\nTipp: Porto und Bewerbungsfotos kosten Geld. Fragen Sie bei der Agentur für Arbeit oder im Jobcenter nach Hilfe, bevor Sie etwas kaufen."}
+  - {ort: ziel, bei: [11, 3], name: "Der Schneemann", text: "Er hat einen Briefkasten im Bauch. Darin liegt nur Werbung für Sonnencreme.\nTipp: Schreiben Sie das Datum in die Liste, an dem Sie sich beworben haben. Dann wissen Sie, wann Sie nachfragen können."}

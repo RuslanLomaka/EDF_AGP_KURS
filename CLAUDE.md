@@ -271,7 +271,8 @@ runs it, `abenteuer-bilder.js` draws, `abenteuer-spiele.js` holds the tasks betw
 - Games so far: `small-talk-und-puenktlichkeit` (one day in an office, talks), `bildungssystem` (six places in one year; collect,
   catch, wire, cross a cycle path, side quests, epilogue), `bildungswege` (hard: three nights of a defence game in turns), `ausbildung-anerkennung-foerderung`
   (hard: a fairy tale with dice, strengths, backpack and four endings), `echt-oder-fake` (hard: a detective story in a harbour
-  town; case files with traces, checks and a stamp, three endings).
+  town; case files with traces, checks and a stamp, three endings), `bewerbung-auf-knopfdruck` (easy: a night mail train, five wagons
+  and stations in a row; wire the letter machine, catch the right slips, pack the folder, epilogue).
 
 How it is written: a ` ```abenteuer ` block holds one line,
 `datei: <slug>.abenteuer.yaml`; the file next to the article holds the content, `abenteuer_html` in `build.py` checks it.

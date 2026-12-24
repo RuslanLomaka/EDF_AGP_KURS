@@ -1,0 +1,211 @@
+{
+ "title": "Abschlusstest: Bewerbung auf Knopfdruck",
+ "mode": "test",
+ "areas": {
+  "Excel": "Lesen Sie in Abschnitt 2 die fünf goldenen Regeln noch einmal.",
+  "Word": "Gehen Sie die Schritte in Abschnitt 4 und 5 noch einmal langsam durch. Das Spiel in Abschnitt 7 hilft auch.",
+  "Der Brief": "Schauen Sie sich in Abschnitt 6 das Bild mit den sieben Teilen an."
+ },
+ "questions": [
+  {
+   "area": "Excel",
+   "question": "Sie bewerben sich bei zwölf Firmen. Wie sieht Ihre Excel-Liste aus?",
+   "answers": [
+    {
+     "text": "Zwölf Dateien, für jede Firma eine eigene",
+     "correct": false
+    },
+    {
+     "text": "Zwölf Zeilen, dazu die Überschriften in Zeile 1",
+     "correct": true
+    },
+    {
+     "text": "Zwölf Spalten, dazu die Überschriften in Spalte A",
+     "correct": false
+    }
+   ],
+   "explanation": "Eine Zeile ist eine Firma. In Zeile 1 stehen die Überschriften.",
+   "nachlesen": "#excel"
+  },
+  {
+   "area": "Excel",
+   "question": "Im Brief steht „1067 Dresden“ statt „01067 Dresden“. Was war der Grund?",
+   "answers": [
+    {
+     "text": "Die PLZ war in Excel als Zahl gespeichert",
+     "correct": true
+    },
+    {
+     "text": "Word kann keine Zahl mit einer Null drucken",
+     "correct": false
+    },
+    {
+     "text": "Das Feld «PLZ» stand hinter dem Feld «Ort»",
+     "correct": false
+    }
+   ],
+   "explanation": "Eine Zahl beginnt für Excel nicht mit einer Null. Darum speichert man die PLZ als Text.",
+   "nachlesen": "#excel"
+  },
+  {
+   "area": "Excel",
+   "question": "In der Anzeige steht keine Ansprechperson. Was machen Sie in der Bewerbungsliste?",
+   "answers": [
+    {
+     "text": "Ich schreibe „Unbekannt“ in die Spalte Nachname",
+     "correct": false
+    },
+    {
+     "text": "Ich schreibe die Anrede selbst in die graue Spalte",
+     "correct": false
+    },
+    {
+     "text": "Ich lasse Anrede, Vorname und Nachname leer",
+     "correct": true
+    }
+   ],
+   "explanation": "Dann setzt die Formel von selbst „Sehr geehrte Damen und Herren“ ein.",
+   "nachlesen": "#excel"
+  },
+  {
+   "area": "Word",
+   "question": "In welchem Programm starten Sie den Serienbrief?",
+   "answers": [
+    {
+     "text": "In Excel, denn dort stehen die Firmen",
+     "correct": false
+    },
+    {
+     "text": "In Word, unter „Sendungen“",
+     "correct": true
+    },
+    {
+     "text": "Im Explorer, mit einem Rechtsklick auf die Liste",
+     "correct": false
+    }
+   ],
+   "explanation": "Der Brief entsteht in Word. Excel liefert nur die Daten.",
+   "nachlesen": "#verbinden"
+  },
+  {
+   "area": "Word",
+   "question": "Sie haben die Liste ausgewählt, aber im Brief sieht alles aus wie vorher. Was bedeutet das?",
+   "answers": [
+    {
+     "text": "Die Verbindung hat nicht funktioniert",
+     "correct": false
+    },
+    {
+     "text": "Word braucht ein paar Minuten zum Laden",
+     "correct": false
+    },
+    {
+     "text": "Das ist normal, jetzt fügen Sie die Felder ein",
+     "correct": true
+    }
+   ],
+   "explanation": "Word hat sich die Liste gemerkt. Der Test: „Seriendruckfeld einfügen“ ist nicht mehr grau.",
+   "nachlesen": "#verbinden"
+  },
+  {
+   "area": "Word",
+   "question": "Im Brief steht „[Firma]“. Was machen Sie damit?",
+   "answers": [
+    {
+     "text": "Markieren und durch das Seriendruckfeld „Firma“ ersetzen",
+     "correct": true
+    },
+    {
+     "text": "Den Namen der ersten Firma eintippen",
+     "correct": false
+    },
+    {
+     "text": "Nichts, Word erkennt die Klammern von selbst",
+     "correct": false
+    }
+   ],
+   "explanation": "Nur ein echtes Seriendruckfeld holt den Namen aus Excel. Die eckige Klammer ist einfacher Text.",
+   "nachlesen": "#verbinden"
+  },
+  {
+   "area": "Word",
+   "question": "Sie haben eine neue Firma in Excel eingetragen und gespeichert. Sie brauchen nur diesen einen Brief. Was wählen Sie beim Zusammenführen?",
+   "answers": [
+    {
+     "text": "Alle",
+     "correct": false
+    },
+    {
+     "text": "Aktueller Datensatz",
+     "correct": true
+    },
+    {
+     "text": "Von 1 bis 1",
+     "correct": false
+    }
+   ],
+   "explanation": "Blättern Sie in der Vorschau zur neuen Firma und wählen Sie „Aktueller Datensatz“. „Von 1 bis 1“ macht den Brief für die erste Firma in der Liste.",
+   "nachlesen": "#fertig"
+  },
+  {
+   "area": "Der Brief",
+   "question": "Welcher Teil vom Anschreiben kommt nicht automatisch?",
+   "answers": [
+    {
+     "text": "Der Text in der Mitte",
+     "correct": true
+    },
+    {
+     "text": "Die Anschrift der Firma",
+     "correct": false
+    },
+    {
+     "text": "Die Anrede mit dem Nachnamen",
+     "correct": false
+    }
+   ],
+   "explanation": "Anschrift und Anrede kommen aus Excel. Die Sätze über Sie und die Firma schreiben Sie selbst.",
+   "nachlesen": "#eigener-text"
+  },
+  {
+   "area": "Der Brief",
+   "question": "Welcher Satz passt am besten in die Mitte von einer Bewerbung als Küchenhilfe?",
+   "answers": [
+    {
+     "text": "„Ich bin motiviert, flexibel, teamfähig und immer sehr pünktlich.“",
+     "correct": false
+    },
+    {
+     "text": "„Ihre Firma ist bekannt, und ich möchte dort unbedingt arbeiten.“",
+     "correct": false
+    },
+    {
+     "text": "„Im Sommer habe ich in einer Kantine für 80 Personen Gemüse vorbereitet.“",
+     "correct": true
+    }
+   ],
+   "explanation": "Ein echtes Beispiel mit Einzelheiten überzeugt mehr als eine Liste mit guten Eigenschaften.",
+   "nachlesen": "#eigener-text"
+  },
+  {
+   "area": "Der Brief",
+   "question": "Sie brauchen Geld für Porto und Fotos. Wann fragen Sie bei der Agentur für Arbeit oder im Jobcenter?",
+   "answers": [
+    {
+     "text": "Nach der Bewerbung, mit allen Rechnungen",
+     "correct": false
+    },
+    {
+     "text": "Bevor Sie etwas kaufen",
+     "correct": true
+    },
+    {
+     "text": "Erst, wenn Sie eine Einladung haben",
+     "correct": false
+    }
+   ],
+   "explanation": "Der Antrag kommt zuerst. Später werden die Kosten nicht mehr übernommen.",
+   "nachlesen": "#eigener-text"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Der Aufbau von einem Anschreiben, von oben nach unten: 1. Absender, 2. Anschrift der Firma, 3. Ort und Datum, 4. Betreff, 5. Anrede, 6. Ihr Text, 7. Gruß und Name. Blau steht fest in Word: Absender, Ort und Datum, Gruß und Name. Grün kommt aus Excel: Anschrift der Firma, die Stelle im Betreff und die Anrede. Orange schreiben Sie für jede Firma selbst: den Text in der Mitte.</title>
+<rect width="400" height="400" fill="#ffffff"/>
+<text x="200" y="28" font-size="20" fill="#1f4e79" text-anchor="middle" font-weight="700">So ist das Anschreiben aufgebaut</text>
+<rect x="14" y="42" width="372" height="292" rx="8" fill="#fbfcfd" stroke="#c5ced8" stroke-width="2"/>
+<rect x="24" y="52" width="352" height="30" rx="6" fill="#e6eff8"/>
+<circle cx="42" cy="67" r="12" fill="#1f4e79"/><text x="42" y="72" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+<text x="62" y="72" font-size="16" fill="#1f4e79" font-weight="700">Absender</text>
+<text x="368" y="72" font-size="15" fill="#1d232b" text-anchor="end">Ihr Name, Ihre Adresse</text>
+<rect x="24" y="87" width="352" height="30" rx="6" fill="#e6f3e7"/>
+<circle cx="42" cy="102" r="12" fill="#2e7d32"/><text x="42" y="107" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">2</text>
+<text x="62" y="107" font-size="16" fill="#2e7d32" font-weight="700">Anschrift</text>
+<text x="368" y="107" font-size="15" fill="#1d232b" text-anchor="end">Firma, Straße, PLZ, Ort</text>
+<rect x="24" y="122" width="352" height="30" rx="6" fill="#e6eff8"/>
+<circle cx="42" cy="137" r="12" fill="#1f4e79"/><text x="42" y="142" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">3</text>
+<text x="62" y="142" font-size="16" fill="#1f4e79" font-weight="700">Ort und Datum</text>
+<text x="368" y="142" font-size="15" fill="#1d232b" text-anchor="end">heute</text>
+<rect x="24" y="157" width="352" height="30" rx="6" fill="#e6f3e7"/>
+<circle cx="42" cy="172" r="12" fill="#2e7d32"/><text x="42" y="177" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">4</text>
+<text x="62" y="177" font-size="16" fill="#2e7d32" font-weight="700">Betreff</text>
+<text x="368" y="177" font-size="15" fill="#1d232b" text-anchor="end">Bewerbung als …</text>
+<rect x="24" y="192" width="352" height="30" rx="6" fill="#e6f3e7"/>
+<circle cx="42" cy="207" r="12" fill="#2e7d32"/><text x="42" y="212" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">5</text>
+<text x="62" y="212" font-size="16" fill="#2e7d32" font-weight="700">Anrede</text>
+<text x="368" y="212" font-size="15" fill="#1d232b" text-anchor="end">Sehr geehrte Frau …</text>
+<rect x="24" y="227" width="352" height="62" rx="6" fill="#fff1dc"/>
+<circle cx="42" cy="258" r="12" fill="#b45309"/><text x="42" y="263" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">6</text>
+<text x="62" y="252" font-size="16" fill="#b45309" font-weight="700">Ihr Text</text>
+<text x="62" y="274" font-size="15" fill="#1d232b">Warum diese Firma? Warum Sie?</text>
+<rect x="24" y="294" width="352" height="30" rx="6" fill="#e6eff8"/>
+<circle cx="42" cy="309" r="12" fill="#1f4e79"/><text x="42" y="314" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">7</text>
+<text x="62" y="314" font-size="16" fill="#1f4e79" font-weight="700">Gruß und Name</text>
+<text x="368" y="314" font-size="15" fill="#1d232b" text-anchor="end">Mit freundlichen Grüßen</text>
+<rect x="14" y="344" width="118" height="46" rx="8" fill="#1f4e79"/>
+<text x="73" y="363" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">Blau: Word</text>
+<text x="73" y="381" font-size="15" fill="#fff" text-anchor="middle">bleibt gleich</text>
+<rect x="141" y="344" width="118" height="46" rx="8" fill="#2e7d32"/>
+<text x="200" y="363" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">Grün: Excel</text>
+<text x="200" y="381" font-size="15" fill="#fff" text-anchor="middle" textLength="110" lengthAdjust="spacingAndGlyphs">kommt automatisch</text>
+<rect x="268" y="344" width="118" height="46" rx="8" fill="#b45309"/>
+<text x="327" y="363" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">Orange: Sie</text>
+<text x="327" y="381" font-size="15" fill="#fff" text-anchor="middle" textLength="110" lengthAdjust="spacingAndGlyphs">für jede Firma neu</text>
+</svg>
