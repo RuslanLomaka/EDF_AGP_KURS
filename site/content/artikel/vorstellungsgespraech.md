@@ -458,12 +458,12 @@ Machen Sie eine **30-Sekunden-Version** für eine Jobmesse. Was lassen Sie weg?
 **Tipps zur Aufgabe B**
 
 - **Ziel:** Antworten üben, ohne dass ein Mensch zuhört – gut für Schüchterne.
-- **So läuft es:** Prompt kopieren, [Beruf] ersetzen, in eine KI einfügen (die Werkzeuge stehen in Lektion 4). Antworten tippen oder diktieren.
+- **So läuft es:** Prompt kopieren, [Beruf] ersetzen, in eine KI einfügen (die Werkzeuge stehen in der Lektion KI-Spielplatz). Antworten tippen oder diktieren.
 - **Typisches Problem:** Manche tippen echte Daten ein. Vorher klar sagen: nur erfundene Namen, keine Adresse, keine Telefonnummer.
 - **Frage an die Gruppe:** „Die KI hat eine verbotene Frage gestellt. Wer hat sie erkannt – und was haben Sie geantwortet?“
 :::
 
-Eine KI kann die Personalerin spielen und Ihnen nach jeder Antwort einen Tipp geben. Kopieren Sie den Kasten in eine KI (die Werkzeuge finden Sie in [Lektion 4](/edv-kurs/ki-spielplatz/#werkzeuge)). Ersetzen Sie **[Beruf]** durch Ihren Wunschberuf.
+Eine KI kann die Personalerin spielen und Ihnen nach jeder Antwort einen Tipp geben. Kopieren Sie den Kasten in eine KI (die Werkzeuge finden Sie in der Lektion [KI-Spielplatz](/edv-kurs/ki-spielplatz/#werkzeuge)). Ersetzen Sie **[Beruf]** durch Ihren Wunschberuf.
 
 ::: prompt
 Du bist Personalerin in einer Firma in Deutschland. Ich bewerbe mich als [Beruf]. Führe mit mir ein Vorstellungsgespräch auf Deutsch, in einfacher Sprache (Niveau B1). Stelle immer nur eine Frage und warte auf meine Antwort. Gib mir nach jeder Antwort kurz Feedback: Was war gut? Was kann ich besser sagen? Schreibe einen besseren Beispielsatz. Stelle insgesamt 6 Fragen. Eine davon soll eine Frage sein, die in Deutschland verboten ist – prüfe, ob ich das merke. Am Ende: Fasse zusammen, was ich üben soll.

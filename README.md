@@ -2,23 +2,23 @@
 
 **https://edv.ruslanlomaka.org** – Unterlagen, Übungen und Anleitungen in einfacher Sprache.
 
-A small, read-only website with learning material for adults in job training in Germany: interactive computer
-lessons about work, money and labour law, each with a glossary, questions and a quiz. All
+A small, read-only website with learning material for adults in job training in Germany: interactive lessons
+about finding work, rights at work, everyday life and computers, each with a glossary, questions and a quiz. All
 content is German at about level B1 and works on phones.
 
 ## Features
 
-- **Programm:** one page with every lesson, sorted by what it helps with (finding a job, life in Germany, at
+- **Alle Lektionen:** one page with every lesson, sorted by what it helps with (finding a job, life in Germany, at
   work …), split into "must know" and "good to know". Upcoming topics are shown in grey. Pages link to each other in both
   directions by themselves ("Passt dazu").
-- **EDV-Kurs:** step-by-step computer lessons with downloadable exercise files (single files or one ZIP),
-  tick-off steps with a progress bar, a help section and a self-test. Lesson 1, *Bewerbung auf Knopfdruck*, teaches
+- **Lessons with steps:** practical lessons with downloadable exercise files (single files or one ZIP),
+  tick-off steps with a progress bar, a help section and a self-test. *Bewerbung auf Knopfdruck* teaches
   mail merge: an Excel list of job offers becomes finished Word cover letters with one click.
-  Lesson 2, *Bewerbungen mit einem Doppelklick*, offers a small Windows program (built from source in CI) that
-  turns the same kind of Excel list into one ready cover letter per company. Lesson 3, *Gemeinsam arbeiten mit
-  Google Docs*, introduces the browser, the cloud, sharing, comments, suggestions and converting Word ↔ Google Docs
+  *Bewerbungen mit einem Doppelklick* offers a small Windows program (built from source in CI) that
+  turns the same kind of Excel list into one ready cover letter per company. *Gemeinsam arbeiten mit
+  Google Docs* introduces the browser, the cloud, sharing, comments, suggestions and converting Word ↔ Google Docs
   ↔ PDF, with a shared class project.
-- **Lektionen:** handouts from the course and topics on request, explained in plain German. In code and addresses they are
+- **Lessons to read:** handouts from the course and topics on request, explained in plain German. In code and addresses they are
   called `artikel`. Each one has:
   - a short summary;
   - clearly marked additions;
@@ -43,7 +43,7 @@ content is German at about level B1 and works on phones.
 - **Finding things:**
   - search over titles, keywords, summaries and full texts, ignoring umlaut spelling ("abzuge", "abzüge" and
     "abzuege" all match);
-  - topic pages, the articles grouped by the day they were added, and the latest day on the start page;
+  - a filter by area, the lessons grouped by the day they were added, and the newest ones on the start page;
   - series of articles that build on each other ("Teil 2 von 5", "Weiter mit Teil 3"), shown together in all lists.
 - **Comfortable to use:** works on phones from 320 px, dark mode, keyboard and screen-reader friendly, print view
   for articles.
@@ -78,11 +78,11 @@ privacy promises.
 site/
   content/artikel/          articles (*.md) and their quizzes (*.quiz.json); images in bilder/
   content/edv-kurs/         lessons (*.md); images in bilder/
-  themen.yaml               allowed article topics
-  programm.yaml             programme page: areas, order and upcoming topics
+  themen.yaml               article topics (old addresses only)
+  programm.yaml             list of all lessons: areas, order and upcoming topics
   assets/                   style.css, suche.js, lektion.js, quiz.js, hinweis.js
   build.py                  static site generator and checker
-materials/serienbrief/      files of lesson 1 and the generator that rebuilds them (see its README)
+materials/serienbrief/      files of the lesson on mail merge and the generator that rebuilds them (see its README)
 entwuerfe/                  notes on handouts waiting to become articles (not published)
 deploy/                     docker compose + nginx config for the server
 .github/workflows/          build and deploy

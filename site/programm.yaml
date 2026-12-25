@@ -1,4 +1,5 @@
-# The programme: one page (/programm/) with every lesson and article, sorted by what it helps with.
+# The one order of the site: "Alle Lektionen" (/programm/), start page, breadcrumbs, colours, search filter, previous/next.
+# Every lesson is sorted by what it helps with.
 # - wissen: "Das müssen Sie wissen", gut: "Gut zu wissen". Order here = order on the page: put
 #   topics that belong together next to each other, in the order in which one needs them.
 # - An entry is the slug of a lesson or article. Every page must be listed exactly once; the build checks it.

@@ -250,7 +250,7 @@ Mit einer **Ausbildung** [**Aus**·bil·dung]{.aussprache} lernen Sie einen Beru
 2026 wurden nur rund 459.500 neue Verträge geschlossen, so wenige wie noch nie seit der Wiedervereinigung. Etwa **jede sechste Person** hatte Ende September noch keinen Platz. Suchen Sie deshalb etwa **ein Jahr vorher** und machen Sie ein **Praktikum**: Wer im Betrieb schon bekannt ist, hat bessere Chancen.
 :::
 
-**Eine gesetzliche Altersgrenze gibt es nicht.** Auch mit 35 kann man eine Ausbildung machen. Wie viel Geld es gibt, wie man einen ausländischen Abschluss anerkennen lässt und wer Kurse bezahlt, steht in [Ausbildung, Anerkennung und Förderung](/artikel/ausbildung-anerkennung-foerderung/). Die Bewerbung schreiben Sie mit [Lektion 2: Bewerbung auf Knopfdruck](/edv-kurs/bewerbung-auf-knopfdruck/), und für das Gespräch hilft [Vorstellungsgespräch](/artikel/vorstellungsgespraech/).
+**Eine gesetzliche Altersgrenze gibt es nicht.** Auch mit 35 kann man eine Ausbildung machen. Wie viel Geld es gibt, wie man einen ausländischen Abschluss anerkennen lässt und wer Kurse bezahlt, steht in [Ausbildung, Anerkennung und Förderung](/artikel/ausbildung-anerkennung-foerderung/). Wie Sie die Bewerbung schreiben, zeigt die Lektion [Bewerbung auf Knopfdruck](/edv-kurs/bewerbung-auf-knopfdruck/), und für das Gespräch hilft [Vorstellungsgespräch](/artikel/vorstellungsgespraech/).
 
 ## Studium: Uni oder Hochschule {#studium}
 
@@ -470,7 +470,7 @@ Das Bildungssystem hat viele Regeln und noch mehr lange Wörter. Eine KI [Ka·**
 2. Tippen Sie auf **Kopieren**. Danach erscheinen Links zu verschiedenen KIs.
 3. Öffnen Sie eine KI, fügen Sie den Text ein und senden Sie ihn.
 
-Sie haben noch nie mit einer KI geschrieben? [Lektion 4: KI-Spielplatz](/edv-kurs/ki-spielplatz/) zeigt die ersten Schritte.
+Sie haben noch nie mit einer KI geschrieben? Die Lektion [KI-Spielplatz](/edv-kurs/ki-spielplatz/) zeigt die ersten Schritte.
 
 ::: achtung
 **Das schreiben Sie nicht hinein:** Namen von Kindern, Lehrkräften und Schulen, Adressen, Geburtsdaten, Krankheiten und Fotos vom Zeugnis. Schreiben Sie einfach „mein Kind, 9 Jahre“.

@@ -430,7 +430,7 @@ Small Talk wird leichter, wenn man ihn übt. Und manchmal fehlt nicht der Satz, 
 2. Tippen Sie auf **Kopieren**. Danach erscheinen Links zu verschiedenen KIs.
 3. Öffnen Sie eine KI, fügen Sie den Text ein und senden Sie ihn.
 
-Sie haben noch nie mit einer KI geschrieben? [Lektion 4: KI-Spielplatz](/edv-kurs/ki-spielplatz/) zeigt die ersten Schritte.
+Sie haben noch nie mit einer KI geschrieben? Die Lektion [KI-Spielplatz](/edv-kurs/ki-spielplatz/) zeigt die ersten Schritte.
 
 ::: achtung
 **Das schreiben Sie nicht hinein:** Ihren vollen Namen, Ihre Adresse, Ihre Telefonnummer, den Namen Ihrer Firma und Krankheiten. Die Stadt und ein Hobby reichen.
@@ -477,7 +477,7 @@ Ich wohne in [Stadt oder Landkreis] und kenne hier noch wenige Menschen. Ich mö
 
 - Eine KI kann Termine, Adressen und sogar ganze Vereine **erfinden**. Öffnen Sie immer die echte Internetseite oder rufen Sie dort an.
 - Sie treffen eine fremde Person zum ersten Mal? Dann an einem **öffentlichen Ort**, und eine Person weiß, wo Sie sind.
-- Jemand möchte vorher Geld oder ein Foto von Ihrem Ausweis? Gehen Sie nicht hin. Mehr dazu zeigt [Lektion 7: Echt oder Fake?](/edv-kurs/echt-oder-fake/)
+- Jemand möchte vorher Geld oder ein Foto von Ihrem Ausweis? Gehen Sie nicht hin. Mehr dazu zeigt die Lektion [Echt oder Fake?](/edv-kurs/echt-oder-fake/)
 :::
 
 ### „Ich traue mich nicht, dort hinzugehen.“ {#ki-erster-besuch}

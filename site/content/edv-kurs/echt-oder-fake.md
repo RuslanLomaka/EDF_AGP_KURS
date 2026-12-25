@@ -2,7 +2,7 @@
 title: "Echt oder Fake? Betrug bei Jobangeboten erkennen"
 untertitel: "Warnzeichen in Anzeigen und Nachrichten – auch wenn sie perfekt geschrieben sind"
 slug: echt-oder-fake
-nummer: 7
+datum: "2026-11-14"
 dauer: "ca. 3 Stunden"
 worttipps: true
 standard: "2026-12-22"
@@ -174,7 +174,7 @@ erklaerung: "Echte Firmen nennen ihren Namen und ihre Adresse, zahlen normalen L
 
 Früher hatten Betrugs-Nachrichten viele Fehler. Heute schreiben Betrüger mit **KI** – [fehlerfrei und freundlich]{#t-fehler .plus art="spass" text="Umgekehrt gilt es auch: Ein kleiner Fehler macht noch keinen Betrüger. Sonst wäre auch mancher Brief vom Amt verdächtig."}. Achten Sie darum auf den **Inhalt**, nicht auf die Sprache.
 
-Die folgende Nachricht ist **erfunden**. Kopieren Sie den Kasten in eine KI (siehe [Lektion 4](/edv-kurs/ki-spielplatz/#werkzeuge)).
+Die folgende Nachricht ist **erfunden**. Kopieren Sie den Kasten in eine KI (siehe Lektion [KI-Spielplatz](/edv-kurs/ki-spielplatz/#werkzeuge)).
 
 ::: prompt
 Ist diese Nachricht ein seriöses Jobangebot? Nenne alle Warnzeichen als Liste und erkläre sie in einfachem Deutsch.
@@ -222,7 +222,7 @@ Ihre Kontodaten, Ihre Steuer-ID und die Sozialversicherungsnummer braucht die Fi
 
 **Und der Ausweis?** Im Gespräch **vor Ort** dürfen Sie Ausweis oder Aufenthaltstitel zeigen. Die Firma muss wissen, ob Sie in Deutschland arbeiten dürfen. Ein **Foto davon im Chat** schicken Sie nicht. Was Sie zum Gespräch mitnehmen, steht in der Lektion [Das Vorstellungsgespräch](/artikel/vorstellungsgespraech/).
 
-**Die Firma ist echt?** Dann bewerben Sie sich: [Lektion 6 – Bewerbung per E-Mail](/edv-kurs/bewerbung-per-e-mail/).
+**Die Firma ist echt?** Dann bewerben Sie sich: Lektion [Bewerbung per E-Mail](/edv-kurs/bewerbung-per-e-mail/).
 :::
 
 ```uebung
@@ -399,7 +399,7 @@ erklaerung: "Unbekannt heißt noch nicht falsch: erst prüfen. Aber bei fremdem 
 - **Frage an die Gruppe:** „Was kann die KI hier nicht wissen?“ – Antwort: **ob die Firma die Anzeige wirklich geschrieben hat.**
 :::
 
-Eine KI kann Warnzeichen erklären, mit Ihnen üben und beim Schreiben helfen. Füllen Sie die farbigen Lücken aus und tippen Sie auf **Kopieren**. Danach erscheinen Links zu verschiedenen KIs. Diese Seite speichert nichts davon. Wie eine KI funktioniert, zeigt [Lektion 4: KI-Spielplatz](/edv-kurs/ki-spielplatz/).
+Eine KI kann Warnzeichen erklären, mit Ihnen üben und beim Schreiben helfen. Füllen Sie die farbigen Lücken aus und tippen Sie auf **Kopieren**. Danach erscheinen Links zu verschiedenen KIs. Diese Seite speichert nichts davon. Wie eine KI funktioniert, zeigt die Lektion [KI-Spielplatz](/edv-kurs/ki-spielplatz/).
 
 ::: achtung
 **Das bleibt draußen:** Ihr Name, Ihre Adresse, Ihre Telefonnummer, Kontonummer, Passwörter und Fotos von Ausweis oder Bankkarte. Löschen Sie auch Namen und Nummern anderer Menschen aus dem Text.

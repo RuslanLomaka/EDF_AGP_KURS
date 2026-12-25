@@ -2,7 +2,7 @@
 title: "Gemeinsam arbeiten mit Google Docs"
 untertitel: "Dokumente im Browser: erstellen, teilen, kommentieren, umwandeln"
 slug: google-docs
-nummer: 3
+datum: "2026-11-05"
 dauer: "ca. 4 Stunden"
 niveau: "Einsteiger – ohne Vorkenntnisse"
 kurz: "Mit Google Docs schreiben mehrere Menschen gleichzeitig im selben Dokument – direkt im Browser, am PC oder auf dem Handy. Sie lernen den Unterschied zu Word, teilen Ordner und Dateien, schreiben Kommentare und machen aus Word-Dateien Google-Dokumente und PDFs."
@@ -162,7 +162,7 @@ Hier brauchen Anfänger am meisten Hilfe: Passwort vergessen, kein Konto, Bestä
 ## Ordner und Dokument erstellen {#erstellen}
 
 ::: schritte
-1. **Neu** → **Neuer Ordner**. Geben Sie dem Ordner einen Namen, zum Beispiel **EDV-Kurs** → **Erstellen**.
+1. **Neu** → **Neuer Ordner**. Geben Sie dem Ordner einen Namen, zum Beispiel **Mein Kurs** → **Erstellen**.
 2. Öffnen Sie den Ordner mit einem **Doppelklick**.
 3. **Neu** → **Google Docs** → **Leeres Dokument**. Ein neues Dokument öffnet sich in einem neuen Tab.
 4. Oben links steht **Unbenanntes Dokument**. Klicken Sie darauf und geben Sie einen Namen ein, zum Beispiel **Mein erstes Dokument**.
@@ -330,7 +330,7 @@ Jetzt probieren Sie alles zusammen aus. Ihre Lehrkraft hat einen Ordner **Job-Ma
 4. **Kommentar:** Markieren Sie den Tipp einer anderen Person und schreiben Sie einen Kommentar dazu.
 5. **Vorschlag:** Wechseln Sie zu **Vorschlagen** und verbessern Sie einen Tipp – zum Beispiel einen Tippfehler. Die Person nimmt Ihren Vorschlag an oder lehnt ihn ab.
 6. **Versionsverlauf:** Schauen Sie im Tipps-Dokument nach: Wer hat wann was geschrieben?
-7. **Umwandeln:** Laden Sie eine Word-Datei in den Ordner **Unsere Texte** hoch, zum Beispiel Ihr Anschreiben aus [Lektion 2](/edv-kurs/bewerbungshelfer/). Speichern Sie sie als Google-Dokument. Bitten Sie die Person neben Ihnen um einen Kommentar.
+7. **Umwandeln:** Laden Sie eine Word-Datei in den Ordner **Unsere Texte** hoch, zum Beispiel Ihr Anschreiben aus der Lektion [Bewerbungen mit einem Doppelklick](/edv-kurs/bewerbungshelfer/). Speichern Sie sie als Google-Dokument. Bitten Sie die Person neben Ihnen um einen Kommentar.
 8. Laden Sie Ihr verbessertes Dokument als **PDF** herunter.
 :::
 

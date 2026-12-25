@@ -5,6 +5,7 @@
 //   3. tips on words: every help language loads, a tip opens
 //   4. every game (spiel.cjs): with the best answers, all discoveries and side quests; with "wrong first, then right" on a
 //      phone; and once with all movement (walking, traffic, falling things)
+//   5. the way to a lesson: start page -> area -> lesson -> back; the search and its filter; "Weitermachen"
 const { chromium } = require('playwright');
 const { spiele: spieleSpiel } = require('./spiel.cjs');
 const fs = require('fs'), http = require('http'), path = require('path');
@@ -109,9 +110,42 @@ async function verteilt(liste, n, tu) {  // n pages at the same time
   });
   console.log(uebungen + ' exercises solved, ' + prompts + ' prompts copied');
 
+  // 5. finding a lesson (runs next to part 3, which does not need it)
+  const finden = async () => {
+    const c = await kontext(PHONE), p = await auf(c, '/'), soll = (gut, was) => { if (!gut) fehler.push('navigation: ' + was); };
+    soll(!(await p.locator('#weiter').isVisible()), '"Weitermachen" shows although nothing was started');
+    const kacheln = await p.locator('.bereich').evaluateAll(l => l.map(a => [a.getAttribute('href'), parseInt(a.querySelector('small').textContent, 10) || 0]));
+    await p.locator('.bereich').first().click();
+    await p.waitForURL('**/programm/#*');
+    for (const [href, n] of kacheln) {
+      const da = await p.locator('.prog-bereich', { has: p.locator('h2' + href.slice(href.indexOf('#'))) }).locator('li > a').count();
+      soll(da === n, href + ' lists ' + da + ' lessons, the tile says ' + n);
+    }
+    const alle = await p.locator('.prog-liste li > a').count();
+    soll(alle === oeffentlich.filter(s => /^\/(artikel|edv-kurs)\/[a-z0-9-]+\/$/.test(s.url)).length, 'the list does not have every lesson');
+    await p.locator('.prog-liste li > a').first().click();
+    await p.locator('.crumbs a').last().click();
+    await p.waitForURL('**/programm/#*');
+    await p.goto(basis + '/');
+    await p.locator('.startsuche input').fill('Serienbrief');
+    await p.keyboard.press('Enter');
+    await p.locator('#liste mark').first().waitFor({ timeout: 4000 }).catch(() => soll(false, 'the search finds nothing for "Serienbrief"'));
+    soll(await p.locator('#liste a[href$="/bewerbungshelfer/"]').count() === 1, 'the search misses a lesson');
+    await p.locator('#suche').fill('');
+    await p.locator('#bereiche button').nth(1).click();
+    soll(await p.locator('#liste li').count() === kacheln[0][1], 'the filter shows the wrong number of lessons');
+    await p.evaluate(() => localStorage.setItem('lektion-stand:google-docs', JSON.stringify({ fertig: 3, n: 12, nr: 4, id: 'erstellen' })));
+    await p.goto(basis + '/');
+    soll(await p.locator('#weiter li').count() === 1 && await p.locator('#weiter').isVisible(), '"Weitermachen" does not show the started lesson');
+    await p.locator('#weiter .stand a').click();
+    await p.waitForURL('**/edv-kurs/google-docs/#erstellen');
+    await c.close();
+    console.log('navigation, search and "Weitermachen"');
+  };
+
   // 3. tips and help languages
   const mitTipps = oeffentlich.filter(s => s.html.includes('id="hilfe-sprache"'));
-  await verteilt(mitTipps, 3, async s => {
+  await Promise.all([finden(), verteilt(mitTipps, 3, async s => {
     const c = await kontext(PC), p = await auf(c, s.url);
     const w = p.locator('.wort').first();
     await w.scrollIntoViewIfNeeded(); await w.hover();
@@ -123,7 +157,7 @@ async function verteilt(liste, n, tu) {  // n pages at the same time
         .catch(() => fehler.push(s.url + ' help language ' + code + ' does not appear'));
     }
     await c.close();
-  });
+  })]);
   console.log(mitTipps.length + ' page(s) with tips and help languages');
 
   // 4. games

@@ -70,11 +70,12 @@ Demo
 """
 
 
-def good_lesson(slug="demo-lektion", nummer=1) -> str:
+def good_lesson(slug="demo-lektion") -> str:
     return f"""---
 title: "Demo Lektion"
 slug: "{slug}"
-nummer: {nummer}
+datum: "2026-10-31"
+dauer: "1 Vormittag (8:30–11:45 Uhr)"
 kurz: "Kurzbeschreibung der Demo-Lektion."
 ---
 
@@ -120,8 +121,8 @@ class SyntheticSite:
         write(self.artikel / f"{slug}.md", body or good_article(slug))
         write(self.artikel / f"{slug}.quiz.json", quiz_text or quiz())
 
-    def add_lesson(self, slug="demo-lektion", nummer=1, body=None):
-        write(self.kurs / f"{slug}.md", body or good_lesson(slug, nummer))
+    def add_lesson(self, slug="demo-lektion", body=None):
+        write(self.kurs / f"{slug}.md", body or good_lesson(slug))
 
     def programm(self, eintraege=None):
         """Writes programm.yaml: every page of the mini site, or exactly the given YAML list lines."""
@@ -224,13 +225,22 @@ class BuildTests(unittest.TestCase):
         r = self.site.build(False)
         self.assertIn("between 5 and 30", (r.stderr or r.stdout).lower())
 
-    def test_10_duplicate_lesson_nummer_fails(self):
+    def test_10_start_and_search_know_every_lesson(self):
         self.site = SyntheticSite()
         self.site.add_article()
-        self.site.add_lesson(slug="a", nummer=1)
-        self.site.add_lesson(slug="b", nummer=1)
-        r = self.site.build(False)
-        self.assertIn("ERROR", r.stderr or r.stdout)
+        self.site.add_lesson()
+        self.site.build(True)
+        dist = self.site.site / "dist"
+        start = (dist / "index.html").read_text(encoding="utf-8")
+        self.assertIn('href="/programm/#alles"', start)
+        self.assertIn("<small>2 Lektionen</small>", start)
+        self.assertIn('data-stand="demo-lektion"', start[start.index('<section id="weiter" hidden>'):])
+        suche = (dist / "artikel" / "index.html").read_text(encoding="utf-8")
+        daten = json.loads(suche.split('<script id="daten" type="application/json">')[1].split("</script>")[0])
+        self.assertEqual({x["url"] for x in daten["lektionen"]}, {"/artikel/demo-artikel/", "/edv-kurs/demo-lektion/"})
+        self.assertEqual({x["bereich"] for x in daten["lektionen"]}, {"alles"})
+        volltext = json.loads((dist / "artikel" / "suchindex.json").read_text(encoding="utf-8"))
+        self.assertIn("Heute üben wir.", volltext["/edv-kurs/demo-lektion/"])
 
     def test_11_unclosed_box_fails(self):
         self.site = SyntheticSite()
@@ -578,7 +588,12 @@ karten:
         self.assertIn('href="/artikel/demo-artikel/"', html)
         self.assertIn('href="/edv-kurs/demo-lektion/"', html)
         self.assertIn('<li class="bald"><span class="prog-titel">Der Lebenslauf</span><small>Kommt bald</small></li>', html)
-        self.assertIn('href="/programm/#alles"', self.seite("artikel/demo-artikel"))  # breadcrumb
+        self.assertIn("<small>1 Vormittag</small>", html)  # the times in brackets stay on the lesson page
+        self.assertEqual(html, self.seite("edv-kurs"))  # the old address shows the same list
+        artikel, lektion = self.seite("artikel/demo-artikel"), self.seite("edv-kurs/demo-lektion")
+        self.assertIn('href="/programm/#alles"', artikel)  # breadcrumb
+        self.assertIn('<a class="weiter" href="/edv-kurs/demo-lektion/"><small>Nächste Lektion</small>', artikel)  # programme order
+        self.assertIn('<a class="zurueck" href="/artikel/demo-artikel/"><small>Vorherige Lektion</small>', lektion)
 
     def test_39_page_missing_in_programme_fails(self):
         self.site = SyntheticSite()
@@ -607,7 +622,7 @@ karten:
         b = self.seite("artikel/b-seite")
         self.assertIn("<h2>Passt dazu</h2>", b)
         self.assertIn('href="/artikel/a-seite/"', b[b.index("Passt dazu"):])
-        self.assertIn("Lektion 1: Demo Lektion", self.seite("artikel/a-seite"))
+        self.assertIn(">Demo Lektion</a>", self.seite("artikel/a-seite").split("Passt dazu")[1].split("</section>")[0])
         self.assertNotIn("Passt dazu", self.seite("edv-kurs/demo-lektion"))  # nobody links to the lesson
 
     def test_47_standard_is_checked(self):
@@ -632,7 +647,7 @@ karten:
     def test_49_tips_work_in_computer_lessons(self):
         self.site = SyntheticSite()
         self.site.add_article()
-        self.site.add_lesson(body=good_lesson().replace("nummer: 1\n", "nummer: 1\nworttipps: true\n").replace("Heute üben wir.", "- Demo.")
+        self.site.add_lesson(body=good_lesson().replace('datum: "2026-10-31"\n', 'datum: "2026-10-31"\nworttipps: true\n').replace("Heute üben wir.", "- Demo.")
                              + "\nEin Demo im Text.\n\n## Wörter {#woerter}\n\nDemo\n:   Ein Testwort.\n")
         write(self.site.site / "woerter.yaml", json.dumps({"sprachen": {"uk": "Українська"}, "woerter": {"Demo": {"uk": "демо"}}, "knoepfe": {"Weiter": {"uk": "Далі"}}}))
         write(self.site.kurs / "demo-lektion.sprachen.yaml", json.dumps({"uk": {"kurz": ["Демо."]}}))

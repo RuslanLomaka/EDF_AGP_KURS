@@ -2,7 +2,7 @@
 title: "Bewerbung per E-Mail"
 untertitel: "Mit Betreff, kurzem Text und einem PDF im Anhang"
 slug: bewerbung-per-e-mail
-nummer: 6
+datum: "2026-11-14"
 dauer: "ca. 3 Stunden"
 worttipps: true
 standard: "2026-12-22"
@@ -33,7 +33,7 @@ ziele:
 |---|---|
 | 0:00 | Einstieg: „Wer hat schon eine Bewerbung per E-Mail geschickt? Was war schwierig?“ |
 | 0:10 | Abschnitt 1: die Teile einer Bewerbungs-E-Mail (Bild) |
-| 0:25 | Abschnitt 2: das PDF vorbereiten – aus Lektion 2 oder 3 |
+| 0:25 | Abschnitt 2: das PDF vorbereiten (aus „Bewerbungen mit einem Doppelklick“ oder „Google Docs“) |
 | 0:45 | Abschnitt 3: Gmail öffnen und die E-Mail schreiben |
 | 1:05 | Abschnitt 4: den Anhang anfügen |
 | 1:20 | Abschnitt 5: Fehler finden (Übungen) |
@@ -50,7 +50,7 @@ ziele:
 
 **Lotsen:** Wer fertig ist, hilft zuerst dem Nachbarn beim Anhängen und macht dann die Profi-Aufgabe.
 
-Wichtig: Im Kurs werden **keine echten Unterlagen** hochgeladen. Wir üben mit dem PDF von Max Mustermann aus Lektion 2 oder 3.
+Wichtig: Im Kurs werden **keine echten Unterlagen** hochgeladen. Wir üben mit dem PDF von Max Mustermann aus einer früheren Lektion.
 :::
 
 ## Die Teile einer Bewerbungs-E-Mail {#teile}
@@ -100,7 +100,7 @@ erklaerung: "Betreff, Anrede, Text, Gruß, Name mit Telefonnummer. Der Anhang h�
 ::: notiz
 **Tipps zur Aufgabe**
 
-1. Die meisten haben in Lektion 2 (Bewerbungshelfer) oder Lektion 3 (Google Docs) schon ein PDF von Max Mustermann gemacht. Das nehmen wir.
+1. Die meisten haben in der Lektion „Bewerbungen mit einem Doppelklick“ oder „Gemeinsam arbeiten mit Google Docs“ schon ein PDF von Max Mustermann gemacht. Das nehmen wir.
 2. Wer keins hat: in Google Docs ein Dokument „Bewerbung Max Mustermann“ mit drei Sätzen anlegen und als PDF herunterladen.
 3. Typisches Problem: Die Datei liegt im Ordner „Downloads“, und niemand findet sie. Zeigen Sie: Datei-Explorer, links „Downloads“.
 4. Frage: „Warum PDF und nicht Word?“ (Ein PDF sieht überall gleich aus und lässt sich nicht aus Versehen ändern.)
@@ -109,7 +109,7 @@ erklaerung: "Betreff, Anrede, Text, Gruß, Name mit Telefonnummer. Der Anhang h�
 Firmen wollen ein **PDF**. Es sieht auf jedem Computer gleich aus.
 
 ::: schritte
-1. Nehmen Sie das PDF von Max Mustermann aus [Lektion 2](/edv-kurs/bewerbungshelfer/) oder [Lektion 3](/edv-kurs/google-docs/#umwandeln).
+1. Nehmen Sie das PDF von Max Mustermann aus der Lektion [Bewerbungen mit einem Doppelklick](/edv-kurs/bewerbungshelfer/) oder [Gemeinsam arbeiten mit Google Docs](/edv-kurs/google-docs/#umwandeln).
 2. Noch kein PDF? Öffnen Sie ein Dokument in Google Docs und klicken Sie auf **Datei → Herunterladen → PDF-Dokument (.pdf)**.
 3. Die Datei liegt jetzt im Ordner **Downloads**.
 4. Geben Sie ihr einen guten Namen: **Bewerbung_Mustermann_Max.pdf** (rechte Maustaste → **Umbenennen**).
@@ -171,7 +171,7 @@ Tel. 0123 456789
 Schreiben Sie den Text für eine andere Stelle um: Verkäuferin, Nr. 815, Ansprechpartnerin Frau Yilmaz. Was müssen Sie alles ändern?
 :::
 
-**Der Text fällt Ihnen schwer?** Eine KI kann Ihnen beim richtigen Ton helfen. Wie das geht, üben Sie in [Lektion 5](/edv-kurs/ki-im-alltag/#email).
+**Der Text fällt Ihnen schwer?** Eine KI kann Ihnen beim richtigen Ton helfen. Wie das geht, üben Sie in der Lektion [KI im Alltag](/edv-kurs/ki-im-alltag/#email).
 
 ## Den Anhang anfügen {#anhang}
 
@@ -275,7 +275,7 @@ erklaerung: "Jede Firma bekommt eine eigene E-Mail mit eigener Anrede, kurzem Te
 
 Mit Ihren echten Unterlagen machen Sie es genauso – an Ihrem eigenen Gerät. Laden Sie Ihren echten Lebenslauf nicht auf fremden oder öffentlichen Computern hoch.
 
-- **Vor dem Senden:** Ist das Jobangebot echt? Prüfen Sie es mit [Lektion 7](/edv-kurs/echt-oder-fake/#pruefen).
+- **Vor dem Senden:** Ist das Jobangebot echt? Prüfen Sie es mit der Lektion [Echt oder Fake?](/edv-kurs/echt-oder-fake/#pruefen).
 - **Nach dem Senden:** Sie bekommen eine Einladung? Hier steht, was Sie erwartet: [Das Vorstellungsgespräch](/artikel/vorstellungsgespraech/).
 :::
 

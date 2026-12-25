@@ -2,7 +2,7 @@
 title: "KI-Spielplatz: Wer bringt die KI zum Lachen?"
 untertitel: "Tag 1 – mit KI spielen, staunen und gewinnen"
 slug: ki-spielplatz
-nummer: 4
+datum: "2026-11-14"
 dauer: "1 Vormittag (8:30–11:45 Uhr)"
 niveau: "Für alle – mit freiwilligen Profi-Aufgaben"
 kurz: "In dieser Lektion probieren wir KI-Chats aus: mit verrückten, lustigen Aufgaben und einem Wettbewerb. Ganz nebenbei lernen Sie, wie man richtig mit einer KI spricht."
@@ -585,7 +585,7 @@ Sammeln Sie die Antworten kurz an der Tafel – besonders die Fehler der KI. Mor
 :::
 
 ::: info
-**So geht es weiter:** In [Lektion 5](/edv-kurs/ki-im-alltag/) wird es nützlich: Briefe verstehen, E-Mails schreiben, ein Vorstellungsgespräch üben – und am Ende gibt es einen Abschlusstest.
+**So geht es weiter:** In der Lektion [KI im Alltag](/edv-kurs/ki-im-alltag/) wird es nützlich: Briefe verstehen, E-Mails schreiben, ein Vorstellungsgespräch üben – und am Ende gibt es einen Abschlusstest.
 
 **Zum Schluss:** Melden Sie sich überall ab – bei den KI-Werkzeugen und bei Google – und schließen Sie das Browserfenster.
 :::

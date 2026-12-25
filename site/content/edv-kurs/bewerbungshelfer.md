@@ -2,7 +2,7 @@
 title: "Bewerbungen mit einem Doppelklick"
 untertitel: "Der Bewerbungshelfer: Excel ausfüllen, Programm starten – fertig"
 slug: bewerbungshelfer
-nummer: 2
+datum: "2026-11-05"
 dauer: "ca. 1 Stunde"
 niveau: "Einsteiger"
 kurz: "Sie tragen Ihre Daten und Ihre Stellen in Excel ein. Ein kleines Programm macht daraus mit einem Doppelklick fertige Anschreiben – nur ein paar eigene Sätze schreiben Sie selbst."
@@ -40,7 +40,7 @@ dateien:
 **So gehen Sie vor** (ca. 1 Stunde)
 
 1. Prüfen Sie vorher an einem Kurs-PC, ob das Programm startet. Manchmal blockiert ein Virenschutz fremde Programme. Dann zeigen Sie es an Ihrem Gerät, und die Gruppe schaut zu.
-2. Einstieg: „Beim Serienbrief in Lektion 1 waren es viele Klicks in Word. Heute geht es mit einem Doppelklick.“
+2. Einstieg: „Beim Serienbrief in der Lektion ‚Bewerbung auf Knopfdruck‘ waren es viele Klicks in Word. Heute geht es mit einem Doppelklick.“
 3. Alle schauen auf die drei Kästen: Excel plus Programm gleich fertige Briefe.
 4. Dann die Abschnitte 1 bis 5: erst vormachen, dann machen alle selbst.
 5. Ziel für heute: Jede Person hat mindestens einen fertigen Brief als PDF.
@@ -56,7 +56,7 @@ dateien:
 <div><strong>Fertige Briefe</strong>eine Datei pro Firma<em>nur noch eigene Sätze</em></div>
 </div>
 
-Kennen Sie schon den [Serienbrief aus Lektion 1](/edv-kurs/bewerbung-auf-knopfdruck/)? Der Bewerbungshelfer macht dasselbe – aber ohne die vielen Klicks in Word.
+Kennen Sie schon den Serienbrief aus der Lektion [Bewerbung auf Knopfdruck](/edv-kurs/bewerbung-auf-knopfdruck/)? Der Bewerbungshelfer macht dasselbe – aber ohne die vielen Klicks in Word.
 
 ::: info
 **Das brauchen Sie**
@@ -125,7 +125,7 @@ Prüfen Sie: Ist jedes gelbe Feld gefüllt? Sonst meldet das Programm einen Fehl
 5. Speichern mit **Strg + S**. Dann **Excel schließen**.
 :::
 
-**Ist die Stelle echt?** Im Internet gibt es auch falsche Jobangebote. Die 6 Warnzeichen lernen Sie in [Lektion 7](/edv-kurs/echt-oder-fake/#warnzeichen).
+**Ist die Stelle echt?** Im Internet gibt es auch falsche Jobangebote. Die 6 Warnzeichen lernen Sie in der Lektion [Echt oder Fake?](/edv-kurs/echt-oder-fake/#warnzeichen).
 
 ## Doppelklick {#programm}
 
@@ -192,7 +192,7 @@ Sie können die Vorlage in Word ändern, zum Beispiel einen anderen Satz am Anfa
 
 </details>
 
-**So geht es weiter:** Wie Sie Ihre Briefe als PDF mit einer guten E-Mail verschicken, lernen Sie in [Lektion 6](/edv-kurs/bewerbung-per-e-mail/).
+**So geht es weiter:** Wie Sie Ihre Briefe als PDF mit einer guten E-Mail verschicken, lernen Sie in der Lektion [Bewerbung per E-Mail](/edv-kurs/bewerbung-per-e-mail/).
 
 ## Wenn etwas nicht klappt {#hilfe}
 

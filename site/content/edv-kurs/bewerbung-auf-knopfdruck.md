@@ -2,7 +2,7 @@
 title: "Bewerbung auf Knopfdruck"
 untertitel: "Serienbrief mit Excel und Word"
 slug: bewerbung-auf-knopfdruck
-nummer: 1
+datum: "2026-11-01"
 dauer: "ca. 5½ Stunden"
 worttipps: true
 standard: "2026-12-22"
@@ -480,8 +480,8 @@ Die häufigsten Probleme finden Sie auch ohne KI ganz unten bei „Wenn etwas ni
 ::: info
 **So geht es weiter**
 
-- Briefe als PDF verschicken: [Lektion 6 – Bewerbung per E-Mail](/edv-kurs/bewerbung-per-e-mail/)
-- Eine Anzeige klingt zu gut? Prüfen Sie die Firma, bevor Sie schreiben: [Lektion 7 – Echt oder Fake?](/edv-kurs/echt-oder-fake/)
+- Briefe als PDF verschicken: Lektion [Bewerbung per E-Mail](/edv-kurs/bewerbung-per-e-mail/)
+- Eine Anzeige klingt zu gut? Prüfen Sie die Firma, bevor Sie schreiben: Lektion [Echt oder Fake?](/edv-kurs/echt-oder-fake/)
 - Sie haben zu Hause kein Word? Mit [Google Docs](/edv-kurs/google-docs/) schreiben Sie Briefe kostenlos im Browser.
 - Die Firma lädt Sie ein? Bereiten Sie sich vor: [Das Vorstellungsgespräch](/artikel/vorstellungsgespraech/)
 :::

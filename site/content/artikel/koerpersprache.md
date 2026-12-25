@@ -366,7 +366,7 @@ Das Video bleibt **auf Ihrem Handy**. Schicken Sie es nicht weiter und laden Sie
 - **Frage an die Gruppe:** „Hat die KI etwas Falsches über Ihr Land gesagt?“
 :::
 
-Kopieren Sie den Kasten in eine KI (die Werkzeuge stehen in [Lektion 4](/edv-kurs/ki-spielplatz/#werkzeuge)). Ersetzen Sie **[Land]** durch Ihr Herkunftsland.
+Kopieren Sie den Kasten in eine KI (die Werkzeuge stehen in der Lektion [KI-Spielplatz](/edv-kurs/ki-spielplatz/#werkzeuge)). Ersetzen Sie **[Land]** durch Ihr Herkunftsland.
 
 ::: prompt
 Ich komme aus [Land] und arbeite jetzt in Deutschland. Nenne 5 Gesten oder Verhaltensweisen der Körpersprache, die in [Land] etwas anderes bedeuten als in Deutschland, zum Beispiel beim Blickkontakt, bei der Begrüßung, beim Abstand oder bei Handzeichen. Erkläre jede in einfachem Deutsch (Niveau B1) in höchstens 2 Sätzen. Gib zu jeder einen Tipp für die Arbeit in Deutschland.

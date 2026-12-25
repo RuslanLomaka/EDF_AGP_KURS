@@ -334,12 +334,12 @@ karten:
 **Tipps zur Aufgabe C**
 
 - **Ziel:** ohne Zuschauende üben – gut für Schüchterne.
-- **So läuft es:** Prompt kopieren, in eine KI einfügen (die Werkzeuge stehen in Lektion 4), dann schreiben oder diktieren. Die KI spielt den Kollegen und bewertet am Ende.
+- **So läuft es:** Prompt kopieren, in eine KI einfügen (die Werkzeuge stehen in der Lektion KI-Spielplatz), dann schreiben oder diktieren. Die KI spielt den Kollegen und bewertet am Ende.
 - **Typisches Problem:** Die KI ist zu nett und sagt „Perfekt!“. Dann im Chat schreiben: „Sei bitte strenger und prüfe jede Regel einzeln.“
 - **Frage an die Gruppe:** „Wie hat der ‚Kollege‘ reagiert, als Sie eine Ich-Botschaft benutzt haben?“
 :::
 
-Die KI spielt einen Kollegen, Sie geben ihm Feedback. Am Ende bekommen Sie eine Rückmeldung zu Ihrem Feedback. Kopieren Sie den Kasten in eine KI (die Werkzeuge finden Sie in [Lektion 4](/edv-kurs/ki-spielplatz/#werkzeuge)).
+Die KI spielt einen Kollegen, Sie geben ihm Feedback. Am Ende bekommen Sie eine Rückmeldung zu Ihrem Feedback. Kopieren Sie den Kasten in eine KI (die Werkzeuge finden Sie in der Lektion [KI-Spielplatz](/edv-kurs/ki-spielplatz/#werkzeuge)).
 
 ::: prompt
 Du bist Marko, ein Kollege von mir in einem Supermarkt. Du lässt oft leere Kartons im Gang stehen. Ich möchte dir jetzt Feedback geben. Spiel ein kurzes Gespräch mit mir, auf Deutsch, in einfacher Sprache (Niveau B1). Antworte immer nur kurz als Marko und warte auf meine Antwort. Reagiere realistisch: Wenn ich dich angreife, bist du beleidigt; wenn ich fair bin, bist du offen. Nach 5 Antworten hörst du auf und bewertest mein Feedback: Habe ich beschrieben statt bewertet? Habe ich Ich-Botschaften benutzt? Habe ich einen Wunsch genannt und dich gefragt, wie du das siehst? Gib mir einen besseren Beispielsatz.

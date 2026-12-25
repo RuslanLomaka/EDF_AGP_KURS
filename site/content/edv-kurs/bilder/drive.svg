@@ -17,7 +17,7 @@
 <text x="58" y="189.0" font-size="15" fill="#1d232b" text-anchor="start">Für mich freigegeben</text>
 <text x="58" y="231.0" font-size="15" fill="#5b6672" text-anchor="start">Papierkorb</text>
 <path d="M233.0 115.92 V108.0 a4 4 0 0 1 4 -4 H253.88 l7.92 7.92 H287.0 a4 4 0 0 1 4 4 V144.0 a4 4 0 0 1 -4 4 H237.0 a4 4 0 0 1 -4 -4 Z" fill="#f1f3f5" stroke="#5b6672" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="262" y="172.0" font-size="15" fill="#1d232b" text-anchor="middle">EDV-Kurs</text>
+<text x="262" y="172.0" font-size="15" fill="#1d232b" text-anchor="middle">Mein Kurs</text>
 <path d="M321.0 99.0 H351.24 L363.0 110.76 V153.0 H321.0 Z" fill="#fff" stroke="#2e7d32" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M351.24 99.0 V110.76 H363.0" fill="none" stroke="#2e7d32" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
 <line x1="328.56" y1="118.44" x2="355.44" y2="118.44" stroke="#2e7d32" stroke-width="2" stroke-linecap="round"/>

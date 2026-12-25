@@ -13,7 +13,8 @@ Guidance for Claude (and other agents) working in this repository.
   Grundgesetz"), and in the chat Claude says "lesson" too. When the owner says "article", they mean a lesson: understand
   it that way and mention the right word briefly. Only code, folders and addresses keep the old word (`content/artikel/`,
   `/artikel/…`), because addresses are permanent. In this file, "article" means a lesson in `content/artikel/`, and
-  "computer lesson" one of the numbered lessons of the EDV-Kurs in `content/edv-kurs/`.
+  "step lesson" one with steps to tick off and progress in `content/edv-kurs/`. Visitors see no difference: no "EDV-Kurs", no
+  numbers ("Lektion 4"). In a text, name a lesson by its title: "in der Lektion [KI-Spielplatz](…)".
 - Docs (this file, README, materials/*/README.md) describe the current state only. Solved problems live in git
   history, not here.
 - Work on `main`. **Every push to `main` deploys to the live site** (no staging), so run the build before pushing.
@@ -25,27 +26,27 @@ site/
   content/artikel/*.md        one article per course handout (YAML front matter + pandoc Markdown)
   content/artikel/bilder/     article images (served at /artikel/bilder/)
   content/edv-kurs/*.md       interactive lessons; content/edv-kurs/bilder/ holds their images
-  themen.yaml                 allowed article topics, in display order
-  programm.yaml               programme page: areas, order, must-know / good-to-know, upcoming topics
+  themen.yaml                 article topics; only for the old topic addresses (/artikel/thema/…)
+  programm.yaml               the one order of the site: areas, must-know / good-to-know, upcoming topics
   content/artikel/*.quiz.json  one quiz per article (Quiz Forger JSON format)
   content/artikel/*.abenteuer.yaml   map, people and scenes of a game (see "The game")
   content/artikel/*.sprachen.yaml    translations of one article (see "Tips and help languages")
   woerter.yaml                help languages, translated glossary words and button labels, shared by all pages
-  assets/                     style.css, suche.js (article list + search), lektion.js (lesson steps, quick
+  assets/                     style.css, suche.js (search over all lessons), lektion.js (lesson steps, quick
                               navigation), kopieren.js (copy buttons of prompt/vorlage boxes), abschnitte.js
                               (room for the number bar, section shown in numbered articles, Tafelansicht),
                               karten.js (card decks), quiz.js (quizzes and tests), uebung.js (exercises),
                               animation.js (slide-in and confetti), hinweis.js (short privacy notice once a day),
                               vorlesen.js (reading aloud), stand.js ("Weiter bei"), jetzt.js (teacher "Jetzt" bar),
-                              stillepost.js (Stille Post start in lesson 4), abenteuer*.js (the game), uhr.js (setting a
+                              stillepost.js (Stille Post start in `ki-spielplatz`), abenteuer*.js (the game), uhr.js (setting a
                               clock), worttipps.js (tips on words, help language)
   build.py                    builds everything into site/dist/ (git-ignored) and checks it
   pages.py                    builds the GitHub Pages copy into docs/ (see "Hosting and CI/CD")
   pruefen.sh                  one command: build, all tests, docs/ with the German voice (see "Build and check")
   tests/                      test_build.py (build rules), browser.cjs (uses every page like a learner)
 docs/                         generated GitHub Pages copy of the site; never edit by hand
-materials/serienbrief/        files of lesson 1; README.md explains them; generator/build_kit.sh rebuilds them
-materials/bewerbungshelfer/   lesson 2: Go source of the Windows program (programm/), Excel list, Word template;
+materials/serienbrief/        files of `bewerbung-auf-knopfdruck`; README.md explains them; generator/build_kit.sh rebuilds them
+materials/bewerbungshelfer/   files of the lesson: Go source of the Windows program (programm/), Excel list, Word template;
                               build_exe.sh builds Bewerbungen_erstellen.exe (CI does; needed before a local build)
 materials/vorstellungsgespraech/  printouts of the article on job interviews; generator/erstellen.cjs rebuilds them
 materials/feedback/           forms of the article on feedback; generator/erstellen.cjs rebuilds them
@@ -87,7 +88,7 @@ and raise the example lesson first. All others are then due again by themselves.
    game"): another world, other places and another main kind of play than the games of the lessons around it.
 6. **Pictures ✓:** at least one own drawing that explains something; its text also stands in the lesson.
 7. **Teacher notes ✓:** plan, a note at every picture, tips for every task.
-8. **Navigation ✓:** numbered sections (`abschnittsnummern: true`; computer lessons have them always).
+8. **Navigation ✓:** numbered sections (`abschnittsnummern: true`; step lessons have them always).
 9. **Quiz ✓:** about 10 questions, wrong answers that real people believe.
 10. **Printouts** where people write or cut something: PDF, forms also as a Google Docs copy.
 
@@ -100,12 +101,16 @@ stays unclear, the work goes to the branch `lektion-<slug>` instead. It sends no
 
 ## Site
 
-Top navigation: **Start · Programm** (at most three items, so it fits a phone; the third, "Deutsch", comes with the
-central word list). Every lesson belongs to "Programm" (breadcrumbs name the area).
-- `/`: search box, one tile per programme area, every computer lesson (one tap each, with "Weiter bei Abschnitt n" from the
-  visitor's progress), all articles added on the latest day ("Neu hinzugefügt").
-- `/programm/`: every lesson and article, sorted into areas, each split into "Das müssen Sie wissen" and "Gut zu
-  wissen". The build reads `site/programm.yaml` and stops when a page is missing there or listed twice.
+**One order for everything:** the areas of `site/programm.yaml` (Arbeit finden, Im Job …). Start page, list, breadcrumbs, colours,
+search filter, previous/next and the teacher's list all use them. Never add a second way of sorting for visitors (by kind of
+lesson, by topic, by number).
+
+Top navigation: **Start · Alle Lektionen** (at most three items, so it fits a phone; the third, "Deutsch", comes with the
+central word list). Breadcrumbs: "Alle Lektionen › <area>". Footer: also Suche and Aufwärmen.
+- `/`: search box; "Weitermachen" (only when a lesson was started on this device, `stand.js`); "Was möchten Sie lernen?" with one
+  tile per area, leading to that area in the list; the lessons added on the latest day; the warm-up. No other lists here.
+- `/programm/`: "Alle Lektionen", sorted into areas, each split into "Das müssen Sie wissen" and "Gut zu
+  wissen", with a small line for part, duration and game. The build reads `site/programm.yaml` and stops when a page is missing there or listed twice.
   - Upcoming topics are `bald: <Titel>` entries: grey, "Kommt bald", plain text, never a link. When the page is ready,
     replace the entry with its slug.
   - Order: topics that belong together stand next to each other, in the order in which one needs them. A new topic goes
@@ -113,7 +118,7 @@ central word list). Every lesson belongs to "Programm" (breadcrumbs name the are
   - Area ids are part of the address (`/programm/#im-job`): never change them.
 - **Links work both ways:** when the text of page A links to page B, page B shows A under "Passt dazu" by itself (not when
   B already links to A, and not within a series). Besides, write a natural sentence with a link where it helps.
-- `/edv-kurs/`: "EDV-Kurs", the computer lessons in order. `/artikel/`: "Alle Lektionen", see below. Both are linked from the programme page and the footer.
+- `/edv-kurs/`: an old address; it shows the same list as `/programm/`.
 - `/edv-kurs/<slug>/`: lesson with downloads (ZIP + single files), checkable steps (progress in the visitor's
   browser), help, self-test, files for teachers.
   - The build numbers every section (h2) of a lesson; help gets "?".
@@ -126,14 +131,15 @@ central word list). Every lesson belongs to "Programm" (breadcrumbs name the are
     - the evaluated test;
     - for sections with none of these, a "✓ Geschafft – weiter zu n" button (marks the section, jumps on).
   - A one-line legend explains the rings. On phones the bar at the top is one thin row (≤ 8 % of the screen).
-  - A summary (tasks done, next open section) is kept as `lektion-stand:<slug>` for the start page and lesson list.
+  - A summary (tasks done, next open section) is kept as `lektion-stand:<slug>` for the start page and the list.
   - The bar at the top shows the section on screen and the whole lesson. Each number in the quick navigation gets a
     ring that turns green with ✓ when its section is done.
-- `/artikel/`: search (title, keywords, summary, full text; umlaut-insensitive; full texts load from
-  `suchindex.json` on the first search; matching lessons are listed above the articles), topic filter, articles grouped by the day they were added (latest two open;
-  no weekday, no "Kurstag"), parts of a series kept together with a "Teil n von m" badge.
-- `/artikel/<slug>/`: table of contents, series box (if any), quiz, then sources, keywords, "Mehr zum Thema"
-  (nearest dates), previous/next in class order or, in a series, within the series.
+- `/artikel/`: "Suche" over all lessons (title, keywords, summary, full text; umlaut-insensitive; full texts load from
+  `suchindex.json` on the first search) with a filter by area. Without a word: all lessons by the day they were added (latest
+  two days open; no weekday, no "Kurstag"), parts of a series kept together with a "Teil n von m" badge.
+- `/artikel/<slug>/`: table of contents, series box (if any), quiz, then sources, keywords, "Passt dazu".
+- Every lesson ends with "Mehr aus „<area>“" (nearest in the programme) and previous/next in the order of its area. Parts of a
+  series therefore stand next to each other in `programm.yaml`.
 - **Tafelansicht** (lessons and numbered articles, for the interactive touch board): a button under the title, or
   `?tafel` at the end of the address, switches to bigger print and big number buttons at the bottom on every screen
   width. The choice lives only in the address, so nothing is stored (bookmark the `?tafel` address for the board).
@@ -144,7 +150,7 @@ central word list). Every lesson belongs to "Programm" (breadcrumbs name the are
   rows; a plan starting at `0:00` gets a Start button) and shows the planned part, minutes left and a 15/5-minute timer.
 - `/aufwaermen/`: warm-up, 5 questions from 5 different article quizzes, new on every load (linked from the start page).
 - `/hinweis/`: privacy and purpose notice. A short, non-blocking bar at the bottom links to it once a day per device.
-- `/artikel/thema/<topic>/`: all articles of one topic, works without JavaScript.
+- `/artikel/thema/<topic>/`: old topic pages. They keep working, but nothing links to them.
 - **Teacher view:** `<page>/teacher/` for every lesson and article, plus an overview at `/teacher/`. It is the same
   page with the teacher's notes (purple boxes) and a banner; links to other pages stay in the teacher view.
   - **Never link to it** from any public page or document. It is `noindex`.
@@ -159,7 +165,7 @@ central word list). Every lesson belongs to "Programm" (breadcrumbs name the are
 
 ```bash
 site/pruefen.sh                                # before every push: installs what is missing, builds, runs all tests, rebuilds docs/
-materials/bewerbungshelfer/build_exe.sh       # once: builds the program lesson 2 offers (needs Go)
+materials/bewerbungshelfer/build_exe.sh       # once: builds the program that `bewerbungshelfer` offers (needs Go)
 python3 site/build.py                          # needs pandoc and PyYAML
 cd site/dist && python3 -m http.server 8000    # links are absolute (/artikel/...), so preview over HTTP
 ```
@@ -167,7 +173,7 @@ cd site/dist && python3 -m http.server 8000    # links are absolute (/artikel/..
 The build stops with `ERROR in <file>: <reason>` on content mistakes:
 - missing or mistyped fields, invalid YAML;
 - a date that is not a real `YYYY-MM-DD`, a slug that is not lowercase a-z/0-9/hyphens;
-- an unknown topic, duplicate lesson numbers;
+- an unknown topic;
 - a missing download file;
 - an unclosed or unknown `:::` box, `<script>`, `on…=` attributes or `javascript:` links in content;
 - a lesson that claims the current standard but lacks a part of it.
@@ -201,7 +207,7 @@ pages at phone width (390 px).
 
 **Design.** One stylesheet, `site/assets/style.css`, with light and dark tokens. It uses no web fonts and no
 framework, so keep it light for the Pi and for old phones.
-- Every topic has a colour: `FARBEN` in `build.py`, assigned in `themen.yaml` order. Lessons use `KURS_FARBE`.
+- Every area has a colour (`FARBEN` in `build.py`, in `programm.yaml` order); its lessons use it everywhere.
 - The build sets it as `--t` on `<main>` and on list rows. CSS derives `--ton` (text) and `--ton-soft` (backgrounds)
   from it.
 - Icons are small SVG files in `site/assets/` (`icon-*.svg`, used as CSS masks), plus `hero.svg` on the start page.
@@ -319,7 +325,7 @@ How it is written: a ` ```abenteuer ` block holds one line,
 - Mouse, touch, arrow keys and Enter work; a button walks to the next person, so nobody has to find the way.
 - Points live only on the open page, nothing is stored. Without JavaScript the story is there as text.
 
-**Tips and help languages** (`worttipps: true` in the front matter of an article or a computer lesson with a "Wörter" section).
+**Tips and help languages** (`worttipps: true` in the front matter of an article or a step lesson with a "Wörter" section).
 - Every glossary word is underlined at its first use in a section. Mouse over, tap or Enter shows meaning, example,
   pronunciation and sound from the word list of the page. Other forms (`Verspätungen`) go into `formen` in `woerter.yaml`.
 - Extra tips in the text: `[Kaffeeküche]{#t-kaffee .plus art="spass" text="…"}`; `art` is `wissen` ("Wussten Sie das?"),
@@ -343,7 +349,7 @@ The owner sends photos of a handout (often several per day; several pages can be
 1. Work out which pages belong together. If unsure, ask.
 2. Create `site/content/artikel/<slug>.md`. The slug equals the file name. Front matter:
    - `title`, `slug`;
-   - `thema`: must be listed in `site/themen.yaml`; reuse a topic, add one only if none fits;
+   - `thema`: must be listed in `site/themen.yaml`; visitors do not see it, so reuse a topic;
    - `datum`: the day the owner **sent** the photos, as `"YYYY-MM-DD"` (not the day you process them);
    - `reihenfolge`: whole number, the handout's position among those sent that day;
    - `stichwoerter`: a list, used by the search;
@@ -385,13 +391,13 @@ The owner sends photos of a handout (often several per day; several pages can be
    "Pictures" below), never photos of the handout. Put them in `site/content/artikel/bilder/`.
 9. Add the slug to one area of `site/programm.yaml` (replace its `bald:` entry if there is one), and add a sentence with a
    link in one or two older pages where it helps.
-10. Build, check, commit, push. Lists, search, topic pages, "Mehr zum Thema" and previous/next update by themselves.
+10. Build, check, commit, push. Lists, search, "Mehr aus …" and previous/next update by themselves.
 
 **Series.** Articles that build on each other form a series: add `serie: "<name>"` and `teil: <1, 2, 3 …>` to the
 front matter.
 - The build checks the numbering (no gaps or doubles) and that all parts share one `thema`.
-- The page shows a folded series box under the title, a "Weiter mit Teil n" button after the quiz and previous/next
-  within the series. Lists keep the parts together; topic pages show series first.
+- The page shows a folded series box under the title, a "Weiter mit Teil n" button after the quiz; lists
+  show "Teil n von m".
 - Slugs carry no part numbers: the order may change, URLs may not.
 - Current series: "Rund um die Kündigung" (Arbeitsrecht, 3 parts), "Eine Firma gründen" (Selbstständigkeit, 5 parts),
   "Bildung in Deutschland" (Bildung & Beruf, 3 parts: bildungssystem → bildungswege → ausbildung-anerkennung-foerderung).
@@ -430,11 +436,11 @@ front matter.
 - work slowly to save the owner's usage limits: about 3 articles per 5 hours, one push per batch;
 - delete each note when its article is published.
 
-## Adding a computer lesson
+## Adding a step lesson
 
 Create `site/content/edv-kurs/<slug>.md` like `bewerbung-auf-knopfdruck.md` and add the slug to `site/programm.yaml`.
 - **Front matter:**
-  - required: `title`, `slug`, `nummer` (unique whole number), `kurz`;
+  - required: `title`, `slug`, `datum` (the day it is added), `kurz`;
   - optional: `untertitel`, `dauer`, `niveau`, `ziele`;
   - downloads: `dateien` and `lehrkraft` (lists of `datei`, a path from the repo root, plus `titel` and `text`),
     and `paket` (one ZIP made of several files).
@@ -444,9 +450,9 @@ Create `site/content/edv-kurs/<slug>.md` like `bewerbung-auf-knopfdruck.md` and 
   for every task right after its heading (goal, how to run it, typical problem, one question with its answer).
   The plan is a realistic timetable (signing in takes 25 minutes) with "Wenn die Zeit knapp ist" (what to drop first,
   what never), a minimum goal for everyone, and "Lotsen" (fast learners help others first).
-- **Tasks** (lessons 4, 5 and 6): heading, `<p class="zeit">15 Minuten</p>`, instructions, a `::: prompt` box (example
+- **Tasks** (as in `ki-spielplatz`): heading, `<p class="zeit">15 Minuten</p>`, instructions, a `::: prompt` box (example
   prompt with a copy button), "Das lernen Sie", and a `::: profi` box (optional challenge in small print).
-- **Stille Post** (lesson 4, ` ```stillepost ` block, YAML): `saetze` are suggested sentences (30, each at least
+- **Stille Post** (`ki-spielplatz`, ` ```stillepost ` block, YAML): `saetze` are suggested sentences (30, each at least
   `mindestens` characters, default 50; two thirds contain funny long words, and the first one, with
   "Eierschalensollbruchstellenverursacher", is always among the first suggestions; in long words `|` marks the parts,
   shown as soft hyphens and removed from the copied text); `vorlage` is the prompt for the game leader with `{satz}`, `{1}`, `{2}`, `{3}`;

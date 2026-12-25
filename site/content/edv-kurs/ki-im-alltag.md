@@ -2,7 +2,7 @@
 title: "KI im Alltag: Briefe, E-Mails, Vorstellungsgespräch"
 untertitel: "Tag 2 – nützliche Aufgaben üben, ganz ohne persönliche Daten"
 slug: ki-im-alltag
-nummer: 5
+datum: "2026-11-14"
 dauer: "1 Vormittag (8:30–11:45 Uhr)"
 niveau: "Für alle – mit freiwilligen Profi-Aufgaben"
 kurz: "Jetzt wird es nützlich: Mit der KI verstehen Sie Briefe, schreiben E-Mails, üben ein Vorstellungsgespräch und prüfen Fakten. Alles mit erfundenen Beispielen – und am Ende gibt es einen Abschlusstest."
@@ -17,7 +17,7 @@ ziele:
 ::: kurz
 **Die Idee**
 
-- In [Lektion 4](/edv-kurs/ki-spielplatz/) haben wir mit der KI gespielt. Jetzt nutzen wir sie für **echte Aufgaben aus dem Alltag**.
+- In der Lektion [KI-Spielplatz](/edv-kurs/ki-spielplatz/) haben wir mit der KI gespielt. Jetzt nutzen wir sie für **echte Aufgaben aus dem Alltag**.
 - Wir üben nur mit **erfundenen Beispielen**. Nichts wird gespeichert, nichts abgegeben.
 - Am Ende: ein **Abschlusstest** mit Punkten und einer Auswertung Ihrer Stärken.
 :::
@@ -53,14 +53,14 @@ Heute gibt es keinen Wettbewerb. Lassen Sie stattdessen nach jeder Aufgabe 2 bis
 
 Alles, was wir hier mit KI machen, dient **nur dem Lernen**. Wir geben **keine persönlichen Daten** ein: keinen Lebenslauf, keine Namen, keine Adressen, keine Telefonnummern, keine Daten über andere Menschen. Alle Briefe und Personen auf dieser Seite sind **erfunden**. Wir speichern nichts.
 
-Wir melden uns wie in Lektion 4 mit dem **Google-Konto** an. Die Nutzung ist **freiwillig** und erfolgt mit **Ihrem privaten Konto**, auf Ihre eigene Verantwortung. Die Werkzeuge und die Anmeldung finden Sie in [Lektion 4](/edv-kurs/ki-spielplatz/#start).
+Wir melden uns wie beim KI-Spielplatz mit dem **Google-Konto** an. Die Nutzung ist **freiwillig** und erfolgt mit **Ihrem privaten Konto**, auf Ihre eigene Verantwortung. Die Werkzeuge und die Anmeldung finden Sie in der Lektion [KI-Spielplatz](/edv-kurs/ki-spielplatz/#start).
 :::
 
 ## Rückblick und der gute Prompt {#prompt}
 
 <p class="zeit">15 Minuten</p>
 
-In Lektion 4 haben Sie gesehen: Die KI kann viel – aber sie **erfindet manchmal Dinge**. Jetzt lernen Sie, wie Sie **gute Prompts** schreiben. Ein guter Prompt hat vier Bausteine:
+Beim KI-Spielplatz haben Sie gesehen: Die KI kann viel – aber sie **erfindet manchmal Dinge**. Jetzt lernen Sie, wie Sie **gute Prompts** schreiben. Ein guter Prompt hat vier Bausteine:
 
 <p class="bild"><img src="/edv-kurs/bilder/rzfl.svg" alt="Ein guter Prompt hat vier Bausteine, R-Z-F-L: Rolle – „Du bist Bewerbungstrainerin.“ Ziel – „Hilf mir, eine E-Mail zu schreiben.“ Format – „als kurze Liste“. Länge – „höchstens 5 Sätze“." width="400" height="400"></p>
 
@@ -403,7 +403,7 @@ Fragen Sie jede KI: „Was kannst du nicht gut?“ Vergleichen Sie die Antworten
 <details>
 <summary>Die KI sagt: „Limit erreicht“.</summary>
 
-Nehmen Sie ein anderes Werkzeug, zum Beispiel **duck.ai** – ganz ohne Konto. Die Liste aller Werkzeuge finden Sie in [Lektion 4](/edv-kurs/ki-spielplatz/#werkzeuge).
+Nehmen Sie ein anderes Werkzeug, zum Beispiel **duck.ai** – ganz ohne Konto. Die Liste aller Werkzeuge finden Sie in der Lektion [KI-Spielplatz](/edv-kurs/ki-spielplatz/#werkzeuge).
 
 </details>
 

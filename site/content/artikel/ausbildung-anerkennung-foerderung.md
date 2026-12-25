@@ -298,7 +298,7 @@ karten:
 - **Frage an die Gruppe:** „Welche Zahl hat die KI genannt? Steht sie auch auf einer offiziellen Seite?“ **Genau das ist die Übung.**
 :::
 
-Ämter haben lange Wörter und kurze Sprechzeiten. Eine KI hat Zeit: Sie erklärt zehnmal dasselbe und wird nicht müde. Entscheiden darf sie nichts. Wie das mit den Lücken und dem Kopieren geht, zeigt [Lektion 4: KI-Spielplatz](/edv-kurs/ki-spielplatz/).
+Ämter haben lange Wörter und kurze Sprechzeiten. Eine KI hat Zeit: Sie erklärt zehnmal dasselbe und wird nicht müde. Entscheiden darf sie nichts. Wie das mit den Lücken und dem Kopieren geht, zeigt die Lektion [KI-Spielplatz](/edv-kurs/ki-spielplatz/).
 
 ::: achtung
 **Das schreiben Sie nicht hinein:** Namen, Adresse, Geburtsdatum, Kundennummer, Aktenzeichen und Fotos von Zeugnissen oder Bescheiden. „Köchin, 3 Jahre Ausbildung in Italien“ reicht.

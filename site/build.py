@@ -5,7 +5,7 @@
 
 Content:
   site/content/artikel/*.md       articles (one per course handout); images in site/content/artikel/bilder/
-  site/content/edv-kurs/*.md      interactive EDV lessons; images in site/content/edv-kurs/bilder/
+  site/content/edv-kurs/*.md      interactive lessons with steps; images in site/content/edv-kurs/bilder/
   site/themen.yaml                allowed article topics, in display order
 The build stops with "ERROR in <file>: <reason>" on any content mistake and checks every link and anchor
 in the finished site. Needs: pandoc, PyYAML.
@@ -40,15 +40,13 @@ DIST = SITE / "dist"
 HOSTING = os.environ.get("KURS_HOSTING", "pi")
 ADRESSE = os.environ.get("KURS_ADRESSE", "edv.ruslanlomaka.org")
 BRAND = "Kursmaterial"
-NAV = [("start", "/", "Start"), ("programm", "/programm/", "Programm")]
+NAV = [("start", "/", "Start"), ("lektionen", "/programm/", "Alle Lektionen")]
 MONATE = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober",
           "November", "Dezember"]
 TYP = {".xlsx": "Excel", ".docx": "Word", ".pdf": "PDF", ".zip": "ZIP"}
 BOXES = {"kurz", "ergaenzung", "info", "achtung", "schritte", "prinzip", "zeichen", "notiz", "prompt", "vorlage", "profi", "fall"}
-# every topic gets a colour (in themen.yaml order); lessons use KURS_FARBE. All readable as text on white.
+# every area of the programme gets a colour (in programm.yaml order); its lessons use it everywhere. All readable as text on white.
 FARBEN = ["#047857", "#4338ca", "#c2410c", "#be185d", "#0369a1", "#7c3aed", "#a16207", "#0f766e"]
-KURS_FARBE = "#0e7490"
-THEMEN_FARBE = {}
 SVG = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" '
        'stroke-linejoin="round" aria-hidden="true">{}</svg>')
 ICON_KURS = SVG.format('<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>')
@@ -1174,13 +1172,9 @@ def thema_slug(thema):
     return "-".join(re.findall(r"[a-z0-9]+", s))
 
 
-def stil(thema):
-    """style attribute that gives an element its topic colour (used by CSS as --t)."""
-    return f' style="--t:{THEMEN_FARBE.get(thema, FARBEN[1])}"'
-
-
-def thema_link(thema):
-    return f"/artikel/thema/{thema_slug(thema)}/"
+def stil(x):
+    """style attribute that gives an element the colour of the lesson's area (used by CSS as --t)."""
+    return f' style="--t:{x["programm"]["farbe"]}"'
 
 
 def asset(name):
@@ -1254,7 +1248,7 @@ def layout(title, active, main, description="", scripts=(), noindex=False, farbe
 <main id="inhalt"{f' style="--t:{farbe}"' if farbe else ''}>
 {main}
 </main>
-<footer class="site-footer"><a href="/">{BRAND}</a> · <a href="/programm/">Programm</a> · <a href="/artikel/">Alle Lektionen</a> · <a href="/edv-kurs/">EDV-Kurs</a> · <a href="/hinweis/">Hinweise</a>{RECHT_LINKS if BETREIBER else ""}</footer>
+<footer class="site-footer"><a href="/">{BRAND}</a> · <a href="/programm/">Alle Lektionen</a> · <a href="/artikel/">Suche</a> · <a href="/aufwaermen/">Aufwärmen</a> · <a href="/hinweis/">Hinweise</a>{RECHT_LINKS if BETREIBER else ""}</footer>
 {HINWEIS_DIALOG}
 {script_tags}
 </body>
@@ -1391,7 +1385,7 @@ Bei jedem Laden kommen neue Fragen. Ihre Antworten werden nirgends gespeichert.<
 <noscript><p class="hinweis">Für das Aufwärmen muss JavaScript eingeschaltet sein.</p></noscript>
 <script id="quiz-daten" type="application/json">{daten}</script>
 </section>
-<p><a href="/artikel/">Alle Lektionen</a></p>"""
+<p><a href="/programm/">Alle Lektionen</a></p>"""
     write("aufwaermen/index.html", layout("Aufwärmen", "", main, "5 gemischte Fragen aus allen Lektionen.", ["quiz.js"]))
 
 
@@ -1476,10 +1470,15 @@ def pruefe_standard(x):
 
 def standard_stand(programm):
     """One line at the end of the build: how many pages meet the current standard, and which one is next (in programme order)."""
-    seiten = [x for b in programm for key in ("wissen", "gut") for x in b[key] if not isinstance(x, str)]
+    seiten = [x for b in programm for x in seiten_von(b)]
     offen = [x for x in seiten if x["standard"] < STANDARD]
     return (f"standard {STANDARD}: {len(seiten) - len(offen)} of {len(seiten)} lessons"
             + (f"; next: {offen[0]['path'].relative_to(CONTENT.parent.parent)}" if offen else ""))
+
+
+def suchtext(plain):
+    """Plain text of a lesson for the search, without ASCII table borders and lone pipes."""
+    return " ".join(re.sub(r"[-=+|]+", " ", plain).split())
 
 
 def _load_one_article(path, themen, vorleser, woerter):
@@ -1499,7 +1498,7 @@ def _load_one_article(path, themen, vorleser, woerter):
         "dateien": download_list(path, meta, "dateien"),
         "nummern": meta.get("abschnittsnummern", False),
         "worttipps": meta.get("worttipps", False),
-        "sprachwahl": "", "hilfe": {},
+        "sprachwahl": "", "hilfe": {}, "fortschritt": False,
     }
     if not isinstance(a["worttipps"], bool):
         fail(path, "'worttipps' must be true or false (tips on words and translations, see CLAUDE.md)")
@@ -1548,8 +1547,7 @@ def _load_one_article(path, themen, vorleser, woerter):
         fail(path, "article needs a 'Wörter' section with {#woerter}")
     if not re.search(r'id="fragen"', a["body"]):
         fail(path, "article needs a 'Fragen zum Text' section with {#fragen}")
-    # Drop ASCII table borders and lone pipes from the plain search text.
-    a["text"] = " ".join(re.sub(r"[-=+|]+", " ", plain).split())
+    a["text"] = suchtext(plain)
     a["minuten"] = max(1, math.ceil(len(a["text"].split()) / 100))
     a["quiz"] = load_quiz(path.with_name(f"{a['slug']}.quiz.json"))
     return a
@@ -1694,18 +1692,32 @@ def tag(a):
     return date.fromisoformat(a["datum"]).toordinal()
 
 
+def nachbarn(x):
+    """Previous and next lesson: the order of the area in the programme (parts of a series stand there in their order)."""
+    reihe = seiten_von(x["programm"])
+    i = reihe.index(x)
+    def wort(y, d, teil, lektion):
+        return teil if y and x["serie"] and y["serie"] == x["serie"] and y["teil"] == x["teil"] + d else lektion
+    vor, nach = reihe[i - 1] if i else None, reihe[i + 1] if i + 1 < len(reihe) else None
+    return blaettern("Weitere Lektionen", vor, nach, wort(vor, -1, "Vorheriger Teil", "Vorherige Lektion"),
+                     wort(nach, 1, "Nächster Teil", "Nächste Lektion"))
+
+
+def mehr_im_bereich(x):
+    """Up to five more lessons of the area, the nearest in the programme first; without those already linked right here."""
+    b, reihe = x["programm"], seiten_von(x["programm"])
+    i = reihe.index(x)
+    andere = sorted((y for y in reihe if y not in x["passt"] and abs(reihe.index(y) - i) > 1), key=lambda y: abs(reihe.index(y) - i))
+    if not andere:
+        return ""
+    zeilen = "".join(f'<li><a href="{y["url"]}">{esc(y["title"])}</a></li>' for y in andere[:5])
+    return (f'<section class="mehr"><h2>Mehr aus „{esc(b["titel"])}“</h2><ul class="liste">{zeilen}</ul>'
+            f'<p><a href="/programm/#{b["id"]}">Alle Lektionen in diesem Bereich</a></p></section>')
+
+
 def build_article_pages(articles):
-    # previous/next follow the course: dated articles in class order; undated ones stand alone
-    dated = sorted((a for a in articles if a["datum"]), key=lambda a: (a["datum"], anker(a), a["teil"], a["reihenfolge"], a["title"]))
     for a in articles:
-        others = [b for b in articles if b["thema"] == a["thema"] and b is not a and b not in a["passt"]]
-        others.sort(key=lambda b: (abs(tag(b) - tag(a)) if a["datum"] and b["datum"] else 10 ** 6, b["title"]))
-        mehr = ""
-        if others:
-            items = "".join(f'<li><a href="{b["url"]}">{esc(b["title"])}</a></li>' for b in others[:5])
-            mehr = (f'<section class="mehr"><h2>Mehr zum Thema „{esc(a["thema"])}“</h2><ul class="liste">{items}</ul>'
-                    f'<p><a href="{thema_link(a["thema"])}">Alle Lektionen zum Thema</a></p></section>')
-        nav, serie, weiter = "", "", ""
+        serie, weiter = "", ""
         if a["serie"]:
             teile, n = a["serie_teile"], a["teil"]
             punkte = "".join(f'<li aria-current="page"><strong>{esc(b["title"])}</strong></li>' if b is a
@@ -1719,15 +1731,8 @@ def build_article_pages(articles):
             else:
                 weiter = (f'<p class="serie-weiter">Das war der letzte Teil der Serie „{esc(a["serie"])}“. '
                           f'<a href="{teile[0]["url"]}">Zurück zu Teil 1</a></p>')
-            nav = blaettern("Serie", teile[n - 2] if n > 1 else None, teile[n] if n < len(teile) else None,
-                            "Vorheriger Teil", "Nächster Teil")
-        elif a in dated:
-            i = dated.index(a)
-            prev = dated[i - 1] if i else None
-            nxt = dated[i + 1] if i + 1 < len(dated) else None
-            nav = blaettern("Weitere Lektionen", prev, nxt, "Vorherige Lektion" if prev else "", "Nächste Lektion" if nxt else "")
         for lehrer in (False, True):
-            write_article(a, lehrer, serie, weiter, mehr, nav)
+            write_article(a, lehrer, serie, weiter)
     bilder = CONTENT / "artikel" / "bilder"
     if bilder.is_dir():
         shutil.copytree(bilder, DIST / "artikel" / "bilder")
@@ -1754,7 +1759,7 @@ def lehrer_banner(page_url, notizen):
             f'Grün = fertig, Rot = Hilfe, die große Zahl ist der Abschnitt.</p>')
 
 
-def write_article(a, lehrer, serie, weiter, mehr, nav):
+def write_article(a, lehrer, serie, weiter):
     # sources come after the quiz: the quiz is the part with feedback, the list of laws is for looking things up
     inhalt, quellen = (a["body_lehrer"] if lehrer else a["body"]), ""
     m = re.search(r'<h2 id="quellen">', inhalt)
@@ -1791,8 +1796,8 @@ def write_article(a, lehrer, serie, weiter, mehr, nav):
               '<span class="fs-titel"></span></p></div>') if a["nummern"] else ""
     chips = "".join(f'<li><a href="/artikel/?q={quote(k)}">{esc(k)}</a></li>' for k in a["stichwoerter"])
     stand = a["datum"][:4] if a["datum"] else str(date.today().year)
-    meta_line = " · ".join(x for x in [esc(a["thema"]), datum_kurz(a["datum"]), f"ca. {a['minuten']} Min. Lesezeit"] if x)
-    main = f"""<p class="crumbs">{krumen(a)} › <a href="{thema_link(a['thema'])}">{esc(a['thema'])}</a></p>
+    meta_line = " · ".join(x for x in [f"ca. {a['minuten']} Min. Lesezeit", datum_kurz(a["datum"])] if x)
+    main = f"""<p class="crumbs">{krumen(a)}</p>
 <h1>{esc(a['title'])}</h1>
 <p class="meta">{meta_line}</p>
 {serie}
@@ -1809,29 +1814,33 @@ def write_article(a, lehrer, serie, weiter, mehr, nav):
 {weiter}
 {passt_dazu(a)}
 {f'<h2>Stichwörter</h2><ul class="chips">{chips}</ul>' if chips else ''}
-{mehr}
-{nav}
+{mehr_im_bereich(a)}
+{nachbarn(a)}
 <p class="quelle">Grundlage: {esc(a['quelle'])}. Der Inhalt ist in eigenen Worten erklärt. Kästen mit „Ergänzung“ enthalten zusätzliche Informationen (Stand {stand}, ohne Gewähr). Keine Rechtsberatung.</p>"""
     skripte = ["quiz.js", "vorlesen.js"]
     if lehrer:
         main = lehrer_banner(a["url"], inhalt.count('<div class="notiz">')) + "\n" + lehrer_links(main)
-        write(f"artikel/{a['slug']}/{LEHRER}/index.html", layout(f"Lehrkraft: {a['title']}", "programm", main, a["kurz"],
-                                                           skripte, noindex=True, farbe=THEMEN_FARBE.get(a["thema"])))
+        write(f"artikel/{a['slug']}/{LEHRER}/index.html", layout(f"Lehrkraft: {a['title']}", "lektionen", main, a["kurz"],
+                                                           skripte, noindex=True, farbe=a["programm"]["farbe"]))
     else:
         for code, daten in a["hilfe"].items():
             write(f"artikel/{a['slug']}/hilfe-{code}.json", daten)
-        write(f"artikel/{a['slug']}/index.html", layout(a["title"], "programm", main, a["kurz"], skripte,
-                                                        farbe=THEMEN_FARBE.get(a["thema"])))
+        write(f"artikel/{a['slug']}/index.html", layout(a["title"], "lektionen", main, a["kurz"], skripte,
+                                                        farbe=a["programm"]["farbe"]))
 
 
 def newest_first(articles):
-    """Latest class day first, handouts of one day in their order; undated articles at the very end."""
+    """Latest day first, lessons of one day in their order; undated ones at the very end."""
     dated = sorted((a for a in articles if a["datum"]), key=lambda a: (-tag(a), anker(a), a["teil"], a["reihenfolge"], a["title"]))
     return dated + sorted((a for a in articles if not a["datum"]), key=lambda a: a["title"])
 
 
-def grouped_list(ordered, open_days, show_topic=True):
-    """Articles grouped by class day, each day foldable; the first `open_days` dated days start open."""
+def bereich_badge(x):
+    return f' <span class="badge thema">{esc(x["programm"]["titel"])}</span>'
+
+
+def grouped_list(ordered, open_days):
+    """Lessons grouped by the day they were added, each day foldable; the first `open_days` dated days start open."""
     groups = []
     for a in ordered:
         if not groups or groups[-1][0] != a["datum"]:
@@ -1839,9 +1848,7 @@ def grouped_list(ordered, open_days, show_topic=True):
         groups[-1][1].append(a)
     parts = []
     for i, (datum, items) in enumerate(groups):
-        rows = "".join(f'<li{stil(a["thema"])}><a href="{a["url"]}">{esc(a["title"])}</a>' + teil_badge(a)
-                       + (f' <span class="badge thema">{esc(a["thema"])}</span>' if show_topic else "") + "</li>"
-                       for a in items)
+        rows = "".join(f'<li{stil(a)}><a href="{a["url"]}">{esc(a["title"])}</a>{teil_badge(a)}{bereich_badge(a)}</li>' for a in items)
         if not datum:  # undated articles: a plain list, no date label at all
             parts.append(f'<ul class="liste">{rows}</ul>')
             continue
@@ -1851,76 +1858,61 @@ def grouped_list(ordered, open_days, show_topic=True):
     return "".join(parts)
 
 
-def topic_chips(articles, themen):
-    used = [t for t in themen if any(a["thema"] == t for a in articles)]
-    return used, "".join(f'<li><a href="{thema_link(t)}">{esc(t)} ({sum(a["thema"] == t for a in articles)})</a></li>'
-                         for t in used)
-
-
-def build_article_index(articles, themen, lessons):
-    ordered = newest_first(articles)
+def build_suche(seiten, bereiche):
+    """/artikel/: the search over all lessons. Without a word it lists them by date, the newest first."""
+    ordered = newest_first(seiten)
     # full texts live in their own file, loaded only when someone searches
-    volltext = json.dumps({a["url"]: a["text"] for a in ordered}, ensure_ascii=False)
+    volltext = json.dumps({x["url"]: x["text"] for x in ordered}, ensure_ascii=False)
     write("artikel/suchindex.json", volltext)
-    volltext_url = f"/artikel/suchindex.json?v={hashlib.sha256(volltext.encode()).hexdigest()[:8]}"
-    data = [{"title": a["title"], "url": a["url"], "datum": a["datum"], "datumLang": datum_lang(a["datum"]),
-             "thema": a["thema"], "kurz": a["kurz"], "stichwoerter": a["stichwoerter"],
-             "serie": a["serie"], "teil": a["teil"], "teile": len(a["serie_teile"])} for a in ordered]
-    used, chips = topic_chips(articles, themen)
+    daten = {"lektionen": [{"title": x["title"], "url": x["url"], "datum": x["datum"], "datumLang": datum_lang(x["datum"]),
+                            "bereich": x["programm"]["id"], "kurz": x["kurz"], "stichwoerter": x["stichwoerter"],
+                            "serie": x["serie"], "teil": x["teil"], "teile": len(x["serie_teile"])} for x in ordered],
+             "bereiche": [{"id": b["id"], "titel": b["titel"], "farbe": b["farbe"]} for b in bereiche if seiten_von(b)],
+             "volltext": f"/artikel/suchindex.json?v={hashlib.sha256(volltext.encode()).hexdigest()[:8]}"}
     # every "<" escaped: no text can end the <script> element or switch the parser into script-escape mode
-    kurs = [{"title": l["title"], "url": l["url"], "nummer": l["nummer"], "kurz": l["kurz"],
-             "s": " ".join([l["untertitel"] or ""] + l["ziele"] + l["abschnitte"])} for l in lessons]
-    payload = json.dumps({"artikel": data, "lektionen": kurs, "themen": used, "volltext": volltext_url,
-                          "farben": {th: THEMEN_FARBE[th] for th in used}},
-                         ensure_ascii=False).replace("<", "\\u003c")
-    main = f"""<p class="crumbs"><a href="/programm/">Programm</a></p>
-<header class="kopf"><h1>Alle Lektionen</h1>
-<p class="lead">{anzahl(len(articles), "Lektion", "Lektionen")} aus dem Kurs, einfach erklärt. Die {len(lessons)} Lektionen zum Mitmachen am Computer finden Sie im <a href="/edv-kurs/">EDV-Kurs</a>.</p></header>
+    payload = json.dumps(daten, ensure_ascii=False).replace("<", "\\u003c")
+    main = f"""<header class="kopf"><h1>Suche</h1>
+<p class="lead">Schreiben Sie ein kurzes Wort, zum Beispiel „Kündigung“. Ohne Wort sehen Sie die neuesten Lektionen zuerst.</p></header>
 <form class="suchfeld" action="/artikel/" method="get" role="search">
-  <input id="suche" class="search" type="search" name="q" placeholder="Suchen: Titel, Stichwort oder Text …" aria-label="Lektionen durchsuchen" autocomplete="off">
+  <input id="suche" class="search" type="search" name="q" placeholder="Was suchen Sie?" aria-label="Lektionen durchsuchen" autocomplete="off">
   <noscript><button type="submit">Suchen</button></noscript>
 </form>
-<ul id="themen" class="chips themen" aria-label="Themen">{chips}</ul>
+<ul id="bereiche" class="chips themen" aria-label="Bereiche">{bereich_chips(bereiche, "/programm/")}</ul>
 <p id="anzahl" class="count" aria-live="polite"></p>
-<div id="lektionen-treffer"></div>
 <div id="liste">{grouped_list(ordered, open_days=2)}</div>
 <script id="daten" type="application/json">{payload}</script>"""
-    write("artikel/index.html", layout("Alle Lektionen", "programm", main, "Alle Lektionen aus dem Kurs, mit Suche.",
-                                       ["suche.js"]))
+    write("artikel/index.html", layout("Suche", "", main, "Suche in allen Lektionen.", ["suche.js"]))
 
 
 def build_topic_pages(articles, themen):
-    """One page per topic; works without JavaScript and is where article breadcrumbs point."""
-    for t in topic_chips(articles, themen)[0]:
+    """/artikel/thema/<topic>/: addresses from before the programme existed. They keep working; no page links to them."""
+    for t in themen:
         items = [a for a in newest_first(articles) if a["thema"] == t]
+        if not items:
+            continue
         # series first, each in reading order, so part 1 is always found first
         serien = []
         for a in items:
             if a["serie"] and a["serie_teile"] not in serien:
                 serien.append(a["serie_teile"])
         bloecke = "".join(f'<section class="serie-block"><h2>Serie „{esc(teile[0]["serie"])}“</h2><ol class="liste">'
-                          + "".join(f'<li{stil(b["thema"])}><a href="{b["url"]}">{esc(b["title"])}</a><br><span class="hinweis">{esc(b["kurz"])}</span></li>'
+                          + "".join(f'<li{stil(b)}><a href="{b["url"]}">{esc(b["title"])}</a><br><span class="hinweis">{esc(b["kurz"])}</span></li>'
                                     for b in teile) + "</ol></section>" for teile in serien)
         rest = [a for a in items if not a["serie"]]
-        weitere = (("<h2>Weitere Lektionen</h2>" if serien else "") + grouped_list(rest, open_days=None, show_topic=False)) if rest else ""
-        main = f"""<p class="crumbs"><a href="/programm/">Programm</a> › <a href="/artikel/">Alle Lektionen</a></p>
+        weitere = (("<h2>Weitere Lektionen</h2>" if serien else "") + grouped_list(rest, open_days=None)) if rest else ""
+        main = f"""<p class="crumbs"><a href="/programm/">Alle Lektionen</a></p>
 <header class="kopf"><h1>{esc(t)}</h1>
 <p class="lead">{anzahl(len(items), "Lektion", "Lektionen")} zu diesem Thema.</p></header>
 {bloecke}
-{weitere}
-<p><a href="/artikel/">Alle Lektionen und Suche</a></p>"""
-        write(f"artikel/thema/{thema_slug(t)}/index.html", layout(t, "programm", main, f"Alle Lektionen zum Thema {t}.",
-                                                                 farbe=THEMEN_FARBE.get(t)))
+{weitere}"""
+        write(f"artikel/thema/{thema_slug(t)}/index.html", layout(t, "lektionen", main, f"Alle Lektionen zum Thema {t}."))
 
 
 # ---------------------------------------------------------------- programme and links between pages
 
-def seiten_titel(x):
-    return f"Lektion {x['nummer']}: {x['title']}" if "nummer" in x else x["title"]
-
-
-def seiten_stil(x):
-    return stil(x["thema"]) if "thema" in x else f' style="--t:{KURS_FARBE}"'
+def seiten_von(b):
+    """The finished lessons of one area, in reading order (without upcoming topics)."""
+    return [x for key in ("wissen", "gut") for x in b[key] if not isinstance(x, str)]
 
 
 def link_passt_dazu(seiten):
@@ -1935,7 +1927,7 @@ def link_passt_dazu(seiten):
 def passt_dazu(x):
     if not x["passt"]:
         return ""
-    zeilen = "".join(f'<li{seiten_stil(y)}><a href="{y["url"]}">{esc(seiten_titel(y))}</a></li>' for y in x["passt"])
+    zeilen = "".join(f'<li{stil(y)}><a href="{y["url"]}">{esc(y["title"])}</a></li>' for y in x["passt"])
     return f'<section class="mehr passt"><h2>Passt dazu</h2><ul class="liste">{zeilen}</ul></section>'
 
 
@@ -1993,37 +1985,47 @@ def load_programm(seiten):
 
 def krumen(x):
     b = x["programm"]
-    return f'<a href="/programm/">Programm</a> › <a href="/programm/#{b["id"]}">{esc(b["titel"])}</a>'
+    return f'<a href="/programm/">Alle Lektionen</a> › <a href="/programm/#{b["id"]}">{esc(b["titel"])}</a>'
 
 
-def themen_zahl(b):
-    seiten = [x for x in b["wissen"] + b["gut"] if isinstance(x, dict)]
-    bald = len(b["wissen"]) + len(b["gut"]) - len(seiten)
-    return " · ".join(x for x in (anzahl(len(seiten), "Thema", "Themen") if seiten else "",
-                                  f"{bald} bald" if seiten and bald else "kommt bald" if bald else "") if x)
+def lektionen_zahl(b):
+    n = len(seiten_von(b))
+    bald = len(b["wissen"]) + len(b["gut"]) - n
+    return " · ".join(x for x in (anzahl(n, "Lektion", "Lektionen") if n else "",
+                                  f"{bald} bald" if n and bald else "kommt bald" if bald else "") if x)
+
+
+def merkmale(x):
+    """The small line under a title in the list: what to expect."""
+    dauer = re.sub(r" *\(.*\)", "", x["dauer"]) if x["fortschritt"] else f"ca. {x['minuten']} Min. lesen"
+    teil = f"Teil {x['teil']} von {len(x['serie_teile'])}" if x["serie"] else ""
+    return " · ".join(esc(t) for t in (teil, dauer, "mit Spiel" if 'class="abenteuer"' in x["body"] else "") if t)
+
+
+def bereich_chips(bereiche, seite=""):
+    return "".join(f'<li><a href="{seite}#{b["id"]}">{esc(b["titel"])}</a></li>' for b in bereiche)
 
 
 def build_programm(bereiche):
     def zeile(x):
         if isinstance(x, str):  # upcoming: plain text, nothing to click
             return f'<li class="bald"><span class="prog-titel">{esc(x)}</span><small>Kommt bald</small></li>'
-        art = f"Lektion {x['nummer']} · EDV-Kurs" if "nummer" in x else f"Lektion · {esc(x['thema'])}"
-        return (f'<li><a href="{x["url"]}"><span class="prog-titel">{esc(x["title"])}</span><small>{art}</small></a>'
-                + (stand_platz(x) if "nummer" in x else "") + "</li>")
+        return (f'<li><a href="{x["url"]}"><span class="prog-titel">{esc(x["title"])}</span><small>{merkmale(x)}</small></a>'
+                + (stand_platz(x) if x["fortschritt"] else "") + "</li>")
     teile = ""
     for b in bereiche:
         listen = "".join(f'<div><h3>{titel}</h3><ul class="prog-liste">{"".join(map(zeile, b[key]))}</ul></div>'
                          for key, titel in (("wissen", "Das müssen Sie wissen"), ("gut", "Gut zu wissen")) if b[key])
         teile += (f'<section class="prog-bereich" style="--t:{b["farbe"]}"><h2 id="{b["id"]}"><span class="icon">{SYMBOLE[b["symbol"]]}</span>'
                   f'{esc(b["titel"])}</h2><p class="prog-kurz">{esc(b["kurz"])}</p><div class="prog-spalten">{listen}</div></section>\n')
-    chips = "".join(f'<li><a href="#{b["id"]}">{esc(b["titel"])}</a></li>' for b in bereiche)
-    main = f"""<header class="kopf"><h1>Programm</h1>
-<p class="lead">Alle Lektionen auf einen Blick. <strong>Grau</strong> heißt: Dieses Thema kommt bald.</p></header>
+    main = f"""<header class="kopf"><h1>Alle Lektionen</h1>
+<p class="lead">{anzahl(sum(len(seiten_von(b)) for b in bereiche), "Lektion", "Lektionen")} in {anzahl(len(bereiche), "Bereich", "Bereichen")}. <strong>Grau</strong> heißt: Diese Lektion kommt bald.</p></header>
 {SUCHFORMULAR}
-<ul class="chips" aria-label="Bereiche">{chips}</ul>
-{teile}<p>Andere Listen: <a href="/artikel/">Alle Lektionen nach Datum, mit Suche</a> · <a href="/edv-kurs/">EDV-Kurs, Lektion 1 bis {sum("nummer" in x for b in bereiche for k in ("wissen", "gut") for x in b[k] if not isinstance(x, str))}</a></p>"""
-    write("programm/index.html", layout("Programm", "programm", main, "Alle Lektionen des Kurses, nach Bereichen sortiert.",
-                                        ["stand.js"]))
+<ul class="chips" aria-label="Bereiche">{bereich_chips(bereiche)}</ul>
+{teile}"""
+    html = layout("Alle Lektionen", "lektionen", main, "Alle Lektionen, nach Bereichen sortiert.", ["stand.js"])
+    write("programm/index.html", html)
+    write("edv-kurs/index.html", html)  # an old address that people have saved: it shows the same list
 
 
 # ---------------------------------------------------------------- lessons
@@ -2060,7 +2062,8 @@ def _load_one_lesson(path, vorleser, woerter):
         "ziele": text_list(path, meta, "ziele"),
         "abschnitte": [m.group(1) for m in re.finditer(r"^## +(.+?)(?: *\{[^}]*\})? *$", body, re.M)],
         "kapitel": re.findall(r"^## +(.+?) *\{#([a-z0-9-]+)\} *$", body, re.M),
-        "nummer": meta.get("nummer"),
+        "datum": datum_of(path, meta),
+        "serie": "", "teil": 0, "serie_teile": [], "reihenfolge": 0, "fortschritt": True,
         "dateien": download_list(path, meta, "dateien"),
         "lehrkraft": download_list(path, meta, "lehrkraft"),
         "paket": None,
@@ -2071,8 +2074,7 @@ def _load_one_lesson(path, vorleser, woerter):
     }
     if not isinstance(l["worttipps"], bool):
         fail(path, "'worttipps' must be true or false (tips on words and translations, see CLAUDE.md)")
-    if not isinstance(l["nummer"], int) or isinstance(l["nummer"], bool) or l["nummer"] < 1:
-        fail(path, "'nummer' must be a whole number from 1 (the lesson number)")
+    l["stichwoerter"] = [t for t in [l["untertitel"], *l["ziele"], *l["abschnitte"]] if t]
     if meta.get("paket") is not None:
         p = meta["paket"]
         if not isinstance(p, dict) or not isinstance(p.get("name"), str) or not isinstance(p.get("titel"), str) \
@@ -2089,10 +2091,12 @@ def _load_one_lesson(path, vorleser, woerter):
         fail(path, f"two downloads would have the same file name: {', '.join(dupes)}")
     body, fertig = uebungen(path, body, vorleser)
     body, voll = split_notizen(path, body)
-    with ThreadPoolExecutor(max_workers=2) as pool:
+    with ThreadPoolExecutor(max_workers=3) as pool:
         f_html = pool.submit(pandoc, path, body, "html5")
         f_lehrer = pool.submit(pandoc, path, voll, "html5")
+        f_plain = pool.submit(pandoc, path, body, "plain")
         l["body"] = f_html.result()
+        l["text"] = suchtext(f_plain.result())
         # the teacher page lives one folder deeper: relative download links must still reach dateien/
         l["body_lehrer"] = f_lehrer.result().replace('href="dateien/', 'href="../dateien/')
     for key in ("body", "body_lehrer"):
@@ -2116,16 +2120,12 @@ def load_lessons(vorleser):
         futs = {pool.submit(_load_one_lesson, p, vorleser, woerter): p for p in paths}
         for fut in as_completed(futs):
             lessons.append(fut.result())
-    nummern = [l["nummer"] for l in lessons]
-    for l in lessons:
-        if nummern.count(l["nummer"]) > 1:
-            fail(l["path"], f"another lesson also has nummer {l['nummer']}")
-    lessons.sort(key=lambda l: l["nummer"])
+    lessons.sort(key=lambda l: l["slug"])
     return lessons
 
 
 def lesson_meta(lesson):
-    return " · ".join(esc(x) for x in [f"Lektion {lesson['nummer']}", lesson["dauer"], lesson["niveau"]] if x)
+    return " · ".join(esc(x) for x in [lesson["dauer"], lesson["niveau"]] if x)
 
 
 def copy_download(seite, src):
@@ -2209,7 +2209,7 @@ def zip_button(lesson):
 
 
 def build_lessons(lessons):
-    for i, l in enumerate(lessons):
+    for l in lessons:
         ziele = "".join(f"<li>{esc(z)}</li>" for z in l["ziele"])
         ziele = f'<section class="ziele"><h2>Das lernen Sie</h2><ul>{ziele}</ul></section>' if ziele else ""
         downloads = ""
@@ -2222,8 +2222,7 @@ def build_lessons(lessons):
         lehrkraft = ""
         if l["lehrkraft"]:
             lehrkraft = f'<section class="lehrkraft"><h2>Für Lehrkräfte</h2>{file_list(l, l["lehrkraft"])}</section>'
-        nav = blaettern("Weitere Lektionen", lessons[i - 1] if i else None, lessons[i + 1] if i + 1 < len(lessons) else None,
-                        "Vorherige Lektion", "Nächste Lektion")
+        nav = nachbarn(l)
         for lehrer in (False, True):
             body = l["body_lehrer"] if lehrer else l["body"]
             teile = (ziele, downloads, lehrkraft, nav)
@@ -2260,7 +2259,7 @@ def write_lesson(l, lehrer, body, ziele, downloads, lehrkraft, nav):
     if l["quiz"]:
         quiz = quiz_section(l["quiz"], n + 1)
         eintraege.append((str(n + 1), "quiz", "Abschlusstest" if l["quiz"].get("mode") == "test" else "Quiz"))
-    main = f"""<p class="crumbs">{krumen(l)} › Lektion {l['nummer']}</p>
+    main = f"""<p class="crumbs">{krumen(l)}</p>
 <h1>{esc(l['title'])}</h1>
 {f'<p class="untertitel">{esc(l["untertitel"])}</p>' if l['untertitel'] else ''}
 <p class="meta">{lesson_meta(l)}</p>
@@ -2288,6 +2287,7 @@ und halten Sie das Handy hoch.</p>
 {passt_dazu(l)}
 <p class="zuruecksetzen" hidden><button type="button" class="reset">Fortschritt zurücksetzen</button></p>
 {lehrkraft}
+{mehr_im_bereich(l)}
 {nav}"""
     skripte = ["lektion.js", "quiz.js", "vorlesen.js"] if l["quiz"] else ["lektion.js", "vorlesen.js"]
     if lehrer and 'class="jetzt"' in main:
@@ -2295,27 +2295,25 @@ und halten Sie das Handy hoch.</p>
     if lehrer:
         main = lehrer_banner(l["url"], body.count('<div class="notiz">')) + "\n" + lehrer_links(main)
         write(f"edv-kurs/{l['slug']}/{LEHRER}/index.html",
-              layout(f"Lehrkraft: {l['title']}", "programm", main, l["kurz"], skripte, noindex=True, farbe=KURS_FARBE))
+              layout(f"Lehrkraft: {l['title']}", "lektionen", main, l["kurz"], skripte, noindex=True, farbe=l["programm"]["farbe"]))
     else:
         for code, daten in l["hilfe"].items():
             write(f"edv-kurs/{l['slug']}/hilfe-{code}.json", daten)
-        write(f"edv-kurs/{l['slug']}/index.html", layout(l["title"], "programm", main, l["kurz"], skripte, farbe=KURS_FARBE))
+        write(f"edv-kurs/{l['slug']}/index.html", layout(l["title"], "lektionen", main, l["kurz"], skripte, farbe=l["programm"]["farbe"]))
 
 
-def build_lehrer_index(articles, lessons):
+def build_lehrer_index(programm):
     """/teacher/: every page that has a teacher view. Like those pages, it is linked from nowhere."""
-    def zeile(x, label):
+    def zeile(x):
         n = x["body_lehrer"].count('<div class="notiz">')
-        return (f'<li><a href="{x["url"]}{LEHRER}/">{esc(label)}</a> '
+        return (f'<li><a href="{x["url"]}{LEHRER}/">{esc(x["title"])}</a> '
                 f'<span class="meta">{anzahl(n, "Notiz", "Notizen") if n else "noch keine Notizen"}</span></li>')
-    kurs = "".join(zeile(l, f"Lektion {l['nummer']}: {l['title']}") for l in lessons)
-    artikel = "".join(zeile(a, a["title"]) for a in newest_first(articles))
+    listen = "".join(f'<h2>{esc(b["titel"])}</h2><ul class="liste">{"".join(map(zeile, seiten_von(b)))}</ul>\n' for b in programm if seiten_von(b))
     main = f"""<p class="lehrer-banner"><strong>Ansicht für die Lehrkraft</strong> · nirgends verlinkt</p>
 <h1>Seiten mit Notizen für die Lehrkraft</h1>
 <p>Hängen Sie an die Adresse einer Lektion <strong>{LEHRER}/</strong> an, zum Beispiel
 <code>/edv-kurs/google-docs/{LEHRER}/</code>. Die Notizen stehen in den lila Kästen.</p>
-<h2>EDV-Kurs</h2><ul class="liste">{kurs}</ul>
-<h2>Weitere Lektionen</h2><ul class="liste">{artikel}</ul>"""
+{listen}"""
     write(f"{LEHRER}/index.html", layout("Lehrkraft", "", main, "Notizen für die Lehrkraft.", noindex=True))
 
 
@@ -2342,24 +2340,8 @@ def nachlesen_aufloesen(lessons):
                      f"'<lesson slug>#<section id>' of an existing section, not {ziel!r}")
             titel, hid = kapitel[treffer[0]]
             nr = "?" if hid == "hilfe" else str(sum(1 for _, x in kapitel[:treffer[0] + 1] if x != "hilfe"))
-            vorne = "" if andere is l else f"Lektion {andere['nummer']}, "
+            vorne = "" if andere is l else f"Lektion „{andere['title'].split(':')[0]}“, "
             q["nachlesen"] = {"url": f"{andere['url']}#{hid}", "text": f"{vorne}Abschnitt {nr}: {titel}"}
-
-
-def build_lesson_index(lessons):
-    cards = ""
-    for l in lessons:
-        untertitel = f'<p><strong>{esc(l["untertitel"])}</strong></p>' if l["untertitel"] else ""
-        cards += (f'<article class="card lektion-karte"><p class="nummer" aria-hidden="true">{l["nummer"]}</p><div>'
-                  f'<p class="meta">{lesson_meta(l)}</p>'
-                  f'<h2><a href="{l["url"]}">{esc(l["title"])}</a></h2>{untertitel}<p>{esc(l["kurz"])}</p>'
-                  f'{stand_platz(l)}</div></article>')
-    main = f"""<p class="crumbs"><a href="/programm/">Programm</a></p>
-<header class="kopf"><h1>EDV-Kurs</h1>
-<p class="lead">Lektionen zum Mitmachen am Computer – Schritt für Schritt, mit Übungsdateien.</p></header>
-{cards}"""
-    write("edv-kurs/index.html", layout("EDV-Kurs", "programm", main, "Lektionen zum Mitmachen am Computer.", ["stand.js"],
-                                        farbe=KURS_FARBE))
 
 
 # ---------------------------------------------------------------- start + 404
@@ -2369,43 +2351,35 @@ SUCHFORMULAR = """<form class="startsuche" action="/artikel/" method="get" role=
 </form>"""
 
 
-def build_start(articles, lessons, programm):
-    # the whole latest class day (up to ~10 handouts), not just a fixed number of articles
-    letzter = max((a["datum"] for a in articles if a["datum"]), default="")
-    if letzter:
-        neu = [a for a in newest_first(articles) if a["datum"] == letzter]
-        ueberschrift = f"Neu hinzugefügt: {datum_lang(letzter)}"
-    else:
-        neu = newest_first(articles)[:5]
-        ueberschrift = "Neueste Lektionen"
-    items = "".join(f'<li{stil(a["thema"])}><a href="{a["url"]}">{esc(a["title"])}</a>{teil_badge(a)} '
-                    f'<span class="badge thema">{esc(a["thema"])}</span></li>' for a in neu)
-    lektionen = "".join(f'<li><a href="{l["url"]}"><span class="nummer" aria-hidden="true">{l["nummer"]}</span>'
-                        f'<span><span class="vh">Lektion {l["nummer"]}: </span>{esc(l["title"])}</span></a>{stand_platz(l)}</li>'
-                        for l in lessons)
+def build_start(programm):
+    seiten = [x for b in programm for x in seiten_von(b)]
+    letzter = max((x["datum"] for x in seiten), default="")
+    neu = [x for x in newest_first(seiten) if x["datum"] == letzter]  # everything added on the latest day
+    neue = "".join(f'<li{stil(x)}><a href="{x["url"]}">{esc(x["title"])}</a>{bereich_badge(x)}</li>' for x in neu)
+    # stand.js shows the lessons that were started on this device, and the section only if there is one
+    weiter = "".join(f'<li{stil(x)} hidden><a href="{x["url"]}">{esc(x["title"])}</a>{stand_platz(x)}</li>' for x in seiten if x["fortschritt"])
     kacheln = "".join(f'<a class="bereich" href="/programm/#{b["id"]}" style="--t:{b["farbe"]}"><span class="icon">{SYMBOLE[b["symbol"]]}</span>'
-                      f'<strong>{esc(b["titel"])}</strong><span>{esc(b["kurz"])}</span><small>{themen_zahl(b)}</small></a>' for b in programm)
+                      f'<strong>{esc(b["titel"])}</strong><span>{esc(b["kurz"])}</span><small>{lektionen_zahl(b)}</small></a>' for b in programm)
     main = f"""<section class="hero">
 <h1>{BRAND}</h1>
-<p class="lead">Unterlagen, Übungen und Anleitungen aus unserem Kurs – einfach erklärt.</p>
+<p class="lead">Arbeit, Alltag und Computer in Deutschland: einfach erklärt, mit Übungen und Spielen.</p>
 {SUCHFORMULAR}
 </section>
-<h2>Das Programm</h2>
-<div class="bereiche">{kacheln}</div>
-<p><a href="/programm/">Ganzes Programm ansehen</a></p>
-<section class="start-lektionen" style="--t:{KURS_FARBE}">
-<h2>EDV-Kurs: Lektionen am Computer</h2>
-<ol class="lektionsliste">{lektionen}</ol>
+<section id="weiter" hidden>
+<h2>Weitermachen</h2>
+<ul class="liste">{weiter}</ul>
 </section>
-<p class="aufwaermen-link"><a class="btn" href="/aufwaermen/">Aufwärmen <span>5 Fragen aus allen Lektionen</span></a></p>
-<h2>{esc(ueberschrift)}</h2>
-<ul class="liste">{items}</ul>
-<p><a href="/artikel/">Alle Lektionen</a></p>"""
-    write("index.html", layout(BRAND, "start", main, "Unterlagen und Übungen aus unserem Kurs.", ["stand.js"]))
+<h2>Was möchten Sie lernen?</h2>
+<div class="bereiche">{kacheln}</div>
+<p><a href="/programm/">Alle Lektionen ansehen</a></p>
+<h2>{"Neue Lektion" if len(neu) == 1 else "Neue Lektionen"}</h2>
+<ul class="liste">{neue}</ul>
+<p class="aufwaermen-link"><a class="btn" href="/aufwaermen/">Aufwärmen <span>5 Fragen aus allen Lektionen</span></a></p>"""
+    write("index.html", layout(BRAND, "start", main, "Arbeit, Alltag und Computer in Deutschland: einfach erklärt.", ["stand.js"]))
     write("404.html", layout("Seite nicht gefunden", "", f"""<h1>Seite nicht gefunden</h1>
 <p class="lead">Diese Seite gibt es nicht. Vielleicht finden Sie sie mit der Suche:</p>
 {SUCHFORMULAR}
-<p><a href="/">Startseite</a> · <a href="/programm/">Programm</a></p>"""))
+<p><a href="/">Start</a> · <a href="/programm/">Alle Lektionen</a></p>"""))
 
 
 # ---------------------------------------------------------------- final check of the built site
@@ -2475,24 +2449,22 @@ def main():
     global BETREIBER
     BETREIBER = load_betreiber()
     themen = load_themen()
-    THEMEN_FARBE.update({th: FARBEN[i % len(FARBEN)] for i, th in enumerate(themen)})
     vorleser = Vorleser()
     articles = load_articles(themen, vorleser)
     lessons = load_lessons(vorleser)
     nachlesen_aufloesen(lessons)
     SEITEN.update(x["url"] for x in articles + lessons)
-    link_passt_dazu(lessons + newest_first(articles))
     for x in lessons + articles:
         pruefe_standard(x)
     programm = load_programm(lessons + articles)
+    link_passt_dazu([x for b in programm for x in seiten_von(b)])
     build_article_pages(articles)
-    build_article_index(articles, themen, lessons)
+    build_suche(lessons + articles, programm)
     build_topic_pages(articles, themen)
     build_lessons(lessons)
-    build_lesson_index(lessons)
-    build_lehrer_index(articles, lessons)
+    build_lehrer_index(programm)
     build_programm(programm)
-    build_start(articles, lessons, programm)
+    build_start(programm)
     build_hinweis()
     build_aufwaermen(articles)
     build_rechtliches(BETREIBER)

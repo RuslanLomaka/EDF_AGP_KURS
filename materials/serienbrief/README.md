@@ -1,6 +1,6 @@
 # Lesson kit: Bewerbung auf Knopfdruck (Excel list + Word mail merge)
 
-Files for lesson 1 of the EDV-Kurs (`site/content/edv-kurs/bewerbung-auf-knopfdruck.md` publishes them).
+Files for the lesson *Bewerbung auf Knopfdruck* (`site/content/edv-kurs/bewerbung-auf-knopfdruck.md` publishes them).
 Participants build an address list of job offers in Excel and turn it into cover letters with Word's
 *Serienbrief* (mail merge). Principle taught: **what stays the same → Word, what changes → Excel.**
 

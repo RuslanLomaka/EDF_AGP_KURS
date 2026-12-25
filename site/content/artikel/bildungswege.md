@@ -373,7 +373,7 @@ Es gibt einen **großen Unterschied**:
 - **Frage an die Gruppe:** „Was hat die KI falsch gemacht oder erfunden?“ – Loben Sie jede gefundene Erfindung. **Genau das ist die Übung.**
 :::
 
-Der erste Schritt ist meistens der schwerste. Eine KI kann ihn kleiner machen: Sie fragt, sortiert und schreibt mit Ihnen. Entscheiden müssen Sie selbst. Wie das mit den Lücken und dem Kopieren geht, zeigt [Lektion 4: KI-Spielplatz](/edv-kurs/ki-spielplatz/).
+Der erste Schritt ist meistens der schwerste. Eine KI kann ihn kleiner machen: Sie fragt, sortiert und schreibt mit Ihnen. Entscheiden müssen Sie selbst. Wie das mit den Lücken und dem Kopieren geht, zeigt die Lektion [KI-Spielplatz](/edv-kurs/ki-spielplatz/).
 
 ::: achtung
 **Das schreiben Sie nicht hinein:** Ihren Namen, Ihre Adresse, Ihr Geburtsdatum und Fotos von Zeugnissen. Schreiben Sie einfach „10 Jahre Schule in Rumänien“.

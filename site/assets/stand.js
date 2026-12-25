@@ -1,4 +1,4 @@
-// Start page and lesson list: "Weiter bei Abschnitt n" for lessons someone has started on this device.
+// List of all lessons and start page ("Weitermachen"): "Weiter bei Abschnitt n" for lessons someone has started on this device.
 // lektion.js keeps a short summary of the lesson progress in localStorage; nothing leaves the browser.
 (function () {
   document.querySelectorAll('[data-stand]').forEach(el => {
@@ -16,4 +16,14 @@
     }
     el.hidden = false;
   });
+  // start page: only lessons that are started and not finished; the section appears when there is one
+  const weiter = document.getElementById('weiter');
+  if (weiter) {
+    weiter.querySelectorAll('li').forEach(li => {
+      const stand = li.querySelector('.stand');
+      if (stand.hidden || stand.classList.contains('fertig')) { li.remove(); return; }
+      li.hidden = false;
+      weiter.hidden = false;
+    });
+  }
 })();
