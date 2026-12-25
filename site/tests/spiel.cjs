@@ -82,7 +82,7 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
         const helfer = Object.entries(s.helfer).map(([id, h]) => ({ id, ...h }));
         let getan = false;
         for (const q of lage.zweifel) {
-          const h = helfer.find(x => (s.zweifel[x.gegen] || []).some(t => T(t) === T(q.satz)));
+          const h = helfer.find(x => (s.zweifel[x.gegen] || []).some(t => T(t).replace(/[„“]/g, '') === T(q.satz)));
           if (!h || h.preis > lage.wissen || (bereit.get(q.reihe) || []).includes(h.id)) continue;
           for (let c = 1; c < Math.min(q.x, 7) && !getan; c++) {
             if ((bereit.get(q.reihe + ':' + c))) continue;

@@ -348,7 +348,7 @@ erklaerung: "Danke, Grund, neuer Vorschlag, Gruß. So wirkt auch eine Verschiebu
 - **Die Helfer:** oberste Zeile – Betreff-Lupe. Begrüßung – Namensschild. Datei fehlt – Büroklammer. Datei zu groß, falsch oder schlecht benannt – PDF-Presse. Viele Empfänger – Einzelumschlag. Falsche Adresse – Adressbuch.
 - **Der große Teufel:** Kein Helfer hält ihn auf. Nur richtig beantwortete Lernkarten helfen. Vorher Wissen sparen!
 - **Sieben Dinge** haben ein Geheimnis: Pakete und Laterne am Landeplatz, Automat und linker Computer in der Halle, Globus und Werkbank im Labor, die Maschine in der Mitte der Startrampe.
-- **Drei Nebenaufgaben:** Mats sucht seinen Ball, Enzo schickt Espresso ins Labor, Blip hat Hunger. Der Brokkoli liegt weit weg von Blip, im Labor.
+- **Drei Nebenaufgaben:** Mats sucht seinen Ball, Enzo schickt Espresso ins Labor, Blip hat Hunger. Ball und Brokkoli liegen draußen am linken Rand vom Landeplatz.
 - **Typisches Problem:** Eine Runde geht verloren. Das ist kein Drama: Das Spiel geht weiter und zeigt, welcher Helfer gefehlt hat.
 - **Frage an die Gruppe:** „Welchen Fehlerteufel haben Sie zu Hause?“
 :::

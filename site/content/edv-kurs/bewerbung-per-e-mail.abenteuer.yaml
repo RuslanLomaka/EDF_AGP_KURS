@@ -94,13 +94,13 @@ nebenaufgaben:
     dank: "„Danke! Jetzt werfe ich ihn nur noch ein bisschen.“ Er wirft ein bisschen. Der Ball ist auf dem Weg zum Mars."
   - id: kaffee
     von: enzo
-    an: priya
+    an: oehler
     titel: "Espresso für das Labor"
-    bitte: "„Bringst du Priya diesen Espresso?“, fragt Enzo. „Aber pass auf, hier oben fliegt er gern aus der Tasse. Und dann muss ich wieder die Decke putzen.“"
-    wartet: "„Priya ist im Anhang-Labor. Wenn sie ohne Kaffee arbeitet, wachsen den Robotern Beine.“"
+    bitte: "„Bringst du Frau Professor Öhler diesen Espresso?“, fragt Enzo. „Aber pass auf, hier oben fliegt er gern aus der Tasse. Und dann muss ich wieder die Decke putzen.“"
+    wartet: "„Sie sitzt im Anhang-Labor. Ohne Espresso schläft sie im Stehen. Mit Espresso auch, aber fröhlicher.“"
     ding: "Ein Espresso mit Deckel"
     bild: kaffee
-    dank: "Priya trinkt. Ihre Augen gehen ganz auf. „Ah, da ist ja der Montag“, sagt sie. „Oder ist Donnerstag?“"
+    dank: "Die Professorin trinkt. Ihre Augen gehen ganz auf. „Ah, da ist ja der Montag“, sagt sie. „Oder ist Donnerstag?“"
   - id: brokkoli
     von: blip
     titel: "Blip hat Hunger"
@@ -108,9 +108,8 @@ nebenaufgaben:
     wartet: "„Blip!“ Übersetzung: „Grün. Klein. Sieht aus wie ein Baum. Riecht nach Glück.“"
     ding: "Ein Brokkoli"
     bild: brokkoli
-    ort: labor
-    bei: [17, 6]
-    fund: "Zwischen den Kabeln wächst ein Brokkoli aus einer Kaffeetasse. Bringen Sie ihn zu Blip."
+    bei: [2, 2]
+    fund: "Hinter der Station steht eine alte Kaffeetasse. Darin wächst ein Brokkoli. Niemand weiß, wie. Bringen Sie ihn zu Blip."
     dank: "Blip isst den Brokkoli in einem Stück und leuchtet grün. „BLIP!“ Übersetzung: „Fünf Sterne. Gern wieder.“"
 orte:
   landeplatz:
@@ -142,7 +141,7 @@ orte:
     karte:
       - "########################"
       - "#WFWTWWFWxWFWWWWWFWUWFW#"
-      - "#OO............KKK....V#"
+      - "#OO.........V..KKK.....#"
       - "#......................#"
       - "#....MM.........tt.....#"
       - "#......................#"
@@ -192,6 +191,7 @@ personen:
   - {id: enzo, ort: halle, name: "Enzo Ricci", rolle: "putzt die Station", steht: [18, 5], treff: [17, 5], blick: links, nebenbei: ["„Ich putze hier auch die Decke. Oben und unten ist auf dem Mond Ansichtssache.“", "„Gestern habe ich 200 leere Umschläge gefegt. Alle ohne Anhang!“"], aussehen: {haut: "#e9bd95", haar: "#4a4a52", frisur: glatze, bart: true, hemd: "#0e7490", hose: "#164e63"}}
   - {id: rahimi, ort: halle, name: "Dr. Omar Rahimi", rolle: "Archivar", steht: [9, 4], treff: [9, 5], blick: unten, nebenbei: ["„Ich finde jede Datei. Außer, sie heißt ‚Dokument1‘. Davon haben wir neun Millionen.“", "„Ordnung ist das halbe Leben. Die andere Hälfte suche ich noch.“"], aussehen: {haut: "#d9a77c", haar: "#5b5560", frisur: kurz, brille: true, hemd: "#7c2d12", hose: "#374151", jacke: "#92400e"}}
   - {id: priya, ort: labor, name: "Priya Nair", rolle: "Ingenieurin", steht: [10, 4], treff: [10, 5], blick: unten, nebenbei: ["„Der Roboter kann kochen. Er weiß nur nicht, was Menschen essen.“", "„Ich habe die PDF-Presse gebaut. Aus einer Waffelmaschine.“"], aussehen: {haut: "#a86d45", haar: "#1f1a22", frisur: lang, hemd: "#db2777", hose: "#312e81", jacke: "#f8fafc"}}
+  - {id: oehler, ort: labor, name: "Professor Grete Öhler", rolle: "81, forscht über Anhänge", steht: [15, 3], treff: [15, 4], blick: unten, nebenbei: "„Mein erster Anhang war 1986. Er ist bis heute nicht angekommen. Ich warte.“", aussehen: {haut: "#f3d0b0", haar: "#d1d5db", frisur: locken, brille: true, hemd: "#65a30d", hose: "#3f3f46", jacke: "#f8fafc"}}
   - {id: weber, ort: rampe, name: "Astrid Weber", rolle: "Kometen-Logistik, Personal", steht: [19, 2], treff: [18, 2], blick: links, nebenbei: "„Ich bekomme 90 Bewerbungen am Tag. Über einen klaren Betreff freue ich mich wie über Kuchen.“", aussehen: {haut: "#f0bf9f", haar: "#a33b20", frisur: kurz, hemd: "#0f766e", hose: "#1f2937", jacke: "#115e59"}}
 stufen:
   - {ab: 0, name: "Mondtourist", text: "Die Fehlerteufel hatten heute einen schönen Abend. Lesen Sie die Abschnitte 1 bis 7 noch einmal und kommen Sie dann zur nächsten Schicht."}
@@ -321,9 +321,9 @@ szenen:
     satz: "Vielen Dank für die Einladung, ich komme gern."
 entdeckungen:
   - {ort: landeplatz, bei: [13, 3], name: "Die Pakete", text: "Auf dem obersten Paket steht: „Bitte nicht werfen. Kommt sonst nicht mehr herunter.“\nWussten Sie das? Auf dem Mond wiegen Sie nur etwa ein Sechstel. Ihr Anhang darf trotzdem nicht größer sein als 5 MB."}
-  - {ort: landeplatz, bei: [19, 3], name: "Die Laterne", text: "Sie leuchtet seit 1969. Niemand hat den Schalter gefunden.\nTipp: Schalten Sie an fremden Computern nie nur das Licht aus. Melden Sie sich zuerst von Ihrem E-Mail-Konto ab."}
-  - {ort: halle, bei: [22, 2], name: "Der Automat", text: "Er verkauft Gefriertrocken-Eis. Es ist kalt, trocken und sehr ehrlich.\nTipp: Schreiben Sie auf, wann Sie sich wo beworben haben. Dann wissen Sie auch in zwei Wochen noch Bescheid."}
+  - {ort: landeplatz, bei: [19, 3], name: "Die Laterne", text: "Sie leuchtet seit 1969. Niemand hat den Schalter gefunden.\nTipp: Schalten Sie an fremden Computern nie nur den Bildschirm aus. Melden Sie sich zuerst von Ihrem E-Mail-Konto ab."}
+  - {ort: halle, bei: [12, 2], name: "Der Automat", text: "Er verkauft Gefriertrocken-Eis. Es ist kalt, trocken und sehr ehrlich.\nTipp: Schreiben Sie auf, wann Sie sich wo beworben haben. Dann wissen Sie auch in zwei Wochen noch Bescheid."}
   - {ort: halle, bei: [5, 4], name: "Der Computer", text: "Auf dem Bildschirm steht: „Sie haben 4.812 Entwürfe.“ Einer beginnt mit „Liebe Mutti“.\nTipp: Eine E-Mail bei „Entwürfe“ ist noch nicht gesendet. Schauen Sie nach dem Senden kurz in den Ordner „Gesendet“."}
-  - {ort: labor, bei: [12, 4], name: "Der Globus", text: "Es ist ein Globus vom Mond. Jemand hat mit Filzstift „Toilette“ darauf geschrieben und einen Pfeil gemalt.\nTipp: In der Anzeige steht ein Bewerbungsweg: E-Mail, Post oder Formular. Nehmen Sie genau diesen."}
+  - {ort: labor, bei: [12, 4], name: "Der Globus", text: "Es ist ein Globus von der Erde. Jemand hat mit Filzstift einen Pfeil darauf gemalt: „Hier gibt es echten Regen!“\nTipp: In der Anzeige steht ein Bewerbungsweg: E-Mail, Post oder Formular. Nehmen Sie genau diesen."}
   - {ort: labor, bei: [4, 4], name: "Die Werkbank", text: "Hier liegt ein halber Roboter. Er sagt: „Ich bin im Anhang.“ Die andere Hälfte war es auch.\nTipp: Wenn Teile fehlen, war es kein PDF. Speichern Sie alle Seiten in einer einzigen Datei."}
   - {ort: rampe, bei: [11, 4], name: "Die Startmaschine", text: "Darauf klebt ein Zettel: „Rückgängig nur in den ersten 30 Sekunden!“\nWussten Sie das? Das gilt auch für Gmail: Nach dem Senden steht unten links kurz „Rückgängig“. Die Zeit können Sie in den Einstellungen auf 30 Sekunden stellen."}
