@@ -1,0 +1,329 @@
+# The game "Fehlerteufel auf Mondstation 7" in the lesson bewerbung-per-e-mail: a post office on the moon, one night, four places.
+# Main kind of play: defence (art: verteidigen), hard on purpose. Rules and tile letters: abenteuer_html in site/build.py.
+# All people and companies are invented. Translations of auftrag, merke and satz: bewerbung-per-e-mail.sprachen.yaml.
+titel: "Fehlerteufel auf Mondstation 7"
+einleitung: "Alle E-Mails der Galaxie fliegen über die Poststation auf dem Mond. Heute um Mitternacht startet eine wichtige Bewerbung. Aber kleine rote Fehlerteufel wollen an den Senden-Knopf! Es ist Ihre erste Nachtschicht. Kennen Sie die Regeln für eine gute Bewerbungs-E-Mail? Dann haben die Teufel keine Chance."
+ende:
+  titel: "Die Station ist gerettet!"
+  ort: "auf der Mondstation"
+  alle: "Sie haben alle Geheimnisse gefunden. Blip leuchtet vor Freude in drei Farben."
+  spaeter: "Einen Mondmonat später …"
+  epilog:
+    - {szene: rampe, gut: "Der Sofort-Senden-Teufel hat einen neuen Job. Er klickt jetzt beruflich: in einer Fabrik für Kugelschreiber. Dort ist er Mitarbeiter des Monats.", sonst: "Der Sofort-Senden-Teufel wohnt noch auf der Station. Frau Falk hat ihm einen Knopf gegeben, der nichts macht. Er ist sehr glücklich."}
+    - {szene: absender, gut: "Priya schreibt jetzt mit einer Adresse mit ihrem Namen. Sie hat zwei Angebote bekommen. Den Weltraumkäfer gibt es nur noch als Aufkleber auf ihrem Helm.", sonst: "Priya bewirbt sich noch immer als Weltraumkäfer. Ein Zoo hat geantwortet. Es war ein nettes Gespräch."}
+    - {szene: antwort, gut: "Und Sie, {vorname}? Frau Weber hat Ihre Antwort ausgedruckt und an die Wand gehängt. „So schreibt man das“, steht darunter.", sonst: "Und Sie, {vorname}? Sie haben Frau Weber noch einmal geschrieben, dieses Mal mit Gruß. Sie hat sich gefreut."}
+    - {aufgaben: 3, gut: "Mats, Enzo und Blip haben Ihnen eine E-Mail geschickt. Mit Betreff, Anrede und Gruß. Nur der Anhang fehlt. Es sollte ein Kuchen sein."}
+verteidigung:
+  viele: "Fehlerteufel"
+  boss: {name: "Der Sofort-Senden-Teufel", text: "Prüfen? Keine Zeit! KLICK, und weg damit!"}
+  helfer:
+    betreff: {name: "Betreff-Lupe", bild: lupe, gegen: betreff, preis: 3, antwort: "Oben steht jetzt: Bewerbung als Lagerhelfer, Nr. 4711."}
+    anrede: {name: "Namensschild", bild: urkunde, gegen: anrede, preis: 3, antwort: "Sehr geehrte Frau Weber, mit Komma und richtig geschrieben."}
+    klammer: {name: "Büroklammer", bild: klammer, gegen: anhang, preis: 3, antwort: "Die Datei hängt jetzt wirklich an der E-Mail."}
+    presse: {name: "PDF-Presse", bild: ordner, gegen: format, preis: 4, antwort: "Ein einziges PDF mit gutem Namen, höchstens 5 MB."}
+    umschlag: {name: "Einzelumschlag", bild: brief, gegen: alle20, preis: 4, antwort: "Jede Firma bekommt ihre eigene E-Mail."}
+    buch: {name: "Adressbuch", bild: buch, gegen: adresse, preis: 5, antwort: "Aus der Anzeige kopiert, Zeichen für Zeichen richtig."}
+    schranke: {name: "Schranke", bild: hammer, gegen: alle, preis: 2, antwort: "Ich halte jeden Teufel kurz auf."}
+  zweifel:
+    betreff:
+      - "Die Firma soll raten, um welche Stelle es geht."
+      - "Oben schreibe ich nur „Hallo“. Das reicht."
+      - "Diese Zeile da oben? Die lasse ich leer."
+      - "Die Kennziffer? So eine langweilige Zahl! Weg damit."
+      - "„WICHTIG!!!“ in die oberste Zeile, dann lesen das alle."
+    anrede:
+      - "Aus Frau Weber mache ich Herrn Weber. Hihi."
+      - "Ich fange an mit „Hi Leute“. Das ist modern."
+      - "Weber, Wäber, Veeber – ist doch egal!"
+      - "Ich beginne sofort mit dem ersten Satz. Begrüßen kostet Zeit."
+      - "Ihr Name steht in der Anzeige. Ich verrate ihn aber nicht."
+    anhang:
+      - "„Meine Unterlagen finden Sie unten.“ Unten ist aber nichts!"
+      - "Den Lebenslauf habe ich vergessen. Absichtlich!"
+      - "Nur ein Link zur Datei. Ob die Firma ihn öffnen darf?"
+      - "Der Umschlag ist schön. Dass er leer ist, merkt sie später."
+      - "Die Datei liegt noch in den Downloads. Da liegt sie gut."
+    format:
+      - "Zwölf Handyfotos, einzeln und schief!"
+      - "Ich nenne die Datei „scan_0034“. Viel Spaß beim Suchen!"
+      - "48 Megabyte! Das Postfach soll platzen."
+      - "Eine Word-Datei. Bei der Firma sieht dann alles anders aus."
+      - "Alles in eine ZIP-Datei. Auspacken ist doch lustig."
+    alle20:
+      - "Zwanzig Firmen in einer Zeile. Alle sehen alle!"
+      - "Ich schicke die E-Mail gleich an die ganze Galaxie."
+      - "Ein Text für alle, und in „Cc“ steht die Konkurrenz."
+      - "Einmal schreiben, fünfzig Empfänger. So spart man Zeit!"
+    adresse:
+      - "Aus „.de“ mache ich „.ed“. Das merkt keiner."
+      - "Ein Buchstabe zu viel, und die Post landet auf dem Mars."
+      - "Das @ ist hässlich. Ich nehme es heraus."
+      - "Abtippen macht Spaß! Vor allem mit geschlossenen Augen."
+  karten:
+    - {stufe: 1, frage: "Was steht im Betreff einer Bewerbung?", antworten: ["die Stelle und die Kennziffer", "Ihr Name und Ihr Alter", "ein freundlicher Gruß"], warum: "Die Firma sieht so sofort, um welche Stelle es geht."}
+    - {stufe: 1, frage: "Sie kennen den Namen nicht. Wie beginnt die E-Mail?", antworten: ["Sehr geehrte Damen und Herren,", "Hallo liebes Team,", "Guten Tag, wer auch immer das liest,"], warum: "Diese Anrede passt immer, wenn kein Name bekannt ist."}
+    - {stufe: 1, frage: "Wie lang ist der Text in der E-Mail?", antworten: ["drei bis fünf Sätze", "eine ganze Seite", "nur ein Wort"], warum: "Das ausführliche Anschreiben steckt im PDF."}
+    - {stufe: 1, frage: "Welches Zeichen steht für „Dateien anhängen“?", antworten: ["die Büroklammer", "das Drive-Dreieck", "der Stern"], warum: "Die Büroklammer hängt die Datei an. Drive schickt oft nur einen Link."}
+    - {stufe: 1, frage: "Womit endet die E-Mail?", antworten: ["mit Gruß, Name und Telefonnummer", "mit dem Gehaltswunsch", "mit „LG“ und Vorname"], warum: "Die Firma muss wissen, wer schreibt und wie sie Sie erreicht."}
+    - {stufe: 1, frage: "Welche Absender-Adresse passt am besten?", antworten: ["eine mit Vor- und Nachname", "eine mit Spitzname", "die von einem Freund"], warum: "Die Adresse sieht die Firma zuerst."}
+    - {stufe: 1, frage: "Woher nehmen Sie die E-Mail-Adresse der Firma?", antworten: ["aus der Stellenanzeige", "aus dem Gedächtnis", "von einer anderen Firma"], warum: "Am besten kopieren Sie die Adresse. Dann gibt es keinen Tippfehler."}
+    - {stufe: 2, frage: "Wie groß darf der Anhang höchstens sein?", antworten: ["etwa 5 MB", "etwa 25 MB", "etwa 50 MB"], warum: "Gmail schafft 25 MB. Für Bewerbungen rät die Bundesagentur für Arbeit zu höchstens 5 MB."}
+    - {stufe: 2, frage: "Warum schickt man ein PDF und keine Word-Datei?", antworten: ["Es sieht auf jedem Computer gleich aus.", "Es ist immer kleiner als 1 MB.", "Die Firma kann es leichter ändern."], warum: "Ein PDF bleibt, wie es ist."}
+    - {stufe: 2, frage: "Was macht Gmail mit einer Datei über 25 MB?", antworten: ["Es schickt einen Drive-Link statt der Datei.", "Es macht die Datei kleiner.", "Es löscht die E-Mail."], warum: "Der Anhang wird automatisch zu einem Link. Für eine Bewerbung passt das nicht."}
+    - {stufe: 2, frage: "Zwanzig Adressen stehen im Feld „Cc“. Was passiert?", antworten: ["Alle sehen alle Adressen.", "Niemand sieht die anderen.", "Nur die erste Firma bekommt Post."], warum: "Darum bekommt jede Firma ihre eigene E-Mail."}
+    - {stufe: 2, frage: "Welcher Dateiname ist am besten?", antworten: ["Bewerbung_Mustermann_Max.pdf", "Bewerbung_final_neu2.pdf", "Mustermann.docx"], warum: "Der Name sagt, was es ist und von wem. Und es ist ein PDF."}
+    - {stufe: 2, frage: "Wohin geht die E-Mail zuerst, bevor die Firma sie bekommt?", antworten: ["an Sie selbst", "an die Agentur für Arbeit", "in den Papierkorb"], warum: "Bei der Probe sehen Sie, ob der Anhang ankommt und aufgeht."}
+    - {stufe: 2, frage: "Was gehört in das eine PDF?", antworten: ["Anschreiben, Lebenslauf und Zeugnisse", "nur das Foto", "Ausweis und Kontokarte"], warum: "Ausweis und Kontodaten gehören nie in eine Bewerbung."}
+    - {stufe: 3, frage: "Die E-Mail ist ohne Anhang weg. Was tun Sie?", antworten: ["sofort eine zweite E-Mail mit Anhang schicken", "eine Woche warten", "die E-Mail löschen"], warum: "Das passiert vielen. Schnell und freundlich nachschicken genügt."}
+    - {stufe: 3, frage: "Wie lange können Sie das Senden in Gmail rückgängig machen?", antworten: ["höchstens 30 Sekunden", "höchstens 30 Minuten", "bis die Firma liest"], warum: "Man kann 5, 10, 20 oder 30 Sekunden einstellen. Danach ist die E-Mail weg."}
+    - {stufe: 3, frage: "Sie bekommen eine Einladung. Wann antworten Sie?", antworten: ["am besten am selben Tag", "nach einer Woche", "gar nicht, Sie kommen einfach"], warum: "Die Firma plant ihre Termine. Bestätigen Sie schnell."}
+    - {stufe: 3, frage: "Seit etwa zwei Wochen keine Antwort. Was ist richtig?", antworten: ["einmal freundlich nachfragen", "jeden Tag anrufen", "sich beschweren"], warum: "Eine kurze, höfliche Nachfrage ist völlig in Ordnung."}
+    - {stufe: 3, frage: "Wo liegt eine Antwort manchmal, wenn der Posteingang leer ist?", antworten: ["im Spam-Ordner", "bei den Entwürfen", "im Ordner „Gesendet“"], warum: "Schauen Sie auch dort jeden Tag nach."}
+    - {stufe: 3, frage: "In der Anzeige steht: „Nur über unser Online-Formular“. Was tun Sie?", antworten: ["das Formular benutzen", "trotzdem eine E-Mail schicken", "beides, sicher ist sicher"], warum: "Nehmen Sie immer den Weg, den die Firma sich wünscht."}
+    - {stufe: 3, frage: "Welche Frage prüfen Sie zuletzt, direkt vor dem Senden?", antworten: ["Ist der Anhang wirklich dabei?", "Ist die Schrift bunt genug?", "Ist es schon Mitternacht?"], warum: "Der vergessene Anhang ist der Klassiker unter den Fehlern."}
+nebenaufgaben:
+  - id: ball
+    von: mats
+    titel: "Der Mondball"
+    bitte: "„Ich habe meinen Ball geworfen“, sagt Mats. „Auf der Erde kommt er nach zwei Sekunden zurück. Hier war ich schon frühstücken. Suchst du mit?“"
+    wartet: "„Er muss irgendwo hier draußen gelandet sein. Ganz langsam.“"
+    ding: "Ein Ball mit Mondstaub"
+    bild: ball
+    bei: [2, 7]
+    fund: "Da liegt der Ball, weich im Staub. Bringen Sie ihn zu Mats."
+    dank: "„Danke! Jetzt werfe ich ihn nur noch ein bisschen.“ Er wirft ein bisschen. Der Ball ist auf dem Weg zum Mars."
+  - id: kaffee
+    von: enzo
+    an: oehler
+    titel: "Espresso für das Labor"
+    bitte: "„Bringst du Frau Professor Öhler diesen Espresso?“, fragt Enzo. „Aber pass auf, hier oben fliegt er gern aus der Tasse. Und dann muss ich wieder die Decke putzen.“"
+    wartet: "„Sie sitzt im Anhang-Labor. Ohne Espresso schläft sie im Stehen. Mit Espresso auch, aber fröhlicher.“"
+    ding: "Ein Espresso mit Deckel"
+    bild: kaffee
+    dank: "Die Professorin trinkt. Ihre Augen gehen ganz auf. „Ah, da ist ja der Montag“, sagt sie. „Oder ist Donnerstag?“"
+  - id: brokkoli
+    von: blip
+    titel: "Blip hat Hunger"
+    bitte: "Blip leuchtet traurig. „Blip, blip.“ Auf dem kleinen Übersetzer steht: „Ich wohne seit 4000 Jahren hier. Es gab immer nur Staub. Gestern roch ich etwas Grünes. Bitte!“"
+    wartet: "„Blip!“ Übersetzung: „Grün. Klein. Sieht aus wie ein Baum. Riecht nach Glück.“"
+    ding: "Ein Brokkoli"
+    bild: brokkoli
+    bei: [2, 2]
+    fund: "Hinter der Station steht eine alte Kaffeetasse. Darin wächst ein Brokkoli. Niemand weiß, wie. Bringen Sie ihn zu Blip."
+    dank: "Blip isst den Brokkoli in einem Stück und leuchtet grün. „BLIP!“ Übersetzung: „Fünf Sterne. Gern wieder.“"
+orte:
+  landeplatz:
+    titel: "Landeplatz auf dem Mond"
+    wann: "20:00 Uhr Mondzeit"
+    licht: nacht
+    jahreszeit: winter
+    wetter: keins
+    start: [1, 6]
+    blick: rechts
+    farben: {fassade: "#7f8ba3"}
+    karte:
+      - "gggggXXXXXXXXXXXgggggg"
+      - "gggggEfEZdZEfEfEgggggg"
+      - "ggggggggghgggggggggggg"
+      - "ggggggggghgggOgggggLgg"
+      - "gLgggggpphppgggggggggg"
+      - "gggggghhhhhhhhhggggggg"
+      - "ggggggggpppggggggggggg"
+      - "gggggggggggggggggggggg"
+      - "gggggggggggggggggggggg"
+  halle:
+    titel: "Die Posthalle"
+    wann: "21:00 Uhr"
+    licht: abend
+    start: [1, 5]
+    blick: rechts
+    farben: {wand: "#aebfd6", boden: "#69758c", mauer: "#1b2440"}
+    karte:
+      - "########################"
+      - "#WFWTWWFWxWFWWWWWFWUWFW#"
+      - "#OO.........V..KKK.....#"
+      - "#......................#"
+      - "#....MM.........tt.....#"
+      - "#......................#"
+      - "#O....................P#"
+      - "########################"
+  labor:
+    titel: "Das Anhang-Labor"
+    wann: "22:15 Uhr"
+    licht: nacht
+    start: [1, 5]
+    blick: rechts
+    farben: {wand: "#8fb8b0", boden: "#55606b", mauer: "#12322f"}
+    karte:
+      - "########################"
+      - "#WqqqWxWWFWWqqqWWxWwwWF#"
+      - "#.....................u#"
+      - "#......................#"
+      - "#...ee......G.....MM...#"
+      - "#......................#"
+      - "#uu..............._..uu#"
+      - "########################"
+  rampe:
+    titel: "Die Startrampe"
+    wann: "23:30 Uhr"
+    licht: abend
+    start: [1, 5]
+    blick: rechts
+    farben: {wand: "#c9b3dc", boden: "#5d5674", mauer: "#251a3b"}
+    karte:
+      - "########################"
+      - "#WFWxWqqqWWTWWqqqWxWFWF#"
+      - "#......................#"
+      - "#......................#"
+      - "#..O.......q........O..#"
+      - "#......................#"
+      - "#OO..................OO#"
+      - "########################"
+helden:
+  - {name: "Olena Marchuk", vorname: "Olena", anrede: "Frau Marchuk", aussehen: {haut: "#f3cdb4", haar: "#c98b3a", frisur: lang, hemd: "#0369a1", hose: "#e5e7eb", jacke: "#f8fafc"}}
+  - {name: "Tobias Wendt", vorname: "Tobias", anrede: "Herr Wendt", aussehen: {haut: "#f1c9a5", haar: "#7a3f1d", frisur: kurz, brille: true, hemd: "#ea580c", hose: "#e5e7eb"}}
+  - {name: "Leyla Aydın", vorname: "Leyla", anrede: "Frau Aydın", aussehen: {haut: "#dba577", haar: "#1f1a22", frisur: locken, hemd: "#15803d", hose: "#e5e7eb", jacke: "#f8fafc"}}
+  - {name: "Samuel Owusu", vorname: "Samuel", anrede: "Herr Owusu", aussehen: {haut: "#6f4529", haar: "#1f191c", frisur: kurz, bart: true, hemd: "#ca8a04", hose: "#e5e7eb"}}
+personen:
+  - {id: falk, ort: landeplatz, name: "Hedwig Falk", rolle: "Stationschefin", steht: [11, 5], treff: [10, 5], blick: links, nebenbei: ["„Ich bin seit 30 Jahren hier. Ich wiege nur noch zehn Kilo. Sehr angenehm.“", "„Erst prüfen, dann starten. Das gilt für Raketen und für E-Mails.“"], aussehen: {haut: "#f3cdb4", haar: "#e4e6ee", frisur: dutt, brille: true, hemd: "#1e3a8a", hose: "#1f2937", jacke: "#334155"}}
+  - {id: mats, ort: landeplatz, name: "Mats", rolle: "9 Jahre, Klassenfahrt", steht: [6, 3], treff: [6, 4], blick: unten, nebenbei: "„Unsere Lehrerin hat uns dreimal gezählt. Jedes Mal kam etwas anderes heraus.“", aussehen: {klein: true, hut: helm, haut: "#f4d3bb", haar: "#d8a441", frisur: kurz, hemd: "#dc2626", hose: "#e5e7eb"}}
+  - {id: blip, ort: landeplatz, name: "Blip", rolle: "Mondbewohner", steht: [17, 6], treff: [16, 6], blick: links, nebenbei: "„Blip.“ Übersetzung: „Ihr seid laut, aber nett.“", aussehen: {wesen: irrlicht}}
+  - {id: enzo, ort: halle, name: "Enzo Ricci", rolle: "putzt die Station", steht: [18, 5], treff: [17, 5], blick: links, nebenbei: ["„Ich putze hier auch die Decke. Oben und unten ist auf dem Mond Ansichtssache.“", "„Gestern habe ich 200 leere Umschläge gefegt. Alle ohne Anhang!“"], aussehen: {haut: "#e9bd95", haar: "#4a4a52", frisur: glatze, bart: true, hemd: "#0e7490", hose: "#164e63"}}
+  - {id: rahimi, ort: halle, name: "Dr. Omar Rahimi", rolle: "Archivar", steht: [9, 4], treff: [9, 5], blick: unten, nebenbei: ["„Ich finde jede Datei. Außer, sie heißt ‚Dokument1‘. Davon haben wir neun Millionen.“", "„Ordnung ist das halbe Leben. Die andere Hälfte suche ich noch.“"], aussehen: {haut: "#d9a77c", haar: "#5b5560", frisur: kurz, brille: true, hemd: "#7c2d12", hose: "#374151", jacke: "#92400e"}}
+  - {id: priya, ort: labor, name: "Priya Nair", rolle: "Ingenieurin", steht: [10, 4], treff: [10, 5], blick: unten, nebenbei: ["„Der Roboter kann kochen. Er weiß nur nicht, was Menschen essen.“", "„Ich habe die PDF-Presse gebaut. Aus einer Waffelmaschine.“"], aussehen: {haut: "#a86d45", haar: "#1f1a22", frisur: lang, hemd: "#db2777", hose: "#312e81", jacke: "#f8fafc"}}
+  - {id: oehler, ort: labor, name: "Professor Grete Öhler", rolle: "81, forscht über Anhänge", steht: [15, 3], treff: [15, 4], blick: unten, nebenbei: "„Mein erster Anhang war 1986. Er ist bis heute nicht angekommen. Ich warte.“", aussehen: {haut: "#f3d0b0", haar: "#d1d5db", frisur: locken, brille: true, hemd: "#65a30d", hose: "#3f3f46", jacke: "#f8fafc"}}
+  - {id: weber, ort: rampe, name: "Astrid Weber", rolle: "Kometen-Logistik, Personal", steht: [19, 2], treff: [18, 2], blick: links, nebenbei: "„Ich bekomme 90 Bewerbungen am Tag. Über einen klaren Betreff freue ich mich wie über Kuchen.“", aussehen: {haut: "#f0bf9f", haar: "#a33b20", frisur: kurz, hemd: "#0f766e", hose: "#1f2937", jacke: "#115e59"}}
+stufen:
+  - {ab: 0, name: "Mondtourist", text: "Die Fehlerteufel hatten heute einen schönen Abend. Lesen Sie die Abschnitte 1 bis 7 noch einmal und kommen Sie dann zur nächsten Schicht."}
+  - {ab: 5, name: "Postlehrling", text: "Sie kennen schon viele Teufel mit Namen. Ein paar haben Ihnen trotzdem die Mütze geklaut."}
+  - {ab: 10, name: "Teufelsjäger", text: "Betreff, Anrede, Anhang: Ihnen macht so leicht keiner etwas vor. Frau Falk hat Ihnen einen Haken an der Garderobe gegeben."}
+  - {ab: 14, name: "Chef vom Senden-Knopf", text: "Kein Fehler kommt an Ihnen vorbei. Zu Hause, an Ihrem eigenen Postfach, gelten genau dieselben Regeln. Nur mit mehr Schwerkraft."}
+szenen:
+  - id: landung
+    bei: falk
+    uhr: "20:00"
+    auftrag: "Sie sind gelandet! Vor der Station wartet die Chefin, Frau Falk. Gehen Sie zu ihr, aber hüpfen Sie nicht zu hoch."
+    text: "„{anrede}, willkommen! Kurze Prüfung, dann bekommen Sie den Schlüssel. Hier ist eine Anzeige: ‚Lagerhelfer gesucht, Kennziffer 4711.‘ Was schreibe ich in den Betreff?“"
+    antworten:
+      - {punkte: 2, text: "„Bewerbung als Lagerhelfer, Nr. 4711“", wirkung: "„Kurz und klar! Bei so einem Betreff weiß die Firma sofort Bescheid.“ Sie salutiert. Dabei fliegt ihre Mütze weg. Sehr langsam."}
+      - {punkte: 1, text: "„Bewerbung“", wirkung: "„Schon besser als nichts“, sagt Frau Falk. „Aber die Firma sucht auch einen Koch und zwei Astronauten. Für welche Stelle?“"}
+      - {punkte: 0, text: "„Hallo, ich bin’s!“", wirkung: "„Wer?“, fragt Frau Falk. Auch der Mond schaut ratlos."}
+    tipp: "Die Firma bekommt viele E-Mails. Im Betreff sollte alles stehen, was sie zum Sortieren braucht: die Stelle und die Nummer."
+    merke: "In den Betreff gehören die Stelle und die Kennziffer, wenn es eine gibt."
+    satz: "Ich bewerbe mich auf die Stelle mit der Nummer 4711."
+  - id: halle1
+    art: verteidigen
+    bei: rahimi
+    uhr: "21:00"
+    auftrag: "In der Posthalle blinkt ein rotes Licht. Zwischen den Tischen steht Dr. Rahimi und hält einen Besen wie ein Schwert."
+    text: "„Fehlerteufel!“, ruft Dr. Rahimi. „Sie wollen an den Senden-Knopf! Jeder macht einen anderen Fehler. Hören Sie genau zu, was er sagt, und stellen Sie den richtigen Helfer in seine Reihe.“"
+    frage: "Schützen Sie den Senden-Knopf! Nehmen Sie zuerst eine Lernkarte."
+    wissen: 5
+    stufe: 1
+    helfer: [betreff, anrede, klammer]
+    plan: [[1, 1, betreff], [4, 2, anhang], [7, 0, anrede], [9, 1, betreff], [11, 2, anrede], [13, 3, anhang], [15, 1, anhang], [16, 0, anrede]]
+    wirkung:
+      - "Die Teufel haben gesendet: eine leere E-Mail mit dem Betreff „Hihi“. Dr. Rahimi seufzt. „Lesen Sie Abschnitt 1. Ich hole den großen Besen.“"
+      - "Geschafft! Aber ein Teufel hat Dr. Rahimis Stift gegessen. Er hat jetzt blaue Zähne."
+      - "Alle weg! Dr. Rahimi stellt den Besen hin und schüttelt Ihnen sehr lange die Hand."
+    tipp: "Fragen Sie sich bei jedem Satz: Geht es um die oberste Zeile, um die Begrüßung oder um die Datei?"
+    merke: "Eine gute Bewerbungs-E-Mail hat einen klaren Betreff, eine Anrede mit Namen und einen Anhang, der wirklich dabei ist."
+    satz: "Im Anhang finden Sie meine Bewerbung."
+  - id: name
+    bei: rahimi
+    uhr: "21:40"
+    auftrag: "Dr. Rahimi ist noch nicht fertig. Er zeigt auf einen Berg von Dateien, der bis zur Decke reicht."
+    text: "„Schauen Sie! 300 Dateien heißen ‚Lebenslauf.pdf‘. Und keiner weiß, von wem. Wie nennen Sie Ihre Datei?“"
+    antworten:
+      - {punkte: 2, text: "„Bewerbung, mein Nachname, mein Vorname, Punkt PDF.“", wirkung: "Dr. Rahimi legt die Hand aufs Herz. „In 40 Jahren hat das niemand so schön gesagt.“"}
+      - {punkte: 1, text: "„Bewerbung.pdf“", wirkung: "„Davon habe ich auch 200“, sagt er. „Es fehlt nur Ihr Name. Dann wäre es perfekt.“"}
+      - {punkte: 0, text: "„scan_final_neu_WIRKLICH_final2.jpg“", wirkung: "Der Berg wackelt. Dr. Rahimi auch."}
+    tipp: "Die Firma speichert viele Dateien in einem Ordner. Woran erkennt sie, welche von Ihnen ist?"
+    merke: "Im Dateinamen stehen das Wort „Bewerbung“ und Ihr Name. Die Datei ist ein PDF."
+    satz: "Ich habe die Datei umbenannt."
+  - id: labor2
+    art: verteidigen
+    bei: priya
+    uhr: "22:15"
+    auftrag: "Alarm im Anhang-Labor! Der Boden zittert. Laufen Sie zur Ingenieurin Priya."
+    text: "„Diese hier sind schlauer“, ruft Priya. „Sie machen Dateien riesig und schicken eine E-Mail an alle Firmen zugleich! Zum Glück habe ich die PDF-Presse gebaut. Sie riecht nur ein bisschen nach Waffeln.“"
+    frage: "Neue Teufel, neue Helfer. Hören Sie bei jedem Satz genau hin!"
+    wissen: 6
+    stufe: 2
+    helfer: [betreff, anrede, klammer, presse, umschlag, schranke]
+    plan: [[1, 0, anhang], [3, 2, format], [5, 1, betreff], [7, 3, alle20], [8, 0, anrede], [10, 2, format], [11, 1, anhang], [13, 3, betreff], [14, 0, alle20], [15, 2, anrede], [17, 1, format], [18, 3, alle20]]
+    wirkung:
+      - "Die Presse druckt nur noch Waffeln. Die Teufel sitzen drum herum und essen. „Zweiter Versuch, solange sie satt sind!“, flüstert Priya."
+      - "Knapp! Eine Datei ist jetzt so groß wie ein Bus. Priya parkt sie draußen."
+      - "Das Labor ist frei! Priya macht zur Feier zwei Waffeln. Eine davon ist ein PDF."
+    tipp: "Zwei Teufel sind sich ähnlich: Bei dem einen fehlt die Datei ganz. Bei dem anderen ist sie da, aber zu groß, falsch oder schlecht benannt."
+    merke: "Schicken Sie ein einziges PDF, höchstens 5 MB. Und jede Firma bekommt ihre eigene E-Mail."
+    satz: "Die Datei ist zu groß. Können Sie mir helfen?"
+  - id: absender
+    bei: priya
+    uhr: "22:50"
+    auftrag: "Priya setzt sich auf eine Kabeltrommel. Sie möchte Sie etwas fragen, und es ist ihr ein bisschen peinlich."
+    text: "„Ich bewerbe mich auch gerade“, sagt Priya. „Aber niemand antwortet. Meine Adresse ist weltraumkaefer99. Meinst du, es liegt daran?“"
+    antworten:
+      - {punkte: 2, text: "„Vielleicht. Mach dir eine neue Adresse mit deinem Namen. Das kostet nichts.“", wirkung: "„priya.nair … ist noch frei!“, ruft sie. Hinter ihr applaudiert ein Roboter. Er hat nur eine Hand. Es klingt traurig."}
+      - {punkte: 1, text: "„Schreib einfach deinen Namen unter die E-Mail.“", wirkung: "„Das mache ich schon“, sagt Priya. „Aber die Firma sieht zuerst den Käfer.“"}
+      - {punkte: 0, text: "„Nimm weltraumkaefer100. Der ist seriöser.“", wirkung: "Priya schreibt das auf. Dann schaut sie Sie lange an. Dann streicht sie es durch."}
+    tipp: "Was sieht die Firma als Erstes, noch vor dem Text? Den Absender."
+    merke: "Nehmen Sie für Bewerbungen eine Adresse mit Vor- und Nachname. Eine neue Adresse ist kostenlos."
+    satz: "Ich habe jetzt eine neue E-Mail-Adresse."
+  - id: rampe
+    art: verteidigen
+    bei: falk
+    ort: rampe
+    plaetze: {falk: [12, 3]}
+    treff: [11, 3]
+    uhr: "23:30"
+    auftrag: "Noch 30 Minuten bis zum Start. Auf der Startrampe wird es still. Zu still. Schnell zu Frau Falk!"
+    text: "„Jetzt kommt der Schlimmste“, sagt Frau Falk leise. „Der Sofort-Senden-Teufel. Er prüft nichts, er klickt nur. Kein Helfer hält ihn auf. Nur Ihr Wissen!“"
+    frage: "Die letzte Runde. Sparen Sie Wissen für den großen Teufel!"
+    wissen: 8
+    stufe: 3
+    helfer: [betreff, anrede, klammer, presse, umschlag, buch, schranke]
+    plan: [[1, 2, adresse], [3, 0, betreff], [5, 1, anhang], [6, 3, format], [8, 2, anrede], [9, 0, adresse], [11, 1, alle20], [12, 3, anhang], [13, 2, adresse], [15, 0, anrede], [16, 1, boss], [18, 3, format], [19, 2, alle20], [21, 0, betreff], [22, 3, adresse]]
+    wirkung:
+      - "KLICK! Die Rakete startet. Ohne Anhang, ohne Anrede und ohne Dach. „Wir haben noch eine“, sagt Frau Falk. „Aber lesen Sie vorher die Lektion.“"
+      - "Der Große ist weg! Er hat aber noch schnell den Kaffee gesendet. Irgendwo bekommt gerade jemand eine sehr nasse E-Mail."
+      - "PUFF! Der große Teufel wird zu einem kleinen lila Wölkchen. Um Punkt Mitternacht startet die Rakete. Alles geprüft, alles dabei!"
+    tipp: "Stellen Sie die Helfer weit links auf, dann treffen sie länger. Und nehmen Sie Lernkarten, sobald der Große da ist."
+    merke: "Senden Sie nie sofort. Prüfen Sie erst mit den fünf Fragen und schicken Sie die E-Mail zuerst an sich selbst."
+    satz: "Ich prüfe alles noch einmal, bevor ich sende."
+  - id: vergessen
+    bei: enzo
+    ort: rampe
+    plaetze: {enzo: [6, 3]}
+    treff: [7, 3]
+    uhr: "0:10"
+    auftrag: "Die Rakete ist weg. Da kommt Enzo angehüpft. Er hält etwas in der Hand und sieht erschrocken aus."
+    text: "„Das lag unter der Rampe!“, ruft Enzo. „Eine zweite Bewerbung. Aber die E-Mail dazu ist schon seit einer Minute weg. Ohne Anhang! Was jetzt?“"
+    antworten:
+      - {punkte: 2, text: "„Wir schicken sofort eine zweite E-Mail, mit Anhang und einer kurzen Entschuldigung.“", wirkung: "„So einfach?“ Enzo wischt sich die Stirn. „Ich wollte schon einen Kuchen backen und die Firma besuchen.“"}
+      - {punkte: 1, text: "„Wir warten. Wenn die Firma die Datei braucht, fragt sie.“", wirkung: "„Bei 90 Bewerbungen am Tag?“, sagt Enzo. „Ich würde nicht darauf warten. Und ich warte beruflich auf trockene Böden.“"}
+      - {punkte: 0, text: "„Wir fliegen hinterher!“", wirkung: "Enzo hat schon den Helm auf. Frau Falk nimmt ihm den Helm wieder ab. Das passiert nicht zum ersten Mal."}
+    tipp: "Ein vergessener Anhang ist peinlich, aber kein Weltuntergang. Wichtig ist, dass es schnell geht."
+    merke: "Anhang vergessen? Schicken Sie sofort eine zweite E-Mail mit gleichem Betreff, Anhang und einem Satz Entschuldigung."
+    satz: "Entschuldigung, hier kommt der fehlende Anhang."
+  - id: antwort
+    bei: weber
+    uhr: "8:00"
+    auftrag: "Am nächsten Morgen ist Besuch da: Frau Weber von der Kometen-Logistik. Sie steht hinten an der Startrampe."
+    text: "„Ihre Bewerbung war die beste seit Langem“, sagt Frau Weber. „Ich habe Ihnen eine Einladung geschickt: Dienstag, 10 Uhr. Haben Sie sie gelesen? Was antworten Sie?“"
+    antworten:
+      - {punkte: 2, text: "„Vielen Dank für die Einladung. Ich komme gern am Dienstag um 10 Uhr.“", wirkung: "„Tag, Uhrzeit, danke: perfekt!“ Frau Weber strahlt. „Bringen Sie gern warme Socken mit. Unser Büro ist auf einem Kometen.“"}
+      - {punkte: 1, text: "„Ok.“", wirkung: "„Ok ist … ok“, sagt Frau Weber. „Aber kommen Sie jetzt, oder finden Sie nur die Uhrzeit nett?“"}
+      - {punkte: 0, text: "„Ich habe seit Tagen nicht in mein Postfach geschaut.“", wirkung: "„Das merke ich“, sagt Frau Weber. „Darum bin ich ja geflogen. 384.000 Kilometer.“"}
+    tipp: "Eine gute Antwort sagt danke und wiederholt Tag und Uhrzeit. Dann gibt es kein Missverständnis."
+    merke: "Antworten Sie auf eine Einladung am besten am selben Tag: danke sagen, Tag und Uhrzeit wiederholen."
+    satz: "Vielen Dank für die Einladung, ich komme gern."
+entdeckungen:
+  - {ort: landeplatz, bei: [13, 3], name: "Die Pakete", text: "Auf dem obersten Paket steht: „Bitte nicht werfen. Kommt sonst nicht mehr herunter.“\nWussten Sie das? Auf dem Mond wiegen Sie nur etwa ein Sechstel. Ihr Anhang darf trotzdem nicht größer sein als 5 MB."}
+  - {ort: landeplatz, bei: [19, 3], name: "Die Laterne", text: "Sie leuchtet seit 1969. Niemand hat den Schalter gefunden.\nTipp: Schalten Sie an fremden Computern nie nur den Bildschirm aus. Melden Sie sich zuerst von Ihrem E-Mail-Konto ab."}
+  - {ort: halle, bei: [12, 2], name: "Der Automat", text: "Er verkauft Gefriertrocken-Eis. Es ist kalt, trocken und sehr ehrlich.\nTipp: Schreiben Sie auf, wann Sie sich wo beworben haben. Dann wissen Sie auch in zwei Wochen noch Bescheid."}
+  - {ort: halle, bei: [5, 4], name: "Der Computer", text: "Auf dem Bildschirm steht: „Sie haben 4.812 Entwürfe.“ Einer beginnt mit „Liebe Mutti“.\nTipp: Eine E-Mail bei „Entwürfe“ ist noch nicht gesendet. Schauen Sie nach dem Senden kurz in den Ordner „Gesendet“."}
+  - {ort: labor, bei: [12, 4], name: "Der Globus", text: "Es ist ein Globus von der Erde. Jemand hat mit Filzstift einen Pfeil darauf gemalt: „Hier gibt es echten Regen!“\nTipp: In der Anzeige steht ein Bewerbungsweg: E-Mail, Post oder Formular. Nehmen Sie genau diesen."}
+  - {ort: labor, bei: [4, 4], name: "Die Werkbank", text: "Hier liegt ein halber Roboter. Er sagt: „Ich bin im Anhang.“ Die andere Hälfte war es auch.\nTipp: Wenn Teile fehlen, war es kein PDF. Speichern Sie alle Seiten in einer einzigen Datei."}
+  - {ort: rampe, bei: [11, 4], name: "Die Startmaschine", text: "Darauf klebt ein Zettel: „Rückgängig nur in den ersten 30 Sekunden!“\nWussten Sie das? Das gilt auch für Gmail: Nach dem Senden steht unten links kurz „Rückgängig“. Die Zeit können Sie in den Einstellungen auf 30 Sekunden stellen."}

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Nach dem Senden, vier Schritte von oben nach unten: 1. Heute: Firma, Stelle und Datum aufschreiben. 2. Jeden Tag: Posteingang und Spam-Ordner öffnen. 3. Einladung da? Am selben Tag antworten, danke sagen, Tag und Uhrzeit wiederholen. 4. Nach etwa zwei Wochen ohne Antwort: einmal freundlich nachfragen.</title>
+<rect width="400" height="400" fill="#ffffff"/>
+<text x="200" y="34" font-size="21" fill="#1f4e79" text-anchor="middle" font-weight="700">Nach dem Senden</text>
+<path d="M44 80 V350" stroke="#c5ced8" stroke-width="5" stroke-linecap="round"/>
+<rect x="76" y="52" width="308" height="75" rx="10" fill="#e6eff8"/>
+<circle cx="44" cy="89" r="19" fill="#1f4e79"/><text x="44" y="96" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+<text x="90" y="75" font-size="17" fill="#1f4e79" font-weight="700">Heute</text>
+<text x="90" y="96" font-size="16" fill="#1d232b">Firma, Stelle und Datum</text>
+<text x="90" y="116" font-size="16" fill="#1d232b">aufschreiben</text>
+<rect x="76" y="137" width="308" height="75" rx="10" fill="#e6eff8"/>
+<circle cx="44" cy="174" r="19" fill="#1f4e79"/><text x="44" y="181" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">2</text>
+<text x="90" y="160" font-size="17" fill="#1f4e79" font-weight="700">Jeden Tag</text>
+<text x="90" y="181" font-size="16" fill="#1d232b">Posteingang und</text>
+<text x="90" y="201" font-size="16" fill="#1d232b">Spam-Ordner öffnen</text>
+<rect x="76" y="222" width="308" height="75" rx="10" fill="#e6f3e7"/>
+<circle cx="44" cy="259" r="19" fill="#2e7d32"/><text x="44" y="266" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">3</text>
+<text x="90" y="245" font-size="17" fill="#2e7d32" font-weight="700">Einladung da?</text>
+<text x="90" y="266" font-size="16" fill="#1d232b">Am selben Tag antworten:</text>
+<text x="90" y="286" font-size="16" fill="#1d232b">danke, Tag und Uhrzeit</text>
+<rect x="76" y="307" width="308" height="75" rx="10" fill="#fff1dc"/>
+<circle cx="44" cy="344" r="19" fill="#b45309"/><text x="44" y="351" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">4</text>
+<text x="90" y="330" font-size="17" fill="#b45309" font-weight="700">Nach etwa 2 Wochen</text>
+<text x="90" y="351" font-size="16" fill="#1d232b">Keine Antwort? Einmal</text>
+<text x="90" y="371" font-size="16" fill="#1d232b">freundlich nachfragen</text>
+</svg>

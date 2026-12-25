@@ -1,0 +1,194 @@
+# Translations of bewerbung-per-e-mail.md, made by computer. The German text is the original.
+# kurz: one line per point of "Kurz gesagt". plus: the tips with a star. spiel: per scene of the game [task, rule, phrase].
+uk:
+  kurz:
+    - "Багато фірм хочуть отримувати заявки електронною поштою або через онлайн-формуляр."
+    - "Хороший лист із заявкою має чітку тему, звертання з прізвищем, кілька речень тексту й один PDF у додатку."
+    - "Перевірте все за допомогою 5 запитань – і спершу надішліть лист самому собі."
+    - "На курсі ми вправляємося з Максом Мустерманном. Свої справжні документи Ви надішлете пізніше вдома."
+    - "Після надсилання: щодня заглядайте у «Вхідні» та в папку «Спам». На запрошення найкраще відповісти того ж дня."
+  plus:
+    t-at: "Вимовляють «ет». Багато людей у Німеччині кажуть також «Klammeraffe» (чіпка мавпа). На клавіатурі це Alt Gr + Q."
+    t-name: "Ваше ім’я вже зайняте? Спробуйте крапку, спершу прізвище або додайте професію. Рік народження не потрібен: спочатку фірмі не треба його знати."
+    t-klammer: "Gmail надсилає додатки до 25 МБ. Якщо файл більший, Gmail автоматично робить із нього посилання на Google Диск. Ще одна причина для маленького PDF."
+    t-cc: "Cc походить із часів друкарської машинки: «carbon copy», копія через чорний копіювальний папір. Сьогодні від цього вже ніхто не має чорних пальців."
+    t-rueck: "Так Ви повернете лист, але лише протягом кількох секунд. У налаштуваннях Gmail можна поставити 30 секунд. Це врятувало вже багато заявок."
+    t-spam: "«Spam» – це насправді м’ясо в бляшанці. У старому англійському скетчі в кафе є майже тільки Spam, навіть якщо його не хочуть. Саме так і з рекламними листами."
+  spiel:
+    start: ["Усі електронні листи галактики летять через поштову станцію на Місяці. Сьогодні опівночі стартує важлива заявка на роботу. Але маленькі червоні чортики помилок хочуть дістатися кнопки «Senden»! Це Ваша перша нічна зміна. Знаєте правила хорошого листа із заявкою? Тоді чортики не мають шансів."]
+    "landung": ["Ви прилетіли! Перед станцією чекає начальниця, пані Фальк. Підійдіть до неї, але не стрибайте надто високо.", "У тему листа входять посада й номер оголошення, якщо він є.", "Я подаю заявку на посаду з номером 4711."]
+    "halle1": ["У поштовій залі блимає червоне світло. Між столами стоїть д-р Рахімі й тримає мітлу, як меч.", "Хороший лист із заявкою має чітку тему, звертання з прізвищем і додаток, який справді прикріплено.", "У додатку Ви знайдете мою заявку."]
+    "name": ["Д-р Рахімі ще не закінчив. Він показує на гору файлів, що сягає стелі.", "У назві файлу є слово «Bewerbung» і Ваше ім’я. Файл – це PDF.", "Я перейменував / перейменувала файл."]
+    "labor2": ["Тривога в лабораторії додатків! Підлога тремтить. Біжіть до інженерки Прії.", "Надсилайте один-єдиний PDF, не більший за 5 МБ. І кожна фірма отримує власний лист.", "Файл завеликий. Чи можете Ви мені допомогти?"]
+    "absender": ["Прія сідає на котушку кабелю. Вона хоче Вас про щось запитати, і їй трохи ніяково.", "Для заявок беріть адресу з ім’ям і прізвищем. Нова адреса безкоштовна.", "Тепер у мене нова електронна адреса."]
+    "rampe": ["До старту ще 30 хвилин. На стартовому майданчику стає тихо. Занадто тихо. Швидко до пані Фальк!", "Ніколи не надсилайте одразу. Спершу перевірте за п’ятьма запитаннями й надішліть лист самому собі.", "Я ще раз усе перевірю, перш ніж надіслати."]
+    "vergessen": ["Ракета полетіла. Тут пристрибує Енцо. Він щось тримає в руці й виглядає наляканим.", "Забули додаток? Одразу надішліть другий лист із тією самою темою, додатком і одним реченням вибачення.", "Перепрошую, ось додаток, якого бракувало."]
+    "antwort": ["Наступного ранку прийшла гостя: пані Вебер із «Kometen-Logistik». Вона стоїть у кінці стартового майданчика.", "На запрошення найкраще відповісти того ж дня: подякувати, повторити день і час.", "Щиро дякую за запрошення, я охоче прийду."]
+ar:
+  kurz:
+    - "تريد شركات كثيرة طلبات التوظيف بالبريد الإلكتروني أو عبر استمارة على الإنترنت."
+    - "رسالة التقديم الجيدة فيها موضوع واضح ومخاطبة بالاسم وجمل قليلة وملف PDF واحد في المرفقات."
+    - "راجعوا كل شيء بخمسة أسئلة، وأرسلوا الرسالة أولًا إلى أنفسكم."
+    - "في الدورة نتدرب مع ماكس موسترمان. أما وثائقكم الحقيقية فترسلونها لاحقًا من البيت."
+    - "بعد الإرسال: انظروا كل يوم في البريد الوارد وفي مجلد السبام. ومن الأفضل أن تردوا على الدعوة في اليوم نفسه."
+  plus:
+    t-at: "يُنطق «إت». ويقول كثيرون في ألمانيا أيضًا «Klammeraffe» أي القرد المتشبث. تجدونه على لوحة المفاتيح بالضغط على Alt Gr + Q."
+    t-name: "اسمكم محجوز؟ جربوا نقطة، أو اسم العائلة أولًا، أو أضيفوا المهنة. سنة الميلاد غير ضرورية: لا شأن للشركة بها في البداية."
+    t-klammer: "يرسل Gmail مرفقات حتى 25 ميغابايت. إذا كان الملف أكبر يحوّله تلقائيًا إلى رابط في Google Drive. سبب آخر لملف PDF صغير."
+    t-cc: "تأتي Cc من زمن الآلة الكاتبة: «carbon copy»، نسخة بورق الكربون الأسود. اليوم لا تتسخ أصابع أحد بسببها."
+    t-rueck: "هكذا تستعيدون الرسالة، لكن لبضع ثوانٍ فقط. يمكنكم ضبط الوقت على 30 ثانية في إعدادات Gmail. وقد أنقذ هذا طلبات كثيرة."
+    t-spam: "«Spam» في الأصل لحم معلّب. في مشهد كوميدي إنجليزي قديم لا يوجد في المقهى تقريبًا إلا Spam، حتى لمن لا يريده. وهكذا هي رسائل الإعلانات."
+  spiel:
+    start: ["كل رسائل المجرة تمر عبر محطة البريد على القمر. الليلة عند منتصف الليل ينطلق طلب توظيف مهم. لكن شياطين أخطاء حمراء صغيرة تريد الوصول إلى زر «Senden»! هذه أول نوبة ليلية لكم. هل تعرفون قواعد رسالة التقديم الجيدة؟ إذن لا فرصة للشياطين."]
+    "landung": ["لقد هبطتم! أمام المحطة تنتظر الرئيسة السيدة فالك. اذهبوا إليها، لكن لا تقفزوا عاليًا جدًا.", "في سطر الموضوع تُكتب الوظيفة ورقم الإعلان إن وُجد.", "أتقدم للوظيفة ذات الرقم 4711."]
+    "halle1": ["يومض ضوء أحمر في قاعة البريد. بين الطاولات يقف الدكتور رحيمي ممسكًا مكنسة كأنها سيف.", "رسالة التقديم الجيدة لها موضوع واضح ومخاطبة بالاسم ومرفق موجود فعلًا.", "تجدون طلبي في المرفقات."]
+    "name": ["الدكتور رحيمي لم ينتهِ بعد. يشير إلى جبل من الملفات يصل إلى السقف.", "في اسم الملف كلمة «Bewerbung» واسمكم. والملف بصيغة PDF.", "لقد غيّرت اسم الملف."]
+    "labor2": ["إنذار في مختبر المرفقات! الأرض تهتز. اركضوا إلى المهندسة بريا.", "أرسلوا ملف PDF واحدًا فقط، بحد أقصى 5 ميغابايت. وكل شركة تحصل على رسالتها الخاصة.", "الملف كبير جدًا. هل يمكنكم مساعدتي؟"]
+    "absender": ["تجلس بريا على بكرة كابلات. تريد أن تسألكم شيئًا، وهي محرجة قليلًا.", "استخدموا للتقديم عنوانًا فيه الاسم واسم العائلة. العنوان الجديد مجاني.", "لدي الآن عنوان بريد إلكتروني جديد."]
+    "rampe": ["بقيت 30 دقيقة على الانطلاق. يسود الهدوء منصة الإطلاق. هدوء أكثر من اللازم. بسرعة إلى السيدة فالك!", "لا ترسلوا أبدًا فورًا. راجعوا أولًا بالأسئلة الخمسة وأرسلوا الرسالة إلى أنفسكم.", "أراجع كل شيء مرة أخرى قبل أن أرسل."]
+    "vergessen": ["انطلق الصاروخ. يأتي إنزو قفزًا، وفي يده شيء، ويبدو مذعورًا.", "نسيتم المرفق؟ أرسلوا فورًا رسالة ثانية بالموضوع نفسه مع المرفق وجملة اعتذار.", "عذرًا، هذا هو المرفق الناقص."]
+    "antwort": ["في صباح اليوم التالي جاءت زائرة: السيدة فيبر من «Kometen-Logistik». تقف في آخر منصة الإطلاق.", "من الأفضل أن تردوا على الدعوة في اليوم نفسه: اشكروا وكرروا اليوم والساعة.", "شكرًا جزيلًا على الدعوة، يسعدني الحضور."]
+fa:
+  kurz:
+    - "بسیاری از شرکت‌ها درخواست کار را با ایمیل یا از راه فرم آنلاین می‌خواهند."
+    - "یک ایمیل خوبِ درخواست کار موضوع روشن، خطاب با نام، چند جمله‌ی کوتاه و یک PDF در پیوست دارد."
+    - "همه چیز را با ۵ پرسش بررسی کنید و ایمیل را اول برای خودتان بفرستید."
+    - "در کلاس با ماکس موسترمان تمرین می‌کنیم. مدارک واقعی‌تان را بعداً در خانه می‌فرستید."
+    - "پس از فرستادن: هر روز صندوق ورودی و پوشه‌ی اسپم را نگاه کنید. بهتر است به دعوت همان روز پاسخ دهید."
+  plus:
+    t-at: "آن را «اِت» می‌خوانند. خیلی‌ها در آلمان «Klammeraffe» (میمون چسبان) هم می‌گویند. روی صفحه‌کلید با Alt Gr + Q است."
+    t-name: "نامتان گرفته شده؟ یک نقطه، اول نام خانوادگی، یا شغل در آخر را امتحان کنید. سال تولد لازم نیست: در آغاز به شرکت مربوط نمی‌شود."
+    t-klammer: "Gmail پیوست را تا ۲۵ مگابایت می‌فرستد. اگر فایل بزرگ‌تر باشد، خودش آن را به لینک Google Drive تبدیل می‌کند. یک دلیل دیگر برای PDF کوچک."
+    t-cc: "Cc از زمان ماشین تحریر می‌آید: «carbon copy»، رونوشت با کاغذ کاربن سیاه. امروز دیگر انگشت کسی از آن سیاه نمی‌شود."
+    t-rueck: "با این کار ایمیل را پس می‌گیرید، اما فقط چند ثانیه. در تنظیمات Gmail می‌توانید زمان را ۳۰ ثانیه کنید. این کار درخواست‌های زیادی را نجات داده است."
+    t-spam: "«Spam» در اصل گوشت کنسروی است. در یک نمایش طنز قدیمی انگلیسی، کافه تقریباً فقط Spam دارد، حتی اگر کسی نخواهد. ایمیل‌های تبلیغاتی هم همین‌طورند."
+  spiel:
+    start: ["همه‌ی ایمیل‌های کهکشان از ایستگاه پست روی ماه می‌گذرند. امشب نیمه‌شب یک درخواست کار مهم پرتاب می‌شود. اما شیطانک‌های قرمزِ اشتباه می‌خواهند به دکمه‌ی «Senden» برسند! این اولین شیفت شب شماست. قاعده‌های یک ایمیل خوب را می‌دانید؟ پس شیطانک‌ها شانسی ندارند."]
+    "landung": ["فرود آمدید! جلوی ایستگاه رئیس، خانم فالک، منتظر است. نزد او بروید، اما خیلی بلند نپرید.", "در موضوع ایمیل شغل و شماره‌ی آگهی می‌آید، اگر شماره‌ای باشد.", "برای شغل با شماره‌ی 4711 درخواست می‌دهم."]
+    "halle1": ["در سالن پست چراغ قرمزی چشمک می‌زند. میان میزها دکتر رحیمی ایستاده و جارویی را مثل شمشیر گرفته است.", "ایمیل خوبِ درخواست کار موضوع روشن، خطاب با نام و پیوستی دارد که واقعاً همراه آن است.", "درخواست من را در پیوست می‌بینید."]
+    "name": ["کار دکتر رحیمی هنوز تمام نشده. او کوهی از فایل‌ها را نشان می‌دهد که تا سقف می‌رسد.", "در نام فایل واژه‌ی «Bewerbung» و نام شما هست. فایل PDF است.", "نام فایل را تغییر داده‌ام."]
+    "labor2": ["آژیر در آزمایشگاه پیوست! زمین می‌لرزد. به سوی مهندس پریا بدوید.", "فقط یک PDF بفرستید، حداکثر ۵ مگابایت. و هر شرکت ایمیل خودش را می‌گیرد.", "فایل خیلی بزرگ است. می‌توانید کمکم کنید؟"]
+    "absender": ["پریا روی یک قرقره‌ی کابل می‌نشیند. می‌خواهد چیزی از شما بپرسد و کمی خجالت می‌کشد.", "برای درخواست کار نشانی‌ای با نام و نام خانوادگی بگیرید. نشانی تازه رایگان است.", "حالا یک نشانی ایمیل تازه دارم."]
+    "rampe": ["۳۰ دقیقه تا پرتاب مانده. روی سکوی پرتاب ساکت می‌شود. زیادی ساکت. زود نزد خانم فالک!", "هرگز فوری نفرستید. اول با پنج پرسش بررسی کنید و ایمیل را برای خودتان بفرستید.", "پیش از فرستادن همه چیز را یک بار دیگر بررسی می‌کنم."]
+    "vergessen": ["موشک رفته است. انزو جست‌وخیزکنان می‌آید. چیزی در دست دارد و ترسیده به نظر می‌رسد.", "پیوست را فراموش کردید؟ فوری ایمیل دوم را با همان موضوع، پیوست و یک جمله‌ی عذرخواهی بفرستید.", "ببخشید، این پیوستِ جا مانده است."]
+    "antwort": ["صبح روز بعد مهمان آمده: خانم وبر از «Kometen-Logistik». او ته سکوی پرتاب ایستاده است.", "بهتر است به دعوت همان روز پاسخ دهید: تشکر کنید و روز و ساعت را تکرار کنید.", "از دعوت شما بسیار سپاسگزارم، با کمال میل می‌آیم."]
+tr:
+  kurz:
+    - "Birçok firma başvuruları e-postayla ya da çevrim içi formla ister."
+    - "İyi bir başvuru e-postasında açık bir konu, isimle hitap, birkaç cümle ve ekte tek bir PDF vardır."
+    - "Her şeyi 5 soruyla kontrol edin ve e-postayı önce kendinize gönderin."
+    - "Kursta Max Mustermann ile alıştırma yapıyoruz. Gerçek belgelerinizi sonra evden gönderirsiniz."
+    - "Gönderdikten sonra: Her gün gelen kutusuna ve spam klasörüne bakın. Bir davete en iyisi aynı gün cevap verin."
+  plus:
+    t-at: "“Et” diye okunur. Almanya’da birçok kişi “Klammeraffe” (tutunan maymun) da der. Klavyede Alt Gr + Q ile yazılır."
+    t-name: "Adınız alınmış mı? Nokta koymayı, önce soyadını yazmayı ya da sonuna mesleği eklemeyi deneyin. Doğum yılı gerekmez: Başta firmayı ilgilendirmez."
+    t-klammer: "Gmail 25 MB’a kadar ek gönderir. Dosya daha büyükse Gmail onu otomatik olarak Google Drive bağlantısına çevirir. Küçük bir PDF için bir neden daha."
+    t-cc: "Cc daktilo zamanından kalmadır: “carbon copy”, siyah karbon kâğıdıyla kopya. Bugün bundan kimsenin parmağı kararmıyor."
+    t-rueck: "Böylece e-postayı geri alırsınız, ama yalnızca birkaç saniye içinde. Gmail ayarlarında süreyi 30 saniyeye çıkarabilirsiniz. Bu, birçok başvuruyu kurtardı."
+    t-spam: "“Spam” aslında konserve ettir. Eski bir İngiliz skecinde bir kafede neredeyse yalnızca Spam vardır, istemeseniz de. Reklam e-postaları da tam böyledir."
+  spiel:
+    start: ["Galaksinin bütün e-postaları Ay’daki posta istasyonundan geçer. Bu gece yarısı önemli bir başvuru yola çıkıyor. Ama küçük kırmızı hata şeytanları “Senden” düğmesine ulaşmak istiyor! Bu sizin ilk gece vardiyanız. İyi bir başvuru e-postasının kurallarını biliyor musunuz? O zaman şeytanların hiç şansı yok."]
+    "landung": ["İndiniz! İstasyonun önünde şef Falk Hanım bekliyor. Yanına gidin, ama çok yükseğe zıplamayın.", "Konu satırına iş ve varsa ilan numarası yazılır.", "4711 numaralı işe başvuruyorum."]
+    "halle1": ["Posta salonunda kırmızı bir ışık yanıp sönüyor. Masaların arasında Dr. Rahimi duruyor ve süpürgeyi kılıç gibi tutuyor.", "İyi bir başvuru e-postasında açık bir konu, isimle hitap ve gerçekten eklenmiş bir ek vardır.", "Başvurumu ekte bulabilirsiniz."]
+    "name": ["Dr. Rahimi’nin işi bitmedi. Tavana kadar uzanan bir dosya dağını gösteriyor.", "Dosya adında “Bewerbung” sözcüğü ve adınız vardır. Dosya bir PDF’dir.", "Dosyanın adını değiştirdim."]
+    "labor2": ["Ek laboratuvarında alarm! Yer titriyor. Mühendis Priya’nın yanına koşun.", "Tek bir PDF gönderin, en fazla 5 MB. Ve her firma kendi e-postasını alır.", "Dosya çok büyük. Bana yardım edebilir misiniz?"]
+    "absender": ["Priya bir kablo makarasına oturuyor. Size bir şey sormak istiyor ve biraz utanıyor.", "Başvurular için adınız ve soyadınız olan bir adres kullanın. Yeni adres ücretsizdir.", "Artık yeni bir e-posta adresim var."]
+    "rampe": ["Kalkışa 30 dakika var. Fırlatma rampası sessizleşiyor. Fazla sessiz. Hemen Falk Hanım’ın yanına!", "Asla hemen göndermeyin. Önce beş soruyla kontrol edin ve e-postayı kendinize gönderin.", "Göndermeden önce her şeyi bir kez daha kontrol ediyorum."]
+    "vergessen": ["Roket gitti. Enzo zıplayarak geliyor. Elinde bir şey var ve korkmuş görünüyor.", "Eki mi unuttunuz? Hemen aynı konuyla, ekle ve bir cümle özürle ikinci bir e-posta gönderin.", "Özür dilerim, eksik olan ek burada."]
+    "antwort": ["Ertesi sabah ziyaretçi var: “Kometen-Logistik”ten Weber Hanım. Fırlatma rampasının arka tarafında duruyor.", "Bir davete en iyisi aynı gün cevap verin: teşekkür edin, günü ve saati tekrarlayın.", "Davetiniz için çok teşekkür ederim, memnuniyetle gelirim."]
+bg:
+  kurz:
+    - "Много фирми искат кандидатури по имейл или чрез онлайн формуляр."
+    - "Добрият имейл за кандидатстване има ясна тема, обръщение с име, няколко изречения и един PDF като прикачен файл."
+    - "Проверете всичко с 5 въпроса и първо изпратете имейла на себе си."
+    - "В курса се упражняваме с Макс Мустерман. Истинските си документи изпращате по-късно от вкъщи."
+    - "След изпращането: гледайте всеки ден във входящата поща и в папката за спам. На покана е най-добре да отговорите същия ден."
+  plus:
+    t-at: "Произнася се „ет“. Много хора в Германия казват и „Klammeraffe“ (вкопчена маймуна). На клавиатурата е с Alt Gr + Q."
+    t-name: "Името Ви вече е заето? Опитайте с точка, първо с фамилията или с професията накрая. Годината на раждане не е нужна: в началото тя не засяга фирмата."
+    t-klammer: "Gmail изпраща прикачени файлове до 25 MB. Ако файлът е по-голям, Gmail автоматично прави от него връзка към Google Drive. Още една причина за малък PDF."
+    t-cc: "Cc идва от времето на пишещата машина: „carbon copy“, копие с черна индигова хартия. Днес никой вече няма черни пръсти от това."
+    t-rueck: "Така връщате имейла, но само за няколко секунди. В настройките на Gmail можете да зададете 30 секунди. Това вече е спасило много кандидатури."
+    t-spam: "„Spam“ всъщност е месо в консерва. В един стар английски скеч в кафенето има почти само Spam, дори ако човек не го иска. Точно така е и с рекламните имейли."
+  spiel:
+    start: ["Всички имейли на галактиката минават през пощенската станция на Луната. Тази нощ в полунощ тръгва важна кандидатура. Но малки червени дяволчета на грешките искат да стигнат до бутона „Senden“! Това е първата Ви нощна смяна. Знаете ли правилата за добър имейл? Тогава дяволчетата нямат шанс."]
+    "landung": ["Кацнахте! Пред станцията чака началничката, г-жа Фалк. Отидете при нея, но не скачайте твърде високо.", "В темата се пишат длъжността и номерът на обявата, ако има такъв.", "Кандидатствам за мястото с номер 4711."]
+    "halle1": ["В пощенската зала мига червена светлина. Между масите стои д-р Рахими и държи метла като меч.", "Добрият имейл за кандидатстване има ясна тема, обръщение с име и прикачен файл, който наистина е там.", "В прикачения файл ще намерите моята кандидатура."]
+    "name": ["Д-р Рахими още не е свършил. Той сочи планина от файлове, която стига до тавана.", "В името на файла са думата „Bewerbung“ и Вашето име. Файлът е PDF.", "Преименувах файла."]
+    "labor2": ["Тревога в лабораторията за прикачени файлове! Подът трепери. Тичайте при инженерката Прия.", "Изпратете един-единствен PDF, най-много 5 MB. И всяка фирма получава собствен имейл.", "Файлът е твърде голям. Можете ли да ми помогнете?"]
+    "absender": ["Прия сяда на една макара с кабел. Иска да Ви попита нещо и малко се притеснява.", "За кандидатури използвайте адрес с име и фамилия. Новият адрес е безплатен.", "Вече имам нов имейл адрес."]
+    "rampe": ["Още 30 минути до старта. На стартовата площадка става тихо. Твърде тихо. Бързо при г-жа Фалк!", "Никога не изпращайте веднага. Първо проверете с петте въпроса и изпратете имейла на себе си.", "Проверявам всичко още веднъж, преди да изпратя."]
+    "vergessen": ["Ракетата замина. Идва Енцо с подскоци. Държи нещо в ръка и изглежда уплашен.", "Забравихте прикачения файл? Веднага изпратете втори имейл със същата тема, файла и едно изречение извинение.", "Извинете, ето липсващия файл."]
+    "antwort": ["На следващата сутрин има гостенка: г-жа Вебер от „Kometen-Logistik“. Тя стои в дъното на стартовата площадка.", "На покана е най-добре да отговорите същия ден: благодарете и повторете деня и часа.", "Благодаря много за поканата, ще дойда с удоволствие."]
+ro:
+  kurz:
+    - "Multe firme doresc candidaturi prin e-mail sau printr-un formular online."
+    - "Un e-mail bun de candidatură are un subiect clar, o adresare cu numele, câteva propoziții și un singur PDF atașat."
+    - "Verificați totul cu 5 întrebări și trimiteți e-mailul mai întâi dumneavoastră înșivă."
+    - "La curs exersăm cu Max Mustermann. Documentele reale le trimiteți mai târziu, de acasă."
+    - "După trimitere: uitați-vă zilnic în inbox și în dosarul de spam. La o invitație răspundeți cel mai bine în aceeași zi."
+  plus:
+    t-at: "Se pronunță „et”. Mulți oameni din Germania spun și „Klammeraffe” (maimuță agățată). Pe tastatură îl găsiți cu Alt Gr + Q."
+    t-name: "Numele este deja ocupat? Încercați cu un punct, cu numele de familie primul sau cu meseria la sfârșit. Anul nașterii nu e necesar: la început nu privește firma."
+    t-klammer: "Gmail trimite atașamente de până la 25 MB. Dacă fișierul e mai mare, Gmail face automat din el un link Google Drive. Încă un motiv pentru un PDF mic."
+    t-cc: "Cc vine din vremea mașinii de scris: „carbon copy”, o copie cu hârtie neagră de indigo. Astăzi nimeni nu mai are degetele negre din cauza asta."
+    t-rueck: "Așa aduceți e-mailul înapoi, dar numai câteva secunde. În setările Gmail puteți alege 30 de secunde. Asta a salvat deja multe candidaturi."
+    t-spam: "„Spam” este de fapt carne la conservă. Într-un vechi scheci englezesc, într-o cafenea există aproape numai Spam, chiar dacă nu îl vrei. Exact așa e și cu reclamele prin e-mail."
+  spiel:
+    start: ["Toate e-mailurile galaxiei trec prin stația poștală de pe Lună. La miezul nopții pornește o candidatură importantă. Dar mici drăcușori roșii ai greșelilor vor să ajungă la butonul „Senden”! Este prima dumneavoastră tură de noapte. Cunoașteți regulile unui e-mail bun de candidatură? Atunci drăcușorii nu au nicio șansă."]
+    "landung": ["Ați aterizat! În fața stației așteaptă șefa, doamna Falk. Mergeți la ea, dar nu săriți prea sus.", "La subiect se scriu postul și numărul anunțului, dacă există.", "Candidez pentru postul cu numărul 4711."]
+    "halle1": ["În sala poștei clipește o lumină roșie. Între mese stă dr. Rahimi și ține mătura ca pe o sabie.", "Un e-mail bun de candidatură are un subiect clar, o adresare cu numele și un atașament care chiar este acolo.", "În anexă găsiți candidatura mea."]
+    "name": ["Dr. Rahimi nu a terminat încă. Arată spre un munte de fișiere care ajunge până la tavan.", "În numele fișierului stau cuvântul „Bewerbung” și numele dumneavoastră. Fișierul este un PDF.", "Am redenumit fișierul."]
+    "labor2": ["Alarmă în laboratorul de atașamente! Podeaua tremură. Alergați la ingineră, Priya.", "Trimiteți un singur PDF, de cel mult 5 MB. Și fiecare firmă primește propriul e-mail.", "Fișierul este prea mare. Mă puteți ajuta?"]
+    "absender": ["Priya se așază pe un tambur de cablu. Vrea să vă întrebe ceva și îi este puțin jenă.", "Pentru candidaturi folosiți o adresă cu prenume și nume. O adresă nouă este gratuită.", "Am acum o adresă de e-mail nouă."]
+    "rampe": ["Mai sunt 30 de minute până la lansare. Pe rampa de lansare se face liniște. Prea multă liniște. Repede la doamna Falk!", "Nu trimiteți niciodată imediat. Verificați întâi cu cele cinci întrebări și trimiteți-vă e-mailul dumneavoastră.", "Mai verific totul o dată înainte de a trimite."]
+    "vergessen": ["Racheta a plecat. Vine Enzo în salturi. Ține ceva în mână și pare speriat.", "Ați uitat atașamentul? Trimiteți imediat un al doilea e-mail cu același subiect, atașamentul și o propoziție de scuze.", "Mă scuzați, aici este atașamentul lipsă."]
+    "antwort": ["În dimineața următoare avem o vizită: doamna Weber de la „Kometen-Logistik”. Stă în spate, la rampa de lansare.", "La o invitație răspundeți cel mai bine în aceeași zi: mulțumiți, repetați ziua și ora.", "Vă mulțumesc mult pentru invitație, vin cu plăcere."]
+pl:
+  kurz:
+    - "Wiele firm chce otrzymywać zgłoszenia e-mailem albo przez formularz online."
+    - "Dobry e-mail ze zgłoszeniem ma jasny temat, zwrot z nazwiskiem, kilka zdań i jeden plik PDF w załączniku."
+    - "Proszę sprawdzić wszystko za pomocą 5 pytań i najpierw wysłać e-mail do siebie."
+    - "Na kursie ćwiczymy z Maxem Mustermannem. Swoje prawdziwe dokumenty wyślą Państwo później z domu."
+    - "Po wysłaniu: proszę codziennie zaglądać do skrzynki odbiorczej i do folderu ze spamem. Na zaproszenie najlepiej odpowiedzieć tego samego dnia."
+  plus:
+    t-at: "Wymawia się „et”. Wiele osób w Niemczech mówi też „Klammeraffe” (czepiak, małpa). Na klawiaturze: Alt Gr + Q."
+    t-name: "Imię i nazwisko są już zajęte? Proszę spróbować z kropką, z nazwiskiem na początku albo z zawodem na końcu. Rok urodzenia nie jest potrzebny: na początku firmy to nie dotyczy."
+    t-klammer: "Gmail wysyła załączniki do 25 MB. Jeśli plik jest większy, Gmail automatycznie robi z niego link do Google Drive. Kolejny powód, by PDF był mały."
+    t-cc: "Cc pochodzi z czasów maszyny do pisania: „carbon copy”, kopia przez czarną kalkę. Dziś nikt nie ma już od tego czarnych palców."
+    t-rueck: "Tak cofną Państwo e-mail, ale tylko przez kilka sekund. W ustawieniach Gmaila można ustawić 30 sekund. To uratowało już wiele zgłoszeń."
+    t-spam: "„Spam” to właściwie mięso w puszce. W starym angielskim skeczu w kawiarni jest prawie tylko Spam, nawet jeśli ktoś go nie chce. Dokładnie tak jest z reklamami w e-mailach."
+  spiel:
+    start: ["Wszystkie e-maile galaktyki lecą przez stację pocztową na Księżycu. Dziś o północy startuje ważne zgłoszenie do pracy. Ale małe czerwone diabełki błędów chcą się dostać do przycisku „Senden”! To Państwa pierwsza nocna zmiana. Znają Państwo zasady dobrego e-maila? W takim razie diabełki nie mają szans."]
+    "landung": ["Wylądowali Państwo! Przed stacją czeka szefowa, pani Falk. Proszę do niej podejść, ale nie skakać za wysoko.", "W temacie podaje się stanowisko i numer ogłoszenia, jeśli jest.", "Ubiegam się o stanowisko o numerze 4711."]
+    "halle1": ["W hali pocztowej miga czerwone światło. Między stołami stoi dr Rahimi i trzyma miotłę jak miecz.", "Dobry e-mail ze zgłoszeniem ma jasny temat, zwrot z nazwiskiem i załącznik, który naprawdę jest dołączony.", "W załączniku znajdą Państwo moje zgłoszenie."]
+    "name": ["Dr Rahimi jeszcze nie skończył. Pokazuje górę plików, która sięga sufitu.", "W nazwie pliku są słowo „Bewerbung” oraz imię i nazwisko. Plik jest w formacie PDF.", "Zmieniłem / zmieniłam nazwę pliku."]
+    "labor2": ["Alarm w laboratorium załączników! Podłoga drży. Proszę biec do inżynierki Priyi.", "Proszę wysłać jeden jedyny plik PDF, najwyżej 5 MB. A każda firma dostaje własny e-mail.", "Plik jest za duży. Czy może mi Pan / Pani pomóc?"]
+    "absender": ["Priya siada na bębnie z kablem. Chce o coś zapytać i trochę się wstydzi.", "Do zgłoszeń proszę używać adresu z imieniem i nazwiskiem. Nowy adres jest bezpłatny.", "Mam teraz nowy adres e-mail."]
+    "rampe": ["Jeszcze 30 minut do startu. Na wyrzutni robi się cicho. Za cicho. Szybko do pani Falk!", "Nigdy nie wysyłać od razu. Najpierw sprawdzić za pomocą pięciu pytań i wysłać e-mail do siebie.", "Sprawdzam wszystko jeszcze raz, zanim wyślę."]
+    "vergessen": ["Rakieta odleciała. Nadskakuje Enzo. Trzyma coś w ręce i wygląda na przestraszonego.", "Zapomniany załącznik? Proszę od razu wysłać drugi e-mail z tym samym tematem, załącznikiem i zdaniem przeprosin.", "Przepraszam, oto brakujący załącznik."]
+    "antwort": ["Następnego ranka jest gość: pani Weber z „Kometen-Logistik”. Stoi z tyłu na wyrzutni.", "Na zaproszenie najlepiej odpowiedzieć tego samego dnia: podziękować, powtórzyć dzień i godzinę.", "Bardzo dziękuję za zaproszenie, chętnie przyjdę."]
+ku:
+  kurz:
+    - "Gelek şîrket serlêdanan bi e-nameyê an bi formeke serhêl dixwazin."
+    - "E-nameyeke baş a serlêdanê mijareke zelal, silaveke bi nav, çend hevok û PDFek di pêvekê de heye."
+    - "Her tiştî bi 5 pirsan kontrol bikin û e-nameyê pêşî ji xwe re bişînin."
+    - "Di kursê de em bi Max Mustermann re temrîn dikin. Belgeyên xwe yên rastîn hûn paşê ji malê dişînin."
+    - "Piştî şandinê: Her roj li qutiya hatî û li peldanka spamê binêrin. Ji vexwendinekê re ya herî baş e ku hûn heman rojê bersiv bidin."
+  plus:
+    t-at: "Wek «et» tê gotin. Gelek kes li Almanyayê dibêjin «Klammeraffe» jî (meymûnê xwe digire). Li ser klavyeyê bi Alt Gr + Q ye."
+    t-name: "Navê we jixwe hatiye girtin? Xalekê, pêşî paşnavê an li dawiyê pîşeyê biceribînin. Sala jidayikbûnê ne pêwîst e: di destpêkê de ne karê şîrketê ye."
+    t-klammer: "Gmail pêvekên heta 25 MB dişîne. Heke pel mezintir be, Gmail bi xweber dike girêdaneke Google Drive. Sedemeke din ji bo PDFeke biçûk."
+    t-cc: "Cc ji dema makîneya nivîsê tê: «carbon copy», kopiyek bi kaxeza karbonê ya reş. Îro êdî tiliyên kesî jê reş nabin."
+    t-rueck: "Bi vî awayî hûn e-nameyê paş digirin, lê tenê çend saniyeyan. Di mîhengên Gmailê de hûn dikarin 30 saniyeyan hilbijêrin. Vê gelek serlêdan rizgar kirine."
+    t-spam: "«Spam» bi rastî goştê qutiyê ye. Di skêçeke kevn a îngilîzî de li qehwexaneyekê hema tenê Spam heye, heke mirov nexwaze jî. E-nameyên reklamê jî tam wisa ne."
+  spiel:
+    start: ["Hemû e-nameyên galaksiyê di ser îstasyona posteyê ya li Heyvê re derbas dibin. Îşev di nîvê şevê de serlêdaneke girîng dest pê dike. Lê şeytanokên sor ên şaşiyan dixwazin bigihîjin bişkoja «Senden»! Ev nobeta we ya şevê ya yekem e. Hûn qaîdeyên e-nameyeke baş dizanin? Wê demê şansê şeytanokan tune ye."]
+    "landung": ["Hûn daketin! Li ber îstasyonê serok, Falk Xanim, li bendê ye. Herin cem wê, lê pir bilind nebezin.", "Di mijarê de kar û hejmara îlanê, heke hebe, tên nivîsandin.", "Ez ji bo karê bi hejmara 4711 serlêdanê dikim."]
+    "halle1": ["Di salona posteyê de ronahiyeke sor vedide. Di navbera maseyan de Dr. Rahimi heye û gêzikê wek şûrekî digire.", "E-nameyeke baş a serlêdanê mijareke zelal, silaveke bi nav û pêvekeke ku bi rastî pê re ye heye.", "Hûn ê serlêdana min di pêvekê de bibînin."]
+    "name": ["Dr. Rahimi hê neqediyaye. Ew çiyayekî pelan nîşan dide ku digihîje banî.", "Di navê pelê de peyva «Bewerbung» û navê we hene. Pel PDF ye.", "Min navê pelê guherand."]
+    "labor2": ["Alarm di laboratuvara pêvekan de! Erd dilerize. Birevin cem endezyar Priya.", "Tenê PDFekê bişînin, herî zêde 5 MB. Û her şîrket e-nameya xwe digire.", "Pel pir mezin e. Hûn dikarin alîkariya min bikin?"]
+    "absender": ["Priya li ser makareke kabloyê rûdine. Ew dixwaze tiştekî ji we bipirse û hinekî şerm dike.", "Ji bo serlêdanan navnîşaneke bi nav û paşnav bi kar bînin. Navnîşana nû belaş e.", "Niha navnîşaneke min a nû ya e-nameyê heye."]
+    "rampe": ["Heta destpêkê 30 deqe mane. Li ser rampayê bêdeng dibe. Pir bêdeng. Zû herin cem Falk Xanimê!", "Qet yekser neşînin. Pêşî bi pênc pirsan kontrol bikin û e-nameyê ji xwe re bişînin.", "Berî ku bişînim, ez her tiştî carekê din kontrol dikim."]
+    "vergessen": ["Roket çû. Enzo bi bazdan tê. Tiştek di destê wî de ye û ew tirsiyayî xuya dike.", "We pêvek ji bîr kir? Yekser e-nameya duyem bi heman mijarê, bi pêvekê û bi hevokeke lêborînê bişînin.", "Bibore, pêveka kêm li vir e."]
+    "antwort": ["Sibeha din mêvanek heye: Weber Xanim ji «Kometen-Logistik». Ew li paş, li rampayê radiweste.", "Ji vexwendinekê re ya herî baş e ku hûn heman rojê bersiv bidin: spas bikin, roj û saetê dubare bikin.", "Ji bo vexwendinê gelek spas, ez bi kêfxweşî têm."]
