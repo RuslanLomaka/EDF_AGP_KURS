@@ -148,6 +148,23 @@ woerter:
   "die Formel, die Formeln": {uk: "формула", ar: "معادلة", fa: "فرمول", tr: "formül", bg: "формула", ro: "formulă", pl: "formuła", ku: "formul"}
   "entpacken": {uk: "розпакувати", ar: "فك الضغط", fa: "از حالت فشرده خارج کردن", tr: "zip dosyasını açmak", bg: "разархивирам", ro: "a dezarhiva", pl: "rozpakować", ku: "ji zipê derxistin", formen: ["entpackt"]}
   "der Ordner, die Ordner": {uk: "папка", ar: "مجلد", fa: "پوشه", tr: "klasör", bg: "папка", ro: "dosar, folder", pl: "folder, katalog", ku: "peldank"}
+  "der Anhang, die Anhänge": {uk: "додаток (файл у листі)", ar: "مرفق", fa: "پیوست", tr: "ek (dosya)", bg: "прикачен файл", ro: "atașament, anexă", pl: "załącznik", ku: "pêvek"}
+  "der Empfänger, die Empfänger": {uk: "одержувач", ar: "المستلم", fa: "گیرنده", tr: "alıcı", bg: "получател", ro: "destinatar", pl: "odbiorca", ku: "wergir"}
+  "die Kennziffer, die Kennziffern": {uk: "номер оголошення, код вакансії", ar: "رقم الإعلان، الرقم المرجعي", fa: "شماره‌ی آگهی، کد شغل", tr: "ilan numarası, referans numarası", bg: "номер на обявата, референтен номер", ro: "număr de referință", pl: "numer referencyjny", ku: "hejmara îlanê"}
+  "die Bewerbungsunterlagen": {uk: "документи для заявки на роботу", ar: "وثائق طلب التوظيف", fa: "مدارک درخواست کار", tr: "başvuru belgeleri", bg: "документи за кандидатстване", ro: "documente de candidatură", pl: "dokumenty aplikacyjne", ku: "belgeyên serlêdanê", formen: ["Unterlagen"]}
+  "der Dateiname, die Dateinamen": {uk: "назва файлу", ar: "اسم الملف", fa: "نام فایل", tr: "dosya adı", bg: "име на файл", ro: "nume de fișier", pl: "nazwa pliku", ku: "navê pelê"}
+  "der Posteingang": {uk: "вхідні листи", ar: "البريد الوارد", fa: "صندوق ورودی", tr: "gelen kutusu", bg: "входяща поща", ro: "inbox, mesaje primite", pl: "skrzynka odbiorcza", ku: "qutiya hatî"}
+  "der Spam-Ordner, die Spam-Ordner": {uk: "папка «Спам»", ar: "مجلد الرسائل غير المرغوبة (سبام)", fa: "پوشه‌ی هرزنامه (اسپم)", tr: "spam klasörü", bg: "папка за спам", ro: "dosar de spam", pl: "folder ze spamem", ku: "peldanka spamê"}
+  "die Einladung, die Einladungen": {uk: "запрошення", ar: "دعوة", fa: "دعوت", tr: "davet", bg: "покана", ro: "invitație", pl: "zaproszenie", ku: "vexwendin"}
+  "nachfragen": {uk: "перепитати, запитати ще раз", ar: "يستفسر، يسأل مجددًا", fa: "پیگیری کردن، دوباره پرسیدن", tr: "tekrar sormak, durumu sormak", bg: "питам отново, запитвам", ro: "a întreba din nou", pl: "dopytać, zapytać ponownie", ku: "dîsa pirsîn"}
+  "der Entwurf, die Entwürfe": {uk: "чернетка", ar: "مسودة", fa: "پیش‌نویس", tr: "taslak", bg: "чернова", ro: "ciornă", pl: "wersja robocza, szkic", ku: "reşnivîs", formen: ["Entwürfen"]}
+  "die Büroklammer, die Büroklammern": {uk: "скріпка", ar: "مشبك ورق", fa: "گیره‌ی کاغذ", tr: "ataş", bg: "кламер", ro: "agrafă de birou", pl: "spinacz", ku: "gireya kaxezê (ataş)"}
+  "anhängen": {uk: "прикріпити (файл)", ar: "يُرفق (ملفًا)", fa: "پیوست کردن", tr: "eklemek (dosya)", bg: "прикачвам (файл)", ro: "a atașa", pl: "załączyć (plik)", ku: "pêvekirin"}
+  "umbenennen": {uk: "перейменувати", ar: "يغيّر الاسم", fa: "تغییر نام دادن", tr: "yeniden adlandırmak", bg: "преименувам", ro: "a redenumi", pl: "zmienić nazwę", ku: "nav guhertin"}
+  "herunterladen": {uk: "завантажити (на пристрій)", ar: "ينزّل", fa: "دانلود کردن", tr: "indirmek", bg: "изтеглям, свалям", ro: "a descărca", pl: "pobrać", ku: "daxistin"}
+  "hochladen": {uk: "вивантажити, завантажити на сайт", ar: "يرفع (ملفًا)", fa: "بارگذاری کردن", tr: "yüklemek", bg: "качвам (файл)", ro: "a încărca", pl: "przesłać, wgrać", ku: "barkirin"}
+  "das Online-Formular, die Online-Formulare": {uk: "онлайн-формуляр", ar: "استمارة إلكترونية", fa: "فرم آنلاین", tr: "çevrim içi form", bg: "онлайн формуляр", ro: "formular online", pl: "formularz online", ku: "forma serhêl"}
+  "die Absage, die Absagen": {uk: "відмова", ar: "رفض", fa: "پاسخ منفی، رد", tr: "ret cevabı", bg: "отказ", ro: "refuz, răspuns negativ", pl: "odmowa", ku: "bersiva neyînî"}
 knoepfe:
   "Würfeln": {uk: "Кинути кубик", ar: "ارمِ النرد", fa: "تاس بینداز", tr: "Zar at", bg: "Хвърли зара", ro: "Aruncă zarul", pl: "Rzuć kostką", ku: "Zarê bavêje"}
   "Keks essen, neu würfeln": {uk: "З’їсти печиво й кинути ще раз", ar: "كُلْ بسكويتة وارمِ من جديد", fa: "بیسکویت بخور و دوباره تاس بینداز", tr: "Kurabiye ye, yeniden zar at", bg: "Изяж бисквита и хвърли пак", ro: "Mănâncă un biscuit și aruncă din nou", pl: "Zjedz ciastko i rzuć jeszcze raz", ku: "Biskuwîtekî bixwe, dîsa bavêje"}

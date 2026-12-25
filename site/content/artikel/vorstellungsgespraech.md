@@ -125,7 +125,7 @@ Manchmal gibt es zusätzlich einen kleinen **Test**, eine **Arbeitsprobe** oder 
 
 Eine gute Vorbereitung macht ruhiger. Die **Checkliste** finden Sie [unten auf dieser Seite](#ausdrucken) – zum Ausdrucken oder zum Ausfüllen am Handy oder PC.
 
-**Sie haben noch keine Einladung?** Das Anschreiben üben Sie in der Lektion [Bewerbung auf Knopfdruck](/edv-kurs/bewerbung-auf-knopfdruck/), das Verschicken in der Lektion [Bewerbung per E-Mail](/edv-kurs/bewerbung-per-e-mail/).
+**Sie haben noch keine Einladung?** Das Anschreiben üben Sie in der Lektion [Bewerbung auf Knopfdruck](/edv-kurs/bewerbung-auf-knopfdruck/), das Verschicken in der Lektion [Bewerbung per E-Mail](/edv-kurs/bewerbung-per-e-mail/). Dort steht auch, wie Sie [auf eine Einladung antworten](/edv-kurs/bewerbung-per-e-mail/#nach-dem-senden).
 
 ### Die Firma kennenlernen {#firma}
 

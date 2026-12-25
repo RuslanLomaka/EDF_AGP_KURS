@@ -527,6 +527,7 @@
     handschuh: ['............', '...r.r.r....', '...r.r.r.r..', '...rrrrr.r..', '.r.rrrrrrr..', '.rrrrrrrrr..', '..rrrrrrrr..', '...rrrrrr...', '...rrrrr....', '...wwwww....', '...wwwww....', '............'],
     paket: ['............', '.nnnnyynnnn.', '.nnnnyynnnn.', '.nnnnyynnnn.', '.NNNNYYNNNN.', '.nnnnyynnnn.', '.nnnnnnnnnn.', '.nwwwwnnnnn.', '.nwhhwnnnnn.', '.nwwwwnnnnn.', '.NNNNNNNNNN.', '............'],
     handy: ['..kkkkkkk...', '..kbbbbbk...', '..kbwwbbk...', '..kbbbbbk...', '..kbbwwbk...', '..kbbbbbk...', '..kbwwbbk...', '..kbbbbbk...', '..kkkkkkk...', '..kkkhkkk...', '..kkkkkkk...', '............'],
+    klammer: ['....bbbb....', '...b....b...', '...b.bb.b...', '...bb..bb...', '...bb..bb...', '...bb..bb...', '...bb..bb...', '...bb..bb...', '...b...bb...', '...b....b...', '....bbbb....', '............'],
     lupe: ['...dddd.....', '..dwwbbd....', '.dwwbbbbd...', '.dwbbbbbd...', '.dbbbbbbd...', '.dbbbbbwd...', '..dbbbwd....', '...ddddnn...', '........nn..', '.........nn.', '..........nn', '............'],
     stempel: ['....nnn.....', '...nnnnn....', '...nnnnn....', '....nnn.....', '....NNN.....', '....NNN.....', '...nnnnn....', '..nnnnnnn...', '..NNNNNNN...', '..kkkkkkk...', '............', '.rrrrrrrrr..'],
   };

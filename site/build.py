@@ -332,7 +332,7 @@ BEGEHBAR = ".,:_pgDhvao"
 KACHELN = set(BEGEHBAR + "s#WFUwTcMStKQBRPCHbALkeGyEfdZXzjimr~NlxVquIJnYO")
 KRAEFTE = ("mut", "geduld", "ordnung")
 FRISUREN = {"kurz", "lang", "locken", "dutt", "glatze", "tuch"}
-DINGE = set("handschuh stifte radierer schokolade seil ball kaffee hammer brokkoli brief buch schluessel ordner stempel mond sonne muenzen urkunde helm gruppe paket handy lupe".split())  # abenteuer-bilder.js
+DINGE = set("handschuh stifte radierer schokolade seil ball kaffee hammer brokkoli brief buch schluessel ordner stempel mond sonne muenzen urkunde helm gruppe paket handy lupe klammer".split())  # abenteuer-bilder.js
 
 
 def aufgabe_pruefen(s, wo, txt, ort, fail, gemeinsam=None):
@@ -393,6 +393,7 @@ def aufgabe_pruefen(s, wo, txt, ort, fail, gemeinsam=None):
         if not isinstance(s.get("wissen"), int) or not isinstance(s.get("stufe"), int):
             fail(f"{wo}: 'wissen' (knowledge at the start) and 'stufe' (which cards) must be numbers")
         s["boss"] = gemeinsam["boss"]
+        s["viele"] = txt(gemeinsam.get("viele", "Zweifel"), "verteidigung: 'viele'")  # any other word than "Zweifel": red imps
         s["karten"] = []
         for k in gemeinsam["karten"]:
             txt(k.get("frage"), "verteidigung: karten: 'frage'")

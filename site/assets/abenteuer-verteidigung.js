@@ -66,7 +66,7 @@
   const spiele = window.abenteuerSpiele;
   const gemischt = (w, x) => (w.kern.mische ? w.kern.mische(x.slice()) : x.slice());
 
-  /** The level on the page. s.helfer {id: {name, bild, gegen, preis, antwort}}, s.zweifel {art: [sentences]}, s.plan, s.wissen,
+  /** The level on the page. s.helfer {id: {name, bild, gegen, preis, antwort}}, s.zweifel {art: [sentences]}, s.plan, s.wissen, s.viele (how they are called: clouds for "Zweifel", red imps for any other word),
    *  s.karten [{frage, antworten: [right, wrong, wrong], warum}], s.boss {name, text}. Which helper stops which sentence is the
    *  thing to know: the page only says so afterwards. */
   spiele.verteidigen = (s, w) => {
@@ -104,6 +104,15 @@
     z.ende = () => { gitter.remove(); };
 
     // -------- the picture
+    const teufel = (g, x, y, k, boss, t) => {  // a mistake: a small red imp with horns and a grin
+      const f = boss ? ['#7e22ce', '#a855f7', '#4c1d95'] : ['#dc3f3f', '#f47a6a', '#9b2226'], m = k / 16;
+      const p = (a, b, c, d, farbe) => { g.fillStyle = farbe; g.fillRect(Math.round(x + a * m), Math.round(y + b * m), Math.ceil(c * m), Math.ceil(d * m)); };
+      p(-6, -8, 2, 3, '#ffd9a0'); p(4, -8, 2, 3, '#ffd9a0'); p(-5, -6, 10, 11, f[0]); p(-6, -4, 12, 7, f[0]); p(-5, -5, 4, 1, f[1]); p(-5, 4, 10, 1, f[2]);
+      p(-4, 5, 3, 2, f[2]); p(1, 5, 3, 2, f[2]); p(6, Math.sin(t / 200 + x) > 0 ? 0 : 1, 2, 1, f[2]); p(8, Math.sin(t / 200 + x) > 0 ? -2 : -1, 1, 3, f[2]);
+      p(-4, -3, 3, 3, '#ffffff'); p(1, -3, 3, 3, '#ffffff'); p(-4, -2, 1, 1, '#241c33'); p(1, -2, 1, 1, '#241c33');
+      p(-4, 1, 7, 2, '#241c33'); p(-3, 1, 1, 1, '#ffffff'); p(1, 1, 1, 1, '#ffffff');
+    };
+    const imp = s.viele !== 'Zweifel';
     const wolke = (g, x, y, k, boss, t) => {  // a doubt: a grey cloud that raises an eyebrow
       const f = boss ? ['#3d3658', '#554c78', '#2a2540'] : ['#8b90a8', '#b4b9cc', '#686d86'], m = k / 16;
       const p = (a, b, c, d, farbe) => { g.fillStyle = farbe; g.fillRect(Math.round(x + a * m), Math.round(y + b * m), Math.ceil(c * m), Math.ceil(d * m)); };
@@ -127,10 +136,10 @@
       const schein = g.createRadialGradient(sb * 0.6, h / 2, 4, sb * 0.6, h / 2, h * 0.75);
       schein.addColorStop(0, 'rgba(255,214,120,0.5)'); schein.addColorStop(1, 'rgba(255,214,120,0)');
       g.fillStyle = schein; g.fillRect(0, 0, b, h);
-      g.fillStyle = '#6b4a2f'; g.fillRect(0, 0, Math.round(sb * 0.86), h); g.fillStyle = '#8a6240'; g.fillRect(0, 0, Math.round(sb * 0.86) - 2, h);  // the long desk
+      g.fillStyle = imp ? '#4b5563' : '#6b4a2f'; g.fillRect(0, 0, Math.round(sb * 0.86), h); g.fillStyle = imp ? '#6b7280' : '#8a6240'; g.fillRect(0, 0, Math.round(sb * 0.86) - 2, h);  // the long desk
       g.imageSmoothingEnabled = false;
       const m = sb * 0.42;
-      g.drawImage(w.bilder.ding('buch'), Math.round(m - 7), Math.round(rh * 0.5 - 7));
+      g.drawImage(w.bilder.ding(imp ? 'brief' : 'buch'), Math.round(m - 7), Math.round(rh * 0.5 - 7));
       g.drawImage(w.bilder.ding('kaffee'), Math.round(m - 7), Math.round(rh * 3.5 - 7));
       g.fillStyle = '#ffd34d'; g.fillRect(Math.round(m - 4), Math.round(rh * 1.12), 8, 4); g.fillStyle = '#241c33'; g.fillRect(Math.round(m - 1), Math.round(rh * 1.12) + 4, 2, 6);
       const wack = wackelt > t && !w.ruhig.matches ? Math.round(Math.sin(t / 25) * 2) : 0;
@@ -148,7 +157,7 @@
         gezeigt.set(q.id, w.ruhig.matches ? q.x : x0);
         const [x, y] = mitte(q.reihe, gezeigt.get(q.id)), k = Math.min(sb * 0.95, rh * 0.58, 20) * (q.boss ? 1.6 : 1), hub = w.ruhig.matches ? 0 : Math.sin(t / 260 + q.id * 2) * 1.5;
         g.fillStyle = 'rgba(0,0,0,0.3)'; g.fillRect(Math.round(x - k / 3), Math.round(y + k / 2.4), Math.round(k / 1.5), 2);
-        wolke(g, x, y + hub, k, q.boss, t);
+        (imp ? teufel : wolke)(g, x, y + hub, k, q.boss, t);
         g.font = 'bold 9px Arial'; g.fillStyle = '#ffd34d'; g.fillRect(Math.round(x - 5), Math.round(y + hub - k / 2 - 9), 10, 10);
         g.fillStyle = '#241c33'; g.fillText(buchstabe(q), Math.round(x), Math.round(y + hub - k / 2 - 1));
         if (q.leben < q.voll) { g.fillStyle = '#241c33'; g.fillRect(Math.round(x - 7), Math.round(y + k / 2.4 + 3), 14, 3); g.fillStyle = '#7be495'; g.fillRect(Math.round(x - 6), Math.round(y + k / 2.4 + 4), Math.round(12 * q.leben / q.voll), 1); }
@@ -205,7 +214,7 @@
     }
     const kopf = () => {
       const p = w.el('p', 'ab-drin ab-lage'), kommt = st.plan.filter(x => x.zug > st.zug).length;
-      p.append(w.el('strong', 'ab-wissen', '💡 ' + st.wissen + ' Wissen'), w.el('span', '', '❤'.repeat(st.herzen) + '♡'.repeat(3 - st.herzen)), w.el('span', '', kommt ? 'Noch ' + kommt + ' Zweifel' : 'Das sind die letzten'));
+      p.append(w.el('strong', 'ab-wissen', '💡 ' + st.wissen + ' Wissen'), w.el('span', '', '❤'.repeat(st.herzen) + '♡'.repeat(3 - st.herzen)), w.el('span', '', kommt ? 'Noch ' + kommt + ' ' + s.viele : 'Das sind die letzten'));
       p.children[1].setAttribute('aria-label', st.herzen + ' von 3 Herzen');
       p.children[1].setAttribute('role', 'img');
       return p;
@@ -264,7 +273,7 @@
       });
       const steuer = w.el('p', 'ab-steuer');
       steuer.append(w.knopf('ab-knopf ab-durch', 'Weiter', ende));
-      w.setze(w.el('p', 'ab-auftrag', 'Diese Zweifel sind durchgekommen:'), liste, steuer);
+      w.setze(w.el('p', 'ab-auftrag', 'Diese ' + s.viele + ' sind durchgekommen:'), liste, steuer);
       w.zeigeAlles();
     }
     w.modus('spiel');

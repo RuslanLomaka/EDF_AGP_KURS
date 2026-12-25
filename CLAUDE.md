@@ -272,7 +272,8 @@ runs it, `abenteuer-bilder.js` draws, `abenteuer-spiele.js` holds the tasks betw
   catch, wire, cross a cycle path, side quests, epilogue), `bildungswege` (hard: three nights of a defence game in turns), `ausbildung-anerkennung-foerderung`
   (hard: a fairy tale with dice, strengths, backpack and four endings), `echt-oder-fake` (hard: a detective story in a harbour
   town; case files with traces, checks and a stamp, three endings), `bewerbung-auf-knopfdruck` (easy: a night mail train, five wagons
-  and stations in a row; wire the letter machine, catch the right slips, pack the folder, epilogue).
+  and stations in a row; wire the letter machine, catch the right slips, pack the folder, epilogue), `bewerbung-per-e-mail` (hard: a post station
+  on the moon; three rounds of the defence game against red imps that make mistakes in e-mails, side quests, epilogue).
 
 How it is written: a ` ```abenteuer ` block holds one line,
 `datei: <slug>.abenteuer.yaml`; the file next to the article holds the content, `abenteuer_html` in `build.py` checks it.
@@ -286,7 +287,8 @@ How it is written: a ` ```abenteuer ` block holds one line,
   be skipped, has no time limit for the answer, works by keyboard and without movement, and is in the text version.
 - `art: verteidigen` (`abenteuer-verteidigung.js`): a defence game in turns, meant to be hard. Doubts walk along four rows to the
   desk; each says a sentence, and only the helper with the right answer stops it. Knowledge to pay helpers comes from learning
-  cards. `verteidigung` at the top of the file holds `helfer`, `zweifel`, `karten` (right answer first, `stufe`) and `boss`; each
+  cards. `verteidigung` at the top of the file holds `helfer`, `zweifel`, `karten` (right answer first, `stufe`), `boss` and optional `viele` (what they are called; any word
+  but "Zweifel" draws red imps instead of clouds); each
   scene names `helfer`, `plan` (`[turn, row, kind]`), `wissen` and `stufe`. The page never tells before which helper fits; after
   a night it lists what got through and who would have helped. Rules are tested in `assets/verteidigung.test.js`: someone who
   knows the lesson should nearly always win, someone who guesses should not.
