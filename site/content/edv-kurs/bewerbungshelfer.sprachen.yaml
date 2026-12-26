@@ -1,0 +1,178 @@
+# Translations of bewerbungshelfer.md, made by computer. The German text is the original.
+# kurz: one line per point of "Kurz gesagt". plus: the tips with a star. spiel: per scene of the game [task, rule, phrase].
+uk:
+  kurz:
+    - "В Excel стоять ваші дані (один раз) і ваші вакансії (один рядок на кожну фірму)."
+    - "Подвійне клацання по програмі Bewerbungen_erstellen робить із цього готові супровідні листи: один файл Word на кожну фірму."
+    - "Ім'я, адреса, дата, тема і звертання вже правильно стоять у листі. Ви пишете лише 3–5 власних речень."
+    - "Комп'ютер робить точно те, що ви кажете. Тому важливий порядок: розпакувати, внести дані, зберегти, закрити Excel, двічі клацнути."
+    - "Чужі програми запускайте, лише якщо довіряєте джерелу."
+  plus:
+    t-serie: "Принцип в обох випадках однаковий: один список, один шаблон, багато листів. Хто раз це зрозумів, може використовувати це всюди, навіть для запрошень на свято."
+    t-doppelklick: "Двічі швидко клацніть лівою кнопкою миші, не рухаючи мишу. Не виходить? Клацніть один раз і натисніть Enter. Результат той самий."
+    t-max: "У Німеччині це ім'я стоїть майже на кожному зразку бланка. Він написав уже сотні заяв. На роботу його ще ніхто не взяв, бо його не існує."
+    t-pdf: "Файл PDF виглядає однаково на кожному пристрої. У файлі Word рядки і шрифт можуть зміститися, якщо фірма має іншу програму."
+  spiel:
+    start: ["Гірську хатину «Zum kalten Zeh» («Холодний палець») замело снігом. О 16-й вирушає остання канатна дорога, вона забирає пошту. Трьом людям до того часу потрібен супровідний лист. Допомогти може Blechbert, старий робот для листів. Але він робить точно те, що йому кажуть. Справді точно."]
+    "quelle": ["У хатині докторка Funke шукає програму для робота. Поговоріть із нею.", "Запускайте лише програми, які ви шукали самі і джерело яких знаєте.", "Звідки ця програма?"]
+    "erstes": ["У майстерні чекає Blechbert. Йому потрібна перша програма. Підійдіть до нього.", "Розпакувати, відкрити, внести дані, зберегти, закрити Excel, двічі клацнути: у такому порядку все вийде.", "Спочатку я зберігаю, потім закриваю Excel."]
+    "kabel": ["Ой! У Blechbert випали кабелі. Подивіться, що там.", "Заповнювач стоїть у квадратних дужках. Програма вставляє туди дані зі списку.", "Тут стоїть заповнювач для імені."]
+    "anrede": ["Mika мав рацію: на вершині стоїть єті. Його звати Jens, і йому потрібна допомога зі списком.", "В оголошенні немає імені? Залиште поля «звертання», «ім'я» і «прізвище» порожніми. Тоді програма напише «Sehr geehrte Damen und Herren».", "На жаль, в оголошенні немає імені."]
+    "saetze": ["Selin сидить у снігу і читає свій лист. Одна частина ще жовта. Підійдіть до неї.", "У жовту частину пишуть 3–5 власних речень: Що ви вмієте? Який маєте досвід? Чому ця робота вам підходить?", "Я вже чотири роки ремонтую велосипеди."]
+    "neu": ["Blechbert приїхав на санях до станції. Yaw щойно знайшов ще одну вакансію! Поговоріть із роботом.", "Нова вакансія: новий рядок, статус «offen», зберегти, закрити Excel, двічі клацнути. Старі листи залишаються як є.", "Я знайшов (знайшла) ще одну нову вакансію."]
+    "fertig": ["Ще тридцять хвилин! Лист Yaw треба закінчити і відправити. Дайте Blechbert останні команди.", "Власні речення, прибрати жовтий колір, зберегти як PDF, надіслати. Лише потім статус «beworben».", "Сьогодні я подав (подала) заявку на роботу."]
+    "daten": ["Канатна дорога зараз поїде. Докторка Funke стоїть із ноутбуком хатини. Дещо ще не зроблено.", "На чужому комп'ютері заберіть свої файли з собою, а потім видаліть їх. Ваші дані нікого більше не стосуються.", "Я видаляю свої дані з цього комп'ютера."]
+ar:
+  kurz:
+    - "في Excel توجد بياناتك (مرة واحدة) والوظائف التي تهمّك (سطر واحد لكل شركة)."
+    - "بنقرة مزدوجة على البرنامج Bewerbungen_erstellen تصبح لديك خطابات تقديم جاهزة: ملف Word واحد لكل شركة."
+    - "الاسم والعنوان والتاريخ والموضوع والتحية مكتوبة في الخطاب بشكل صحيح. تكتب أنت فقط من 3 إلى 5 جمل خاصة بك."
+    - "الحاسوب يفعل بالضبط ما تقوله له. لذلك الترتيب مهم: فك الضغط، إدخال البيانات، الحفظ، إغلاق Excel، النقر المزدوج."
+    - "لا تشغّل برامج غريبة إلا إذا كنت تثق بالمصدر."
+  plus:
+    t-serie: "المبدأ واحد في الحالتين: قائمة واحدة، نموذج واحد، رسائل كثيرة. من فهمه مرة يستطيع استخدامه في كل مكان، حتى لدعوات حفلة."
+    t-doppelklick: "انقر مرتين بسرعة بزر الفأرة الأيسر دون تحريك الفأرة. لم ينجح الأمر؟ انقر مرة واحدة ثم اضغط Enter. النتيجة نفسها."
+    t-max: "هذا الاسم مكتوب في ألمانيا على كل نموذج تجريبي تقريبًا. لقد كتب مئات طلبات التوظيف. ولم يوظفه أحد بعد، لأنه غير موجود."
+    t-pdf: "ملف PDF يبدو بالشكل نفسه على كل جهاز. أما في ملف Word فقد تتحرك الأسطر والخط إذا كان لدى الشركة برنامج آخر."
+  spiel:
+    start: ["الكوخ الجبلي «Zum kalten Zeh» (إصبع القدم الباردة) محاصر بالثلج. في الساعة 16 ينطلق آخر تلفريك ويأخذ البريد معه. ثلاثة أشخاص يحتاجون إلى خطاب تقديم قبل ذلك. يستطيع Blechbert، روبوت الرسائل القديم، أن يساعد. لكنه يفعل بالضبط ما يقال له. بالضبط حقًا."]
+    "quelle": ["في الكوخ تبحث الدكتورة Funke عن برنامج للروبوت. تحدّث معها.", "شغّل فقط البرامج التي بحثت عنها بنفسك وتعرف مصدرها.", "من أين يأتي هذا البرنامج؟"]
+    "erstes": ["ينتظر Blechbert في الورشة. يحتاج إلى برنامجه الأول. اذهب إليه.", "فك الضغط، الفتح، إدخال البيانات، الحفظ، إغلاق Excel، النقر المزدوج: بهذا الترتيب ينجح الأمر.", "أولًا أحفظ، ثم أغلق Excel."]
+    "kabel": ["يا للأسف! سقطت أسلاك من Blechbert. انظر ما الذي حدث.", "يكون العنصر النائب بين قوسين مربعين. يضع البرنامج هناك البيانات من القائمة.", "هنا يوجد عنصر نائب للاسم."]
+    "anrede": ["كان Mika على حق: على القمة يقف رجل ثلج أسطوري (ييتي). اسمه Jens ويحتاج إلى مساعدة في القائمة.", "لا يوجد اسم في الإعلان؟ اترك خانات التحية والاسم واللقب فارغة. عندها يكتب البرنامج «Sehr geehrte Damen und Herren».", "للأسف لا يوجد اسم في الإعلان."]
+    "saetze": ["تجلس Selin في الثلج وتقرأ خطابها. جزء منه ما زال أصفر. اذهب إليها.", "في الجزء الأصفر تكتب من 3 إلى 5 جمل خاصة بك: ماذا تستطيع؟ ما خبرتك؟ لماذا تناسبك الوظيفة؟", "أصلح الدراجات منذ أربع سنوات."]
+    "neu": ["جاء Blechbert بالزلاجة إلى المحطة. وجد Yaw للتو وظيفة أخرى! تحدّث مع الروبوت.", "وظيفة جديدة: سطر جديد، الحالة «offen»، الحفظ، إغلاق Excel، النقر المزدوج. الرسائل القديمة تبقى كما هي.", "وجدت وظيفة جديدة أخرى."]
+    "fertig": ["بقيت ثلاثون دقيقة! يجب إكمال خطاب Yaw وإرساله. أعطِ Blechbert الأوامر الأخيرة.", "جمل خاصة بك، إزالة اللون الأصفر، الحفظ بصيغة PDF، الإرسال. بعد ذلك فقط تصبح الحالة «beworben».", "قدّمت اليوم طلب توظيف."]
+    "daten": ["سينطلق التلفريك بعد قليل. تقف الدكتورة Funke ومعها حاسوب الكوخ. هناك شيء لم يُنجز بعد.", "على حاسوب ليس لك: خذ ملفاتك معك ثم احذفها. بياناتك لا تخص الآخرين.", "أحذف بياناتي من هذا الحاسوب."]
+fa:
+  kurz:
+    - "در Excel اطلاعات شما (یک بار) و شغل‌های شما (برای هر شرکت یک سطر) نوشته شده است."
+    - "با دوبار کلیک روی برنامه‌ی Bewerbungen_erstellen نامه‌های درخواست آماده می‌شود: برای هر شرکت یک فایل Word."
+    - "نام، آدرس، تاریخ، موضوع و خطاب از قبل درست در نامه نوشته شده است. شما فقط ۳ تا ۵ جمله‌ی خودتان را می‌نویسید."
+    - "کامپیوتر دقیقاً همان کاری را می‌کند که شما می‌گویید. برای همین ترتیب مهم است: باز کردن فایل فشرده، وارد کردن اطلاعات، ذخیره، بستن Excel، دوبار کلیک."
+    - "برنامه‌های ناشناس را فقط وقتی اجرا کنید که به منبع اعتماد دارید."
+  plus:
+    t-serie: "اصل هر دو یکی است: یک فهرست، یک الگو، نامه‌های زیاد. هر کس یک بار آن را بفهمد، می‌تواند همه‌جا از آن استفاده کند، حتی برای دعوت‌نامه‌ی مهمانی."
+    t-doppelklick: "دو بار سریع با دکمه‌ی چپ ماوس کلیک کنید، بدون این‌که ماوس را تکان دهید. نمی‌شود؟ یک بار کلیک کنید و بعد Enter را بزنید. نتیجه همان است."
+    t-max: "این نام در آلمان تقریباً روی هر فرم نمونه نوشته شده است. او تا حالا صدها درخواست کار نوشته است. هنوز هیچ‌کس استخدامش نکرده، چون وجود ندارد."
+    t-pdf: "فایل PDF روی همه‌ی دستگاه‌ها یک شکل است. در فایل Word، اگر شرکت برنامه‌ی دیگری داشته باشد، سطرها و خط ممکن است جابه‌جا شوند."
+  spiel:
+    start: ["کلبه‌ی کوهستانی «Zum kalten Zeh» (انگشت پای سرد) در برف گیر کرده است. ساعت ۱۶ آخرین تله‌کابین حرکت می‌کند و نامه‌ها را با خود می‌برد. سه نفر تا آن موقع نامه‌ی درخواست لازم دارند. Blechbert، ربات قدیمی نامه‌نویس، می‌تواند کمک کند. اما او دقیقاً همان کاری را می‌کند که به او می‌گویند. واقعاً دقیقاً."]
+    "quelle": ["در کلبه، دکتر Funke دنبال برنامه‌ای برای ربات می‌گردد. با او صحبت کنید.", "فقط برنامه‌هایی را اجرا کنید که خودتان دنبالشان گشته‌اید و منبعشان را می‌شناسید.", "این برنامه از کجا آمده است؟"]
+    "erstes": ["Blechbert در کارگاه منتظر است. او اولین برنامه‌اش را لازم دارد. پیش او بروید.", "باز کردن فایل فشرده، باز کردن فهرست، وارد کردن اطلاعات، ذخیره، بستن Excel، دوبار کلیک: با این ترتیب کار درست می‌شود.", "اول ذخیره می‌کنم، بعد Excel را می‌بندم."]
+    "kabel": ["ای وای! سیم‌های Blechbert بیرون افتاده است. نگاهی بیندازید.", "جای خالی متن در کروشه است. برنامه اطلاعات فهرست را آن‌جا می‌گذارد.", "این‌جا جای نام است."]
+    "anrede": ["Mika راست می‌گفت: روی قله یک یتی ایستاده است. اسمش Jens است و برای فهرست کمک لازم دارد.", "در آگهی نامی نیست؟ خانه‌های خطاب، نام و نام خانوادگی را خالی بگذارید. آن وقت برنامه می‌نویسد «Sehr geehrte Damen und Herren».", "متأسفانه در آگهی نامی نوشته نشده است."]
+    "saetze": ["Selin در برف نشسته و نامه‌اش را می‌خواند. یک قسمت هنوز زرد است. پیش او بروید.", "در قسمت زرد ۳ تا ۵ جمله‌ی خودتان را می‌نویسید: چه کاری بلدید؟ چه تجربه‌ای دارید؟ چرا این شغل مناسب شماست؟", "من چهار سال است که دوچرخه تعمیر می‌کنم."]
+    "neu": ["Blechbert با سورتمه به ایستگاه آمده است. Yaw همین الان یک شغل دیگر پیدا کرد! با ربات صحبت کنید.", "شغل جدید: سطر جدید، وضعیت «offen»، ذخیره، بستن Excel، دوبار کلیک. نامه‌های قدیمی همان‌طور می‌مانند.", "یک شغل جدید دیگر پیدا کرده‌ام."]
+    "fertig": ["فقط سی دقیقه مانده! نامه‌ی Yaw باید تمام و فرستاده شود. آخرین دستورها را به Blechbert بدهید.", "جمله‌های خودتان، پاک کردن رنگ زرد، ذخیره به صورت PDF، فرستادن. فقط بعد از آن وضعیت «beworben» می‌شود.", "امروز درخواست کار فرستادم."]
+    "daten": ["تله‌کابین الان می‌رود. دکتر Funke با لپ‌تاپ کلبه ایستاده است. هنوز یک کار مانده است.", "در کامپیوتری که مال شما نیست، فایل‌هایتان را با خود ببرید و بعد پاکشان کنید. اطلاعات شما به دیگران مربوط نیست.", "اطلاعاتم را از این کامپیوتر پاک می‌کنم."]
+tr:
+  kurz:
+    - "Excel'de bilgileriniz (bir kez) ve iş ilanlarınız (her firma için bir satır) durur."
+    - "Bewerbungen_erstellen programına çift tıklayınca bunlardan hazır ön yazılar oluşur: her firma için bir Word dosyası."
+    - "Ad, adres, tarih, konu ve hitap mektupta zaten doğru yazar. Siz yalnızca 3–5 kendi cümlenizi yazarsınız."
+    - "Bilgisayar tam olarak söylediğinizi yapar. Bu yüzden sıra önemlidir: zip'i açmak, bilgileri girmek, kaydetmek, Excel'i kapatmak, çift tıklamak."
+    - "Yabancı programları yalnızca kaynağa güveniyorsanız başlatın."
+  plus:
+    t-serie: "İkisinde de ilke aynıdır: bir liste, bir şablon, çok mektup. Bir kez anlayan bunu her yerde kullanabilir, kutlama davetiyeleri için bile."
+    t-doppelklick: "Fareyi oynatmadan sol tuşa iki kez hızlıca basın. Olmuyor mu? Bir kez tıklayın, sonra Enter'a basın. Aynı işi yapar."
+    t-max: "Bu isim Almanya'da neredeyse her örnek formda yazar. Yüzlerce iş başvurusu yazdı. Henüz kimse onu işe almadı, çünkü öyle biri yok."
+    t-pdf: "PDF dosyası her cihazda aynı görünür. Word dosyasında, firmanın başka bir programı varsa satırlar ve yazı kayabilir."
+  spiel:
+    start: ["“Zum kalten Zeh” (Soğuk Ayak Parmağı) adlı dağ evi kar altında kaldı. Saat 16'da son teleferik kalkıyor ve postayı götürüyor. Üç kişinin o zamana kadar bir ön yazıya ihtiyacı var. Eski mektup robotu Blechbert yardım edebilir. Ama tam olarak kendisine söyleneni yapar. Gerçekten tam olarak."]
+    "quelle": ["Dağ evinde Dr. Funke robot için bir program arıyor. Onunla konuşun.", "Yalnızca kendinizin aradığı ve kaynağını bildiğiniz programları başlatın.", "Bu program nereden geliyor?"]
+    "erstes": ["Atölyede Blechbert bekliyor. İlk programına ihtiyacı var. Yanına gidin.", "Zip'i açmak, listeyi açmak, bilgileri girmek, kaydetmek, Excel'i kapatmak, çift tıklamak: bu sırayla olur.", "Önce kaydederim, sonra Excel'i kapatırım."]
+    "kabel": ["Eyvah! Blechbert'in kabloları çıkmış. Bir bakın.", "Yer tutucu köşeli parantez içinde durur. Program oraya listedeki bilgileri koyar.", "Burada ad için bir yer tutucu var."]
+    "anrede": ["Mika haklıydı: Zirvede bir yeti duruyor. Adı Jens ve liste için yardıma ihtiyacı var.", "İlanda isim yok mu? Hitap, ad ve soyadı alanlarını boş bırakın. O zaman program “Sehr geehrte Damen und Herren” yazar.", "İlanda maalesef isim yok."]
+    "saetze": ["Selin karda oturmuş mektubunu okuyor. Bir bölümü hâlâ sarı. Yanına gidin.", "Sarı bölüme 3–5 kendi cümleniz gelir: Ne yapabiliyorsunuz? Hangi deneyiminiz var? İş size neden uygun?", "Dört yıldır bisiklet tamir ediyorum."]
+    "neu": ["Blechbert kızakla istasyona geldi. Yaw az önce bir iş ilanı daha buldu! Robotla konuşun.", "Yeni iş ilanı: yeni satır, durum “offen”, kaydetmek, Excel'i kapatmak, çift tıklamak. Eski mektuplar olduğu gibi kalır.", "Yeni bir iş ilanı daha buldum."]
+    "fertig": ["Otuz dakika kaldı! Yaw'ın mektubu bitmeli ve gönderilmeli. Blechbert'e son komutları verin.", "Kendi cümleleriniz, sarı rengi kaldırmak, PDF olarak kaydetmek, göndermek. Durum ancak ondan sonra “beworben” olur.", "Bugün işe başvurdum."]
+    "daten": ["Teleferik birazdan kalkıyor. Dr. Funke dağ evinin dizüstü bilgisayarıyla duruyor. Bir iş daha var.", "Size ait olmayan bir bilgisayarda dosyalarınızı yanınıza alın, sonra silin. Bilgileriniz başkalarını ilgilendirmez.", "Bu bilgisayardan bilgilerimi siliyorum."]
+bg:
+  kurz:
+    - "В Excel са вашите данни (веднъж) и вашите обяви за работа (по един ред за всяка фирма)."
+    - "С двойно щракване върху програмата Bewerbungen_erstellen от тях стават готови мотивационни писма: по един файл Word за всяка фирма."
+    - "Името, адресът, датата, темата и обръщението вече са правилно в писмото. Вие пишете само 3–5 собствени изречения."
+    - "Компютърът прави точно това, което му кажете. Затова редът е важен: разархивиране, попълване, запазване, затваряне на Excel, двойно щракване."
+    - "Стартирайте чужди програми само ако имате доверие на източника."
+  plus:
+    t-serie: "Принципът и при двете е един и същ: един списък, един шаблон, много писма. Който го разбере веднъж, може да го използва навсякъде, дори за покани за празник."
+    t-doppelklick: "Щракнете два пъти бързо с левия бутон, без да местите мишката. Не става? Щракнете веднъж и натиснете Enter. Резултатът е същият."
+    t-max: "В Германия това име стои на почти всеки примерен формуляр. Той е написал вече стотици молби за работа. Никой още не го е наел, защото не съществува."
+    t-pdf: "PDF файлът изглежда еднакво на всяко устройство. При Word файл редовете и шрифтът могат да се разместят, ако фирмата има друга програма."
+  spiel:
+    start: ["Планинската хижа „Zum kalten Zeh“ („Студеният пръст“) е затрупана от сняг. В 16 часа тръгва последният лифт и взема пощата. Дотогава на трима души им трябва мотивационно писмо. Blechbert, старият робот за писма, може да помогне. Но той прави точно това, което му се каже. Наистина точно."]
+    "quelle": ["В хижата д-р Funke търси програма за робота. Говорете с нея.", "Стартирайте само програми, които сами сте търсили и чийто източник познавате.", "Откъде е тази програма?"]
+    "erstes": ["В работилницата чака Blechbert. Трябва му първата програма. Отидете при него.", "Разархивиране, отваряне, попълване, запазване, затваряне на Excel, двойно щракване: в този ред се получава.", "Първо запазвам, после затварям Excel."]
+    "kabel": ["О, не! От Blechbert са изпаднали кабели. Погледнете какво става.", "Заместителят стои в квадратни скоби. Програмата поставя там данните от списъка.", "Тук има заместител за името."]
+    "anrede": ["Mika беше прав: на върха стои йети. Казва се Jens и има нужда от помощ със списъка.", "В обявата няма име? Оставете полетата за обръщение, име и фамилия празни. Тогава програмата пише „Sehr geehrte Damen und Herren“.", "В обявата за съжаление няма име."]
+    "saetze": ["Selin седи в снега и чете писмото си. Една част още е жълта. Отидете при нея.", "В жълтата част идват 3–5 собствени изречения: Какво можете? Какъв опит имате? Защо работата е подходяща за вас?", "От четири години поправям велосипеди."]
+    "neu": ["Blechbert дойде с шейната до станцията. Yaw току-що намери още една обява! Говорете с робота.", "Нова обява: нов ред, статус „offen“, запазване, затваряне на Excel, двойно щракване. Старите писма остават, както са.", "Намерих още една нова обява за работа."]
+    "fertig": ["Още тридесет минути! Писмото на Yaw трябва да се довърши и изпрати. Дайте на Blechbert последните команди.", "Собствени изречения, махане на жълтия цвят, запазване като PDF, изпращане. Едва след това идва статусът „beworben“.", "Днес кандидатствах за работа."]
+    "daten": ["Лифтът тръгва след малко. Д-р Funke стои с лаптопа на хижата. Нещо още не е свършено.", "На чужд компютър вземете файловете си със себе си и после ги изтрийте. Вашите данни не засягат другите.", "Изтривам данните си от този компютър."]
+ro:
+  kurz:
+    - "În Excel se află datele dumneavoastră (o singură dată) și locurile de muncă (câte un rând pentru fiecare firmă)."
+    - "Un dublu clic pe programul Bewerbungen_erstellen face din ele scrisori de intenție gata: câte un fișier Word pentru fiecare firmă."
+    - "Numele, adresa, data, subiectul și formula de adresare sunt deja corecte în scrisoare. Dumneavoastră scrieți doar 3–5 propoziții proprii."
+    - "Un calculator face exact ce îi spuneți. De aceea ordinea este importantă: dezarhivați, completați, salvați, închideți Excel, dublu clic."
+    - "Porniți programe străine numai dacă aveți încredere în sursă."
+  plus:
+    t-serie: "Principiul este același la amândouă: o listă, un model, multe scrisori. Cine l-a înțeles o dată îl poate folosi oriunde, chiar și pentru invitații la o petrecere."
+    t-doppelklick: "Apăsați repede de două ori butonul stâng, fără să mișcați mouse-ul. Nu merge? Faceți un singur clic și apoi apăsați Enter. Efectul este același."
+    t-max: "În Germania, numele lui apare pe aproape orice formular-model. A scris deja sute de cereri de angajare. Nu l-a angajat încă nimeni, pentru că nu există."
+    t-pdf: "Un fișier PDF arată la fel pe orice dispozitiv. La un fișier Word, rândurile și scrisul se pot muta dacă firma are alt program."
+  spiel:
+    start: ["Cabana „Zum kalten Zeh” („La degetul înghețat”) este înzăpezită. La ora 16 pleacă ultima telecabină și ia poșta cu ea. Trei oameni au nevoie până atunci de o scrisoare de intenție. Blechbert, vechiul robot de scrisori, poate ajuta. Dar el face exact ce i se spune. Chiar exact."]
+    "quelle": ["În cabană, dr. Funke caută un program pentru robot. Vorbiți cu ea.", "Porniți numai programe pe care le-ați căutat singur(ă) și a căror sursă o cunoașteți.", "De unde vine acest program?"]
+    "erstes": ["În atelier așteaptă Blechbert. Are nevoie de primul lui program. Mergeți la el.", "Dezarhivați, deschideți, completați, salvați, închideți Excel, dublu clic: în această ordine reușește.", "Întâi salvez, apoi închid Excel."]
+    "kabel": ["Vai! Lui Blechbert i-au căzut cablurile. Uitați-vă ce s-a întâmplat.", "Un substituent stă între paranteze drepte. Programul pune acolo datele din listă.", "Aici este un substituent pentru nume."]
+    "anrede": ["Mika avea dreptate: pe vârf stă un yeti. Îl cheamă Jens și are nevoie de ajutor cu lista.", "Nu este niciun nume în anunț? Lăsați goale câmpurile pentru formula de adresare, prenume și nume. Atunci programul scrie „Sehr geehrte Damen und Herren”.", "Din păcate, în anunț nu este niciun nume."]
+    "saetze": ["Selin stă în zăpadă și își citește scrisoarea. O parte este încă galbenă. Mergeți la ea.", "În partea galbenă scrieți 3–5 propoziții proprii: Ce știți să faceți? Ce experiență aveți? De ce vi se potrivește postul?", "Repar biciclete de patru ani."]
+    "neu": ["Blechbert a venit cu sania la stație. Yaw tocmai a mai găsit un post! Vorbiți cu robotul.", "Post nou: rând nou, starea „offen”, salvați, închideți Excel, dublu clic. Scrisorile vechi rămân așa cum sunt.", "Am mai găsit un post nou."]
+    "fertig": ["Încă treizeci de minute! Scrisoarea lui Yaw trebuie terminată și trimisă. Dați-i lui Blechbert ultimele comenzi.", "Propoziții proprii, ștergeți culoarea galbenă, salvați ca PDF, trimiteți. Abia după aceea vine starea „beworben”.", "Azi mi-am depus candidatura."]
+    "daten": ["Telecabina pleacă imediat. Dr. Funke stă cu laptopul cabanei în mână. Mai este ceva de făcut.", "Pe un calculator care nu este al dumneavoastră, luați-vă fișierele și apoi ștergeți-le. Datele dumneavoastră nu îi privesc pe alții.", "Îmi șterg datele de pe acest calculator."]
+pl:
+  kurz:
+    - "W Excelu są Pana/Pani dane (jeden raz) i oferty pracy (jeden wiersz na firmę)."
+    - "Podwójne kliknięcie programu Bewerbungen_erstellen robi z tego gotowe listy motywacyjne: jeden plik Word na firmę."
+    - "Imię i nazwisko, adres, data, temat i zwrot grzecznościowy są już poprawnie w liście. Trzeba napisać tylko 3–5 własnych zdań."
+    - "Komputer robi dokładnie to, co mu się powie. Dlatego ważna jest kolejność: rozpakować, wpisać, zapisać, zamknąć Excel, kliknąć dwa razy."
+    - "Obce programy uruchamiamy tylko wtedy, gdy ufamy źródłu."
+  plus:
+    t-serie: "Zasada jest w obu przypadkach ta sama: jedna lista, jeden szablon, wiele listów. Kto raz ją zrozumie, może jej używać wszędzie, nawet do zaproszeń na przyjęcie."
+    t-doppelklick: "Proszę dwa razy szybko kliknąć lewym przyciskiem, nie ruszając myszą. Nie działa? Kliknąć raz i nacisnąć Enter. Efekt jest ten sam."
+    t-max: "W Niemczech to nazwisko jest na prawie każdym wzorze formularza. Napisał już setki podań o pracę. Nikt go jeszcze nie zatrudnił, bo on nie istnieje."
+    t-pdf: "Plik PDF wygląda tak samo na każdym urządzeniu. W pliku Word wiersze i czcionka mogą się przesunąć, jeśli firma ma inny program."
+  spiel:
+    start: ["Schronisko „Zum kalten Zeh” („Pod Zimnym Palcem”) zasypał śnieg. O 16 odjeżdża ostatnia kolejka linowa i zabiera pocztę. Trzy osoby potrzebują do tego czasu listu motywacyjnego. Blechbert, stary robot do pisania listów, może pomóc. Ale robi dokładnie to, co mu się powie. Naprawdę dokładnie."]
+    "quelle": ["W schronisku dr Funke szuka programu dla robota. Proszę z nią porozmawiać.", "Proszę uruchamiać tylko programy, których sami Państwo szukali i których źródło Państwo znają.", "Skąd pochodzi ten program?"]
+    "erstes": ["W warsztacie czeka Blechbert. Potrzebuje swojego pierwszego programu. Proszę do niego podejść.", "Rozpakować, otworzyć, wpisać, zapisać, zamknąć Excel, kliknąć dwa razy: w tej kolejności się uda.", "Najpierw zapisuję, potem zamykam Excel."]
+    "kabel": ["Ojej! Blechbertowi wypadły kable. Proszę to obejrzeć.", "Symbol zastępczy stoi w nawiasach kwadratowych. Program wstawia tam dane z listy.", "Tu jest miejsce na nazwisko."]
+    "anrede": ["Mika miał rację: na szczycie stoi yeti. Nazywa się Jens i potrzebuje pomocy z listą.", "W ogłoszeniu nie ma nazwiska? Proszę zostawić pola: zwrot, imię i nazwisko puste. Wtedy program napisze „Sehr geehrte Damen und Herren”.", "W ogłoszeniu niestety nie ma nazwiska."]
+    "saetze": ["Selin siedzi w śniegu i czyta swój list. Jedna część jest jeszcze żółta. Proszę do niej podejść.", "W żółtej części jest miejsce na 3–5 własnych zdań: Co Pan/Pani umie? Jakie ma doświadczenie? Dlaczego ta praca pasuje?", "Od czterech lat naprawiam rowery."]
+    "neu": ["Blechbert przyjechał saniami na stację. Yaw właśnie znalazł jeszcze jedną ofertę! Proszę porozmawiać z robotem.", "Nowa oferta: nowy wiersz, status „offen”, zapisać, zamknąć Excel, kliknąć dwa razy. Stare listy zostają bez zmian.", "Znalazłem (znalazłam) jeszcze jedną nową ofertę."]
+    "fertig": ["Jeszcze trzydzieści minut! List Yawa trzeba skończyć i wysłać. Proszę dać Blechbertowi ostatnie polecenia.", "Własne zdania, usunąć żółty kolor, zapisać jako PDF, wysłać. Dopiero potem status „beworben”.", "Dzisiaj wysłałem (wysłałam) podanie o pracę."]
+    "daten": ["Kolejka zaraz odjeżdża. Dr Funke stoi z laptopem schroniska. Jednej rzeczy jeszcze nie zrobiono.", "Na cudzym komputerze proszę zabrać swoje pliki, a potem je usunąć. Pana/Pani dane nie są sprawą innych.", "Usuwam moje dane z tego komputera."]
+ku:
+  kurz:
+    - "Di Excel de daneyên we (carekê) û cihên kar (ji bo her şîrketê rêzek) hene."
+    - "Bi du tikandinan li ser bernameya Bewerbungen_erstellen nameyên serlêdanê amade dibin: ji bo her şîrketê pelek Word."
+    - "Nav, navnîşan, dîrok, mijar û silav jixwe rast di nameyê de ne. Hûn tenê 3–5 hevokên xwe dinivîsin."
+    - "Kompûter tam wê dike ya ku hûn dibêjin. Ji ber vê yekê rêz girîng e: zip vekirin, dane nivîsandin, tomar kirin, Excel girtin, du caran tikandin."
+    - "Bernameyên biyanî tenê dema ku hûn bi çavkaniyê bawer in bidin destpêkirin."
+  plus:
+    t-serie: "Prensîb di herduyan de yek e: lîsteyek, şablonek, gelek name. Yê ku carekê fêm bike, dikare li her derê bi kar bîne, heta ji bo vexwendinên şahiyê jî."
+    t-doppelklick: "Du caran zû bi bişkoka çepê bitikînin, bêyî ku mişk bilive. Nabe? Carekê bitikînin û paşê Enter bixin. Encam heman e."
+    t-max: "Ev nav li Almanyayê hema hema li ser her forma nimûne heye. Wî bi sedan serlêdan nivîsandine. Hê kesî ew negirtiye kar, ji ber ku ew tune ye."
+    t-pdf: "Pelê PDF li ser her amûrê wekî hev xuya dike. Di pelê Word de, eger bernameya şîrketê cuda be, rêz û nivîs dikarin ji cihê xwe biçin."
+  spiel:
+    start: ["Xaniyê çiyê “Zum kalten Zeh” (Tiliya Sar) di bin berfê de maye. Saet di 16an de teleferîka dawî diçe û posteyê bi xwe re dibe. Heta wê demê sê kesan nameya serlêdanê divê. Blechbert, robotê kevn ê nameyan, dikare alîkariyê bike. Lê ew tam wê dike ya ku jê re tê gotin. Bi rastî tam."]
+    "quelle": ["Di xanî de Dr. Funke ji bo robot li bernameyekê digere. Pê re biaxivin.", "Tenê bernameyên ku we bi xwe lê geriyane û hûn çavkaniya wan nas dikin bidin destpêkirin.", "Ev bername ji ku tê?"]
+    "erstes": ["Blechbert li kargehê li bendê ye. Bernameya xwe ya yekem jê re divê. Herin ba wî.", "Zip vekirin, lîste vekirin, dane nivîsandin, tomar kirin, Excel girtin, du caran tikandin: bi vê rêzê dibe.", "Pêşî tomar dikim, paşê Excel digirim."]
+    "kabel": ["Ax! Kabloyên Blechbert derketine. Lê binêrin.", "Cihgir di nav kevanên çargoşe de ye. Bername daneyên ji lîsteyê dixe wir.", "Li vir cihgirek ji bo nav heye."]
+    "anrede": ["Mika rast digot: li serê çiyê yetiyek heye. Navê wî Jens e û ji bo lîsteyê alîkarî jê re divê.", "Di îlanê de nav tune ye? Qadên silav, nav û paşnavê vala bihêlin. Wê demê bername “Sehr geehrte Damen und Herren” dinivîse.", "Mixabin di îlanê de nav tune ye."]
+    "saetze": ["Selin di berfê de rûniştiye û nameya xwe dixwîne. Beşek hê zer e. Herin ba wê.", "Di beşa zer de 3–5 hevokên we bi xwe tên: Hûn çi dizanin bikin? Çi tecrubeya we heye? Çima ev kar li we tê?", "Ev çar sal in ez bisîkletan tamîr dikim."]
+    "neu": ["Blechbert bi şemitokê hatiye îstasyonê. Yaw niha karekî din dît! Bi robot re biaxivin.", "Karê nû: rêza nû, rewş “offen”, tomar kirin, Excel girtin, du caran tikandin. Nameyên kevn wekî xwe dimînin.", "Min karekî din ê nû dît."]
+    "fertig": ["Hê sî deqe mane! Divê nameya Yaw biqede û were şandin. Fermanên dawî bidin Blechbert.", "Hevokên xwe, rengê zer rakirin, wekî PDF tomar kirin, şandin. Piştî wê rewş dibe “beworben”.", "Min îro serlêdana kar kir."]
+    "daten": ["Teleferîk niha diçe. Dr. Funke bi laptopa xaniyê çiyê disekine. Tiştek hê nehatiye kirin.", "Li ser kompûtera ku ne ya we ye, pelên xwe bi xwe re bibin û paşê jê bibin. Daneyên we ne karê kesên din in.", "Ez daneyên xwe ji vê kompûterê jê dibim."]

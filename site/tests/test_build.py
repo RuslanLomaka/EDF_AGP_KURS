@@ -103,7 +103,7 @@ class SyntheticSite:
         # minimal assets the layout may reference
         for name in ("style.css", "kern.js", "hinweis.js", "animation.js", "quiz.js", "lektion.js",
                      "vorlesen.js", "stand.js", "suche.js", "uebung.js", "kopieren.js", "abschnitte.js", "karten.js",
-                     "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer.js", "uhr.js", "worttipps.js"):
+                     "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer-programm.js", "abenteuer.js", "uhr.js", "worttipps.js"):
             write(self.site / "assets" / name, "/* test */\n")
         write(self.site / "themen.yaml", "- Arbeit & Geld\n- Arbeitsrecht\n- Selbstständigkeit\n")
         write(self.site / "betreiber.yaml",
@@ -778,6 +778,22 @@ karten:
                                (dict(ende={**gut["ende"], "enden": enden[:1]}), "the last ending must fit"),
                                (dict(personen=[{**gut["personen"][0], "aussehen": {"wesen": "einhorn"}}]), "'wesen' can be")):
             self.spiel(**{**gut, **anders})
+            r = self.site.build(False)
+            self.assertIn(fehler, r.stderr + r.stdout)
+            self.site.cleanup()
+
+    def test_54_game_with_a_program(self):
+        programm = dict(id="plan", art="programm", bei="uwe", uhr="9:00", auftrag="Los.", text="Hm.", tipp="Tipp", merke="Merke", satz="Satz", frage="Welche Reihenfolge?", wirkung=["a", "b", "c"], fertig="Läuft!",
+                        schritte=[{"text": f"Schritt {n}", "tut": f"Tut {n}.", "zufrueh": "Zu früh."} for n in range(4)], fallen=[{"text": "Alles löschen", "panne": "Weg."}])
+        self.spiel(szenen=[self.SPIEL["szenen"][0], programm])
+        self.site.build(True)
+        html = self.seite("artikel/demo-artikel")
+        self.assertIn("abenteuer-programm.js", html)
+        for t in ("Befehl 1: Schritt 0. Tut 0.", "Nicht gut: Alles löschen. Weg."):
+            self.assertIn(t, html[html.index("ab-textfassung"):])
+        self.site.cleanup()
+        for anders, fehler in ((dict(schritte=programm["schritte"][:3]), "'schritte' needs 4 to 7"), (dict(fallen=[{"text": "Weg"}]), "fallen: 'panne'"), (dict(fertig=""), "'fertig'")):
+            self.spiel(szenen=[self.SPIEL["szenen"][0], {**programm, **anders}])
             r = self.site.build(False)
             self.assertIn(fehler, r.stderr + r.stdout)
             self.site.cleanup()

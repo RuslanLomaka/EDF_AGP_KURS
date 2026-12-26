@@ -188,6 +188,17 @@ woerter:
   "die Entschädigung, die Entschädigungen": {uk: "компенсація", ar: "تعويض", fa: "غرامت", tr: "tazminat", bg: "обезщетение", ro: "despăgubire", pl: "odszkodowanie", ku: "tezmînat"}
   "die Schwangerschaft, die Schwangerschaften": {uk: "вагітність", ar: "الحمل", fa: "بارداری", tr: "hamilelik", bg: "бременност", ro: "sarcină", pl: "ciąża", ku: "ducanî"}
   "vorbestraft": {uk: "судимий, має судимість", ar: "لديه سوابق جنائية", fa: "دارای سابقه‌ی کیفری", tr: "sabıkalı", bg: "осъждан", ro: "cu cazier, condamnat anterior", pl: "karany, z wyrokiem", ku: "xwedî sabiqe, berê hatiye cezakirin", formen: ["vorbestrafte", "Vorstrafen"]}
+  "das Programm, die Programme": {uk: "програма", ar: "برنامج (حاسوب)", fa: "برنامه (کامپیوتر)", tr: "program", bg: "програма", ro: "program", pl: "program", ku: "bername", formen: ["Programmen"]}
+  "der Befehl, die Befehle": {uk: "команда, вказівка", ar: "أمر، تعليمة", fa: "دستور", tr: "komut", bg: "команда", ro: "comandă, instrucțiune", pl: "polecenie", ku: "ferman", formen: ["Befehlen"]}
+  "die Reihenfolge, die Reihenfolgen": {uk: "порядок, послідовність", ar: "ترتيب، تسلسل", fa: "ترتیب", tr: "sıra, sıralama", bg: "последователност, ред", ro: "ordine", pl: "kolejność", ku: "rêz, dor"}
+  "der Doppelklick, die Doppelklicks": {uk: "подвійне клацання", ar: "نقرة مزدوجة", fa: "دوبار کلیک کردن", tr: "çift tıklama", bg: "двойно щракване", ro: "dublu clic", pl: "podwójne kliknięcie", ku: "du caran li pey hev tikandin"}
+  "der Status": {uk: "статус, стан", ar: "حالة", fa: "وضعیت", tr: "durum", bg: "статус, състояние", ro: "stare, status", pl: "status, stan", ku: "rewş"}
+  "ersetzen": {uk: "замінити", ar: "يستبدل", fa: "جایگزین کردن", tr: "değiştirmek, yerine koymak", bg: "заменям", ro: "a înlocui", pl: "zastąpić", ku: "guhertin, li şûna wê danîn", formen: ["ersetzt", "Ersetzen"]}
+  "überschreiben": {uk: "перезаписати", ar: "يكتب فوق (الملف القديم)", fa: "بازنویسی کردن (روی متن قبلی)", tr: "üzerine yazmak", bg: "презаписвам", ro: "a suprascrie", pl: "nadpisać", ku: "li ser nivîsandin", formen: ["überschreibt"]}
+  "der Virenschutz": {uk: "захист від вірусів, антивірус", ar: "الحماية من الفيروسات", fa: "آنتی‌ویروس", tr: "virüs koruması", bg: "антивирусна защита", ro: "protecție antivirus", pl: "ochrona antywirusowa", ku: "parastina ji vîrusan"}
+  "die digitale Unterschrift, die digitalen Unterschriften": {uk: "цифровий підпис", ar: "توقيع رقمي", fa: "امضای دیجیتال", tr: "dijital imza", bg: "цифров подпис", ro: "semnătură digitală", pl: "podpis cyfrowy", ku: "îmzeya dîjîtal"}
+  "die Quelle, die Quellen": {uk: "джерело", ar: "مصدر", fa: "منبع", tr: "kaynak", bg: "източник", ro: "sursă", pl: "źródło", ku: "çavkanî"}
+  "nachweisen": {uk: "підтвердити документами", ar: "يُثبت بالمستندات", fa: "با مدرک ثابت کردن", tr: "belgelemek, kanıtlamak", bg: "доказвам с документи", ro: "a dovedi cu documente", pl: "udokumentować, wykazać", ku: "bi belgeyan îspat kirin"}
 knoepfe:
   "Würfeln": {uk: "Кинути кубик", ar: "ارمِ النرد", fa: "تاس بینداز", tr: "Zar at", bg: "Хвърли зара", ro: "Aruncă zarul", pl: "Rzuć kostką", ku: "Zarê bavêje"}
   "Keks essen, neu würfeln": {uk: "З’їсти печиво й кинути ще раз", ar: "كُلْ بسكويتة وارمِ من جديد", fa: "بیسکویت بخور و دوباره تاس بینداز", tr: "Kurabiye ye, yeniden zar at", bg: "Изяж бисквита и хвърли пак", ro: "Mănâncă un biscuit și aruncă din nou", pl: "Zjedz ciastko i rzuć jeszcze raz", ku: "Biskuwîtekî bixwe, dîsa bavêje"}
@@ -220,3 +231,6 @@ knoepfe:
   "Neue Runde": {uk: "Новий раунд", ar: "جولة جديدة", fa: "دور جدید", tr: "Yeni tur", bg: "Нов рунд", ro: "Rundă nouă", pl: "Nowa runda", ku: "Gera nû"}
   "Stempel: ECHT": {uk: "Печатка: СПРАВЖНЄ", ar: "الختم: حقيقي", fa: "مُهر: واقعی", tr: "Damga: GERÇEK", bg: "Печат: ИСТИНСКО", ro: "Ștampilă: ADEVĂRAT", pl: "Pieczątka: PRAWDZIWE", ku: "Mohr: RASTÎN"}
   "Stempel: FAKE": {uk: "Печатка: ФАЛЬШИВЕ", ar: "الختم: مزيف", fa: "مُهر: دروغین", tr: "Damga: SAHTE", bg: "Печат: ФАЛШИВО", ro: "Ștampilă: FALS", pl: "Pieczątka: FAŁSZYWE", ku: "Mohr: DEREWÎN"}
+  "Programm starten": {uk: "Запустити програму", ar: "شغّل البرنامج", fa: "اجرای برنامه", tr: "Programı başlat", bg: "Стартирай програмата", ro: "Pornește programul", pl: "Uruchom program", ku: "Bernameyê bide destpêkirin"}
+  "Programm reparieren": {uk: "Виправити програму", ar: "أصلح البرنامج", fa: "تعمیر برنامه", tr: "Programı onar", bg: "Поправи програмата", ro: "Repară programul", pl: "Napraw program", ku: "Bernameyê sererast bike"}
+  "Zum Ergebnis": {uk: "До результату", ar: "إلى النتيجة", fa: "رفتن به نتیجه", tr: "Sonuca git", bg: "Към резултата", ro: "La rezultat", pl: "Do wyniku", ku: "Ber bi encamê ve"}
