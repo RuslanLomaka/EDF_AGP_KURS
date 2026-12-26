@@ -437,7 +437,17 @@ def aufgabe_pruefen(s, wo, txt, ort, fail, gemeinsam=None):
         return ([f"{s['kopf']}: „" + " ".join(z["text"] for z in s["zeilen"]) + "“"]
                 + [f"Spur: {z['text']} – {z['grund']}" for z in s["zeilen"] if z.get("spur")]
                 + [f"{q['name']}: {q['fund']}" for q in s["wege"]] + [f"Stempel: {'ECHT' if s['echt'] else 'FAKE'}. {s['loesung']}"])
-    fail(f"{wo}: unknown 'art' (sammeln, fangen, verbinden, verteidigen, wuerfeln, akte)")
+    if s["art"] == "programm":  # put commands into the right order; a robot carries them out literally
+        txt(s.get("fertig"), f"{wo}: 'fertig'")
+        for i, x in enumerate(paarliste("schritte", 4, 7)):
+            for key in ("text", "tut", "zufrueh")[:3 if i else 2]:  # the first step can never come too early
+                txt(x.get(key), f"{wo}: schritte: '{key}'")
+        for x in paarliste("fallen", 1, 3):
+            for key in ("text", "panne"):
+                txt(x.get(key), f"{wo}: fallen: '{key}'")
+        return ([f"Befehl {i}: {x['text']}. {x['tut']}" for i, x in enumerate(s["schritte"], 1)]
+                + [f"Nicht gut: {x['text']}. {x['panne']}" for x in s["fallen"]])
+    fail(f"{wo}: unknown 'art' (sammeln, fangen, verbinden, verteidigen, wuerfeln, akte, programm)")
 
 
 def abenteuer_html(path, block, vorleser=None):
@@ -530,8 +540,8 @@ def abenteuer_html(path, block, vorleser=None):
 
     def aussehen(a, wo):
         if isinstance(a, dict) and "wesen" in a:
-            if a["wesen"] not in ("drache", "geist", "irrlicht"):
-                fail(quelle, f"{wo}: 'wesen' can be drache, geist or irrlicht")
+            if a["wesen"] not in ("drache", "geist", "irrlicht", "roboter", "yeti"):
+                fail(quelle, f"{wo}: 'wesen' can be drache, geist, irrlicht, roboter or yeti")
             return
         if isinstance(a, dict) and a.get("hut", "helm") not in ("helm", "spitz", "krone"):
             fail(quelle, f"{wo}: 'hut' can be helm, spitz or krone")
@@ -1227,7 +1237,8 @@ def layout(title, active, main, description="", scripts=(), noindex=False, farbe
         scripts = (*scripts, "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js",
                    *(["abenteuer-verteidigung.js"] if "&quot;art&quot;:&quot;verteidigen&quot;" in main else []),
                    *(["abenteuer-wuerfel.js"] if "&quot;art&quot;:&quot;wuerfeln&quot;" in main else []),
-                   *(["abenteuer-akte.js"] if "&quot;art&quot;:&quot;akte&quot;" in main else []), "abenteuer.js")
+                   *(["abenteuer-akte.js"] if "&quot;art&quot;:&quot;akte&quot;" in main else []),
+                   *(["abenteuer-programm.js"] if "&quot;art&quot;:&quot;programm&quot;" in main else []), "abenteuer.js")
     script_tags = "".join(f'<script src="{asset(s)}"></script>'
                           for s in ("kern.js", "hinweis.js", "animation.js", *scripts))
     return f"""<!doctype html>

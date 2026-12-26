@@ -1215,3 +1215,16 @@ button[data-u]::after { content: attr(data-u); display: block; width: 100%; font
   details::details-content { content-visibility: visible; display: block; }
   .kurz, .ergaenzung, .info, .achtung, .notiz, .schritte li, main details { break-inside: avoid; }
 }
+/* the programming task: the list of commands and the cards to choose from */
+.ab-spiel .ab-programm { counter-reset: befehl; display: grid; gap: 0.35rem; margin: 0.3rem 0 0.7rem; padding: 0.7rem; list-style: none; border-radius: 12px; background: #1d2233; }
+.ab-programm li { counter-increment: befehl; display: grid; grid-template-columns: 1.7rem 1fr; align-items: center; gap: 0 0.4rem; margin: 0; color: #e6ebf7; }
+.ab-programm li::before { content: counter(befehl); font-weight: 750; text-align: right; color: #9fb0d0; }
+.ab-programm li.ab-leer { display: block; padding: 0.5rem; color: #b9c5de; }
+.ab-programm li.ab-leer::before { content: none; }
+.ab-programm small { grid-column: 2; padding: 0.15rem 0.7rem 0.3rem; font-size: 0.93rem; color: #a7f0c4; }
+.ab-befehle { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 0.45rem; margin: 0.4rem 0 0.8rem; }
+.ab-befehl { min-height: 2.75rem; padding: 0.4rem 0.7rem; font: inherit; font-weight: 650; line-height: 1.25; text-align: left; color: #1b1e2b; background: #eef0f6; border: 2px solid #aab2c8; border-radius: 8px; cursor: pointer; }
+.ab-befehl:disabled { cursor: default; opacity: 1; color: #1b1e2b; }
+.ab-befehle .ab-befehl:disabled { opacity: 0.55; }
+.ab-programm .gut .ab-befehl { border-color: #35b36b; }
+.ab-programm .falsch .ab-befehl { border-color: #ff6b6b; background: #ffe3e3; }

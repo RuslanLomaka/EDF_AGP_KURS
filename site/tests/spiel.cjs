@@ -119,6 +119,16 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
       await feld.locator(s.echt ? '.ab-stempel-echt' : '.ab-stempel-fake').click();
       await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
     },
+    /** First a wrong program (a trap at the start), then the repaired one. */
+    programm: async s => {
+      const nimm = nr => feld.locator('.ab-befehle .ab-befehl[data-nr="' + nr + '"]').click();
+      await nimm(s.schritte.length);
+      await feld.locator('.ab-start').click();
+      await feld.locator('.ab-reparieren').click({ timeout: 6000 });
+      for (let i = 0; i < s.schritte.length; i++) await nimm(i);
+      await feld.locator('.ab-start').click();
+      await feld.getByRole('button', { name: 'Zum Ergebnis' }).click({ timeout: 9000 });
+    },
     verbinden: async s => {
       for (const [a, b] of s.paare) {
         await feld.locator('.ab-klemme.ab-l').filter({ hasText: a }).first().click();

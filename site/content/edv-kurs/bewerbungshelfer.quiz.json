@@ -1,0 +1,212 @@
+{
+ "title": "Abschlusstest: Bewerbungen mit einem Doppelklick",
+ "mode": "test",
+ "areas": {
+  "Excel": "Lesen Sie Abschnitt 3 noch einmal, besonders die Schritte zu Anrede und Status.",
+  "Das Programm": "Spielen Sie das Spiel in Abschnitt 6: Der Roboter zeigt, was bei jedem Fehler passiert.",
+  "Sicherheit": "Merken Sie sich die drei Fragen in Abschnitt 4.",
+  "Der Brief": "Schauen Sie sich in Abschnitt 5 das Bild vom fertigen Brief an."
+ },
+ "questions": [
+  {
+   "area": "Excel",
+   "question": "Sie haben eine neue Stelle in die Liste geschrieben und starten das Programm. Es kommt kein neuer Brief. Was ist wahrscheinlich passiert?",
+   "answers": [
+    {
+     "text": "Die Liste wurde nicht gespeichert",
+     "correct": true
+    },
+    {
+     "text": "Die neue Zeile steht ganz unten in der Liste",
+     "correct": false
+    },
+    {
+     "text": "In der Liste stehen schon zu viele Firmen",
+     "correct": false
+    }
+   ],
+   "explanation": "Das Programm liest die gespeicherte Datei. Was nur auf dem Bildschirm steht, sieht es nicht.",
+   "nachlesen": "#stellen"
+  },
+  {
+   "area": "Excel",
+   "question": "In der Anzeige steht kein Name. Was tragen Sie bei Anrede, Vorname und Nachname ein?",
+   "answers": [
+    {
+     "text": "„Damen und Herren“ in das Feld Nachname",
+     "correct": false
+    },
+    {
+     "text": "Nichts, die Felder bleiben leer",
+     "correct": true
+    },
+    {
+     "text": "Den Namen der Firma",
+     "correct": false
+    }
+   ],
+   "explanation": "Sind die Felder leer, schreibt das Programm „Sehr geehrte Damen und Herren“.",
+   "nachlesen": "#stellen"
+  },
+  {
+   "area": "Excel",
+   "question": "Die Firma schreibt: „Wir haben Ihre Unterlagen bekommen.“ Welcher Status ist richtig?",
+   "answers": [
+    {
+     "text": "Einladung",
+     "correct": false
+    },
+    {
+     "text": "Zusage",
+     "correct": false
+    },
+    {
+     "text": "beworben",
+     "correct": true
+    }
+   ],
+   "explanation": "Das ist nur eine Bestätigung. Eine Einladung nennt einen Termin für ein Gespräch.",
+   "nachlesen": "#stellen"
+  },
+  {
+   "area": "Das Programm",
+   "question": "Warum starten Sie das Programm nicht direkt aus der ZIP-Datei?",
+   "answers": [
+    {
+     "text": "Es findet dann die Liste und die Vorlage nicht",
+     "correct": true
+    },
+    {
+     "text": "Windows löscht dann die ZIP-Datei",
+     "correct": false
+    },
+    {
+     "text": "Die Briefe haben dann keine gelbe Farbe",
+     "correct": false
+    }
+   ],
+   "explanation": "Programm, Liste und Vorlage müssen entpackt in einem Ordner liegen.",
+   "nachlesen": "#vorbereitung"
+  },
+  {
+   "area": "Das Programm",
+   "question": "Sie starten das Programm ein zweites Mal. Was passiert mit den Briefen, die schon fertig sind?",
+   "answers": [
+    {
+     "text": "Sie wandern in den Papierkorb",
+     "correct": false
+    },
+    {
+     "text": "Sie bleiben, wie sie sind",
+     "correct": true
+    },
+    {
+     "text": "Sie werden mit den Daten aus der Liste neu gemacht",
+     "correct": false
+    }
+   ],
+   "explanation": "Das Programm überschreibt nie einen Brief. Ihre eigenen Sätze sind sicher.",
+   "nachlesen": "#fertig"
+  },
+  {
+   "area": "Das Programm",
+   "question": "Sie möchten einen alten Brief ganz neu erstellen lassen. Was machen Sie zuerst?",
+   "answers": [
+    {
+     "text": "Den Brief leeren und wieder speichern",
+     "correct": false
+    },
+    {
+     "text": "Die ZIP-Datei noch einmal herunterladen",
+     "correct": false
+    },
+    {
+     "text": "Die alte Datei löschen oder umbenennen",
+     "correct": true
+    }
+   ],
+   "explanation": "Solange die alte Datei da ist, macht das Programm keinen neuen Brief für diese Firma und Stelle.",
+   "nachlesen": "#hilfe"
+  },
+  {
+   "area": "Sicherheit",
+   "question": "Ein blaues Fenster meldet: „Der Computer wurde durch Windows geschützt“. Was bedeutet das?",
+   "answers": [
+    {
+     "text": "Windows kennt das Programm nicht und fragt nach",
+     "correct": true
+    },
+    {
+     "text": "Auf dem PC wurde ein Virus gefunden",
+     "correct": false
+    },
+    {
+     "text": "Die Datei ist kaputt und muss neu geladen werden",
+     "correct": false
+    }
+   ],
+   "explanation": "Die Warnung kommt bei wenig bekannten Programmen. Weiter klicken Sie nur, wenn Sie der Quelle vertrauen.",
+   "nachlesen": "#programm"
+  },
+  {
+   "area": "Sicherheit",
+   "question": "Eine unbekannte Person schickt Ihnen per E-Mail „Rechnung.exe“. Was tun Sie?",
+   "answers": [
+    {
+     "text": "Öffnen und bei einer Warnung schnell schließen",
+     "correct": false
+    },
+    {
+     "text": "Nicht öffnen und die E-Mail löschen",
+     "correct": true
+    },
+    {
+     "text": "Öffnen, aber nur auf dem Kurs-PC",
+     "correct": false
+    }
+   ],
+   "explanation": "Eine echte Rechnung ist kein Programm. Dateien mit .exe aus fremden E-Mails öffnen Sie nie.",
+   "nachlesen": "#programm"
+  },
+  {
+   "area": "Der Brief",
+   "question": "Der Brief kommt aus dem Programm. Was fehlt noch?",
+   "answers": [
+    {
+     "text": "Datum und Betreff",
+     "correct": false
+    },
+    {
+     "text": "Der Gruß mit Ihrem Namen",
+     "correct": false
+    },
+    {
+     "text": "Drei bis fünf eigene Sätze",
+     "correct": true
+    }
+   ],
+   "explanation": "Datum, Betreff, Anrede und Gruß setzt das Programm ein. Den gelben Teil schreiben Sie.",
+   "nachlesen": "#fertig"
+  },
+  {
+   "area": "Der Brief",
+   "question": "Wann setzen Sie den Status auf „beworben“?",
+   "answers": [
+    {
+     "text": "Nach dem Abschicken der Bewerbung",
+     "correct": true
+    },
+    {
+     "text": "Vor dem Start des Programms",
+     "correct": false
+    },
+    {
+     "text": "Wenn die Firma geantwortet hat",
+     "correct": false
+    }
+   ],
+   "explanation": "Vor dem Start muss dort „offen“ stehen, sonst gibt es keinen Brief. Nach dem Abschicken ändern Sie den Status.",
+   "nachlesen": "#fertig"
+  }
+ ]
+}
