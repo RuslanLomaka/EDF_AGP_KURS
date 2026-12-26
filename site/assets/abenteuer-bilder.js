@@ -271,11 +271,11 @@
     const an = (x, y) => (karte[y] || '')[x] || '#';
     const boden = (x, y) => {  // which floor lies under an object: the floor of the nearest free neighbour
       const z = an(x, y);
-      if (('.,:_' + AUSSEN).includes(z)) return z;
+      if (('.,:_*' + AUSSEN).includes(z)) return z;
       if (z === 'D') return '.';
       for (const [dx, dy] of [[0, 1], [-1, 0], [1, 0], [0, -1], [-2, 0], [2, 0], [0, 2]]) {
         const n = an(x + dx, y + dy);
-        if (('.,:_' + AUSSEN).includes(n)) return n;
+        if (('.,:_*' + AUSSEN).includes(n)) return n;
       }
       return '.';
     };
@@ -286,6 +286,13 @@
         if (z === '#') {
           p(0, 0, 16, 16, mauer);
           p(0, 0, 16, 1, schatten(mauer, 1.28));
+          continue;
+        }
+        if (farben.dach && 'XEf'.includes(z)) {  // a striped tent (roof and walls)
+          p(0, 0, 16, 16, '#f3e4c4'); p(0, 0, 8, 16, farben.dach);
+          if (z === 'X') { p(7, 0, 1, 16, schatten(farben.dach, 0.8)); if (an(x, y - 1) !== 'X') p(0, 0, 16, 2, '#ffd34d'); }
+          else { if (an(x, y - 1) === 'X') { p(0, 0, 16, 2, 'rgba(36,28,51,0.35)'); p(1, 2, 6, 2, '#ffd34d'); p(9, 2, 6, 2, '#ffd34d'); } p(0, 14, 16, 2, 'rgba(36,28,51,0.25)'); }
+          if (z === 'f') { p(4, 5, 8, 7, '#3b2140'); p(5, 6, 6, 5, '#ffe9a8'); }
           continue;
         }
         if (z === 'X') {  // roof
@@ -371,6 +378,12 @@
           if (zufall(x * 3, y * 7) > 0.7) p(Math.floor(zufall(x, y) * 10) + 2, 6, 3, 1, '#625e78');
         } else if (u === 'o') {  // wooden bridge
           p(0, 0, 16, 16, '#b07a46'); [0, 5, 10, 15].forEach(dx => p(dx, 0, 1, 16, '#7d5230')); p(0, 0, 16, 2, '#8b5e3c'); p(0, 14, 16, 2, '#6b4a2f'); p(2, 6, 2, 1, '#7d5230'); p(12, 9, 2, 1, '#7d5230');
+        } else if (u === '*') {  // sawdust ring of a circus with a red rim
+          p(0, 0, 16, 16, '#e3bd7c');
+          for (let i = 0; i < 6; i++) p(Math.floor(zufall(x * 2 + i, y + i) * 14), Math.floor(zufall(y * 2 + i, x + i) * 15), 2, 1, i % 2 ? '#f0d09a' : '#c99f5c');
+          [[0, -1, 0, 0, 16, 4], [0, 1, 0, 12, 16, 4], [-1, 0, 0, 0, 4, 16], [1, 0, 12, 0, 4, 16]].forEach(([dx, dy, a, c2, br, ho]) => {
+            if (an(x + dx, y + dy) !== '*') { p(a, c2, br, ho, '#c0392b'); if (dy) p(4, c2 + 1, 5, 2, '#f7e3b0'); else p(a + 1, 5, 2, 5, '#f7e3b0'); }
+          });
         } else if (u === ',') {
           p(0, 0, 16, 16, '#e9eef1'); p(0, 0, 8, 8, '#d3dde3'); p(8, 8, 8, 8, '#d3dde3');
         } else if (u === ':') {
@@ -498,7 +511,7 @@
     return karte.map((zeile, y) => [...zeile].map((z, x) => {
       if (AUSSEN.includes(z) || 'EfZXzj'.includes(z)) return true;
       if (WAND.includes(z) || '#.,:_D'.includes(z)) return false;
-      return [[0, 1], [-1, 0], [1, 0], [0, -1], [-2, 0], [2, 0]].map(([dx, dy]) => an(x + dx, y + dy)).filter(n => ('.,:_' + AUSSEN).includes(n)).slice(0, 1).some(n => AUSSEN.includes(n));
+      return [[0, 1], [-1, 0], [1, 0], [0, -1], [-2, 0], [2, 0]].map(([dx, dy]) => an(x + dx, y + dy)).filter(n => ('.,:_*' + AUSSEN).includes(n)).slice(0, 1).some(n => AUSSEN.includes(n));
     }));
   }
 

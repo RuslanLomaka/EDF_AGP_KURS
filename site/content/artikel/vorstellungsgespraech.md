@@ -5,6 +5,8 @@ datum: "2026-11-23"
 reihenfolge: 1
 thema: "Bildung & Beruf"
 abschnittsnummern: true
+worttipps: true
+standard: "2026-12-22"
 stichwoerter:
   - Vorstellungsgespräch
   - Bewerbungsgespräch
@@ -28,6 +30,7 @@ stichwoerter:
   - Telefoninterview
   - Absage
   - Rollenspiel
+  - Spiel
   - KI
 dateien:
   - datei: materials/vorstellungsgespraech/checkliste.pdf
@@ -74,10 +77,11 @@ quelle: "Eigene Lektion auf Wunsch der Kursleitung, geprüft an Gesetzestexten u
 | 0:10 | Erlaubte und verbotene Fragen mit dem Ampel-Bild, dann Übung „Neue Fälle“. |
 | 0:25 | Geld und Regeln, Video und Telefon, Nach dem Gespräch – zügig, nur das Wichtigste. |
 | 0:40 | **Aufgabe C** (Rollenspiel zu dritt) mit Fragenkarten und Beobachtungsbogen: 3 Runden à 10 Minuten. |
-| 1:15 | Auswertung: „Was war schwer? Welche Frage nehmen Sie mit?“ Dann das Quiz. |
+| 1:15 | Auswertung: „Was war schwer? Welche Frage nehmen Sie mit?“ Dann das Quiz. Das Spiel ist Hausaufgabe oder Zusatz für Schnelle (20 Min.). |
 
 - **Wenn die Zeit knapp ist:** Video/Telefon und „Nach dem Gespräch“ zum Selbstlesen geben. **Aufgabe B** (KI) ist Hausaufgabe. **Nie streichen:** Pitch, verbotene Fragen, „Fahrtkosten vorher beantragen“.
 - **Mindestziel für alle:** einen eigenen Pitch (3 Sätze) sagen können und eine verbotene Frage erkennen.
+- **Zum Aufwärmen am 2. Termin:** der Kartenstapel „Fragen-Blitz“ (Abschnitt „Üben im Kurs“), 5 Minuten.
 - **Lotsen:** Wer schnell ist, hilft beim Pitch zuerst den anderen und spielt im Rollenspiel die Personalerin oder den Personaler.
 - **Vorher drucken:** Checkliste (1 pro Person), Arbeitsblatt (1 pro Person), Fragenkarten (1 Satz pro 3 Personen, ausschneiden), Beobachtungsbogen (3 pro Gruppe).
 - **Ohne Drucker:** Die drei Formulare (Checkliste, Arbeitsblatt, Beobachtungsbogen) gibt es auch für Handy und PC („In Google Docs speichern“ im Kasten „Vorlagen“). Google legt dann eine eigene Kopie im Drive der Person an – dafür braucht man ein Google-Konto. Die Originale im Drive-Ordner kann nur die Kursleitung ändern. Die Fragenkarten gibt es nur als PDF zum Ausschneiden.
@@ -112,7 +116,7 @@ Meistens sprechen Sie mit **1 bis 3 Personen**: zum Beispiel mit jemandem aus de
 
 Das Gespräch hat meistens diese Teile:
 
-1. **Begrüßung und Small Talk** [**Smoll**·tok]{.aussprache}: Sie begrüßen alle Personen, sagen Ihren Namen und schauen die Person an. Danach kommt oft eine leichte Frage: „Haben Sie gut hergefunden?“
+1. **Begrüßung und Small Talk** [**Smoll**·tok]{.aussprache}: Sie begrüßen alle Personen, sagen Ihren Namen und schauen die Person an. Danach kommt oft eine leichte Frage: [„Haben Sie gut hergefunden?“]{#t-hergefunden .plus art="tipp" text="Die Firma möchte keinen langen Bericht über Busse und Baustellen. Sagen Sie zum Beispiel: „Ja, danke, das ging ganz einfach.“ Und dann lächeln."}
 2. **Die Firma stellt sich vor:** Hören Sie gut zu. Sie dürfen sich Notizen machen.
 3. **Sie stellen sich vor:** „Erzählen Sie etwas über sich.“ Dafür haben Sie 1 bis 2 Minuten.
 4. **Fragen an Sie:** zu Ihrer Erfahrung, Ihren Stärken und zu Situationen bei der Arbeit.
@@ -139,7 +143,7 @@ Eine gute Vorbereitung macht ruhiger. Die **Checkliste** finden Sie [unten auf d
 - **Weg planen:** Adresse, Fahrplan, Umstiege. Planen Sie **mindestens 30 Minuten Puffer** ein.
 - **Mappe packen:** Lebenslauf [**Le**·bens·lauf]{.aussprache}, Anschreiben, Zeugnisse (als Kopie), Übersetzungen, Bescheid über die Anerkennung (falls vorhanden), Ausweis und Aufenthaltstitel [**Auf**·ent·halts·ti·tel]{.aussprache}.
 - **Notizzettel:** Ihre 3 Stärken, Ihre Fragen an die Firma, die Telefonnummer der Firma.
-- **Kleidung bereitlegen:** sauber und gepflegt, passend zum Beruf. Eine gute Regel: **etwas ordentlicher** als bei der Arbeit selbst. Fürs Büro zum Beispiel Bluse oder Hemd, fürs Lager oder Handwerk eine saubere Hose und ein ordentlicher Pullover.
+- **Kleidung bereitlegen:** sauber und gepflegt, passend zum Beruf. Eine gute Regel: **etwas ordentlicher** als bei der Arbeit selbst. [Fürs Büro]{#t-kleidung .plus art="tipp" text="Ziehen Sie die Kleidung am Tag davor einmal an und setzen Sie sich hin. So merken Sie rechtzeitig, dass ein Knopf fehlt."} zum Beispiel Bluse oder Hemd, fürs Lager oder Handwerk eine saubere Hose und ein ordentlicher Pullover.
 - **Früh schlafen** und den Wecker stellen.
 
 ### Am Tag selbst {#tag-selbst}
@@ -193,7 +197,7 @@ Diese Fragen kommen sehr oft. Tippen Sie auf eine Frage: Dann sehen Sie, **warum
 
 **Darum fragt die Firma:** Kennen Sie sich selbst? Können Sie ehrlich sein?
 
-**Tipp:** Nennen Sie **eine echte, kleine Schwäche** und sagen Sie, **was Sie dagegen tun**. Vermeiden Sie Antworten wie „Ich bin zu perfekt“ – die kennt jede Personalerin. Nennen Sie keine Schwäche, die für die Stelle sehr wichtig ist.
+**Tipp:** Nennen Sie **eine echte, kleine Schwäche** und sagen Sie, **was Sie dagegen tun**. Vermeiden Sie Antworten wie [„Ich bin zu perfekt“]{#t-perfekt .plus art="spass" text="Wer so antwortet, hat eine Schwäche schon gezeigt: Es ist nicht seine eigene Antwort. Sie steht seit vielen Jahren in jedem Ratgeber."} – die kennt jede Personalerin. Nennen Sie keine Schwäche, die für die Stelle sehr wichtig ist.
 
 **Beispiel:** „Am Telefon ist mein Deutsch noch nicht so sicher wie im Gespräch. Deshalb übe ich jede Woche Telefonate im Kurs, und ich schreibe mir wichtige Sätze auf.“
 
@@ -281,7 +285,7 @@ Diese Fragen kommen sehr oft. Tippen Sie auf eine Frage: Dann sehen Sie, **warum
 5. Frage an die Gruppe: „Bei welchem Buchstaben sollen Sie am meisten erzählen?“ – Antwort: **beim A, der Aktion.**
 :::
 
-Viele Fragen beginnen mit „Erzählen Sie von einer Situation, in der …“. Dann möchte die Firma **ein echtes Beispiel** hören. Mit der **STAR-Methode** erzählen Sie es kurz und klar:
+Viele Fragen beginnen mit „Erzählen Sie von einer Situation, in der …“. Dann möchte die Firma **ein echtes Beispiel** hören. Mit der [**STAR-Methode**]{#t-star .plus art="wissen" text="STAR kommt aus dem Englischen: situation, task, action, result. Und star heißt Stern. Das kann man sich gut merken."} erzählen Sie es kurz und klar:
 
 - **S – Situation:** Was war los? Wo und wann?
 - **T – Aufgabe** (englisch *task*): Was sollten Sie tun? Was war das Problem?
@@ -328,7 +332,7 @@ In Deutschland schützt das **Allgemeine Gleichbehandlungsgesetz (AGG)** vor **D
 ### Was tun bei einer verbotenen Frage? {#verbotene-frage}
 
 1. **Ruhig bleiben.** Sie müssen die Frage **nicht beantworten**. Sie können freundlich zurückfragen: „Ist das für die Stelle wichtig? Ich spreche gern über meine Erfahrung.“
-2. Sie dürfen auch **die Unwahrheit sagen**. Das nennt man „**Recht zur Lüge**“. Die Firma darf Ihnen deshalb später **nicht kündigen** und den Vertrag nicht anfechten. Bei **erlaubten** Fragen gilt das nicht.
+2. Sie dürfen auch **die Unwahrheit sagen**. Das nennt man [„**Recht zur Lüge**“]{#t-luege .plus art="wissen" text="Das klingt seltsam, ist aber ernst gemeint: Wer bei einer verbotenen Frage schweigt, verrät oft schon etwas. Darum darf man hier die Unwahrheit sagen. Bei erlaubten Fragen gilt das nicht."}. Die Firma darf Ihnen deshalb später **nicht kündigen** und den Vertrag nicht anfechten. Bei **erlaubten** Fragen gilt das nicht.
 3. **Aufschreiben:** Direkt nach dem Gespräch notieren Sie Datum, Uhrzeit, wer gefragt hat, die genaue Frage und wer dabei war.
 4. **Hilfe holen:** Die **Antidiskriminierungsstelle des Bundes** und viele Beratungsstellen beraten **kostenlos** (siehe Quellen).
 
@@ -340,8 +344,9 @@ In Deutschland schützt das **Allgemeine Gleichbehandlungsgesetz (AGG)** vor **D
 
 ### Fahrtkosten {#fahrtkosten}
 
+- **Fragen Sie zuerst: Zahlt die Firma?** Lädt eine Firma Sie zum Gespräch ein, muss sie normalerweise die **nötigen** Fahrtkosten bezahlen, zum Beispiel die Fahrkarte für die 2. Klasse. **Ausnahme:** Die Firma hat das vorher ausgeschlossen. Dann steht in der Anzeige oder in der Einladung zum Beispiel: „Reisekosten können wir leider nicht übernehmen.“ Ist es nicht klar, fragen Sie vor der Fahrt kurz per E-Mail. Heben Sie die Fahrkarte auf.
 - **Sind Sie bei der Agentur für Arbeit oder beim Jobcenter gemeldet?** Dann gibt es für Ihre Fahrtkosten [**Fahrt**·kos·ten]{.aussprache} oft Geld aus dem **Vermittlungsbudget** [Ver·**mitt**·lungs·bü·dschee]{.aussprache}: für Fahrkarten und, wenn nötig, eine Übernachtung. Einen festen Anspruch darauf gibt es nicht.
-- **Wichtig:** Den Antrag stellen Sie **vor** der Fahrt – für jedes Gespräch neu. Danach ist es zu spät.
+- **Wichtig:** Den Antrag stellen Sie **vor** der Fahrt – für jedes Gespräch neu. Danach ist es zu spät. Bei der Agentur für Arbeit geht das auch online.
 
 ### Gehalt {#gehalt}
 
@@ -367,7 +372,7 @@ Viele Firmen machen das erste Gespräch **per Video** oder **am Telefon**. Berei
 - **Kleidung:** wie bei einem Gespräch vor Ort.
 - **Blick:** Schauen Sie beim Sprechen **in die Kamera**, nicht auf Ihr eigenes Bild.
 - **Notizen:** Lebenslauf und Notizzettel dürfen neben dem Bildschirm liegen. Lesen Sie aber nicht ab.
-- **Am Telefon:** Stehen Sie auf und lächeln Sie – man hört es an der Stimme.
+- **Am Telefon:** [Stehen Sie auf und lächeln Sie]{#t-telefon .plus art="spass" text="Im Stehen klingt die Stimme kräftiger. Und niemand sieht, dass Sie dazu Hausschuhe tragen."} – man hört es an der Stimme.
 - **Verbindung weg?** Ruhig bleiben, sich neu einwählen oder anrufen: „Entschuldigung, die Verbindung war kurz weg.“
 
 **Vorsicht bei Ausweis und App:** Sollen Sie im Video Ihren Ausweis zeigen oder „zum Test“ ein Konto eröffnen? Dann ist es kein echtes Vorstellungsgespräch. Wie Sie falsche Angebote erkennen, üben Sie in der Lektion [Echt oder Fake?](/edv-kurs/echt-oder-fake/)
@@ -413,7 +418,75 @@ Olena Koval
 - **Ehrlich bleiben:** Übertreiben Sie Ihr Deutsch oder Ihre Erfahrung nicht. Spätestens bei der Arbeit fällt es auf.
 - **Aufenthaltstitel:** Die Frage nach der Arbeitserlaubnis [**Ar**·beits·er·laub·nis]{.aussprache} ist erlaubt. Haben Sie den Titel dabei.
 
+## Das Spiel: Zirkus Zitterbein {#spiel}
+
+<p class="zeit">20 Minuten</p>
+
+**Achtung, schwer!** Lesen Sie zuerst die Abschnitte 1 bis 10. Der Zirkus Zitterbein sucht eine neue Mitarbeiterin oder einen neuen Mitarbeiter. Drei sehr verschiedene Menschen stellen Ihnen Fragen, mitten in der Manege. Gute Antworten brauchen beim Würfeln nur kleine Zahlen, schlechte Antworten große. Das Spiel hat vier Enden. Alle Personen sind erfunden.
+
+::: notiz
+**Tipps zum Spiel**
+
+- **Ziel:** unter Druck schnell eine gute Antwort finden und verbotene Fragen erkennen.
+- **So läuft es:** zu zweit an einem Gerät. Eine Person liest die Frage laut vor. Beide einigen sich auf eine Antwort, dann wird gewürfelt. Nach jeder Runde steht da, warum die Antwort gut oder schlecht war.
+- **Was in die Mappe kommt:** Lebenslauf, Zeugnisse mit Übersetzung, Ausweispapiere, Notizzettel. Diese Dinge helfen später beim Würfeln, wenn sie zur Frage passen.
+- **Kekse:** Ein Keks kauft einen zweiten Wurf. Zwei hat man am Anfang, für jede Nebenaufgabe gibt es einen dazu. Milica sucht ihren Schlüssel, Fatou ihren Handschuh, und Tarek braucht jemanden, der Frau Krumm einen Kaffee bringt.
+- **Die Überraschung:** Der alte Mann mit dem Besen ist der Gründer vom Zirkus. Verraten Sie es nicht!
+- **Typisches Problem:** Jemand würfelt schlecht und ärgert sich. Sagen Sie: „Auch gute Bewerber haben Pech. Man darf es noch einmal versuchen.“
+- **Frage an die Gruppe:** „Der Zauberer fragt nach der Arbeitserlaubnis. Trick oder erlaubt?“ – Antwort: **erlaubt**, das muss man ehrlich beantworten.
+:::
+
+```abenteuer
+datei: vorstellungsgespraech.abenteuer.yaml
+```
+
 ## Üben im Kurs {#ueben}
+
+### Zum Aufwärmen: Fragen-Blitz {#fragen-blitz}
+
+<p class="zeit">5 Minuten</p>
+
+::: notiz
+**Tipps zum Fragen-Blitz**
+
+- **Ziel:** ohne langes Nachdenken den ersten Satz finden. Der erste Satz ist der schwerste.
+- **So läuft es:** Gruppen zu dritt, ein Handy pro Gruppe. Karte ziehen, vorlesen, 15 Sekunden denken, antworten. Dann zieht die nächste Person.
+- **Typisches Problem:** Jemand antwortet nur mit einem Wort. Die Gruppe fragt nach: „Zum Beispiel?“
+- **Frage an die Gruppe:** „Welche Karte war gemein?“ – Oft die Karte mit der Frage nach Kindern. Antwort: **Sie ist verboten, man lenkt höflich zurück zur Arbeit.**
+:::
+
+Ziehen Sie eine Karte. Sie haben **15 Sekunden** zum Nachdenken. Dann antworten Sie mit **ein oder zwei Sätzen**. Unter „Vorschlag zeigen“ finden Sie eine mögliche Antwort.
+
+```karten
+titel: "Fragen-Blitz"
+hinweis: "Karte ziehen, 15 Sekunden denken, antworten. Dann den Vorschlag ansehen."
+tipps_verdeckt: true
+karten:
+  - text: "Haben Sie gut hergefunden?"
+    tipp: "Ja, danke. Mit dem Bus war es ganz einfach."
+  - text: "Möchten Sie etwas trinken?"
+    tipp: "Gern, ein Glas Wasser, bitte."
+  - text: "Was wissen Sie über unsere Firma?"
+    tipp: "Auf Ihrer Website habe ich gelesen, dass …"
+  - text: "Nennen Sie eine Stärke."
+    tipp: "Ich bin zuverlässig. Zum Beispiel …"
+  - text: "Was können Sie noch nicht so gut?"
+    tipp: "Telefonieren auf Deutsch. Darum übe ich es jede Woche."
+  - text: "Sie waren zwei Jahre ohne Arbeit. Warum?"
+    tipp: "In dieser Zeit habe ich Deutsch gelernt und …"
+  - text: "Möchten Sie noch Kinder bekommen?"
+    tipp: "Verbotene Frage! Zum Beispiel: Ist das für die Stelle wichtig? Ich spreche gern über meine Erfahrung."
+  - text: "Können Sie auch am Samstag arbeiten?"
+    tipp: "Erlaubte Frage, bitte ehrlich antworten: Ja, das geht. Oder: Nur jeden zweiten Samstag."
+  - text: "Was möchten Sie verdienen?"
+    tipp: "Ich stelle mir etwa … Euro brutto im Monat vor."
+  - text: "Sie haben die Frage nicht verstanden. Was sagen Sie?"
+    tipp: "Entschuldigung, können Sie das bitte noch einmal sagen?"
+  - text: "Haben Sie noch Fragen an uns?"
+    tipp: "Ja, gern. Wie werde ich eingearbeitet?"
+  - text: "Wann können Sie anfangen?"
+    tipp: "Ab dem 1. Februar."
+```
 
 ### Aufgabe A: Ihr 60-Sekunden-Pitch {#pitch}
 
@@ -544,6 +617,21 @@ erklaerung: "S: Was war los? T: Was war die Aufgabe? A: Was habe ich selbst gema
 ```
 
 ```uebung
+typ: luecken
+frage: "So antworten Sie auf schwierige Fragen. Welches Wort passt?"
+text: "Meine Schwäche ist das Telefonieren. Darum [[übe]] ich es jede Woche. In der Zeit ohne Arbeit habe ich einen [[Sprachkurs]] gemacht. Ich stelle mir 2.700 Euro [[brutto]] im Monat vor. Ab dem 1. Februar kann ich [[anfangen]]. Ich habe noch eine [[Frage]]: Wie werde ich eingearbeitet?"
+ablenker: ["netto", "vermeide", "aufhören", "Urlaub"]
+erklaerung: "Zu einer Schwäche gehört immer, was Sie dagegen tun. Eine Lücke erklären Sie mit dem, was Sie gemacht haben. Über Gehalt spricht man brutto."
+```
+
+```uebung
+typ: markieren
+frage: "Herr Adler kommt zum Gespräch in ein Hotel. Vier Dinge laufen schief. Tippen Sie sie an."
+text: "Herr Adler kommt um 10:05 Uhr, der Termin war um 10 Uhr. [[Angerufen hat er nicht]]. Er begrüßt alle und sagt seinen Namen. [[Sein Handy klingelt]] zweimal. Die Chefin fragt nach seinen Stärken. Er sagt: Ich bin ruhig, auch wenn viele Gäste warten. Dann fragt sie nach seiner letzten Stelle. Er sagt: [[Mein alter Chef war dumm]]. Am Ende darf er selbst Fragen stellen. Er sagt: [[Nein, alles klar]]. Dann bedankt er sich und geht."
+erklaerung: "Wer zu spät kommt, ruft sofort an. Das Handy ist lautlos. Über alte Chefs spricht man nicht schlecht. Und eigene Fragen zeigen Interesse. Gut waren die Begrüßung, die Stärke mit Beispiel und der Dank."
+```
+
+```uebung
 typ: zuordnen
 frage: "Neue Fälle: Darf die Firma das im Vorstellungsgespräch fragen?"
 gruppen:
@@ -563,6 +651,62 @@ gruppen:
     - "Woher kommen Ihre Eltern?"
 erklaerung: "Fragen zu Ausbildung, Arbeitszeit, Deutsch und Arbeitserlaubnis sind erlaubt – die Arbeitserlaubnis muss die Firma sogar prüfen. Führerschein, passende Vorstrafen und Gesundheit nur, wenn es für die Stelle wichtig ist (Fahrer, Kasse, Küche). Kinderwunsch, Heirat, Religion (außer bei kirchlichen Arbeitgebern) und Herkunft: verboten."
 ```
+
+## KI hilft: vier fertige Prompts {#ki}
+
+Eine KI kann mit Ihnen üben, wenn niemand Zeit hat. Füllen Sie die Felder aus und kopieren Sie den Text in eine KI. Welche es gibt, steht in der Lektion [KI-Spielplatz](/edv-kurs/ki-spielplatz/#werkzeuge). Das ganze Gespräch mit der KI üben Sie in [Aufgabe B](#ki-training).
+
+::: notiz
+**Tipps zu den Prompts**
+
+- **Ziel:** Jede Person nimmt einen Prompt mit, der zu ihrer eigenen Sorge passt.
+- **So läuft es:** Alle lesen nur die vier Überschriften. Frage: „Welcher Satz könnte von Ihnen sein?“ Dann 10 Minuten allein arbeiten.
+- **Typisches Problem:** Die Antwort der KI klingt zu perfekt. Sagen Sie: „Streichen Sie jeden Satz, den Sie nicht laut sagen würden.“
+- **Frage an die Gruppe:** „Was müssen Sie prüfen, bevor Sie einen Satz von der KI benutzen?“ – Antwort: **Stimmt er? Ist das wirklich mein Leben?**
+:::
+
+::: achtung
+**Bevor Sie eine KI benutzen**
+
+- Geben Sie **keine** persönlichen Daten ein: keinen Namen, keine Adresse, keine Fotos von Zeugnissen oder vom Aufenthaltstitel, nichts über Krankheiten.
+- Schreiben Sie nicht den Namen Ihrer alten Firma, sondern zum Beispiel „ein Supermarkt“.
+- Die KI kann sich irren. **Rechte, Fristen und Löhne** prüfen Sie immer auf offiziellen Seiten ([Quellen](#quellen)).
+- Lernen Sie nichts auswendig, was nicht stimmt. Im Gespräch fragt die Firma nach.
+:::
+
+### „Ich weiß nicht, was ich über mich sagen soll.“ {#ki-pitch}
+
+::: prompt
+Ich lerne Deutsch (Niveau B1) und habe bald ein Vorstellungsgespräch als [Beruf]. Hilf mir, mich in 60 Sekunden vorzustellen. Stelle mir dafür nacheinander fünf einfache Fragen: Was mache ich heute? Was habe ich früher gemacht? Was kann ich gut? Welches Beispiel habe ich dafür? Was ist mein Ziel? Warte nach jeder Frage auf meine Antwort. Schreibe dann aus meinen Antworten höchstens acht kurze Sätze, die ich gut laut sprechen kann. Erfinde nichts dazu. Wenn etwas fehlt, frage nach.
+:::
+
+### „Ich habe eine Lücke im Lebenslauf und schäme mich.“ {#ki-luecke}
+
+::: prompt
+In meinem Lebenslauf gibt es eine Lücke von [wie lange? z. B. zwei Jahre]. In dieser Zeit habe ich [was? z. B. Deutsch gelernt]. Ich habe bald ein Vorstellungsgespräch in Deutschland und spreche Deutsch auf Niveau B1. Schreibe mir drei verschiedene Antworten mit je zwei oder drei Sätzen: ehrlich, ruhig und ohne Entschuldigung. Sage mir danach, was ich nicht erzählen muss, weil es privat ist. Erfinde nichts. Spiel dann die Personalerin und stelle mir zwei Nachfragen dazu, eine nach der anderen.
+:::
+
+### „Ich verstehe die Stellenanzeige nicht ganz.“ {#ki-anzeige}
+
+::: prompt
+Hier ist eine Stellenanzeige: [Text der Anzeige, ohne Namen und Telefonnummern]. Erkläre sie mir in einfachem Deutsch (Niveau B1). Mach eine Tabelle mit drei Spalten: Was muss ich können? Was ist nur gewünscht? Welche Frage kann die Firma dazu im Gespräch stellen? Erkläre schwierige Wörter kurz in [meine Sprache]. Schreibe am Ende drei gute Fragen, die ich selbst stellen kann. Benutze nur, was in der Anzeige steht. Wenn dort etwas fehlt, zum Beispiel der Lohn, sag mir das.
+:::
+
+### „Ich habe schon drei Absagen bekommen.“ {#ki-absage}
+
+::: prompt
+Ich habe nach einem Vorstellungsgespräch als [Beruf] eine Absage bekommen. Ich lerne Deutsch (Niveau B1). Diese Frage war schwer für mich: [die Frage]. Das habe ich geantwortet: [Ihre Antwort in Stichworten]. Sage mir freundlich und ehrlich, was an der Antwort gut war und was ich besser machen kann. Schreibe eine kürzere, klarere Antwort mit denselben Tatsachen. Mach dann einen kleinen Plan für die nächsten drei Tage, jeden Tag 15 Minuten Üben. Schreibe auch eine höfliche E-Mail mit drei Sätzen, in der ich die Firma um einen Tipp bitte. Du kennst den Grund für die Absage nicht. Sag das ehrlich und rate nicht.
+:::
+
+::: info
+**Diese Menschen helfen ohne KI**
+
+- **Agentur für Arbeit oder Jobcenter:** Bitten Sie Ihre Beraterin oder Ihren Berater, ein Gespräch mit Ihnen zu üben. [Kontakt zur Agentur für Arbeit](https://www.arbeitsagentur.de/kontakt)
+- **Migrationsberatung:** kostenlos, für Erwachsene ab 27 Jahren, auch online und in vielen Sprachen. [migrationsberatung.de](https://www.migrationsberatung.de)
+- **Unter 27 Jahren:** [Jugendmigrationsdienste](https://www.jugendmigrationsdienste.de) helfen auch bei der Bewerbung, kostenlos.
+- **Diskriminierung im Gespräch:** Die [Antidiskriminierungsstelle des Bundes](https://www.antidiskriminierungsstelle.gov.de/DE/ueber-diskriminierung/lebensbereiche/arbeitsleben/arbeitsleben-node.html) berät kostenlos.
+- **Ihr Kurs:** Fragen Sie jemanden, der schon in Deutschland arbeitet: „Kannst du mir zehn Minuten Fragen stellen?“
+:::
 
 ## Wörter {#woerter}
 
@@ -686,7 +830,7 @@ Die Frage ist **verboten**. Sie müssen **nicht antworten** und dürfen sogar **
 <details>
 <summary>Wann beantragen Sie Fahrtkosten bei der Agentur für Arbeit oder beim Jobcenter?</summary>
 
-**Vor** der Fahrt zum Gespräch – und für **jedes** Gespräch neu. Nachträglich wird nichts bezahlt.
+**Vor** der Fahrt zum Gespräch – und für **jedes** Gespräch neu. Nachträglich wird nichts bezahlt. Fragen Sie aber zuerst die Firma: Oft muss sie die Fahrkarte bezahlen, wenn sie es nicht vorher ausgeschlossen hat.
 
 </details>
 
@@ -708,6 +852,7 @@ Nicht persönlich nehmen, aus dem Gespräch **lernen** (Notizen) und höflich na
 - [Bundestag beschließt längere Frist im AGG, Dezember 2026](https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/agg-reform-bundestag-schutz-diskriminierung-fristen-ki-2026-12-18) (beck-aktuell)
 - [§ 4a AufenthG – Arbeitgeber prüfen die Erlaubnis zur Arbeit](https://www.gesetze-im-internet.de/aufenthg_2004/__4a.html)
 - [Vermittlungsbudget – Fahrtkosten vor dem Gespräch beantragen](https://www.arbeitsagentur.de/vermittlungsbudget) (Bundesagentur für Arbeit) und [§ 44 SGB III](https://www.gesetze-im-internet.de/sgb_3/__44.html)
+- [Bewerbung: Diese Kosten werden erstattet](https://www.igmetall.de/service/ratgeber/bewerbung-diese-kosten-werden-erstattet) (IG Metall) und [§ 670 BGB](https://www.gesetze-im-internet.de/bgb/__670.html)
 - [§ 159 SGB III – Sperrzeit, auch wenn ein Vorstellungsgespräch verhindert wird](https://www.gesetze-im-internet.de/sgb_3/__159.html)
 - [Förderung einer Probearbeit – vorher genehmigen lassen](https://www.arbeitsagentur.de/vor-ort/datei/flyer-foerderung-probearbeit_ba211642.pdf) (Bundesagentur für Arbeit)
 - [Entgeltatlas – Löhne nach Beruf und Region](https://web.arbeitsagentur.de/entgeltatlas/) (Bundesagentur für Arbeit)

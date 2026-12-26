@@ -1,0 +1,194 @@
+# Translations of vorstellungsgespraech.md, made by computer. The German text is the original.
+# kurz: one line per point of "Kurz gesagt". plus: the tips with a star. spiel: per scene of the game [task, rule, phrase].
+uk:
+  kurz:
+    - "Співбесіда триває зазвичай від 30 до 60 хвилин і має переважно 6 частин – від привітання до завершення."
+    - "Більшість запитань можна відпрацювати заздалегідь: «Розкажіть щось про себе», сильні та слабкі сторони, «Чому саме ми?»."
+    - "Наводьте приклади зі своєї роботи – найкраще за методом STAR."
+    - "На заборонені запитання (наприклад, про вагітність, бажання мати дітей чи релігію) Ви не мусите відповідати – і навіть не мусите відповідати правду."
+    - "Витрати на дорогу завжди заявляйте в агентстві зайнятості або джобцентрі до співбесіди. Хто зазнав дискримінації, має (станом на грудень 2026) лише 2 місяці, щоб письмово поскаржитися."
+  plus:
+    t-hergefunden: "Фірма не чекає довгої розповіді про автобуси й ремонт доріг. Скажіть, наприклад: «Так, дякую, це було дуже просто». І усміхніться."
+    t-kleidung: "Приміряйте одяг напередодні й сядьте в ньому. Так Ви вчасно помітите, що бракує ґудзика."
+    t-perfekt: "Хто так відповідає, одну слабкість уже показав: це не його власна відповідь. Вона вже багато років є в кожному пораднику."
+    t-star: "STAR походить з англійської: situation, task, action, result. А star означає «зірка». Так легко запам’ятати."
+    t-luege: "Звучить дивно, але це серйозно: хто мовчить на заборонене запитання, часто вже щось видає. Тому тут можна сказати неправду. Для дозволених запитань це не діє."
+    t-telefon: "Стоячи голос звучить сильніше. І ніхто не бачить, що Ви в домашніх капцях."
+  spiel:
+    start: ["Цирк «Zitterbein» шукає людину на касу, склад і попкорн. Вас запросили! Троє людей ставлять Вам запитання, і то посеред арени. При цьому Ви кидаєте кубик із 20 гранями. Обережно, гра складна: для добрих відповідей досить малих чисел, для поганих потрібні великі."]
+    "fahrt": ["Завтра о 9-й у Вас співбесіда в цирку «Zitterbein». Еміль прочитав Ваше запрошення. Поговоріть із ним.", "Витрати на дорогу заявляйте завжди до поїздки, на кожну співбесіду окремо. Потім грошей уже не дадуть.", "У мене співбесіда, і я хочу подати заяву на оплату дороги."]
+    "mappe": ["Тепер складіть папку на завтра. Еміль Вам допомагає, на жаль, по-своєму.", "У папку кладуть резюме, свідоцтва з перекладом, документи, що посвідчують особу, й аркуш із нотатками.", "Усі документи в мене із собою."]
+    "pforte": ["Ще десять хвилин! Перед шатром старий чоловік підмітає доріжку. Він стоїть просто перед Вами.", "Приходьте приблизно на десять хвилин раніше й будьте привітні з усіма, також із вахтером і прибиральниками.", "Доброго ранку, о дев’ятій у мене співбесіда."]
+    "bruno": ["На арені чекає Бруно Кесслер. Він начальник відділу кадрів. І приборкувач левів. Підійдіть до нього.", "До кожної сильної сторони – приклад, до кожної слабкої – план. І про колишніх начальників не говорять погано.", "Моя слабка сторона – розмови телефоном. Тому я тренуюся щотижня."]
+    "gehalt": ["Край арени рахує пані Крумм. Вона махає Вам калькулятором.", "Дізнайтеся заздалегідь про зарплати в Entgeltatlas. Тоді назвіть суму або невеликий діапазон, брутто.", "Я очікую приблизно 2700 євро брутто на місяць."]
+    "neugierini": ["Грім, дим: з’являється Великий Нойґ’єріні. Він хоче знати про Вас усе. Справді все.", "На запитання про роботу відповідайте чесно. На запитання про дітей, релігію чи походження відповідати не обов’язково.", "Чи це важливо для цієї посади? Я радо розповім про свій досвід."]
+    "finale": ["Барабанний дріб! На арені стоїть сама директорка. Тепер усе серйозно.", "Сьогодні, раніше, мета: так Ви розповідаєте про себе. Перепитуйте, якщо чогось не зрозуміли. І наприкінці поставте власні запитання.", "Так, у мене є ще одне запитання: як мене вводитимуть у роботу?"]
+    "danach": ["Готово! Надворі вечір. Старий чоловік усе ще підмітає. Він хоче Вам щось сказати.", "Після співбесіди зробіть нотатки й коротко подякуйте електронною поштою. Приблизно через тиждень ввічливо запитайте про відповідь.", "Щиро дякую за приємну розмову."]
+ar:
+  kurz:
+    - "تستغرق مقابلة العمل غالبًا من 30 إلى 60 دقيقة، وتتكوّن عادةً من 6 أجزاء، من التحية إلى الختام."
+    - "معظم الأسئلة يمكن التدرّب عليها مسبقًا: «حدّثنا عن نفسك»، نقاط القوة، نقاط الضعف، «لماذا نحن؟»."
+    - "اذكر أمثلة من عملك، والأفضل بطريقة STAR."
+    - "الأسئلة الممنوعة (مثلًا عن الحمل أو الرغبة في الإنجاب أو الدين) لستَ مضطرًا للإجابة عنها، ولا حتى للإجابة بصدق."
+    - "اطلب تكاليف السفر من وكالة العمل أو من الجوب سنتر دائمًا قبل المقابلة. ومن يشعر بأنه تعرّض للتمييز فلديه (حتى ديسمبر 2026) شهران فقط لتقديم شكوى مكتوبة."
+  plus:
+    t-hergefunden: "الشركة لا تريد تقريرًا طويلًا عن الحافلات وأعمال الطرق. قل مثلًا: «نعم، شكرًا، كان الأمر سهلًا جدًا». ثم ابتسم."
+    t-kleidung: "جرّب الملابس في اليوم السابق واجلس بها. هكذا تلاحظ في الوقت المناسب أن زرًّا ناقص."
+    t-perfekt: "من يجيب هكذا فقد كشف نقطة ضعف بالفعل: هذه ليست إجابته هو. إنها موجودة في كل كتب النصائح منذ سنوات طويلة."
+    t-star: "كلمة STAR من الإنجليزية: situation, task, action, result. و star تعني نجمة. هكذا يسهل تذكّرها."
+    t-luege: "يبدو هذا غريبًا، لكنه جدّي: من يسكت عند سؤال ممنوع يكشف غالبًا شيئًا بسكوته. لذلك يجوز هنا قول غير الحقيقة. أما في الأسئلة المسموحة فلا ينطبق ذلك."
+    t-telefon: "عند الوقوف يبدو الصوت أقوى. ولا أحد يرى أنك تلبس خُفّ المنزل."
+  spiel:
+    start: ["سيرك «Zitterbein» يبحث عن شخص للصندوق والمخزن والفشار. لديك دعوة! ثلاثة أشخاص يطرحون عليك الأسئلة، وفي وسط الحلبة تحديدًا. وأنت ترمي نردًا له 20 وجهًا. انتبه، اللعبة صعبة: الإجابات الجيدة تكفيها أرقام صغيرة، والسيئة تحتاج إلى أرقام كبيرة."]
+    "fahrt": ["غدًا الساعة 9 مقابلتك في سيرك «Zitterbein». إميل قرأ دعوتك. تحدّث معه.", "اطلب تكاليف السفر دائمًا قبل السفر، ولكل مقابلة من جديد. بعد ذلك لا يوجد مال.", "لديّ مقابلة عمل وأريد طلب تكاليف السفر."]
+    "mappe": ["الآن جهّز ملفك للغد. إميل يساعدك، للأسف على طريقته.", "في الملف: السيرة الذاتية، والشهادات مع الترجمة، والأوراق الثبوتية، وورقة ملاحظات.", "معي كل الأوراق."]
+    "pforte": ["بقيت عشر دقائق! أمام الخيمة رجل عجوز يكنس الطريق. إنه يقف أمامك تمامًا.", "احضر قبل الموعد بعشر دقائق تقريبًا وكن لطيفًا مع الجميع، أيضًا مع موظف البوابة وعمال التنظيف.", "صباح الخير، لديّ مقابلة عمل الساعة التاسعة."]
+    "bruno": ["في الحلبة ينتظر برونو كسلر. إنه مدير الموظفين. ومدرّب أسود. اذهب إليه.", "لكل نقطة قوة مثال، ولكل نقطة ضعف خطة. ولا نتحدث بسوء عن المديرين السابقين.", "من نقاط ضعفي التحدث بالهاتف. لذلك أتدرّب عليه كل أسبوع."]
+    "gehalt": ["على حافة الحلبة تحسب السيدة كروم. إنها تلوّح لك بآلة حاسبة.", "ابحث مسبقًا في Entgeltatlas. ثم اذكر مبلغًا أو نطاقًا صغيرًا، إجماليًا (brutto).", "أتوقع حوالي 2700 يورو إجماليًا في الشهر."]
+    "neugierini": ["انفجار ودخان: يظهر «نويغيريني العظيم». يريد أن يعرف كل شيء عنك. كل شيء حقًا.", "الأسئلة عن العمل تجيب عنها بصدق. أما الأسئلة عن الأطفال أو الدين أو الأصل فلستَ مضطرًا للإجابة عنها.", "هل هذا مهم للوظيفة؟ يسعدني أن أتحدث عن خبرتي."]
+    "finale": ["قرع طبول! المديرة نفسها تقف في الحلبة. الآن أصبح الأمر جدّيًا.", "اليوم، سابقًا، الهدف: هكذا تعرّف بنفسك. اسأل إذا لم تفهم شيئًا. واطرح في النهاية أسئلتك أنت.", "نعم، لديّ سؤال آخر: كيف سيتم تدريبي على العمل؟"]
+    "danach": ["انتهينا! حلّ المساء في الخارج. الرجل العجوز ما زال يكنس. يريد أن يقول لك شيئًا.", "بعد المقابلة اكتب ملاحظات واشكرهم باختصار بالبريد الإلكتروني. وبعد حوالي أسبوع اسأل بلطف عن الجواب.", "شكرًا جزيلًا على المحادثة اللطيفة."]
+fa:
+  kurz:
+    - "مصاحبه‌ی شغلی اغلب ۳۰ تا ۶۰ دقیقه طول می‌کشد و معمولاً ۶ بخش دارد، از سلام تا پایان."
+    - "بیشتر سؤال‌ها را می‌شود از قبل تمرین کرد: «کمی از خودتان بگویید»، نقاط قوت، نقاط ضعف، «چرا ما؟»."
+    - "از کار خود مثال بیاورید، بهتر از همه با روش STAR."
+    - "به سؤال‌های ممنوع (مثلاً درباره‌ی بارداری، تمایل به بچه‌دار شدن یا دین) لازم نیست جواب بدهید، و لازم نیست جوابتان راست باشد."
+    - "هزینه‌ی سفر را همیشه پیش از مصاحبه از اداره‌ی کار یا جاب‌سنتر درخواست کنید. کسی که احساس تبعیض می‌کند (تا دسامبر ۲۰۲۶) فقط ۲ ماه وقت دارد کتبی شکایت کند."
+  plus:
+    t-hergefunden: "شرکت گزارش طولانی درباره‌ی اتوبوس و تعمیر خیابان نمی‌خواهد. مثلاً بگویید: «بله، ممنون، خیلی راحت بود.» و لبخند بزنید."
+    t-kleidung: "روز قبل لباس را یک بار بپوشید و بنشینید. این‌طوری به‌موقع متوجه می‌شوید که یک دکمه افتاده است."
+    t-perfekt: "کسی که این‌طور جواب می‌دهد، یک ضعف را همان‌جا نشان داده است: این جواب خودش نیست. سال‌هاست که در همه‌ی کتاب‌های راهنما هست."
+    t-star: "STAR از انگلیسی می‌آید: situation, task, action, result. و star یعنی ستاره. این‌طوری راحت در یاد می‌ماند."
+    t-luege: "عجیب به نظر می‌رسد، ولی جدی است: کسی که در برابر سؤال ممنوع سکوت می‌کند، اغلب با سکوتش چیزی را لو می‌دهد. برای همین اینجا اجازه دارید حقیقت را نگویید. برای سؤال‌های مجاز این‌طور نیست."
+    t-telefon: "ایستاده صدا قوی‌تر است. و هیچ‌کس نمی‌بیند که دمپایی به پا دارید."
+  spiel:
+    start: ["سیرک «Zitterbein» کسی را برای صندوق، انبار و پاپ‌کورن می‌خواهد. شما دعوت شده‌اید! سه نفر از شما سؤال می‌پرسند، آن هم وسط میدان سیرک. شما با تاسی با ۲۰ وجه تاس می‌ریزید. مراقب باشید، بازی سخت است: جواب خوب با عدد کوچک هم موفق می‌شود، جواب بد عدد بزرگ لازم دارد."]
+    "fahrt": ["فردا ساعت ۹ مصاحبه‌ی شما در سیرک «Zitterbein» است. امیل دعوت‌نامه‌ی شما را خوانده است. با او صحبت کنید.", "هزینه‌ی سفر را همیشه پیش از سفر درخواست کنید، برای هر مصاحبه دوباره. بعد از آن دیگر پولی نیست.", "من مصاحبه‌ی شغلی دارم و می‌خواهم هزینه‌ی سفر را درخواست کنم."]
+    "mappe": ["حالا پوشه‌ی فردا را آماده کنید. امیل کمک می‌کند، متأسفانه به روش خودش.", "در پوشه رزومه، مدارک با ترجمه، مدارک شناسایی و برگه‌ی یادداشت می‌گذارید.", "همه‌ی مدارک همراهم است."]
+    "pforte": ["هنوز ده دقیقه مانده! جلوی چادر پیرمردی راه را جارو می‌کند. درست روبه‌روی شما ایستاده است.", "حدود ده دقیقه زودتر برسید و با همه مهربان باشید، با نگهبان و نظافتچی هم.", "صبح بخیر، ساعت نه مصاحبه‌ی شغلی دارم."]
+    "bruno": ["در میدان سیرک برونو کسلر منتظر است. او رئیس کارگزینی است. و مربی شیر. پیش او بروید.", "هر نقطه‌ی قوت یک مثال می‌خواهد و هر نقطه‌ی ضعف یک برنامه. و از رئیس‌های قبلی بد نمی‌گوییم.", "یکی از ضعف‌های من تلفنی حرف زدن است. برای همین هر هفته تمرین می‌کنم."]
+    "gehalt": ["کنار میدان خانم کروم حساب می‌کند. با ماشین‌حساب برای شما دست تکان می‌دهد.", "پیش از آن در Entgeltatlas نگاه کنید. بعد یک مبلغ یا یک بازه‌ی کوچک بگویید، ناخالص (brutto).", "انتظار من حدود ۲۷۰۰ یوروی ناخالص در ماه است."]
+    "neugierini": ["صدای انفجار و دود: «نویگیرینی بزرگ» ظاهر می‌شود. می‌خواهد همه‌چیز را درباره‌ی شما بداند. واقعاً همه‌چیز.", "به سؤال‌های مربوط به کار راست جواب بدهید. به سؤال درباره‌ی بچه، دین یا اصلیت لازم نیست جواب بدهید.", "آیا این برای کار مهم است؟ با کمال میل از تجربه‌ام می‌گویم."]
+    "finale": ["صدای طبل! خود خانم مدیر در میدان ایستاده است. حالا جدی می‌شود.", "امروز، گذشته، هدف: این‌طور خودتان را معرفی کنید. اگر چیزی را نفهمیدید، بپرسید. و در پایان خودتان هم سؤال کنید.", "بله، یک سؤال دیگر دارم: چطور کار را به من یاد می‌دهند؟"]
+    "danach": ["تمام شد! بیرون شب شده است. پیرمرد هنوز جارو می‌کند. می‌خواهد چیزی به شما بگوید.", "بعد از مصاحبه یادداشت بردارید و کوتاه با ایمیل تشکر کنید. حدود یک هفته بعد مؤدبانه پیگیری کنید.", "از گفت‌وگوی دوستانه خیلی ممنونم."]
+tr:
+  kurz:
+    - "Bir iş görüşmesi genellikle 30 ila 60 dakika sürer ve çoğu zaman 6 bölümden oluşur: selamlaşmadan kapanışa kadar."
+    - "Soruların çoğu önceden çalışılabilir: “Biraz kendinizden bahsedin”, güçlü yönler, zayıf yönler, “Neden biz?”."
+    - "İşinizden örnekler anlatın, en iyisi STAR yöntemiyle."
+    - "Yasak sorulara (örneğin hamilelik, çocuk isteği veya din hakkında) cevap vermek zorunda değilsiniz, doğru cevap vermek zorunda da değilsiniz."
+    - "Yol masraflarını iş kurumundan veya Jobcenter’dan her zaman görüşmeden önce isteyin. Ayrımcılığa uğradığını düşünenlerin (Aralık 2026 itibarıyla) yazılı şikâyet için yalnızca 2 ayı vardır."
+  plus:
+    t-hergefunden: "Firma, otobüsler ve yol çalışmaları hakkında uzun bir rapor istemez. Örneğin şöyle deyin: “Evet, teşekkürler, çok kolay oldu.” Sonra gülümseyin."
+    t-kleidung: "Kıyafeti bir gün önce giyin ve bir kez oturun. Böylece bir düğmenin eksik olduğunu zamanında fark edersiniz."
+    t-perfekt: "Böyle cevap veren bir zayıflığını zaten göstermiştir: Bu kendi cevabı değildir. Yıllardır her öneri kitabında yazar."
+    t-star: "STAR İngilizceden gelir: situation, task, action, result. Star ise yıldız demektir. Böyle akılda kolay kalır."
+    t-luege: "Kulağa tuhaf gelir ama ciddidir: Yasak bir soruda susan kişi çoğu zaman zaten bir şey belli eder. Bu yüzden burada doğruyu söylememek serbesttir. İzin verilen sorularda bu geçerli değildir."
+    t-telefon: "Ayaktayken ses daha güçlü çıkar. Üstelik ev terliği giydiğinizi kimse görmez."
+  spiel:
+    start: ["Zitterbein Sirki kasa, depo ve patlamış mısır için birini arıyor. Siz davetlisiniz! Üç kişi size soru soruyor, hem de tam sahnenin ortasında. Bu sırada 20 yüzlü bir zar atıyorsunuz. Dikkat, oyun zor: İyi cevaplara küçük sayılar yeter, kötü cevaplara büyük sayılar gerekir."]
+    "fahrt": ["Yarın saat 9’da Zitterbein Sirki’nde görüşmeniz var. Emil davetinizi okudu. Onunla konuşun.", "Yol masraflarını her zaman yolculuktan önce ve her görüşme için yeniden isteyin. Sonradan para verilmez.", "Bir iş görüşmem var ve yol masrafları için başvurmak istiyorum."]
+    "mappe": ["Şimdi yarın için dosyanızı hazırlayın. Emil yardım ediyor, ne yazık ki kendi tarzında.", "Dosyaya özgeçmiş, çevirisiyle birlikte belgeler, kimlik belgeleri ve bir not kâğıdı konur.", "Bütün belgelerim yanımda."]
+    "pforte": ["Daha on dakika var! Çadırın önünde yaşlı bir adam yolu süpürüyor. Tam önünüzde duruyor.", "Yaklaşık on dakika erken gelin ve herkese nazik davranın, kapıdaki görevliye ve temizlik yapanlara da.", "Günaydın, saat dokuzda iş görüşmem var."]
+    "bruno": ["Sahnede Bruno Kessler bekliyor. Kendisi personel müdürü. Ve aslan terbiyecisi. Yanına gidin.", "Her güçlü yönün bir örneği, her zayıf yönün bir planı olmalı. Eski müdürler hakkında kötü konuşulmaz.", "Zayıf yönlerimden biri telefonda konuşmak. Bu yüzden her hafta alıştırma yapıyorum."]
+    "gehalt": ["Sahnenin kenarında Bayan Krumm hesap yapıyor. Size hesap makinesiyle el sallıyor.", "Önceden Entgeltatlas’a bakın. Sonra bir tutar veya küçük bir aralık söyleyin, brüt olarak.", "Aylık yaklaşık 2.700 euro brüt düşünüyorum."]
+    "neugierini": ["Bir patlama, duman: Büyük Neugierini ortaya çıkıyor. Hakkınızda her şeyi bilmek istiyor. Gerçekten her şeyi.", "İşle ilgili sorulara dürüst cevap verin. Çocuk, din veya köken sorularına cevap vermek zorunda değilsiniz.", "Bu, iş için önemli mi? Size deneyimimi seve seve anlatırım."]
+    "finale": ["Trampet sesleri! Müdürün kendisi sahnede duruyor. Şimdi iş ciddi.", "Bugün, eskiden, hedef: Kendinizi böyle tanıtın. Bir şeyi anlamazsanız sorun. Sonunda da kendi sorularınızı sorun.", "Evet, bir sorum daha var: İşe alıştırma nasıl yapılıyor?"]
+    "danach": ["Başardınız! Dışarıda akşam oldu. Yaşlı adam hâlâ süpürüyor. Size bir şey söylemek istiyor.", "Görüşmeden sonra not alın ve kısa bir e-postayla teşekkür edin. Yaklaşık bir hafta sonra nazikçe sorun.", "Bu güzel görüşme için çok teşekkür ederim."]
+bg:
+  kurz:
+    - "Интервюто за работа трае често от 30 до 60 минути и обикновено има 6 части – от поздрава до края."
+    - "Повечето въпроси можете да упражните предварително: „Разкажете нещо за себе си“, силни страни, слаби страни, „Защо точно ние?“."
+    - "Давайте примери от работата си – най-добре с метода STAR."
+    - "На забранени въпроси (например за бременност, желание за деца или религия) не сте длъжни да отговаряте – и не сте длъжни да казвате истината."
+    - "Искайте пътните разходи от бюрото по труда или Jobcenter винаги преди интервюто. Който се чувства дискриминиран, има (към декември 2026) само 2 месеца, за да се оплаче писмено."
+  plus:
+    t-hergefunden: "Фирмата не иска дълъг разказ за автобуси и ремонти. Кажете например: „Да, благодаря, беше съвсем лесно.“ И се усмихнете."
+    t-kleidung: "Облечете дрехите предния ден и седнете с тях. Така ще забележите навреме, че липсва копче."
+    t-perfekt: "Който отговаря така, вече е показал една слабост: това не е негов собствен отговор. От много години го пише във всеки наръчник."
+    t-star: "STAR идва от английски: situation, task, action, result. А star означава звезда. Така се помни лесно."
+    t-luege: "Звучи странно, но е сериозно: който мълчи при забранен въпрос, често вече издава нещо. Затова тук може да не казвате истината. При разрешени въпроси това не важи."
+    t-telefon: "Когато сте прави, гласът звучи по-силно. И никой не вижда, че сте по домашни чехли."
+  spiel:
+    start: ["Цирк „Zitterbein“ търси човек за касата, склада и пуканките. Имате покана! Трима души Ви задават въпроси, и то насред манежа. При това хвърляте зар с 20 страни. Внимание, играта е трудна: за добрите отговори стигат малки числа, за лошите трябват големи."]
+    "fahrt": ["Утре в 9 часа е интервюто Ви в цирк „Zitterbein“. Емил е прочел поканата Ви. Говорете с него.", "Искайте пътните разходи винаги преди пътуването, за всяко интервю отново. След това пари няма.", "Имам интервю за работа и искам да заявя пътни разходи."]
+    "mappe": ["Сега пригответе папката си за утре. Емил Ви помага, за съжаление по своя начин.", "В папката слагате автобиография, свидетелства с превод, документи за самоличност и лист с бележки.", "Всички документи са у мен."]
+    "pforte": ["Още десет минути! Пред шатрата стар мъж мете пътеката. Той стои точно пред Вас.", "Елате около десет минути по-рано и бъдете любезни с всички, също на портала и с чистачите.", "Добро утро, в девет часа имам интервю за работа."]
+    "bruno": ["На манежа чака Бруно Кеслер. Той е началник „Личен състав“. И дресьор на лъвове. Отидете при него.", "Към всяка силна страна има пример, към всяка слаба – план. И за старите шефове не се говори лошо.", "Моя слаба страна са телефонните разговори. Затова ги упражнявам всяка седмица."]
+    "gehalt": ["В края на манежа госпожа Крум смята. Маха Ви с калкулатор.", "Проверете предварително в Entgeltatlas. После кажете сума или малък диапазон, бруто.", "Представям си около 2700 евро бруто на месец."]
+    "neugierini": ["Гръм и дим: появява се Великият Нойгирини. Иска да знае всичко за Вас. Наистина всичко.", "На въпроси за работата отговаряте честно. На въпроси за деца, религия или произход не сте длъжни да отговаряте.", "Важно ли е това за мястото? С удоволствие ще разкажа за опита си."]
+    "finale": ["Барабани! Самата директорка стои на манежа. Сега става сериозно.", "Днес, преди, цел: така се представяте. Питайте, ако не разбирате нещо. И накрая задайте свои въпроси.", "Да, имам още един въпрос: как ще бъда въведен(а) в работата?"]
+    "danach": ["Готово! Навън е вечер. Старият мъж още мете. Иска да Ви каже нещо.", "След интервюто си водете бележки и благодарете кратко по имейл. След около седмица попитайте любезно.", "Много благодаря за приятния разговор."]
+ro:
+  kurz:
+    - "Un interviu de angajare durează adesea între 30 și 60 de minute și are de obicei 6 părți – de la salut până la încheiere."
+    - "Cele mai multe întrebări se pot exersa dinainte: „Povestiți ceva despre dumneavoastră”, puncte forte, puncte slabe, „De ce noi?”."
+    - "Dați exemple din munca dumneavoastră – cel mai bine cu metoda STAR."
+    - "La întrebările interzise (de exemplu despre sarcină, dorința de a avea copii sau religie) nu trebuie să răspundeți – și nici nu trebuie să spuneți adevărul."
+    - "Cereți cheltuielile de transport la agenția de muncă sau la Jobcenter întotdeauna înainte de interviu. Cine se simte discriminat are (situația din decembrie 2026) doar 2 luni pentru a se plânge în scris."
+  plus:
+    t-hergefunden: "Firma nu vrea un raport lung despre autobuze și șantiere. Spuneți de exemplu: „Da, mulțumesc, a fost foarte simplu.” Și zâmbiți."
+    t-kleidung: "Îmbrăcați hainele cu o zi înainte și așezați-vă o dată. Așa observați la timp că lipsește un nasture."
+    t-perfekt: "Cine răspunde așa a arătat deja un punct slab: nu este răspunsul lui. De mulți ani se găsește în orice ghid."
+    t-star: "STAR vine din engleză: situation, task, action, result. Iar star înseamnă stea. Așa se ține minte ușor."
+    t-luege: "Sună ciudat, dar este serios: cine tace la o întrebare interzisă trădează adesea ceva. De aceea aici aveți voie să nu spuneți adevărul. La întrebările permise nu este valabil."
+    t-telefon: "Când stați în picioare, vocea sună mai puternic. Și nimeni nu vede că purtați papuci de casă."
+  spiel:
+    start: ["Circul Zitterbein caută pe cineva pentru casă, depozit și popcorn. Aveți o invitație! Trei oameni vă pun întrebări, chiar în mijlocul arenei. În același timp aruncați un zar cu 20 de fețe. Atenție, jocul este greu: răspunsurile bune au nevoie de numere mici, cele proaste de numere mari."]
+    "fahrt": ["Mâine la ora 9 aveți interviul la Circul Zitterbein. Emil a citit invitația. Vorbiți cu el.", "Cereți cheltuielile de transport întotdeauna înainte de drum, din nou pentru fiecare interviu. După aceea nu se mai dau bani.", "Am un interviu de angajare și aș dori să cer cheltuielile de transport."]
+    "mappe": ["Acum pregătiți mapa pentru mâine. Emil vă ajută, din păcate în felul lui.", "În mapă intră CV-ul, diplomele cu traducere, actele de identitate și o foaie cu notițe.", "Am toate actele la mine."]
+    "pforte": ["Încă zece minute! În fața cortului un bătrân mătură aleea. Stă chiar în fața dumneavoastră.", "Veniți cu circa zece minute mai devreme și fiți amabil cu toți, și cu portarul, și cu cei care fac curățenie.", "Bună dimineața, am un interviu de angajare la ora nouă."]
+    "bruno": ["În arenă așteaptă Bruno Kessler. Este șeful de personal. Și dresor de lei. Mergeți la el.", "La fiecare punct forte se dă un exemplu, la fiecare punct slab un plan. Iar despre foștii șefi nu se vorbește de rău.", "Un punct slab al meu este vorbitul la telefon. De aceea exersez în fiecare săptămână."]
+    "gehalt": ["La marginea arenei, doamna Krumm face calcule. Vă face semn cu un calculator de buzunar.", "Informați-vă dinainte în Entgeltatlas. Apoi spuneți o sumă sau un interval mic, brut.", "Mă gândesc la circa 2.700 de euro brut pe lună."]
+    "neugierini": ["Un pocnet, fum: apare Marele Neugierini. Vrea să știe totul despre dumneavoastră. Chiar totul.", "La întrebările despre muncă răspundeți sincer. La întrebările despre copii, religie sau origine nu trebuie să răspundeți.", "Este important pentru post? Vă povestesc cu plăcere despre experiența mea."]
+    "finale": ["Tobe! Chiar directoarea stă în arenă. Acum devine serios.", "Azi, înainte, scop: așa vă prezentați. Întrebați dacă nu înțelegeți ceva. Și la sfârșit puneți propriile întrebări.", "Da, mai am o întrebare: cum voi fi instruit(ă) la început?"]
+    "danach": ["Ați reușit! Afară este seară. Bătrânul încă mătură. Vrea să vă spună ceva.", "După interviu luați notițe și mulțumiți scurt prin e-mail. După circa o săptămână întrebați politicos.", "Vă mulțumesc mult pentru discuția plăcută."]
+pl:
+  kurz:
+    - "Rozmowa kwalifikacyjna trwa często od 30 do 60 minut i ma zwykle 6 części – od powitania do zakończenia."
+    - "Większość pytań można wcześniej przećwiczyć: „Proszę opowiedzieć coś o sobie”, mocne strony, słabe strony, „Dlaczego my?”."
+    - "Proszę podawać przykłady ze swojej pracy – najlepiej metodą STAR."
+    - "Na zakazane pytania (na przykład o ciążę, chęć posiadania dzieci lub religię) nie muszą Państwo odpowiadać – ani odpowiadać zgodnie z prawdą."
+    - "O koszty dojazdu w urzędzie pracy lub Jobcenter trzeba wystąpić zawsze przed rozmową. Kto czuje się dyskryminowany, ma (stan na grudzień 2026) tylko 2 miesiące na pisemną skargę."
+  plus:
+    t-hergefunden: "Firma nie chce długiego opowiadania o autobusach i remontach. Proszę powiedzieć na przykład: „Tak, dziękuję, to było całkiem proste”. I uśmiechnąć się."
+    t-kleidung: "Proszę dzień wcześniej założyć ubranie i w nim usiąść. Wtedy w porę widać, że brakuje guzika."
+    t-perfekt: "Kto tak odpowiada, już pokazał słabość: to nie jest jego własna odpowiedź. Od wielu lat jest w każdym poradniku."
+    t-star: "STAR pochodzi z angielskiego: situation, task, action, result. A star znaczy gwiazda. Łatwo to zapamiętać."
+    t-luege: "Brzmi to dziwnie, ale jest na serio: kto milczy przy zakazanym pytaniu, często już coś zdradza. Dlatego wolno tu powiedzieć nieprawdę. Przy dozwolonych pytaniach to nie obowiązuje."
+    t-telefon: "Na stojąco głos brzmi mocniej. I nikt nie widzi, że mają Państwo na nogach kapcie."
+  spiel:
+    start: ["Cyrk Zitterbein szuka kogoś do kasy, magazynu i popcornu. Jest zaproszenie! Trzy osoby zadają pytania, i to na środku areny. Rzuca się przy tym kostką o 20 ścianach. Uwaga, gra jest trudna: dobrym odpowiedziom wystarczą małe liczby, złe potrzebują dużych."]
+    "fahrt": ["Jutro o 9 jest rozmowa w Cyrku Zitterbein. Emil przeczytał zaproszenie. Proszę z nim porozmawiać.", "O koszty dojazdu trzeba wystąpić zawsze przed podróżą, na każdą rozmowę od nowa. Potem nie ma już pieniędzy.", "Mam rozmowę kwalifikacyjną i chcę złożyć wniosek o koszty dojazdu."]
+    "mappe": ["Teraz pakowanie teczki na jutro. Emil pomaga, niestety po swojemu.", "Do teczki wkłada się życiorys, świadectwa z tłumaczeniem, dokumenty tożsamości i kartkę z notatkami.", "Mam wszystkie dokumenty przy sobie."]
+    "pforte": ["Jeszcze dziesięć minut! Przed namiotem starszy pan zamiata ścieżkę. Stoi dokładnie na drodze.", "Proszę być około dziesięciu minut wcześniej i być miłym dla wszystkich, także dla portiera i osób sprzątających.", "Dzień dobry, o dziewiątej mam rozmowę kwalifikacyjną."]
+    "bruno": ["Na arenie czeka Bruno Kessler. Jest szefem kadr. I treserem lwów. Proszę do niego podejść.", "Do każdej mocnej strony należy przykład, do każdej słabej plan. A o dawnych szefach nie mówi się źle.", "Moją słabą stroną jest rozmawianie przez telefon. Dlatego ćwiczę to co tydzień."]
+    "gehalt": ["Na brzegu areny liczy pani Krumm. Macha kalkulatorem.", "Proszę wcześniej sprawdzić Entgeltatlas. Potem podać kwotę lub mały przedział, brutto.", "Oczekuję około 2700 euro brutto miesięcznie."]
+    "neugierini": ["Huk i dym: pojawia się Wielki Neugierini. Chce wiedzieć wszystko. Naprawdę wszystko.", "Na pytania o pracę odpowiada się szczerze. Na pytania o dzieci, religię lub pochodzenie nie trzeba odpowiadać.", "Czy to jest ważne na tym stanowisku? Chętnie opowiem o moim doświadczeniu."]
+    "finale": ["Werble! Na arenie stoi sama dyrektorka. Teraz robi się poważnie.", "Dziś, dawniej, cel: tak się przedstawiamy. Proszę dopytać, jeśli coś jest niezrozumiałe. I na koniec zadać własne pytania.", "Tak, mam jeszcze jedno pytanie: jak będzie wyglądać moje wdrożenie?"]
+    "danach": ["Udało się! Na dworze jest wieczór. Starszy pan wciąż zamiata. Chce coś powiedzieć.", "Po rozmowie proszę zrobić notatki i krótko podziękować e-mailem. Po około tygodniu można uprzejmie zapytać.", "Bardzo dziękuję za miłą rozmowę."]
+ku:
+  kurz:
+    - "Hevpeyvîna kar gelek caran 30 heta 60 deqeyan didome û bi piranî 6 beşên wê hene – ji silavê heta dawiyê."
+    - "Piraniya pirsan dikarin ji berê ve bên temrînkirin: „Hinekî behsa xwe bikin“, aliyên bihêz, aliyên qels, „Çima em?“."
+    - "Ji karê xwe mînakan bibêjin – herî baş bi rêbaza STAR."
+    - "Hûn ne mecbûr in bersiva pirsên qedexe bidin (mînak li ser ducaniyê, xwestina zarokan an ol) – û ne mecbûr in rastiyê jî bibêjin."
+    - "Mesrefên rêwîtiyê ji ajansa kar an ji Jobcenter her tim berî hevpeyvînê bixwazin. Yê ku xwe rastî cudakariyê hatî dibîne (rewşa Kanûna 2026) tenê 2 meh wextê wî heye ku bi nivîskî gilî bike."
+  plus:
+    t-hergefunden: "Şirket raporeke dirêj li ser otobus û çêkirina rêyan naxwaze. Mînak bibêjin: „Erê, spas, pir hêsan bû.“ Û bikenin."
+    t-kleidung: "Rojekê berê cilan li xwe bikin û pê rûnin. Wisa hûn di wextê xwe de dibînin ku bişkojek kêm e."
+    t-perfekt: "Yê ku wisa bersivê dide, jixwe qelsiyek nîşan daye: Ew ne bersiva wî bi xwe ye. Bi salan e ku di her pirtûka şîretan de heye."
+    t-star: "STAR ji îngilîzî tê: situation, task, action, result. Û star tê wateya stêrk. Wisa bi hêsanî di bîrê de dimîne."
+    t-luege: "Ecêb xuya dike, lê cidî ye: Yê ku li hember pirseke qedexe bêdeng dimîne, gelek caran jixwe tiştekî eşkere dike. Ji ber vê yekê li vir destûr heye ku mirov rastiyê nebêje. Ji bo pirsên bi destûr ev ne derbasdar e."
+    t-telefon: "Dema mirov li ser piyan be, deng bihêztir e. Û kes nabîne ku şimikên malê di lingên we de ne."
+  spiel:
+    start: ["Sîrka Zitterbein ji bo kase, depo û popcornê kesekî digere. Vexwendineke we heye! Sê kes pirsan ji we dikin, û ew jî di nîvê meydana sîrkê de. Hûn zareke bi 20 rûyan davêjin. Hay jê hebin, lîstik zehmet e: Ji bersivên baş re hejmarên biçûk bes in, ji yên xirab re hejmarên mezin lazim in."]
+    "fahrt": ["Sibê saet di 9an de hevpeyvîna we li Sîrka Zitterbein heye. Emil vexwendina we xwendiye. Pê re biaxivin.", "Mesrefên rêwîtiyê her tim berî rêwîtiyê bixwazin, ji bo her hevpeyvînê ji nû ve. Piştî wê êdî pere tune.", "Hevpeyvîneke min a kar heye û ez dixwazim mesrefên rêwîtiyê bixwazim."]
+    "mappe": ["Niha dosyeya xwe ji bo sibê amade bikin. Emil alîkariyê dike, mixabin bi awayê xwe.", "Di dosyeyê de CV, bawername bi wergerê, belgeyên nasnameyê û kaxezeke notan hene.", "Hemû belgeyên min bi min re ne."]
+    "pforte": ["Hê deh deqe hene! Li ber konê zilamekî pîr rê dimalêje. Ew rast li ber we ye.", "Bi qasî deh deqeyan zûtir werin û bi her kesî re dostane bin, bi dergevan û paqijkeran re jî.", "Beyanî baş, saet di nehan de hevpeyvîneke min a kar heye."]
+    "bruno": ["Li meydanê Bruno Kessler li bendê ye. Ew şefê karmendan e. Û perwerdekarê şêran e. Herin cem wî.", "Ji bo her aliyê bihêz mînakek, ji bo her aliyê qels planek. Û li ser şefên berê xirab nayê axaftin.", "Aliyekî min ê qels axaftina bi telefonê ye. Ji ber vê yekê ez her hefte temrîn dikim."]
+    "gehalt": ["Li qiraxa meydanê Xanim Krumm hesab dike. Ew bi hesabkerê destê xwe ji we re dihejîne.", "Berê li Entgeltatlas binêrin. Paşê hejmarekê an navbereke biçûk bibêjin, brûto.", "Ez li dora 2.700 euro brûto di mehê de difikirim."]
+    "neugierini": ["Teqîn û dûman: Neugieriniyê Mezin xuya dibe. Ew dixwaze her tiştî li ser we bizane. Bi rastî her tiştî.", "Bersiva pirsên li ser kar rast bidin. Hûn ne mecbûr in bersiva pirsên li ser zarokan, ol an eslê xwe bidin.", "Ma ev ji bo kar girîng e? Ez bi kêfxweşî behsa tecrubeya xwe dikim."]
+    "finale": ["Dengê deholê! Derhêner bi xwe li meydanê ye. Niha cidî dibe.", "Îro, berê, armanc: Wisa hûn xwe didin nasîn. Heke hûn tiştekî fêm nekin, bipirsin. Û di dawiyê de pirsên xwe bikin.", "Erê, pirseke min a din heye: Kar dê çawa ji min re bê nîşandan?"]
+    "danach": ["Qediya! Li derve êvar e. Zilamê pîr hê jî dimalêje. Ew dixwaze tiştekî ji we re bibêje.", "Piştî hevpeyvînê notan binivîsin û bi e-nameyeke kurt spas bikin. Piştî hefteyekê bi dostanî bipirsin.", "Ji bo axaftina xweş gelek spas."]

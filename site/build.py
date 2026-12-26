@@ -325,8 +325,8 @@ def karten_html(path, d):
 # Outside: E brick wall, f window, d closed door, Z pillar, X roof, h gravel path, v cycle path, a crossing, z fence, j hedge,
 # i bench, m snowman, r slide (two tiles), ~ pond. Inside: N notice board, l lockers, x fuse box, d closed door, V vending
 # machine, q machine, u cable drum, k toys, e work bench, G globe, y school cone.
-# Fairy tale: _ stone floor, o wooden bridge, I wall with a torch, J forge, n toadstool, Y heap of forms. Detective story: O pile of parcels.
-BEGEHBAR = ".,:_pgDhvao"
+# Fairy tale: _ stone floor, o wooden bridge, I wall with a torch, J forge, n toadstool, Y heap of forms. Circus: * sawdust ring. Detective story: O pile of parcels.
+BEGEHBAR = ".,:_*pgDhvao"
 KACHELN = set(BEGEHBAR + "s#WFUwTcMStKQBRPCHbALkeGyEfdZXzjimr~NlxVquIJnYO")
 KRAEFTE = ("mut", "geduld", "ordnung")
 FRISUREN = {"kurz", "lang", "locken", "dutt", "glatze", "tuch"}
@@ -407,8 +407,8 @@ def aufgabe_pruefen(s, wo, txt, ort, fail, gemeinsam=None):
     if s["art"] == "wuerfeln":  # rounds against somebody; dice, backpack and cookies stand once in "wuerfel"
         if not isinstance(gemeinsam, dict) or not isinstance(gemeinsam.get("rucksack"), dict) or not isinstance(gemeinsam.get("kekse"), int):
             fail(f"{wo}: the game needs 'wuerfel' with kekse (number) and rucksack ({{id: {{name, bild}}}})")
-        if s.get("kulisse") not in ("wald", "fluss", "burg"):
-            fail(f"{wo}: 'kulisse' must be wald, fluss or burg")
+        if s.get("kulisse") not in ("wald", "fluss", "burg", "zirkus"):
+            fail(f"{wo}: 'kulisse' must be wald, fluss, burg or zirkus")
         lesen = []
         for r in paarliste("runden", 3, 7):
             for key in ("sagt", "klappt", "daneben", "darum"):

@@ -1,0 +1,405 @@
+# The game "Zirkus Zitterbein" in the lesson vorstellungsgespraech (```abenteuer block): a job interview in a circus ring, with dice
+# ("art: wuerfeln", rules in assets/abenteuer-wuerfel.js). Hard on purpose: only good answers from the lesson need low numbers.
+# All people and the circus are invented; every rule they talk about stands in the lesson.
+# Translations of auftrag, merke and satz are in vorstellungsgespraech.sprachen.yaml under the same scene ids.
+titel: "Zirkus Zitterbein"
+einleitung: "Der Zirkus Zitterbein sucht jemanden für Kasse, Lager und Popcorn. Sie haben eine Einladung! Drei Menschen stellen Ihnen Fragen, und zwar mitten in der Manege. Dabei würfeln Sie mit einem Würfel mit 20 Seiten. Vorsicht, das Spiel ist schwer: Gute Antworten brauchen kleine Zahlen, schlechte Antworten große."
+wuerfel:
+  kekse: 2
+  rucksack:
+    lebenslauf: {name: "Lebenslauf", bild: ordner}
+    zeugnis: {name: "Zeugnisse", bild: urkunde}
+    papiere: {name: "Ausweispapiere", bild: brief}
+    notizen: {name: "Notizzettel", bild: stifte}
+ende:
+  titel: "Vorhang zu, Licht aus. Und dann kommt die Antwort."
+  ort: "im Zirkus"
+  alle: "Sie haben alle Geheimnisse gefunden. Kater Leo brüllt vor Freude. Also, er miaut."
+  enden:
+    - {titel: "Das Ende mit Trommelwirbel", szene: finale, punkte: 2, geholfen: 3, text: "Alle stehen in der Manege: Emil jongliert, Fatou fliegt, Tarek wirft Popcorn. Frau Zitterbein ruft: „{anrede} gehört ab Montag zu uns!“\nSie lesen den Vertrag in Ruhe. Dann unterschreiben Sie. Kater Leo setzt seine Pfote darunter.", tipp: "Mehr geht nicht. Dieses Ende sehen nur wenige."}
+    - {titel: "Das Ende mit Applaus", szene: finale, punkte: 2, text: "Drei Tage später klingelt Ihr Handy: „Wir möchten Sie im Team haben!“ Sie bekommen den Vertrag, lesen ihn in Ruhe und unterschreiben.\nAm ersten Tag bekommen Sie einen Besen. Von Ferdinand persönlich. Das ist hier eine Ehre.", tipp: "Es gibt ein noch schöneres Ende. Dafür müssen Sie unterwegs allen helfen."}
+    - {titel: "Das Ende auf dem Seil", szene: finale, punkte: 1, text: "Frau Zitterbein ist noch nicht sicher. Sie lädt Sie zu einem Tag Probearbeit ein. Sie fragen vorher beim Jobcenter, und das Jobcenter sagt Ja.\nAm Abend ist die Schlange an der Popcorn-Kasse kurz, und alle sind satt. Das sieht gut aus.", tipp: "Es gibt noch andere Enden. Lesen Sie die Abschnitte 3 und 5 noch einmal, und spielen Sie neu."}
+    - {titel: "Das Ende mit Taschentuch", text: "Es kommt eine Absage. Schade! Sie fragen höflich nach einem Tipp. Frau Zitterbein schreibt zurück: „Erzählen Sie uns Beispiele! Und fragen Sie uns etwas!“\nZwei Wochen später haben Sie das nächste Gespräch. Diesmal mit Beispielen. Und Bruno drückt Ihnen alle Daumen.", tipp: "Jedes Gespräch ist Übung für das nächste. Es gibt noch drei andere Enden."}
+stufen:
+  - {ab: 0, name: "Nervös in der letzten Reihe", text: "Lampenfieber haben alle. Auch der Löwe."}
+  - {ab: 5, name: "Steht in der Manege", text: "Sie bleiben stehen, auch wenn jemand komische Fragen stellt."}
+  - {ab: 12, name: "Tanzt auf dem Seil", text: "Sie antworten ruhig und mit Beispielen. Das sieht leicht aus, ist es aber nicht."}
+  - {ab: 15, name: "Star der Manege", text: "S, T, A, R: Sie wissen, was die vier Buchstaben bedeuten. Applaus!"}
+helden:
+  - {name: "Ivana Petrova", vorname: "Ivana", anrede: "Frau Petrova", kraft: {mut: 2, geduld: 2, ordnung: 2}, aussehen: {haut: "#f1cbaa", haar: "#6b3a24", frisur: lang, hemd: "#0f766e", hose: "#39406b"}}
+  - {name: "Jonas Becker", vorname: "Jonas", anrede: "Herr Becker", kraft: {mut: 3, geduld: 1, ordnung: 2}, aussehen: {haut: "#f6d5bb", haar: "#d8a441", frisur: kurz, brille: true, hemd: "#b45309", hose: "#2f3550"}}
+  - {name: "Mai Nguyen", vorname: "Mai", anrede: "Frau Nguyen", kraft: {mut: 1, geduld: 3, ordnung: 2}, aussehen: {haut: "#efc79c", haar: "#1f1a24", frisur: dutt, hemd: "#db2777", hose: "#3e4354"}}
+  - {name: "Rafael Costa", vorname: "Rafael", anrede: "Herr Costa", kraft: {mut: 2, geduld: 1, ordnung: 3}, aussehen: {haut: "#b98058", haar: "#2b2230", frisur: locken, bart: true, hemd: "#2563eb", hose: "#4a3527"}}
+orte:
+  wohnung:
+    titel: "Ihre Wohngemeinschaft"
+    wann: "Der Abend davor"
+    start: [6, 7]
+    karte:
+      - "##############"
+      - "#WFWWUWWFWWWW#"
+      - "#KKQ...R..P..#"
+      - "#............#"
+      - "#..tt........#"
+      - "#..SS.....M..#"
+      - "#.........S..#"
+      - "#............#"
+      - "######D#######"
+  platz:
+    titel: "Der Zirkusplatz"
+    wann: "Am Morgen, 8:50 Uhr"
+    jahreszeit: fruehling
+    start: [12, 10]
+    farben: {dach: "#c0392b"}
+    tiere:
+      - {art: katze, von: [14, 7], bis: [16, 8], name: "Leo, der Löwe", text: "Auf seinem Halsband steht „Löwe“. Er ist ein Kater. Hier sagt ihm das niemand."}
+    karte: &platz
+      - "ggAgggggXXXXXXXXggggAggg"
+      - "gggggLggEfEEdEfEggLggggg"
+      - "gAgggggggggghggggggggAgg"
+      - "gggXXXgggggghggggXXXXggg"
+      - "gggEdEgggggghggggEfdEggg"
+      - "gggghggggggghgggggghgggg"
+      - "hhhhhhhhhhhhhhhhhhhhhhhh"
+      - "ggggiggggggghggggOggigbg"
+      - "gAgggggLgggghggggggggLgg"
+      - "zzzzzzzzzzzzhzzzzzzzzzzz"
+      - "pppppppppppppppppppppppp"
+  zelt:
+    titel: "In der Manege"
+    wann: "Punkt 9 Uhr"
+    start: [8, 10]
+    farben: {wand: "#b9453b", mauer: "#5a1f2b", boden: "#b98b5e"}
+    karte:
+      - "######################"
+      - "#WWNWWWWWWWWWWWWWNWWW#"
+      - "#V..................l#"
+      - "#..................P.#"
+      - "#....************....#"
+      - "#...**************...#"
+      - "#...**************...#"
+      - "#...**************...#"
+      - "#....************....#"
+      - "#....................#"
+      - "#.SSSSSS....SSSSSSS..#"
+      - "########D#############"
+  abend:
+    titel: "Wieder draußen"
+    wann: "Am selben Abend"
+    jahreszeit: fruehling
+    licht: abend
+    start: [12, 2]
+    farben: {dach: "#c0392b"}
+    karte: *platz
+personen:
+  - {id: emil, name: "Emil", rolle: "Ihr Mitbewohner, lernt Jonglieren", ort: wohnung, steht: [5, 3], treff: [6, 3], blick: rechts, aussehen: {haut: "#f3cdb4", haar: "#b5702c", frisur: locken, hemd: "#7c3aed", hose: "#39406b"}, nebenbei: ["„Mit zwei Bällen kann ich es schon“, sagt Emil. „Mit dem dritten Ball hatte die Lampe ein Problem.“", "„Ich hatte auch mal ein Vorstellungsgespräch“, sagt Emil. „Ich habe gesagt, ich habe keine Fragen. Sie hatten dann auch keine mehr.“"]}
+  - {id: milica, name: "Milica", rolle: "Ihre Mitbewohnerin, arbeitet nachts im Krankenhaus", ort: wohnung, steht: [11, 6], treff: [11, 7], blick: links, aussehen: {haut: "#f1cbaa", haar: "#3a2430", frisur: lang, hemd: "#93c5fd", hose: "#1f2937"}, nebenbei: ["„Heute Nacht habe ich Dienst“, sagt Milica. „Bitte erzähl mir morgen alles. Aber erst nach sechs Stunden Schlaf.“", "„Ich hatte drei Absagen“, sagt Milica. „Beim vierten Gespräch hat es geklappt. Die ersten drei waren einfach Übung.“"]}
+  - {id: ferdinand, name: "Ferdinand", rolle: "der alte Mann mit dem Besen", ort: platz, steht: [11, 7], treff: [12, 7], blick: rechts, aussehen: {haut: "#eec3a0", haar: "#e5e7eb", frisur: kurz, bart: true, brille: true, hemd: "#64748b", hose: "#3e4354"}, nebenbei: ["„Ich fege hier seit 1961“, sagt Ferdinand. „Der Staub ist von 1960.“", "„Alle laufen an mir vorbei“, sagt Ferdinand. „Dabei weiß ich alles.“"]}
+  - {id: fatou, name: "Fatou Diallo", rolle: "Trapez, 12 Meter hoch", ort: platz, steht: [6, 5], treff: [7, 5], blick: rechts, aussehen: {haut: "#7a4a2f", haar: "#1f1a24", frisur: dutt, hemd: "#f59e0b", hose: "#7a1f4d"}, nebenbei: ["„Vor dem Gespräch war ich nervöser als auf dem Trapez“, sagt Fatou. „Unter dem Trapez hängt nämlich ein Netz.“", "„Mein Tipp? Atmen“, sagt Fatou. „Das vergessen viele.“"]}
+  - {id: tarek, name: "Tarek Mansour", rolle: "Popcorn und Kaffee", ort: platz, steht: [18, 5], treff: [17, 5], blick: links, aussehen: {haut: "#d9a878", haar: "#2b2230", frisur: kurz, bart: true, hemd: "#ffffff", hose: "#1f2937"}, nebenbei: ["„Süß oder salzig?“, fragt Tarek. „Das ist hier die einzige verbotene Frage. Letztes Jahr gab es Streit.“", "„Ich habe Mathematik studiert“, sagt Tarek. „Ich weiß genau, wie viele Körner in eine Tüte passen. Niemand fragt.“"]}
+  - {id: bruno, name: "Bruno Kessler", rolle: "Löwentrainer und Personalchef", ort: zelt, steht: [7, 6], treff: [8, 6], blick: rechts, aussehen: {haut: "#f1c9a5", haar: "#7b4a2a", frisur: glatze, bart: true, hemd: "#fde68a", hose: "#2b2230", jacke: "#7a1f4d"}, nebenbei: ["„Menschen sind wie Löwen“, sagt Bruno. „Zuerst freundlich Guten Tag sagen. Und nicht auf den Schwanz treten.“", "„Mein Löwe ist nicht klein“, sagt Bruno. „Er ist weit weg.“"]}
+  - {id: krumm, name: "Renate Krumm", rolle: "Kasse, zählt alles zweimal", ort: zelt, steht: [15, 8], treff: [14, 8], blick: links, aussehen: {haut: "#f3d0b0", haar: "#9ca3af", frisur: kurz, brille: true, hemd: "#475569", hose: "#1f2937"}, nebenbei: ["„In der Kasse sind 412 Euro und 7 Cent“, sagt Frau Krumm. „Und ein Knopf. Der Knopf macht mich wahnsinnig.“", "Frau Krumm zählt die Stühle. Dann zählt sie die Stühle noch einmal."]}
+  - {id: neugierini, name: "Der Große Neugierini", rolle: "Zauberer, will alles wissen", ort: zelt, steht: [15, 5], treff: [14, 5], blick: links, aussehen: {haut: "#f0c6a4", haar: "#2b2230", frisur: lang, bart: true, hut: spitz, hemd: "#5b21b6", hose: "#1e1b4b"}, nebenbei: ["„Ich kann Gedanken lesen“, sagt der Zauberer. „Sie denken gerade: Das glaube ich nicht. Richtig?“", "„Eigentlich heiße ich Bernd“, flüstert der Zauberer. „Aber wer kauft Karten für den Großen Bernd?“"]}
+  - {id: direktorin, name: "Adelheid Zitterbein", rolle: "Zirkusdirektorin", ort: zelt, steht: [10, 4], treff: [11, 4], blick: rechts, aussehen: {haut: "#eebd98", haar: "#c2410c", frisur: locken, hemd: "#ffffff", hose: "#111827", jacke: "#b91c1c"}, nebenbei: ["„Bei uns fällt jeder einmal hin“, sagt Frau Zitterbein. „Wichtig ist, dass es elegant aussieht.“", "Frau Zitterbein übt ihre Trommel. Eigentlich ist es der Deckel von einem Kochtopf."]}
+nebenaufgaben:
+  - id: schluessel
+    von: milica
+    titel: "Milicas Schlüssel"
+    bitte: "„Mein Schlüssel ist weg!“, ruft Milica. „In 20 Minuten fährt mein Bus zum Nachtdienst. Ich glaube, Emil hat damit jongliert.“"
+    wartet: "„Schau bitte auf den Boden“, sagt Milica. „Dort landet bei Emil alles.“"
+    ding: "Ein Schlüssel"
+    bild: schluessel
+    bei: [2, 7]
+    fund: "Der Schlüssel liegt in der Ecke, neben einer Socke und einem sehr alten Keks. Die Socke bleibt liegen. Bringen Sie Milica den Schlüssel."
+    dank: "„Du rettest zwölf Patienten und mich!“, ruft Milica. „Hier, ein Keks für morgen. Ein neuer, keine Angst. Viel Glück im Zirkus!“"
+  - id: handschuh
+    von: fatou
+    titel: "Fatous Handschuh"
+    bitte: "„Mein Handschuh ist weg!“, sagt Fatou. „Ohne Handschuh rutsche ich vom Trapez. Kater Leo hatte ihn zuletzt. Er sagt nichts.“"
+    wartet: "„Suchen Sie dort, wo ein Kater schlafen würde“, sagt Fatou. „Also überall.“"
+    ding: "Ein Handschuh"
+    bild: handschuh
+    bei: [2, 8]
+    fund: "Der Handschuh liegt neben einem Baum im Gras. Er ist noch warm. Hier hat ein Löwe geschlafen. Bringen Sie ihn Fatou."
+    dank: "„Danke! Jetzt fliege ich wieder“, sagt Fatou. „Nehmen Sie einen Keks. Ich darf vor dem Fliegen keinen essen.“"
+  - id: kaffee
+    von: tarek
+    an: krumm
+    titel: "Kaffee für Frau Krumm"
+    bitte: "„Gehen Sie ins Zelt?“, fragt Tarek. „Frau Krumm wartet auf ihren Kaffee. Ohne Kaffee zählt sie alles dreimal.“"
+    ding: "Ein Kaffee für Frau Krumm"
+    bild: kaffee
+    wartet: "„Frau Krumm steht im Zelt“, sagt Tarek. „Sie hören sie. Sie zählt laut.“"
+    dank: "Frau Krumm trinkt. Dann lächelt sie, genau eine Sekunde lang. „Hier, ein Keks. Es sind noch 43. Jetzt 42.“"
+entdeckungen:
+  - {ort: wohnung, bei: [3, 2], name: "Der Kühlschrank", text: "Darin liegen: eine Zitrone, drei Stück Käse und ein Zettel von Emil: „Viel Glück morgen! Der Käse ist meiner.“"}
+  - {ort: wohnung, bei: [7, 2], name: "Das Bücherregal", text: "Ein Buch heißt „Jonglieren in 7 Tagen“. Emil liest es seit zwei Jahren."}
+  - {ort: platz, bei: [17, 7], name: "Die Kisten", text: "Auf der ersten Kiste steht „Vorsicht, Glas“, auf der zweiten „Vorsicht, Clown“."}
+  - {ort: platz, bei: [22, 7], name: "Das Fahrrad", text: "Es hat nur ein Rad, das wirklich fährt. Das andere ist aus Schokolade. Es ist für die Vorstellung am Abend."}
+  - {ort: zelt, bei: [1, 2], name: "Die Popcorn-Maschine", text: "Sie macht Popcorn und ein Geräusch wie ein kleiner Traktor. Unter dem Deckel steht: „Mit Liebe repariert, 1974.“"}
+  - {ort: zelt, bei: [3, 1], name: "Das alte Plakat", text: "Ein Plakat von 1961: „Zirkus Zitterbein, gegründet von Ferdinand Z.“ Der junge Mann auf dem Bild hält einen Besen. Moment mal …"}
+  - {ort: zelt, bei: [19, 3], name: "Die Pflanze", text: "Sie ist aus Plastik. Der Große Neugierini gießt sie trotzdem jeden Tag. „Man weiß nie“, sagt er."}
+szenen:
+  - id: fahrt
+    bei: emil
+    uhr: "19:00"
+    auftrag: "Morgen um 9 Uhr ist Ihr Gespräch im Zirkus Zitterbein. Emil hat Ihre Einladung gelesen. Sprechen Sie mit ihm."
+    text: "„Die Fahrkarte kostet 18 Euro“, sagt Emil. „Und hier in der Einladung steht: ‚Reisekosten können wir leider nicht übernehmen.‘\nDu bist doch beim Jobcenter gemeldet. Was machst du?“"
+    antworten:
+      - {punkte: 2, text: "Ich stelle den Antrag noch heute Abend, bevor ich losfahre.", wirkung: "„Vor der Fahrt!“, sagt Emil. „Sehr klug. Ich habe es einmal danach gemacht. Von dem Geld wollte ich Bälle kaufen. Darum habe ich nur zwei.“"}
+      - {punkte: 1, text: "Ich bezahle die Karte einfach selbst.", wirkung: "„Kann man machen“, sagt Emil. „Aber 18 Euro sind neun Pizzastücke. Frag lieber das Jobcenter.“"}
+      - {punkte: 0, text: "Ich fahre morgen und gebe danach die Fahrkarte beim Jobcenter ab.", wirkung: "Emil hört auf zu jonglieren. Ein Ball fällt in die Suppe. „Danach?“, sagt er. „Danach gibt es nichts mehr. Nur Suppe.“"}
+    tipp: "Wann muss der Antrag beim Jobcenter sein? Lesen Sie Abschnitt 7."
+    merke: "Fahrtkosten beantragen Sie immer vor der Fahrt, für jedes Gespräch neu. Danach gibt es kein Geld mehr."
+    satz: "Ich habe ein Vorstellungsgespräch und möchte Fahrtkosten beantragen."
+  - id: mappe
+    bei: emil
+    uhr: "20:30"
+    auftrag: "Jetzt packen Sie Ihre Mappe für morgen. Emil hilft Ihnen, leider auf seine Art."
+    text: "„Ich habe schon alles für dich hingelegt!“, sagt Emil stolz. Auf dem Boden liegen acht Dinge. „Alles, was man für ein Gespräch braucht!“\nHm. Alles?"
+    art: sammeln
+    frage: "Was gehört in Ihre Mappe? Gehen Sie zu den Dingen."
+    wahl: "Kommt das in die Mappe?"
+    ja: "Einpacken"
+    nein: "Liegen lassen"
+    tasche: "In Ihrer Mappe"
+    dinge:
+      - {bild: ordner, name: "Ihr Lebenslauf", bei: [8, 3], gut: true, gibt: lebenslauf, text: "Den Lebenslauf brauchen Sie immer. Die Firma fragt nach Ihren Stationen."}
+      - {bild: urkunde, name: "Zeugnisse mit Übersetzung", bei: [11, 3], gut: true, gibt: zeugnis, text: "Kopien und deutsche Übersetzungen: So versteht die Firma, was Sie gelernt haben."}
+      - {bild: hammer, name: "Ein Hammer", bei: [12, 5], text: "„Falls der Stuhl wackelt“, sagt Emil. Nein. Der Hammer bleibt hier."}
+      - {bild: brief, name: "Ihre Ausweispapiere", bei: [8, 6], gut: true, gibt: papiere, text: "Ausweis und, wenn Sie einen haben, der Aufenthaltstitel. Die Firma muss prüfen, ob Sie hier arbeiten dürfen."}
+      - {bild: brokkoli, name: "Ein Brokkoli", bei: [6, 6], text: "„Gegen die Nervosität“, sagt Emil. In einer Mappe macht ein Brokkoli andere Menschen nervös."}
+      - {bild: stifte, name: "Ihr Notizzettel", bei: [1, 6], gut: true, gibt: notizen, text: "Drei Stärken, zwei Fragen an die Firma, eine Telefonnummer. Dieser Zettel ist Gold wert."}
+      - {bild: kaffee, name: "Eine Tasse Kaffee", bei: [4, 7], text: "Kaffee in der Mappe? Das gibt einen sehr braunen Lebenslauf."}
+      - {bild: handy, name: "Emils Handy, ganz laut", bei: [8, 7], text: "„Damit du Musik hast!“ Nein danke. Ihr eigenes Handy stellen Sie morgen auf lautlos."}
+    wirkung:
+      - "In der Mappe herrscht Chaos. Emil findet das gut. Das ist kein gutes Zeichen."
+      - "Fast perfekt! Emil schaut in die Mappe. „Da fehlt mein Brokkoli“, sagt er. Etwas anderes stimmt aber auch nicht ganz."
+      - "Die Mappe ist fertig. Emil isst den Brokkoli jetzt selbst. Morgen kann kommen!"
+    tipp: "Was kommt in die Mappe? Lesen Sie Abschnitt 2, „Am Tag davor“."
+    merke: "In die Mappe kommen Lebenslauf, Zeugnisse mit Übersetzung, Ausweispapiere und ein Notizzettel."
+    satz: "Ich habe alle Unterlagen dabei."
+  - id: pforte
+    bei: ferdinand
+    uhr: "8:50"
+    auftrag: "Noch zehn Minuten! Vor dem Zelt fegt ein alter Mann den Weg. Er steht genau vor Ihnen."
+    text: "„Na, na“, sagt der alte Mann. „Wohin so schnell? Der Staub ist auch noch nicht fertig.“"
+    antworten:
+      - {punkte: 2, text: "Guten Morgen! Ich habe um neun Uhr ein Gespräch bei Frau Zitterbein. Wo muss ich bitte hin?", wirkung: "„Immer dem roten Zelt nach“, sagt der alte Mann und freut sich. „Und Danke, dass Sie Guten Morgen sagen. Das haben heute vier Leute vergessen.“ Er schreibt etwas in ein kleines Heft."}
+      - {punkte: 1, text: "Ins Zelt.", wirkung: "„Aha“, sagt der alte Mann. „Ins Zelt.“ Er fegt weiter. Sehr nah an Ihren Schuhen."}
+      - {punkte: 0, text: "Bitte gehen Sie zur Seite. Ich muss zur Chefin, nicht zu Ihnen.", wirkung: "Der alte Mann geht zur Seite. Ganz langsam. Dann schreibt er etwas in ein kleines Heft. Es ist ein langer Satz."}
+    tipp: "Zu wem sind Sie freundlich? Lesen Sie Abschnitt 2, „Am Tag selbst“."
+    merke: "Seien Sie etwa zehn Minuten früher da und freundlich zu allen, auch an der Pforte und beim Putzen."
+    satz: "Guten Morgen, ich habe um neun Uhr ein Vorstellungsgespräch."
+  - id: bruno
+    bei: bruno
+    uhr: "9:00"
+    auftrag: "In der Manege wartet Bruno Kessler. Er ist Personalchef. Und Löwentrainer. Gehen Sie zu ihm."
+    text: "„Willkommen! Setzen Sie sich“, sagt Bruno. Es gibt keinen Stuhl. „Kleiner Scherz. Ich stelle Ihnen vier Fragen. Mein Löwe hört zu.“"
+    art: wuerfeln
+    kulisse: zirkus
+    aufstieg: true
+    frage: "Vier Fragen vom Personalchef. Eine Antwort darf danebengehen."
+    runden:
+      - sagt: "„Erste Frage: Was sind Ihre Stärken? Nicht so leise, der Löwe hört schlecht.“"
+        wege:
+          - {text: "Ich bleibe ruhig, wenn viel los ist. Vor Weihnachten stand die Schlange bis zur Tür, und meine Kasse lief.", kraft: ordnung, gut: 2}
+          - {text: "Ich bin teamfähig, flexibel, belastbar, motiviert und sehr kommunikativ. Und auch noch zuverlässig.", kraft: mut, gut: 1}
+          - {text: "Das müssen eigentlich andere Leute sagen. Ich lobe mich nicht gern selbst, das gehört sich nicht.", kraft: geduld, gut: 0}
+        hilft: [notizen]
+        klappt: "Bruno pfeift leise. „Bis zur Tür? Und Sie blieben ruhig? Der Löwe ist beeindruckt.“"
+        daneben: "Bruno schaut in die Luft. Der Löwe gähnt. Also, der Kater."
+        darum: "Zu einer Stärke gehört ein kurzes Beispiel. Viele schöne Wörter allein sagen wenig. Und in Deutschland darf man die eigenen Stärken klar nennen."
+      - sagt: "„Und jetzt die Schwächen. Meine ist Käsekuchen. Und Ihre?“"
+        wege:
+          - {text: "Telefonieren auf Deutsch. Darum übe ich es jede Woche im Kurs und schreibe mir Sätze auf.", kraft: geduld, gut: 2}
+          - {text: "Telefonieren auf Deutsch. Das kann ich nicht, das war schon immer so, und ich mag es auch nicht.", kraft: ordnung, gut: 1}
+          - {text: "Ich bin leider zu perfekt. Meine alten Kollegen haben oft geweint, weil ich so fleißig war.", kraft: mut, gut: 0}
+        hilft: [notizen]
+        klappt: "„Ehrlich und mit Plan!“, sagt Bruno. „Ich habe gegen den Käsekuchen auch einen Plan. Er funktioniert nicht.“"
+        daneben: "Bruno macht ein Kreuz auf seinem Zettel. „Das höre ich heute zum dritten Mal“, seufzt er."
+        darum: "Gut ist eine echte, kleine Schwäche und das, was Sie dagegen tun. „Ich bin zu perfekt“ glaubt niemand."
+      - sagt: "„Erzählen Sie mir von einem Problem bei der Arbeit. Bitte mit gutem Ende, der Löwe weint so leicht.“"
+        wege:
+          - {text: "Eine Kollegin war krank, ich war allein im Laden. Ich habe erst kassiert, dann eingeräumt. Um 18 Uhr war alles fertig.", kraft: ordnung, gut: 2}
+          - {text: "Wir hatten oft Probleme, eigentlich jeden Tag. Aber wir haben sie dann immer irgendwie alle zusammen gelöst.", kraft: geduld, gut: 1}
+          - {text: "Probleme? Bei mir gab es noch nie ein Problem. Wo ich arbeite, da läuft alles von allein.", kraft: mut, gut: 0}
+        hilft: [zeugnis]
+        klappt: "Bruno klatscht. „Anfang, Mitte, Ende. Wie eine gute Nummer in der Manege!“"
+        daneben: "„Und was haben Sie gemacht?“, fragt Bruno. Er wartet. Es kommt nichts mehr."
+        darum: "Mit STAR erzählen Sie klar: Situation, Aufgabe, Aktion, Resultat. Sagen Sie „ich“, nicht nur „wir“."
+      - sagt: "„Letzte Frage. Warum sind Sie nicht mehr bei Ihrer alten Firma?“"
+        wege:
+          - {text: "Ich habe dort viel gelernt. Jetzt möchte ich etwas Neues machen und mehr Verantwortung haben.", kraft: geduld, gut: 2}
+          - {text: "Darüber möchte ich lieber nicht sprechen. Können wir bitte mit der nächsten Frage weitermachen?", kraft: ordnung, gut: 1}
+          - {text: "Mein Chef war eine Katastrophe. Haben Sie eine Stunde Zeit? Dann fange ich vorne an.", kraft: mut, gut: 0}
+        hilft: [zeugnis]
+        klappt: "„Schön gesagt“, sagt Bruno. „Mein letzter Kollege hat zwei Stunden geschimpft. Der Löwe ist eingeschlafen.“"
+        daneben: "Bruno schreibt etwas auf und unterstreicht es zweimal. „Und was erzählen Sie später über uns?“, fragt er."
+        darum: "Sprechen Sie nicht schlecht über alte Chefs. Sagen Sie kurz, was Sie gelernt haben und was Sie jetzt möchten."
+    wirkung:
+      - "„Üben Sie noch einmal“, sagt Bruno freundlich. „Der Löwe hat auch nicht am ersten Tag gebrüllt.“"
+      - "„Nicht schlecht“, sagt Bruno. „Aber Ihre Antworten brauchen mehr Beispiele. Und mehr Löwe.“"
+      - "Bruno drückt Ihre Hand, bis es knackt. „Sehr gut! Der Löwe sagt Ja.“ Der Kater schläft."
+    tipp: "Wie antwortet man auf Stärken, Schwächen und Probleme? Lesen Sie die Abschnitte 3 und 4."
+    merke: "Zu jeder Stärke gehört ein Beispiel, zu jeder Schwäche ein Plan. Und über alte Chefs spricht man nicht schlecht."
+    satz: "Eine Schwäche von mir ist das Telefonieren. Darum übe ich es jede Woche."
+  - id: gehalt
+    bei: krumm
+    uhr: "9:40"
+    auftrag: "Am Rand der Manege rechnet Frau Krumm. Sie winkt Ihnen mit einem Taschenrechner."
+    text: "„Setzen wir uns nicht, das kostet Zeit“, sagt Frau Krumm. „Kurz und ehrlich: Was möchten Sie bei uns verdienen?“"
+    antworten:
+      - {punkte: 2, text: "Ich habe mich im Entgeltatlas informiert: etwa 2.600 bis 2.800 Euro brutto im Monat, bei 40 Stunden.", wirkung: "Frau Krumm tippt. Sie tippt noch einmal. „Das ist eine Zahl!“, flüstert sie. „Mit brutto und Stunden dabei.“ Sie wischt sich eine Träne weg."}
+      - {punkte: 1, text: "Was zahlen Sie denn normalerweise?", wirkung: "„Das ist eine Frage und keine Zahl“, sagt Frau Krumm. „Aber eine höfliche.“ Sie wartet weiter."}
+      - {punkte: 0, text: "Das ist mir egal. Hauptsache Arbeit. Ich nehme auch Popcorn.", wirkung: "Frau Krumm sucht auf ihrem Taschenrechner die Taste für Popcorn. Sie findet sie nicht. Sie ist sehr unglücklich."}
+    tipp: "Wo findet man eine gute Zahl? Lesen Sie Abschnitt 3, Frage 8."
+    merke: "Informieren Sie sich vorher im Entgeltatlas. Nennen Sie dann einen Betrag oder eine kleine Spanne, brutto."
+    satz: "Ich stelle mir etwa 2.700 Euro brutto im Monat vor."
+  - id: neugierini
+    bei: neugierini
+    uhr: "10:10"
+    auftrag: "Es knallt, es raucht: Der Große Neugierini erscheint. Er möchte alles über Sie wissen. Wirklich alles."
+    text: "„Ich sehe, ich sehe …“, sagt der Zauberer und reibt eine Glaskugel. Es ist eine Lampe. „Ich stelle fünf Fragen. Einige darf ich. Andere darf ich nicht. Ich sage aber nicht, welche!“"
+    art: wuerfeln
+    kulisse: zirkus
+    aufstieg: true
+    frage: "Fünf Fragen vom Zauberer. Welche sind erlaubt, welche sind verboten? Eine Antwort darf danebengehen."
+    runden:
+      - sagt: "„In meiner Kugel sehe ich kleine Schuhe“, sagt der Zauberer. „Möchten Sie bald Kinder haben?“"
+        wege:
+          - {text: "Ist das für die Stelle wichtig? Ich erzähle Ihnen gern mehr über meine Erfahrung.", kraft: mut, gut: 2}
+          - {text: "Nein, im Moment nicht. Das passt gerade nicht so gut in mein Leben.", kraft: geduld, gut: 1}
+          - {text: "Ja, drei! Und das erste möglichst bald. Die Namen weiß ich auch schon.", kraft: ordnung, gut: 0}
+        hilft: []
+        klappt: "Die Kugel flackert. „Erwischt“, murmelt der Zauberer. „Die Schuhe waren von Leo.“"
+        daneben: "Der Zauberer schreibt fleißig mit. Viel zu fleißig."
+        darum: "Die Frage nach dem Kinderwunsch ist verboten. Sie müssen nicht antworten und dürfen sogar die Unwahrheit sagen. Am elegantesten ist: höflich zurück zur Arbeit."
+      - sagt: "„Dürfen Sie in Deutschland arbeiten?“, fragt der Zauberer und macht ein geheimnisvolles Gesicht."
+        wege:
+          - {text: "Ja, das darf ich. Meine Papiere habe ich dabei, Sie können gern hineinsehen.", kraft: ordnung, gut: 2}
+          - {text: "Ja, ja, ich glaube schon. Das hat mir jedenfalls ein Freund so erklärt.", kraft: geduld, gut: 1}
+          - {text: "Halt! Das ist eine verbotene Frage. Dazu sage ich nichts, und das schreibe ich mir auf.", kraft: mut, gut: 0}
+        hilft: [papiere]
+        klappt: "„Oh. Eine echte Antwort“, sagt der Zauberer enttäuscht. „Das war nämlich kein Trick.“"
+        daneben: "„Reingefallen!“, ruft der Zauberer und wirft Glitzer in die Luft. „Diese Frage darf ich!“"
+        darum: "Diese Frage ist erlaubt. Die Firma muss vor dem ersten Arbeitstag sogar prüfen, ob Sie in Deutschland arbeiten dürfen."
+      - sagt: "„Ich höre Glocken. Oder ist es ein Handy? Sagen Sie: Welche Religion haben Sie?“"
+        wege:
+          - {text: "Das ist privat. Für Kasse und Popcorn ist es doch nicht wichtig, oder?", kraft: geduld, gut: 2}
+          - {text: "Dazu sage ich nichts. Nächste Frage, bitte. Und zwar schnell.", kraft: mut, gut: 1}
+          - {text: "Muss ich hier ehrlich antworten? Na gut, dann erzähle ich es Ihnen genau.", kraft: ordnung, gut: 0}
+        hilft: []
+        klappt: "„Dem Popcorn ist es egal“, gibt der Zauberer zu. „Ich habe es gefragt.“"
+        daneben: "Der Zauberer nickt und nickt. Sein Hut wird vor Neugier immer länger."
+        darum: "Die Religion ist privat. Nur kirchliche Arbeitgeber dürfen bei manchen Stellen danach fragen. Ein Zirkus nicht."
+      - sagt: "„Wir spielen auch am Samstag und am Abend“, sagt der Zauberer. „Können Sie dann arbeiten?“"
+        wege:
+          - {text: "Samstags ja. Abends kann ich an drei Tagen, denn dienstags habe ich einen Kurs.", kraft: ordnung, gut: 2}
+          - {text: "Ja, immer! Jeden Tag, jede Nacht, auch an meinem Geburtstag! Kein Problem!", kraft: mut, gut: 1}
+          - {text: "Was ich am Samstag mache, ist mein Privatleben. Danach dürfen Sie nicht fragen.", kraft: geduld, gut: 0}
+        hilft: [notizen]
+        klappt: "„Klar und ehrlich“, sagt der Zauberer. Er zaubert einen Dienstplan aus dem Ärmel. Und ein Taschentuch. Und noch eins."
+        daneben: "Der Zauberer schüttelt den Kopf. Sein Hut schüttelt mit."
+        darum: "Nach den Arbeitszeiten darf die Firma fragen, und Sie antworten ehrlich. Versprechen Sie nur, was Sie auch können."
+      - sagt: "„Letzte Frage!“ Der Zauberer kommt ganz nah. „Woher kommen Ihre Eltern? Ich meine, so richtig?“"
+        wege:
+          - {text: "Meine Eltern bewerben sich hier nicht. Fragen Sie mich gern etwas zu meiner Arbeit!", kraft: mut, gut: 2}
+          - {text: "Das weiß ich leider gerade nicht so genau. Da muss ich erst zu Hause anrufen.", kraft: geduld, gut: 1}
+          - {text: "Das erzähle ich Ihnen gern ganz genau. Bekomme ich dann die Stelle?", kraft: ordnung, gut: 0}
+        hilft: []
+        klappt: "Der Zauberer lacht so laut, dass sein Bart verrutscht. „Sehr gut! Ich heiße übrigens Bernd.“"
+        daneben: "Der Zauberer macht sich eine Zeichnung von Ihrem Stammbaum. Es wird langsam peinlich."
+        darum: "Fragen nach der Herkunft haben mit der Arbeit nichts zu tun und sind nicht erlaubt. Bleiben Sie ruhig, und schreiben Sie die Frage nach dem Gespräch auf."
+    wirkung:
+      - "Der Zauberer weiß jetzt alles über Sie, sogar Ihre Schuhgröße. Das war zu viel."
+      - "„Halb durchschaut“, sagt der Zauberer. „Einmal haben Sie mir zu viel erzählt. Oder zu wenig.“"
+      - "Der Zauberer nimmt den Hut ab. „Sie lassen sich nicht verzaubern“, sagt er. „Genau solche Leute brauchen wir.“"
+    tipp: "Welche Fragen sind erlaubt? Lesen Sie Abschnitt 6."
+    merke: "Fragen zur Arbeit beantworten Sie ehrlich. Fragen nach Kindern, Religion oder Herkunft müssen Sie nicht beantworten."
+    satz: "Ist das für die Stelle wichtig? Ich spreche gern über meine Erfahrung."
+  - id: finale
+    bei: direktorin
+    uhr: "11:00"
+    auftrag: "Trommelwirbel! Die Direktorin selbst steht in der Manege. Jetzt wird es ernst."
+    text: "„So, so“, sagt Adelheid Zitterbein. „Bruno sagt etwas, Bernd sagt etwas, die Kasse sagt etwas. Ich frage lieber selbst.\nNehmen Sie Platz. Nein, nicht auf dem Löwen.“"
+    art: wuerfeln
+    kulisse: zirkus
+    frage: "Das große Gespräch: sechs Runden. Eine Antwort darf danebengehen."
+    runden:
+      - sagt: "„Haben Sie gut hergefunden?“, fragt Frau Zitterbein."
+        wege:
+          - {text: "Ja, danke, das ging ganz einfach. Ihr rotes Zelt sieht man ja schon von Weitem!", kraft: geduld, gut: 2}
+          - {text: "Ja.", kraft: ordnung, gut: 1}
+          - {text: "Nein! Erst kam der Bus nicht, dann kam der Regen, dann kam eine Ente, und dann erst der Bus.", kraft: mut, gut: 0}
+        hilft: []
+        klappt: "„Das Zelt habe ich selbst angemalt“, sagt Frau Zitterbein. Sie mag Sie schon ein bisschen."
+        daneben: "Es wird still in der Manege. Irgendwo hustet ein Clown."
+        darum: "Das ist Small Talk. Eine kurze, freundliche Antwort ist genau richtig. Nur „Ja“ ist zu kurz, ein langer Bericht zu lang."
+      - sagt: "„Dann erzählen Sie einmal etwas über sich.“"
+        wege:
+          - {text: "Zurzeit mache ich einen Deutschkurs. Vorher war ich sechs Jahre im Verkauf. Jetzt möchte ich in ein Team wie Ihres.", kraft: ordnung, gut: 2}
+          - {text: "Also, geboren bin ich an einem Dienstag. Dann kam der Kindergarten. Dann kam die Schule. In der ersten Klasse …", kraft: geduld, gut: 1}
+          - {text: "Ich habe zwei Brüder, eine Schwester und einen Hund. Mein Lieblingsessen sind Nudeln, aber nur ohne Pilze.", kraft: mut, gut: 0}
+        hilft: [lebenslauf]
+        klappt: "„Heute, früher, Ziel“, zählt Frau Zitterbein an den Fingern ab. „So mag ich das.“"
+        daneben: "Frau Zitterbein schaut auf die Uhr. Die Uhr schaut zurück."
+        darum: "Heute, früher, Ziel: So sprechen Sie ein bis zwei Minuten über Ihr Berufsleben. Familie und Hobbys gehören nicht dazu."
+      - sagt: "„Es gibt so viele Firmen“, sagt Frau Zitterbein. „Warum ausgerechnet wir?“"
+        wege:
+          - {text: "Auf Ihrer Website steht: Hier lernt jeder alles. Das gefällt mir, denn ich lerne gern Neues.", kraft: mut, gut: 2}
+          - {text: "Ich war als Kind einmal im Zirkus. Das war sehr schön. Es gab auch Zuckerwatte.", kraft: geduld, gut: 1}
+          - {text: "Ich habe allen Firmen in der Stadt geschrieben. Sie haben als Erste geantwortet.", kraft: ordnung, gut: 0}
+        hilft: [notizen]
+        klappt: "„Sie haben unsere Website gelesen?“, ruft Frau Zitterbein. „Die hat Tarek gebaut! Sie sind der erste Besuch!“"
+        daneben: "Frau Zitterbein spielt traurig auf ihrem Topfdeckel."
+        darum: "Nennen Sie etwas, das Sie über die Firma wissen, und verbinden Sie es mit sich selbst."
+      - sagt: "Sie blättert in Ihren Unterlagen. „Hier fehlen zwei Jahre. Waren Sie da unsichtbar?“"
+        wege:
+          - {text: "In dieser Zeit habe ich Deutsch gelernt und zwei Kurse gemacht. Jetzt bin ich bereit für die Arbeit.", kraft: geduld, gut: 2}
+          - {text: "Das hatte private Gründe. Mehr möchte ich dazu eigentlich nicht sagen, wenn das für Sie in Ordnung ist.", kraft: mut, gut: 1}
+          - {text: "Oh nein, das haben Sie gesehen? Das tut mir so leid. Das ist mir sehr, sehr peinlich.", kraft: ordnung, gut: 0}
+        hilft: [zeugnis]
+        klappt: "„Schade“, sagt Frau Zitterbein. „Unsichtbare Leute suchen wir auch. Aber Kurse sind noch besser.“"
+        daneben: "Frau Zitterbein macht ein Fragezeichen auf das Papier. Ein großes."
+        darum: "Antworten Sie kurz, ehrlich und ohne Entschuldigung. Sagen Sie, was Sie gemacht haben. Private Details müssen Sie nicht erzählen."
+      - sagt: "Eine Trompete spielt sehr laut. „Unddannmüssensiemorgenszuerstdiekisten …“, sagt Frau Zitterbein. Sie verstehen fast nichts."
+        wege:
+          - {text: "Entschuldigung, können Sie das bitte noch einmal sagen? Die Trompete war lauter als Sie.", kraft: mut, gut: 2}
+          - {text: "Ich glaube, das meiste habe ich verstanden. Etwas mit Kisten, richtig?", kraft: geduld, gut: 1}
+          - {text: "Ja, ja, alles klar. Kein Problem. Das mache ich alles sehr gern.", kraft: ordnung, gut: 0}
+        hilft: []
+        klappt: "„Natürlich!“, ruft Frau Zitterbein. „Gut, dass Sie fragen. Der Letzte hat Ja gesagt und dann die Kisten gewaschen.“"
+        daneben: "„Sehr schön“, sagt Frau Zitterbein. „Dann fangen Sie morgen um vier Uhr an.“ Moment, was?"
+        darum: "Nachfragen ist erlaubt und ein gutes Zeichen. Wer nur „Ja, ja“ sagt, macht später Fehler."
+      - sagt: "„Zum Schluss“, sagt Frau Zitterbein, „haben Sie noch Fragen an uns?“ Die ganze Manege hält die Luft an."
+        wege:
+          - {text: "Ja, gern: Wer zeigt mir in den ersten Wochen alles? Und wie groß ist das Team?", kraft: ordnung, gut: 2}
+          - {text: "Ja, gern: Wie viele Tage Urlaub bekomme ich? Und kann ich im Mai schon freihaben?", kraft: mut, gut: 1}
+          - {text: "Nein, danke. Es ist alles klar. Ich möchte Ihre Zeit nicht länger stehlen.", kraft: geduld, gut: 0}
+        hilft: [notizen]
+        klappt: "„Eine Frage!“, ruft Bruno von hinten. „Sie hat, er hat, es gibt eine Frage!“ Alle jubeln."
+        daneben: "Alle atmen wieder aus. Es klingt wie ein Luftballon."
+        darum: "Mit zwei oder drei eigenen Fragen zeigen Sie Interesse. Urlaub und Geld sind erlaubt, aber nicht als erste Frage."
+    wirkung:
+      - "Frau Zitterbein lächelt höflich. „Danke, dass Sie da waren. Wir melden uns.“ Der Topfdeckel schweigt."
+      - "„Hm“, sagt Frau Zitterbein. „Etwas in Ihnen glitzert. Ich möchte aber noch mehr davon sehen.“"
+      - "Frau Zitterbein schlägt auf ihren Topfdeckel. BONG! „Das war eine Vorstellung!“, ruft sie. „Und ein Gespräch!“"
+    tipp: "Wie läuft das Gespräch, und was fragen Sie selbst? Lesen Sie die Abschnitte 1, 3 und 5."
+    merke: "Heute, früher, Ziel: So stellen Sie sich vor. Fragen Sie nach, wenn Sie etwas nicht verstehen. Und stellen Sie am Ende eigene Fragen."
+    satz: "Ja, ich habe noch eine Frage: Wie werde ich eingearbeitet?"
+  - id: danach
+    ort: abend
+    bei: ferdinand
+    uhr: "18:30"
+    treff: [12, 7]
+    plaetze: {ferdinand: [11, 7], fatou: [6, 5], tarek: [18, 5], bruno: [9, 5], neugierini: [15, 5]}
+    auftrag: "Geschafft! Draußen ist es Abend. Der alte Mann fegt noch immer. Er möchte Ihnen etwas sagen."
+    text: "„Ferdinand Zitterbein“, sagt der alte Mann und gibt Ihnen die Hand. „Ich habe diesen Zirkus gegründet. Die Direktorin ist meine Tochter. Fegen ist mein Hobby.“\nEr zwinkert. „Und? Was machen Sie jetzt zu Hause?“"
+    antworten:
+      - {punkte: 2, text: "Ich schreibe mir auf, was gut war und was nicht. Dann schicke ich eine kurze E-Mail und sage Danke.", wirkung: "„Meine Tochter druckt solche E-Mails aus“, sagt Ferdinand. „Sie hängen bei uns in der Küche.“ Er klappt sein kleines Heft zu. Auf der letzten Seite steht ein Stern."}
+      - {punkte: 1, text: "Ich warte, bis der Zirkus sich meldet.", wirkung: "„Warten kann ich auch“, sagt Ferdinand. „Seit 1961. Aber eine kleine Nachricht freut jeden.“"}
+      - {punkte: 0, text: "Ich rufe jede Stunde an, bis ich eine Antwort habe.", wirkung: "Ferdinand lehnt sich auf seinen Besen. „Bitte nicht“, sagt er. „Das Telefon steht neben dem Löwen. Er erschrickt so leicht.“"}
+    tipp: "Was macht man nach dem Gespräch? Lesen Sie Abschnitt 9."
+    merke: "Machen Sie sich nach dem Gespräch Notizen, und bedanken Sie sich kurz per E-Mail. Fragen Sie nach etwa einer Woche freundlich nach."
+    satz: "Vielen Dank für das freundliche Gespräch."

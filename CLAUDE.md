@@ -279,13 +279,15 @@ runs it, `abenteuer-bilder.js` draws, `abenteuer-spiele.js` holds the tasks betw
   (hard: a fairy tale with dice, strengths, backpack and four endings), `echt-oder-fake` (hard: a detective story in a harbour
   town; case files with traces, checks and a stamp, three endings), `bewerbung-auf-knopfdruck` (easy: a night mail train, five wagons
   and stations in a row; wire the letter machine, catch the right slips, pack the folder, epilogue), `bewerbung-per-e-mail` (hard: a post station
-  on the moon; three rounds of the defence game against red imps that make mistakes in e-mails, side quests, epilogue).
+  on the moon; three rounds of the defence game against red imps that make mistakes in e-mails, side quests, epilogue),
+  `vorstellungsgespraech` (hard: a job interview in a circus ring; pack the folder, then dice against a lion tamer, a nosy magician and the
+  director, side quests, four endings).
 
 How it is written: a ` ```abenteuer ` block holds one line,
 `datei: <slug>.abenteuer.yaml`; the file next to the article holds the content, `abenteuer_html` in `build.py` checks it.
 - `orte`: the places by name, each with `titel`, `wann` (small line on the chapter card), `karte`, `start` and optional
   `jahreszeit` (winter, fruehling, sommer, herbst), `licht` (tag, abend, nacht, dunkel = only a glow around the player),
-  `wetter`, `farben` (mauer, wand, boden, fassade), `tiere`, `verkehr` (bicycles or cars on a row; if one can walk there,
+  `wetter`, `farben` (mauer, wand, boden, fassade; `dach` turns buildings into striped tents), `tiere`, `verkehr` (bicycles or cars on a row; if one can walk there,
   `warnung` and `klingeln` say what happens). People, things to discover and scenes belong to a place (`ort`). A game with one
   place may keep `karte`, `start` and `wetter` at the top.
 - `art` in a scene makes it a task instead of a talk (`frage`, `wirkung` for 0, 1 and 2 points): `sammeln` (things on the
@@ -304,7 +306,7 @@ How it is written: a ` ```abenteuer ` block holds one line,
   one line wrong or missed. Rules are tested in `assets/akte.test.js`.
 - `art: wuerfeln` (`abenteuer-wuerfel.js`): rounds against somebody with a die of 20. Each of the 3 to 7 `runden` has `sagt`, three
   `wege` (`text`, `kraft`: mut, geduld or ordnung, `gut`: 2 right, 1 possible, 0 wrong; the better the answer, the lower the number
-  needed), `hilft` (things from the backpack), `klappt`, `daneben` and `darum` (the reason, always shown). `kulisse`: wald, fluss, burg;
+  needed), `hilft` (things from the backpack), `klappt`, `daneben` and `darum` (the reason, always shown). `kulisse`: wald, fluss, burg, zirkus;
   `aufstieg: true` lets the player raise one strength afterwards. `wuerfel` at the top holds `kekse` (second throws; each side
   quest brings one more) and `rucksack` (`id: {name, bild}`); a scene or a thing to collect hands them out with `gibt: <id>`.
   Every figure has `kraft`, together 6 points. Rules are tested in `assets/wuerfel.test.js`.

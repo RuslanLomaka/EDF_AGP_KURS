@@ -194,6 +194,30 @@
       ]
     },
     {
+      "question": "Eine Firma lädt Sie zum Gespräch ein. Über Fahrtkosten steht nirgends etwas. Was gilt normalerweise?",
+      "answers": [
+        {
+          "text": "Die Firma muss die nötigen Kosten bezahlen",
+          "correct": true
+        },
+        {
+          "text": "Fahrtkosten bezahlt man als Bewerber immer selbst",
+          "correct": false
+        },
+        {
+          "text": "Die Firma bezahlt nur, wenn Sie die Stelle bekommen",
+          "correct": false
+        }
+      ],
+      "explanation": "Wer einlädt, bezahlt normalerweise die nötigen Fahrtkosten, zum Beispiel eine Fahrkarte 2. Klasse. Das gilt nicht, wenn die Firma es vorher ausgeschlossen hat.",
+      "sources": [
+        {
+          "title": "Bewerbung: Diese Kosten werden erstattet (IG Metall)",
+          "url": "https://www.igmetall.de/service/ratgeber/bewerbung-diese-kosten-werden-erstattet"
+        }
+      ]
+    },
+    {
       "question": "Wie hoch ist der gesetzliche Mindestlohn ab Januar 2027?",
       "answers": [
         {

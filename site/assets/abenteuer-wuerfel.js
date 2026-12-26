@@ -51,6 +51,19 @@
       });
       g.fillStyle = '#efe9da'; for (let i = 0; i < 14; i++) g.fillRect(b * 0.62 + i * 37 % (b * 0.4), h * 0.74 - 2 - i * 5 % 17, 12, 3);
     },
+    zirkus(g, b, h, t) {
+      const boden = Math.round(h * 0.74), mitte = b / 2;
+      for (let i = -9; i < 9; i++) {  // the stripes of the tent run together at the top
+        g.fillStyle = i % 2 ? '#a83232' : '#e6d3b1'; g.beginPath(); g.moveTo(mitte + i * 2, -6); g.lineTo(mitte + (i + 1) * 2, -6);
+        g.lineTo(mitte + (i + 1) * b / 10, boden); g.lineTo(mitte + i * b / 10, boden); g.fill();
+      }
+      g.fillStyle = 'rgba(40,16,40,0.45)'; g.fillRect(0, 0, b, h);
+      for (let x = 4; x < b; x += 9) { const y = h * 0.12 + Math.sin(x / b * Math.PI * 3) ** 2 * h * 0.07; g.fillStyle = Math.sin(t / 260 + x) > 0 ? '#ffd34d' : '#a8782a'; g.fillRect(x, Math.round(y), 2, 2); }
+      for (let x = 3, i = 0; x < b; x += 11, i++) { const y = boden - 12 - i * 7 % 4; g.fillStyle = '#2a1730'; g.fillRect(x - 1, y + 6, 9, 9); g.fillStyle = ['#5d4258', '#6b4a4a', '#4d3a5c'][i % 3]; g.fillRect(x + 1, y, 5, 6); }
+      g.fillStyle = '#7f1d1d'; g.fillRect(0, boden - 4, b, 7); g.fillStyle = '#ffd34d'; for (let x = 6; x < b; x += 18) g.fillRect(x, boden - 2, 3, 3);
+      g.fillStyle = '#d9a866'; g.fillRect(0, boden + 3, b, h); g.fillStyle = '#c08d4c'; for (let i = 0; i < 26; i++) g.fillRect(i * 47 % b, boden + 5 + i * 13 % (h - boden), 3, 1);
+      [0.14, 0.78].forEach(x => { g.fillStyle = 'rgba(255,240,190,0.16)'; g.beginPath(); g.moveTo(x * b - 4, 0); g.lineTo(x * b + 4, 0); g.lineTo(x * b + 30, h); g.lineTo(x * b - 30, h); g.fill(); });
+    },
   };
   /** The die: a hexagon with the front face of a W20 and its number. */
   function wuerfel(g, x, y, r, zahl, dreh, farbe) {
