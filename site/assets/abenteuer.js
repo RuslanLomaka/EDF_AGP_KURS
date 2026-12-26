@@ -112,7 +112,7 @@
     buehne.append(cv, schild, ortSchild, vorhang);
     const feld = el('div', 'ab-feld');
     feld.setAttribute('aria-live', 'polite');
-    const g = cv.getContext('2d');
+    let g = cv.getContext('2d');
 
     const ersetze = t => t.replace(/\{(name|vorname|anrede)\}/g, (_, k) => held[k]);
     /** A line in the chosen help language under a German text (worttipps.js provides kurs.hilfe). */
@@ -169,6 +169,7 @@
         g.fillRect(zx * T + 5 - ox, zy * T + 7 - oy, 6, 2);
         g.fillRect(zx * T + 7 - ox, zy * T + 5 - oy, 2, 6);
       }
+      const abends = maleAbend(ox, oy);  // evening light falls on the ground and the walls, behind the people
       const alle = personen.filter(p => p.aussehen).map(p => ({ y: p.y * T, zeichne: () => {
         const wippt = !ruhig.matches && Math.floor(t / 600 + p.x) % 4 === 0 ? 1 : 0;
         schattenFleck(p.x * T - ox, p.y * T - oy);
@@ -194,7 +195,24 @@
         const b = fahrzeug(v.art, v.rechts, Math.floor(t / 130) % 2, v.nr);
         g.drawImage(b, Math.round(v.x) + 8 - b.width / 2 - ox, Math.round(v.y) + 16 - b.height - oy);
       } }));
-      alle.sort((a, b) => a.y - b.y).forEach(x => x.zeichne());
+      alle.sort((a, b) => a.y - b.y);
+      if (abends) {  // the figures get a layer of their own: a little darker, never under the glow of a window
+        if (ebene.width !== cv.width || ebene.height !== cv.height) ebene = flaeche(cv.width, cv.height);
+        const vorne = g;
+        g = ebene.getContext('2d');
+        g.setTransform(1, 0, 0, 1, 0, 0);
+        g.clearRect(0, 0, ebene.width, ebene.height);
+        g.setTransform(f, 0, 0, f, 0, 0);
+        g.imageSmoothingEnabled = false;
+        alle.forEach(x => x.zeichne());
+        g.globalCompositeOperation = 'source-atop';
+        toene(ox, oy, 0.3);
+        g.globalCompositeOperation = 'source-over';
+        g = vorne;
+        g.setTransform(1, 0, 0, 1, 0, 0);
+        g.drawImage(ebene, 0, 0);
+        g.setTransform(f, 0, 0, f, 0, 0);
+      } else alle.forEach(x => x.zeichne());
       // undiscovered things sparkle now and then
       d.entdeckungen.forEach((e, i) => {
         if (e.ort !== ort.id || z.entdeckt.has(i) || ruhig.matches) return;
@@ -225,7 +243,7 @@
         g.fillRect(X + 2, Y + 2, 2, 5);
         g.fillRect(X + 2, Y + 8, 2, 2);
       }
-      maleLicht(ox, oy);
+      maleDunkel(ox, oy);
       maleWetter(t, ox, oy);
       herzen = herzen.filter(h => t - h.t < 1400);
       herzen.forEach(h => {
@@ -236,23 +254,31 @@
         g.globalAlpha = 1;
       });
     }
-    /** Evening and night outside with glowing lamps and windows; "dunkel" is a dark room with a small light around us. */
-    function maleLicht(ox, oy) {
-      const art = szenen.get(z.szene).abend ? 'abend' : ort.licht;
-      if (art === 'abend' || art === 'nacht') {
-        const stark = art === 'nacht' ? 0.6 : 0.5;
-        aussen.forEach((zeile, y) => zeile.forEach((frei, x) => {
-          g.fillStyle = frei ? 'rgba(20,18,70,' + stark + ')' : 'rgba(60,40,90,0.13)';
-          g.fillRect(x * T - ox, y * T - oy, T, T);
-        }));
-        karte.forEach((zeile, y) => [...zeile].forEach((c, x) => {
-          if (c === 'f') { g.fillStyle = 'rgba(255,224,130,0.75)'; g.fillRect(x * T + 3 - ox, y * T + 2 - oy, 4, 9); g.fillRect(x * T + 9 - ox, y * T + 2 - oy, 4, 9); }
-          if (c === 'L') schein(x * T + 8 - ox, y * T - 6 - oy, 30, 0.75);
-          if (c === 'f') schein(x * T + 8 - ox, y * T + 14 - oy, 20, 0.35);
-          if (c === 'I') schein(x * T + 8 - ox, y * T + 6 - oy, 34 + Math.sin(performance.now() / 130 + x) * 2, 0.6);
-        }));
-      }
-      if (art === 'dunkel' && z.licht < 1) {
+    let ebene = flaeche(1, 1);
+    const lichtArt = () => (szenen.get(z.szene).abend ? 'abend' : ort.licht);
+    /** The colour of the evening, tile by tile: blue outside, almost nothing inside. */
+    function toene(ox, oy, stark) {
+      aussen.forEach((zeile, y) => zeile.forEach((frei, x) => {
+        g.fillStyle = frei ? 'rgba(20,18,70,' + stark + ')' : 'rgba(60,40,90,0.13)';
+        g.fillRect(x * T - ox, y * T - oy, T, T);
+      }));
+    }
+    /** Evening and night outside with glowing lamps and windows. Returns whether it is evening or night. */
+    function maleAbend(ox, oy) {
+      const art = lichtArt();
+      if (art !== 'abend' && art !== 'nacht') return false;
+      toene(ox, oy, art === 'nacht' ? 0.6 : 0.5);
+      karte.forEach((zeile, y) => [...zeile].forEach((c, x) => {
+        if (c === 'f') { g.fillStyle = 'rgba(255,224,130,0.75)'; g.fillRect(x * T + 3 - ox, y * T + 2 - oy, 4, 9); g.fillRect(x * T + 9 - ox, y * T + 2 - oy, 4, 9); }
+        if (c === 'L') schein(x * T + 8 - ox, y * T - 6 - oy, 30, 0.75);
+        if (c === 'f') schein(x * T + 8 - ox, y * T + 14 - oy, 20, 0.35);
+        if (c === 'I') schein(x * T + 8 - ox, y * T + 6 - oy, 34 + Math.sin(performance.now() / 130 + x) * 2, 0.6);
+      }));
+      return true;
+    }
+    /** "dunkel" is a dark room with a small light around us. */
+    function maleDunkel(ox, oy) {
+      if (lichtArt() === 'dunkel' && z.licht < 1) {
         const c = nebel.width === sicht.b * T && nebel.height === sicht.h * T ? nebel : (nebel = flaeche(sicht.b * T, sicht.h * T)), n = c.getContext('2d');
         n.globalCompositeOperation = 'source-over';
         n.clearRect(0, 0, c.width, c.height);
