@@ -103,7 +103,7 @@ class SyntheticSite:
         # minimal assets the layout may reference
         for name in ("style.css", "kern.js", "hinweis.js", "animation.js", "quiz.js", "lektion.js",
                      "vorlesen.js", "stand.js", "suche.js", "uebung.js", "kopieren.js", "abschnitte.js", "karten.js",
-                     "abenteuer-bilder.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer.js", "uhr.js", "worttipps.js"):
+                     "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer.js", "uhr.js", "worttipps.js"):
             write(self.site / "assets" / name, "/* test */\n")
         write(self.site / "themen.yaml", "- Arbeit & Geld\n- Arbeitsrecht\n- Selbstständigkeit\n")
         write(self.site / "betreiber.yaml",

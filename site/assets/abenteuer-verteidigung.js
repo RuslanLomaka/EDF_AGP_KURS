@@ -185,6 +185,11 @@
       const weg = log.weg.map(id => vorher.get(id)).find(q => q);
       if (weg && !log.durch.length) meldung = weg.boss ? '✓ ' + s.boss.name + ' ist weg!' : '✓ ' + richtigerHelfer(weg.art).name + ': „' + richtigerHelfer(weg.art).antwort + '“ ' + buchstabe(weg) + ' ist weg.';
       if (log.neu.some(q => q.boss)) meldung = '⚠ ' + s.boss.name + ' kommt! Kein Helfer hält ihn auf. Nur Wissen hilft: Beantworten Sie Lernkarten.';
+      if (log.durch.length) w.ton('nein');
+      else if (log.neu.some(q => q.boss)) w.ton('kapitel');
+      else if (weg) w.ton('ja');
+      else if ('karte' in tat) w.ton(tat.karte ? 'ja' : 'nein');
+      else w.ton('tick');
       if (st.ende) schluss(); else zeige();
     }
     function stelle(r, c) {

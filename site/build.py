@@ -1224,7 +1224,7 @@ def layout(title, active, main, description="", scripts=(), noindex=False, farbe
     if 'class="hilfesprache"' in main:
         scripts = (*scripts, "worttipps.js")  # before the game, which asks it for translations
     if 'class="abenteuer"' in main:
-        scripts = (*scripts, "abenteuer-bilder.js", "abenteuer-spiele.js",
+        scripts = (*scripts, "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js",
                    *(["abenteuer-verteidigung.js"] if "&quot;art&quot;:&quot;verteidigen&quot;" in main else []),
                    *(["abenteuer-wuerfel.js"] if "&quot;art&quot;:&quot;wuerfeln&quot;" in main else []),
                    *(["abenteuer-akte.js"] if "&quot;art&quot;:&quot;akte&quot;" in main else []), "abenteuer.js")

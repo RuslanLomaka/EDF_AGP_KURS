@@ -44,6 +44,7 @@
       const nimm = ja => {
         const richtig = ja === !!sache.gut;
         if (!richtig) fehler += 1;
+        w.ton(richtig ? 'ja' : 'nein');
         sache.weg = true;
         if (sache.gut) drin.push(sache.name);
         if (sache.gibt) z.beutel.add(sache.gibt);
@@ -76,7 +77,7 @@
         if (i >= alle.length) { ende(); return; }
         w.modus('reden');
         const x = alle[i], steuer = w.el('p', 'ab-steuer');
-        const nimm = ja => { if (ja !== !!x.gut) fehler += 1; i += 1; eins(); };
+        const nimm = ja => { const richtig = ja === !!x.gut; if (!richtig) fehler += 1; w.ton(richtig ? 'ja' : 'nein'); i += 1; eins(); };
         steuer.append(w.knopf('ab-knopf ab-ja', 'Fangen', () => nimm(true)), w.knopf('ab-knopf ab-zweit ab-nein', 'Fallen lassen', () => nimm(false)), w.ueberspringen(s));
         w.setze(w.el('p', 'ab-auftrag', w.ersetze(s.frage)), w.el('p', 'ab-zettel', x.text), w.el('p', 'ab-tipp', (i + 1) + ' von ' + alle.length), steuer);
       };
@@ -86,7 +87,7 @@
     const zettel = alle.map((x, i) => ({ ...x, start: 0.6 + i * 1.75, lage: ((i * 0.37 + Math.random() * 0.2) % 1), fertig: false }));
     const stand = w.el('p', 'ab-drin');
     const zeigeStand = () => { stand.textContent = 'Gefangen: ' + gefangen + ' von ' + gute; };
-    let x0 = 0.5, ziel = 0.5, beginn = 0, letzte = 0, blitz = [], breite = 1;
+    let x0 = 0.5, ziel = 0.5, zeit = 0, letzte = 0, blitz = [], breite = 1;
     const tasten = e => {
       const r = { ArrowLeft: -1, ArrowRight: 1 }[e.key];
       if (!r) return;
@@ -119,9 +120,10 @@
       },
     };
     z.eigenesBild = (g, t, b, h) => {
-      if (!beginn) { beginn = t; letzte = t; }
-      const zeit = (t - beginn) / 1000, dt = Math.min(0.06, (t - letzte) / 1000), boden = h - 18;
+      // on a slow device everything gets slower together, so the things never fall faster than the figure can run
+      const dt = letzte ? Math.min(0.06, (t - letzte) / 1000) : 0, boden = h - 18;
       letzte = t;
+      zeit += dt;
       breite = b;
       x0 += Math.max(-dt * 1.15, Math.min(dt * 1.15, ziel - x0));
       const X = 18 + x0 * (b - 36);
@@ -137,6 +139,7 @@
         if (y > boden - 44 && y < boden - 24 && Math.abs(x - X) < br / 2 + 8) {
           q.fertig = true;
           if (q.gut) gefangen += 1; else fehler += 1;
+          w.ton(q.gut ? 'ja' : 'nein');
           blitz.push({ x, y, t, gut: q.gut });
           zeigeStand();
           return;
@@ -200,6 +203,7 @@
         if (!gewaehlt) { meldung.textContent = 'Wählen Sie zuerst links eine Klemme.'; return; }
         if (+gewaehlt.dataset.nr !== nr) {
           fehler += 1;
+          w.ton('funke');
           meldung.textContent = '⚡ Zzzt! Es funkt. „' + gewaehlt.textContent + '“ und „' + b.textContent + '“ passen nicht zusammen.';
           kasten.classList.remove('funkt');
           void kasten.offsetWidth;
@@ -213,6 +217,7 @@
         [gewaehlt, b].forEach(e => { e.classList.add('fest'); e.style.setProperty('--kabel', FARBE[nr]); e.setAttribute('aria-disabled', 'true'); });
         waehle(null);
         zeichne();
+        w.ton(fertigKabel.size === s.paare.length ? 'fund' : 'ja');
         meldung.textContent = '✓ Verbunden: ' + fertigKabel.size + ' von ' + s.paare.length;
         if (fertigKabel.size === s.paare.length) {
           z.licht = w.ruhig.matches ? 1 : 0.01;

@@ -323,6 +323,8 @@ How it is written: a ` ```abenteuer ` block holds one line,
   `plaetze`, `treff`, `knopf`, `laune`. `{name}`, `{vorname}`, `{anrede}` stand for the chosen figure.
 - Wrong answers are funny, never humiliating; nobody is laughed at for their origin or language.
 - Mouse, touch, arrow keys and Enter work; a button walks to the next person, so nobody has to find the way.
+- Sounds (`abenteuer-ton.js`): short tones made by the browser, no files. `ton(name)` in the engine, `w.ton(name)` in tasks;
+  the button 🔊 in the head line switches them off for the open page. A sound only repeats what the page also shows.
 - Points live only on the open page, nothing is stored. Without JavaScript the story is there as text.
 
 **Tips and help languages** (`worttipps: true` in the front matter of an article or a step lesson with a "Wörter" section).

@@ -21,6 +21,7 @@
         if (gesehen.has(i)) return;
         gesehen.add(i);
         if (!z.spur) falsch += 1;
+        w.ton(z.spur ? 'ja' : 'tick');
         b.classList.add(z.spur ? 'spur' : 'normal');
         b.setAttribute('aria-disabled', 'true');
         b.append(w.el('small', '', (z.spur ? '🔎 Spur! ' : '✓ Das ist normal. ') + z.grund));
@@ -34,6 +35,7 @@
     s.wege.forEach(q => {
       const b = w.knopf('ab-knopf ab-zweit ab-weg-pruefen', q.name, () => {
         befunde.push(q);
+        w.ton('tick');
         const e = w.el('div', 'ab-befund');
         e.append(w.el('strong', '', q.name + ': '), q.fund);
         wege.append(e);
@@ -45,6 +47,7 @@
     const stemple = echt => {
       const verpasst = s.zeilen.filter((z, i) => z.spur && !gesehen.has(i));
       const p = punkte({ echt: !!s.echt, stempel: echt, falsch, verpasst: verpasst.length, geprueft: befunde.length });
+      w.ton('stempel');
       const papier = blatt.cloneNode(true);
       papier.querySelectorAll('button').forEach(b => { b.disabled = true; });
       papier.append(w.el('span', 'ab-stempel ' + (echt ? 'ab-echt' : 'ab-fake'), echt ? 'ECHT' : 'FAKE'));

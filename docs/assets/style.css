@@ -1013,6 +1013,8 @@ button[data-u]::after { content: attr(data-u); display: block; width: 100%; font
 .ab-balken { flex: 1 1 4rem; min-width: 3rem; height: 0.55rem; border-radius: 99px; background: var(--line); overflow: hidden; }
 .ab-balken i { display: block; height: 100%; width: 0; border-radius: 99px; background: var(--ton); transition: width 0.5s; }
 .ab-zahl { min-height: 2.75rem; padding: 0.2rem 0.65rem; font: inherit; font-weight: 600; color: var(--fg); background: var(--ton-soft); border: 0; border-radius: 10px; cursor: pointer; }
+.ab-ton { min-width: 2.75rem; }
+.ab-ton[hidden] { display: none; }
 .ab-buehne { position: relative; overflow: hidden; border-radius: 12px; background: #3a3357; line-height: 0; }
 .ab-welt { display: block; width: 100%; height: auto; image-rendering: pixelated; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
 .ab-welt:focus { outline: none; }
@@ -1055,6 +1057,11 @@ button[data-u]::after { content: attr(data-u); display: block; width: 100%; font
 @media (hover: hover) { .ab-antwort:hover, .ab-held:hover { border-color: var(--ton); } .ab-antwort:hover { background: var(--ton-soft); } .ab-held:hover { transform: translateY(-3px); } .ab-held:hover .ab-froh { opacity: 1; } }
 .ab-antwort:focus-visible { border-color: var(--ton); background: var(--ton-soft); }
 .ab-buchstabe { flex: none; display: grid; place-items: center; width: 1.8rem; height: 1.8rem; border-radius: 50%; background: var(--ton); color: var(--card); font-weight: 750; }
+/* the letter itself sits in the middle of its circle, whatever font the device uses (some put capitals low in the line) */
+@supports (text-box: trim-both cap alphabetic) and (height: 1cap) {
+  .ab-buchstabe, .quiz-buchstabe { display: block; box-sizing: border-box; padding-block: calc((1.8rem - 1cap) / 2); text-align: center; line-height: 1; text-box: trim-both cap alphabetic; }
+  .quiz-buchstabe { padding-block: calc((1.75rem - 1cap) / 2); }
+}
 .ab-merke, .ab-fund { margin: 0.8rem 0; padding: 0.7rem 1rem; border-left: 5px solid var(--erg-line); border-radius: 0 12px 12px 0; background: var(--erg-bg); }
 .ab-merke-2 { border-color: var(--ok); background: color-mix(in srgb, var(--ok) 10%, var(--card)); }
 .ab-merke-0 { border-color: var(--warn-line); background: var(--warn-bg); }

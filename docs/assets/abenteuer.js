@@ -23,6 +23,8 @@
     return b;
   };
   const spiele = window.abenteuerSpiele || {};
+  const klang = window.abenteuerTon;
+  const ton = (name, hoehe) => { if (klang) klang.spiele(name, hoehe); };
 
   // ------------------------------------------------------------------ one game
   function starte(box) {
@@ -87,7 +89,16 @@
     const suche = knopf('ab-zahl', '', () => { if (z.modus !== 'ende') zeigeTasche(); });
     const helfen = knopf('ab-zahl', '', () => { if (z.modus !== 'ende') zeigeTasche(); });
     helfen.hidden = !QUESTS.length;
-    kopf.append(uhr, stufe, balken, tasche, suche, helfen);
+    const tonKnopf = knopf('ab-zahl ab-ton', '', () => { klang.an = !klang.an; zeigeTon(); ton('ja'); });
+    tonKnopf.hidden = !klang || !klang.gibtEs;
+    function zeigeTon() {
+      const an = klang && klang.an;
+      tonKnopf.textContent = an ? '🔊' : '🔇';
+      tonKnopf.title = an ? 'Ton ausschalten' : 'Ton einschalten';
+      tonKnopf.setAttribute('aria-label', tonKnopf.title);
+    }
+    zeigeTon();
+    kopf.append(uhr, stufe, balken, tasche, suche, helfen, tonKnopf);
     const buehne = el('div', 'ab-buehne');
     const cv = el('canvas', 'ab-welt');
     cv.tabIndex = 0;
@@ -122,7 +133,9 @@
       const schmal = w < 560;
       const gross = !z || darfGehen() || z.eigenesBild;
       sicht.b = Math.min(breite, schmal ? 11 : 22);
-      sicht.h = z && z.zeilen ? (schmal ? z.zeilen[0] : z.zeilen[1]) : Math.min(hoehe, gross ? (schmal ? 9 : 13) : (schmal ? 5 : 8));
+      sicht.h = z && z.zeilen ? (schmal ? z.zeilen[0] : z.zeilen[1]) : Math.min(hoehe, gross ? (schmal ? 10 : 14) : (schmal ? 7 : 10));
+      if (!gross && !(z && z.zeilen)) sicht.b = Math.min(sicht.b, Math.round(sicht.h * 2.2));  // a talk in a low place: closer, not a thin strip
+      if (!gross && z && !z.zeilen && z.hoch) sicht.h = Math.min(sicht.h, z.hoch);
       const f = Math.max(2, Math.min(6, Math.ceil(w * Math.min(window.devicePixelRatio || 1, 2) / (sicht.b * T))));
       cv.width = sicht.b * T * f;
       cv.height = sicht.h * T * f;
@@ -400,6 +413,7 @@
       const ziel = z.ziel, danach = z.danach;
       [z.x, z.y] = z.sicher;
       Object.assign(z, { px: z.x * T, py: z.y * T, weg: [], danach: null, mut: false, stoesse: (z.stoesse || 0) + 1 });
+      ton('klingel');
       feld.querySelectorAll('.ab-rand').forEach(e => e.remove());
       const k = el('div', 'ab-rand ab-stoss');
       k.append(el('p', 'ab-urteil', ort.klingeln[(z.stoesse - 1) % ort.klingeln.length]));
@@ -418,6 +432,7 @@
         z.x = nx;
         z.y = ny;
         z.weg.shift();
+        if ((nx + ny) % 2) ton('schritt');
         if (!spur(nx, ny)) { if (z.sicher[1] !== ny) feld.querySelectorAll('.ab-rand').forEach(e => e.remove()); z.sicher = [nx, ny]; if (z.weg.length) z.mut = false; }
         if (!z.weg.length) angekommen();
       } else {
@@ -512,6 +527,7 @@
     }
     function modus(m) {
       z.modus = m;
+      z.hoch = 0;
       box.dataset.modus = m;
       groesse();
       weiter();
@@ -534,12 +550,15 @@
       if (p.rolle) h.append(el('small', '', p.rolle));
       return [kopfBild, h];
     }
+    /** Everybody has an own voice, always the same one. */
+    const stimme = p => (p.aussehen ? ton('rede', 0.75 + [...p.id].reduce((n, c) => n + c.charCodeAt(0), 0) % 8 / 10 + (p.aussehen.klein ? 0.5 : 0)) : ton('handy'));
     const zeilen = t => ersetze(t).split('\n').filter(x => x.trim()).map(x => el('p', 'ab-text', x));
     function zeigeSzene(s) {
       modus('reden');
       if (s.uhr) z.uhr = s.uhr;
       zeigeKopf();
       const p = person(s.bei);
+      stimme(p);
       const [bildP, name] = sprecher(p, 'neutral');
       const rede = el('div', 'ab-rede');
       rede.append(name, ...zeilen(s.text));
@@ -568,7 +587,13 @@
     function zeigeAlles() {
       const leiste = document.querySelector('.schnellnav');
       const oben = 66, unten = innerHeight - 8 - (leiste && getComputedStyle(leiste).bottom === '0px' ? leiste.offsetHeight : 0);
-      const o = e => e.getBoundingClientRect().top, ende = feld.getBoundingClientRect().bottom;
+      const o = e => e.getBoundingClientRect().top;
+      if (z && z.modus === 'reden' && !z.zeilen) {  // a talk with a long text: the picture gives way, so that the people stay in view
+        const platz = Math.floor((unten - oben - (feld.getBoundingClientRect().bottom - buehne.getBoundingClientRect().bottom)) / (buehne.clientWidth / sicht.b));
+        const hoch = Math.max(buehne.clientWidth < 560 ? 5 : 8, platz);
+        if (hoch < sicht.h) { z.hoch = hoch; groesse(); weiter(); }
+      }
+      const ende = feld.getBoundingClientRect().bottom;
       if (o(kopf) >= oben && ende <= unten) return;
       let weg = o(feld) - oben;
       if (ende - o(kopf) <= unten - oben) weg = o(kopf) - oben;
@@ -597,6 +622,7 @@
       if (neuerSatz) z.saetze.push(s.id);
       if (a.uhr) z.uhr = a.uhr;
       const nr = zeigeKopf();
+      ton(nr + 1 > vorher ? 'aufstieg' : ['nein', 'geht', 'gut'][punkte]);
       if (p.aussehen && p.ort === ort.id) {
         for (let n = 0; n < punkte; n++) herzen.push({ x: p.x * T + 1 + n * 8 - (punkte - 1) * 4, y: p.y * T - 14, t: performance.now() + n * 120 });
       }
@@ -650,7 +676,7 @@
     };
     /** What the tasks in abenteuer-spiele.js may use. */
     const werkzeug = {
-      el, knopf, ersetze, hilfe, kern, ruhig, bilder, feld, cv, buehne,
+      el, knopf, ton, ersetze, hilfe, kern, ruhig, bilder, feld, cv, buehne,
       setze: (...teile) => setze(feld, ...teile),
       stand: () => z,
       person,
@@ -707,6 +733,7 @@
     function kapitel() {
       if (d.orte.length < 2) return;
       clearTimeout(vorhangUhr);
+      ton('kapitel');
       vorhang.textContent = '';
       vorhang.append(el('small', '', 'Kapitel ' + (d.orte.indexOf(ort) + 1) + (ort.wann ? ' · ' + ort.wann : '')), el('strong', '', ort.titel));
       vorhang.hidden = true;
@@ -724,6 +751,7 @@
       const eigene = [].concat(p.nebenbei), nr = z.gesagt[p.id] || 0;
       let text = bringt ? bringt.dank : bittet ? bittet.bitte : wartet ? wartet.wartet : eigene[nr % eigene.length];
       if (!bringt && !bittet && !wartet) z.gesagt[p.id] = nr + 1;
+      if (bringt) ton('gut'); else stimme(p);
       const [bildP, name] = sprecher(p, bringt ? 'froh' : 'neutral');
       const rede = el('div', 'ab-rede');
       rede.append(name, ...zeilen(text));
@@ -747,6 +775,7 @@
     }
     function zeigeFund(q) {
       z.hilfe[q.id] = 'hat';
+      ton('fund');
       modus('reden');
       const k = el('div', 'ab-dialog'), rede = el('div', 'ab-rede'), c = flaeche(70, 70), cg = c.getContext('2d');
       cg.imageSmoothingEnabled = false;
@@ -768,6 +797,7 @@
     function zeigeEntdeckung(i) {
       const e = d.entdeckungen[i], neu = !z.entdeckt.has(i);
       z.entdeckt.add(i);
+      ton('fund');
       modus('reden');
       zeigeKopf();
       const k = el('div', 'ab-fund');
@@ -792,6 +822,7 @@
     function zeigeEnde() {
       const nr = zeigeKopf();
       z.modus = 'ende';
+      ton('ende');
       box.dataset.modus = 'ende';
       const fertig = el('div', 'ab-ende');
       const b = portrait(held.aussehen, 'froh');

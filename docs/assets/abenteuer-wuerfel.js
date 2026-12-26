@@ -147,6 +147,7 @@
       zahl = n; zeichen = null;
       const dauer = w.ruhig.matches ? 0 : 1100;
       dreht = performance.now() + dauer;
+      if (dauer) w.ton('wurf');
       w.setze(kopf(), w.el('p', 'ab-meldung', 'Der Würfel rollt …'));
       w.zeigeBuehne();
       const runde = nr, da = () => z.eigenesBild && runde === nr;
@@ -156,6 +157,7 @@
         farbe = ok ? ['#15803d', '#166534'] : ['#b3261e', '#7f1d1d'];
         zeichen = ok ? ['✓', '#7be495'] : ['✗', '#ff8f7f'];
         if (ok) bebt = performance.now() + 500;
+        w.ton(ok ? 'ja' : 'nein');
         w.feld.querySelector('.ab-meldung').textContent = '🎲 ' + n + (ok ? ' – geschafft!' : ' – daneben!');
         setTimeout(() => { if (da()) ergebnis(x, n); }, dauer ? 1000 : 300);
       }, dauer);
