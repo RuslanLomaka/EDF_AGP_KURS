@@ -407,8 +407,8 @@ def aufgabe_pruefen(s, wo, txt, ort, fail, gemeinsam=None):
     if s["art"] == "wuerfeln":  # rounds against somebody; dice, backpack and cookies stand once in "wuerfel"
         if not isinstance(gemeinsam, dict) or not isinstance(gemeinsam.get("rucksack"), dict) or not isinstance(gemeinsam.get("kekse"), int):
             fail(f"{wo}: the game needs 'wuerfel' with kekse (number) and rucksack ({{id: {{name, bild}}}})")
-        if s.get("kulisse") not in ("wald", "fluss", "burg"):
-            fail(f"{wo}: 'kulisse' must be wald, fluss or burg")
+        if s.get("kulisse") not in ("wald", "fluss", "burg", "zirkus"):
+            fail(f"{wo}: 'kulisse' must be wald, fluss, burg or zirkus")
         lesen = []
         for r in paarliste("runden", 3, 7):
             for key in ("sagt", "klappt", "daneben", "darum"):
