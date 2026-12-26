@@ -50,7 +50,7 @@ orte:
     wann: "Am Morgen, 8:50 Uhr"
     jahreszeit: fruehling
     start: [12, 10]
-    farben: {fassade: "#c4473a"}
+    farben: {dach: "#c0392b"}
     tiere:
       - {art: katze, von: [14, 7], bis: [16, 8], name: "Leo, der Löwe", text: "Auf seinem Halsband steht „Löwe“. Er ist ein Kater. Hier sagt ihm das niemand."}
     karte: &platz
@@ -69,19 +69,19 @@ orte:
     titel: "In der Manege"
     wann: "Punkt 9 Uhr"
     start: [8, 10]
-    farben: {wand: "#b9453b", mauer: "#5a1f2b", boden: "#d9b277"}
+    farben: {wand: "#b9453b", mauer: "#5a1f2b", boden: "#b98b5e"}
     karte:
       - "######################"
       - "#WWNWWWWWWWWWWWWWNWWW#"
-      - "#V__________________l#"
-      - "#__________________P_#"
-      - "#____::::::::::::____#"
-      - "#___::::::::::::::___#"
-      - "#___::::::::::::::___#"
-      - "#___::::::::::::::___#"
-      - "#____::::::::::::____#"
-      - "#____________________#"
-      - "#_SSSSSS____SSSSSSS__#"
+      - "#V..................l#"
+      - "#..................P.#"
+      - "#....************....#"
+      - "#...**************...#"
+      - "#...**************...#"
+      - "#...**************...#"
+      - "#....************....#"
+      - "#....................#"
+      - "#.SSSSSS....SSSSSSS..#"
       - "########D#############"
   abend:
     titel: "Wieder draußen"
@@ -89,28 +89,29 @@ orte:
     jahreszeit: fruehling
     licht: abend
     start: [12, 2]
-    farben: {fassade: "#c4473a"}
+    farben: {dach: "#c0392b"}
     karte: *platz
 personen:
-  - {id: emil, name: "Emil", rolle: "Ihr Mitbewohner, lernt Jonglieren", ort: wohnung, steht: [5, 3], treff: [5, 4], blick: unten, aussehen: {haut: "#f3cdb4", haar: "#b5702c", frisur: locken, hemd: "#7c3aed", hose: "#39406b"}, nebenbei: ["„Mit zwei Bällen kann ich es schon“, sagt Emil. „Mit dem dritten Ball hatte die Lampe ein Problem.“", "„Ich hatte auch mal ein Vorstellungsgespräch“, sagt Emil. „Ich habe gesagt, ich habe keine Fragen. Sie hatten dann auch keine mehr.“"]}
+  - {id: emil, name: "Emil", rolle: "Ihr Mitbewohner, lernt Jonglieren", ort: wohnung, steht: [5, 3], treff: [6, 3], blick: rechts, aussehen: {haut: "#f3cdb4", haar: "#b5702c", frisur: locken, hemd: "#7c3aed", hose: "#39406b"}, nebenbei: ["„Mit zwei Bällen kann ich es schon“, sagt Emil. „Mit dem dritten Ball hatte die Lampe ein Problem.“", "„Ich hatte auch mal ein Vorstellungsgespräch“, sagt Emil. „Ich habe gesagt, ich habe keine Fragen. Sie hatten dann auch keine mehr.“"]}
+  - {id: milica, name: "Milica", rolle: "Ihre Mitbewohnerin, arbeitet nachts im Krankenhaus", ort: wohnung, steht: [11, 6], treff: [11, 7], blick: links, aussehen: {haut: "#f1cbaa", haar: "#3a2430", frisur: lang, hemd: "#93c5fd", hose: "#1f2937"}, nebenbei: ["„Heute Nacht habe ich Dienst“, sagt Milica. „Bitte erzähl mir morgen alles. Aber erst nach sechs Stunden Schlaf.“", "„Ich hatte drei Absagen“, sagt Milica. „Beim vierten Gespräch hat es geklappt. Die ersten drei waren einfach Übung.“"]}
   - {id: ferdinand, name: "Ferdinand", rolle: "der alte Mann mit dem Besen", ort: platz, steht: [11, 7], treff: [12, 7], blick: rechts, aussehen: {haut: "#eec3a0", haar: "#e5e7eb", frisur: kurz, bart: true, brille: true, hemd: "#64748b", hose: "#3e4354"}, nebenbei: ["„Ich fege hier seit 1961“, sagt Ferdinand. „Der Staub ist von 1960.“", "„Alle laufen an mir vorbei“, sagt Ferdinand. „Dabei weiß ich alles.“"]}
-  - {id: fatou, name: "Fatou Diallo", rolle: "Trapez, 12 Meter hoch", ort: platz, steht: [6, 5], treff: [6, 6], blick: unten, aussehen: {haut: "#7a4a2f", haar: "#1f1a24", frisur: dutt, hemd: "#f59e0b", hose: "#7a1f4d"}, nebenbei: ["„Vor dem Gespräch war ich nervöser als auf dem Trapez“, sagt Fatou. „Unter dem Trapez hängt nämlich ein Netz.“", "„Mein Tipp? Atmen“, sagt Fatou. „Das vergessen viele.“"]}
-  - {id: tarek, name: "Tarek Mansour", rolle: "Popcorn und Kaffee", ort: platz, steht: [18, 5], treff: [18, 6], blick: unten, aussehen: {haut: "#d9a878", haar: "#2b2230", frisur: kurz, bart: true, hemd: "#ffffff", hose: "#1f2937"}, nebenbei: ["„Süß oder salzig?“, fragt Tarek. „Das ist hier die einzige verbotene Frage. Letztes Jahr gab es Streit.“", "„Ich habe Mathematik studiert“, sagt Tarek. „Ich weiß genau, wie viele Körner in eine Tüte passen. Niemand fragt.“"]}
-  - {id: bruno, name: "Bruno Kessler", rolle: "Löwentrainer und Personalchef", ort: zelt, steht: [7, 5], treff: [7, 6], blick: unten, aussehen: {haut: "#f1c9a5", haar: "#7b4a2a", frisur: glatze, bart: true, hemd: "#fde68a", hose: "#2b2230", jacke: "#7a1f4d"}, nebenbei: ["„Menschen sind wie Löwen“, sagt Bruno. „Zuerst freundlich Guten Tag sagen. Und nicht auf den Schwanz treten.“", "„Mein Löwe ist nicht klein“, sagt Bruno. „Er ist weit weg.“"]}
+  - {id: fatou, name: "Fatou Diallo", rolle: "Trapez, 12 Meter hoch", ort: platz, steht: [6, 5], treff: [7, 5], blick: rechts, aussehen: {haut: "#7a4a2f", haar: "#1f1a24", frisur: dutt, hemd: "#f59e0b", hose: "#7a1f4d"}, nebenbei: ["„Vor dem Gespräch war ich nervöser als auf dem Trapez“, sagt Fatou. „Unter dem Trapez hängt nämlich ein Netz.“", "„Mein Tipp? Atmen“, sagt Fatou. „Das vergessen viele.“"]}
+  - {id: tarek, name: "Tarek Mansour", rolle: "Popcorn und Kaffee", ort: platz, steht: [18, 5], treff: [17, 5], blick: links, aussehen: {haut: "#d9a878", haar: "#2b2230", frisur: kurz, bart: true, hemd: "#ffffff", hose: "#1f2937"}, nebenbei: ["„Süß oder salzig?“, fragt Tarek. „Das ist hier die einzige verbotene Frage. Letztes Jahr gab es Streit.“", "„Ich habe Mathematik studiert“, sagt Tarek. „Ich weiß genau, wie viele Körner in eine Tüte passen. Niemand fragt.“"]}
+  - {id: bruno, name: "Bruno Kessler", rolle: "Löwentrainer und Personalchef", ort: zelt, steht: [7, 6], treff: [8, 6], blick: rechts, aussehen: {haut: "#f1c9a5", haar: "#7b4a2a", frisur: glatze, bart: true, hemd: "#fde68a", hose: "#2b2230", jacke: "#7a1f4d"}, nebenbei: ["„Menschen sind wie Löwen“, sagt Bruno. „Zuerst freundlich Guten Tag sagen. Und nicht auf den Schwanz treten.“", "„Mein Löwe ist nicht klein“, sagt Bruno. „Er ist weit weg.“"]}
   - {id: krumm, name: "Renate Krumm", rolle: "Kasse, zählt alles zweimal", ort: zelt, steht: [15, 8], treff: [14, 8], blick: links, aussehen: {haut: "#f3d0b0", haar: "#9ca3af", frisur: kurz, brille: true, hemd: "#475569", hose: "#1f2937"}, nebenbei: ["„In der Kasse sind 412 Euro und 7 Cent“, sagt Frau Krumm. „Und ein Knopf. Der Knopf macht mich wahnsinnig.“", "Frau Krumm zählt die Stühle. Dann zählt sie die Stühle noch einmal."]}
-  - {id: neugierini, name: "Der Große Neugierini", rolle: "Zauberer, will alles wissen", ort: zelt, steht: [14, 4], treff: [13, 4], blick: links, aussehen: {haut: "#f0c6a4", haar: "#2b2230", frisur: lang, bart: true, hut: spitz, hemd: "#5b21b6", hose: "#1e1b4b"}, nebenbei: ["„Ich kann Gedanken lesen“, sagt der Zauberer. „Sie denken gerade: Das glaube ich nicht. Richtig?“", "„Eigentlich heiße ich Bernd“, flüstert der Zauberer. „Aber wer kauft Karten für den Großen Bernd?“"]}
-  - {id: direktorin, name: "Adelheid Zitterbein", rolle: "Zirkusdirektorin", ort: zelt, steht: [10, 3], treff: [10, 4], blick: unten, aussehen: {haut: "#eebd98", haar: "#c2410c", frisur: locken, hemd: "#ffffff", hose: "#111827", jacke: "#b91c1c"}, nebenbei: ["„Bei uns fällt jeder einmal hin“, sagt Frau Zitterbein. „Wichtig ist, dass es elegant aussieht.“", "Frau Zitterbein übt ihre Trommel. Eigentlich ist es der Deckel von einem Kochtopf."]}
+  - {id: neugierini, name: "Der Große Neugierini", rolle: "Zauberer, will alles wissen", ort: zelt, steht: [15, 5], treff: [14, 5], blick: links, aussehen: {haut: "#f0c6a4", haar: "#2b2230", frisur: lang, bart: true, hut: spitz, hemd: "#5b21b6", hose: "#1e1b4b"}, nebenbei: ["„Ich kann Gedanken lesen“, sagt der Zauberer. „Sie denken gerade: Das glaube ich nicht. Richtig?“", "„Eigentlich heiße ich Bernd“, flüstert der Zauberer. „Aber wer kauft Karten für den Großen Bernd?“"]}
+  - {id: direktorin, name: "Adelheid Zitterbein", rolle: "Zirkusdirektorin", ort: zelt, steht: [10, 4], treff: [11, 4], blick: rechts, aussehen: {haut: "#eebd98", haar: "#c2410c", frisur: locken, hemd: "#ffffff", hose: "#111827", jacke: "#b91c1c"}, nebenbei: ["„Bei uns fällt jeder einmal hin“, sagt Frau Zitterbein. „Wichtig ist, dass es elegant aussieht.“", "Frau Zitterbein übt ihre Trommel. Eigentlich ist es der Deckel von einem Kochtopf."]}
 nebenaufgaben:
-  - id: ball
-    von: emil
-    titel: "Der dritte Ball"
-    bitte: "„Hast du meinen dritten Ball gesehen?“, fragt Emil. „Er ist weggeflogen. Mit zwei Bällen sieht Jonglieren traurig aus.“"
-    wartet: "„Der Ball ist rund“, sagt Emil. „Er kann überall sein.“"
-    ding: "Ein Ball"
-    bild: ball
+  - id: schluessel
+    von: milica
+    titel: "Milicas Schlüssel"
+    bitte: "„Mein Schlüssel ist weg!“, ruft Milica. „In 20 Minuten fährt mein Bus zum Nachtdienst. Ich glaube, Emil hat damit jongliert.“"
+    wartet: "„Schau bitte auf den Boden“, sagt Milica. „Dort landet bei Emil alles.“"
+    ding: "Ein Schlüssel"
+    bild: schluessel
     bei: [2, 7]
-    fund: "Der Ball liegt in der Ecke, neben einer Socke und einem sehr alten Keks. Die Socke bleibt liegen. Bringen Sie Emil den Ball."
-    dank: "„Mein Ball! Du bist die Beste oder der Beste, je nachdem!“, ruft Emil. Er wirft drei Bälle hoch. Zwei kommen zurück. „Hier, ein Keks für morgen.“"
+    fund: "Der Schlüssel liegt in der Ecke, neben einer Socke und einem sehr alten Keks. Die Socke bleibt liegen. Bringen Sie Milica den Schlüssel."
+    dank: "„Du rettest zwölf Patienten und mich!“, ruft Milica. „Hier, ein Keks für morgen. Ein neuer, keine Angst. Viel Glück im Zirkus!“"
   - id: handschuh
     von: fatou
     titel: "Fatous Handschuh"
@@ -131,7 +132,7 @@ nebenaufgaben:
     wartet: "„Frau Krumm steht im Zelt“, sagt Tarek. „Sie hören sie. Sie zählt laut.“"
     dank: "Frau Krumm trinkt. Dann lächelt sie, genau eine Sekunde lang. „Hier, ein Keks. Es sind noch 43. Jetzt 42.“"
 entdeckungen:
-  - {ort: wohnung, bei: [3, 2], name: "Der Kühlschrank", text: "Darin liegen: eine Zitrone, drei Bälle Käse und ein Zettel von Emil: „Viel Glück morgen! Der Käse ist meiner.“"}
+  - {ort: wohnung, bei: [3, 2], name: "Der Kühlschrank", text: "Darin liegen: eine Zitrone, drei Stück Käse und ein Zettel von Emil: „Viel Glück morgen! Der Käse ist meiner.“"}
   - {ort: wohnung, bei: [7, 2], name: "Das Bücherregal", text: "Ein Buch heißt „Jonglieren in 7 Tagen“. Emil liest es seit zwei Jahren."}
   - {ort: platz, bei: [17, 7], name: "Die Kisten", text: "Auf der ersten Kiste steht „Vorsicht, Glas“, auf der zweiten „Vorsicht, Clown“."}
   - {ort: platz, bei: [22, 7], name: "Das Fahrrad", text: "Es hat nur ein Rad, das wirklich fährt. Das andere ist aus Schokolade. Es ist für die Vorstellung am Abend."}
@@ -169,7 +170,7 @@ szenen:
       - {bild: brief, name: "Ihre Ausweispapiere", bei: [8, 6], gut: true, gibt: papiere, text: "Ausweis und, wenn Sie einen haben, der Aufenthaltstitel. Die Firma muss prüfen, ob Sie hier arbeiten dürfen."}
       - {bild: brokkoli, name: "Ein Brokkoli", bei: [6, 6], text: "„Gegen die Nervosität“, sagt Emil. In einer Mappe macht ein Brokkoli andere Menschen nervös."}
       - {bild: stifte, name: "Ihr Notizzettel", bei: [1, 6], gut: true, gibt: notizen, text: "Drei Stärken, zwei Fragen an die Firma, eine Telefonnummer. Dieser Zettel ist Gold wert."}
-      - {bild: kaffee, name: "Eine Tasse Kaffee", bei: [12, 7], text: "Kaffee in der Mappe? Das gibt einen sehr braunen Lebenslauf."}
+      - {bild: kaffee, name: "Eine Tasse Kaffee", bei: [4, 7], text: "Kaffee in der Mappe? Das gibt einen sehr braunen Lebenslauf."}
       - {bild: handy, name: "Emils Handy, ganz laut", bei: [8, 7], text: "„Damit du Musik hast!“ Nein danke. Ihr eigenes Handy stellen Sie morgen auf lautlos."}
     wirkung:
       - "In der Mappe herrscht Chaos. Emil findet das gut. Das ist kein gutes Zeichen."

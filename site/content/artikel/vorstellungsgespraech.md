@@ -430,7 +430,7 @@ Olena Koval
 - **Ziel:** unter Druck schnell eine gute Antwort finden und verbotene Fragen erkennen.
 - **So läuft es:** zu zweit an einem Gerät. Eine Person liest die Frage laut vor. Beide einigen sich auf eine Antwort, dann wird gewürfelt. Nach jeder Runde steht da, warum die Antwort gut oder schlecht war.
 - **Was in die Mappe kommt:** Lebenslauf, Zeugnisse mit Übersetzung, Ausweispapiere, Notizzettel. Diese Dinge helfen später beim Würfeln, wenn sie zur Frage passen.
-- **Kekse:** Ein Keks kauft einen zweiten Wurf. Zwei hat man am Anfang, für jede Nebenaufgabe gibt es einen dazu. Emil sucht seinen Ball, Fatou ihren Handschuh, und Tarek braucht jemanden, der Frau Krumm einen Kaffee bringt.
+- **Kekse:** Ein Keks kauft einen zweiten Wurf. Zwei hat man am Anfang, für jede Nebenaufgabe gibt es einen dazu. Milica sucht ihren Schlüssel, Fatou ihren Handschuh, und Tarek braucht jemanden, der Frau Krumm einen Kaffee bringt.
 - **Die Überraschung:** Der alte Mann mit dem Besen ist der Gründer vom Zirkus. Verraten Sie es nicht!
 - **Typisches Problem:** Jemand würfelt schlecht und ärgert sich. Sagen Sie: „Auch gute Bewerber haben Pech. Man darf es noch einmal versuchen.“
 - **Frage an die Gruppe:** „Der Zauberer fragt nach der Arbeitserlaubnis. Trick oder erlaubt?“ – Antwort: **erlaubt**, das muss man ehrlich beantworten.
@@ -654,7 +654,7 @@ erklaerung: "Fragen zu Ausbildung, Arbeitszeit, Deutsch und Arbeitserlaubnis sin
 
 ## KI hilft: vier fertige Prompts {#ki}
 
-Eine KI kann mit Ihnen üben, wenn niemand Zeit hat. Füllen Sie die Lücken aus und kopieren Sie den Text in eine KI. Welche es gibt, steht in der Lektion [KI-Spielplatz](/edv-kurs/ki-spielplatz/#werkzeuge). Das ganze Gespräch mit der KI üben Sie in [Aufgabe B](#ki-training).
+Eine KI kann mit Ihnen üben, wenn niemand Zeit hat. Füllen Sie die Felder aus und kopieren Sie den Text in eine KI. Welche es gibt, steht in der Lektion [KI-Spielplatz](/edv-kurs/ki-spielplatz/#werkzeuge). Das ganze Gespräch mit der KI üben Sie in [Aufgabe B](#ki-training).
 
 ::: notiz
 **Tipps zu den Prompts**
@@ -683,7 +683,7 @@ Ich lerne Deutsch (Niveau B1) und habe bald ein Vorstellungsgespräch als [Beruf
 ### „Ich habe eine Lücke im Lebenslauf und schäme mich.“ {#ki-luecke}
 
 ::: prompt
-In meinem Lebenslauf gibt es eine Lücke von [wie lange, zum Beispiel: zwei Jahre]. In dieser Zeit habe ich [was Sie gemacht haben, zum Beispiel: Deutsch gelernt]. Ich habe bald ein Vorstellungsgespräch in Deutschland und spreche Deutsch auf Niveau B1. Schreibe mir drei verschiedene Antworten mit je zwei oder drei Sätzen: ehrlich, ruhig und ohne Entschuldigung. Sage mir danach, was ich nicht erzählen muss, weil es privat ist. Erfinde nichts. Spiel dann die Personalerin und stelle mir zwei Nachfragen dazu, eine nach der anderen.
+In meinem Lebenslauf gibt es eine Lücke von [wie lange? z. B. zwei Jahre]. In dieser Zeit habe ich [was? z. B. Deutsch gelernt]. Ich habe bald ein Vorstellungsgespräch in Deutschland und spreche Deutsch auf Niveau B1. Schreibe mir drei verschiedene Antworten mit je zwei oder drei Sätzen: ehrlich, ruhig und ohne Entschuldigung. Sage mir danach, was ich nicht erzählen muss, weil es privat ist. Erfinde nichts. Spiel dann die Personalerin und stelle mir zwei Nachfragen dazu, eine nach der anderen.
 :::
 
 ### „Ich verstehe die Stellenanzeige nicht ganz.“ {#ki-anzeige}
