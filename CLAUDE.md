@@ -281,7 +281,8 @@ runs it, `abenteuer-bilder.js` draws, `abenteuer-spiele.js` holds the tasks betw
   and stations in a row; wire the letter machine, catch the right slips, pack the folder, epilogue), `bewerbung-per-e-mail` (hard: a post station
   on the moon; three rounds of the defence game against red imps that make mistakes in e-mails, side quests, epilogue),
   `vorstellungsgespraech` (hard: a job interview in a circus ring; pack the folder, then dice against a lion tamer, a nosy magician and the
-  director, side quests, four endings).
+  director, side quests, four endings), `bewerbungshelfer` (medium: a snowed-in mountain hut; put commands into the right order for a letter robot who
+  takes them literally, side quests, epilogue).
 
 How it is written: a ` ```abenteuer ` block holds one line,
 `datei: <slug>.abenteuer.yaml`; the file next to the article holds the content, `abenteuer_html` in `build.py` checks it.
@@ -310,6 +311,10 @@ How it is written: a ` ```abenteuer ` block holds one line,
   `aufstieg: true` lets the player raise one strength afterwards. `wuerfel` at the top holds `kekse` (second throws; each side
   quest brings one more) and `rucksack` (`id: {name, bild}`); a scene or a thing to collect hands them out with `gibt: <id>`.
   Every figure has `kraft`, together 6 points. Rules are tested in `assets/wuerfel.test.js`.
+- `art: programm` (`abenteuer-programm.js`): put commands into the right order; a robot carries them out literally and stops at the first
+  mistake. 4 to 7 `schritte` in the right order (`text`, `tut` = what happens, `zufrueh` = what goes wrong when it comes too early, not for the
+  first one), 1 to 3 `fallen` (`text`, `panne`) and `fertig`. After a stop the good beginning stays. One stop still gives two points, two or
+  three give one. Rules are tested in `assets/programm.test.js`.
 - `ende.enden`: several endings (`titel`, `text`, `tipp`, `szene` + `punkte`, `geholfen` = side quests); the first that fits is shown,
   the last one has no condition.
 - `nebenaufgaben`: side quests (blue "?" over a person): somebody asks for help, a thing is found or carried, thanks.
@@ -319,7 +324,7 @@ How it is written: a ` ```abenteuer ` block holds one line,
   outside a scene), `stufen` (levels from `ab` points), `entdeckungen` (hidden jokes and facts to tap;
   they only sparkle briefly, on purpose: finding them is part of the fun, so no hints or markers).
 - `ende`: the texts of the last screen (`titel`, `ort`, `alle`). Rain, snow and leaves fall only outdoors. `klein: true` in
-  `aussehen` draws a child, `hut` a helmet, pointed hat or crown, `troll: true` a troll; `wesen` a dragon, ghost or will-o'-the-wisp.
+  `aussehen` draws a child, `hut` a helmet, pointed hat or crown, `troll: true` a troll; `wesen` a dragon, ghost, will-o'-the-wisp, robot or yeti.
 - `szenen`: one talk each, with `uhr`, `auftrag`, `text`, three `antworten` worth 2, 1 and 0 points, each with a
   `wirkung`; `tipp` after a weak answer, `merke` (the rule), `satz` (the phrase the learner collects), optional `weiter`,
   `plaetze`, `treff`, `knopf`, `laune`. `{name}`, `{vorname}`, `{anrede}` stand for the chosen figure.

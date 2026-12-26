@@ -270,7 +270,7 @@ Eine Berghütte ist eingeschneit. Um 16 Uhr fährt die letzte Seilbahn ins Tal, 
 - **So läuft es:** zu zweit an einem Handy. Eine Person liest den Befehl vor, die andere sagt „Jetzt“ oder „Später“.
 - **Fehler sind erlaubt:** Der Roboter hält beim ersten falschen Befehl an und zeigt, was passiert. Einmal reparieren kostet keine Punkte. So arbeiten auch echte Programmiererinnen und Programmierer.
 - **Drei Nebenaufgaben:** Mikas Ball, Draganas Hammer und der Handschuh von Oma Truus. Er ist für den Yeti.
-- **Typisches Problem:** „Excel schließen“ wird vergessen. Fragen Sie: „Was sieht das Programm, wenn Sie nicht gespeichert haben?“ – Antwort: **Die alte Liste.**
+- **Typisches Problem:** „Speichern“ wird vergessen. Fragen Sie: „Was sieht das Programm, wenn Sie nicht gespeichert haben?“ – Antwort: **Die alte Liste.**
 - **Frage an die Gruppe:** „Ist Blechbert dumm oder klug?“ – Es gibt keine falsche Antwort. Er ist schnell und genau, aber er versteht nichts.
 :::
 
@@ -329,6 +329,58 @@ ablenker: ["Spalte", "umbenennen", "löschen", "blauen", "Passwort"]
 erklaerung: "Eine Zeile ist eine Firma. Wer nicht speichert, startet das Programm mit der alten Liste."
 ```
 
+### Testen Sie sich {#test}
+
+```uebung
+typ: zuordnen
+frage: "Macht das Programm einen neuen Brief? Ordnen Sie den Status zu."
+gruppen:
+  "Neuer Brief":
+    - "offen"
+    - "Status leer"
+  "Kein neuer Brief":
+    - "beworben"
+    - "Einladung"
+    - "Absage"
+    - "Zusage"
+erklaerung: "Nur bei „offen“ oder einem leeren Status macht das Programm einen Brief."
+```
+
+<details>
+<summary>Wo tragen Sie Ihren Namen und Ihre Adresse ein?</summary>
+
+Im Excel-Blatt **Meine Daten** – nur einmal. Das Programm setzt sie in jeden Brief ein.
+
+</details>
+
+<details>
+<summary>Bei welchem Status macht das Programm einen Brief?</summary>
+
+Bei **offen** – oder wenn der Status leer ist.
+
+</details>
+
+<details>
+<summary>Was müssen Sie im fertigen Brief noch selbst schreiben?</summary>
+
+Nur den **gelb markierten Teil**: 3 bis 5 eigene Sätze. Danach die gelbe Farbe entfernen.
+
+</details>
+
+<details>
+<summary>Sie starten das Programm noch einmal. Was passiert mit Ihren alten Briefen?</summary>
+
+**Nichts.** Das Programm überschreibt keine Briefe, die es schon gibt.
+
+</details>
+
+<details>
+<summary>Warum sollen Sie den Status nach dem Abschicken auf „beworben“ setzen?</summary>
+
+Damit das Programm für diese Firma keinen neuen Brief macht – und damit Sie den Überblick über Ihre Bewerbungen behalten.
+
+</details>
+
 ## KI hilft: vier fertige Prompts {#ki}
 
 <p class="zeit">15 Minuten</p>
@@ -382,58 +434,6 @@ Ich suche Arbeit als [Beruf] und lerne Deutsch (Niveau B1). In meiner Liste steh
 - **Volkshochschule:** Kurse für Computer, Excel und Deutsch. [Kurs finden](https://www.volkshochschule.de/)
 - **Migrationsberatung:** kostenlos, auch in vielen Sprachen und online. [migrationsberatung.de](https://www.migrationsberatung.de/)
 :::
-
-## Testen Sie sich {#test}
-
-```uebung
-typ: zuordnen
-frage: "Macht das Programm einen neuen Brief? Ordnen Sie den Status zu."
-gruppen:
-  "Neuer Brief":
-    - "offen"
-    - "Status leer"
-  "Kein neuer Brief":
-    - "beworben"
-    - "Einladung"
-    - "Absage"
-    - "Zusage"
-erklaerung: "Nur bei „offen“ oder einem leeren Status macht das Programm einen Brief."
-```
-
-<details>
-<summary>Wo tragen Sie Ihren Namen und Ihre Adresse ein?</summary>
-
-Im Excel-Blatt **Meine Daten** – nur einmal. Das Programm setzt sie in jeden Brief ein.
-
-</details>
-
-<details>
-<summary>Bei welchem Status macht das Programm einen Brief?</summary>
-
-Bei **offen** – oder wenn der Status leer ist.
-
-</details>
-
-<details>
-<summary>Was müssen Sie im fertigen Brief noch selbst schreiben?</summary>
-
-Nur den **gelb markierten Teil**: 3 bis 5 eigene Sätze. Danach die gelbe Farbe entfernen.
-
-</details>
-
-<details>
-<summary>Sie starten das Programm noch einmal. Was passiert mit Ihren alten Briefen?</summary>
-
-**Nichts.** Das Programm überschreibt keine Briefe, die es schon gibt.
-
-</details>
-
-<details>
-<summary>Warum sollen Sie den Status nach dem Abschicken auf „beworben“ setzen?</summary>
-
-Damit das Programm für diese Firma keinen neuen Brief macht – und damit Sie den Überblick über Ihre Bewerbungen behalten.
-
-</details>
 
 ## Wörter {#woerter}
 

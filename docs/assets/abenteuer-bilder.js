@@ -27,7 +27,7 @@
     .toString(16).padStart(2, '0')).join('');
 
   const figurenLager = new Map();
-  // ---- creatures and hats of the fairy tale: aussehen may hold wesen (drache, geist, irrlicht), hut (helm, spitz, krone), troll
+  // ---- creatures and hats of the fairy tale: aussehen may hold wesen (drache, geist, irrlicht, roboter, yeti), hut (helm, spitz, krone), troll
   /** Filled ellipse with hard pixel edges. */
   const oval = (g, cx, cy, rx, ry, f) => { g.fillStyle = f; for (let y = Math.ceil(cy - ry); y <= cy + ry; y++) { const b = rx * Math.sqrt(Math.max(0, 1 - ((y - cy) / ry) ** 2)); g.fillRect(Math.round(cx - b), y, Math.max(1, Math.round(2 * b)), 1); } };
   const WESEN = {
@@ -55,6 +55,21 @@
     irrlicht: [20, 26, (g, p) => {
       oval(g, 9.5, 15, 7, 8, '#2f7fd6'); p(8, 1, 3, 8, '#2f7fd6'); p(6, 4, 6, 6, '#2f7fd6'); p(13, 5, 2, 6, '#2f7fd6'); oval(g, 9.5, 16, 5, 6, '#7cc8ff'); p(8, 7, 3, 5, '#7cc8ff'); oval(g, 9.5, 18, 3, 3, '#e9f7ff');
       p(5, 13, 3, 4, '#ffffff'); p(11, 13, 3, 4, '#ffffff'); p(5, 14, 2, 2, DUNKEL); p(11, 14, 2, 2, DUNKEL); p(4, 11, 4, 1, DUNKEL); p(11, 10, 4, 1, DUNKEL); p(7, 19, 6, 1, DUNKEL); p(12, 18, 1, 1, DUNKEL);
+    }],
+    // an old letter robot: paper comes out of his belly, 20 × 28
+    roboter: [20, 28, (g, p) => {
+      p(9, 0, 2, 4, '#8a93a6'); p(8, 0, 4, 2, '#e5484d');  // antenna
+      p(3, 4, 14, 9, '#b9c2d2'); p(3, 4, 14, 1, '#dfe5ee'); p(3, 12, 14, 1, '#8a93a6'); p(5, 6, 4, 4, '#1d2233'); p(11, 6, 4, 4, '#1d2233'); p(6, 7, 2, 2, '#7cf0c0'); p(12, 7, 2, 2, '#7cf0c0'); p(7, 11, 6, 1, '#5b6478');
+      p(1, 7, 2, 4, '#d99a2b'); p(17, 7, 2, 4, '#d99a2b'); p(8, 13, 4, 1, '#5b6478');
+      p(3, 14, 14, 9, '#d9743b'); p(3, 14, 14, 1, '#f0986a'); p(3, 22, 14, 1, '#a9532a'); p(5, 17, 10, 1, '#3a2430'); p(6, 18, 8, 4, '#ffffff'); p(7, 19, 6, 1, '#8791a8'); p(14, 15, 1, 1, '#ffd34d');
+      p(0, 15, 3, 6, '#8a93a6'); p(17, 15, 3, 6, '#8a93a6'); p(0, 21, 3, 2, '#5b6478'); p(17, 21, 3, 2, '#5b6478'); p(5, 23, 3, 3, '#8a93a6'); p(12, 23, 3, 3, '#8a93a6'); p(4, 26, 5, 2, '#3a4152'); p(11, 26, 5, 2, '#3a4152');
+    }],
+    // a friendly yeti with a scarf, 24 × 32
+    yeti: [24, 32, (g, p) => {
+      oval(g, 11.5, 21, 9.5, 9, '#e6eef8'); oval(g, 11.5, 9, 8, 8, '#f4f8fd'); p(3, 27, 7, 4, '#e6eef8'); p(14, 27, 7, 4, '#e6eef8'); p(3, 30, 7, 1, '#9fb2cc'); p(14, 30, 7, 1, '#9fb2cc');
+      [[4, 2], [9, 0], [15, 1], [18, 5]].forEach(([x, y]) => p(x, y, 2, 3, '#f4f8fd')); [[4, 20], [7, 24], [15, 22], [18, 19], [11, 27]].forEach(([x, y]) => p(x, y, 2, 1, '#b9cbe2'));
+      p(6, 6, 12, 7, '#9fc3e6'); p(8, 7, 2, 3, DUNKEL); p(14, 7, 2, 3, DUNKEL); p(8, 7, 1, 1, '#ffffff'); p(14, 7, 1, 1, '#ffffff'); p(11, 10, 2, 1, '#4d6f96'); p(9, 12, 6, 1, '#2f4a6b'); p(10, 12, 1, 2, '#ffffff'); p(13, 12, 1, 2, '#ffffff');
+      p(3, 15, 17, 3, '#e5484d'); p(14, 17, 4, 7, '#e5484d'); [4, 9, 14].forEach(x => p(x, 15, 2, 3, '#ffd34d')); p(14, 21, 4, 1, '#ffd34d'); p(0, 18, 4, 8, '#e6eef8'); p(20, 18, 4, 8, '#e6eef8');
     }],
   };
   function wesen(name, rechts) {

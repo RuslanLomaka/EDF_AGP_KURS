@@ -27,7 +27,7 @@
       }));
       if (!plan.length) liste.append(w.el('li', 'ab-leer', 'Noch leer. Tippen Sie unten auf den ersten Befehl.'));
       wahl.replaceChildren(...vorrat.filter(k => !plan.includes(k)).map(k => {
-        const b = w.knopf('ab-befehl', karten[k].text, () => { plan.push(k); w.ton('tick'); zeige(wahl); });
+        const b = w.knopf('ab-befehl', karten[k].text, () => { plan.push(k); meldung.textContent = ''; w.ton('tick'); zeige(wahl); });
         b.dataset.nr = k;
         return b;
       }));

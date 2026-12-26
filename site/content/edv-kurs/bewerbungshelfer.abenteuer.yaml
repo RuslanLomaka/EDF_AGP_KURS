@@ -162,7 +162,7 @@ szenen:
     art: programm
     frage: "Blechbert soll Anschreiben für zwei Firmen machen. Legen Sie die Befehle in die richtige Reihenfolge."
     schritte:
-      - {text: "ZIP-Datei entpacken", tut: "Vier Dateien liegen im Ordner.", zufrueh: "Blechbert packt etwas aus, was schon ausgepackt ist. Jetzt gibt es alles zweimal."}
+      - {text: "ZIP-Datei entpacken", tut: "Vier Dateien liegen im Ordner."}
       - {text: "Bewerbungsliste öffnen", tut: "Excel geht auf.", zufrueh: "Die Liste steckt noch in der ZIP-Datei. Blechbert kann dort nichts speichern."}
       - {text: "Daten und Firmen eintragen", tut: "Zwei Firmen, zwei Zeilen.", zufrueh: "Wohin eintragen? Die Liste ist noch zu. Blechbert schreibt auf den Tisch."}
       - {text: "Die Liste speichern", tut: "Alles ist sicher.", zufrueh: "Blechbert speichert, aber es gibt noch nichts Neues zum Speichern."}
@@ -235,7 +235,7 @@ szenen:
     art: programm
     frage: "Es soll nur ein neuer Brief für Yaw entstehen. Welche Befehle braucht Blechbert?"
     schritte:
-      - {text: "Bewerbungsliste öffnen", tut: "Drei Firmen stehen schon da.", zufrueh: "Blechbert öffnet die Liste noch einmal. Einmal hätte gereicht."}
+      - {text: "Bewerbungsliste öffnen", tut: "Drei Firmen stehen schon da."}
       - {text: "Neue Zeile für das Hotel schreiben", tut: "Zeile vier: Hotel Talblick, Koch.", zufrueh: "Die Liste ist noch zu. Blechbert schreibt die Zeile in den Schnee."}
       - {text: "Status in der neuen Zeile: offen", tut: "„offen“ heißt: Bitte einen Brief.", zufrueh: "Welche neue Zeile? Es gibt noch keine. Blechbert setzt den Status von einem Schneeball auf „offen“."}
       - {text: "Speichern und Excel schließen", tut: "Alles ist sicher.", zufrueh: "Blechbert schließt die Liste, aber die neue Stelle steht noch nicht fertig darin."}
@@ -262,7 +262,7 @@ szenen:
     art: programm
     frage: "Vom gelben Brief bis zur verschickten Bewerbung: Was kommt zuerst, was danach?"
     schritte:
-      - {text: "Den neuen Brief öffnen", tut: "Der Brief geht auf. Ein Teil ist gelb.", zufrueh: "Der Brief ist schon offen. Blechbert öffnet zur Sicherheit auch das Fenster. Brrr!"}
+      - {text: "Den neuen Brief öffnen", tut: "Der Brief geht auf. Ein Teil ist gelb."}
       - {text: "Gelben Text durch eigene Sätze ersetzen", tut: "„Ich koche seit sechs Jahren.“", zufrueh: "Der Brief ist noch zu. Blechbert malt sich selbst gelb an."}
       - {text: "Die gelbe Farbe entfernen", tut: "Alles ist weiß wie Schnee.", zufrueh: "Zuerst kommen die eigenen Sätze. Danach verschwindet die Farbe."}
       - {text: "Als PDF speichern", tut: "Das PDF ist da.", zufrueh: "Jetzt wäre das PDF noch nicht fertig. Im PDF kann Yaw nicht mehr einfach weiterschreiben."}

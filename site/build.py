@@ -439,8 +439,8 @@ def aufgabe_pruefen(s, wo, txt, ort, fail, gemeinsam=None):
                 + [f"{q['name']}: {q['fund']}" for q in s["wege"]] + [f"Stempel: {'ECHT' if s['echt'] else 'FAKE'}. {s['loesung']}"])
     if s["art"] == "programm":  # put commands into the right order; a robot carries them out literally
         txt(s.get("fertig"), f"{wo}: 'fertig'")
-        for x in paarliste("schritte", 4, 7):
-            for key in ("text", "tut", "zufrueh"):
+        for i, x in enumerate(paarliste("schritte", 4, 7)):
+            for key in ("text", "tut", "zufrueh")[:3 if i else 2]:  # the first step can never come too early
                 txt(x.get(key), f"{wo}: schritte: '{key}'")
         for x in paarliste("fallen", 1, 3):
             for key in ("text", "panne"):
