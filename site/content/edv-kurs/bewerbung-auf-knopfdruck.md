@@ -480,6 +480,7 @@ Die häufigsten Probleme finden Sie auch ohne KI ganz unten bei „Wenn etwas ni
 ::: info
 **So geht es weiter**
 
+- Zum Brief gehört der Lebenslauf: Lektion [Der Lebenslauf](/artikel/lebenslauf/)
 - Briefe als PDF verschicken: Lektion [Bewerbung per E-Mail](/edv-kurs/bewerbung-per-e-mail/)
 - Eine Anzeige klingt zu gut? Prüfen Sie die Firma, bevor Sie schreiben: Lektion [Echt oder Fake?](/edv-kurs/echt-oder-fake/)
 - Sie haben zu Hause kein Word? Mit [Google Docs](/edv-kurs/google-docs/) schreiben Sie Briefe kostenlos im Browser.

@@ -1,0 +1,202 @@
+# Translations of lebenslauf.md, made by computer. The German text is the original.
+# kurz: one line per point of "Kurz gesagt". plus: the tips with a star. spiel: per scene of the game [task, rule, phrase].
+uk:
+  kurz:
+    - "Резюме має одну-дві сторінки й виглядає як таблиця. Найновіше стоїть угорі."
+    - "До кожного етапу пишуть місяць і рік, професію, фірму з містом і 3–5 завдань короткими пунктами."
+    - "Фото, дата народження, сім’я й релігія – добровільні. Якщо сумніваєтеся, не пишіть їх."
+    - "Прогалину, довшу за два-три місяці, поясніть коротко й чесно. Нічого не вигадуйте."
+    - "Часто першою читає комп’ютерна програма. Беріть слова з оголошення і пишіть знання словами, а не зірочками."
+  plus:
+    t-umgekehrt: "У Німеччині колись теж починали з початкової школи. Сьогодні починають із того, що роблять зараз. Тоді фірмі не треба довго шукати."
+    t-adresse: "schnuckelhase77 («солодкий зайчик 77») – гарне ім’я. Але зайчика рідко запрошують на співбесіду."
+    t-kifoto: "Федеральна агенція зайнятості пише: такі фото часто виглядають штучно, і кадровики це помічають. А на співбесіді на стільці сидить інша людина."
+    t-sprachen: "Багато хто пише лише німецьку й англійську. Але в лікарні, готелі чи магазині саме арабська, польська або турецька може стати причиною запрошення."
+    t-kopfzeile: "Верхній колонтитул у Word – це сіра зона вгорі сторінки. Деякі програми її не читають. Тоді фірма має чудове резюме і жодного номера телефону."
+    t-fleiss: "«Зараз курс B2» каже фірмі дві речі: стільки німецької людина вже знає, і вона саме вчиться далі."
+  spiel:
+    start: ["Музей у Буддельбаху завтра знову відчиняється. Він шукає людину на касу, і Ви хочете цю роботу! Але цієї ночі подаватися хочуть ще двоє: два привиди. На жаль, вони не знають, як писати резюме. На щастя, у дворі саме копають глибоку яму. Там нове лежить угорі, а старе внизу, точно як у резюме."]
+    sterne: ["Ви маєте з собою резюме. Але біля дверей стоїть Рості, робот. Він читає кожну заявку першим.", "Багато фірм спершу дають читати заявки комп’ютерній програмі. Пишіть знання словами, а не зірочками чи смужками.", "Я добре знаю Excel."]
+    olesch: ["У залі туди-сюди бігає директорка. До завтра їй потрібні нові люди. Представтеся.", "Резюме має одну-дві сторінки, виглядає як таблиця й починається з найновішого.", "Ось моє резюме, найновіше стоїть угорі."]
+    kunibert: ["У дворі темно. Біля великої ями хтось ширяє. Він нервує. І він прозорий.", "У німецькому резюме найновіше стоїть угорі. Професії батьків і хобі, не пов’язані з роботою, туди не пишуть.", "З травня я працюю нічним сторожем."]
+    foto: ["З іншого боку ширяє ще хтось. Раптом пахне булочками.", "Фото для заявки добровільне. Краще без фото, ніж погане фото або фото від ШІ.", "Я подаюся без фото."]
+    rosalinde: ["Розалінда вже помила свої знахідки. Допоможіть із резюме і їй.", "Прогалину, довшу за два-три місяці, поясніть коротко й чесно, наприклад: догляд за родичкою.", "У цей час я доглядала свою тітку."]
+    baron: ["Ви ненадовго заходите до зали погрітися. Аж тут із картини вилазить чоловік.", "Нічого не вигадуйте. Якщо фірма помітить важливу брехню, вона може припинити договір навіть через роки.", "У моєму резюме стоїть лише правда."]
+    eigener: ["Північ! Тепер черга Вашого власного резюме. Леннарт має ще одну вільну яму.", "Завжди порівнюйте місяць і рік. Якщо дві справи йдуть одночасно, угорі стоїть та, що почалася пізніше.", "З березня до жовтня я шукав(-ла) роботу."]
+    anzeige: ["Настав ранок. Рості роздрукував оголошення й хоче ще раз прочитати Ваше резюме.", "Уважно читайте оголошення. До кожного важливого побажання має бути рядок у Вашому резюме, зі словами з оголошення.", "Я чотири роки працював(-ла) на касі."]
+    finale: ["Пані Олеш стоїть перед дверима з великим стосом паперу. Зараз музей відчиниться.", "Угорі стоять ім’я, контакти й короткий профіль: два-три короткі речення про те, що Ви вмієте й шукаєте.", "Я маю чотири роки досвіду на касі й шукаю постійну роботу."]
+ar:
+  kurz:
+    - "السيرة الذاتية صفحة إلى صفحتين وتشبه الجدول. الأحدث يكون في الأعلى."
+    - "لكل محطة تكتب الشهر والسنة، والمهنة، والشركة مع المدينة، و3 إلى 5 مهام في نقاط قصيرة."
+    - "الصورة وتاريخ الميلاد والعائلة والدين أمور اختيارية. إذا لم تكن متأكدًا فلا تكتبها."
+    - "الفجوة التي تزيد على شهرين أو ثلاثة اشرحها باختصار وصدق. لا تخترع شيئًا."
+    - "كثيرًا ما يقرأ برنامج حاسوب السيرة أولًا. استخدم كلمات من إعلان الوظيفة، واكتب مهاراتك بالكلمات لا بالنجوم."
+  plus:
+    t-umgekehrt: "في ألمانيا أيضًا كانوا يبدؤون قديمًا بالمدرسة الابتدائية. اليوم يبدأ الناس بما يفعلونه الآن، فلا تحتاج الشركة إلى البحث طويلًا."
+    t-adresse: "schnuckelhase77 (الأرنب اللطيف 77) اسم جميل. لكن الأرنب اللطيف نادرًا ما يُدعى إلى مقابلة."
+    t-kifoto: "تكتب وكالة العمل الاتحادية: هذه الصور تبدو غالبًا مصطنعة، ومسؤولو التوظيف يلاحظون ذلك كثيرًا. ثم يجلس في المقابلة شخص آخر على الكرسي."
+    t-sprachen: "كثيرون يكتبون الألمانية والإنجليزية فقط. لكن في عيادة أو فندق أو متجر قد تكون العربية أو البولندية أو التركية هي سبب الدعوة."
+    t-kopfzeile: "رأس الصفحة في Word هو المنطقة الرمادية في أعلى الصفحة. بعض البرامج لا تقرؤها. عندها يكون لدى الشركة سيرة رائعة بلا رقم هاتف."
+    t-fleiss: "عبارة «حاليًا دورة B2» تقول للشركة شيئين: هذا ما يعرفه الشخص من الألمانية، وهو يواصل التعلم الآن."
+  spiel:
+    start: ["متحف بودلباخ يفتح غدًا من جديد. يبحث عن شخص للصندوق، وأنت تريد هذه الوظيفة! لكن الليلة يريد آخرون التقدم أيضًا: شبحان. للأسف لا يعرفان كيف تُكتب السيرة الذاتية. لحسن الحظ يحفرون الآن حفرة عميقة في الفناء. هناك يكون الجديد في الأعلى والقديم في الأسفل، تمامًا كما في السيرة الذاتية."]
+    sterne: ["معك سيرتك الذاتية. لكن عند الباب يقف روستي، الروبوت. هو يقرأ كل طلب أولًا.", "شركات كثيرة تجعل برنامج حاسوب يقرأ الطلبات أولًا. اكتب مهاراتك بالكلمات، لا بالنجوم أو الأشرطة.", "لديّ معرفة جيدة ببرنامج Excel."]
+    olesch: ["في القاعة تمشي المديرة ذهابًا وإيابًا. تحتاج إلى موظفين جدد حتى الغد. قدّم نفسك.", "السيرة الذاتية صفحة إلى صفحتين، تشبه الجدول وتبدأ بالأحدث.", "هذه سيرتي الذاتية، والأحدث في الأعلى."]
+    kunibert: ["الفناء مظلم. بجانب الحفرة الكبيرة يطفو شخص ما. يبدو متوترًا. وشفافًا.", "في السيرة الذاتية الألمانية يكون الأحدث في الأعلى. مهن الوالدين والهوايات التي لا علاقة لها بالوظيفة لا تُكتب.", "أعمل حارسًا ليليًا منذ شهر مايو."]
+    foto: ["في الجهة الأخرى يطفو شخص آخر. فجأة تفوح رائحة الخبز.", "صورة الطلب اختيارية. عدم وجود صورة أفضل من صورة سيئة أو صورة من الذكاء الاصطناعي.", "أتقدم بطلبي بدون صورة."]
+    rosalinde: ["روزاليندا غسلت ما وجدته. ساعدها هي أيضًا في سيرتها الذاتية.", "الفجوة التي تزيد على شهرين أو ثلاثة اشرحها باختصار وصدق، مثلًا: رعاية إحدى القريبات.", "في هذه الفترة كنت أرعى عمتي."]
+    baron: ["تدخل القاعة قليلًا لتتدفأ. فجأة يخرج رجل من لوحة.", "لا تخترع شيئًا. إذا اكتشفت الشركة كذبة مهمة، يمكنها إنهاء العقد حتى بعد سنوات.", "في سيرتي الذاتية لا يوجد إلا الصحيح."]
+    eigener: ["منتصف الليل! الآن دور سيرتك أنت. لدى لينارت حفرة أخرى فارغة.", "قارن دائمًا الشهر والسنة. إذا جرى أمران في الوقت نفسه، يكون في الأعلى ما بدأ لاحقًا.", "من مارس إلى أكتوبر كنت أبحث عن عمل."]
+    anzeige: ["حلّ الصباح. طبع روستي إعلان الوظيفة ويريد قراءة سيرتك مرة أخرى.", "اقرأ الإعلان بدقة. لكل طلب مهم سطر في سيرتك الذاتية، بكلمات من الإعلان.", "عملت أربع سنوات على الصندوق."]
+    finale: ["تقف السيدة أوليش أمام الباب مع كومة كبيرة من الورق. بعد قليل يفتح المتحف.", "في الأعلى الاسم وبيانات الاتصال ونبذة قصيرة: جملتان أو ثلاث عمّا تستطيعه وما تبحث عنه.", "لديّ خبرة أربع سنوات على الصندوق وأبحث عن وظيفة ثابتة."]
+fa:
+  kurz:
+    - "رزومه یک تا دو صفحه است و شبیه جدول است. جدیدترین چیز بالا می‌آید."
+    - "برای هر مرحله ماه و سال، شغل، شرکت با شهر و ۳ تا ۵ وظیفه را کوتاه بنویسید."
+    - "عکس، تاریخ تولد، خانواده و دین اختیاری است. اگر شک دارید، ننویسید."
+    - "فاصله‌ی بیشتر از دو تا سه ماه را کوتاه و صادقانه توضیح دهید. چیزی از خودتان نسازید."
+    - "اغلب اول یک برنامه‌ی کامپیوتری می‌خواند. از واژه‌های آگهی استفاده کنید و مهارت‌ها را با کلمه بنویسید، نه با ستاره."
+  plus:
+    t-umgekehrt: "در آلمان هم قبلاً از دبستان شروع می‌کردند. امروز با کاری شروع می‌کنند که الان انجام می‌دهند. این‌طور شرکت لازم نیست زیاد بگردد."
+    t-adresse: "schnuckelhase77 (خرگوش ناز ۷۷) اسم قشنگی است. ولی خرگوش ناز را کم به مصاحبه دعوت می‌کنند."
+    t-kifoto: "آژانس فدرال کار می‌نویسد: چنین عکس‌هایی اغلب مصنوعی به نظر می‌رسند و مسئولان استخدام معمولاً متوجه می‌شوند. بعد در مصاحبه آدم دیگری روی صندلی می‌نشیند."
+    t-sprachen: "خیلی‌ها فقط آلمانی و انگلیسی را می‌نویسند. ولی در مطب، هتل یا فروشگاه شاید همین عربی، لهستانی یا ترکی دلیل دعوت باشد."
+    t-kopfzeile: "سربرگ در Word قسمت خاکستری بالای صفحه است. بعضی برنامه‌ها آن را نمی‌خوانند. آن وقت شرکت یک رزومه‌ی عالی دارد و هیچ شماره تلفنی ندارد."
+    t-fleiss: "«فعلاً دوره‌ی B2» دو چیز به شرکت می‌گوید: این شخص این‌قدر آلمانی بلد است و همین الان دارد ادامه می‌دهد."
+  spiel:
+    start: ["موزه‌ی بودلباخ فردا دوباره باز می‌شود. برای صندوق دنبال کسی می‌گردد و شما این کار را می‌خواهید! ولی امشب دو نفر دیگر هم می‌خواهند درخواست بدهند: دو روح. متأسفانه نمی‌دانند رزومه چطور است. خوشبختانه در حیاط دارند چاله‌ی عمیقی می‌کنند. آنجا چیز نو بالاست و چیز کهنه پایین، درست مثل رزومه."]
+    sterne: ["رزومه همراهتان است. ولی دم در روستی ایستاده، ربات. او هر درخواستی را اول می‌خواند.", "خیلی از شرکت‌ها می‌گذارند اول یک برنامه‌ی کامپیوتری درخواست‌ها را بخواند. مهارت‌ها را با کلمه بنویسید، نه با ستاره یا نوار.", "من Excel را خوب بلدم."]
+    olesch: ["در سالن مدیر موزه این طرف و آن طرف می‌رود. تا فردا آدم‌های جدید لازم دارد. خودتان را معرفی کنید.", "رزومه یک تا دو صفحه است، شبیه جدول است و با جدیدترین چیز شروع می‌شود.", "این رزومه‌ی من است، جدیدترین چیز بالاست."]
+    kunibert: ["حیاط تاریک است. کنار چاله‌ی بزرگ کسی در هوا شناور است. عصبی به نظر می‌رسد. و شفاف.", "در رزومه‌ی آلمانی جدیدترین چیز بالا می‌آید. شغل پدر و مادر و سرگرمی‌های بی‌ربط به کار را نمی‌نویسند.", "از ماه مه نگهبان شب هستم."]
+    foto: ["آن طرف یک نفر دیگر شناور است. ناگهان بوی نان می‌آید.", "عکس درخواست کار اختیاری است. نبودن عکس بهتر از عکس بد یا عکس هوش مصنوعی است.", "من بدون عکس درخواست می‌دهم."]
+    rosalinde: ["روزالینده چیزهای پیداشده‌اش را شسته است. به او هم در نوشتن رزومه کمک کنید.", "فاصله‌ی بیشتر از دو تا سه ماه را کوتاه و صادقانه توضیح دهید، مثلاً: مراقبت از یکی از بستگان.", "در این مدت از خاله‌ام مراقبت کردم."]
+    baron: ["کمی به سالن می‌روید تا گرم شوید. ناگهان مردی از یک تابلو بیرون می‌آید.", "چیزی از خودتان نسازید. اگر شرکت دروغ مهمی را بفهمد، می‌تواند حتی بعد از سال‌ها قرارداد را تمام کند.", "در رزومه‌ی من فقط چیزهای درست نوشته شده است."]
+    eigener: ["نیمه‌شب! حالا نوبت رزومه‌ی خودتان است. لنارت هنوز یک چاله‌ی خالی دارد.", "همیشه ماه و سال را مقایسه کنید. اگر دو چیز همزمان است، آن که دیرتر شروع شده بالا می‌آید.", "از مارس تا اکتبر دنبال کار بودم."]
+    anzeige: ["صبح شده است. روستی آگهی کار را چاپ کرده و می‌خواهد رزومه‌تان را دوباره بخواند.", "آگهی را دقیق بخوانید. برای هر خواسته‌ی مهم یک خط در رزومه‌تان لازم است، با واژه‌های آگهی.", "چهار سال روی صندوق کار کرده‌ام."]
+    finale: ["خانم اولش با یک دسته‌ی بزرگ کاغذ جلوی در ایستاده است. موزه الان باز می‌شود.", "بالا نام، اطلاعات تماس و معرفی کوتاه می‌آید: دو یا سه جمله‌ی کوتاه که چه بلدید و دنبال چه هستید.", "چهار سال سابقه روی صندوق دارم و دنبال کار ثابت هستم."]
+tr:
+  kurz:
+    - "Özgeçmiş bir ya da iki sayfadır ve tablo gibi görünür. En yeni olan en üstte durur."
+    - "Her aşama için ay ve yıl, meslek, şehriyle birlikte firma ve kısa maddeler hâlinde 3–5 görev yazılır."
+    - "Fotoğraf, doğum tarihi, aile ve din isteğe bağlıdır. Emin değilseniz yazmayın."
+    - "İki üç aydan uzun bir boşluğu kısa ve dürüst açıklayın. Hiçbir şey uydurmayın."
+    - "Çoğu zaman önce bir bilgisayar programı okur. İlandaki kelimeleri kullanın ve bilgilerinizi yıldızla değil, kelimelerle yazın."
+  plus:
+    t-umgekehrt: "Almanya’da da eskiden ilkokuldan başlanırdı. Bugün şu anda yapılan işle başlanır. Böylece firma uzun uzun aramaz."
+    t-adresse: "schnuckelhase77 («tatlı tavşan 77») güzel bir isim. Ama tatlı tavşan görüşmeye nadiren çağrılır."
+    t-kifoto: "Federal İş Ajansı şöyle yazıyor: Böyle resimler çoğu zaman yapay durur ve personel sorumluları bunu sık sık fark eder. Görüşmede de sandalyede başka biri oturur."
+    t-sprachen: "Birçok kişi yalnızca Almanca ve İngilizce yazar. Ama bir muayenehanede, otelde ya da mağazada tam da Arapça, Lehçe veya Türkçe davetin sebebi olabilir."
+    t-kopfzeile: "Üst bilgi, Word’de sayfanın en üstündeki gri alandır. Bazı programlar onu okumaz. O zaman firmanın elinde harika bir özgeçmiş olur, ama telefon numarası olmaz."
+    t-fleiss: "«Şu anda B2 kursu» firmaya iki şey söyler: Bu kişi şu kadar Almanca biliyor ve öğrenmeye devam ediyor."
+  spiel:
+    start: ["Buddelbach’taki müze yarın yeniden açılıyor. Kasaya birini arıyor ve siz bu işi istiyorsunuz! Ama bu gece burada başkaları da başvurmak istiyor: iki hayalet. Ne yazık ki özgeçmişin nasıl yazıldığını bilmiyorlar. Neyse ki avluda derin bir çukur kazılıyor. Orada yeni olan üstte, eski olan altta durur, tıpkı özgeçmişteki gibi."]
+    sterne: ["Özgeçmişiniz yanınızda. Ama kapıda robot Rosti duruyor. Her başvuruyu önce o okur.", "Birçok firma başvuruları önce bir bilgisayar programına okutur. Bilgilerinizi yıldız ya da çubukla değil, kelimelerle yazın.", "Excel bilgim iyidir."]
+    olesch: ["Salonda müdire bir oraya bir buraya gidiyor. Yarına kadar yeni insanlara ihtiyacı var. Kendinizi tanıtın.", "Özgeçmiş bir ya da iki sayfadır, tablo gibi görünür ve en yeni olanla başlar.", "Bu benim özgeçmişim, en yenisi en üstte."]
+    kunibert: ["Avlu karanlık. Büyük çukurun yanında biri havada süzülüyor. Gergin görünüyor. Ve saydam.", "Alman özgeçmişinde en yeni olan üstte durur. Anne babanın mesleği ve işle ilgisi olmayan hobiler yazılmaz.", "Mayıstan beri gece bekçisi olarak çalışıyorum."]
+    foto: ["Öbür tarafta biri daha süzülüyor. Birden sandviç ekmeği kokuyor.", "Başvuru fotoğrafı isteğe bağlıdır. Fotoğrafsız başvurmak, kötü bir fotoğraftan ya da yapay zekâ fotoğrafından iyidir.", "Fotoğrafsız başvuruyorum."]
+    rosalinde: ["Rosalinde buluntularını çoktan yıkadı. Ona da özgeçmişinde yardım edin.", "İki üç aydan uzun bir boşluğu kısa ve dürüst açıklayın, örneğin: bir yakınımın bakımı.", "Bu dönemde teyzeme baktım."]
+    baron: ["Isınmak için kısa bir süre salona giriyorsunuz. O sırada bir tablodan bir adam çıkıyor.", "Hiçbir şey uydurmayın. Firma önemli bir yalanı fark ederse sözleşmeyi yıllar sonra bile sona erdirebilir.", "Özgeçmişimde yalnızca doğru olanlar yazıyor."]
+    eigener: ["Gece yarısı! Şimdi sıra sizin özgeçmişinizde. Lennart’ın bir boş çukuru daha var.", "Her zaman ay ve yılı karşılaştırın. İki şey aynı anda sürüyorsa, daha sonra başlayan üstte durur.", "Marttan ekime kadar iş arıyordum."]
+    anzeige: ["Sabah oldu. Rosti iş ilanını yazdırdı ve özgeçmişinizi bir kez daha okumak istiyor.", "İlanı dikkatle okuyun. Her önemli istek için özgeçmişinizde ilandaki kelimelerle bir satır olmalı.", "Dört yıl kasada çalıştım."]
+    finale: ["Bayan Olesch büyük bir kâğıt yığınıyla kapının önünde duruyor. Müze birazdan açılıyor.", "En üstte ad, iletişim bilgileri ve kısa profil durur: ne yapabildiğinizi ve ne aradığınızı anlatan iki üç kısa cümle.", "Kasada dört yıl deneyimim var ve kalıcı bir iş arıyorum."]
+bg:
+  kurz:
+    - "Автобиографията е една до две страници и изглежда като таблица. Най-новото стои най-горе."
+    - "За всеки етап се пишат месец и година, професия, фирма с град и 3 до 5 задачи накратко."
+    - "Снимка, дата на раждане, семейство и религия са по желание. Ако се колебаете, не ги пишете."
+    - "Празнина от повече от два-три месеца обяснете кратко и честно. Не измисляйте нищо."
+    - "Често първо чете компютърна програма. Използвайте думи от обявата и пишете знанията си с думи, а не със звездички."
+  plus:
+    t-umgekehrt: "И в Германия някога са започвали с началното училище. Днес се започва с това, което човек прави сега. Така фирмата не търси дълго."
+    t-adresse: "schnuckelhase77 („сладко зайче 77“) е хубаво име. Но сладкото зайче рядко го канят на разговор."
+    t-kifoto: "Федералната агенция по заетостта пише: такива снимки често изглеждат изкуствени и отговорниците за персонала го забелязват. А на разговора на стола седи друг човек."
+    t-sprachen: "Много хора пишат само немски и английски. Но в лекарски кабинет, хотел или магазин точно арабският, полският или турският може да е причината за поканата."
+    t-kopfzeile: "Горният колонтитул в Word е сивата зона най-горе на страницата. Някои програми не я четат. Тогава фирмата има чудесна автобиография и никакъв телефонен номер."
+    t-fleiss: "„В момента курс B2“ казва на фирмата две неща: толкова немски човекът вече знае и в момента учи нататък."
+  spiel:
+    start: ["Музеят в Буделбах отваря отново утре. Търси човек за касата и Вие искате тази работа! Но тази нощ искат да кандидатстват и други: два призрака. За съжаление не знаят как се пише автобиография. За щастие в двора тъкмо копаят дълбока яма. Там новото лежи отгоре, а старото отдолу, точно като в автобиографията."]
+    sterne: ["Носите автобиографията си. Но на вратата стои роботът Рости. Той чете всяка кандидатура пръв.", "Много фирми първо дават кандидатурите на компютърна програма. Пишете знанията си с думи, а не със звездички или ленти.", "Имам добри познания по Excel."]
+    olesch: ["В залата директорката ходи напред-назад. До утре ѝ трябват нови хора. Представете се.", "Автобиографията е една до две страници, изглежда като таблица и започва с най-новото.", "Ето моята автобиография, най-новото стои най-горе."]
+    kunibert: ["В двора е тъмно. До голямата яма някой се носи във въздуха. Изглежда нервен. И прозрачен.", "В немската автобиография най-новото стои горе. Професиите на родителите и хобита без връзка с работата не се пишат.", "От май работя като нощен пазач."]
+    foto: ["От другата страна се носи още някой. Изведнъж мирише на хлебчета.", "Снимката към кандидатурата е по желание. Без снимка е по-добре, отколкото с лоша снимка или снимка от ИИ.", "Кандидатствам без снимка."]
+    rosalinde: ["Розалинде вече е измила находките си. Помогнете и на нея с автобиографията.", "Празнина от повече от два-три месеца обяснете кратко и честно, например: грижа за близка роднина.", "През това време се грижех за леля си."]
+    baron: ["Влизате за малко в залата, за да се стоплите. Тогава от една картина излиза мъж.", "Не измисляйте нищо. Ако фирмата разбере за важна лъжа, може да прекрати договора дори след години.", "В автобиографията ми пише само истината."]
+    eigener: ["Полунощ! Сега е ред на Вашата автобиография. Ленарт има още една свободна яма.", "Винаги сравнявайте месец и година. Ако две неща текат едновременно, горе стои това, което е започнало по-късно.", "От март до октомври търсех работа."]
+    anzeige: ["Сутрин е. Рости е разпечатал обявата и иска да прочете автобиографията Ви още веднъж.", "Четете обявата внимателно. За всяко важно желание има ред в автобиографията Ви, с думите от обявата.", "Четири години работих на каса."]
+    finale: ["Г-жа Олеш стои пред вратата с голяма купчина хартия. След малко музеят отваря.", "Горе стоят име, контакти и кратък профил: две-три кратки изречения какво можете и какво търсите.", "Имам четири години опит на каса и търся постоянна работа."]
+ro:
+  kurz:
+    - "Un CV are una până la două pagini și arată ca un tabel. Ce este mai nou stă sus."
+    - "La fiecare etapă scrieți luna și anul, meseria, firma cu localitatea și 3 până la 5 sarcini, pe scurt."
+    - "Fotografia, data nașterii, familia și religia sunt opționale. Dacă nu sunteți sigur, nu le scrieți."
+    - "O perioadă goală mai lungă de două-trei luni o explicați scurt și sincer. Nu inventați nimic."
+    - "Adesea citește mai întâi un program de calculator. Folosiți cuvinte din anunț și scrieți cunoștințele în cuvinte, nu cu stele."
+  plus:
+    t-umgekehrt: "Și în Germania se începea odinioară cu școala primară. Astăzi se începe cu ce faceți acum. Așa firma nu trebuie să caute mult."
+    t-adresse: "schnuckelhase77 („iepurașul dulce 77”) e un nume frumos. Dar iepurașul dulce este rar invitat la interviu."
+    t-kifoto: "Agenția Federală pentru Ocuparea Forței de Muncă scrie: astfel de imagini par adesea artificiale, iar cei de la personal observă des acest lucru. Iar la interviu, pe scaun stă alt om."
+    t-sprachen: "Mulți scriu doar germana și engleza. Dar într-un cabinet medical, la hotel sau în magazin, tocmai araba, poloneza sau turca poate fi motivul invitației."
+    t-kopfzeile: "Antetul este în Word zona gri de sus a paginii. Unele programe nu îl citesc. Atunci firma are un CV minunat și niciun număr de telefon."
+    t-fleiss: "„În prezent curs B2” îi spune firmei două lucruri: atâta germană știe deja persoana și tocmai învață mai departe."
+  spiel:
+    start: ["Muzeul din Buddelbach se redeschide mâine. Caută pe cineva la casă, iar dumneavoastră doriți postul! Dar în noaptea asta mai vor și alții să candideze: două fantome. Din păcate nu știu cum se scrie un CV. Din fericire, în curte se sapă chiar acum o groapă adâncă. Acolo noul stă sus și vechiul jos, exact ca în CV."]
+    sterne: ["Aveți CV-ul la dumneavoastră. Dar la ușă stă Rosti, robotul. El citește primul fiecare candidatură.", "Multe firme lasă mai întâi un program de calculator să citească candidaturile. Scrieți cunoștințele în cuvinte, nu cu stele sau bare.", "Am cunoștințe bune de Excel."]
+    olesch: ["În sală, directoarea umblă încolo și încoace. Până mâine are nevoie de oameni noi. Prezentați-vă.", "Un CV are una până la două pagini, arată ca un tabel și începe cu ce este mai nou.", "Acesta este CV-ul meu, ce este mai nou stă sus."]
+    kunibert: ["În curte e întuneric. Lângă groapa cea mare plutește cineva. Pare agitat. Și transparent.", "În CV-ul german, ce este mai nou stă sus. Meseriile părinților și hobby-urile fără legătură cu postul nu se scriu.", "Din mai lucrez ca paznic de noapte."]
+    foto: ["De cealaltă parte mai plutește cineva. Dintr-odată miroase a chifle.", "Fotografia este opțională. Mai bine fără fotografie decât cu una proastă sau făcută de IA.", "Candidez fără fotografie."]
+    rosalinde: ["Rosalinde și-a spălat deja obiectele găsite. Ajutați-o și pe ea cu CV-ul.", "O perioadă goală mai lungă de două-trei luni o explicați scurt și sincer, de exemplu: îngrijirea unei rude.", "În această perioadă mi-am îngrijit mătușa."]
+    baron: ["Intrați puțin în sală ca să vă încălziți. Atunci un bărbat iese dintr-un tablou.", "Nu inventați nimic. Dacă firma descoperă o minciună importantă, poate încheia contractul chiar și după ani.", "În CV-ul meu scrie numai ce este adevărat."]
+    eigener: ["Miezul nopții! Acum e rândul CV-ului dumneavoastră. Lennart mai are o groapă liberă.", "Comparați mereu luna și anul. Dacă două lucruri merg în același timp, sus stă cel care a început mai târziu.", "Din martie până în octombrie am căutat de lucru."]
+    anzeige: ["E dimineață. Rosti a tipărit anunțul și vrea să vă mai citească o dată CV-ul.", "Citiți anunțul cu atenție. Pentru fiecare cerință importantă există un rând în CV, cu cuvintele din anunț.", "Am lucrat patru ani la casă."]
+    finale: ["Doamna Olesch stă în fața ușii cu un teanc mare de hârtii. Muzeul se deschide imediat.", "Sus stau numele, datele de contact și un profil scurt: două-trei propoziții scurte despre ce știți să faceți și ce căutați.", "Am patru ani de experiență la casă și caut un post stabil."]
+pl:
+  kurz:
+    - "CV ma jedną do dwóch stron i wygląda jak tabela. Najnowsze stoi na górze."
+    - "Do każdego etapu piszemy miesiąc i rok, zawód, firmę z miejscowością i 3 do 5 zadań w krótkich punktach."
+    - "Zdjęcie, data urodzenia, rodzina i religia są dobrowolne. W razie wątpliwości proszę ich nie podawać."
+    - "Lukę dłuższą niż dwa–trzy miesiące proszę wyjaśnić krótko i uczciwie. Niczego nie zmyślać."
+    - "Często najpierw czyta program komputerowy. Proszę używać słów z ogłoszenia i opisywać umiejętności słowami, a nie gwiazdkami."
+  plus:
+    t-umgekehrt: "W Niemczech też kiedyś zaczynano od szkoły podstawowej. Dziś zaczyna się od tego, co się robi teraz. Firma nie musi wtedy długo szukać."
+    t-adresse: "schnuckelhase77 („słodki króliczek 77”) to ładna nazwa. Ale słodki króliczek rzadko dostaje zaproszenie na rozmowę."
+    t-kifoto: "Federalna Agencja Pracy pisze: takie zdjęcia często wyglądają sztucznie, a rekruterzy nieraz to zauważają. A na rozmowie na krześle siedzi inny człowiek."
+    t-sprachen: "Wiele osób wpisuje tylko niemiecki i angielski. Ale w przychodni, hotelu czy sklepie właśnie arabski, polski albo turecki może być powodem zaproszenia."
+    t-kopfzeile: "Nagłówek strony w Wordzie to szary obszar na samej górze. Niektóre programy go nie czytają. Wtedy firma ma świetne CV i żadnego numeru telefonu."
+    t-fleiss: "„Obecnie kurs B2” mówi firmie dwie rzeczy: tyle niemieckiego ta osoba już umie i właśnie uczy się dalej."
+  spiel:
+    start: ["Muzeum w Buddelbach jutro znowu się otwiera. Szuka kogoś do kasy, a Pan/Pani chce tę pracę! Ale tej nocy chcą się tu starać o pracę jeszcze inni: dwa duchy. Niestety nie wiedzą, jak wygląda CV. Na szczęście na podwórzu właśnie kopią głęboki dół. Tam nowe leży na górze, a stare na dole, dokładnie jak w CV."]
+    sterne: ["Ma Pan/Pani przy sobie CV. Ale przy drzwiach stoi Rosti, robot. To on pierwszy czyta każde podanie.", "Wiele firm daje podania najpierw do przeczytania programowi komputerowemu. Umiejętności proszę opisać słowami, nie gwiazdkami ani paskami.", "Dobrze znam Excela."]
+    olesch: ["Po sali tam i z powrotem chodzi dyrektorka. Do jutra potrzebuje nowych ludzi. Proszę się przedstawić.", "CV ma jedną do dwóch stron, wygląda jak tabela i zaczyna się od najnowszego.", "Oto moje CV, najnowsze stoi na górze."]
+    kunibert: ["Na podwórzu jest ciemno. Obok wielkiego dołu ktoś unosi się w powietrzu. Wygląda na zdenerwowanego. I przezroczystego.", "W niemieckim CV najnowsze stoi na górze. Zawodów rodziców i hobby niezwiązanych z pracą się nie wpisuje.", "Od maja pracuję jako nocny stróż."]
+    foto: ["Po drugiej stronie unosi się jeszcze ktoś. Nagle pachnie bułeczkami.", "Zdjęcie do podania jest dobrowolne. Brak zdjęcia jest lepszy niż złe zdjęcie albo zdjęcie z AI.", "Składam podanie bez zdjęcia."]
+    rosalinde: ["Rosalinde umyła już swoje znaleziska. Proszę i jej pomóc przy CV.", "Lukę dłuższą niż dwa–trzy miesiące proszę wyjaśnić krótko i uczciwie, na przykład: opieka nad krewną.", "W tym czasie opiekowałam się ciocią."]
+    baron: ["Wchodzi Pan/Pani na chwilę do sali, żeby się ogrzać. Nagle z obrazu wychodzi mężczyzna.", "Niczego nie zmyślać. Jeśli firma odkryje ważne kłamstwo, może zakończyć umowę nawet po latach.", "W moim CV jest tylko prawda."]
+    eigener: ["Północ! Teraz kolej na Pana/Pani własne CV. Lennart ma jeszcze jeden wolny dół.", "Zawsze proszę porównywać miesiąc i rok. Jeśli dwie rzeczy trwają jednocześnie, na górze stoi ta, która zaczęła się później.", "Od marca do października szukałem/szukałam pracy."]
+    anzeige: ["Jest ranek. Rosti wydrukował ogłoszenie i chce jeszcze raz przeczytać Pana/Pani CV.", "Ogłoszenie proszę czytać dokładnie. Do każdego ważnego wymagania należy linijka w CV, ze słowami z ogłoszenia.", "Cztery lata pracowałem/pracowałam na kasie."]
+    finale: ["Pani Olesch stoi przed drzwiami z wielkim stosem papieru. Zaraz otwiera się muzeum.", "Na górze stoją imię i nazwisko, kontakt i krótki profil: dwa–trzy krótkie zdania o tym, co się umie i czego się szuka.", "Mam cztery lata doświadczenia na kasie i szukam stałej pracy."]
+ku:
+  kurz:
+    - "CV yek heta du rûpel e û wek tabloyekê xuya dike. Ya herî nû li jor e."
+    - "Ji bo her qonaxê meh û sal, pîşe, şirket bi bajêr re û 3 heta 5 karan bi kurtî tên nivîsandin."
+    - "Wêne, roja jidayikbûnê, malbat û ol bi dilê we ne. Heke hûn ne piştrast bin, nenivîsin."
+    - "Valahiyeke ji du-sê mehan dirêjtir bi kurtî û rast vebêjin. Tiştekî ji ber xwe çênekin."
+    - "Pir caran pêşî bernameyeke kompûterê dixwîne. Peyvên ji îlanê bi kar bînin û zanînên xwe bi peyvan binivîsin, ne bi stêrkan."
+  plus:
+    t-umgekehrt: "Li Almanyayê jî berê bi dibistana seretayî dest pê dikirin. Îro bi tiştê ku mirov niha dike dest pê dikin. Wisa şirket dirêj nagere."
+    t-adresse: "schnuckelhase77 („kerguyê şîrîn 77“) navekî xweş e. Lê kerguyê şîrîn kêm caran ji bo hevpeyvînê tê vexwendin."
+    t-kifoto: "Ajansa Federal a Kar dinivîse: Wêneyên wisa pir caran çêkirî xuya dikin û berpirsên karmendan gelek caran pê dihesin. Û di hevpeyvînê de mirovekî din li ser kursiyê rûdine."
+    t-sprachen: "Gelek kes tenê almanî û îngilîzî dinivîsin. Lê li cem bijîşk, li otêlê an li dikanê dibe ku erebî, polonî an tirkî sedema vexwendinê be."
+    t-kopfzeile: "Serrûpel di Wordê de qada gewr a li jora rûpelê ye. Hin bername wê naxwînin. Wê demê CVyeke xweş di destê şirketê de ye û hejmara telefonê tune ye."
+    t-fleiss: "„Niha kursa B2“ du tiştan ji şirketê re dibêje: Ev kes ewqas almanî dizane, û niha jî fêr dibe."
+  spiel:
+    start: ["Muzeya Buddelbachê sibê dîsa vedibe. Ew ji bo kaseyê li kesekî digere, û hûn vî karî dixwazin! Lê îşev hinekên din jî dixwazin serî lê bidin: du ruh. Mixabin ew nizanin CV çawa ye. Bi xêr, li hewşê niha çaleke kûr tê kolandin. Li wir ya nû li jor e û ya kevn li jêr e, mîna di CVyê de."]
+    sterne: ["CVya we bi we re ye. Lê li ber derî Rosti, robot, radiweste. Ew her serlêdanê pêşî dixwîne.", "Gelek şirket pêşî bi bernameyeke kompûterê serlêdanan didin xwendin. Zanînên xwe bi peyvan binivîsin, ne bi stêrkan an xetan.", "Zanîna min a Excelê baş e."]
+    olesch: ["Li salonê rêvebira muzeyê diçe û tê. Heta sibê mirovên nû jê re lazim in. Xwe bidin nasîn.", "CV yek heta du rûpel e, wek tabloyekê xuya dike û bi ya herî nû dest pê dike.", "Ev CVya min e, ya herî nû li jor e."]
+    kunibert: ["Hewş tarî ye. Li kêleka çala mezin kesek li hewa ye. Ew bi heyecan xuya dike. Û zelal wek camê.", "Di CVya almanî de ya herî nû li jor e. Pîşeyên dê û bav û hobiyên bê têkilî bi kar re nayên nivîsandin.", "Ji gulanê ve ez wek nobedarê şevê dixebitim."]
+    foto: ["Li aliyê din kesekî din jî li hewa ye. Ji nişka ve bîhna nanê tê.", "Wêneyê serlêdanê bi dilê we ye. Bê wêne çêtir e ji wêneyekî xirab an wêneyekî ji AI.", "Ez bê wêne serî lê didim."]
+    rosalinde: ["Rosalinde tiştên xwe yên dîtî şuştine. Di CVyê de alî wê jî bikin.", "Valahiyeke ji du-sê mehan dirêjtir bi kurtî û rast vebêjin, wek mînak: lênêrîna xizmekê.", "Di vê demê de min li xaltiya xwe nêrî."]
+    baron: ["Hûn ji bo germbûnê hinekî dikevin salonê. Wê demê zilamek ji tabloyekê derdikeve.", "Tiştekî ji ber xwe çênekin. Heke şirket bi derewekê giring bihese, ew dikare peymanê piştî salan jî biqedîne.", "Di CVya min de tenê tiştên rast hene."]
+    eigener: ["Nîvê şevê! Niha dor a CVya we ye. Çaleke vala ya Lennart hîn heye.", "Her tim meh û salê bidin ber hev. Heke du tişt di heman demê de bin, ya ku paşê dest pê kiriye li jor e.", "Ji adarê heta cotmehê ez li kar digeriyam."]
+    anzeige: ["Sibe ye. Rosti îlana kar çap kiriye û dixwaze CVya we carek din bixwîne.", "Îlanê bi baldarî bixwînin. Ji bo her daxwaza giring di CVya we de rêzek lazim e, bi peyvên ji îlanê.", "Ez çar salan li ser kaseyê xebitîm."]
+    finale: ["Xanim Olesch bi komeke mezin a kaxezan li ber derî ye. Muze niha vedibe.", "Li jor nav, têkilî û profîleke kurt hene: du-sê hevokên kurt ka hûn çi dizanin û li çi digerin.", "Çar sal tecrubeya min a li ser kaseyê heye û ez li karekî mayînde digerim."]

@@ -1,0 +1,310 @@
+# The game "Die Nacht der Lebensläufe" in the lesson lebenslauf (```abenteuer block): an excavation in the yard of a museum.
+# Main kind of play: "art: graben" (assets/abenteuer-graben.js): stations of a CV into layers of earth, the newest on top, then find
+# the gap by its dates. All people, ghosts and the town are invented; every rule they talk about stands in the lesson.
+# Translations of auftrag, merke and satz are in lebenslauf.sprachen.yaml under the same scene ids.
+titel: "Die Nacht der Lebensläufe"
+einleitung: "Das Museum in Buddelbach macht morgen wieder auf. Es sucht jemanden für die Kasse, und Sie möchten die Stelle! Aber heute Nacht wollen sich hier noch andere bewerben: zwei Geister. Leider wissen sie nicht, wie ein Lebenslauf geht. Zum Glück gräbt man im Hof gerade ein tiefes Loch. Dort liegt das Neue oben und das Alte unten, genau wie im Lebenslauf."
+ende:
+  titel: "Die Sonne geht auf. Das Museum auch."
+  ort: "im Museum"
+  alle: "Sie haben alle Geheimnisse gefunden. Der Mops auf dem Gemälde zwinkert Ihnen zu. Das macht er sonst nur sonntags."
+  spaeter: "Einen Monat später …"
+  epilog:
+    - {szene: kunibert, gut: "Kunibert ist Nachtwache, jetzt mit Vertrag. Er hat zum ersten Mal seit 675 Jahren Urlaub. Er weiß nicht, was man da macht.", sonst: "Kunibert arbeitet zur Probe. Sein Lebenslauf war ein bisschen durcheinander. Aber Diebe laufen immer noch sehr schnell weg."}
+    - {szene: rosalinde, gut: "Rosalinde backt im Museumscafé. Ihre Brötchen sind luftig. Sehr luftig. Man kann hindurchfassen.", sonst: "Rosalinde hilft im Café erst einmal am Wochenende. Der Duft ist schon da, das Brot kommt noch."}
+    - {szene: baron, gut: "Der Baron hängt wieder in seinem Rahmen. Unter dem Bild steht jetzt: „Alles gelogen.“ Er ist beleidigt, aber die Leute lieben ihn.", sonst: "Der Baron erzählt allen Gästen, dass er das Museum gebaut hat. Zwei haben es geglaubt."}
+    - {szene: eigener, gut: "Und Sie, {vorname}? Sie sitzen an der Kasse. Neben Ihnen steht Rosti und zählt mit. Ihr Lebenslauf hat jetzt eine neue Schicht, ganz oben.", sonst: "Und Sie, {vorname}? Sie arbeiten zuerst einen Monat zur Vertretung an der Kasse. Danach möchte Frau Olesch Sie behalten. Ihr Lebenslauf hat jetzt eine neue Schicht, ganz oben."}
+    - {aufgaben: 3, gut: "Lennart hat mit seiner Lupe einen römischen Löffel gefunden. Und einen Lebenslauf aus Stein. Er war drei Meter lang. Der Mann hat die Stelle nicht bekommen."}
+stufen:
+  - {ab: 0, name: "Steht am Rand der Grube", text: "Unten ist es dunkel, aber die Leiter hält."}
+  - {ab: 6, name: "Gräbt mit der Schaufel", text: "Sie finden schon viel. Ein paar Daten liegen noch falsch herum."}
+  - {ab: 12, name: "Gräbt mit dem Pinsel", text: "Vorsichtig, genau, Monat für Monat. So sieht man jede Lücke."}
+  - {ab: 16, name: "Meister der Schichten", text: "Das Neueste oben, nichts erfunden, keine Lücke ohne Wort. Fragen Sie nie wieder einen Geist um Rat. Die Geister fragen Sie!"}
+helden:
+  - {name: "Greta Lindholm", vorname: "Greta", anrede: "Frau Lindholm", aussehen: {haut: "#f6d5bb", haar: "#d8a441", frisur: dutt, hemd: "#0e7490", hose: "#39406b"}}
+  - {name: "Dario Conti", vorname: "Dario", anrede: "Herr Conti", aussehen: {haut: "#e8bd95", haar: "#2b2230", frisur: locken, bart: true, hemd: "#b45309", hose: "#2f3550"}}
+  - {name: "Katya Moroz", vorname: "Katya", anrede: "Frau Moroz", aussehen: {haut: "#f1cbaa", haar: "#7a2f1c", frisur: lang, brille: true, hemd: "#7c3aed", hose: "#3e4354"}}
+  - {name: "Samuel Owusu", vorname: "Samuel", anrede: "Herr Owusu", aussehen: {haut: "#7a4a2f", haar: "#1f1a24", frisur: kurz, hemd: "#15803d", hose: "#4a3527"}}
+orte:
+  vorplatz:
+    titel: "Vor dem Museum"
+    wann: "Am Abend, 19:30 Uhr"
+    jahreszeit: herbst
+    licht: abend
+    start: [12, 10]
+    farben: {fassade: "#e6dcc3"}
+    tiere:
+      - {art: katze, von: [5, 9], bis: [9, 9], name: "Mumie, die Museumskatze", text: "Sie heißt Mumie, weil sie 20 Stunden am Tag schläft. Gerade ist sie wach. Das ist sehr selten."}
+    karte: &vorplatz
+      - "gAgggXXXXXXXXXXXXXXggAgg"
+      - "gggggXXXXXXXXXXXXXXggggg"
+      - "ggAggEfEfEfEEfEfEfEgAggg"
+      - "gggggEfEfEfddfEfEfEggggg"
+      - "gLggggjgLggppggLgjggggLg"
+      - "ggggggggggppppggggggAggg"
+      - "gAgi~~~gggppppgggzzzgggg"
+      - "gggg~~~gggppppgggbbggggg"
+      - "gggggggggggppggggggggAgg"
+      - "gAggLggggggppggggggLgggg"
+      - "pppppppppppppppppppppppp"
+  halle:
+    titel: "Die große Halle"
+    wann: "Kurz danach"
+    licht: nacht
+    start: [10, 10]
+    farben: {mauer: "#3b3357", wand: "#7d4b57", boden: "#8d6a4a"}
+    karte:
+      - "######################"
+      - "#WIWUWWIWFWWFWIWWUWIW#"
+      - "#P__________________P#"
+      - "#____________________#"
+      - "#__G___________R_R___#"
+      - "#____________________#"
+      - "#____________________#"
+      - "#__y_____BB_______c__#"
+      - "#____________________#"
+      - "#P__________________P#"
+      - "##########DD##########"
+  hof:
+    titel: "Die Grabung im Hof"
+    wann: "In der Nacht"
+    jahreszeit: herbst
+    licht: nacht
+    start: [2, 9]
+    karte:
+      - "######################"
+      - "#WWFWWWFWWWWWFWWWFWWW#"
+      - "#gggggLggggggggLggggg#"
+      - "#ghhhhhhhhhhhhhhhhhgg#"
+      - "#ghg00000hg0000ghgAgg#"
+      - "#Lhg00000hg0000ghgggg#"
+      - "#ghg00000hg0000ghgOgL#"
+      - "#ghhhhhhhhhhhhhhhhggg#"
+      - "#ghgggLgghgggggghggeg#"
+      - "#hhhhhhhhhhhhhhhhhhhg#"
+      - "######################"
+  morgen:
+    titel: "Wieder vor dem Museum"
+    wann: "Der nächste Morgen"
+    jahreszeit: herbst
+    start: [12, 10]
+    farben: {fassade: "#e6dcc3"}
+    karte: *vorplatz
+personen:
+  - {id: rosti, name: "Rosti", rolle: "Roboter an der Tür, liest alle Bewerbungen", ort: vorplatz, steht: [10, 4], treff: [11, 4], blick: rechts, aussehen: {wesen: roboter}, nebenbei: ["„Ich lese 400 Bewerbungen in der Minute“, sagt Rosti. „Danach brauche ich einen Tropfen Öl.“", "„Ich habe keine Gefühle“, sagt Rosti. „Außer bei Tippfehlern.“"]}
+  - {id: hanna, name: "Hanna Wiebe", rolle: "Fotografin, wartet auf den Bus", ort: vorplatz, steht: [18, 8], treff: [17, 8], blick: links, aussehen: {haut: "#f3cdb4", haar: "#9ca3af", frisur: kurz, brille: true, hemd: "#111827", hose: "#475569"}, nebenbei: ["„Ich mache Fotos für Bewerbungen“, sagt Hanna Wiebe. „Heute wollte jemand mit seinem Papagei aufs Bild. Der Papagei war besser gekleidet.“", "„Der Bus kommt gleich“, sagt sie. „Das sagt das Schild seit einer Stunde.“"]}
+  - {id: olesch, name: "Dr. Wanda Olesch", rolle: "Direktorin vom Museum", ort: halle, steht: [10, 5], treff: [11, 5], blick: rechts, aussehen: {haut: "#f1c9a5", haar: "#c2410c", frisur: kurz, brille: true, hemd: "#ffffff", hose: "#1f2937", jacke: "#14532d"}, nebenbei: ["„Morgen kommt der Bürgermeister“, sagt Frau Olesch. „Er fragt jedes Jahr, ob der Dinosaurier echt ist. Wir haben gar keinen Dinosaurier.“", "Frau Olesch sucht ihre Brille. Sie sitzt auf ihrer Nase."]}
+  - {id: baron, name: "Baron von Flunkerstein", rolle: "aus dem Gemälde gestiegen, lügt seit 1760", ort: halle, steht: [17, 3], treff: [16, 3], blick: links, aussehen: {haut: "#f4dcc6", haar: "#f3f4f6", frisur: lang, hemd: "#b91c1c", hose: "#f3f4f6", jacke: "#7f1d1d"}, nebenbei: ["„Dieses Museum habe ich gebaut“, sagt der Baron. „Allein. An einem Dienstag.“", "„Ich spreche 40 Sprachen“, sagt der Baron. „Heute aber nur Deutsch. Die anderen sind in der Wäsche.“"]}
+  - {id: nilguen, name: "Nilgün Aydın", rolle: "macht das Museumscafé auf", ort: halle, steht: [8, 8], treff: [8, 9], blick: unten, aussehen: {haut: "#e2b48c", haar: "#3a2430", frisur: locken, hemd: "#f59e0b", hose: "#1f2937"}, nebenbei: ["„Jeden Morgen riecht es hier nach frischem Brot“, sagt Nilgün. „Aber der Ofen ist aus. Ich frage lieber nicht.“", "„Die Torte ist für morgen“, sagt Nilgün. „Und für heute. Hauptsache, sie wird gegessen.“"]}
+  - {id: kunibert, name: "Kunibert von Zugluft", rolle: "Geist, früher Ritter", ort: hof, steht: [3, 3], treff: [4, 3], blick: rechts, aussehen: {wesen: geist}, nebenbei: ["„Huuu“, sagt Kunibert. „Entschuldigung. Das ist die Gewohnheit.“", "„Früher hatte ich ein Pferd“, sagt Kunibert. „Jetzt habe ich Zugluft.“"]}
+  - {id: rosalinde, name: "Rosalinde Knust", rolle: "Geist, früher Bäckerin", ort: hof, steht: [12, 3], treff: [13, 3], blick: rechts, aussehen: {wesen: geist, farbe: rosa}, nebenbei: ["„Ich stehe immer um zwei Uhr auf“, sagt Rosalinde. „Als Bäckerin und als Geist. Es passt einfach.“", "„Mein Mann Otto spukt im Rathaus“, sagt Rosalinde. „Dort merkt es keiner.“"]}
+  - {id: lennart, name: "Lennart Brook", rolle: "gräbt hier seit drei Monaten", ort: hof, steht: [16, 6], treff: [16, 7], blick: unten, aussehen: {haut: "#eec3a0", haar: "#b5702c", frisur: kurz, bart: true, hemd: "#a16207", hose: "#4a3527"}, nebenbei: ["„Oben liegt eine Limodose von 2019“, sagt Lennart. „Darunter eine Münze von 1920. Ganz unten ein Schuh, 700 Jahre alt. Leider nur der linke.“", "„Ich grabe nie mit dem Bagger“, sagt Lennart. „Einmal. Nie wieder.“"]}
+nebenaufgaben:
+  - id: lupe
+    von: lennart
+    titel: "Lennarts Lupe"
+    bitte: "„Meine Lupe ist weg!“, sagt Lennart. „Ohne Lupe sieht jeder Knopf aus wie ein Schatz. Ich war hinten bei der großen Leiter, dann bei der kleinen Grube, dann … überall.“"
+    wartet: "„Sie glänzt ein bisschen“, sagt Lennart. „Schauen Sie links unten im Hof. Dort habe ich mein Brot gegessen.“"
+    ding: "Eine Lupe"
+    bild: lupe
+    bei: [1, 9]
+    fund: "Die Lupe liegt im Kies, neben einem halben Käsebrot. Das Käsebrot ist kein Fund. Bringen Sie Lennart die Lupe."
+    dank: "„Endlich!“, ruft Lennart. Er schaut durch die Lupe auf seinen Schatz. „Oh. Doch ein Knopf.“"
+  - id: helm
+    von: hanna
+    an: kunibert
+    titel: "Der Helm auf der Bank"
+    bitte: "„Dieser Helm lag auf meiner Bank“, sagt Hanna Wiebe. „Sehr alt, sehr kalt. Er sagt manchmal Huuu. Er gehört sicher jemandem im Museum. Ich muss gleich zum Bus. Nehmen Sie ihn mit?“"
+    wartet: "„Mein Bus kommt gleich“, sagt Hanna Wiebe. „Ganz bestimmt. Der Helm ist bei Ihnen in guten Händen.“"
+    ding: "Ein alter Helm"
+    bild: helm
+    dank: "„Mein Helm!“, ruft Kunibert. „Den suche ich seit 1912. Jetzt zieht es nicht mehr so am Kopf.“"
+  - id: mehl
+    von: nilguen
+    an: rosalinde
+    titel: "Ein Paket Mehl"
+    bitte: "„Seit gestern steht hier ein Paket“, sagt Nilgün. „Darauf steht: Für R. Knust, Hof, nachts. Das ist bestimmt ein Witz. Nehmen Sie es mit in den Hof?“"
+    wartet: "„Und?“, fragt Nilgün. „Ist dort wirklich jemand? Nein, sagen Sie es mir nicht.“"
+    ding: "Ein Paket Mehl"
+    bild: paket
+    dank: "„Mehl, Type 405, Lieferung nach nur 90 Jahren!“, sagt Rosalinde. „Die Post ist schneller geworden.“"
+entdeckungen:
+  - {ort: vorplatz, bei: [4, 6], name: "Der Brunnen", text: "Im Wasser liegen viele Münzen und ein Zettel: „Ich wünsche mir einen Job.“ Auf der Rückseite steht: „Und einen Lebenslauf.“"}
+  - {ort: vorplatz, bei: [17, 7], name: "Die Fahrräder", text: "An einem Rad hängt ein Schild: „Eigentum von Rosti“. Roboter können gar nicht Rad fahren. Er übt aber."}
+  - {ort: halle, bei: [3, 4], name: "Der Globus", text: "Er ist von 1492. Amerika fehlt. Jemand hat es mit einem gelben Zettel dazugeklebt."}
+  - {ort: halle, bei: [17, 1], name: "Das Gemälde mit dem Mops", text: "Auf dem Bild sitzt ein Mops neben einem leeren Stuhl. Unter dem Stuhl steht: „Baron von Flunkerstein, 1760“. Der Stuhl ist noch warm."}
+  - {ort: hof, bei: [18, 6], name: "Die Kisten", text: "Auf den Kisten steht: „Scherben“, „Mehr Scherben“ und „Lennarts Kaffeetasse (auch Scherben)“."}
+  - {ort: hof, bei: [19, 8], name: "Der Arbeitstisch", text: "Hier liegt ein Schuh, 700 Jahre alt. Daneben ein Zettel: „Suche den rechten Schuh. Belohnung!“"}
+szenen:
+  - id: sterne
+    bei: rosti
+    uhr: "19:30"
+    auftrag: "Sie haben Ihren Lebenslauf dabei. Aber an der Tür steht Rosti, der Roboter. Er liest jede Bewerbung zuerst."
+    text: "„Piep. Ich lese Ihren Lebenslauf. Fehler!“, sagt Rosti. „Hier steht: Excel, Stern, Stern, Stern. Ich sehe Sterne. Aber es ist noch gar nicht richtig dunkel. Was bedeutet das?“"
+    antworten:
+      - {punkte: 2, text: "Ich schreibe es lieber in Worten: „Excel: gute Kenntnisse“.", wirkung: "„Wörter! Ich liebe Wörter!“, ruft Rosti. Seine Augen werden grün. „Excel: gut. Gespeichert. Bitte treten Sie ein.“"}
+      - {punkte: 1, text: "Dann streiche ich die Zeile mit Excel ganz weg.", wirkung: "„Jetzt sehe ich keine Sterne mehr“, sagt Rosti. „Aber auch kein Excel. Schade. Die Chefin sucht jemanden mit Excel. Na gut, kommen Sie herein.“"}
+      - {punkte: 0, text: "Ich male noch zwei Sterne dazu. Fünf sehen besser aus!", wirkung: "„Fünf Sterne“, sagt Rosti. „Ich habe Sie als Hotel gespeichert. Mit Frühstück.“ Er lässt Sie trotzdem hinein. Hotels sind immer willkommen."}
+    tipp: "Ein Computerprogramm liest Buchstaben. Womit kann es nichts anfangen?"
+    merke: "Viele Firmen lassen Bewerbungen zuerst von einem Computerprogramm lesen. Schreiben Sie Kenntnisse in Worten, nicht mit Sternen oder Balken."
+    satz: "Ich habe gute Kenntnisse in Excel."
+  - id: olesch
+    bei: olesch
+    uhr: "19:45"
+    auftrag: "In der Halle läuft die Direktorin hin und her. Sie braucht bis morgen neue Leute. Stellen Sie sich vor."
+    text: "„Sie möchten an die Kasse? Wunderbar!“, sagt Frau Olesch. „Ich habe heute 40 Bewerbungen bekommen. Eine war ein Gedicht. Sagen Sie mir: Wie sieht bei Ihnen ein Lebenslauf aus?“"
+    antworten:
+      - {punkte: 2, text: "Eine oder zwei Seiten, wie eine Tabelle, und das Neueste steht oben.", wirkung: "„Danke!“, sagt Frau Olesch. „Endlich jemand, der das weiß. Dann habe ich eine Bitte. Im Hof warten zwei … besondere Bewerber. Helfen Sie ihnen. Und erschrecken Sie nicht.“"}
+      - {punkte: 1, text: "Eine Seite, ordentlich getippt. Ich beginne mit der Grundschule.", wirkung: "„Ordentlich ist gut“, sagt Frau Olesch. „Aber mit der Grundschule? Ich lese von oben. Da möchte ich sehen, was Sie jetzt machen. Gehen Sie in den Hof, dort lernen Sie es. Und erschrecken Sie nicht.“"}
+      - {punkte: 0, text: "Mein Leben passt nicht auf zwei Seiten. Ich habe einen Roman geschrieben.", wirkung: "„Sieben Kapitel“, liest Frau Olesch. „Kapitel drei: Ich lerne schwimmen.“ Sie gibt Ihnen das Buch zurück. „Gehen Sie bitte in den Hof. Dort lernt man, wie es kurz geht.“"}
+    tipp: "Frau Olesch hat 40 Bewerbungen und wenig Zeit. Was möchte sie zuerst sehen?"
+    merke: "Ein Lebenslauf hat eine bis zwei Seiten, sieht aus wie eine Tabelle und beginnt mit dem Neuesten."
+    satz: "Hier ist mein Lebenslauf, das Neueste steht oben."
+  - id: kunibert
+    bei: kunibert
+    uhr: "20:30"
+    art: graben
+    auftrag: "Im Hof ist es dunkel. Neben der großen Grube schwebt jemand. Er sieht nervös aus. Und durchsichtig."
+    text: "„Huuu! Entschuldigung“, sagt der Geist. „Ich bin Kunibert. Ich bewache dieses Museum jede Nacht. Ohne Lohn! Jetzt möchte ich einen richtigen Vertrag. Aber mein Lebenslauf liegt überall herum.“"
+    frage: "Legen Sie Kuniberts Funde in die Schichten: Was zuletzt begonnen hat, kommt nach oben. Zwei Dinge gehören gar nicht hinein."
+    funde:
+      - {zeit: "05/1998 – heute", text: "Nachtwache im Museum Buddelbach", bild: schluessel}
+      - {zeit: "04/1370 – 04/1998", text: "Spuken auf Burg Zugluft, vor allem im Treppenhaus", bild: mond}
+      - {zeit: "10/1362 – 03/1370", text: "Drachenabwehr, Burg Zugluft (kein einziger Drache kam durch)", bild: helm}
+      - {zeit: "04/1351 – 09/1362", text: "Wache am Tor, Burg Zugluft", bild: hammer}
+    keller:
+      - {text: "Vater: Ritter, Mutter: Burgfrau", grund: "Die Berufe der Eltern sind veraltet. Es geht um Sie, nicht um Ihre Familie."}
+      - {text: "Hobby: Fernsehen", grund: "Ein Hobby kommt nur hinein, wenn es zur Stelle passt."}
+    fertig: "Alle Zeiten passen ohne Lücke zusammen: 675 Jahre Arbeit, und kein Tag Urlaub. Das Neueste liegt oben."
+    wirkung:
+      - "Kunibert dreht das Blatt dreimal um. „Bin ich jetzt zuerst gestorben und dann geboren?“, fragt er. Lennart hilft ihm beim Sortieren."
+      - "„Fast perfekt!“, sagt Kunibert. „Nur kurz war ich gleichzeitig Drachenabwehr und Fernsehen.“"
+      - "„So ordentlich war mein Leben noch nie!“, ruft Kunibert. Er klopft Ihnen auf die Schulter. Es fühlt sich an wie ein offenes Fenster."
+    tipp: "Schauen Sie auf den Beginn. Das größte Jahr liegt ganz oben."
+    merke: "Im deutschen Lebenslauf steht das Neueste oben. Berufe der Eltern und Hobbys ohne Bezug zur Stelle gehören nicht hinein."
+    satz: "Seit Mai arbeite ich als Nachtwache."
+  - id: foto
+    bei: rosalinde
+    uhr: "21:15"
+    auftrag: "Auf der anderen Seite schwebt noch jemand. Es duftet plötzlich nach Brötchen."
+    text: "„Ich bin Rosalinde, Bäckerin“, sagt der rosa Geist. „Ich möchte ins Museumscafé. Aber ich habe ein Problem mit dem Bewerbungsfoto. Ich war bei der Fotografin. Auf jedem Bild sieht man nur die Wand hinter mir!“"
+    antworten:
+      - {punkte: 2, text: "Ein Foto ist freiwillig. Schicken Sie die Bewerbung einfach ohne Foto.", wirkung: "„Freiwillig?“, fragt Rosalinde. „Und ich habe acht Wände bezahlt!“ Sie ist sehr froh. Der Duft nach Brötchen wird stärker."}
+      - {punkte: 1, text: "Gehen Sie noch einmal hin. Irgendwann klappt es mit dem Foto.", wirkung: "„Vielleicht beim neunten Mal“, sagt Rosalinde. „Die Wand kennt mich schon.“ Ein gutes Foto ist schön. Aber nötig ist es nicht."}
+      - {punkte: 0, text: "Kein Problem, eine KI malt Ihnen ein schönes Gesicht.", wirkung: "Das Bild kommt sofort: Rosalinde mit drei Reihen Zähnen und sieben Fingern. „Das bin ich nicht“, sagt sie. „Und ich bin ein Geist. Ich weiß, was gruselig ist.“"}
+    tipp: "Muss man in Deutschland ein Foto mitschicken?"
+    merke: "Ein Bewerbungsfoto ist freiwillig. Kein Foto ist besser als ein schlechtes oder ein Foto aus der KI."
+    satz: "Ich bewerbe mich ohne Foto."
+  - id: rosalinde
+    bei: rosalinde
+    uhr: "22:00"
+    art: graben
+    auftrag: "Rosalinde hat ihre Funde schon gewaschen. Helfen Sie auch ihr beim Lebenslauf."
+    text: "„Ich glaube, bei mir fehlt etwas“, sagt Rosalinde leise. „Eine Zeit lang war ich nicht in der Bäckerei. Mein Neffe sagt: Verstecke das! Aber ich war doch nicht faul. Ich habe meine alte Tante gepflegt. Sie ist auch ein Geist.“"
+    frage: "Legen Sie Rosalindes Funde in die Schichten. Danach suchen Sie die Lücke."
+    funde:
+      - {zeit: "03/2009 – heute", text: "Duft nach frischem Brot im Museumscafé (Ehrenamt)", bild: kaffee}
+      - {zeit: "07/1923 – 08/1987", text: "Nachtschicht als Geist, Stadtbäckerei Buddelbach", bild: mond}
+      - {zeit: "04/1906 – 06/1923", text: "Bäckerin, Bäckerei Knust", bild: sonne}
+      - {zeit: "04/1903 – 03/1906", text: "Ausbildung zur Bäckerin, Bäckerei Knust", bild: stempel}
+      - {zeit: "04/1895 – 03/1903", text: "Volksschule Buddelbach, mit Abschluss", bild: buch}
+    keller:
+      - {text: "Verheiratet mit Otto (auch Geist)", grund: "Ob Sie verheiratet sind, müssen Sie nicht schreiben."}
+      - {text: "Religion: evangelisch", grund: "Die Religion ist privat. Nur bei manchen kirchlichen Stellen ist sie wichtig."}
+    luecke:
+      zeit: "09/1987 – 02/2009"
+      frage: "In dieser Zeit hat Rosalinde ihre Tante gepflegt. Was schreibt sie?"
+      wege:
+        - {text: "Pflege einer Angehörigen", gut: true, darum: "Kurz, ehrlich und ohne private Details. So weiß jede Firma: Hier war jemand für einen anderen Menschen da."}
+        - {text: "Direktorin der Bäckerei Knust", darum: "Das stimmt nicht. Wer etwas erfindet, kann die Stelle später wieder verlieren."}
+        - {text: "Meine Tante war sehr krank, zuerst das Knie, dann das Herz …", darum: "Das ist privat, auch für die Tante. Drei Wörter reichen."}
+    wirkung:
+      - "Rosalinde schaut auf das Blatt. „Bin ich in die Schule gegangen, nachdem ich gestorben bin?“ Sie sortieren es noch einmal zusammen."
+      - "„Das wird schon!“, sagt Rosalinde. „Auch mein erstes Brot war ein bisschen schief.“"
+      - "„Pflege einer Angehörigen“, liest Rosalinde. „Das klingt richtig. Fast ein bisschen stolz!“ Sie leuchtet so rosa, dass Lennart die Lampe ausmacht."
+    tipp: "Vergleichen Sie das Ende der unteren Schicht mit dem Anfang der oberen."
+    merke: "Eine Lücke von mehr als zwei bis drei Monaten erklären Sie kurz und ehrlich, zum Beispiel: Pflege einer Angehörigen."
+    satz: "In dieser Zeit habe ich meine Tante gepflegt."
+  - id: baron
+    bei: baron
+    uhr: "23:15"
+    auftrag: "Sie gehen kurz in die Halle, um sich aufzuwärmen. Da steigt ein Mann aus einem Gemälde."
+    text: "„Baron von Flunkerstein!“, ruft er. „Kaiser, Pilot und Erfinder der Butter. Ich sehe, Sie schreiben einen Lebenslauf. Mein Rat: Schreiben Sie, dass Sie ein Museum in Paris geleitet haben. Das merkt niemand!“"
+    antworten:
+      - {punkte: 2, text: "Nein, danke. Ich schreibe nur, was stimmt. Dafür zeige ich gut, was ich wirklich kann.", wirkung: "Der Baron wird blass. „Die Wahrheit?“, flüstert er. „Daran habe ich nie gedacht.“ Er geht rückwärts in sein Bild und stößt sich am Rahmen."}
+      - {punkte: 1, text: "Nein, danke. Ich schreibe lieber nur meinen Namen. Dann kann nichts falsch sein.", wirkung: "„Sehr kurz“, sagt der Baron. „Das ist ja nur ein Türschild.“ Ehrlich war es. Aber Sie können doch etwas, also zeigen Sie es!"}
+      - {punkte: 0, text: "Paris klingt gut! Und schreiben wir noch einen Nobelpreis dazu?", wirkung: "„Bravo!“, ruft der Baron. Hinter Ihnen hustet jemand. Es ist Frau Olesch. Sie hat zehn Jahre in Paris gearbeitet. Sie hat viele Fragen."}
+    tipp: "Was passiert, wenn die Firma es später merkt?"
+    merke: "Erfinden Sie nichts. Merkt die Firma eine wichtige Lüge, kann sie den Vertrag auch nach Jahren noch beenden."
+    satz: "In meinem Lebenslauf steht nur, was stimmt."
+  - id: eigener
+    bei: lennart
+    uhr: "0:10"
+    art: graben
+    auftrag: "Mitternacht! Jetzt ist Ihr eigener Lebenslauf dran. Lennart hat noch eine Grube frei."
+    text: "„Das ist schwerer als bei den Geistern“, sagt Lennart. „Bei Ihnen läuft manches gleichzeitig. Was später begonnen hat, liegt oben. Und passen Sie auf: Nicht jede kleine Pause ist eine Lücke.“"
+    frage: "Legen Sie Ihre eigenen Funde in die Schichten. Sechs gehören hinein, drei bleiben im Keller."
+    funde:
+      - {zeit: "09/2026 – heute", text: "Kurs „Büro und Computer“, Volkshochschule", bild: ordner}
+      - {zeit: "11/2025 – heute", text: "Minijob an der Garderobe, Stadttheater", bild: klammer}
+      - {zeit: "05/2021 – 02/2025", text: "Verkauf und Kasse, Supermarkt", bild: muenzen}
+      - {zeit: "08/2018 – 04/2021", text: "Lager, Möbelhaus", bild: paket}
+      - {zeit: "08/2015 – 07/2018", text: "Ausbildung im Verkauf", bild: urkunde}
+      - {zeit: "09/2009 – 06/2015", text: "Schule, mittlerer Abschluss", bild: buch}
+    keller:
+      - {text: "Kindergarten „Die Regenwürmer“", grund: "Kindergarten und Grundschule braucht niemand mehr."}
+      - {text: "Verlobt, zwei Katzen", grund: "Familie ist privat. Und die Katzen bewerben sich ja nicht."}
+      - {text: "Meine Kontonummer", grund: "Die Kontonummer gibt man der Firma erst, wenn man die Stelle hat."}
+    luecke:
+      zeit: "03/2025 – 10/2025"
+      frage: "In diesen acht Monaten haben Sie Arbeit gesucht und bei der Tafel geholfen. Was schreiben Sie?"
+      wege:
+        - {text: "Arbeitsuchend, Ehrenamt bei der Tafel", gut: true, darum: "Ehrlich und kurz. Und das Ehrenamt zeigt: Sie packen an, auch ohne Lohn."}
+        - {text: "Nichts. Vielleicht merkt es niemand.", darum: "Doch, Frau Olesch vergleicht die Daten. Dann denkt sie sich selbst etwas aus, und das ist oft schlimmer als die Wahrheit."}
+        - {text: "Supermarkt bis 10/2025. Ein paar Monate mehr stören nicht.", darum: "Das ist falsch. Im Arbeitszeugnis steht das richtige Datum."}
+    wirkung:
+      - "„Oh“, sagt Lennart. „Hier war wohl ein Bagger.“ Er gibt Ihnen einen Pinsel und viel Tee. Um drei Uhr stimmt alles."
+      - "„Gute Arbeit“, sagt Lennart. „Zwei Schichten haben gewackelt, aber jetzt halten sie.“"
+      - "Lennart pfeift. „Sauber gegraben! So etwas legen wir sonst in eine Vitrine.“ Die Geister klatschen. Man hört nichts, aber es weht."
+    tipp: "Laufen zwei Dinge bis heute? Dann liegt das oben, was später begonnen hat."
+    merke: "Vergleichen Sie immer Monat und Jahr. Laufen zwei Dinge gleichzeitig, steht oben, was später begonnen hat."
+    satz: "Von März bis Oktober war ich arbeitsuchend."
+  - id: anzeige
+    bei: rosti
+    ort: morgen
+    plaetze: {rosti: [10, 4], olesch: [13, 5]}
+    treff: [11, 4]
+    uhr: "7:45"
+    art: verbinden
+    auftrag: "Es ist Morgen. Rosti hat die Stellenanzeige ausgedruckt und möchte Ihren Lebenslauf noch einmal lesen."
+    text: "„Piep. Guten Morgen!“, sagt Rosti. „In der Anzeige stehen fünf Wünsche. Ich suche zu jedem Wunsch eine Zeile in Ihrem Lebenslauf. Ohne Zeile kein Punkt. So bin ich gebaut.“"
+    frage: "Welche Zeile beweist welchen Wunsch? Verbinden Sie."
+    fertig: "Alle fünf Wünsche sind bewiesen. Rosti macht vor Freude ein Geräusch wie ein Toaster."
+    paare:
+      - ["Erfahrung an der Kasse", "Kasse im Supermarkt, 4 Jahre"]
+      - ["Arbeit am Wochenende", "Minijob, samstags und sonntags"]
+      - ["Teamarbeit", "Lager: Schicht zu sechst"]
+      - ["Computer", "Word und Excel: gute Kenntnisse"]
+      - ["Freundlich zu Gästen", "Beratung von Kundinnen und Kunden"]
+    wirkung:
+      - "„Kasse gleich samstags, Team gleich Excel“, liest Rosti. „Mir ist schwindlig.“ Sie gehen die Anzeige noch einmal in Ruhe durch."
+      - "„Fast alles gefunden“, sagt Rosti. „Eine Zeile habe ich zweimal gesucht. Das macht warm.“"
+      - "„100 Prozent!“, ruft Rosti. „Das hatte noch niemand. Außer einem Toaster. Aber der war vom Fach.“"
+    tipp: "Suchen Sie in jeder Zeile das Wort, das zum Wunsch passt."
+    merke: "Lesen Sie die Anzeige genau. Zu jedem wichtigen Wunsch gehört eine Zeile in Ihrem Lebenslauf, mit den Wörtern aus der Anzeige."
+    satz: "Ich habe vier Jahre an der Kasse gearbeitet."
+  - id: finale
+    bei: olesch
+    ort: morgen
+    plaetze: {rosti: [10, 4], olesch: [13, 5]}
+    treff: [12, 5]
+    uhr: "8:30"
+    auftrag: "Frau Olesch steht mit einem großen Stapel Papier vor der Tür. Gleich macht das Museum auf."
+    text: "„Die Geister haben mir zwei perfekte Lebensläufe gegeben“, sagt Frau Olesch. „Jetzt Ihrer. Ich habe 30 Sekunden, dann kommt der Bürgermeister. Was steht bei Ihnen ganz oben?“"
+    antworten:
+      - {punkte: 2, text: "Mein Name, meine Telefonnummer und zwei Sätze: Was ich kann und was ich suche.", wirkung: "„Vier Jahre Kasse, gern mit Menschen, sucht feste Stelle“, liest Frau Olesch. „Neun Sekunden! Willkommen im Team, {anrede}. Der Bürgermeister kommt. Bitte sagen Sie ihm das mit dem Dinosaurier.“"}
+      - {punkte: 1, text: "Mein Name. Und dann gleich die letzte Arbeit.", wirkung: "„Gut“, sagt Frau Olesch. „Und was suchen Sie bei uns? Ach so, die Kasse. Schreiben Sie das doch gleich nach oben. Dann muss ich nicht fragen.“ Aber sie lächelt."}
+      - {punkte: 0, text: "Ein großer Titel: LEBENSLAUF. Darunter ein Sonnenuntergang.", wirkung: "„Sehr schön“, sagt Frau Olesch. „Ist das auf Mallorca?“ Die 30 Sekunden sind vorbei. Zum Glück flüstert ihr Kunibert ins Ohr, wie gut Sie ihm geholfen haben."}
+    tipp: "Wer nur 30 Sekunden hat, liest nur den Anfang. Was muss dort stehen?"
+    merke: "Oben stehen Name, Kontakt und ein Kurzprofil: zwei oder drei kurze Sätze darüber, was Sie können und suchen."
+    satz: "Ich habe vier Jahre Erfahrung an der Kasse und suche eine feste Stelle."

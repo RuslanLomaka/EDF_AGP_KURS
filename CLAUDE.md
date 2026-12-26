@@ -52,6 +52,7 @@ materials/vorstellungsgespraech/  printouts of the article on job interviews; ge
 materials/feedback/           forms of the article on feedback; generator/erstellen.cjs rebuilds them
 materials/small-talk/         cards of the article on small talk; generator/erstellen.cjs rebuilds them
 materials/bildungssystem/     form of the lesson on the education system; generator/erstellen.cjs rebuilds it
+materials/lebenslauf/         worksheet and template of the lesson on the CV; generator/erstellen.cjs rebuilds them
 entwuerfe/                    own-words notes on handouts not yet turned into articles (not published)
 deploy/                       compose.yaml + nginx.conf for the web server on the Pi
 .github/workflows/deploy.yml  build on every push, deploy from main
@@ -181,7 +182,7 @@ The build stops with `ERROR in <file>: <reason>` on content mistakes:
 `site/tests/browser.cjs` opens every page on a phone and on the board, solves every exercise, copies every prompt, loads every
 help language and plays every game (about 25 seconds).
 
-Afterwards it checks every internal link and `#anchor` in the built site. Before pushing, also look at changed
+Afterwards it checks every internal link and `#anchor` in the built site, and that no id is used twice on a page. Before pushing, also look at changed
 pages at phone width (390 px).
 
 **Glossary audio:**
@@ -262,6 +263,8 @@ again. Covered decks hide the list of all cards; without JavaScript all cards ar
 steps, e.g. `"9:30"`). The page says the time in words ("halb zehn", `kurs.uhrGesagt` in `kern.js`) and the learner sets
 the hands: five random times per round.
 
+**Sample documents:** `::: muster` shows a text like a sheet of paper (e.g. the CV in `lebenslauf`); in its tables the dates stand left.
+
 **Prompts** (`kopieren.js`): `::: prompt` is a text for an AI, `::: vorlage` one for people (e-mail). Both get a copy button.
 `[Words in square brackets]` become gaps to fill in; equal gaps fill each other. What is typed is copied, never stored or
 sent. After copying, a prompt shows links to several AIs. Without JavaScript the text is there as it is.
@@ -282,7 +285,8 @@ runs it, `abenteuer-bilder.js` draws, `abenteuer-spiele.js` holds the tasks betw
   on the moon; three rounds of the defence game against red imps that make mistakes in e-mails, side quests, epilogue),
   `vorstellungsgespraech` (hard: a job interview in a circus ring; pack the folder, then dice against a lion tamer, a nosy magician and the
   director, side quests, four endings), `bewerbungshelfer` (medium: a snowed-in mountain hut; put commands into the right order for a letter robot who
-  takes them literally, side quests, epilogue).
+  takes them literally, side quests, epilogue), `lebenslauf` (medium: a night in a museum with two ghosts who want a job; three
+  excavations, each harder, side quests, epilogue).
 
 How it is written: a ` ```abenteuer ` block holds one line,
 `datei: <slug>.abenteuer.yaml`; the file next to the article holds the content, `abenteuer_html` in `build.py` checks it.
@@ -315,16 +319,21 @@ How it is written: a ` ```abenteuer ` block holds one line,
   mistake. 4 to 7 `schritte` in the right order (`text`, `tut` = what happens, `zufrueh` = what goes wrong when it comes too early, not for the
   first one), 1 to 3 `fallen` (`text`, `panne`) and `fertig`. After a stop the good beginning stays. One stop still gives two points, two or
   three give one. Rules are tested in `assets/programm.test.js`.
+- `art: graben` (`abenteuer-graben.js`): an excavation, for everything that goes by date. 4 to 7 `funde` (`zeit: "03/2021 – 02/2025"` or
+  `"… – heute"`, `text`, `bild`), written with the newest start first, are laid into layers (newest on top); 2 to 4 things in `keller`
+  (`text`, `grund`) do not belong there. With `luecke` (`zeit`, `frage`, three `wege` with `text`, `darum`, one `gut: true`) the player
+  then finds the gap of more than three months by its dates and fills it; without one, `fertig` is the last text. The build computes
+  the gaps itself. Tile `0` on a map is a deep pit. Rules are tested in `assets/graben.test.js`.
 - `ende.enden`: several endings (`titel`, `text`, `tipp`, `szene` + `punkte`, `geholfen` = side quests); the first that fits is shown,
   the last one has no condition.
-- `nebenaufgaben`: side quests (blue "?" over a person): somebody asks for help, a thing is found or carried, thanks.
+- `nebenaufgaben`: side quests (blue "?" over a person): somebody who is not the person of the scene asks for help, a thing is found or carried, thanks.
   `ende.epilog`: what became of everybody, depending on the points in a scene or the number of side quests.
 - `karte`: rows of letters, one tile each (`maleWelt` draws them; people walk on `BEGEHBAR`). Places are `[column, row]`
   from 0. `helden` (choice of figure), `personen` (`steht`, `treff` = where the player stops, `nebenbei` = small talk
   outside a scene), `stufen` (levels from `ab` points), `entdeckungen` (hidden jokes and facts to tap;
   they only sparkle briefly, on purpose: finding them is part of the fun, so no hints or markers).
 - `ende`: the texts of the last screen (`titel`, `ort`, `alle`). Rain, snow and leaves fall only outdoors. `klein: true` in
-  `aussehen` draws a child, `hut` a helmet, pointed hat or crown, `troll: true` a troll; `wesen` a dragon, ghost, will-o'-the-wisp, robot or yeti.
+  `aussehen` draws a child, `hut` a helmet, pointed hat or crown, `troll: true` a troll; `wesen` a dragon, ghost (`farbe: rosa` for a pink one), will-o'-the-wisp, robot or yeti.
 - `szenen`: one talk each, with `uhr`, `auftrag`, `text`, three `antworten` worth 2, 1 and 0 points, each with a
   `wirkung`; `tipp` after a weak answer, `merke` (the rule), `satz` (the phrase the learner collects), optional `weiter`,
   `plaetze`, `treff`, `knopf`, `laune`. `{name}`, `{vorname}`, `{anrede}` stand for the chosen figure.
@@ -435,7 +444,7 @@ front matter.
   "Am Handy oder PC" (own copy in Google Drive, Google account needed), followed by step-by-step instructions.
   Printouts only for reading or cutting out stay PDF only, under "Nur zum Ausdrucken". The masters live in the owner's
   Drive folder "Compi Dompi GmbH", one subfolder per topic ("Vorstellungsgespräch – Vorlagen",
-  "Kommunikation im Job – Vorlagen", "Bildungssystem – Vorlagen"): inherited sharing is off (course members are editors of the parent folder),
+  "Kommunikation im Job – Vorlagen", "Bildungssystem – Vorlagen", "Lebenslauf – Vorlagen"): inherited sharing is off (course members are editors of the parent folder),
   anyone with the link can view, only the owner edits. Change a master there, not
   by re-creating it, so the links stay the same; keep the PDF in `materials/` in step with it.
 

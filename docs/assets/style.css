@@ -1108,6 +1108,28 @@ button[data-u]::after { content: attr(data-u); display: block; width: 100%; font
   .ab-wer { flex-direction: column; justify-content: flex-start; gap: 0.15rem; padding: 0.3rem 0.15rem; font-size: 0.79rem; text-align: center; }
   .ab-wer > span { flex: none; max-width: 100%; }
 }
+/* the excavation: finds, layers of earth (newest on top), the cellar and the gap between two layers */
+.ab-haufen { display: flex; flex-wrap: wrap; gap: 0.45rem; margin: 0.6rem 0; }
+.ab-haufen[hidden] { display: none; }
+.ab-fundstueck { min-height: 2.75rem; padding: 0.4rem 0.75rem; font: inherit; line-height: 1.3; text-align: left; color: #241c33; background: #fffdf2; border: 2px solid #b98a55; border-radius: 10px; cursor: pointer; }
+.ab-fundstueck:hover { background: #fff3c4; }
+.ab-fundstueck[aria-pressed="true"] { background: #ffe48a; border-color: #241c33; box-shadow: 0 0 0 2px #241c33; }
+.ab-fundstueck strong, .ab-liegt strong { display: inline-block; font-variant-numeric: tabular-nums; }
+.ab-grube { display: grid; margin: 0.6rem 0; border-radius: 10px; overflow: hidden; }
+.ab-lage { --erde: #6a4329; display: grid; gap: 0.25rem; align-content: center; min-height: 3rem; padding: 0.35rem 0.75rem; font: inherit; line-height: 1.3; text-align: left; color: #ffffff; background: color-mix(in srgb, var(--erde) 72%, #241c33); border: 0; border-top: 2px solid rgb(255 240 200 / 0.3); cursor: pointer; }
+.ab-lage small { font-weight: 650; color: #fff3d6; }
+.ab-lage.ziel { outline: 2px dashed #ffe48a; outline-offset: -4px; }
+.ab-lage:focus-visible, .ab-spalt:focus-visible { outline: 3px solid #ffe48a; outline-offset: -4px; }
+.ab-liegt { padding: 0.35rem 0.6rem; border-radius: 7px; background: #fffdf2; color: #241c33; }
+.ab-lage.richtig .ab-liegt { background: #dff3e0; }
+.ab-lage.richtig .ab-liegt::after { content: " ✓"; font-weight: 800; color: #1f6b2a; }
+.ab-keller { margin-top: 0.5rem; border-radius: 10px; background: #3e4354; border-top: 0; }
+.ab-fertig .ab-lage { min-height: 0; cursor: default; }
+.ab-spalt { min-height: 2.75rem; padding: 0.3rem 0.75rem; font: inherit; font-weight: 650; color: #241c33; background: #ffe9a3; border: 0; cursor: pointer; }
+.ab-spalt:hover { background: #ffd34d; }
+.ab-spalt:disabled { color: #4d4637; background: #d9d2bf; cursor: default; }
+.ab-luecke { background: #8a5a00; }
+.ab-luecke .ab-liegt { background: #ffe9a3; }
 /* the case file: paper with lines to tap, findings, stamp */
 .ab-akte { position: relative; display: grid; gap: 0.35rem; margin: 0.8rem 0; padding: 0.8rem; border: 1px solid #cfc7ad; border-radius: 4px; background: #fffdf2; color: #241c33; box-shadow: 0 2px 8px rgb(0 0 0 / 0.18); }
 .ab-spiel .ab-akte-kopf { margin: 0 0 0.3rem; padding-bottom: 0.4rem; border-bottom: 2px solid #241c33; font-weight: 750; }
@@ -1228,3 +1250,17 @@ button[data-u]::after { content: attr(data-u); display: block; width: 100%; font
 .ab-befehle .ab-befehl:disabled { opacity: 0.55; }
 .ab-programm .gut .ab-befehl { border-color: #35b36b; }
 .ab-programm .falsch .ab-befehl { border-color: #ff6b6b; background: #ffe3e3; }
+
+/* ---------- ::: muster, a sample document in a lesson (e.g. a CV): looks like a sheet of paper, dates on the left ---------- */
+.muster { margin: 1.2rem 0; padding: 1.1rem 1.2rem; background: var(--card); border: 1px solid var(--line); border-radius: 6px; box-shadow: 0 6px 18px rgba(22, 26, 46, 0.12); font-size: 0.95rem; clear: both; }
+.muster > p:first-child strong { font-size: 1.35rem; }
+.muster p { margin: 0.5rem 0; }
+.muster table { margin: 0.2rem 0 0.7rem; border: 0; box-shadow: none; border-radius: 0; background: none; overflow: visible; }
+.muster thead { display: none; }
+.muster td { border: 0; padding: 0.25rem 0.8rem 0.35rem 0; vertical-align: top; background: none; }
+.muster td:first-child { white-space: nowrap; }
+@media (max-width: 34rem) {
+  .muster table, .muster tbody, .muster tr, .muster td { display: block; width: 100%; }
+  .muster td { padding-right: 0; }
+  .muster td:first-child { padding-bottom: 0; color: var(--muted); font-weight: 700; }
+}

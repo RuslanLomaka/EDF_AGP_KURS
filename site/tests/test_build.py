@@ -103,7 +103,7 @@ class SyntheticSite:
         # minimal assets the layout may reference
         for name in ("style.css", "kern.js", "hinweis.js", "animation.js", "quiz.js", "lektion.js",
                      "vorlesen.js", "stand.js", "suche.js", "uebung.js", "kopieren.js", "abschnitte.js", "karten.js",
-                     "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer-programm.js", "abenteuer.js", "uhr.js", "worttipps.js"):
+                     "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer-programm.js", "abenteuer-graben.js", "abenteuer.js", "uhr.js", "worttipps.js"):
             write(self.site / "assets" / name, "/* test */\n")
         write(self.site / "themen.yaml", "- Arbeit & Geld\n- Arbeitsrecht\n- Selbstständigkeit\n")
         write(self.site / "betreiber.yaml",
@@ -815,6 +815,33 @@ karten:
             r = self.site.build(False)
             self.assertIn(fehler, r.stderr + r.stdout)
             self.site.cleanup()
+
+    def test_55_game_with_an_excavation(self):
+        funde = [{"zeit": z, "text": f"Station {n}", "bild": "buch"} for n, z in enumerate(("11/2025 – heute", "05/2021 – 02/2025", "08/2018 – 04/2021", "08/2015 – 07/2018"))]
+        luecke = {"zeit": "03/2025 – 10/2025", "frage": "Was war da?", "wege": [{"text": "Arbeitsuchend", "gut": True, "darum": "Ehrlich."}, {"text": "Nichts", "darum": "Nein."}, {"text": "Lüge", "darum": "Nein!"}]}
+        grube = dict(id="grube", art="graben", bei="uwe", uhr="23:00", auftrag="Los.", text="Hm.", tipp="Tipp", merke="Merke", satz="Satz", frage="Wohin?", wirkung=["a", "b", "c"],
+                     funde=funde, keller=[{"text": "Hobby", "grund": "Passt nicht."}, {"text": "Eltern", "grund": "Veraltet."}], luecke=luecke)
+        self.spiel(szenen=[self.SPIEL["szenen"][0], grube])
+        self.site.build(True)
+        html = self.seite("artikel/demo-artikel")
+        self.assertIn("abenteuer-graben.js", html)
+        for t in ("11/2025 – heute: Station 0", "03/2025 – 10/2025: Arbeitsuchend (Das war die Lücke. Ehrlich.)", "Bleibt draußen: Hobby – Passt nicht."):
+            self.assertIn(t, html[html.index("ab-textfassung"):])
+        self.site.cleanup()
+        for anders, fehler in ((dict(funde=funde[::-1]), "must stand in the right order"), (dict(luecke=None), "there must be exactly one with 'luecke'"),
+                               (dict(luecke={**luecke, "zeit": "03/2025 – 09/2025"}), "must be the time without a station"),
+                               (dict(funde=[{**funde[0], "zeit": "13/2025 – heute"}, *funde[1:]]), "'zeit' must look like")):
+            self.spiel(szenen=[self.SPIEL["szenen"][0], {**grube, **anders}])
+            r = self.site.build(False)
+            self.assertIn(fehler, r.stderr + r.stdout)
+            self.site.cleanup()
+
+    def test_56_id_used_twice(self):
+        self.site = SyntheticSite()
+        self.site.add_article(body=good_article() + "\n## Noch etwas {#inhalt}\n\nText.\n")
+        self.site.add_lesson()
+        r = self.site.build(False)
+        self.assertIn("the id #inhalt is used twice", r.stderr + r.stdout)
 
     def test_44_clock(self):
         for zeiten, ok in (('["9:30", "10:15", "7:45", "12:30"]', True), ('["9:30", "10:15", "7:45", "12:31"]', False)):

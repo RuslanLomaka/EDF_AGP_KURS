@@ -72,9 +72,10 @@
       p(3, 15, 17, 3, '#e5484d'); p(14, 17, 4, 7, '#e5484d'); [4, 9, 14].forEach(x => p(x, 15, 2, 3, '#ffd34d')); p(14, 21, 4, 1, '#ffd34d'); p(0, 18, 4, 8, '#e6eef8'); p(20, 18, 4, 8, '#e6eef8');
     }],
   };
-  function wesen(name, rechts) {
+  function wesen(name, rechts, farbe) {
     const [b, h, zeichne] = WESEN[name], c = flaeche(b, h), g = c.getContext('2d');
     zeichne(g, (x, y, bb, hh, f) => { g.fillStyle = f; g.fillRect(x, y, bb, hh); });
+    if (farbe === 'rosa') { const weiss = flaeche(b, h); weiss.getContext('2d').drawImage(c, 0, 0); g.globalCompositeOperation = 'multiply'; g.fillStyle = '#ffc9dc'; g.fillRect(0, 0, b, h); g.globalCompositeOperation = 'destination-in'; g.drawImage(weiss, 0, 0); }
     const fertig = umriss(c);
     if (!rechts) return fertig;
     const s = flaeche(b, h), sg = s.getContext('2d');
@@ -104,7 +105,7 @@
   function figur(a, richtung, schritt) {
     const key = JSON.stringify(a) + richtung + schritt;
     if (figurenLager.has(key)) return figurenLager.get(key);
-    if (a.wesen) { figurenLager.set(key, wesen(a.wesen, richtung === 'rechts')); return figurenLager.get(key); }
+    if (a.wesen) { figurenLager.set(key, wesen(a.wesen, richtung === 'rechts', a.farbe)); return figurenLager.get(key); }
     const hoch = a.hut ? 8 : 0, c = flaeche(18, 26 + hoch), g = c.getContext('2d');
     const p = (x, y, b, h, f) => { g.fillStyle = f; g.fillRect(x + 1, y + 1 + hoch, b, h); };
     const haut2 = schatten(a.haut, 0.86), hemd2 = schatten(a.hemd, 0.8), haar2 = schatten(a.haar, 0.78);
@@ -203,7 +204,7 @@
     const c = flaeche(48, 48), g = c.getContext('2d');
     const p = (x, y, b, h, f) => { g.fillStyle = f; g.fillRect(x, y, b, h); };
     if (a.wesen) {  // the head of a creature, enlarged
-      const bild = wesen(a.wesen, false), k = a.wesen === 'drache' ? 1.6 : 1.7;
+      const bild = wesen(a.wesen, false, a.farbe), k = a.wesen === 'drache' ? 1.6 : 1.7;
       g.imageSmoothingEnabled = false;
       g.drawImage(bild, a.wesen === 'drache' ? 0 : 24 - bild.width * k / 2, a.wesen === 'drache' ? 0 : 2 + (miene === 'froh' ? 0 : 1), bild.width * k, bild.height * k);
       return c;
@@ -430,6 +431,14 @@
           p(6, 8, 4, 7, '#fff9e8'); p(2, 4, 12, 5, '#d92d20'); p(4, 2, 8, 3, '#d92d20'); p(4, 5, 2, 2, '#ffffff'); p(9, 3, 2, 2, '#ffffff'); p(11, 6, 2, 2, '#ffffff'); p(2, 8, 12, 1, '#a01c12');
         } else if (z === 'Y') {  // a heap of forms
           p(1, 9, 14, 6, '#e6dfcc'); p(2, 4, 11, 6, '#fffdf2'); p(4, 0, 9, 5, '#f3ecd9'); p(3, -3, 8, 3, '#fffdf2'); [[2, 11, 11], [4, 13, 9], [3, 6, 8], [5, 8, 6], [5, 2, 6]].forEach(([dx, dy, bb]) => p(dx, dy, bb, 1, '#a9b0bf')); p(10, 6, 3, 3, '#d92d20'); p(1, 14, 14, 1, '#b8b09a');
+        } else if (z === '0') {  // an excavation: a deep pit with layers of earth, seen from the edge
+          const vorn = an(x, y - 1) !== '0', tief = an(x, y - 2) !== '0' && !vorn;
+          p(0, 0, 16, 16, vorn ? '#a87646' : tief ? '#5a3b26' : '#3d2718');
+          if (vorn) { p(0, 0, 16, 2, '#d8b07a'); p(0, 5, 16, 2, '#94643a'); p(0, 10, 16, 3, '#7f5331'); p(3, 7, 3, 1, '#e9dcc0'); p(10, 12, 2, 1, '#e9dcc0'); }
+          else { p(4, 4, 2, 1, '#6a4329'); p(11, 9, 2, 1, '#6a4329'); if (zufall(x, y) > 0.6) { p(5, 9, 5, 2, '#e9dcc0'); p(4, 8, 2, 4, '#e9dcc0'); p(9, 8, 2, 4, '#e9dcc0'); } }
+          if (an(x - 1, y) !== '0') { p(0, 0, 2, 16, '#c9a06a'); if (vorn) { p(5, -5, 1, 21, '#e3b27d'); p(9, -5, 1, 21, '#e3b27d'); [-3, 1, 5, 9, 13].forEach(q => p(5, q, 5, 1, '#e3b27d')); } }
+          if (an(x + 1, y) !== '0') p(14, 0, 2, 16, '#8a6238');
+          if (an(x, y + 1) !== '0') p(0, 14, 16, 2, '#c9a06a');
         } else if (z === 'O') {  // a pile of parcels
           const karton = (dx, dy, b, hh, f) => { p(dx, dy, b, hh, f); p(dx, dy, b, 2, schatten(f, 1.2)); p(dx, dy + hh - 1, b, 1, schatten(f, 0.7)); p(dx + Math.floor(b / 2) - 1, dy, 2, hh, '#f0d9a8'); };
           if ((x * 3 + y) % 2) { karton(0, 6, 9, 9, '#b98550'); karton(9, 8, 7, 7, '#a06f3e'); karton(3, -2, 10, 8, '#c9975f'); p(4, 2, 3, 2, '#ffffff'); }

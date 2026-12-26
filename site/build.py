@@ -44,7 +44,7 @@ NAV = [("start", "/", "Start"), ("lektionen", "/programm/", "Alle Lektionen")]
 MONATE = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober",
           "November", "Dezember"]
 TYP = {".xlsx": "Excel", ".docx": "Word", ".pdf": "PDF", ".zip": "ZIP"}
-BOXES = {"kurz", "ergaenzung", "info", "achtung", "schritte", "prinzip", "zeichen", "notiz", "prompt", "vorlage", "profi", "fall"}
+BOXES = {"kurz", "ergaenzung", "info", "achtung", "schritte", "prinzip", "zeichen", "notiz", "prompt", "vorlage", "profi", "fall", "muster"}
 # every area of the programme gets a colour (in programm.yaml order); its lessons use it everywhere. All readable as text on white.
 FARBEN = ["#047857", "#4338ca", "#c2410c", "#be185d", "#0369a1", "#7c3aed", "#a16207", "#0f766e"]
 SVG = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" '
@@ -327,7 +327,7 @@ def karten_html(path, d):
 # machine, q machine, u cable drum, k toys, e work bench, G globe, y school cone.
 # Fairy tale: _ stone floor, o wooden bridge, I wall with a torch, J forge, n toadstool, Y heap of forms. Circus: * sawdust ring. Detective story: O pile of parcels.
 BEGEHBAR = ".,:_*pgDhvao"
-KACHELN = set(BEGEHBAR + "s#WFUwTcMStKQBRPCHbALkeGyEfdZXzjimr~NlxVquIJnYO")
+KACHELN = set(BEGEHBAR + "s#WFUwTcMStKQBRPCHbALkeGyEfdZXzjimr~NlxVquIJnYO0")
 KRAEFTE = ("mut", "geduld", "ordnung")
 FRISUREN = {"kurz", "lang", "locken", "dutt", "glatze", "tuch"}
 DINGE = set("handschuh stifte radierer schokolade seil ball kaffee hammer brokkoli brief buch schluessel ordner stempel mond sonne muenzen urkunde helm gruppe paket handy lupe klammer".split())  # abenteuer-bilder.js
@@ -447,7 +447,46 @@ def aufgabe_pruefen(s, wo, txt, ort, fail, gemeinsam=None):
                 txt(x.get(key), f"{wo}: fallen: '{key}'")
         return ([f"Befehl {i}: {x['text']}. {x['tut']}" for i, x in enumerate(s["schritte"], 1)]
                 + [f"Nicht gut: {x['text']}. {x['panne']}" for x in s["fallen"]])
-    fail(f"{wo}: unknown 'art' (sammeln, fangen, verbinden, verteidigen, wuerfeln, akte, programm)")
+    if s["art"] == "graben":  # an excavation: stations of a CV into layers, the newest on top; then find and explain the gap
+        def monate(zeit):
+            m = re.fullmatch(r"(\d\d)/(\d{4}) – (?:(\d\d)/(\d{4})|heute)", str(zeit))
+            if not m or not 1 <= int(m.group(1)) <= 12 or not 1 <= int(m.group(3) or 1) <= 12:
+                fail(f"{wo}: 'zeit' must look like \"03/2021 – 02/2025\" or \"03/2021 – heute\": {zeit}")
+            return int(m.group(2)) * 12 + int(m.group(1)), int(m.group(4)) * 12 + int(m.group(3)) if m.group(3) else 10 ** 6
+        zeiten = []
+        for f in paarliste("funde", 4, 7):
+            txt(f.get("text"), f"{wo}: funde: 'text'")
+            if f.get("bild") not in DINGE:
+                fail(f"{wo}: 'bild' must be one of {', '.join(sorted(DINGE))}")
+            zeiten.append(monate(f.get("zeit")))
+            if zeiten[-1][0] > zeiten[-1][1]:
+                fail(f"{wo}: '{f['zeit']}' ends before it begins")
+        if [z[0] for z in zeiten] != sorted({z[0] for z in zeiten}, reverse=True):
+            fail(f"{wo}: 'funde' must stand in the right order: what began last comes first")
+        for f in paarliste("keller", 2, 4):
+            for key in ("text", "grund"):
+                txt(f.get(key), f"{wo}: keller: '{key}'")
+        luecken = [i for i in range(len(zeiten) - 1) if zeiten[i][0] - zeiten[i + 1][1] - 1 > 3]
+        x = s.get("luecke")
+        if len(luecken) != (1 if x else 0):
+            fail(f"{wo}: the dates have {len(luecken)} gaps of more than 3 months; there must be exactly one with 'luecke', none without")
+        lesen = [f"{f['zeit']}: {f['text']}" for f in s["funde"]]
+        if x:
+            i = luecken[0]
+            txt(x.get("frage"), f"{wo}: luecke: 'frage'")
+            if monate(x.get("zeit")) != (zeiten[i + 1][1] + 1, zeiten[i][0] - 1):
+                fail(f"{wo}: luecke: 'zeit' must be the time without a station, between {s['funde'][i + 1]['zeit']} and {s['funde'][i]['zeit']}")
+            if not isinstance(x.get("wege"), list) or len(x["wege"]) != 3 or [bool(q.get("gut")) for q in x["wege"]].count(True) != 1:
+                fail(f"{wo}: luecke: 'wege' needs three ways to fill the gap, one of them 'gut: true'")
+            for q in x["wege"]:
+                for key in ("text", "darum"):
+                    txt(q.get(key), f"{wo}: luecke: wege: '{key}'")
+            gut = next(q for q in x["wege"] if q.get("gut"))
+            lesen.insert(i + 1, f"{x['zeit']}: {gut['text']} (Das war die Lücke. {gut['darum']})")
+        else:
+            txt(s.get("fertig"), f"{wo}: 'fertig'")
+        return lesen + [f"Bleibt draußen: {f['text']} – {f['grund']}" for f in s["keller"]]
+    fail(f"{wo}: unknown 'art' (sammeln, fangen, verbinden, verteidigen, wuerfeln, akte, programm, graben)")
 
 
 def abenteuer_html(path, block, vorleser=None):
@@ -542,6 +581,8 @@ def abenteuer_html(path, block, vorleser=None):
         if isinstance(a, dict) and "wesen" in a:
             if a["wesen"] not in ("drache", "geist", "irrlicht", "roboter", "yeti"):
                 fail(quelle, f"{wo}: 'wesen' can be drache, geist, irrlicht, roboter or yeti")
+            if a.get("farbe", "weiss") not in ("weiss", "rosa"):
+                fail(quelle, f"{wo}: 'farbe' of a ghost can be weiss or rosa")
             return
         if isinstance(a, dict) and a.get("hut", "helm") not in ("helm", "spitz", "krone"):
             fail(quelle, f"{wo}: 'hut' can be helm, spitz or krone")
@@ -1238,7 +1279,8 @@ def layout(title, active, main, description="", scripts=(), noindex=False, farbe
                    *(["abenteuer-verteidigung.js"] if "&quot;art&quot;:&quot;verteidigen&quot;" in main else []),
                    *(["abenteuer-wuerfel.js"] if "&quot;art&quot;:&quot;wuerfeln&quot;" in main else []),
                    *(["abenteuer-akte.js"] if "&quot;art&quot;:&quot;akte&quot;" in main else []),
-                   *(["abenteuer-programm.js"] if "&quot;art&quot;:&quot;programm&quot;" in main else []), "abenteuer.js")
+                   *(["abenteuer-programm.js"] if "&quot;art&quot;:&quot;programm&quot;" in main else []),
+                   *(["abenteuer-graben.js"] if "&quot;art&quot;:&quot;graben&quot;" in main else []), "abenteuer.js")
     script_tags = "".join(f'<script src="{asset(s)}"></script>'
                           for s in ("kern.js", "hinweis.js", "animation.js", *scripts))
     return f"""<!doctype html>
@@ -2398,12 +2440,12 @@ def build_start(programm):
 class Links(HTMLParser):
     def __init__(self):
         super().__init__()
-        self.ids, self.links = set(), []
+        self.ids, self.doppelt, self.links = set(), set(), []
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         if attrs.get("id"):
-            self.ids.add(attrs["id"])
+            (self.doppelt if attrs["id"] in self.ids else self.ids).add(attrs["id"])
         for key in ("href", "src", "action"):
             if attrs.get(key):
                 self.links.append(attrs[key])
@@ -2418,6 +2460,7 @@ def check_links():
     errors = []
     for f, parser in pages.items():
         here = "/" + f.relative_to(DIST).as_posix()
+        errors += [f"{here}: the id #{x} is used twice, also by the page itself: choose another one" for x in sorted(parser.doppelt)]
         for link in parser.links:
             u = urlsplit(link)
             if u.scheme in ("http", "https", "mailto", "tel"):

@@ -129,6 +129,22 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
       await feld.locator('.ab-start').click();
       await feld.getByRole('button', { name: 'Zum Ergebnis' }).click({ timeout: 9000 });
     },
+    /** Puts every find where it belongs, taps the gap and fills it honestly. */
+    graben: async s => {
+      const lege = async (text, stelle) => {
+        await feld.locator('.ab-fundstueck').filter({ hasText: text }).first().click();
+        await stelle.click();
+      };
+      for (const [i, f] of s.funde.entries()) await lege(f.zeit, feld.locator('.ab-grube .ab-lage:not(.ab-keller)').nth(i));
+      for (const f of s.keller) await lege(f.text, feld.locator('.ab-keller'));
+      await feld.getByRole('button', { name: 'Prüfen' }).click();
+      if (s.luecke) {
+        const monat = t => { const [m, j] = t.split('/').map(Number); return j * 12 + m; }, [von] = s.luecke.zeit.split(' – ');
+        await feld.locator('.ab-spalt').nth(s.funde.findIndex(f => !f.zeit.endsWith('heute') && monat(f.zeit.split(' – ')[1]) + 1 === monat(von)) - 1).click();
+        await feld.locator('.ab-antwort').filter({ hasText: s.luecke.wege.find(x => x.gut).text }).click();
+      }
+      await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
+    },
     verbinden: async s => {
       for (const [a, b] of s.paare) {
         await feld.locator('.ab-klemme.ab-l').filter({ hasText: a }).first().click();

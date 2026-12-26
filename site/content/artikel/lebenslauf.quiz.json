@@ -1,0 +1,285 @@
+{
+ "title": "Der Lebenslauf",
+ "questions": [
+  {
+   "question": "Sie arbeiten seit Oktober in einem Hotel. Vorher waren Sie drei Jahre in einer Wäscherei. Was steht weiter oben?",
+   "answers": [
+    {
+     "text": "Das Hotel, denn dort arbeite ich jetzt",
+     "correct": true
+    },
+    {
+     "text": "Die Wäscherei, weil sie zuerst war",
+     "correct": false
+    },
+    {
+     "text": "Die Wäscherei, weil sie länger war",
+     "correct": false
+    }
+   ],
+   "explanation": "In Deutschland steht das Neueste oben. Es zählt nicht, wie lange eine Arbeit gedauert hat.",
+   "sources": [
+    {
+     "title": "Den perfekten Lebenslauf erstellen (Bundesagentur für Arbeit)",
+     "url": "https://www.arbeitsagentur.de/bildung/bewerbung/lebenslauf"
+    }
+   ]
+  },
+  {
+   "question": "Wie lang soll ein Lebenslauf in Deutschland sein?",
+   "answers": [
+    {
+     "text": "Eine bis zwei Seiten",
+     "correct": true
+    },
+    {
+     "text": "Genau eine Seite",
+     "correct": false
+    },
+    {
+     "text": "So lang wie nötig, oft vier Seiten",
+     "correct": false
+    }
+   ],
+   "explanation": "Üblich sind eine bis zwei Seiten im Format DIN A4. Wer viel gemacht hat, kürzt, was für die Stelle nicht wichtig ist.",
+   "sources": [
+    {
+     "title": "Den perfekten Lebenslauf erstellen (Bundesagentur für Arbeit)",
+     "url": "https://www.arbeitsagentur.de/bildung/bewerbung/lebenslauf"
+    }
+   ]
+  },
+  {
+   "question": "Sie haben kein gutes Foto von sich. Was machen Sie?",
+   "answers": [
+    {
+     "text": "Ich bewerbe mich ohne Foto.",
+     "correct": true
+    },
+    {
+     "text": "Ich nehme ein Urlaubsfoto und schneide es zu.",
+     "correct": false
+    },
+    {
+     "text": "Ich lasse mein Handyfoto von einer KI verschönern.",
+     "correct": false
+    }
+   ],
+   "explanation": "Das Foto ist freiwillig. Kein Foto ist besser als ein schlechtes, und bearbeitete Bilder aus der KI wirken oft künstlich.",
+   "sources": [
+    {
+     "title": "Bewerbungskompass, Mai 2026 (Bundesagentur für Arbeit)",
+     "url": "https://www.arbeitsagentur.de/vor-ort/datei/bewerbungskompass_arbeit_ba273273.pdf"
+    },
+    {
+     "title": "Den perfekten Lebenslauf erstellen (Bundesagentur für Arbeit)",
+     "url": "https://www.arbeitsagentur.de/bildung/bewerbung/lebenslauf"
+    }
+   ]
+  },
+  {
+   "question": "Welche Angabe gehört auf jeden Fall in den Lebenslauf?",
+   "answers": [
+    {
+     "text": "Die Telefonnummer oder E-Mail-Adresse",
+     "correct": true
+    },
+    {
+     "text": "Der Familienstand",
+     "correct": false
+    },
+    {
+     "text": "Der Geburtsort",
+     "correct": false
+    }
+   ],
+   "explanation": "Ohne Kontaktdaten kann Sie niemand einladen. Familienstand und Geburtsort sind freiwillig.",
+   "sources": [
+    {
+     "title": "Den perfekten Lebenslauf erstellen (Bundesagentur für Arbeit)",
+     "url": "https://www.arbeitsagentur.de/bildung/bewerbung/lebenslauf"
+    },
+    {
+     "title": "Bewerbungstipps für Erwachsene (Bundesagentur für Arbeit)",
+     "url": "https://www.arbeitsagentur.de/vor-ort/datei/bewerbungstipps-erwachsene_ba181850.pdf"
+    }
+   ]
+  },
+  {
+   "question": "Eine Frau hat von Mai 2023 bis April 2024 ihren Vater gepflegt. Was schreibt sie?",
+   "answers": [
+    {
+     "text": "05/2023 – 04/2024: Pflege eines Angehörigen",
+     "correct": true
+    },
+    {
+     "text": "Nichts, denn das war keine Arbeit",
+     "correct": false
+    },
+    {
+     "text": "2023 – 2024: private Gründe, bitte nicht fragen",
+     "correct": false
+    }
+   ],
+   "explanation": "Eine lange Pause erklärt man kurz und ehrlich, mit Monat und Jahr. Details über die Krankheit sind privat.",
+   "sources": [
+    {
+     "title": "Bewerbungskompass, Mai 2026 (Bundesagentur für Arbeit)",
+     "url": "https://www.arbeitsagentur.de/vor-ort/datei/bewerbungskompass_arbeit_ba273273.pdf"
+    },
+    {
+     "title": "Den perfekten Lebenslauf erstellen (Bundesagentur für Arbeit)",
+     "url": "https://www.arbeitsagentur.de/bildung/bewerbung/lebenslauf"
+    }
+   ]
+  },
+  {
+   "question": "Zwischen zwei Stellen liegen sechs Wochen. Was müssen Sie tun?",
+   "answers": [
+    {
+     "text": "Nichts, so eine kurze Pause ist normal.",
+     "correct": true
+    },
+    {
+     "text": "Die alte Stelle um sechs Wochen verlängern",
+     "correct": false
+    },
+    {
+     "text": "„Arbeitslos“ hineinschreiben und den Grund erklären",
+     "correct": false
+    }
+   ],
+   "explanation": "Pausen bis zu zwei oder drei Monaten muss man meistens nicht erklären. Daten zu ändern wäre falsch.",
+   "sources": [
+    {
+     "title": "Bewerbungskompass, Mai 2026 (Bundesagentur für Arbeit)",
+     "url": "https://www.arbeitsagentur.de/vor-ort/datei/bewerbungskompass_arbeit_ba273273.pdf"
+    }
+   ]
+  },
+  {
+   "question": "Wie schreiben Sie Ihre Excel-Kenntnisse am besten?",
+   "answers": [
+    {
+     "text": "Excel: gute Kenntnisse",
+     "correct": true
+    },
+    {
+     "text": "Excel: vier von fünf Sternen",
+     "correct": false
+    },
+    {
+     "text": "Excel: ein Balken, zu 80 Prozent voll",
+     "correct": false
+    }
+   ],
+   "explanation": "Viele Firmen lassen Bewerbungen zuerst von einem Programm lesen. Es versteht Wörter, aber keine Sterne und Balken.",
+   "sources": [
+    {
+     "title": "Bewerbungskompass, Mai 2026 (Bundesagentur für Arbeit)",
+     "url": "https://www.arbeitsagentur.de/vor-ort/datei/bewerbungskompass_arbeit_ba273273.pdf"
+    }
+   ]
+  },
+  {
+   "question": "In der Anzeige steht „Kommissionieren“. Genau das haben Sie zwei Jahre gemacht. Was schreiben Sie in den Lebenslauf?",
+   "answers": [
+    {
+     "text": "Genau das Wort aus der Anzeige: „Kommissionieren“",
+     "correct": true
+    },
+    {
+     "text": "Ein einfacheres Wort, zum Beispiel „Sachen holen“",
+     "correct": false
+    },
+    {
+     "text": "Nur „Lager“, den Rest erzähle ich im Gespräch",
+     "correct": false
+    }
+   ],
+   "explanation": "Programme und Menschen suchen nach den Wörtern aus der Anzeige. Benutzen Sie sie, wenn sie auf Sie zutreffen.",
+   "sources": [
+    {
+     "title": "Bewerbungskompass, Mai 2026 (Bundesagentur für Arbeit)",
+     "url": "https://www.arbeitsagentur.de/vor-ort/datei/bewerbungskompass_arbeit_ba273273.pdf"
+    }
+   ]
+  },
+  {
+   "question": "Jemand erfindet einen Studienabschluss und bekommt die Stelle. Nach drei Jahren kommt es heraus. Was gilt?",
+   "answers": [
+    {
+     "text": "Die Firma kann den Arbeitsvertrag auch jetzt noch beenden.",
+     "correct": true
+    },
+    {
+     "text": "Nach der Probezeit ist die Stelle sicher.",
+     "correct": false
+    },
+    {
+     "text": "Nach zwei Jahren darf die Firma nichts mehr machen.",
+     "correct": false
+    }
+   ],
+   "explanation": "Wer die Firma bei etwas Wichtigem täuscht, kann die Stelle auch nach Jahren verlieren. Das Gesetz erlaubt der Firma, den Vertrag anzufechten.",
+   "sources": [
+    {
+     "title": "§ 123 BGB – Anfechtung wegen Täuschung",
+     "url": "https://www.gesetze-im-internet.de/bgb/__123.html"
+    }
+   ]
+  },
+  {
+   "question": "Sie sind beim Jobcenter gemeldet und brauchen eine Übersetzung Ihres Zeugnisses. Was ist der richtige Weg?",
+   "answers": [
+    {
+     "text": "Erst den Antrag stellen, dann bezahlen",
+     "correct": true
+    },
+    {
+     "text": "Erst bezahlen, dann die Rechnung schicken",
+     "correct": false
+    },
+    {
+     "text": "Selbst zahlen, denn Hilfe gibt es nur für Fahrkarten",
+     "correct": false
+    }
+   ],
+   "explanation": "Hilfe aus dem Vermittlungsbudget beantragt man, bevor Kosten entstehen. Ob und wie viel gezahlt wird, entscheidet das Amt.",
+   "sources": [
+    {
+     "title": "Vermittlungsbudget (Bundesagentur für Arbeit)",
+     "url": "https://www.arbeitsagentur.de/vermittlungsbudget"
+    }
+   ]
+  },
+  {
+   "question": "Sie haben die Prüfung B1 und besuchen gerade einen Kurs B2. Was schreiben Sie?",
+   "answers": [
+    {
+     "text": "Deutsch: B1, zurzeit Kurs B2",
+     "correct": true
+    },
+    {
+     "text": "Deutsch: B2, denn die Prüfung kommt bald",
+     "correct": false
+    },
+    {
+     "text": "Deutsch: gut, ohne Niveau",
+     "correct": false
+    }
+   ],
+   "explanation": "So ist es ehrlich und genau. Die Firma sieht außerdem, dass Sie weiterlernen.",
+   "sources": [
+    {
+     "title": "Sprachniveaus A1 bis C2 (Europass)",
+     "url": "https://europass.europa.eu/de/common-european-framework-reference-language-skills"
+    },
+    {
+     "title": "Bewerbungskompass, Mai 2026 (Bundesagentur für Arbeit)",
+     "url": "https://www.arbeitsagentur.de/vor-ort/datei/bewerbungskompass_arbeit_ba273273.pdf"
+    }
+   ]
+  }
+ ]
+}

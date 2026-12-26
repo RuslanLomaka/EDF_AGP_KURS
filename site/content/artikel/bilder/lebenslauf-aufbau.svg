@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">So sieht ein Lebenslauf aus</title>
+<rect width="400" height="400" fill="#ffffff"/>
+<text x="200" y="28" font-size="21" fill="#161a2e" font-weight="700" text-anchor="middle">So sieht ein Lebenslauf aus</text>
+<rect x="62" y="46" width="318" height="344" rx="6" fill="#cfd6e4"/>
+<rect x="56" y="42" width="318" height="344" rx="6" fill="#ffffff" stroke="#5b6672" stroke-width="2"/>
+<rect x="66" y="52" width="298" height="46" rx="6" fill="#eef0ff"/>
+<circle cx="30" cy="75" r="18" fill="#4338ca"/><text x="30" y="82.0" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">1</text>
+<text x="76" y="72" font-size="16.5" fill="#4338ca" font-weight="700" text-anchor="start">Name und Kontakt</text>
+<text x="76" y="91" font-size="15.5" fill="#161a2e" font-weight="400" text-anchor="start">Telefon, E-Mail, Adresse</text>
+<rect x="66" y="102" width="298" height="46" rx="6" fill="#fdeef5"/>
+<circle cx="30" cy="125" r="18" fill="#be185d"/><text x="30" y="132.0" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">2</text>
+<text x="76" y="122" font-size="16.5" fill="#be185d" font-weight="700" text-anchor="start">Kurzprofil</text>
+<text x="76" y="141" font-size="15.5" fill="#161a2e" font-weight="400" text-anchor="start">zwei bis drei Sätze</text>
+<rect x="66" y="152" width="298" height="92" rx="6" fill="#eaf7ef"/>
+<circle cx="30" cy="198" r="18" fill="#15803d"/><text x="30" y="205.0" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+<text x="76" y="172" font-size="16.5" fill="#15803d" font-weight="700" text-anchor="start">Berufserfahrung</text>
+<rect x="66" y="248" width="298" height="46" rx="6" fill="#fff4e2"/>
+<circle cx="30" cy="271" r="18" fill="#b45309"/><text x="30" y="278.0" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">4</text>
+<text x="76" y="268" font-size="16.5" fill="#b45309" font-weight="700" text-anchor="start">Kurse und Ausbildung</text>
+<text x="76" y="287" font-size="15.5" fill="#161a2e" font-weight="400" text-anchor="start">mit Abschluss</text>
+<rect x="66" y="298" width="298" height="46" rx="6" fill="#e6f6fa"/>
+<circle cx="30" cy="321" r="18" fill="#0e7490"/><text x="30" y="328.0" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">5</text>
+<text x="76" y="318" font-size="16.5" fill="#0e7490" font-weight="700" text-anchor="start">Kenntnisse</text>
+<text x="76" y="337" font-size="15.5" fill="#161a2e" font-weight="400" text-anchor="start">Sprachen, Computer …</text>
+<rect x="66" y="348" width="298" height="32" rx="6" fill="#f1f4f8"/>
+<circle cx="30" cy="364" r="18" fill="#475569"/><text x="30" y="371.0" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">6</text>
+<text x="76" y="370" font-size="16.5" fill="#475569" font-weight="700" text-anchor="start">Ort und Datum</text>
+<text x="76" y="193" font-size="15" fill="#161a2e" font-weight="700" text-anchor="start">10/2025 – heute</text>
+<text x="202" y="193" font-size="15" fill="#161a2e" font-weight="400" text-anchor="start">Verkäuferin</text>
+<text x="76" y="214" font-size="15" fill="#161a2e" font-weight="700" text-anchor="start">02/2022 – 09/2025</text>
+<text x="212" y="214" font-size="15" fill="#161a2e" font-weight="400" text-anchor="start">Küchenhilfe</text>
+<text x="76" y="235" font-size="15" fill="#161a2e" font-weight="700" text-anchor="start">03/2017 – 01/2022</text>
+<text x="212" y="235" font-size="15" fill="#161a2e" font-weight="400" text-anchor="start">Näherin</text>
+<path d="M344 236 V190" stroke="#15803d" stroke-width="5" stroke-linecap="round"/><path d="M333 192 L344 176 L355 192 Z" fill="#15803d"/>
+<text x="330" y="170" font-size="15" fill="#15803d" font-weight="700" text-anchor="end">neu</text>
+</svg>

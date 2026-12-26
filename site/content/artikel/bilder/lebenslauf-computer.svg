@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Was versteht der Computer im Lebenslauf?</title>
+<rect width="400" height="400" fill="#ffffff"/>
+<text x="200" y="28" font-size="21" fill="#161a2e" font-weight="700" text-anchor="middle">Was versteht der Computer?</text>
+<rect x="12" y="44" width="182" height="280" rx="10" fill="#fdeeee" stroke="#b91c1c" stroke-width="2"/>
+<rect x="206" y="44" width="182" height="280" rx="10" fill="#eaf7ef" stroke="#15803d" stroke-width="2"/>
+<text x="103" y="72" font-size="18" fill="#b91c1c" font-weight="700" text-anchor="middle">✗ Das nicht</text>
+<text x="297" y="72" font-size="18" fill="#15803d" font-weight="700" text-anchor="middle">✓ Das ja</text>
+<path d="M26 156 h154 M26 236 h154" stroke="#c9d0db" stroke-width="1.5"/>
+<path d="M220 156 h154 M220 236 h154" stroke="#c9d0db" stroke-width="1.5"/>
+<text x="28" y="108" font-size="17" fill="#161a2e" font-weight="700" text-anchor="start">Excel</text>
+<path transform="translate(40 132) scale(1.15)" d="M0 -9 L2.6 -3 L9 -2.6 L4 1.6 L5.6 8 L0 4.5 L-5.6 8 L-4 1.6 L-9 -2.6 L-2.6 -3 Z" fill="#d97706"/>
+<path transform="translate(66 132) scale(1.15)" d="M0 -9 L2.6 -3 L9 -2.6 L4 1.6 L5.6 8 L0 4.5 L-5.6 8 L-4 1.6 L-9 -2.6 L-2.6 -3 Z" fill="#d97706"/>
+<path transform="translate(92 132) scale(1.15)" d="M0 -9 L2.6 -3 L9 -2.6 L4 1.6 L5.6 8 L0 4.5 L-5.6 8 L-4 1.6 L-9 -2.6 L-2.6 -3 Z" fill="#d97706"/>
+<path transform="translate(118 132) scale(1.15)" d="M0 -9 L2.6 -3 L9 -2.6 L4 1.6 L5.6 8 L0 4.5 L-5.6 8 L-4 1.6 L-9 -2.6 L-2.6 -3 Z" fill="#d5dae3"/>
+<path transform="translate(144 132) scale(1.15)" d="M0 -9 L2.6 -3 L9 -2.6 L4 1.6 L5.6 8 L0 4.5 L-5.6 8 L-4 1.6 L-9 -2.6 L-2.6 -3 Z" fill="#d5dae3"/>
+<text x="28" y="182" font-size="17" fill="#161a2e" font-weight="700" text-anchor="start">Deutsch</text>
+<rect x="28" y="196" width="150" height="15" rx="7" fill="#e2e6ee"/>
+<rect x="28" y="196" width="84" height="15" rx="7" fill="#b91c1c"/>
+<rect x="28" y="250" width="150" height="60" rx="3" fill="#ffffff" stroke="#8a94a0" stroke-width="1.5"/>
+<rect x="29" y="251" width="148" height="22" rx="0" fill="#dfe4ec"/>
+<text x="103" y="267" font-size="15" fill="#161a2e" font-weight="400" text-anchor="middle">Telefon oben</text>
+<text x="103" y="297" font-size="15" fill="#161a2e" font-weight="400" text-anchor="middle">in der Kopfzeile</text>
+<text x="222" y="108" font-size="17" fill="#161a2e" font-weight="700" text-anchor="start">Excel:</text>
+<text x="222" y="132" font-size="17" fill="#161a2e" font-weight="400" text-anchor="start">gute Kenntnisse</text>
+<text x="222" y="182" font-size="17" fill="#161a2e" font-weight="700" text-anchor="start">Deutsch:</text>
+<text x="222" y="208" font-size="17" fill="#161a2e" font-weight="400" text-anchor="start">B1</text>
+<rect x="222" y="250" width="150" height="60" rx="3" fill="#ffffff" stroke="#8a94a0" stroke-width="1.5"/>
+<text x="297" y="276" font-size="15" fill="#161a2e" font-weight="400" text-anchor="middle">Telefon normal</text>
+<text x="297" y="297" font-size="15" fill="#161a2e" font-weight="400" text-anchor="middle">im Text</text>
+<rect x="12" y="336" width="376" height="54" rx="10" fill="#eef0ff" stroke="#4338ca" stroke-width="2"/>
+<text x="200" y="359" font-size="17" fill="#4338ca" font-weight="700" text-anchor="middle">Tipp: Benutzen Sie Wörter</text>
+<text x="200" y="380" font-size="17" fill="#4338ca" font-weight="700" text-anchor="middle">aus der Stellenanzeige.</text>
+</svg>

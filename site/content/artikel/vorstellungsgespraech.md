@@ -208,7 +208,7 @@ Diese Fragen kommen sehr oft. Tippen Sie auf eine Frage: Dann sehen Sie, **warum
 
 **Darum fragt die Firma:** Sie möchte die Zeit ohne Arbeit verstehen.
 
-**Tipp:** Antworten Sie **kurz, ehrlich und ohne Entschuldigung**. Sagen Sie, was Sie in der Zeit **gemacht oder gelernt** haben. Private Details (zum Beispiel über eine Krankheit) müssen Sie nicht erzählen.
+**Tipp:** Antworten Sie **kurz, ehrlich und ohne Entschuldigung**. Sagen Sie, was Sie in der Zeit **gemacht oder gelernt** haben. Private Details (zum Beispiel über eine Krankheit) müssen Sie nicht erzählen. Wie Sie eine Lücke schon im Lebenslauf richtig aufschreiben, steht in der Lektion [Der Lebenslauf](/artikel/lebenslauf/#luecken).
 
 **Beispiel:** „2022 bin ich nach Deutschland gekommen. Danach habe ich den Integrationskurs und einen Berufssprachkurs gemacht. Jetzt bin ich bereit für die Arbeit.“
 
