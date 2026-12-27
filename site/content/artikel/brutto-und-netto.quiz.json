@@ -2,22 +2,22 @@
   "title": "Brutto und Netto",
   "questions": [
     {
-      "question": "Was ist das Bruttogehalt?",
+      "question": "Im Arbeitsvertrag stehen 2.500 Euro. Was ist das normalerweise?",
       "answers": [
         {
-          "text": "Das Gehalt vor allen Abzügen",
+          "text": "Das Brutto, also das Gehalt vor Steuern und Versicherungen",
           "correct": true
         },
         {
-          "text": "Das Geld, das auf dem Konto ankommt",
+          "text": "Das Netto, also das Geld, das auf dem Konto ankommt",
           "correct": false
         },
         {
-          "text": "Das Gehalt nach Steuern, aber vor der Sozialversicherung",
+          "text": "Das Gehalt nach der Steuer, vor den Versicherungen",
           "correct": false
         }
       ],
-      "explanation": "Brutto steht im Arbeitsvertrag. Davon gehen noch Steuern und Sozialversicherung ab.",
+      "explanation": "Im Vertrag und in Anzeigen steht fast immer das Brutto. Davon gehen noch Steuern und Sozialversicherung ab.",
       "sources": [
         {
           "title": "§ 28d SGB IV – Gesamtsozialversicherungsbeitrag",
@@ -26,38 +26,14 @@
       ]
     },
     {
-      "question": "Was ist das Nettogehalt?",
+      "question": "Welche zwei Arten von Abzügen gibt es bei fast allen Arbeitnehmern?",
       "answers": [
         {
-          "text": "Der Betrag, der nach allen Abzügen auf das Konto kommt",
+          "text": "Steuern und Sozialversicherung",
           "correct": true
         },
         {
-          "text": "Das Gehalt aus dem Arbeitsvertrag",
-          "correct": false
-        },
-        {
-          "text": "Der Anteil, den der Arbeitgeber zur Sozialversicherung zahlt",
-          "correct": false
-        }
-      ],
-      "explanation": "Netto = Brutto minus Steuern minus Sozialversicherung.",
-      "sources": [
-        {
-          "title": "§ 28d SGB IV – Gesamtsozialversicherungsbeitrag",
-          "url": "https://www.gesetze-im-internet.de/sgb_4/__28d.html"
-        }
-      ]
-    },
-    {
-      "question": "Welche zwei Arten von Abzügen gibt es?",
-      "answers": [
-        {
-          "text": "Steuern (vor allem Lohnsteuer) und Sozialversicherungsbeiträge",
-          "correct": true
-        },
-        {
-          "text": "Lohnsteuer und Beiträge zur Haftpflichtversicherung",
+          "text": "Lohnsteuer und Haftpflichtversicherung",
           "correct": false
         },
         {
@@ -65,7 +41,7 @@
           "correct": false
         }
       ],
-      "explanation": "Vom Brutto werden Steuern (vor allem Lohnsteuer) und Sozialversicherungsbeiträge abgezogen.",
+      "explanation": "Eine Haftpflichtversicherung zahlen Sie selbst vom Netto. Kirchensteuer zahlen nur Mitglieder einer Kirche.",
       "sources": [
         {
           "title": "§ 28d SGB IV – Gesamtsozialversicherungsbeitrag",
@@ -74,10 +50,10 @@
       ]
     },
     {
-      "question": "Welche Versicherung gehört NICHT zu den vier wichtigsten Sozialversicherungen im Text?",
+      "question": "Welche Versicherung steht nicht auf Ihrer Gehaltsabrechnung?",
       "answers": [
         {
-          "text": "Die Haftpflichtversicherung",
+          "text": "Die Unfallversicherung",
           "correct": true
         },
         {
@@ -89,31 +65,7 @@
           "correct": false
         }
       ],
-      "explanation": "Die vier sind: Kranken-, Renten-, Pflege- und Arbeitslosenversicherung. Eine Haftpflichtversicherung ist privat.",
-      "sources": [
-        {
-          "title": "Deutsche Rentenversicherung",
-          "url": "https://www.deutsche-rentenversicherung.de/"
-        }
-      ]
-    },
-    {
-      "question": "Wer zahlt Beiträge zur Sozialversicherung?",
-      "answers": [
-        {
-          "text": "Arbeitnehmer und Arbeitgeber, meist je zur Hälfte",
-          "correct": true
-        },
-        {
-          "text": "Der Arbeitnehmer allein, der Arbeitgeber zahlt die Steuer",
-          "correct": false
-        },
-        {
-          "text": "Der Arbeitgeber allein, als Teil der Lohnkosten",
-          "correct": false
-        }
-      ],
-      "explanation": "Ihr Teil wird vom Brutto abgezogen, der Teil des Arbeitgebers kommt zusätzlich dazu.",
+      "explanation": "Die Unfallversicherung zahlt der Arbeitgeber allein. Darum wird bei Ihnen nichts abgezogen.",
       "sources": [
         {
           "title": "§ 28d SGB IV – Gesamtsozialversicherungsbeitrag",
@@ -122,31 +74,55 @@
       ]
     },
     {
-      "question": "Was bestimmt die Steuerklasse?",
+      "question": "Wer zahlt die Beiträge zur Sozialversicherung?",
       "answers": [
         {
-          "text": "Wie viel Lohnsteuer jeden Monat abgezogen wird",
+          "text": "Beide: Arbeitnehmer und Arbeitgeber, meistens ungefähr je zur Hälfte",
           "correct": true
         },
         {
-          "text": "Wie viele Urlaubstage man hat",
+          "text": "Der Arbeitnehmer zahlt die Versicherungen, der Arbeitgeber zahlt die Lohnsteuer",
           "correct": false
         },
         {
-          "text": "Wie hoch der Beitrag zur Krankenversicherung ist",
+          "text": "Der Arbeitgeber zahlt alles und zieht später die Hälfte vom Netto ab",
           "correct": false
         }
       ],
-      "explanation": "Es gibt 6 Steuerklassen. Sie hängen vor allem vom Familienstand ab.",
+      "explanation": "Ihr Teil wird vom Brutto abgezogen. Der Teil des Arbeitgebers kommt zusätzlich dazu.",
       "sources": [
         {
-          "title": "§ 38b EStG – Steuerklassen",
-          "url": "https://www.gesetze-im-internet.de/estg/__38b.html"
+          "title": "§ 58 SGB XI – Tragung der Beiträge",
+          "url": "https://www.gesetze-im-internet.de/sgb_11/__58.html"
         }
       ]
     },
     {
-      "question": "Welche Steuerklasse haben Alleinstehende ohne Kinder normalerweise?",
+      "question": "Frau Lang ist 30 und hat keine Kinder. Was ist bei ihr anders als bei einer Mutter?",
+      "answers": [
+        {
+          "text": "Sie zahlt allein einen kleinen Zuschlag für die Pflegeversicherung",
+          "correct": true
+        },
+        {
+          "text": "Sie zahlt etwas mehr für die Rentenversicherung",
+          "correct": false
+        },
+        {
+          "text": "Sie hat automatisch die Steuerklasse VI statt Klasse I",
+          "correct": false
+        }
+      ],
+      "explanation": "Ab 23 Jahren zahlen Menschen ohne Kinder einen Zuschlag bei der Pflegeversicherung. Den zahlen sie allein.",
+      "sources": [
+        {
+          "title": "§ 58 SGB XI – Tragung der Beiträge",
+          "url": "https://www.gesetze-im-internet.de/sgb_11/__58.html"
+        }
+      ]
+    },
+    {
+      "question": "Welche Steuerklasse haben ledige Menschen ohne Kinder normalerweise?",
       "answers": [
         {
           "text": "Steuerklasse I",
@@ -157,11 +133,11 @@
           "correct": false
         },
         {
-          "text": "Steuerklasse VI",
+          "text": "Steuerklasse IV",
           "correct": false
         }
       ],
-      "explanation": "Klasse I: ledig, geschieden oder getrennt lebend. Klasse III ist für Verheiratete, Klasse VI für einen zweiten Job.",
+      "explanation": "Klasse I: ledig, geschieden oder getrennt lebend. III und IV sind für Verheiratete.",
       "sources": [
         {
           "title": "§ 38b EStG – Steuerklassen",
@@ -170,46 +146,70 @@
       ]
     },
     {
-      "question": "Wofür ist Steuerklasse VI?",
+      "question": "Sie nehmen neben Ihrer Stelle einen zweiten Job an (keinen Minijob). Was passiert dort?",
       "answers": [
         {
-          "text": "Für einen zweiten Job",
+          "text": "Es gilt Klasse VI, und der Abzug ist hoch",
           "correct": true
         },
         {
-          "text": "Für Verheiratete mit gleichem Einkommen",
+          "text": "Es gilt Klasse II, weil es der zweite Job ist",
           "correct": false
         },
         {
-          "text": "Für Alleinerziehende",
+          "text": "Es gibt keine Lohnsteuer, denn die zahlt schon der erste Job",
           "correct": false
         }
       ],
-      "explanation": "Verheiratete mit ähnlichem Einkommen haben IV, Alleinerziehende II.",
+      "explanation": "Beim zweiten Job gilt Klasse VI. Nach der Steuererklärung bekommen Sie zu viel bezahlte Steuer zurück.",
       "sources": [
         {
-          "title": "§ 38b EStG – Steuerklassen",
-          "url": "https://www.gesetze-im-internet.de/estg/__38b.html"
+          "title": "§ 46 EStG – Steuererklärung bei mehreren Jobs",
+          "url": "https://www.gesetze-im-internet.de/estg/__46.html"
         }
       ]
     },
     {
-      "question": "Womit können Sie vor einer Bewerbung ungefähr ausrechnen, wie viel Netto Sie bekommen?",
+      "question": "Sie geben der neuen Firma Ihre Steuer-ID nicht. Was kann passieren?",
       "answers": [
         {
-          "text": "Mit einem Brutto-Netto-Rechner",
+          "text": "Die Firma muss mit Klasse VI rechnen, und Sie bekommen weniger netto",
           "correct": true
         },
         {
-          "text": "Mit der Krankenkassenkarte",
+          "text": "Die Firma zahlt Ihnen das Brutto aus, und Sie zahlen die Steuer am Jahresende",
           "correct": false
         },
         {
-          "text": "Mit dem Zeugnis vom letzten Job",
+          "text": "Die Firma nimmt Klasse I, bis das Finanzamt einen Brief schickt",
           "correct": false
         }
       ],
-      "explanation": "Man gibt Brutto, Steuerklasse, Bundesland, Kirche, Kinder und Krankenversicherung ein.",
+      "explanation": "Fehlt die Nummer durch Ihre Schuld, gilt Klasse VI. Geben Sie die Steuer-ID also am ersten Tag ab.",
+      "sources": [
+        {
+          "title": "§ 39c EStG – Lohnsteuer ohne Steuer-ID",
+          "url": "https://www.gesetze-im-internet.de/estg/__39c.html"
+        }
+      ]
+    },
+    {
+      "question": "In der Anzeige steht: „30.000 Euro brutto im Jahr, 12 Gehälter“. Wie viel ist das im Monat?",
+      "answers": [
+        {
+          "text": "2.500 Euro brutto",
+          "correct": true
+        },
+        {
+          "text": "2.500 Euro netto",
+          "correct": false
+        },
+        {
+          "text": "3.000 Euro brutto",
+          "correct": false
+        }
+      ],
+      "explanation": "30.000 geteilt durch 12 sind 2.500 Euro, und zwar brutto. Das Netto ist kleiner.",
       "sources": [
         {
           "title": "Lohnsteuerrechner des Bundesfinanzministeriums",
@@ -218,26 +218,26 @@
       ]
     },
     {
-      "question": "Warum vergleicht man Jobangebote besser mit dem Netto?",
+      "question": "Auf Ihrer Abrechnung fehlen fünf Überstunden. Was tun Sie?",
       "answers": [
         {
-          "text": "Weil man vom Netto die Miete und den Alltag bezahlt",
+          "text": "Ich frage sofort in der Firma nach, am besten schriftlich, und hebe die Abrechnung auf",
           "correct": true
         },
         {
-          "text": "Weil Firmen das Netto in der Stellenanzeige angeben müssen",
+          "text": "Ich warte bis zur Steuererklärung, dann gleicht das Finanzamt es aus",
           "correct": false
         },
         {
-          "text": "Weil das Brutto im Vertrag oft noch verhandelt wird",
+          "text": "Ich warte ein halbes Jahr und sammle erst alle Fehler",
           "correct": false
         }
       ],
-      "explanation": "Im Vertrag und in Anzeigen steht meist das Brutto. Leben müssen Sie aber vom Netto.",
+      "explanation": "Das Finanzamt kümmert sich nur um Steuern, nicht um fehlenden Lohn. Und in vielen Verträgen sind die Fristen kurz, oft drei Monate.",
       "sources": [
         {
-          "title": "Lohnsteuerrechner des Bundesfinanzministeriums",
-          "url": "https://www.bmf-steuerrechner.de/"
+          "title": "§ 108 Gewerbeordnung – Abrechnung",
+          "url": "https://www.gesetze-im-internet.de/gewo/__108.html"
         }
       ]
     }

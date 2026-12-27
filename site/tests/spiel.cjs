@@ -159,6 +159,7 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
     },
     /** Pays the right people, makes one mistake on purpose, and knows what is left. */
     kasse: async s => {
+      await feld.locator('.ab-oeffnen').click();
       for (const [i, k] of s.kommt.entries()) {
         await feld.locator(k.recht === (i > 0) ? '.ab-zahlen' : '.ab-ablehnen').click();
         await feld.locator('.ab-naechste').click();

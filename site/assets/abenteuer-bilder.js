@@ -27,7 +27,7 @@
     .toString(16).padStart(2, '0')).join('');
 
   const figurenLager = new Map();
-  // ---- creatures and hats of the fairy tale: aussehen may hold wesen (drache, geist, irrlicht, roboter, yeti), hut (helm, spitz, krone), troll
+  // ---- creatures and hats of the fairy tale: aussehen may hold wesen (drache, geist, irrlicht, roboter, yeti), hut (helm, spitz, krone, kapitaen), troll
   /** Filled ellipse with hard pixel edges. */
   const oval = (g, cx, cy, rx, ry, f) => { g.fillStyle = f; for (let y = Math.ceil(cy - ry); y <= cy + ry; y++) { const b = rx * Math.sqrt(Math.max(0, 1 - ((y - cy) / ry) ** 2)); g.fillRect(Math.round(cx - b), y, Math.max(1, Math.round(2 * b)), 1); } };
   const WESEN = {
@@ -90,6 +90,9 @@
     } else if (a.hut === 'spitz') {
       if (gross) { p(5, 10, 38, 4, '#5b3a86'); p(13, 5, 22, 6, '#6d47a0'); p(17, 1, 14, 5, '#6d47a0'); p(21, 0, 7, 2, '#5b3a86'); p(13, 8, 22, 3, '#ffd34d'); }
       else { p(0, 3, 16, 2, '#5b3a86'); p(3, 0, 10, 3, '#6d47a0'); p(5, -3, 6, 3, '#6d47a0'); p(7, -6, 3, 3, '#6d47a0'); p(9, -7, 3, 2, '#5b3a86'); p(3, 1, 10, 1, '#ffd34d'); }
+    } else if (a.hut === 'kapitaen') {  // hat of a pirate captain
+      if (gross) { p(3, 8, 42, 6, '#1f2430'); p(8, 4, 32, 5, '#1f2430'); p(15, 0, 18, 5, '#1f2430'); p(3, 13, 42, 2, '#ffd34d'); p(21, 3, 6, 4, '#ffffff'); p(22, 7, 4, 2, '#ffffff'); p(22, 4, 1, 2, '#1f2430'); p(25, 4, 1, 2, '#1f2430'); }
+      else { p(0, 2, 16, 2, '#1f2430'); p(2, 0, 12, 2, '#1f2430'); p(4, -3, 8, 3, '#1f2430'); p(0, 4, 16, 1, '#ffd34d'); p(7, -1, 2, 2, '#ffffff'); }
     } else if (a.hut === 'krone') {
       if (gross) { p(14, 3, 20, 5, '#ffd34d'); [14, 20, 26, 32].forEach(x => p(x, 0, 3, 4, '#ffd34d')); p(14, 7, 20, 1, '#d99a00'); p(18, 4, 2, 2, '#d92d20'); p(27, 4, 2, 2, '#2563eb'); }
       else { p(4, -2, 8, 3, '#ffd34d'); p(4, -4, 1, 2, '#ffd34d'); p(7, -4, 2, 2, '#ffd34d'); p(11, -4, 1, 2, '#ffd34d'); p(6, -1, 1, 1, '#d92d20'); p(9, -1, 1, 1, '#2563eb'); }
@@ -289,6 +292,7 @@
       const z = an(x, y);
       if (('.,:_*' + AUSSEN).includes(z)) return z;
       if (z === 'D') return '.';
+      if (z === '4') return 'o';
       for (const [dx, dy] of [[0, 1], [-1, 0], [1, 0], [0, -1], [-2, 0], [2, 0], [0, 2]]) {
         const n = an(x + dx, y + dy);
         if (('.,:_*' + AUSSEN).includes(n)) return n;
@@ -398,7 +402,7 @@
           p(0, 0, 16, 16, '#7b7791'); p(0, 15, 16, 1, '#625e78'); p(y % 2 ? 7 : 15, 0, 1, 16, '#625e78'); p(0, 0, 16, 1, '#8d89a3');
           if (zufall(x * 3, y * 7) > 0.7) p(Math.floor(zufall(x, y) * 10) + 2, 6, 3, 1, '#625e78');
         } else if (u === 'o') {  // wooden bridge
-          p(0, 0, 16, 16, '#b07a46'); [0, 5, 10, 15].forEach(dx => p(dx, 0, 1, 16, '#7d5230')); p(0, 0, 16, 2, '#8b5e3c'); p(0, 14, 16, 2, '#6b4a2f'); p(2, 6, 2, 1, '#7d5230'); p(12, 9, 2, 1, '#7d5230');
+          p(0, 0, 16, 16, '#b07a46'); [0, 5, 10, 15].forEach(dx => p(dx, 0, 1, 16, '#7d5230')); if (an(x, y - 1) !== 'o') p(0, 0, 16, 2, '#8b5e3c'); if (an(x, y + 1) !== 'o') p(0, 14, 16, 2, '#6b4a2f'); p(2, 6, 2, 1, '#7d5230'); p(12, 9, 2, 1, '#7d5230');
         } else if (u === '*') {  // sawdust ring of a circus with a red rim
           p(0, 0, 16, 16, '#e3bd7c');
           for (let i = 0; i < 6; i++) p(Math.floor(zufall(x * 2 + i, y + i) * 14), Math.floor(zufall(y * 2 + i, x + i) * 15), 2, 1, i % 2 ? '#f0d09a' : '#c99f5c');
@@ -557,7 +561,7 @@
   function draussen(karte) {
     const an = (x, y) => (karte[y] || '')[x] || '#';
     return karte.map((zeile, y) => [...zeile].map((z, x) => {
-      if (AUSSEN.includes(z) || 'EfZXzj'.includes(z)) return true;
+      if (AUSSEN.includes(z) || 'EfZXzj3456'.includes(z)) return true;
       if (WAND.includes(z) || '#.,:_D'.includes(z)) return false;
       return [[0, 1], [-1, 0], [1, 0], [0, -1], [-2, 0], [2, 0]].map(([dx, dy]) => an(x + dx, y + dy)).filter(n => ('.,:_*' + AUSSEN).includes(n)).slice(0, 1).some(n => AUSSEN.includes(n));
     }));

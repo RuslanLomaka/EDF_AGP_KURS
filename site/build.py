@@ -624,8 +624,8 @@ def abenteuer_html(path, block, vorleser=None):
             if a.get("farbe", "weiss") not in ("weiss", "rosa"):
                 fail(quelle, f"{wo}: 'farbe' of a ghost can be weiss or rosa")
             return
-        if isinstance(a, dict) and a.get("hut", "helm") not in ("helm", "spitz", "krone"):
-            fail(quelle, f"{wo}: 'hut' can be helm, spitz or krone")
+        if isinstance(a, dict) and a.get("hut", "helm") not in ("helm", "spitz", "krone", "kapitaen"):
+            fail(quelle, f"{wo}: 'hut' can be helm, spitz, krone or kapitaen")
         if not isinstance(a, dict) or a.get("frisur") not in FRISUREN \
                 or not all(re.fullmatch(r"#[0-9a-f]{6}", str(a.get(k, ""))) for k in ("haut", "haar", "hemd", "hose")):
             fail(quelle, f"{wo}: 'aussehen' needs frisur ({', '.join(sorted(FRISUREN))}) and the colours haut, haar, hemd, hose as #rrggbb")

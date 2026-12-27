@@ -1,0 +1,202 @@
+# Translations of brutto-und-netto.md, made by computer. The German text is the original.
+# kurz: one line per point of "Kurz gesagt". plus: the tips with a star. spiel: per scene of the game [task, rule, phrase].
+uk:
+  kurz:
+    - "Brutto – це зарплата з трудового договору, до того як щось вирахували."
+    - "Від неї віднімають податки та внески на соціальне страхування."
+    - "Те, що залишається, – це netto: гроші, які справді надходять на Ваш рахунок."
+    - "Brutto − відрахування = Netto"
+    - "В оголошенні про роботу майже завжди стоїть brutto. Запитайте: за місяць, за рік чи за годину?"
+    - "Щомісяця перевіряйте свій розрахунковий листок. Якщо щось не так, одразу запитайте на фірмі."
+  plus:
+    t-tafel: "У товарів теж є brutto і netto. Brutto – це вага з упаковкою. Netto – це лише шоколад."
+    t-bismarck: "Медичне страхування для робітників існує в Німеччині з 1883 року. Воно було першим у світі, для якого держава ухвалила закон."
+    t-tuete: "Колись гроші давали готівкою в маленькому паперовому пакетику: die Lohntüte. Дехто з дружин чекав у день зарплати біля фабрики, щоб пакетик не потрапив спершу до пивної."
+    t-kasse: "Якщо Ваша лікарняна каса підвищує додатковий внесок, Ви можете змінити касу раніше, ніж зазвичай. Порівнюйте й послуги, а не лише ціну."
+    t-steuerid: "Steuer-ID має одинадцять цифр і діє все життя. Вона стоїть у листі від Bundeszentralamt für Steuern і в кожному податковому рішенні."
+    t-wochen: "У році 52 тижні й 12 місяців. 52 поділити на 12 – це 4,33. Хто множить лише на чотири, забуває чотири тижні на рік."
+  spiel:
+    start: ["Колись «Lustige Lohntüte» («Веселий конверт із зарплатою») була піратським кораблем. Сьогодні вона возить туристів, з кавою й тортом. Усі мають трудовий договір, і сьогодні перша зарплата. Капітанці Ґеше потрібна людина для скрині із золотом: Ви! Але обережно: перед скринею довга черга, і не кожен має право щось отримати."]
+    "jonte": ["Хтось кричить: «Злодії!» Це Йонте. Він тримає телефон і тремтить. Запитайте, що сталося.", "У договорі стоїть brutto. Після податків і соціального страхування залишається netto. Фірма не залишає відрахування собі, вона передає їх далі.", "Це brutto чи netto?"]
+    "kiste-jonte": ["Капітанка Ґеше чекає в каюті. На столі стоїть скриня із золотом. Перед дверима довга черга.", "Від brutto віднімають податок на зарплату, медичне, пенсійне страхування, страхування на випадок догляду та безробіття. Страхування від нещасних випадків платить лише роботодавець.", "Чи можете Ви пояснити мені це відрахування?"]
+    "rente": ["Амаду, стерновий, усе бачив. Він рахує на пальцях і не виглядає щасливим.", "Соціальне страхування обов’язкове. Усі платять внески, і всі отримують допомогу, коли хворі, старі, потребують догляду або не мають роботи.", "Для чого цей внесок?"]
+    "versicherungen": ["Корабель стоїть біля острова Клімперооґ. Нгок Ань сидить на пляжі, у неї п’ять запитань і п’ять кабелів.", "Кожне страхування має своє завдання. При нещасному випадку на роботі або дорогою на роботу допомагає страхування від нещасних випадків.", "Яке страхування за це відповідає?"]
+    "angebot": ["До Вас підходить чоловік із вісьмома золотими ланцюгами. Він пахне парфумами й огірком.", "Про кожну цифру запитуйте: за місяць чи за рік? 30 000 євро на рік – це при дванадцяти зарплатах 2500 євро на місяць.", "Це за місяць чи за рік?"]
+    "kiste-vroni": ["Вроні, кухарка, принесла скриню на пляж. Вона не довіряє нікому, крім кнедлів.", "Церковний податок платять лише члени церкви: 8 відсотків від податку на зарплату в Баварії та Баден-Вюртемберзі, в інших землях 9. Частку роботодавця фірма платить додатково.", "Я не належу до жодної церкви. Чому тут стоїть церковний податок?"]
+    "zweitjob": ["Увечері на палубі свято. Але Золтан, майстер вітрил, сидить сам у кутку.", "Друга робота має податковий клас VI, тому відрахування велике. Після податкової декларації фінансове відомство рахує все заново, і часто гроші повертають.", "У мене дві роботи, і я хочу подати податкову декларацію."]
+    "eigene-kiste": ["Капітанка Ґеше ставить скриню просто посеред палуби. Цього разу на ній Ваше власне ім’я!", "Щомісяця перевіряйте свій листок: чи правильні податковий клас, діти й церква? Якщо ні, одразу запитайте.", "У моєму розрахунковому листку щось не так. Чи можете Ви це перевірити?"]
+ar:
+  kurz:
+    - "‏Brutto هو الراتب المكتوب في عقد العمل، قبل أن يُخصم منه أي شيء."
+    - "تُخصم منه الضرائب واشتراكات التأمين الاجتماعي."
+    - "ما يتبقى هو Netto: المال الذي يصل فعلاً إلى حسابك."
+    - "‏Brutto − الخصومات = Netto"
+    - "في إعلان الوظيفة يُكتب دائماً تقريباً Brutto. اسأل: في الشهر أم في السنة أم في الساعة؟"
+    - "راجع كشف راتبك كل شهر. إذا كان هناك خطأ، فاسأل الشركة فوراً."
+  plus:
+    t-tafel: "للبضائع أيضاً Brutto و Netto. ‏Brutto هو الوزن مع التغليف. ‏Netto هو الشوكولاتة وحدها."
+    t-bismarck: "التأمين الصحي للعمال موجود في ألمانيا منذ عام 1883. كان الأول في العالم الذي وضعت له الدولة قانوناً."
+    t-tuete: "قديماً كان المال يُعطى نقداً في كيس ورقي صغير: die Lohntüte. كانت بعض الزوجات ينتظرن يوم الدفع أمام المصنع، حتى لا يذهب الكيس إلى الحانة أولاً."
+    t-kasse: "إذا رفع صندوقك الصحي الاشتراك الإضافي، يحق لك تغيير الصندوق في وقت أبكر من المعتاد. قارن الخدمات أيضاً، وليس السعر فقط."
+    t-steuerid: "يتكون رقم Steuer-ID من أحد عشر رقماً ويبقى صالحاً مدى الحياة. تجده في رسالة Bundeszentralamt für Steuern وفي كل إشعار ضريبي."
+    t-wochen: "في السنة 52 أسبوعاً و12 شهراً. ‏52 على 12 يساوي 4,33. من يضرب في أربعة فقط ينسى أربعة أسابيع في السنة."
+  spiel:
+    start: ["كانت «Lustige Lohntüte» (كيس الراتب المرح) سفينة قراصنة. اليوم تقوم برحلات سياحية مع القهوة والكعك. لدى الجميع عقد عمل، واليوم أول يوم لدفع الرواتب. القبطانة غيشه تحتاج إلى شخص لصندوق الذهب: أنت! لكن انتبه: أمام الصندوق طابور طويل، وليس من حق الجميع أن يأخذ شيئاً."]
+    "jonte": ["شخص ما يصرخ: «لصوص!» إنه يونته. يرفع هاتفه ويرتجف. اسأله ماذا حدث.", "في العقد يُكتب Brutto. بعد الضرائب والتأمين الاجتماعي يبقى Netto. الشركة لا تحتفظ بالخصومات، بل ترسلها إلى الجهات المختصة.", "هل هذا المبلغ Brutto أم Netto؟"]
+    "kiste-jonte": ["القبطانة غيشه تنتظر في المقصورة. على الطاولة صندوق الذهب، وأمام الباب طابور طويل.", "تُخصم من Brutto ضريبة الأجور وتأمين المرض والتقاعد والرعاية والبطالة. أما تأمين الحوادث فيدفعه صاحب العمل وحده.", "هل يمكنك أن تشرح لي هذا الخصم من فضلك؟"]
+    "rente": ["أمادو، قائد الدفة، رأى كل شيء. يحسب على أصابعه ولا يبدو سعيداً.", "التأمين الاجتماعي إلزامي. الجميع يدفع، والجميع يحصل على المساعدة عند المرض أو الشيخوخة أو الحاجة إلى رعاية أو البطالة.", "لماذا أدفع هذا الاشتراك؟"]
+    "versicherungen": ["السفينة راسية عند جزيرة كليمبروغ. نغوك آن تجلس على الشاطئ ومعها خمسة أسئلة وخمسة أسلاك.", "لكل تأمين مهمته. في حوادث العمل أو في الطريق إلى العمل يساعد تأمين الحوادث.", "أي تأمين هو المسؤول عن ذلك؟"]
+    "angebot": ["يقترب منك رجل يضع ثماني سلاسل ذهبية. تفوح منه رائحة العطر والخيار.", "اسأل عند كل رقم: في الشهر أم في السنة؟ 30.000 يورو في السنة تساوي 2.500 يورو في الشهر عند اثني عشر راتباً.", "هل هذا في الشهر أم في السنة؟"]
+    "kiste-vroni": ["فروني الطباخة أحضرت الصندوق إلى الشاطئ. هي لا تثق بأحد، إلا بكرات العجين.", "ضريبة الكنيسة يدفعها الأعضاء فقط: 8 بالمئة من ضريبة الأجور في بافاريا وبادن فورتمبيرغ، و9 في الولايات الأخرى. حصة صاحب العمل تدفعها الشركة إضافةً إلى الراتب.", "لست عضواً في أي كنيسة. لماذا توجد هنا ضريبة كنيسة؟"]
+    "zweitjob": ["في المساء حفلة على سطح السفينة. لكن زولتان، صانع الأشرعة، يجلس وحده في الزاوية.", "للوظيفة الثانية الفئة الضريبية VI، ولذلك يكون الخصم كبيراً. مع الإقرار الضريبي تحسب دائرة الضرائب كل شيء من جديد، وكثيراً ما يعود إليك مال.", "لدي وظيفتان وأريد تقديم إقرار ضريبي."]
+    "eigene-kiste": ["القبطانة غيشه تضع الصندوق في وسط السطح. هذه المرة اسمك أنت مكتوب عليه!", "راجع كشف راتبك كل شهر: هل الفئة الضريبية والأطفال والكنيسة صحيحة؟ إن لم تكن كذلك، فاسأل فوراً.", "هناك خطأ في كشف راتبي. هل يمكنك مراجعته من فضلك؟"]
+fa:
+  kurz:
+    - "‏Brutto حقوقی است که در قرارداد کار نوشته شده، پیش از آنکه چیزی از آن کم شود."
+    - "از آن مالیات و حق بیمهٔ تأمین اجتماعی کم می‌شود."
+    - "آنچه می‌ماند Netto است: پولی که واقعاً به حساب شما می‌آید."
+    - "‏Brutto − کسورات = Netto"
+    - "در آگهی شغلی تقریباً همیشه Brutto نوشته شده است. بپرسید: در ماه، در سال یا در ساعت؟"
+    - "هر ماه فیش حقوقی خود را بررسی کنید. اگر چیزی درست نیست، فوراً در شرکت بپرسید."
+  plus:
+    t-tafel: "کالاها هم Brutto و Netto دارند. Brutto وزن با بسته‌بندی است. Netto فقط شکلات است."
+    t-bismarck: "بیمهٔ درمانی کارگران از سال ۱۸۸۳ در آلمان وجود دارد. این نخستین بیمه در جهان بود که دولت برایش قانون گذاشت."
+    t-tuete: "قدیم‌ها پول را نقد در یک پاکت کوچک کاغذی می‌دادند: die Lohntüte. بعضی از همسران روز حقوق جلوی کارخانه منتظر می‌ماندند تا پاکت اول به میخانه نرود."
+    t-kasse: "اگر صندوق بیمهٔ شما سهم اضافی را بالا ببرد، می‌توانید زودتر از معمول صندوق را عوض کنید. خدمات را هم مقایسه کنید، نه فقط قیمت را."
+    t-steuerid: "‏Steuer-ID یازده رقم دارد و تا آخر عمر معتبر است. در نامهٔ Bundeszentralamt für Steuern و در هر برگهٔ مالیاتی نوشته شده است."
+    t-wochen: "سال ۵۲ هفته و ۱۲ ماه دارد. ۵۲ تقسیم بر ۱۲ می‌شود ۴٫۳۳. کسی که فقط در چهار ضرب می‌کند، چهار هفته در سال را فراموش می‌کند."
+  spiel:
+    start: ["‏«Lustige Lohntüte» (پاکت حقوق شاد) زمانی کشتی دزدان دریایی بود. امروز سفرهای تفریحی با قهوه و کیک دارد. همه قرارداد کار دارند و امروز نخستین روز پرداخت حقوق است. ناخدا گشه برای صندوق طلا به کسی نیاز دارد: شما! اما مراقب باشید: جلوی صندوق صف درازی است و هر کسی اجازه ندارد چیزی بگیرد."]
+    "jonte": ["کسی داد می‌زند: «دزد!» یونته است. گوشی‌اش را بالا گرفته و می‌لرزد. بپرسید چه شده است.", "در قرارداد Brutto نوشته شده است. پس از مالیات و تأمین اجتماعی Netto می‌ماند. شرکت کسورات را نگه نمی‌دارد، آن‌ها را به ادارهٔ مربوط می‌فرستد.", "این مبلغ Brutto است یا Netto؟"]
+    "kiste-jonte": ["ناخدا گشه در کابین منتظر است. روی میز صندوق طلا قرار دارد. جلوی در صف درازی است.", "از Brutto مالیات حقوق و بیمه‌های درمانی، بازنشستگی، مراقبت و بیکاری کم می‌شود. بیمهٔ حوادث را فقط کارفرما می‌پردازد.", "لطفاً می‌توانید این کسر را برایم توضیح دهید؟"]
+    "rente": ["آمادو، سکان‌دار، همه چیز را دیده است. با انگشتانش حساب می‌کند و خوشحال به نظر نمی‌رسد.", "تأمین اجتماعی اجباری است. همه می‌پردازند و همه هنگام بیماری، پیری، نیاز به مراقبت یا بیکاری کمک می‌گیرند.", "این حق بیمه برای چیست؟"]
+    "versicherungen": ["کشتی کنار جزیرهٔ کلیمپروگ است. نگوک آن در ساحل نشسته و پنج سؤال و پنج کابل دارد.", "هر بیمه وظیفهٔ خودش را دارد. در حادثهٔ کاری یا در راه رفتن به کار، بیمهٔ حوادث کمک می‌کند.", "کدام بیمه مسئول این کار است؟"]
+    "angebot": ["مردی با هشت زنجیر طلا به سوی شما می‌آید. بوی عطر و خیار می‌دهد.", "دربارهٔ هر عددی بپرسید: در ماه یا در سال؟ ۳۰٬۰۰۰ یورو در سال با دوازده حقوق می‌شود ۲٬۵۰۰ یورو در ماه.", "این در ماه است یا در سال؟"]
+    "kiste-vroni": ["فرونی، آشپز، صندوق را به ساحل آورده است. او به هیچ‌کس اعتماد ندارد، جز کوفته‌های آردی.", "مالیات کلیسا را فقط اعضا می‌پردازند: ۸ درصدِ مالیات حقوق در بایرن و بادن-وورتمبرگ، در جاهای دیگر ۹ درصد. سهم کارفرما را شرکت جداگانه می‌پردازد.", "من عضو هیچ کلیسایی نیستم. چرا اینجا مالیات کلیسا نوشته شده؟"]
+    "zweitjob": ["شب روی عرشه جشن است. اما زولتان، بادبان‌دوز، تنها در گوشه نشسته است.", "شغل دوم کلاس مالیاتی VI دارد، برای همین کسر زیاد است. با اظهارنامهٔ مالیاتی، ادارهٔ دارایی همه چیز را از نو حساب می‌کند و اغلب پول برمی‌گردد.", "من دو شغل دارم و می‌خواهم اظهارنامهٔ مالیاتی بدهم."]
+    "eigene-kiste": ["ناخدا گشه صندوق را وسط عرشه می‌گذارد. این بار نام خود شما روی آن است!", "هر ماه فیش حقوقی خود را بررسی کنید: کلاس مالیاتی، فرزندان و کلیسا درست است؟ اگر نه، فوراً بپرسید.", "در فیش حقوقی من چیزی درست نیست. لطفاً می‌توانید آن را بررسی کنید؟"]
+tr:
+  kurz:
+    - "Brutto, iş sözleşmesindeki maaştır; henüz hiçbir şey kesilmemiştir."
+    - "Bundan vergiler ve sosyal sigorta primleri kesilir."
+    - "Geriye kalan netto’dur: gerçekten hesabınıza gelen para."
+    - "Brutto − kesintiler = Netto"
+    - "İş ilanında neredeyse her zaman brutto yazar. Sorun: aylık mı, yıllık mı, saatlik mi?"
+    - "Maaş bordronuzu her ay kontrol edin. Bir şey yanlışsa hemen firmaya sorun."
+  plus:
+    t-tafel: "Malların da brutto ve netto ağırlığı vardır. Brutto ambalajla birlikte ağırlıktır. Netto ise sadece çikolatadır."
+    t-bismarck: "İşçiler için hastalık sigortası Almanya’da 1883’ten beri var. Devletin yasa çıkardığı dünyadaki ilk hastalık sigortasıydı."
+    t-tuete: "Eskiden para, küçük bir kâğıt torbada nakit verilirdi: die Lohntüte. Bazı eşler maaş günü fabrikanın önünde beklerdi; torba önce meyhaneye gitmesin diye."
+    t-kasse: "Hastalık kasanız ek primi artırırsa, kasayı normalden daha erken değiştirebilirsiniz. Sadece fiyatı değil, hizmetleri de karşılaştırın."
+    t-steuerid: "Steuer-ID on bir rakamdır ve ömür boyu geçerlidir. Bundeszentralamt für Steuern’den gelen mektupta ve her vergi bildiriminde yazar."
+    t-wochen: "Bir yılda 52 hafta ve 12 ay vardır. 52 bölü 12 eşittir 4,33. Sadece dörtle çarpan, yılda dört haftayı unutur."
+  spiel:
+    start: ["«Lustige Lohntüte» (Neşeli Maaş Zarfı) eskiden bir korsan gemisiydi. Bugün kahveli ve pastalı gezi turları yapıyor. Herkesin iş sözleşmesi var ve bugün ilk maaş günü. Kaptan Gesche’ye altın sandığı için biri lazım: Siz! Ama dikkat: Sandığın önünde uzun bir kuyruk var ve herkesin bir şey almaya hakkı yok."]
+    "jonte": ["Biri bağırıyor: «Hırsızlar!» Bu Jonte. Telefonunu havaya kaldırmış, titriyor. Ne olduğunu sorun.", "Sözleşmede brutto yazar. Vergi ve sosyal sigortadan sonra netto kalır. Firma kesintileri kendine saklamaz, ilgili yerlere gönderir.", "Bu brutto mu, netto mu?"]
+    "kiste-jonte": ["Kaptan Gesche kamarada bekliyor. Masada altın sandığı duruyor. Kapının önünde uzun bir kuyruk var.", "Brutto’dan ücret vergisi ile hastalık, emeklilik, bakım ve işsizlik sigortası kesilir. Kaza sigortasını yalnızca işveren öder.", "Bu kesintiyi bana açıklayabilir misiniz lütfen?"]
+    "rente": ["Dümenci Amadou her şeyi gördü. Parmaklarıyla hesap yapıyor ve mutlu görünmüyor.", "Sosyal sigorta zorunludur. Herkes öder ve herkes hasta, yaşlı, bakıma muhtaç ya da işsiz olduğunda yardım alır.", "Bu prim ne için?"]
+    "versicherungen": ["Gemi Klimperoog adasında duruyor. Ngoc Anh kumsalda oturuyor; beş sorusu ve beş kablosu var.", "Her sigortanın kendi görevi vardır. İşte ya da işe giderken olan kazalarda kaza sigortası yardım eder.", "Bunun için hangi sigorta sorumlu?"]
+    "angebot": ["Sekiz altın zincirli bir adam size doğru geliyor. Parfüm ve salatalık kokuyor.", "Her rakamda sorun: aylık mı, yıllık mı? Yılda 30.000 avro, on iki maaşta ayda 2.500 avrodur.", "Bu aylık mı, yıllık mı?"]
+    "kiste-vroni": ["Aşçı Vroni sandığı kumsala getirdi. Hamur köftelerinden başka kimseye güvenmiyor.", "Kilise vergisini yalnızca üyeler öder: Bavyera ve Baden-Württemberg’de ücret vergisinin yüzde 8’i, diğer eyaletlerde yüzde 9’u. İşveren payını firma ayrıca öder.", "Hiçbir kiliseye üye değilim. Burada neden kilise vergisi yazıyor?"]
+    "zweitjob": ["Akşam güvertede eğlence var. Ama yelken ustası Zoltán köşede tek başına oturuyor.", "İkinci işin vergi sınıfı VI’dır, bu yüzden kesinti yüksektir. Vergi beyannamesiyle vergi dairesi her şeyi yeniden hesaplar ve çoğu zaman para geri gelir.", "İki işim var ve vergi beyannamesi vermek istiyorum."]
+    "eigene-kiste": ["Kaptan Gesche sandığı güvertenin tam ortasına koyuyor. Bu kez üzerinde sizin adınız yazıyor!", "Bordronuzu her ay kontrol edin: Vergi sınıfı, çocuklar ve kilise doğru mu? Değilse hemen sorun.", "Bordromda bir yanlışlık var. Lütfen kontrol edebilir misiniz?"]
+bg:
+  kurz:
+    - "Brutto е заплатата от трудовия договор, преди да се удържи нещо."
+    - "От нея се удържат данъци и вноски за социално осигуряване."
+    - "Това, което остава, е netto: парите, които наистина идват по сметката Ви."
+    - "Brutto − удръжки = Netto"
+    - "В обявата за работа почти винаги пише brutto. Попитайте: на месец, на година или на час?"
+    - "Проверявайте всеки месец фиша си за заплата. Ако нещо не е вярно, попитайте веднага във фирмата."
+  plus:
+    t-tafel: "И стоките имат brutto и netto. Brutto е теглото с опаковката. Netto е само шоколадът."
+    t-bismarck: "Здравната осигуровка за работници съществува в Германия от 1883 г. Тя е първата в света, за която държавата прави закон."
+    t-tuete: "Някога парите се давали в брой в малко хартиено пликче: die Lohntüte. Някои съпруги чакали в деня на заплатата пред фабриката, за да не отиде пликчето първо в кръчмата."
+    t-kasse: "Ако Вашата здравна каса увеличи допълнителната вноска, можете да смените касата по-рано от обикновено. Сравнявайте и услугите, не само цената."
+    t-steuerid: "Steuer-ID има единайсет цифри и важи цял живот. Пише го в писмото от Bundeszentralamt für Steuern и във всяко данъчно известие."
+    t-wochen: "Годината има 52 седмици и 12 месеца. 52 делено на 12 е 4,33. Който умножава само по четири, забравя четири седмици в годината."
+  spiel:
+    start: ["Някога „Lustige Lohntüte“ („Веселото пликче със заплата“) била пиратски кораб. Днес прави разходки с кафе и торта. Всички имат трудов договор и днес е първият ден за заплати. Капитан Геше има нужда от човек за сандъка със злато: Вас! Но внимавайте: пред сандъка има дълга опашка и не всеки има право да получи нещо."]
+    "jonte": ["Някой вика: „Крадци!“ Това е Йонте. Държи телефона си високо и трепери. Попитайте какво се е случило.", "В договора пише brutto. След данъците и социалното осигуряване остава netto. Фирмата не задържа удръжките за себе си, а ги изпраща нататък.", "Това brutto ли е или netto?"]
+    "kiste-jonte": ["Капитан Геше чака в каютата. На масата стои сандъкът със злато. Пред вратата има дълга опашка.", "От brutto се удържат данък върху заплатата, здравна, пенсионна осигуровка, осигуровка за грижи и за безработица. Осигуровката за злополука плаща само работодателят.", "Бихте ли ми обяснили тази удръжка?"]
+    "rente": ["Амаду, кормчията, е видял всичко. Смята на пръсти и не изглежда щастлив.", "Социалното осигуряване е задължително. Всички плащат и всички получават помощ, когато са болни, стари, нуждаят се от грижи или са без работа.", "За какво е тази вноска?"]
+    "versicherungen": ["Корабът е спрял до остров Климперог. Нгок Ан седи на плажа с пет въпроса и пет кабела.", "Всяка осигуровка има своя задача. При злополука на работа или по пътя към работа помага осигуровката за злополука.", "Коя осигуровка отговаря за това?"]
+    "angebot": ["Към Вас идва мъж с осем златни верижки. Мирише на парфюм и на краставица.", "За всяко число питайте: на месец или на година? 30 000 евро на година са при дванайсет заплати 2500 евро на месец.", "Това на месец ли е или на година?"]
+    "kiste-vroni": ["Врони, готвачката, е донесла сандъка на плажа. Тя не вярва на никого освен на кнедлите.", "Църковен данък плащат само членовете: 8 процента от данъка върху заплатата в Бавария и Баден-Вюртемберг, другаде 9. Частта на работодателя фирмата плаща допълнително.", "Не членувам в никоя църква. Защо тук пише църковен данък?"]
+    "zweitjob": ["Вечерта има празник на палубата. Но Золтан, майсторът на платна, седи сам в ъгъла.", "Втората работа е с данъчен клас VI, затова удръжката е голяма. С данъчната декларация данъчната служба пресмята всичко отново и често връща пари.", "Имам две работи и искам да подам данъчна декларация."]
+    "eigene-kiste": ["Капитан Геше слага сандъка насред палубата. Този път на него пише Вашето име!", "Проверявайте фиша си всеки месец: верни ли са данъчният клас, децата и църквата? Ако не, попитайте веднага.", "Нещо във фиша ми за заплата не е вярно. Бихте ли го проверили?"]
+ro:
+  kurz:
+    - "Brutto este salariul din contractul de muncă, înainte să se rețină ceva."
+    - "Din el se rețin impozite și contribuții la asigurările sociale."
+    - "Ce rămâne este netto: banii care ajung cu adevărat în contul dumneavoastră."
+    - "Brutto − rețineri = Netto"
+    - "În anunțul de angajare scrie aproape întotdeauna brutto. Întrebați: pe lună, pe an sau pe oră?"
+    - "Verificați în fiecare lună fluturașul de salariu. Dacă ceva nu e corect, întrebați imediat la firmă."
+  plus:
+    t-tafel: "Și mărfurile au brutto și netto. Brutto este greutatea cu ambalaj. Netto este doar ciocolata."
+    t-bismarck: "Asigurarea de sănătate pentru muncitori există în Germania din 1883. A fost prima din lume pentru care statul a făcut o lege."
+    t-tuete: "Pe vremuri banii se dădeau în numerar, într-o punguță de hârtie: die Lohntüte. Unele soții așteptau în ziua de salariu în fața fabricii, ca punguța să nu ajungă mai întâi la cârciumă."
+    t-kasse: "Dacă asigurarea dumneavoastră de sănătate mărește contribuția suplimentară, puteți schimba casa mai devreme decât de obicei. Comparați și serviciile, nu doar prețul."
+    t-steuerid: "Steuer-ID are unsprezece cifre și e valabil toată viața. Se găsește în scrisoarea de la Bundeszentralamt für Steuern și în orice decizie de impunere."
+    t-wochen: "Un an are 52 de săptămâni și 12 luni. 52 împărțit la 12 este 4,33. Cine înmulțește doar cu patru uită patru săptămâni pe an."
+  spiel:
+    start: ["Pe vremuri, „Lustige Lohntüte” („Punguța veselă cu salariul”) era o corabie de pirați. Azi face excursii cu cafea și prăjituri. Toți au contract de muncă, iar azi e prima zi de salariu. Căpitanul Gesche are nevoie de cineva pentru cufărul cu aur: dumneavoastră! Dar atenție: în fața cufărului e o coadă lungă și nu oricine are voie să primească ceva."]
+    "jonte": ["Cineva strigă: „Hoții!” Este Jonte. Ține telefonul sus și tremură. Întrebați ce s-a întâmplat.", "În contract scrie brutto. După impozite și asigurări sociale rămâne netto. Firma nu păstrează reținerile, ci le trimite mai departe.", "Este brutto sau netto?"]
+    "kiste-jonte": ["Căpitanul Gesche așteaptă în cabină. Pe masă stă cufărul cu aur. În fața ușii e o coadă lungă.", "Din brutto se rețin impozitul pe salariu și asigurările de sănătate, pensie, îngrijire și șomaj. Asigurarea de accidente o plătește doar angajatorul.", "Îmi puteți explica această reținere, vă rog?"]
+    "rente": ["Amadou, cârmaciul, a văzut tot. Socotește pe degete și nu pare fericit.", "Asigurările sociale sunt obligatorii. Toți plătesc și toți primesc ajutor când sunt bolnavi, bătrâni, au nevoie de îngrijire sau nu au de lucru.", "Pentru ce este această contribuție?"]
+    "versicherungen": ["Nava stă lângă insula Klimperoog. Ngoc Anh stă pe plajă și are cinci întrebări și cinci cabluri.", "Fiecare asigurare are rolul ei. La accidente de muncă sau pe drumul spre muncă ajută asigurarea de accidente.", "Ce asigurare răspunde de asta?"]
+    "angebot": ["Un bărbat cu opt lanțuri de aur vine spre dumneavoastră. Miroase a parfum și a castravete.", "La fiecare sumă întrebați: pe lună sau pe an? 30.000 de euro pe an înseamnă, la douăsprezece salarii, 2.500 de euro pe lună.", "Este pe lună sau pe an?"]
+    "kiste-vroni": ["Vroni, bucătăreasa, a adus cufărul pe plajă. Nu are încredere în nimeni, doar în găluște.", "Impozitul bisericesc îl plătesc doar membrii: 8 la sută din impozitul pe salariu în Bavaria și Baden-Württemberg, în rest 9. Partea angajatorului o plătește firma în plus.", "Nu sunt membru al niciunei biserici. De ce apare aici impozit bisericesc?"]
+    "zweitjob": ["Seara e petrecere pe punte. Dar Zoltán, cel care coase pânzele, stă singur în colț.", "Al doilea loc de muncă are clasa de impozitare VI, de aceea reținerea e mare. Cu declarația fiscală, administrația financiară recalculează totul și adesea se primesc bani înapoi.", "Am două locuri de muncă și vreau să fac declarația fiscală."]
+    "eigene-kiste": ["Căpitanul Gesche pune cufărul chiar în mijlocul punții. De data asta scrie pe el numele dumneavoastră!", "Verificați în fiecare lună fluturașul: sunt corecte clasa de impozitare, copiii și biserica? Dacă nu, întrebați imediat.", "Ceva nu e corect pe fluturașul meu de salariu. Puteți verifica, vă rog?"]
+pl:
+  kurz:
+    - "Brutto to pensja z umowy o pracę, zanim cokolwiek zostanie potrącone."
+    - "Od niej odlicza się podatki i składki na ubezpieczenia społeczne."
+    - "To, co zostaje, to netto: pieniądze, które naprawdę trafiają na Państwa konto."
+    - "Brutto − potrącenia = Netto"
+    - "W ogłoszeniu o pracę prawie zawsze podane jest brutto. Proszę pytać: na miesiąc, na rok czy na godzinę?"
+    - "Proszę co miesiąc sprawdzać pasek wypłaty. Jeśli coś się nie zgadza, od razu zapytać w firmie."
+  plus:
+    t-tafel: "Towary też mają brutto i netto. Brutto to waga z opakowaniem. Netto to sama czekolada."
+    t-bismarck: "Ubezpieczenie zdrowotne dla robotników istnieje w Niemczech od 1883 roku. Było pierwszym na świecie, dla którego państwo uchwaliło ustawę."
+    t-tuete: "Dawniej pieniądze dawano gotówką w małej papierowej torebce: die Lohntüte. Niektóre żony czekały w dniu wypłaty przed fabryką, żeby torebka nie trafiła najpierw do knajpy."
+    t-kasse: "Jeśli Państwa kasa chorych podnosi składkę dodatkową, można zmienić kasę wcześniej niż zwykle. Proszę porównywać też świadczenia, nie tylko cenę."
+    t-steuerid: "Steuer-ID ma jedenaście cyfr i jest ważny przez całe życie. Jest w liście z Bundeszentralamt für Steuern i na każdej decyzji podatkowej."
+    t-wochen: "Rok ma 52 tygodnie i 12 miesięcy. 52 podzielić przez 12 to 4,33. Kto mnoży tylko przez cztery, zapomina o czterech tygodniach w roku."
+  spiel:
+    start: ["Kiedyś „Lustige Lohntüte” („Wesoła koperta z wypłatą”) była statkiem pirackim. Dziś organizuje wycieczki z kawą i ciastem. Wszyscy mają umowę o pracę, a dziś jest pierwszy dzień wypłaty. Kapitan Gesche szuka kogoś do skrzyni ze złotem: to Państwo! Ale uwaga: przed skrzynią stoi długa kolejka i nie każdy ma prawo coś dostać."]
+    "jonte": ["Ktoś krzyczy: „Złodzieje!” To Jonte. Trzyma w górze telefon i drży. Proszę zapytać, co się stało.", "W umowie jest brutto. Po podatkach i ubezpieczeniach społecznych zostaje netto. Firma nie zatrzymuje potrąceń, tylko przekazuje je dalej.", "Czy to jest brutto, czy netto?"]
+    "kiste-jonte": ["Kapitan Gesche czeka w kajucie. Na stole stoi skrzynia ze złotem. Przed drzwiami jest długa kolejka.", "Od brutto odlicza się podatek od wynagrodzenia oraz ubezpieczenie zdrowotne, emerytalne, pielęgnacyjne i na wypadek bezrobocia. Ubezpieczenie wypadkowe płaci tylko pracodawca.", "Czy może mi Pan/Pani wyjaśnić to potrącenie?"]
+    "rente": ["Amadou, sternik, wszystko widział. Liczy na palcach i nie wygląda na szczęśliwego.", "Ubezpieczenia społeczne są obowiązkowe. Wszyscy płacą i wszyscy dostają pomoc, gdy są chorzy, starzy, wymagają opieki lub nie mają pracy.", "Na co jest ta składka?"]
+    "versicherungen": ["Statek stoi przy wyspie Klimperoog. Ngoc Anh siedzi na plaży i ma pięć pytań i pięć kabli.", "Każde ubezpieczenie ma swoje zadanie. Przy wypadku w pracy lub w drodze do pracy pomaga ubezpieczenie wypadkowe.", "Które ubezpieczenie za to odpowiada?"]
+    "angebot": ["Podchodzi mężczyzna z ośmioma złotymi łańcuchami. Pachnie perfumami i ogórkiem.", "Przy każdej kwocie proszę pytać: na miesiąc czy na rok? 30 000 euro rocznie to przy dwunastu pensjach 2500 euro miesięcznie.", "Czy to na miesiąc, czy na rok?"]
+    "kiste-vroni": ["Vroni, kucharka, przyniosła skrzynię na plażę. Nie ufa nikomu, tylko knedlom.", "Podatek kościelny płacą tylko członkowie: 8 procent podatku od wynagrodzenia w Bawarii i Badenii-Wirtembergii, gdzie indziej 9. Część pracodawcy firma płaci dodatkowo.", "Nie należę do żadnego kościoła. Dlaczego jest tu podatek kościelny?"]
+    "zweitjob": ["Wieczorem na pokładzie jest zabawa. Ale Zoltán, który szyje żagle, siedzi sam w kącie.", "Druga praca ma klasę podatkową VI, dlatego potrącenie jest wysokie. Po zeznaniu podatkowym urząd skarbowy liczy wszystko od nowa i często zwraca pieniądze.", "Mam dwie prace i chcę złożyć zeznanie podatkowe."]
+    "eigene-kiste": ["Kapitan Gesche stawia skrzynię na środku pokładu. Tym razem jest na niej Państwa nazwisko!", "Proszę co miesiąc sprawdzać pasek wypłaty: czy zgadzają się klasa podatkowa, dzieci i kościół? Jeśli nie, od razu zapytać.", "Na moim pasku wypłaty coś się nie zgadza. Czy może to Pan/Pani sprawdzić?"]
+ku:
+  kurz:
+    - "Brutto meaşê di peymana kar de ye, berî ku tiştek jê were birîn."
+    - "Jê bac û heqê sîgorteya civakî têne birîn."
+    - "Ya ku dimîne netto ye: pereyê ku bi rastî tê ser hesabê we."
+    - "Brutto − birîn = Netto"
+    - "Di îlana kar de hema hertim brutto tê nivîsandin. Bipirsin: ji bo mehekê, salekê an saetekê?"
+    - "Her meh bordroya meaşê xwe kontrol bikin. Heke tiştek ne rast be, di cih de li şîrketê bipirsin."
+  plus:
+    t-tafel: "Brutto û nettoya malan jî heye. Brutto giranî bi paketê re ye. Netto tenê çîkolata ye."
+    t-bismarck: "Sîgorteya nexweşiyê ji bo karkeran li Almanyayê ji sala 1883 ve heye. Ew li cîhanê ya yekem bû ku dewletê ji bo wê qanûn derxist."
+    t-tuete: "Berê pere bi destan di torbeyekî kaxezî yê biçûk de dihat dayîn: die Lohntüte. Hin jinan roja meaş li ber fabrîkayê disekinîn, da ku torbe pêşî neçe meyxaneyê."
+    t-kasse: "Heke sîgorteya we ya nexweşiyê heqê zêde bilind bike, hûn dikarin ji asayî zûtir sîgorteyê biguherînin. Xizmetan jî bidin ber hev, ne tenê bihayê."
+    t-steuerid: "Steuer-ID yazdeh reqem e û heta dawiya jiyanê derbasdar e. Ew di nameya Bundeszentralamt für Steuern de û di her biryara bacê de ye."
+    t-wochen: "Di salekê de 52 hefte û 12 meh hene. 52 par 12 dibe 4,33. Yê ku tenê bi çaran zêde dike, di salê de çar hefteyan ji bîr dike."
+  spiel:
+    start: ["Berê «Lustige Lohntüte» (Torbeyê Meaş ê Kêfxweş) keştiya korsanan bû. Îro ew bi qehwe û kekan geştan dike. Peymana kar a her kesî heye, û îro yekem roja meaş e. Kaptan Gesche ji bo sindoqa zêr hewceyî kesekî ye: hûn! Lê hay ji xwe hebin: li ber sindoqê rêzeke dirêj heye, û ne her kes dikare tiştekî bigire."]
+    "jonte": ["Kesek diqîre: «Diz!» Ew Jonte ye. Telefona xwe bilind digire û dilerize. Bipirsin ka çi qewimiye.", "Di peymanê de brutto tê nivîsandin. Piştî bac û sîgorteya civakî netto dimîne. Şîrket birînan ji xwe re nahêle, ew wan dişîne cihên wan.", "Ev brutto ye an netto ye?"]
+    "kiste-jonte": ["Kaptan Gesche di kabînê de li benda we ye. Li ser maseyê sindoqa zêr heye. Li ber derî rêzeke dirêj heye.", "Ji brutto baca meaş û sîgorteyên nexweşî, teqawîdî, lênêrîn û bêkariyê têne birîn. Sîgorteya qezayê tenê kardêr dide.", "Hûn dikarin vê birînê ji min re şirove bikin?"]
+    "rente": ["Amadou, dûmenvan, her tişt dît. Ew bi tiliyên xwe dijmêre û ne kêfxweş xuya dike.", "Sîgorteya civakî mecbûrî ye. Her kes dide, û her kes alîkariyê distîne dema nexweş, pîr, hewceyî lênêrînê an bêkar be.", "Ev heq ji bo çi ye?"]
+    "versicherungen": ["Keştî li ber girava Klimperoog e. Ngoc Anh li peravê rûniştiye û pênc pirs û pênc kabloyên wê hene.", "Erka her sîgorteyê heye. Di qezaya li ser kar an di riya kar de sîgorteya qezayê alîkariyê dike.", "Kîjan sîgorte ji bo vê berpirsiyar e?"]
+    "angebot": ["Mêrekî bi heşt zincîrên zêr tê ba we. Bêhna parfûm û xiyar jê tê.", "Li ser her hejmarê bipirsin: ji bo mehekê an salekê? 30.000 euro di salê de, bi duwanzdeh meaşan, 2.500 euro di mehê de ye.", "Ev ji bo mehekê ye an salekê ye?"]
+    "kiste-vroni": ["Vroni, aşpêj, sindoq aniye peravê. Ew ji kesî bawer nake, ji bilî kutilkan.", "Baca dêrê tenê endam didin: li Bavyera û Baden-Württembergê ji sedî 8 ê baca meaş, li cihên din ji sedî 9. Para kardêr şîrket bi zêdeyî dide.", "Ez ne endamê ti dêrê me. Çima li vir baca dêrê heye?"]
+    "zweitjob": ["Êvarê li ser keştiyê şahî heye. Lê Zoltán, ê ku babetan didirû, bi tenê li quncikekî rûniştiye.", "Karê duyem di sinifa bacê ya VI de ye, ji ber vê birîn zêde ye. Bi beyannameya bacê daîreya bacê her tiştî ji nû ve hesab dike, û gelek caran pere vedigerin.", "Du karên min hene û ez dixwazim beyannameya bacê bidim."]
+    "eigene-kiste": ["Kaptan Gesche sindoqê datîne nîvê keştiyê. Vê carê navê we bi xwe li ser e!", "Her meh bordroya xwe kontrol bikin: sinifa bacê, zarok û dêr rast in? Heke na, di cih de bipirsin.", "Di bordroya min de tiştek ne rast e. Hûn dikarin wê kontrol bikin?"]

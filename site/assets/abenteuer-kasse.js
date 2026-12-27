@@ -30,7 +30,7 @@
   /** kasse: lohn, person (id, else the learner), zettel [facts], kommt [{wer (id in kasse.boten), was, sagt, betrag, recht, darum}], falsch [2 numbers] */
   window.abenteuerSpiele.kasse = (s, w) => {
     const z = w.stand(), bleibt = netto(s.lohn, s.kommt), wem = s.person ? w.person(s.person).name : w.held().name, mische = w.kern.mische || (x => x);
-    let nr = 0, drin = s.lohn, fehler = 0, kommt = performance.now(), geht = 0, fliegt = 0;
+    let nr = 0, offen = false, drin = s.lohn, fehler = 0, kommt = performance.now(), geht = 0, fliegt = 0;
     w.buehne.closest('.abenteuer').dataset.art = 'kasse';
     z.zeilen = [6, 8];
     z.eigenesBild = (g, t, b, h) => {
@@ -38,13 +38,13 @@
       KULISSE[s.kulisse](g, b, h, tisch);
       g.imageSmoothingEnabled = false;
       const wer = s.kommt[Math.min(nr, s.kommt.length - 1)];
-      if (nr < s.kommt.length) {
+      if (offen && nr < s.kommt.length) {
         const an = ruhig ? 1 : Math.min(1, (t - kommt) / 450), x = b * 0.78 + (1 - an) * b * 0.4 + (geht && !ruhig ? Math.min(1, (t - geht) / 450) * b * 0.5 : 0);
-        const bild = w.bilder.pose(w.kasse.boten[wer.wer].aussehen, { blick: 'an', gesicht: wer.recht ? 'laecheln' : 'breit', haende: geht ? 'offen' : 'geben', haltung: 'aufrecht', wippt: !ruhig && an < 1 ? Math.floor(t / 110) % 2 : 0 });
+        const bild = w.bilder.pose(w.kasse.boten[wer.wer].aussehen, { blick: 'an', gesicht: 'laecheln', haende: geht ? 'offen' : 'geben', haltung: 'aufrecht', wippt: !ruhig && an < 1 ? Math.floor(t / 110) % 2 : 0 });
         g.save(); g.translate(x, h * 0.97); g.scale(-1, 1); g.drawImage(bild, -17 * k, -52 * k, bild.width * k, bild.height * k); g.restore();
       }
       g.fillStyle = '#8b5e3c'; g.fillRect(0, tisch, b * 0.62, 5); g.fillStyle = '#7b4a2a'; g.fillRect(4, tisch + 5, b * 0.62 - 8, h); g.fillStyle = '#6b4228'; g.fillRect(4, tisch + 5, b * 0.62 - 8, 2);
-      const X = Math.round(b * 0.08), B = Math.round(b * 0.42), H = Math.round(h * 0.2), Y = tisch - H, breit = Math.floor((B - 12) / 7), voll = Math.round(s.lohn / 50), da = Math.round(drin / 50), reihen = Math.ceil(voll / breit);
+      const X = Math.round(b * 0.08), B = Math.round(Math.min(b * 0.42, h * 0.78)), H = Math.round(h * 0.2), Y = tisch - H, breit = Math.floor((B - 12) / 7), voll = Math.round(s.lohn / 50), da = Math.round(drin / 50), reihen = Math.ceil(voll / breit);
       g.fillStyle = '#4a2c18'; g.fillRect(X, Y - 4, B, 6);
       for (let i = 0; i < da; i++) {  // one coin on the heap stands for 50
         const r = Math.floor(i / breit), sp = i % breit, y = Y + 3 - Math.round(r * Math.min(4, h * 0.42 / reihen)), x = X + 6 + sp * 7 + (r % 2 ? 2 : 0);
@@ -58,7 +58,7 @@
     };
     const zeigeText = () => {  // on phones the picture stays in view (style.css); the text starts below it
       w.zeigeAlles();
-      const text = w.feld.querySelector('.ab-kiste'), verdeckt = w.buehne.getBoundingClientRect().bottom + 8 - (text ? text.getBoundingClientRect().top : Infinity);
+      const text = w.feld.querySelector('.ab-kiste, .ab-dialog, .ab-auftrag'), verdeckt = w.buehne.getBoundingClientRect().bottom + 8 - (text ? text.getBoundingClientRect().top : Infinity);
       if (getComputedStyle(w.buehne).position === 'sticky' && verdeckt > 0) window.scrollBy({ top: -verdeckt, behavior: 'instant' });
     };
     const kiste = () => {
@@ -74,7 +74,7 @@
       return e;
     };
     const rede = k => {
-      const wer = w.kasse.boten[k.wer], bild = w.bilder.portrait(wer.aussehen, k.recht ? 'neutral' : 'froh'), e = w.el('div', 'ab-dialog'), r = w.el('div', 'ab-rede');
+      const wer = w.kasse.boten[k.wer], bild = w.bilder.portrait(wer.aussehen, 'froh'), e = w.el('div', 'ab-dialog'), r = w.el('div', 'ab-rede');
       bild.className = 'ab-portrait'; bild.setAttribute('aria-hidden', 'true');
       const name = w.el('p', 'ab-name', wer.name);
       name.append(w.el('small', '', (nr + 1) + ' von ' + s.kommt.length));
@@ -85,7 +85,13 @@
     function frage() {
       const k = s.kommt[nr], steuer = w.el('p', 'ab-steuer');
       steuer.append(w.knopf('ab-knopf ab-zahlen', 'Auszahlen', () => antwort(true)), w.knopf('ab-knopf ab-ablehnen', 'Ablehnen', () => antwort(false)), w.ueberspringen(s));
-      w.setze(...(nr ? [] : [w.el('p', 'ab-auftrag', w.ersetze(s.frage))]), kiste(), rede(k), karte(), steuer);
+      w.setze(rede(k), karte(), steuer);
+      zeigeText();
+    }
+    function anfang() {
+      const steuer = w.el('p', 'ab-steuer');
+      steuer.append(w.knopf('ab-knopf ab-oeffnen', 'Kiste öffnen', () => { offen = true; kommt = performance.now(); frage(); }), w.ueberspringen(s));
+      w.setze(w.el('p', 'ab-auftrag', w.ersetze(s.frage)), kiste(), karte(), steuer);
       zeigeText();
     }
     function antwort(ja) {
@@ -121,6 +127,6 @@
       zeigeText();
     }
     w.modus('spiel');
-    frage();
+    anfang();
   };
 })();

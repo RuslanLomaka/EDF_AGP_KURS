@@ -1,0 +1,321 @@
+# The game "Zahltag auf der Lustigen Lohntüte" in the lesson brutto-und-netto (```abenteuer block): former pirates and their first pay slip.
+# Main kind of play: "art: kasse" (assets/abenteuer-kasse.js): who may take money from the chest (gross pay)? What is left is the net pay.
+# All people, the ship and the island are invented; one coin is one euro, the amounts follow the rules of 2026 as in the lesson.
+# Translations of auftrag, merke and satz are in brutto-und-netto.sprachen.yaml under the same scene ids.
+titel: "Zahltag auf der „Lustigen Lohntüte“"
+einleitung: "Früher war die „Lustige Lohntüte“ ein Piratenschiff. Heute macht sie Ausflugsfahrten mit Kaffee und Kuchen. Alle haben einen Arbeitsvertrag, und heute ist der erste Zahltag. Käpt’n Gesche braucht jemanden für die Goldkiste: Sie! Aber Vorsicht: Vor der Kiste steht eine lange Schlange, und nicht jeder darf etwas bekommen."
+ende:
+  titel: "Alle haben ihr Netto. Niemand wurde ausgeraubt."
+  ort: "auf dem Schiff"
+  alle: "Sie haben alle Geheimnisse gefunden. Die Ente nickt Ihnen zu. Für einen Papagei ist das ein großes Lob."
+  spaeter: "Einen Monat später …"
+  epilog:
+    - {szene: jonte, gut: "Jonte prüft jetzt jede Abrechnung. Auch die von anderen. Auch die Speisekarte.", sonst: "Jonte sucht noch immer die Diebe. Er hat die Ente im Verdacht."}
+    - {szene: kiste-vroni, gut: "Vroni hat in ihrer Abrechnung nur acht Prozent Kirchensteuer gefunden. Aus Freude gibt es seitdem jeden Tag Knödel.", sonst: "Vroni musste zweimal nachfragen. Jetzt stimmt ihre Abrechnung. Die Knödel sind noch ein bisschen hart."}
+    - {szene: zweitjob, gut: "Zoltán hat eine Steuererklärung gemacht und Geld zurückbekommen. Er hat davon ein neues Segel gekauft. Für seine Badewanne.", sonst: "Zoltán hat seine Steuererklärung in ein Segel eingenäht. Leider ist es jetzt auf hoher See."}
+    - {szene: eigene-kiste, gut: "Und Sie, {vorname}? Sie haben die Kiste im Griff. Auf Ihrer Tür steht jetzt „Lohnbüro“. Darunter hat jemand geschrieben: „Bitte keine Papageien“.", sonst: "Und Sie, {vorname}? Sie bleiben an der Kiste und rechnen jeden Monat ein bisschen schneller."}
+    - {aufgaben: 3, gut: "Tante Irmtraud fährt jetzt jeden Sonntag mit. Ihr Gebiss hat einen eigenen Platz in der Kajüte, mit Meerblick."}
+stufen:
+  - {ab: 0, name: "Landratte", text: "Brutto, netto, backbord, steuerbord: Das schaukelt noch alles ein bisschen."}
+  - {ab: 6, name: "Leichtmatrose", text: "Sie erkennen schon viele Schwindler. Ein paar Münzen sind noch über Bord gegangen."}
+  - {ab: 11, name: "Schatzmeister", text: "Bei Ihnen bekommt nur, wer etwas bekommen darf. Die Mannschaft schläft wieder ruhig."}
+  - {ab: 15, name: "Schwindlerschreck", text: "Kein falscher Taler hat die Kiste verlassen. Sogar das Finanzamt winkt freundlich."}
+helden:
+  - {name: "Aylin Korkmaz", vorname: "Aylin", anrede: "Frau Korkmaz", aussehen: {haut: "#e2b48c", haar: "#2b1d24", frisur: lang, hemd: "#0f766e", hose: "#39406b"}}
+  - {name: "Pavel Dvořák", vorname: "Pavel", anrede: "Herr Dvořák", aussehen: {haut: "#f3cdb4", haar: "#8a5a32", frisur: kurz, brille: true, hemd: "#b91c1c", hose: "#2f3550"}}
+  - {name: "Ngozi Eze", vorname: "Ngozi", anrede: "Frau Eze", aussehen: {haut: "#6f452c", haar: "#1b1720", frisur: locken, hemd: "#f59e0b", hose: "#3e4354"}}
+  - {name: "Henrik Brandt", vorname: "Henrik", anrede: "Herr Brandt", aussehen: {haut: "#f6d5bb", haar: "#d8a441", frisur: glatze, bart: true, hemd: "#1d4ed8", hose: "#4a3527"}}
+kasse:
+  boten:
+    finanzamt: {name: "Frau Pfennig vom Finanzamt", aussehen: {haut: "#f1c9a5", haar: "#6b7280", frisur: dutt, brille: true, hemd: "#ffffff", hose: "#1f2937", jacke: "#374151"}}
+    kranken: {name: "Dr. Pflaster, Krankenversicherung", aussehen: {haut: "#8d5a3a", haar: "#1f1a24", frisur: kurz, bart: true, hemd: "#ffffff", hose: "#0e7490", jacke: "#f3f4f6"}}
+    rente: {name: "Opa Alfons, Rentenversicherung", aussehen: {haut: "#f4dcc6", haar: "#e5e7eb", frisur: glatze, bart: true, brille: true, hemd: "#a16207", hose: "#4b5563"}}
+    pflege: {name: "Schwester Bibiana, Pflegeversicherung", aussehen: {haut: "#d9a982", haar: "#3a2430", frisur: tuch, hemd: "#60a5fa", hose: "#1e3a8a"}}
+    arbeit: {name: "Herr Jobst, Arbeitslosenversicherung", aussehen: {haut: "#eec3a0", haar: "#b5702c", frisur: locken, hemd: "#dc2626", hose: "#1f2937"}}
+    handy: {name: "Silvio Funkloch, Handyladen", aussehen: {haut: "#e8bd95", haar: "#111827", frisur: lang, hemd: "#ec4899", hose: "#111827"}}
+    unfall: {name: "Hubertus Huppala, Unfallversicherung", aussehen: {haut: "#f3cdb4", haar: "#c2410c", frisur: kurz, hut: helm, hemd: "#fb923c", hose: "#475569"}}
+    kirche: {name: "Bruder Balduin, für die Kirchensteuer", aussehen: {haut: "#f1cbaa", haar: "#7b4a2a", frisur: glatze, hemd: "#6b4a2f", hose: "#6b4a2f", jacke: "#5a3d27"}}
+    schreiber: {name: "Kasimir Kniff, Schreiber der Reederei", aussehen: {haut: "#f4dcc6", haar: "#1f2937", frisur: kurz, brille: true, hemd: "#a78bfa", hose: "#312e81", jacke: "#4c1d95"}}
+orte:
+  schiff:
+    titel: "An Deck der „Lustigen Lohntüte“"
+    wann: "Am Morgen, 8:00 Uhr"
+    jahreszeit: sommer
+    start: [10, 7]
+    tiere:
+      - {art: ente, von: [4, 8], bis: [8, 8], name: "Frau Schnatter, die Schiffsente", text: "Piraten brauchen einen Papagei. Es war nur noch eine Ente da. Niemand hat es ihr gesagt."}
+    karte:
+      - "333333333333333333333333"
+      - "344444444444444444333333"
+      - "34oooooooooooooooo443333"
+      - "34oOOooooooooooooooo4333"
+      - "34oooooooooooooooooo4333"
+      - "34oooo5ooooooo5ooooo4333"
+      - "34oooooooooooooooooo4333"
+      - "34oooooooooooooooooo4333"
+      - "34uoooooooooooooOo443333"
+      - "344444444444444444433333"
+      - "333333333333333333333333"
+      - "333333333333333333333333"
+  kajuete:
+    titel: "In der Kajüte"
+    wann: "Zahltag, 9:00 Uhr"
+    start: [9, 9]
+    farben: {mauer: "#3a2417", wand: "#9a6b43", boden: "#b9854f"}
+    karte:
+      - "####################"
+      - "#WFWWFWWNWWWFWWFWWW#"
+      - "#R................R#"
+      - "#...77......G......#"
+      - "#..................#"
+      - "#......MMM.........#"
+      - "#..................#"
+      - "#..............tt..#"
+      - "#P.............tt..#"
+      - "#..................#"
+      - "#########DD#########"
+  insel:
+    titel: "Die Insel Klimperoog"
+    wann: "Mittagspause, 12:00 Uhr"
+    jahreszeit: sommer
+    farben: {fassade: "#f0b47a"}
+    start: [10, 9]
+    karte:
+      - "333333333333333333333333"
+      - "33333gggggggggggggg33333"
+      - "3333g6gXXXXXgggggg6g3333"
+      - "333gggAXXXXXAggggggg3333"
+      - "333ggggEfdfEgggccccgg333"
+      - "33hhhhhhhhhhhhhhhhhhh333"
+      - "33hhhhhhhhhhhhhhhhhhhh33"
+      - "33h6hhhhhhhhhhhhhhh6hh33"
+      - "333hhhiihhhhhhhhhhhhh333"
+      - "33333hhhhhhhhhhhhhh33333"
+      - "3333333333oo333333333333"
+      - "3333333333oo333333333333"
+  fest:
+    titel: "Das Fest an Deck"
+    wann: "Am Abend, 19:00 Uhr"
+    jahreszeit: sommer
+    licht: abend
+    start: [10, 7]
+    karte:
+      - "333333333333333333333333"
+      - "344444444444444444333333"
+      - "34oooooooooooooooo443333"
+      - "34oooooooooooooooooo4333"
+      - "34oooooooooooooooooo4333"
+      - "34oooo5ooooooo5ooooo4333"
+      - "34oooooooooooooooooo4333"
+      - "34oooooooooooooooooo4333"
+      - "34BBoooooooooooo7o443333"
+      - "344444444444444444433333"
+      - "333333333333333333333333"
+      - "333333333333333333333333"
+personen:
+  - {id: jonte, name: "Jonte", rolle: "putzt das Deck, 24 Jahre, erster richtiger Job", ort: schiff, steht: [9, 4], treff: [10, 4], blick: rechts, aussehen: {haut: "#f6d5bb", haar: "#e0b24f", frisur: locken, hemd: "#2563eb", hose: "#e5e7eb"}, nebenbei: ["„Früher haben wir den Schatz einfach geteilt“, sagt Jonte. „Das war weniger Papier. Aber auch keine Krankenversicherung.“", "Jonte putzt eine Stelle. Die Ente läuft darüber. Jonte putzt die Stelle."]}
+  - {id: leif, name: "Leif Ankersen", rolle: "Ausguck, sieht alles, nur nicht nah", ort: schiff, steht: [17, 6], treff: [16, 6], blick: links, aussehen: {haut: "#eec3a0", haar: "#c2410c", frisur: lang, bart: true, hemd: "#15803d", hose: "#4a3527"}, nebenbei: ["„Land in Sicht!“, ruft Leif. „Ach nein. Das ist mein Daumen.“", "„Ich habe Höhenangst“, sagt Leif leise. „Darum mache ich den Ausguck von unten.“"]}
+  - {id: gesche, name: "Käpt’n Gesche Donner", rolle: "Kapitänin, brüllt nur aus Gewohnheit", ort: kajuete, steht: [8, 4], treff: [9, 4], blick: rechts, aussehen: {haut: "#f1c9a5", haar: "#9ca3af", frisur: lang, hut: kapitaen, hemd: "#ffffff", hose: "#1f2937", jacke: "#7f1d1d"}, nebenbei: ["„Früher haben wir Schiffe überfallen“, sagt Käpt’n Gesche. „Heute überfallen uns die Formulare.“", "„Alle Mann an Deck!“, brüllt Käpt’n Gesche. Dann leiser: „Und alle Frauen. Und die Ente.“"]}
+  - {id: amadou, name: "Amadou Sarr", rolle: "Steuermann, 28 Jahre", ort: kajuete, steht: [14, 5], treff: [13, 5], blick: links, aussehen: {haut: "#5f3a26", haar: "#17131b", frisur: kurz, hemd: "#eab308", hose: "#1e3a8a"}, nebenbei: ["„Ich bin Steuermann“, sagt Amadou. „Mit Steuern habe ich nichts zu tun. Dachte ich.“", "„Links ist backbord“, sagt Amadou. „Glaube ich. Bis jetzt hat es immer geklappt.“"]}
+  - {id: anh, name: "Bui Ngoc Anh", rolle: "Maschinistin, repariert alles mit einem Löffel", ort: insel, steht: [5, 6], treff: [6, 6], blick: rechts, aussehen: {haut: "#efc79c", haar: "#17131b", frisur: dutt, hemd: "#475569", hose: "#334155"}, nebenbei: ["„Der Motor macht klick, klick, klong“, sagt Ngoc Anh. „Klick ist gut. Klong ist teuer.“", "„Mit diesem Löffel habe ich schon drei Schiffe repariert“, sagt sie. „Und eine Suppe.“"]}
+  - {id: estrela, name: "Dona Estrela", rolle: "verkauft Kokosnüsse und Gerüchte", ort: insel, steht: [17, 5], treff: [16, 5], blick: links, aussehen: {haut: "#8d5a3a", haar: "#d1d5db", frisur: tuch, hemd: "#db2777", hose: "#7c2d12"}, nebenbei: ["„Eine Kokosnuss kostet drei Euro“, sagt Dona Estrela. „Das ist brutto. Netto bleibt mir der Strohhalm.“", "„Haben Sie gehört?“, flüstert sie. „Auf dem Schiff gibt es eine Ente, die spricht.“ Es ist nicht wahr. Aber es ist schön."]}
+  - {id: rico, name: "Rico Glitzer", rolle: "Kapitän der „Goldenen Gurke“", ort: insel, steht: [11, 6], treff: [12, 6], blick: rechts, aussehen: {haut: "#e8bd95", haar: "#1f2937", frisur: lang, bart: true, hemd: "#facc15", hose: "#111827", jacke: "#6d28d9"}, nebenbei: ["Rico trägt acht goldene Ketten. Sie klappern, wenn er atmet.", "„Meine Yacht ist die größte im Hafen“, sagt Rico. „Der Hafen hat zwei Plätze.“"]}
+  - {id: vroni, name: "Vroni Huber", rolle: "Köchin, aus Passau in Bayern", ort: insel, steht: [15, 8], treff: [14, 8], blick: links, aussehen: {haut: "#f6d5bb", haar: "#b45309", frisur: dutt, hemd: "#16a34a", hose: "#ffffff", jacke: "#ffffff"}, nebenbei: ["„Auf See gibt es Knödel“, sagt Vroni. „Sie schwimmen. Falls etwas passiert.“", "„Ich habe Fisch gekauft“, sagt Vroni. „Auf einer Insel. Wir haben ein Schiff. Fragen Sie nicht.“"]}
+  - {id: zoltan, name: "Zoltán Varga", rolle: "näht Segel, abends auch Hochzeitskleider", ort: fest, steht: [4, 4], treff: [5, 4], blick: rechts, aussehen: {haut: "#eec3a0", haar: "#4b5563", frisur: kurz, bart: true, brille: true, hemd: "#7c3aed", hose: "#1f2937"}, nebenbei: ["„Ein Segel und ein Hochzeitskleid sind fast gleich“, sagt Zoltán. „Beides weiß, beides teuer. Nur mit dem Segel kommt man zurück.“", "Zoltán hat eine Nadel im Mund. Sie verstehen kein Wort, aber er lacht."]}
+  - {id: irmtraud, name: "Tante Irmtraud", rolle: "Passagierin, 84 Jahre, seekrank seit 1961", ort: fest, steht: [17, 7], treff: [16, 7], blick: links, aussehen: {haut: "#f4dcc6", haar: "#f3f4f6", frisur: locken, brille: true, hemd: "#a78bfa", hose: "#6b7280"}, nebenbei: ["„Ich habe 45 Jahre in die Rentenversicherung eingezahlt“, sagt Tante Irmtraud. „Jetzt zahlt sie. Und ich fahre Schiff!“", "„Der Kuchen ist weich“, sagt sie. „Das ist heute sehr wichtig.“"]}
+nebenaufgaben:
+  - id: fernrohr
+    von: leif
+    titel: "Leifs Fernrohr"
+    bitte: "„Mein Fernrohr ist weg“, sagt Leif. „Ohne Fernrohr sehe ich nur bis zur Ente. Ich hatte es heute früh bei den Kisten vorne links.“"
+    wartet: "„Ich würde ja selbst suchen“, sagt Leif. „Aber dafür brauche ich mein Fernrohr.“"
+    ding: "Ein Fernrohr"
+    bild: lupe
+    bei: [2, 4]
+    fund: "Das Fernrohr liegt neben den Kisten. Sie schauen kurz hindurch und sehen ein riesiges, böses Auge. Es ist die Ente. Bringen Sie Leif das Fernrohr."
+    dank: "„Danke!“, ruft Leif und schaut hindurch. „Land in Sicht! Diesmal wirklich. Es ist sehr nah. Es ist … zu nah!“"
+  - id: brief
+    von: estrela
+    an: irmtraud
+    titel: "Ein Brief für das Schiff"
+    bitte: "„Dieser Brief ist für eine Dame auf Ihrem Schiff“, sagt Dona Estrela. „Er riecht nach Rosen. Ich habe ihn natürlich nicht gelesen. Er ist von einem Heinz. Bitte geben Sie ihn heute Abend Tante Irmtraud.“"
+    wartet: "„Der arme Heinz“, sagt Dona Estrela. „Ich meine: Ich weiß von nichts.“"
+    ding: "Ein Brief, der nach Rosen riecht"
+    bild: brief
+    dank: "Tante Irmtraud liest und wird rot. „Der Heinz!“, sagt sie. „1961 hat er versprochen, dass er schreibt. Na, besser spät als nie.“"
+  - id: gebiss
+    von: irmtraud
+    titel: "Das verschwundene Gebiss"
+    bitte: "„Junger Mensch“, flüstert Tante Irmtraud, „mein Gebiss ist weg. Es war in einem kleinen Paket. Ich war vorhin ganz hinten, dort links oben an der Reling. Da ging es mir nicht so gut.“"
+    wartet: "„Links oben an der Reling“, sagt Tante Irmtraud. „Bitte fragen Sie nicht, warum.“"
+    ding: "Ein kleines Paket"
+    bild: paket
+    bei: [2, 2]
+    fund: "Das Paket liegt direkt an der Reling. Es klappert. Sie machen es lieber nicht auf. Bringen Sie es Tante Irmtraud."
+    dank: "„Gott fei Dank!“, sagt Tante Irmtraud. Dann dreht sie sich um. „Gott sei Dank! Und jetzt: der harte Keks!“"
+entdeckungen:
+  - {ort: schiff, bei: [2, 8], name: "Das Tau", text: "Auf dem Tau liegt ein Zettel: „Bitte nicht als Hängematte benutzen. Das gilt auch für dich, Leif.“"}
+  - {ort: schiff, bei: [16, 8], name: "Ein Fass", text: "Früher war hier Rum. Heute steht darauf: „Apfelschorle, für Kinder, 0,2 Liter = 2,50 Euro“."}
+  - {ort: kajuete, bei: [8, 1], name: "Der Aushang", text: "Eine alte Piratenregel: „Wer den rechten Arm verliert, bekommt 600 Silbermünzen.“ So etwas gab es wirklich! Manche Piraten hatten schon vor 350 Jahren eine Art Unfallversicherung."}
+  - {ort: kajuete, bei: [15, 7], name: "Die Seekarte", text: "Ein rotes Kreuz zeigt den Schatz. Daneben hat jemand geschrieben: „Schon gefunden. Schon versteuert.“"}
+  - {ort: insel, bei: [9, 4], name: "Die Hütte", text: "An der Tür steht: „Finanzamt Klimperoog. Öffnungszeiten: bei Ebbe.“"}
+  - {ort: insel, bei: [19, 7], name: "Die Palme", text: "In den Baum hat jemand geritzt: „Brutto + Netto = große Liebe“. Mathematisch ist das falsch. Aber schön."}
+  - {ort: fest, bei: [2, 8], name: "Die Torte", text: "Auf der Torte steht „Brutto“. Vroni schneidet sie an. Kranke, Alte und Arbeitslose bekommen zuerst ein Stück. Der Rest heißt „Netto“."}
+szenen:
+  - id: jonte
+    bei: jonte
+    uhr: "8:00"
+    auftrag: "Jemand ruft: „Diebe!“ Es ist Jonte. Er hält sein Handy hoch und zittert. Fragen Sie, was passiert ist."
+    text: "„Ich wurde ausgeraubt!“, ruft Jonte. „In meinem Vertrag stehen 2.500 Euro. Auf dem Konto sind nur 1.768! Wo sind meine 732 Euro? Es war bestimmt ein Pirat. Oder die Ente.“"
+    antworten:
+      - {punkte: 2, text: "Keine Diebe! 2.500 ist Ihr Brutto. Davon gehen Steuern und Sozialversicherung ab. Der Rest ist netto.", wirkung: "„Brutto und Netto“, sagt Jonte. „Ich dachte, das sind zwei Matrosen.“ Er steckt den Besen wieder weg. Die Ente ist sichtbar erleichtert."}
+      - {punkte: 1, text: "Das ist normal. Die Firma behält immer ein bisschen.", wirkung: "„Die Firma?“, ruft Jonte. „Käpt’n Gesche hat meine 732 Euro?“ Nicht ganz: Die Firma behält nichts. Sie schickt das Geld weiter, an das Finanzamt und die Versicherungen."}
+      - {punkte: 0, text: "Diebe! Alle Mann an die Kanonen!", wirkung: "Es macht BUMM. Zum Glück war in der Kanone nur Konfetti vom Kinderfest. Käpt’n Gesche steht in der Tür. „Wer“, fragt sie leise, „war das?“"}
+    tipp: "Welche Zahl steht im Vertrag, und welche kommt auf das Konto?"
+    merke: "Im Vertrag steht das Brutto. Nach Steuern und Sozialversicherung bleibt das Netto. Die Firma behält die Abzüge nicht, sie schickt sie weiter."
+    satz: "Ist das brutto oder netto?"
+  - id: kiste-jonte
+    bei: gesche
+    person: jonte
+    uhr: "9:00"
+    art: kasse
+    kulisse: kajuete
+    auftrag: "Käpt’n Gesche wartet in der Kajüte. Auf dem Tisch steht die Goldkiste. Vor der Tür steht eine lange Schlange."
+    text: "„Jonte glaubt mir nicht“, sagt Käpt’n Gesche. „Also packen wir seine 2.500 Münzen in die Kiste, und alle holen sich ihren Teil. Aber passen Sie auf: Seit es hier Gold gibt, kommen auch Schwindler!“"
+    frage: "Wer darf etwas von Jontes Brutto bekommen? Lesen Sie die Karte und entscheiden Sie."
+    lohn: 2500
+    zettel: ["24 Jahre", "ledig", "keine Kinder", "in keiner Kirche", "Steuerklasse I"]
+    kommt:
+      - {wer: finanzamt, was: "Lohnsteuer, Klasse I", betrag: 187, recht: true, sagt: "„Guten Morgen, Finanzamt. Keine Angst, ich beiße nicht. Ich rechne nur.“", darum: "Jonte ist ledig, also passt Klasse I. Die Lohnsteuer geht direkt vom Brutto an das Finanzamt."}
+      - {wer: handy, was: "Handyvertrag", betrag: 30, recht: false, sagt: "„Hallihallo! Jontes neues Handy, 30 Euro im Monat. Das ziehen wir doch gleich hier ab, oder?“", darum: "Verträge bezahlt Jonte selbst, von seinem Netto."}
+      - {wer: kranken, was: "Krankenversicherung", betrag: 219, recht: true, sagt: "„Letzte Woche ist Jonte auf der Seife ausgerutscht. Raten Sie, wer den Arzt bezahlt hat.“", darum: "Die Krankenversicherung gehört zur Sozialversicherung. Ungefähr die gleiche Summe zahlt die Firma dazu."}
+      - {wer: rente, was: "Rentenversicherung", betrag: 233, recht: true, sagt: "„Moin! In 43 Jahren bekommt der Junge Rente. Dann braucht er weniger Seife und mehr Kuchen.“", darum: "Die Rentenversicherung ist der größte Beitrag. Dafür gibt es später Rente."}
+      - {wer: unfall, was: "Unfallversicherung", betrag: 40, recht: false, sagt: "„Huppala! Unfallversicherung. Unfälle auf der Arbeit, sehr wichtig! 40 Münzen, bitte.“", darum: "Wichtig ist sie wirklich. Aber die Unfallversicherung zahlt der Arbeitgeber allein."}
+      - {wer: pflege, was: "Pflegeversicherung, mit Zuschlag für Kinderlose", betrag: 60, recht: true, sagt: "„Ich komme für die Pflegeversicherung. Jonte hat keine Kinder, darum ist es ein bisschen mehr.“", darum: "Jonte ist 24 und hat keine Kinder. Ab 23 Jahren zahlt man dann einen kleinen Zuschlag."}
+      - {wer: arbeit, was: "Arbeitslosenversicherung", betrag: 33, recht: true, sagt: "„33 Münzen für die Arbeitslosenversicherung. Ich hoffe, er braucht sie nie.“", darum: "Wer arbeitet, zahlt ein. Verliert Jonte den Job, kann er Arbeitslosengeld bekommen."}
+    falsch: [1738, 1868]
+    fertig: "Jonte zählt nach. Zweimal. „1.768“, sagt er. „Genau wie auf meinem Konto. Dann hat ja niemand geklaut!“"
+    wirkung:
+      - "Käpt’n Gesche schaut in die Kiste. „Hier war wohl Tag der offenen Tür“, sagt sie. Sie holt die falschen Leute persönlich zurück. An den Ohren."
+      - "„Fast richtig“, sagt Käpt’n Gesche. „Silvio Funkloch wollte gerade eine Yacht kaufen. Jetzt nicht mehr.“"
+      - "„Donnerwetter!“, brüllt Käpt’n Gesche. Das ist ein Lob. Alle Fenster wackeln."
+    tipp: "Vom Brutto gehen nur Steuern und Sozialversicherung ab. Private Verträge nicht. Und wer zahlt die Unfallversicherung?"
+    merke: "Vom Brutto gehen Lohnsteuer, Kranken-, Renten-, Pflege- und Arbeitslosenversicherung ab. Die Unfallversicherung zahlt der Arbeitgeber allein."
+    satz: "Können Sie mir diesen Abzug bitte erklären?"
+  - id: rente
+    bei: amadou
+    uhr: "9:45"
+    auftrag: "Amadou, der Steuermann, hat alles gesehen. Er rechnet auf seiner Hand und sieht nicht glücklich aus."
+    text: "„Ich bin 28 und kerngesund“, sagt Amadou. „Ich zahle für Kranke, für Alte und für Leute ohne Arbeit. Und was bekomme ich? Kann ich das nicht einfach kündigen?“"
+    antworten:
+      - {punkte: 2, text: "Nein, das ist Pflicht. Heute helfen Sie anderen. Wenn Sie krank, alt oder ohne Arbeit sind, helfen die anderen Ihnen.", wirkung: "Amadou denkt nach. „Wie bei uns im Sturm“, sagt er. „Alle ziehen am Seil. Auch der, der gerade nicht nass ist.“ Er lächelt und fährt fast gegen die Insel."}
+      - {punkte: 1, text: "Nein, das ist leider Pflicht. Da kann man nichts machen.", wirkung: "„Hm“, sagt Amadou. „Pflicht ist kein schöner Grund.“ Stimmt. Es gibt einen besseren: Wenn er krank wird oder die Arbeit verliert, hilft ihm die Versicherung."}
+      - {punkte: 0, text: "Klar! Schreiben Sie einfach: „Ich werde nie alt.“", wirkung: "Amadou schreibt es auf. Drei Tage später kommt die Antwort: „Sehr geehrter Herr Sarr, wir gratulieren. Leider brauchen wir einen Beweis. Bitte melden Sie sich in 60 Jahren.“"}
+    tipp: "Für wen ist das Geld heute, und für wen ist es vielleicht morgen?"
+    merke: "Die Sozialversicherung ist Pflicht. Alle zahlen ein, und alle bekommen Hilfe, wenn sie krank, alt, pflegebedürftig oder arbeitslos sind."
+    satz: "Wofür ist dieser Beitrag?"
+  - id: versicherungen
+    bei: anh
+    uhr: "12:00"
+    art: verbinden
+    auftrag: "Das Schiff liegt an der Insel Klimperoog. Ngoc Anh sitzt am Strand und hat fünf Fragen und fünf Kabel."
+    text: "„Bei Maschinen weiß ich: rotes Kabel an rotes Kabel“, sagt Ngoc Anh. „Aber bei Versicherungen? Mein Knie, mein Opa, mein Vetter … Wer hilft wem? Verbinden Sie das bitte, bevor es raucht.“"
+    frage: "Wer hilft in welchem Fall? Verbinden Sie."
+    fertig: "Alles ist richtig verbunden. Irgendwo auf dem Schiff geht ein Licht an. Ngoc Anh sagt, das war Absicht."
+    paare:
+      - ["Zahnschmerzen, ab zum Zahnarzt", "Krankenversicherung"]
+      - ["Opa ist 70 und arbeitet nicht mehr", "Rentenversicherung"]
+      - ["Oma kann sich nicht mehr allein anziehen", "Pflegeversicherung"]
+      - ["Der Vetter hat den Job verloren", "Arbeitslosenversicherung"]
+      - ["Auf dem Weg zur Arbeit vom Rad gefallen", "Unfallversicherung"]
+    wirkung:
+      - "Es raucht. Der Opa bekommt Arbeitslosengeld und der Zahnarzt eine Rente. Ngoc Anh holt den Löffel und fängt noch einmal an."
+      - "„Ein Kabel war falsch, aber nichts ist explodiert“, sagt Ngoc Anh. „Auf diesem Schiff ist das ein guter Tag.“"
+      - "„Perfekt!“, sagt Ngoc Anh. „Wollen Sie bei mir im Maschinenraum anfangen? Sie bekommen einen eigenen Löffel.“"
+    tipp: "Der Weg zur Arbeit gehört zur Arbeit. Welche Versicherung ist dann zuständig?"
+    merke: "Jede Versicherung hat ihre Aufgabe. Bei Unfällen auf der Arbeit oder auf dem Weg dorthin hilft die Unfallversicherung."
+    satz: "Welche Versicherung ist dafür zuständig?"
+  - id: angebot
+    bei: rico
+    uhr: "12:30"
+    auftrag: "Ein Mann mit acht goldenen Ketten kommt auf Sie zu. Er riecht nach Parfüm und nach Gurke."
+    text: "„Rico Glitzer, von der Goldenen Gurke!“, sagt er. „Bei Gesche bekommen Sie 2.500? Haha! Bei mir steht im Vertrag: 30.000! Dreißig-tau-send! Unterschreiben Sie hier, hier und auf meinem Arm.“"
+    antworten:
+      - {punkte: 2, text: "30.000 im Jahr? Das sind 2.500 im Monat. Genau so viel habe ich schon.", wirkung: "Rico lacht nicht mehr. „Sie sind die erste Person, die das merkt“, sagt er. „Alle anderen unterschreiben auf dem Arm.“ Eine Kette fällt ab. Sie ist aus Schokolade."}
+      - {punkte: 1, text: "Klingt gut. Ich frage erst zu Hause und überlege es mir.", wirkung: "„Überlegen ist gut“, sagt Dona Estrela hinter Ihnen. „Rechnen ist besser. 30.000 geteilt durch zwölf …“ Rico hustet sehr laut."}
+      - {punkte: 0, text: "Dreißigtausend! Wo ist der Stift?", wirkung: "Sie unterschreiben. Der erste Monat bringt 2.500 brutto, genau wie vorher. Aber jetzt putzen Sie Gurken. Zum Glück war der Arm nass, und die Unterschrift ist weg."}
+    tipp: "Eine große Zahl. Aber für welche Zeit? Rechnen Sie: geteilt durch zwölf."
+    merke: "Fragen Sie bei jeder Zahl: pro Monat oder pro Jahr? 30.000 Euro im Jahr sind bei zwölf Gehältern 2.500 Euro im Monat."
+    satz: "Ist das pro Monat oder pro Jahr?"
+  - id: kiste-vroni
+    bei: vroni
+    person: vroni
+    uhr: "13:00"
+    art: kasse
+    kulisse: insel
+    auftrag: "Vroni, die Köchin, hat die Kiste mit an den Strand gebracht. Sie traut niemandem, außer Knödeln."
+    text: "„Bei mir ist alles anders als beim Jonte“, sagt Vroni. „Ich bin in der Kirche, und ich komme aus Bayern! Mein Brutto ist 3.000. Und ich sage Ihnen: Die Schwindler sind heute auch schlauer.“"
+    frage: "Wer darf etwas von Vronis Brutto bekommen? Bei ihr ist manches anders."
+    lohn: 3000
+    zettel: ["38 Jahre", "ledig", "keine Kinder", "in der Kirche", "wohnt in Bayern", "Steuerklasse I"]
+    kommt:
+      - {wer: finanzamt, was: "Lohnsteuer, Klasse I", betrag: 293, recht: true, sagt: "„Schon wieder ich“, sagt Frau Pfennig. „Vroni verdient mehr als Jonte. Darum ist auch die Steuer höher.“", darum: "Wer mehr verdient, zahlt auch prozentual mehr Lohnsteuer: bei Jonte rund 7 Prozent, bei Vroni rund 10."}
+      - {wer: kirche, was: "Kirchensteuer, 9 % der Lohnsteuer", betrag: 26, recht: false, sagt: "„Friede sei mit Ihnen. Neun Prozent, wie überall im Land.“", darum: "Nicht überall! In Bayern und Baden-Württemberg sind es nur 8 Prozent. Vroni wohnt in Bayern."}
+      - {wer: rente, was: "Rentenversicherung", betrag: 279, recht: true, sagt: "„Moin! 279 Münzen. Und haben Sie auch noch einen Knödel?“", darum: "Der Beitrag zur Rente gilt für alle Arbeitnehmer. Der Knödel ist freiwillig."}
+      - {wer: schreiber, was: "Anteil der Firma an der Sozialversicherung", betrag: 634, recht: false, sagt: "„Käpt’n Gesche muss auch Beiträge zahlen. 634! Das nehmen wir einfach aus Vronis Kiste, ja?“", darum: "Den Teil des Arbeitgebers zahlt die Firma zusätzlich. Er wird nie vom Gehalt abgezogen."}
+      - {wer: kirche, was: "Kirchensteuer, 8 % der Lohnsteuer", betrag: 23, recht: true, sagt: "„Friede sei mit Ihnen, ich bin es noch einmal. Ich habe neu gerechnet: acht Prozent.“", darum: "Jetzt stimmt es: Vroni ist in der Kirche und wohnt in Bayern, also 8 Prozent von 293."}
+      - {wer: pflege, was: "Pflegeversicherung, mit Zuschlag für Kinderlose", betrag: 72, recht: true, sagt: "„Vroni hat keine Kinder. Also bitte wieder mit dem kleinen Zuschlag.“", darum: "Richtig: 38 Jahre, keine Kinder, also mit Zuschlag."}
+      - {wer: kranken, was: "Krankenversicherung", betrag: 263, recht: true, sagt: "„Zu viele Knödel, zu wenig Gemüse. Ich komme sicher wieder. 263 Münzen, bitte.“", darum: "Auch Vroni ist gesetzlich krankenversichert. Ihr Teil wird vom Brutto abgezogen."}
+      - {wer: arbeit, was: "Arbeitslosenversicherung", betrag: 39, recht: true, sagt: "„39 Münzen. Köchinnen finden schnell Arbeit. Aber sicher ist sicher.“", darum: "Alle vier Sozialversicherungen gehören dazu, auch wenn der Job sicher aussieht."}
+    falsch: [2005, 2131]
+    fertig: "„2.031“, sagt Vroni. „Damit komme ich gut durch den Monat. Und mit den Knödeln sowieso.“"
+    wirkung:
+      - "Vroni schaut in die leere Kiste. Dann schaut sie Kasimir Kniff an. Dann holt sie das große Nudelholz. Kurz danach ist alles Geld wieder da."
+      - "„Passt schon“, sagt Vroni. Das ist in Bayern ein großes Lob. Kasimir Kniff versteckt sich noch hinter der Palme."
+      - "„Sauber!“, ruft Vroni. Sie bekommen drei Knödel. Sie wiegen zusammen zwei Kilo, brutto wie netto."
+    tipp: "Lesen Sie die Karte: Kirche? Bundesland? Und wer zahlt den Teil der Firma?"
+    merke: "Kirchensteuer zahlen nur Mitglieder: 8 Prozent der Lohnsteuer in Bayern und Baden-Württemberg, sonst 9. Den Teil des Arbeitgebers zahlt die Firma zusätzlich."
+    satz: "Ich bin in keiner Kirche. Warum steht hier Kirchensteuer?"
+  - id: zweitjob
+    bei: zoltan
+    uhr: "19:00"
+    auftrag: "Am Abend gibt es ein Fest an Deck. Zoltán, der Segelmacher, sitzt aber allein in der Ecke."
+    text: "„Tagsüber nähe ich Segel, da habe ich Klasse I“, sagt Zoltán. „Abends nähe ich noch bei Brautmoden Schön. Dort ziehen sie sehr viel Steuer ab, viel mehr als hier! Das ist doch ein Fehler, oder?“"
+    antworten:
+      - {punkte: 2, text: "Nein, der zweite Job hat Klasse VI. Machen Sie eine Steuererklärung. War es zu viel, bekommen Sie Geld zurück.", wirkung: "„Zurück?“, fragt Zoltán. Er lässt vor Freude die Nadel fallen. Alle an Deck tanzen jetzt sehr vorsichtig."}
+      - {punkte: 1, text: "Nein, das ist richtig. Beim zweiten Job ist das eben so.", wirkung: "„Schade“, sagt Zoltán und seufzt. Ihre Antwort stimmt, aber das Beste fehlt: Mit der Steuererklärung wird am Ende vom Jahr alles neu gerechnet."}
+      - {punkte: 0, text: "Erzählen Sie dem Finanzamt einfach nichts vom zweiten Job.", wirkung: "Hinter Ihnen räuspert sich jemand. Es ist Frau Pfennig. Sie trägt einen Partyhut. „Ich habe Feierabend“, sagt sie. „Ich habe das nicht gehört. Aber morgen um acht höre ich wieder sehr gut.“"}
+    tipp: "Welche Steuerklasse gibt es nur für einen zweiten Job? Und was macht man am Ende des Jahres?"
+    merke: "Der zweite Job hat Steuerklasse VI, darum ist der Abzug hoch. Mit der Steuererklärung rechnet das Finanzamt alles neu, und oft gibt es Geld zurück."
+    satz: "Ich habe zwei Jobs und möchte eine Steuererklärung machen."
+  - id: eigene-kiste
+    bei: gesche
+    ort: fest
+    plaetze: {gesche: [11, 3], jonte: [8, 7]}
+    treff: [12, 3]
+    uhr: "20:00"
+    art: kasse
+    kulisse: deck
+    auftrag: "Käpt’n Gesche stellt die Kiste mitten auf das Deck. Diesmal steht Ihr eigener Name darauf!"
+    text: "„So, {anrede}“, sagt Käpt’n Gesche. „Jetzt kommt Ihre Kiste: 2.800 brutto! Für heute sind Sie verheiratet und haben zwei Kinder. Das steht auf Ihrer Karte. Passen Sie gut auf. Diesmal ist es Ihr Geld!“"
+    frage: "Wer darf etwas von Ihrem Brutto bekommen? Lesen Sie zuerst Ihre Karte."
+    lohn: 2800
+    zettel: ["35 Jahre", "verheiratet", "zwei Kinder, 3 und 6 Jahre", "in keiner Kirche", "Steuerklasse IV", "nur ein Job"]
+    kommt:
+      - {wer: finanzamt, was: "Lohnsteuer, Klasse VI", betrag: 620, recht: false, sagt: "„Hicks. Ich habe zwei Gläser Apfelschorle getrunken. Klasse … sechs? 620 Münzen, bitte.“", darum: "Klasse VI ist für einen zweiten Job. Sie haben nur einen, und auf Ihrer Karte steht Klasse IV."}
+      - {wer: rente, was: "Rentenversicherung", betrag: 260, recht: true, sagt: "„Moin! Schönes Fest. 260 Münzen, dann tanze ich weiter.“", darum: "Den Beitrag zur Rente zahlen alle Arbeitnehmer, mit und ohne Kinder."}
+      - {wer: pflege, was: "Pflegeversicherung, für Eltern mit zwei Kindern", betrag: 43, recht: true, sagt: "„Zwei Kinder? Wie schön! Dann ist mein Beitrag für Sie kleiner.“", darum: "Mit Kindern gibt es keinen Zuschlag. Ab dem zweiten Kind unter 25 Jahren wird es sogar noch weniger."}
+      - {wer: kirche, was: "Kirchensteuer, 9 % der Lohnsteuer", betrag: 23, recht: false, sagt: "„Friede sei mit Ihnen. Diesmal wirklich neun Prozent. Ich habe es dreimal gerechnet.“", darum: "Richtig gerechnet, aber falsche Person: Auf Ihrer Karte steht „in keiner Kirche“."}
+      - {wer: finanzamt, was: "Lohnsteuer, Klasse IV", betrag: 256, recht: true, sagt: "„Verzeihung! Ich hatte die Karte falsch herum. Klasse IV, 256 Münzen.“", darum: "Jetzt stimmt es: verheiratet, Klasse IV."}
+      - {wer: kranken, was: "Krankenversicherung", betrag: 245, recht: true, sagt: "„Ihre Kinder sind übrigens kostenlos mitversichert. 245 Münzen, bitte.“", darum: "In der gesetzlichen Krankenversicherung sind Kinder meistens kostenlos mitversichert."}
+      - {wer: schreiber, was: "Zuschlag für Kinderlose", betrag: 17, recht: false, sagt: "„Nur 17 kleine Münzen. Alle anderen haben den Zuschlag heute auch bezahlt!“", darum: "Jonte und Vroni haben keine Kinder. Sie haben zwei, also zahlen Sie diesen Zuschlag nicht."}
+      - {wer: arbeit, was: "Arbeitslosenversicherung", betrag: 36, recht: true, sagt: "„Zum Schluss noch ich: 36 Münzen. Danach gibt es Torte.“", darum: "Das ist die letzte der vier Sozialversicherungen auf Ihrer Abrechnung."}
+    falsch: [1937, 1860]
+    fertig: "Auf Ihrem Zettel steht jetzt: 1.960 netto. Käpt’n Gesche gibt Ihnen die Hand. Ihre Hand tut danach ein bisschen weh."
+    wirkung:
+      - "In der Kiste liegt nur noch ein Knopf. „Morgen gehen wir zusammen ins Lohnbüro“, sagt Käpt’n Gesche. „Mit der ganzen Mannschaft. Das beeindruckt.“"
+      - "„Gut gemacht“, sagt Käpt’n Gesche. „Nur einmal hat Kniff Sie fast gekriegt. Prüfen Sie jeden Monat, dann merken Sie es sofort.“"
+      - "„Dreimal hoch für {anrede}!“, brüllt Käpt’n Gesche. Die Ente ruft auch etwas. Es klingt fast wie „Netto“."
+    tipp: "Vergleichen Sie jede Forderung mit Ihrer Karte: Klasse, Kinder, Kirche, Zahl der Jobs."
+    merke: "Prüfen Sie jeden Monat Ihre Abrechnung: Stimmen Steuerklasse, Kinder und Kirche? Wenn nicht, fragen Sie sofort nach."
+    satz: "In meiner Abrechnung stimmt etwas nicht. Können Sie das bitte prüfen?"
