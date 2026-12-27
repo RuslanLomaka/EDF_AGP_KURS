@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Eine Abmahnung hat drei Teile. 1: Beschreiben – Am 5. Mai kamen Sie um 8:40 Uhr statt um 8:00 Uhr. 2: Kritisieren – Damit haben Sie Ihre Pflicht verletzt. 3: Warnen – Beim nächsten Mal droht die Kündigung. Fehlt ein Teil, ist die Abmahnung meistens unwirksam.</title>
+<rect width="400" height="400" fill="#ffffff"/>
+<text x="200" y="32" font-size="20" fill="#1f4e79" text-anchor="middle" font-weight="700">Drei Teile einer Abmahnung</text>
+<rect x="14" y="48" width="372" height="292" rx="8" fill="#fbfaf5" stroke="#5b6672" stroke-width="2"/>
+<text x="32" y="76" font-size="17" fill="#1d232b" font-weight="700">Abmahnung</text>
+<line x1="32" y1="86" x2="368" y2="86" stroke="#c9d0da" stroke-width="2"/>
+<g>
+<rect x="26" y="96" width="348" height="74" rx="8" fill="#e6eef6"/><circle cx="50" cy="133" r="15" fill="#1f4e79"/><text x="50" y="139" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<text x="78" y="117" font-size="16" fill="#1f4e79" font-weight="700">Beschreiben</text><text x="78" y="138" font-size="15.5" fill="#1d232b">„Am 5. Mai kamen Sie um 8:40 Uhr</text><text x="78" y="158" font-size="15.5" fill="#1d232b">statt um 8:00 Uhr.“</text>
+<rect x="26" y="178" width="348" height="74" rx="8" fill="#fff3d6"/><circle cx="50" cy="215" r="15" fill="#8a5a00"/><text x="50" y="221" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<text x="78" y="199" font-size="16" fill="#8a5a00" font-weight="700">Kritisieren</text><text x="78" y="220" font-size="15.5" fill="#1d232b">„Damit haben Sie Ihre Pflicht</text><text x="78" y="240" font-size="15.5" fill="#1d232b">aus dem Vertrag verletzt.“</text>
+<rect x="26" y="260" width="348" height="74" rx="8" fill="#fbe6e4"/><circle cx="50" cy="297" r="15" fill="#b3261e"/><text x="50" y="303" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<text x="78" y="281" font-size="16" fill="#b3261e" font-weight="700">Warnen</text><text x="78" y="302" font-size="15.5" fill="#1d232b">„Beim nächsten Mal droht</text><text x="78" y="322" font-size="15.5" fill="#1d232b">die Kündigung.“</text>
+</g>
+<text x="200" y="368" font-size="16" fill="#1d232b" text-anchor="middle">Fehlt ein Teil, ist die Abmahnung</text>
+<text x="200" y="388" font-size="16" fill="#1d232b" text-anchor="middle">meistens <tspan font-weight="700">unwirksam</tspan>.</text>
+</svg>

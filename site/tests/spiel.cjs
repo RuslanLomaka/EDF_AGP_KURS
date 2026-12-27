@@ -198,6 +198,18 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
       await feld.locator('.ab-summe').filter({ hasText: String(netto).replace(/(\d{3})$/, '.$1') }).click();
       await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
     },
+    /** Decides every case with one mistake (the first), and always takes the exact sentence. */
+    pfiff: async s => {
+      await feld.locator('.ab-anpfiff').click();
+      for (const [i, f] of s.faelle.entries()) {
+        await feld.locator('.ab-zeige-' + (i ? f.karte : f.karte === 'gelb' ? 'rot' : 'gelb')).click();
+        await feld.locator('.ab-naechste').click();
+        if (!f.saetze) continue;
+        await feld.locator('.ab-satzwahl').filter({ hasText: f.saetze[0] }).click();
+        await feld.locator('.ab-naechste').click();
+      }
+      await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
+    },
     verbinden: async s => {
       for (const [a, b] of s.paare) {
         await feld.locator('.ab-klemme.ab-l').filter({ hasText: a }).first().click();

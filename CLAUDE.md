@@ -296,7 +296,9 @@ runs it, `abenteuer-bilder.js` draws, `abenteuer-spiele.js` holds the tasks betw
   `krank-im-job` (hard: a ghost train at the fair where the ghosts are ill; three rounds of the defence game
   against red rumours about sick leave, five talks, side quests, epilogue), `kuendigung-einfach-erklaert` (hard: a grand hotel by the sea whose hasty
   director dismisses everybody in one day; three letters to check and stamp, wire the reasons, four talks, side quests, epilogue), `kuendigungsschutz` (hard: a Wild West park
-  whose boss dismisses the player; catch the lawful reasons, collect the papers, then a dice duel at noon at the labour court, side quests, four endings).
+  whose boss dismisses the player; catch the lawful reasons, collect the papers, then a dice duel at noon at the labour court, side quests, four endings),
+  `abmahnung` (hard: a football club on the day of its final; the learner is the referee for the staff in three rounds, each harder: no card, yellow or red, wire the
+  floodlight, four talks, side quests, epilogue).
 
 How it is written: a ` ```abenteuer ` block holds one line,
 `datei: <slug>.abenteuer.yaml`; the file next to the article holds the content, `abenteuer_html` in `build.py` checks it.
@@ -355,6 +357,12 @@ How it is written: a ` ```abenteuer ` block holds one line,
   one `gut: true`): how to say it to the paymaster. `kulisse`: hoehle, lager. The build checks that the bag never holds more than what is right. One mistake still
   gives two points, two or three give one. Rules are tested in `assets/abrechnen.test.js`. Map tiles of the Stone Age: `%` cliff, `?` mouth of a cave, `!` cave wall
   with paintings, `=` tent, `+` campfire, `&` mammoth skull, `@` boulder; `tiere` also has a `mammut`; `farben.stein` makes `_` the floor of a cave.
+- `art: pfiff` (`abenteuer-pfiff.js`): the referee. For each of the 5 to 10 `faelle` (`wer`, `was`, `darum`) the learner shows no card, yellow (warning) or red
+  (dismissal possible). `thema` names the kind of mistake (missing = no breach of duty), `schwer: true` a very serious one, `vorbei: true` one that already got its card;
+  `karte` (keine, gelb, rot) must agree with them, the build checks it. Yellow cards go into a notebook (`notiz`; cards from before: `heft` with `wer`, `thema`, `was`): only a similar
+  mistake after a warning is red. Optional after yellow: `saetze`, three sentences for the letter, the exact one first, and `satzdarum`. `fertig`: the last text. `kulisse`: rasen,
+  kabine, flutlicht. `team` at the top of the file holds name, `rolle` and looks of the people. One mistake still gives two points, two or three give one. Rules are tested in
+  `assets/pfiff.test.js`. Map tiles: `(` pitch, `)` white line on it, `/` stand with fans, `|` goal.
 - `ende.enden`: several endings (`titel`, `text`, `tipp`, `szene` + `punkte`, `geholfen` = side quests); the first that fits is shown,
   the last one has no condition.
 - `nebenaufgaben`: side quests (blue "?" over a person): somebody who is not the person of the scene asks for help, a thing is found or carried, thanks.

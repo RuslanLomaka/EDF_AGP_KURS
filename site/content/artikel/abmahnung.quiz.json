@@ -240,6 +240,30 @@
           "url": "https://www.gesetze-im-internet.de/bgb/__314.html"
         }
       ]
+    },
+    {
+      "question": "Ihre Firma gibt Ihnen eine Abmahnung und einen Stift. Müssen Sie unterschreiben?",
+      "answers": [
+        {
+          "text": "Nein – Sie können auch nur den Empfang bestätigen",
+          "correct": true
+        },
+        {
+          "text": "Ja, sonst dürfen Sie sich später nicht mehr wehren",
+          "correct": false
+        },
+        {
+          "text": "Ja, erst mit Ihrer Unterschrift ist die Abmahnung gültig",
+          "correct": false
+        }
+      ],
+      "explanation": "Sie können dazuschreiben: „Empfang bestätigt. Inhaltlich nicht anerkannt.“",
+      "sources": [
+        {
+          "title": "Arbeitskammer des Saarlandes: Abmahnung",
+          "url": "https://www.arbeitskammer.de/themenportale/arbeits-und-sozialrechtsberatung-fuer-ak-mitglieder/arbeits-und-sozialrechtliche-faqs/abmahnung/"
+        }
+      ]
     }
   ]
 }

@@ -114,6 +114,7 @@ Zwei Fälle haben eigene Regeln:
 ::: ergaenzung
 - Sagt der Betriebsrat innerhalb einer Woche **nichts**, gilt das so, als hätte er **zugestimmt**.
 - Mehr zum Schutz vor Kündigungen lesen Sie in der Lektion [Kündigungsschutz](/artikel/kuendigungsschutz/).
+- Auch bei einer **Abmahnung** hilft der Betriebsrat: Ein Mitglied kann Sie begleiten, wenn Sie Ihre Personalakte ansehen. Mehr dazu in der Lektion [Abmahnung im Job](/artikel/abmahnung/#reaktion).
 :::
 
 ## Ist ein Betriebsrat Pflicht? {#pflicht}
