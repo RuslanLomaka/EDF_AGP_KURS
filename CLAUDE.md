@@ -294,7 +294,8 @@ runs it, `abenteuer-bilder.js` draws, `abenteuer-spiele.js` holds the tasks betw
   talks, side quests, epilogue), `arbeitsvertrag-und-lohnabrechnung` (hard: a family firm in the Stone Age that pays with shells; three paydays on a
   balance scale, each harder and one of them right as it is, side quests, epilogue),
   `krank-im-job` (hard: a ghost train at the fair where the ghosts are ill; three rounds of the defence game
-  against red rumours about sick leave, five talks, side quests, epilogue).
+  against red rumours about sick leave, five talks, side quests, epilogue), `kuendigung-einfach-erklaert` (hard: a grand hotel by the sea whose hasty
+  director dismisses everybody in one day; three letters to check and stamp, wire the reasons, four talks, side quests, epilogue).
 
 How it is written: a ` ```abenteuer ` block holds one line,
 `datei: <slug>.abenteuer.yaml`; the file next to the article holds the content, `abenteuer_html` in `build.py` checks it.
@@ -316,7 +317,7 @@ How it is written: a ` ```abenteuer ` block holds one line,
 - `art: akte` (`abenteuer-akte.js`): a case file. The player marks suspicious lines of a message or advert, checks the firm and stamps it
   ECHT or FAKE. The scene has `kopf`, `echt` (true or false), 4 to 9 `zeilen` (`text`, `grund`, `spur: true` for a trace), 2 to 4
   `wege` (`name`, `fund`), of which only `zeit` can be used, and `loesung`. Two points need the right stamp, one check and at most
-  one line wrong or missed. Rules are tested in `assets/akte.test.js`.
+  one line wrong or missed. `brief: true` makes it a letter from a firm: mark the mistakes, stamps IN ORDNUNG and FEHLER. Rules are tested in `assets/akte.test.js`.
 - `art: wuerfeln` (`abenteuer-wuerfel.js`): rounds against somebody with a die of 20. Each of the 3 to 7 `runden` has `sagt`, three
   `wege` (`text`, `kraft`: mut, geduld or ordnung, `gut`: 2 right, 1 possible, 0 wrong; the better the answer, the lower the number
   needed), `hilft` (things from the backpack), `klappt`, `daneben` and `darum` (the reason, always shown). `kulisse`: wald, fluss, burg, zirkus;

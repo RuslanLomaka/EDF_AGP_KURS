@@ -809,7 +809,13 @@ karten:
         for t in ("Spur: Zeile 1. – Grund 1.", "Anrufen: Niemand da.", "Stempel: FAKE. Es fehlt die Firma."):
             self.assertIn(t, html[html.index("ab-textfassung"):])
         self.site.cleanup()
-        for anders, fehler in ((dict(zeit=3), "how many of the 'wege'"), (dict(echt="nein"), "needs 'echt'"), (dict(zeilen=akte["zeilen"][:3]), "'zeilen' needs 4 to 9"),
+        self.spiel(szenen=[self.SPIEL["szenen"][0], {**akte, "brief": True}])  # a letter from a firm: other stamps
+        self.site.build(True)
+        html = self.seite("artikel/demo-artikel")
+        for t in ("Fehler: Zeile 1. – Grund 1.", "Stempel: FEHLER. Es fehlt die Firma."):
+            self.assertIn(t, html[html.index("ab-textfassung"):])
+        self.site.cleanup()
+        for anders, fehler in ((dict(zeit=3), "how many of the 'wege'"), (dict(brief="ja"), "'brief' can only be true"), (dict(echt="nein"), "needs 'echt'"), (dict(zeilen=akte["zeilen"][:3]), "'zeilen' needs 4 to 9"),
                                (dict(loesung=""), "'loesung'")):
             self.spiel(szenen=[self.SPIEL["szenen"][0], {**akte, **anders}])
             r = self.site.build(False)

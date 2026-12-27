@@ -1,0 +1,331 @@
+# The game "Der eilige Direktor" in the lesson kuendigung-einfach-erklaert (```abenteuer block): a grand hotel by the sea, one spring day.
+# Main kind of play: case files with letters (art: akte, brief: true). Every date counts from 12 April, the day of the story.
+# All people are invented. Translations of auftrag, merke and satz: kuendigung-einfach-erklaert.sprachen.yaml.
+titel: "Der eilige Direktor"
+einleitung: "Das Grand Hotel Morgenröte am Meer hat einen neuen Direktor. Siegfried Sausewind macht alles schnell: Er isst schnell, er redet schnell, und heute, am 12. April, kündigt er schnell fast allen. Per Lautsprecher, per Handy und mit Briefen voller Fehler. Sie haben Ihren ersten Tag im Personalbüro. Auf Ihrem Tisch liegen zwei Stempel und ein Buch mit Gesetzen. Es geht los!"
+ende:
+  titel: "Feierabend im Grand Hotel"
+  ort: "im Grand Hotel am Meer"
+  alle: "Sie haben alle Geheimnisse gefunden. Das Hotel hat 112 Zimmer, und jetzt kennen Sie sogar das ohne Tür."
+  spaeter: "Drei Monate später …"
+  epilog:
+    - {szene: zettel, gut: "Radek kocht wieder. Seine Suppe heißt jetzt „Ungültige Kündigung“. Sie ist sehr heiß und sehr beliebt.", sonst: "Radek kocht noch, aber neben dem Herd liegt sein Handy. Jedes Mal, wenn es brummt, salzt er zweimal."}
+    - {szene: brief, gut: "Henning hat sich rechtzeitig gemeldet und eine neue Stelle gefunden: im Botanischen Garten. Seine Tomaten sind umgezogen. Mit Namensschildern.", sonst: "Henning sucht noch. Er hat jetzt Beratung und schon zwei Gespräche. Die Tomaten drücken ihm die Daumen."}
+    - {szene: schutz, gut: "Dunja hat ein Baby und ihren Job. Das Baby schläft nur ein, wenn jemand § 17 Mutterschutzgesetz vorliest.", sonst: "Dunja hat ihren Job behalten, aber erst nach drei Briefen. Sie hat sie alle aufgehoben, in einem Ordner mit Blumen."}
+    - {szene: eile, gut: "Und Sie, {vorname}? Sie leiten jetzt das Personalbüro. Direktor Sausewind klopft jedes Mal an und fragt: „Haben Sie kurz Zeit? Oder lang?“", sonst: "Und Sie, {vorname}? Sie lesen jetzt alles zweimal, bevor Sie unterschreiben. Sogar die Geburtstagskarten."}
+    - {aufgaben: 3, gut: "Frau Fiorella, Tilda und Juna haben Ihnen eine Muschelkette gebastelt. Frau Fiorella singt dazu. Es dauert vier Stunden."}
+stufen:
+  - {ab: 0, name: "Praktikant", text: "Der Direktor war schneller als Sie. Lesen Sie den Text noch einmal, ganz in Ruhe."}
+  - {ab: 6, name: "Prüfer", text: "Viele Fehler finden Sie schon. Bei den Fristen lohnt sich ein zweiter Blick."}
+  - {ab: 11, name: "Briefprüfer", text: "Form, Frist und Grund: Ihnen entgeht fast nichts mehr."}
+  - {ab: 15, name: "Stempelprofi", text: "Kein Brief kommt an Ihnen vorbei. Der Direktor übt jetzt heimlich Ihre Unterschrift. Nein, seine eigene!"}
+helden:
+  - {name: "Camila Rojas", vorname: "Camila", anrede: "Frau Rojas", aussehen: {haut: "#d9a67c", haar: "#2a1c22", frisur: lang, hemd: "#0f766e", hose: "#2f3550"}}
+  - {name: "Farid Azizi", vorname: "Farid", anrede: "Herr Azizi", aussehen: {haut: "#d3a07a", haar: "#1f1a24", frisur: kurz, brille: true, hemd: "#b45309", hose: "#39406b"}}
+  - {name: "Merle Thomsen", vorname: "Merle", anrede: "Frau Thomsen", aussehen: {haut: "#f6d5bb", haar: "#b5502c", frisur: locken, hemd: "#7c3aed", hose: "#3e4354"}}
+  - {name: "Chidi Okonkwo", vorname: "Chidi", anrede: "Herr Okonkwo", aussehen: {haut: "#6b4327", haar: "#17131c", frisur: kurz, bart: true, hemd: "#0369a1", hose: "#4a3527"}}
+orte:
+  halle:
+    titel: "Die Hotelhalle"
+    wann: "Am 12. April, 8 Uhr"
+    start: [11, 9]
+    farben: {mauer: "#5b2333", wand: "#d9b36a", boden: "#a8623f"}
+    karte:
+      - "########################"
+      - "#WFWWFWWWWUWWWWNWWFWWFW#"
+      - "#P..ccccc.......l..d..P#"
+      - "#......................#"
+      - "#......................#"
+      - "#..P...........SS......#"
+      - "#..............tt..P...#"
+      - "#V.....................#"
+      - "#......................#"
+      - "#P....................P#"
+      - "###########D############"
+  kueche:
+    titel: "Die Hotelküche"
+    wann: "Um 10 Uhr"
+    start: [9, 7]
+    farben: {wand: "#dfe8ea", mauer: "#475569"}
+    karte:
+      - "####################"
+      - "#WFWWUWWWWNWWWWFWWW#"
+      - "#QQKKKKK......KK.RR#"
+      - "#,,,,,,,,,,,,,,,,,,#"
+      - "#,,,,,,,,,,,,,,,,,,#"
+      - "#,,,,ttt,,,,,,,,,,,#"
+      - "#O,,,,,,,,,,,,,,,,P#"
+      - "#,,,,,,,,,,,,,,,,,,#"
+      - "#########D##########"
+  garten:
+    titel: "Der Hotelgarten am Meer"
+    wann: "Am Mittag"
+    jahreszeit: fruehling
+    start: [11, 9]
+    farben: {fassade: "#f0dcc0"}
+    tiere:
+      - {art: ente, von: [7, 7], bis: [11, 7], name: "Herzog, die Ente", text: "Die Ente wohnt seit neun Jahren in Zimmer 12. Sie bezahlt nicht, aber sie beschwert sich auch nie."}
+    karte:
+      - "gggXXXXXXXXXXXXXXXXXXggg"
+      - "gAgEfEfEfEEdEEfEfEfEfgAg"
+      - "ggggggggggghgggggggggggg"
+      - "g6gjjjggggghggggjjjgg6gg"
+      - "ggggggggggghgggggggggggg"
+      - "hhhhhhhhhhhhhhhhhhhhhhhh"
+      - "gg~~~ggggiggigggggggLggg"
+      - "gg~~~ggggggggggggggggggg"
+      - "g6gggggAggggggggAgggg6gg"
+      - "gggggggggggggggggggggggg"
+      - "333333333333333333333333"
+      - "333333333333333333333333"
+  buero:
+    titel: "Das Personalbüro"
+    wann: "Am Nachmittag"
+    start: [8, 8]
+    farben: {mauer: "#3f3a5a", wand: "#8fb3b0"}
+    karte:
+      - "##################"
+      - "#WFWWNWWUWWFWWWFW#"
+      - "#RR.MM......MM.RR#"
+      - "#...S.......S....#"
+      - "#................#"
+      - "#................#"
+      - "#P...............#"
+      - "#C..............G#"
+      - "#................#"
+      - "########D#########"
+personen:
+  - {id: zeynep, name: "Zeynep Kurt", rolle: "arbeitet am Empfang", ort: halle, steht: [6, 4], treff: [7, 4], blick: rechts, aussehen: {haut: "#e2b48c", haar: "#3a2430", frisur: dutt, hemd: "#9f1239", hose: "#1f2937"}, nebenbei: ["„Ein Gast wollte Meerblick“, sagt Zeynep. „Ich habe ihm eine Postkarte ins Fenster geklebt. Fünf Sterne!“"]}
+  - {id: pit, name: "Pit Krögers", rolle: "fährt den Aufzug", ort: halle, steht: [18, 4], treff: [17, 4], blick: links, aussehen: {haut: "#f3cdb4", haar: "#c2703d", frisur: kurz, hemd: "#b91c1c", hose: "#1e3a5f", jacke: "#7f1d1d"}, nebenbei: ["„In meinem Beruf geht es ständig auf und ab“, sagt Pit. Er sagt es jedem Gast. Seit 14 Jahren."]}
+  - {id: fiorella, name: "Fiorella Bellini", rolle: "Opernsängerin, wohnt in Zimmer 77", ort: halle, steht: [14, 7], treff: [13, 7], blick: links, aussehen: {haut: "#f1c9a5", haar: "#f3f4f6", frisur: locken, hemd: "#6d28d9", hose: "#4b2e63"}, nebenbei: ["„Gestern habe ich in der Badewanne gesungen“, sagt Frau Fiorella. „Die Feuerwehr war begeistert.“"]}
+  - {id: radek, name: "Radek Novotný", rolle: "Koch, seit einem Jahr im Hotel", ort: kueche, steht: [5, 4], treff: [6, 4], blick: rechts, aussehen: {haut: "#f3cdb4", haar: "#4b3a2f", frisur: glatze, bart: true, hemd: "#f8fafc", hose: "#334155"}, nebenbei: ["„Der Direktor isst Suppe mit der Gabel“, sagt Radek. „Das geht schneller, sagt er. Er hat immer noch Hunger.“"]}
+  - {id: wen, name: "Wen Zhang", rolle: "Kellner, seit neun Jahren im Hotel", ort: kueche, steht: [12, 4], treff: [12, 5], blick: unten, aussehen: {haut: "#eec39a", haar: "#1b1720", frisur: kurz, hemd: "#1f2937", hose: "#111827"}, nebenbei: ["„Ich kann elf Teller tragen“, sagt Wen. „Zehn sicher. Der elfte entscheidet selbst.“"]}
+  - {id: tilda, name: "Tilda Quast", rolle: "spült und weiß alles", ort: kueche, steht: [16, 4], treff: [16, 5], blick: unten, aussehen: {haut: "#e8bd95", haar: "#9ca3af", frisur: dutt, brille: true, hemd: "#0ea5e9", hose: "#475569"}, nebenbei: ["„Am Teller sehe ich, wie es den Gästen geht“, sagt Tilda. „Zimmer 30 ist verliebt. Er hat nichts gegessen.“"]}
+  - {id: henning, name: "Henning Moor", rolle: "Gärtner, seit drei Jahren im Hotel", ort: garten, steht: [14, 4], treff: [13, 4], blick: links, aussehen: {haut: "#f0c8a8", haar: "#d9a441", frisur: kurz, bart: true, hut: spitz, hemd: "#4d7c0f", hose: "#5d3a22"}, nebenbei: ["„Ich rede mit den Tomaten“, sagt Henning. „Sie werden rot. Ich glaube, sie mögen mich.“"]}
+  - {id: asha, name: "Asha Verma", rolle: "Bademeisterin am Strand", ort: garten, steht: [18, 9], treff: [17, 9], blick: links, aussehen: {haut: "#b97a50", haar: "#1b1720", frisur: lang, hemd: "#ef4444", hose: "#fbbf24"}, nebenbei: ["„Im April schwimmt hier nur eine Person“, sagt Asha. „Frau Fiorella. Sie singt dabei. Darum schwimmt hier nur eine Person.“"]}
+  - {id: juna, name: "Juna", rolle: "macht Ferien, ist acht Jahre alt", ort: garten, steht: [6, 4], treff: [7, 4], blick: rechts, aussehen: {haut: "#7a4e31", haar: "#1b1720", frisur: locken, hemd: "#facc15", hose: "#2563eb", klein: true}, nebenbei: ["„Der Direktor hat meine Sandburg gekündigt“, sagt Juna. „Mündlich! Sie steht noch.“"]}
+  - {id: dunja, name: "Dunja Marić", rolle: "Chefin vom Zimmerservice, seit elf Jahren im Hotel", ort: buero, steht: [5, 5], treff: [6, 5], blick: rechts, aussehen: {haut: "#eec3a0", haar: "#6b4a2f", frisur: lang, hemd: "#ec4899", hose: "#334155"}, nebenbei: ["„Ich falte Handtücher zu Schwänen“, sagt Dunja. „Heute wurden es Krokodile. Ich war wütend.“"]}
+  - {id: sausewind, name: "Siegfried Sausewind", rolle: "neuer Direktor, hat es eilig", ort: buero, steht: [12, 5], treff: [11, 5], blick: links, aussehen: {haut: "#f6d5bb", haar: "#374151", frisur: kurz, brille: true, hemd: "#e5e7eb", hose: "#1f2937", jacke: "#1d4ed8"}, nebenbei: ["„Guten Tag und auf Wiedersehen“, sagt der Direktor. So spart er ein Gespräch."]}
+nebenaufgaben:
+  - id: handschuh
+    von: fiorella
+    titel: "Der Handschuh der Sängerin"
+    bitte: "„Mein Handschuh ist verschwunden!“, ruft Frau Fiorella. „Ohne ihn singe ich nur mit einer Hand. Das ist halb so laut.“ Pit flüstert: „Suchen Sie bitte nicht zu schnell.“"
+    wartet: "„Er ist rot und sehr beleidigt, weil ich ihn vergessen habe.“"
+    ding: "Ein roter Handschuh"
+    bild: handschuh
+    bei: [3, 8]
+    fund: "Der Handschuh liegt beim Automaten. Er hält eine Münze fest. Bringen Sie ihn zu Frau Fiorella."
+    dank: "„Bravo!“ Frau Fiorella singt zum Dank einen einzigen Ton. In Zimmer 40 geht ein Glas kaputt. In Zimmer 41 auch."
+  - id: kaffee
+    von: tilda
+    an: dunja
+    titel: "Kaffee für Dunja"
+    bitte: "„Bringst du Dunja diesen Kaffee ohne Koffein?“, fragt Tilda. „Sie sitzt nachher im Personalbüro. Der Direktor hat ihr geschrieben. Das wird kein guter Nachmittag.“"
+    wartet: "„Ohne Koffein, ganz wichtig! Sie weiß schon, warum.“"
+    ding: "Ein Kaffee ohne Koffein"
+    bild: kaffee
+    dank: "Dunja trinkt und lächelt. „Tilda hat es also schon gewusst“, sagt sie. „Bestimmt hat sie es an meinem Teller gesehen.“"
+  - id: ball
+    von: juna
+    titel: "Junas Strandball"
+    bitte: "„Mein Ball ist weg“, sagt Juna. „Der Direktor ist darüber gestolpert. Er hat ihm gekündigt, fristlos. Hilfst du mir suchen?“"
+    wartet: "„Er ist rund. Mehr weiß ich nicht. Bälle sind so.“"
+    ding: "Ein Strandball"
+    bild: ball
+    bei: [6, 8]
+    fund: "Der Ball liegt neben dem Baum. Die Ente sitzt darauf und brütet. Sie gibt ihn nur ungern her. Bringen Sie ihn zu Juna."
+    dank: "„Danke! Er darf wieder arbeiten“, sagt Juna. „Eine Kündigung ohne Papier gilt ja nicht. Das weiß doch jeder.“"
+entdeckungen:
+  - {ort: halle, bei: [15, 1], name: "Das Schwarze Brett", text: "„Yoga gegen Eile, jeden Montag, 60 Minuten.“ Der Direktor hat sich eingetragen. Für die ersten fünf Minuten."}
+  - {ort: halle, bei: [1, 7], name: "Der Automat", text: "Hier gibt es Zahnbürsten, Schokolade und Entschuldigungskarten. Die Karten sind seit heute früh ausverkauft."}
+  - {ort: kueche, bei: [6, 5], name: "Der Küchentisch", text: "Hier steht Suppe Nummer 7. Suppe Nummer 1 bis 6 waren dem Direktor zu langsam."}
+  - {ort: kueche, bei: [1, 6], name: "Die Kisten", text: "In den Kisten sind 400 Uhren. Der Direktor hat sie bestellt. Sie gehen alle fünf Minuten vor."}
+  - {ort: garten, bei: [3, 6], name: "Der Teich", text: "Auf einem Schild steht: „Privat. Herzog, Zimmer 12“."}
+  - {ort: garten, bei: [20, 6], name: "Die Laterne", text: "An der Laterne hängt ein Zettel: „Sie sind gekündigt. S.“ Die Laterne leuchtet weiter. Sie kennt ihre Rechte."}
+  - {ort: buero, bei: [1, 7], name: "Der Kopierer", text: "Der Direktor drückt immer auf „Start“, bevor das Papier drin ist. Im Fach liegen 80 leere Kündigungen."}
+  - {ort: buero, bei: [16, 7], name: "Der Globus", text: "Mit rotem Stift steht darauf: „In 80 Tagen? Zu langsam!“"}
+szenen:
+  - id: ruf
+    bei: zeynep
+    uhr: "8:00"
+    auftrag: "Es knackt im Lautsprecher: „Frau Kurt, Sie sind gefeuert!“ Gehen Sie zu Zeynep am Empfang."
+    text: "Zeynep packt schon ihre Tasche. „Fünf Wörter in einer Sekunde“, sagt sie. „Soll ich jetzt nach Hause gehen?“"
+    antworten:
+      - punkte: 2
+        text: "„Nein. Eine Kündigung muss auf Papier sein, mit Unterschrift. Bleiben Sie hier und arbeiten Sie weiter.“"
+        wirkung: "Zeynep packt ihre Tasse wieder aus. „Dann gilt das gar nicht?“ Sie nimmt das Mikrofon und sagt: „Der Lautsprecher ist kein Papier. Danke für Ihre Aufmerksamkeit.“ Die Gäste klatschen."
+      - punkte: 1
+        text: "„Bitten Sie ihn zuerst um einen Brief. Dann sehen wir weiter.“"
+        wirkung: "Richtig ist: Nur ein Brief zählt. Aber muss man den Direktor daran erinnern? Er sagt: „Gute Idee!“ und rennt zum Drucker."
+      - punkte: 0
+        text: "„Ja, gefeuert ist gefeuert. Schönen Tag noch!“"
+        wirkung: "Zeynep geht. Jetzt steht niemand am Empfang. Ein Gast bekommt den Schlüssel für den Besenschrank und sagt: „Klein, aber gemütlich.“ Zeynep hätte bleiben dürfen!"
+    tipp: "Laut, per Telefon oder per Lautsprecher: Eine mündliche Kündigung ist ungültig."
+    merke: "Eine Kündigung gilt nur auf Papier und mit einer Unterschrift mit der Hand."
+    satz: "Bitte geben Sie mir das schriftlich."
+  - id: gruende
+    art: verbinden
+    bei: pit
+    uhr: "9:00"
+    auftrag: "Der Aufzug steht. Pit hält fünf lose Kabel in der Hand. Helfen Sie ihm."
+    text: "„Der Direktor hat auf alle Knöpfe zugleich gedrückt“, sagt Pit. „Jetzt sind die Kabel durcheinander, und meine Prüfungsfragen auch. Können Sie beides sortieren?“"
+    frage: "Welche Kündigung passt? Verbinden Sie jeden Fall mit dem richtigen Wort."
+    fertig: "Ping! Der Aufzug fährt wieder. Pit strahlt: „Es geht aufwärts!“ Dann fährt er nach unten."
+    paare:
+      - ["Das Schwimmbad wird für immer geschlossen", "betriebsbedingt"]
+      - ["Jemand kommt trotz Abmahnung immer zu spät", "verhaltensbedingt"]
+      - ["Jemand kann die Arbeit auf Dauer nicht mehr machen", "personenbedingt"]
+      - ["Jemand stiehlt Geld aus der Kasse", "fristlos"]
+      - ["Beide Seiten beenden den Vertrag zusammen", "Aufhebungsvertrag"]
+    wirkung:
+      - "Der Aufzug fährt, aber nur seitwärts. Pit sagt: „Das ist neu.“ Lesen Sie Abschnitt 3 noch einmal."
+      - "Der Aufzug fährt wieder. Er hält nur in jedem zweiten Stock. „Bewegung ist gesund“, sagt Pit."
+      - "Der Aufzug fährt so weich wie noch nie. Pit gibt Ihnen einen Knopf. Es ist der für den dritten Stock."
+    tipp: "Fragen Sie: Liegt der Grund in der Firma, im Verhalten oder in der Person?"
+    merke: "Es gibt drei Gründe: betriebsbedingt, verhaltensbedingt, personenbedingt. Fristlos geht es nur mit einem wichtigen Grund."
+    satz: "Aus welchem Grund wird mir gekündigt?"
+  - id: zettel
+    art: akte
+    brief: true
+    bei: radek
+    uhr: "10:00"
+    auftrag: "In der Küche brummt ein Handy. Radek schaut darauf und lässt den Löffel fallen. Gehen Sie zu ihm."
+    text: "„Ich bin seit einem Jahr hier, und jetzt das!“, sagt Radek. „Schauen Sie bitte genau hin. Meine Hände zittern, und die Suppe zittert mit.“"
+    frage: "Prüfen Sie die Nachricht. Was ist falsch? Dann nehmen Sie den Stempel."
+    kopf: "Nachricht an Radek Novotný, Koch, seit einem Jahr im Hotel. Heute ist der 12. April."
+    echt: false
+    zeit: 2
+    zeilen:
+      - {text: "Foto von einem Zettel, geschickt per Handy um 9:47 Uhr", spur: true, grund: "Ein Foto ist kein Papier. Per Handy ist eine Kündigung ungültig."}
+      - {text: "Guten Morgen, Herr Novotný!", grund: "Freundlich grüßen darf man immer. Sogar der Direktor."}
+      - {text: "Hiermit kündige ich Ihnen zum 15. Mai.", grund: "Das Datum passt: vom 12. April sind es mehr als 4 Wochen bis zum 15. Mai."}
+      - {text: "Eine Klage ist bei Köchen leider nicht möglich.", spur: true, grund: "Klagen können alle, auch Köche. Dafür hat man 3 Wochen Zeit."}
+      - {text: "Unterschrift: ein Smiley mit Krawatte", spur: true, grund: "Es muss eine echte Unterschrift mit der Hand sein. Die Krawatte ändert daran nichts."}
+    wege:
+      - {name: "Im Gesetz nachsehen", fund: "In § 623 steht: Eine Kündigung muss schriftlich sein. Elektronisch gilt nicht."}
+      - {name: "Die Frist ausrechnen", fund: "Ein Jahr im Hotel: 4 Wochen zum 15. oder zum Monatsende. Der 15. Mai ist möglich."}
+      - {name: "Die Suppe probieren", fund: "Sie schmeckt sehr gut. Das hilft leider nicht bei der Prüfung."}
+    loesung: "Die Frist stimmt, aber die Form nicht: Es gibt kein Papier und keine Unterschrift. Und klagen darf man immer."
+    wirkung:
+      - "Radek stellt den Herd aus. Um zwölf Uhr gibt es für 200 Gäste eine Möhre. „Noch einmal prüfen“, seufzt er. „Bitte!“"
+      - "Radek kocht weiter. „Irgendetwas war falsch, das reicht mir“, sagt er. Genauer wäre es noch besser gewesen."
+      - "Stempel drauf! Radek hängt die Nachricht ausgedruckt neben das Rezept für Käsekuchen. Unter „Quatsch“."
+    tipp: "Prüfen Sie immer drei Dinge: Papier, Unterschrift, Frist."
+    merke: "Eine Kündigung per Handy oder E-Mail ist ungültig, auch wenn das Datum stimmt."
+    satz: "Diese Kündigung ist nicht auf Papier. Sie ist ungültig."
+  - id: jahre
+    bei: wen
+    uhr: "10:45"
+    auftrag: "Neben der Tür balanciert Wen einen Stapel Teller und einen echten Brief. Sprechen Sie mit ihm."
+    text: "„Papier, Unterschrift, alles da“, sagt Wen. „Aber hier steht nur: ‚zum nächstmöglichen Termin‘. Ich bin seit neun Jahren im Hotel. Heute ist der 12. April. Wann ist mein letzter Tag?“"
+    antworten:
+      - punkte: 2
+        text: "„Ab 8 Jahren sind es 3 Monate zum Monatsende. Das ist der 31. Juli.“"
+        wirkung: "Wen rechnet an den Tellern nach: April, Mai, Juni, Juli. „Dann habe ich ja noch den ganzen Frühling!“ Vor Freude trägt er zwölf Teller. Einen Moment lang."
+      - punkte: 1
+        text: "„Das dauert länger als 4 Wochen. Rechnen wir es mit der Tabelle aus.“"
+        wirkung: "Gute Idee. In der Tabelle steht: 3 Monate zum Monatsende, also der 31. Juli. Sie hätten es fast selbst gewusst."
+      - punkte: 0
+        text: "„In 4 Wochen, also Mitte Mai. So ist es bei allen.“"
+        wirkung: "Wen kauft schon eine Fahrkarte für Mai. Er hätte zweieinhalb Monate Lohn verloren! Nach neun Jahren ist die Frist viel länger."
+    tipp: "Suchen Sie zuerst die Jahre in der Tabelle, zählen Sie die Monate weiter und gehen Sie dann zum Monatsende."
+    merke: "Je länger Sie in der Firma sind, desto länger ist die Frist, wenn der Arbeitgeber kündigt."
+    satz: "Wann ist mein letzter Arbeitstag?"
+  - id: brief
+    art: akte
+    brief: true
+    bei: henning
+    uhr: "12:30"
+    auftrag: "Im Garten sitzt niemand auf der Bank. Alle stehen um den Gärtner Henning herum. Er hält einen Brief."
+    text: "„Der Garten soll ein Parkplatz werden“, sagt Henning leise. „Ich bin seit drei Jahren hier. Der Brief riecht nach Fisch. Da stimmt doch bestimmt etwas nicht!“"
+    frage: "Prüfen Sie auch diesen Brief. Aber Vorsicht: Seltsam ist nicht dasselbe wie falsch!"
+    kopf: "Brief an Henning Moor, Gärtner, seit drei Jahren im Hotel. Angekommen am 12. April."
+    echt: true
+    zeit: 2
+    zeilen:
+      - {text: "Ein Blatt Papier. Es riecht nach Fisch.", grund: "Papier ist Papier. Das Gesetz sagt nichts über den Geruch."}
+      - {text: "Hiermit kündige ich Ihren Arbeitsvertrag ordentlich zum 31. Mai.", grund: "Drei Jahre im Hotel: ein Monat zum Monatsende. Vom 12. April zum 12. Mai, dann bis zum 31. Mai. Das stimmt."}
+      - {text: "Der Garten wird geschlossen. Das Hotel braucht keinen Gärtner mehr.", grund: "Traurig, aber das ist ein möglicher Grund: betriebsbedingt. Ob er reicht, kann ein Gericht prüfen."}
+      - {text: "Bis dahin arbeiten Sie weiter und bekommen Ihren Lohn.", grund: "So ist es bei einer ordentlichen Kündigung."}
+      - {text: "Bitte melden Sie sich innerhalb von 3 Tagen bei der Agentur für Arbeit arbeitsuchend.", grund: "Richtig! Bis zum Ende sind es weniger als 3 Monate, also gelten die 3 Tage."}
+      - {text: "Unterschrift mit blauem Kugelschreiber: Siegfried Sausewind", grund: "Mit der Hand unterschrieben, vom Direktor. Die Farbe ist egal."}
+    wege:
+      - {name: "Die Frist ausrechnen", fund: "Ab 2 Jahren: 1 Monat zum Monatsende. Der 31. Mai ist richtig."}
+      - {name: "Die Unterschrift ansehen", fund: "Sie ist echt. Man kann sie sogar fühlen. Und ein bisschen riechen."}
+      - {name: "Die Tomaten fragen", fund: "Die Tomaten schweigen. Sie sind noch grün hinter den Ohren."}
+    loesung: "Form und Frist stimmen, auch der Hinweis auf die Agentur. Das heißt aber nicht, dass Henning die Kündigung einfach hinnehmen muss: Er kann den Grund beim Arbeitsgericht prüfen lassen, innerhalb von 3 Wochen."
+    wirkung:
+      - "Henning wirft den Brief in den Teich. Die Ente bringt ihn zurück. So einfach ist es leider nicht: Der Brief ist in Ordnung."
+      - "„Dann ist er also wirklich gültig“, sagt Henning. Er setzt sich. Eine Tomate rollt tröstend zu ihm."
+      - "„Danke, dass Sie ehrlich sind“, sagt Henning. „Dann verliere ich keine Zeit und kümmere mich um meine Rechte.“"
+    tipp: "Ein seltsamer oder trauriger Brief kann trotzdem richtig sein. Prüfen Sie Form und Frist, nicht das Gefühl."
+    merke: "Auch wenn Form und Frist stimmen, darf man den Grund prüfen lassen: innerhalb von 3 Wochen beim Arbeitsgericht."
+    satz: "Können Sie diese Kündigung bitte prüfen?"
+  - id: sofort
+    bei: asha
+    uhr: "13:30"
+    auftrag: "Am Strand winkt die Bademeisterin Asha mit einem nassen Brief. Laufen Sie zu ihr."
+    text: "„Ich habe auch eine Kündigung bekommen“, sagt Asha. „Ende Mai ist Schluss. Ich mache jetzt erst einmal zwei Monate Urlaub und melde mich dann bei der Agentur für Arbeit. Gut, oder?“"
+    antworten:
+      - punkte: 2
+        text: "„Lieber nicht! Melden Sie sich innerhalb von 3 Tagen arbeitsuchend. Und lassen Sie den Brief schnell prüfen: Für eine Klage haben Sie nur 3 Wochen.“"
+        wirkung: "Asha pfeift in ihre Trillerpfeife, so laut sie kann. „Alle raus aus der Gefahr!“ Dann ruft sie sofort bei der Agentur an. Das Gespräch dauert acht Minuten."
+      - punkte: 1
+        text: "„Melden Sie sich diese Woche bei der Agentur für Arbeit.“"
+        wirkung: "Fast richtig. Es sind aber nur 3 Tage, und die 3 Wochen für eine Klage hat Ihnen auch niemand gesagt. Asha schreibt beides auf ihren Rettungsring."
+      - punkte: 0
+        text: "„Klingt gut. Erholen Sie sich!“"
+        wirkung: "Asha liegt zwei Monate in der Sonne. Danach bekommt sie eine Woche lang kein Arbeitslosengeld, und klagen kann sie auch nicht mehr. Der Sonnenbrand war dagegen harmlos."
+    tipp: "Merken Sie sich zwei Zahlen: 3 Tage für die Agentur für Arbeit, 3 Wochen für das Arbeitsgericht."
+    merke: "Nach einer Kündigung: innerhalb von 3 Tagen arbeitsuchend melden, innerhalb von 3 Wochen klagen."
+    satz: "Ich möchte mich arbeitsuchend melden."
+  - id: schutz
+    art: akte
+    brief: true
+    bei: dunja
+    uhr: "15:00"
+    auftrag: "Im Personalbüro sitzt schon jemand. Dunja faltet aus einem Brief ein Krokodil. Gehen Sie zu ihr."
+    text: "„Elf Jahre!“, sagt Dunja. „Elf Jahre lang waren meine Handtücher perfekt. Einmal komme ich fünf Minuten zu spät, und dann das. Und dabei bekomme ich im September ein Baby. Das weiß der Direktor seit März.“"
+    frage: "Der schwerste Brief des Tages. Finden Sie alle Fehler!"
+    kopf: "Brief an Dunja Marić, seit elf Jahren im Hotel, schwanger. Angekommen am 12. April. Im Hotel arbeiten 60 Leute."
+    echt: false
+    zeit: 2
+    zeilen:
+      - {text: "Ein Blatt Papier, unterschrieben mit der Hand", grund: "Die Form stimmt dieses Mal. Der Direktor hat dazugelernt."}
+      - {text: "Hiermit kündige ich ordentlich zum 30. April.", spur: true, grund: "Ab 10 Jahren sind es 4 Monate zum Monatsende. Das wäre der 31. August."}
+      - {text: "Sie sind einmal fünf Minuten zu spät gekommen.", spur: true, grund: "Das reicht nicht. Bei kleinen Fehlern gibt es meistens zuerst eine Abmahnung."}
+      - {text: "Dass Sie schwanger sind, ist mir egal.", spur: true, grund: "Dem Gesetz ist es nicht egal: Schwangere sind besonders geschützt. Kündigen geht nur in seltenen Ausnahmen, wenn ein Amt vorher Ja sagt."}
+      - {text: "Bis zum letzten Tag arbeiten Sie weiter.", grund: "Das ist bei einer ordentlichen Kündigung normal."}
+      - {text: "Lohn bekommen Sie in dieser Zeit aber nicht mehr.", spur: true, grund: "Doch! Bis zum Ende der Frist gibt es Lohn."}
+      - {text: "Melden Sie sich bitte bei der Agentur für Arbeit.", grund: "Dieser Hinweis ist richtig und wichtig."}
+    wege:
+      - {name: "Die Frist ausrechnen", fund: "Elf Jahre: 4 Monate zum Monatsende. Vom 12. April bis zum 12. August, dann bis zum 31. August."}
+      - {name: "In die Personalakte schauen", fund: "Keine einzige Abmahnung. Nur 40 Dankeskarten von Gästen und ein Handtuch-Schwan."}
+      - {name: "Im Gesetz nachsehen", fund: "Im Mutterschutzgesetz steht: In der Schwangerschaft ist eine Kündigung verboten. Ausnahmen muss ein Amt vorher erlauben."}
+    loesung: "Vier Fehler in einem Brief: Die Frist ist zu kurz, der Grund reicht nicht, Schwangere sind besonders geschützt, und der Lohn läuft weiter. Trotzdem muss Dunja schnell reagieren und innerhalb von 3 Wochen klagen."
+    wirkung:
+      - "Dunja faltet noch ein Krokodil. Es schaut Sie an. „Lesen Sie Abschnitt 4 noch einmal“, sagt Dunja freundlich. Das Krokodil sagt nichts."
+      - "Dunja nickt. „Falsch ist er auf jeden Fall. Den Rest erkläre ich dem Direktor selbst.“ Der Direktor sucht schon seinen Mantel."
+      - "„Vier Fehler!“, ruft Dunja. „Das schafft sonst nur mein Drucker.“ Aus dem Krokodil faltet sie wieder einen Schwan. Nur für Sie."
+    tipp: "Prüfen Sie Frist, Grund und besonderen Schutz. Auch im Brief mit richtiger Form können Fehler stecken."
+    merke: "Schwangere und andere Gruppen haben besonderen Kündigungsschutz. Auch gegen eine falsche Kündigung muss man innerhalb von 3 Wochen klagen."
+    satz: "Ich bin schwanger. Ich habe besonderen Kündigungsschutz."
+  - id: eile
+    bei: sausewind
+    uhr: "16:55"
+    auftrag: "Der Direktor steht plötzlich mitten im Büro. Er hat ein Blatt und zwei Kugelschreiber dabei. Gehen Sie zu ihm."
+    text: "„{anrede}, Sie sind mir zu gründlich!“, ruft Direktor Sausewind. „Hier, ein Aufhebungsvertrag. Wir hören einfach beide auf. Unterschreiben Sie, ich habe noch vier Sekunden!“"
+    antworten:
+      - punkte: 2
+        text: "„Ich unterschreibe heute nichts. Ich nehme das mit und lasse es prüfen.“"
+        wirkung: "Eins, zwei, drei, vier. Nichts passiert. Der Direktor setzt sich zum ersten Mal hin. „Das ist ja angenehm“, sagt er erstaunt. „Darf ich Sie behalten? Und wo ist eigentlich dieser Yogakurs?“"
+      - punkte: 1
+        text: "„Nein, danke!“ Sie geben ihm das Blatt sofort zurück."
+        wirkung: "Nein sagen ist erlaubt. Aber jetzt wissen Sie nicht, was auf dem Blatt stand. Mitnehmen und prüfen lassen ist noch besser."
+      - punkte: 0
+        text: "„Wenn es so eilig ist …“ Sie unterschreiben."
+        wirkung: "Ihr erster Tag ist auch Ihr letzter. Keine Frist, und vielleicht für eine Zeit kein Arbeitslosengeld. Zum Glück hat der Direktor auf dem falschen Blatt unterschrieben. Auf der Speisekarte."
+    tipp: "Ein Aufhebungsvertrag hat Folgen. Niemand darf Sie zwingen, sofort zu unterschreiben."
+    merke: "Unterschreiben Sie einen Aufhebungsvertrag nie sofort. Nehmen Sie ihn mit und lassen Sie ihn prüfen."
+    satz: "Ich nehme das mit und lasse es prüfen."
