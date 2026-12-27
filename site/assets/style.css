@@ -1314,7 +1314,7 @@ button[data-u]::after { content: attr(data-u); display: block; width: 100%; font
 .ab-spiel .ab-lohnliste { margin: 0 0 0.6rem; padding: 0; list-style: none; font-variant-numeric: tabular-nums; }
 /* referee: three cards to choose from, the notebook with the yellow ones */
 .ab-karten { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.4rem; margin: 0 0 0.8rem; }
-.ab-karten .ab-stellung { min-height: 3.2rem; padding: 0.35rem 0.25rem; }
+.ab-karten .ab-stellung { min-height: 3.2rem; padding: 0.35rem 0.2rem; font-size: clamp(0.75rem, 3.6vw, 1rem); }
 .ab-zeige-gelb { color: #1b1e2b; background: #ffd34d; border-color: #a87500; }
 .ab-zeige-rot { color: #ffffff; background: #b3261e; border-color: #7f1d1d; }
 .ab-notizbuch { margin: 0.2rem 0 0.9rem; padding: 0.5rem 0.9rem; border: 1px solid var(--ton-rand); border-left: 6px solid #ffd34d; border-radius: 4px 10px 10px 4px; background: var(--card); }

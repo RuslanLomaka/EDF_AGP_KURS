@@ -281,7 +281,7 @@
   const zufall = (x, y) => { const n = Math.sin(x * 127.1 + y * 311.7) * 43758.5453; return n - Math.floor(n); };
 
   const WAND = 'WFUwTNxldI!';  // tiles drawn as the front of a wall inside
-  const AUSSEN = 'gpshvao9';   // floors outdoors
+  const AUSSEN = 'gpshvao9()';   // floors outdoors
   const JAHR = {  // grass (floor, light, dark) and trees (dark, middle, light) in each season
     winter: { gras: ['#eef3f8', '#ffffff', '#c3d3e2'], baum: ['#3f7a34', '#4f9a42', '#6cc25c'] },
     fruehling: { gras: ['#93c973', '#b4e08f', '#73ad58'], baum: ['#e58fb4', '#f4b3cd', '#ffdce9'] },
@@ -433,6 +433,9 @@
           }
         } else if (u === 'o') {  // wooden bridge
           p(0, 0, 16, 16, '#b07a46'); [0, 5, 10, 15].forEach(dx => p(dx, 0, 1, 16, '#7d5230')); if (an(x, y - 1) !== 'o') p(0, 0, 16, 2, '#8b5e3c'); if (an(x, y + 1) !== 'o') p(0, 14, 16, 2, '#6b4a2f'); p(2, 6, 2, 1, '#7d5230'); p(12, 9, 2, 1, '#7d5230');
+        } else if (u === '(' || u === ')') {  // football pitch, mown in stripes, with white lines
+          p(0, 0, 16, 16, x % 4 < 2 ? '#5aa84b' : '#4f9a42'); for (let i = 0; i < 3; i++) p(Math.floor(zufall(x + i, y * 3) * 15), Math.floor(zufall(y + i, x * 5) * 14), 1, 2, i % 2 ? '#6dbb5c' : '#458a3a');
+          if (u === ')') { if (an(x, y - 1) === ')') p(7, 0, 2, 9, '#ffffff'); if (an(x, y + 1) === ')') p(7, 7, 2, 9, '#ffffff'); if (an(x - 1, y) === ')') p(0, 7, 9, 2, '#ffffff'); if (an(x + 1, y) === ')') p(7, 7, 9, 2, '#ffffff'); p(7, 7, 2, 2, '#ffffff'); }
         } else if (u === '9') {  // floor of cloud, with a soft rim where the sky begins
           p(0, 0, 16, 16, '#eef4fa'); p(Math.floor(zufall(x, y) * 9), Math.floor(zufall(y, x) * 12) + 1, 6, 2, '#ffffff'); p(Math.floor(zufall(x + 5, y) * 10), Math.floor(zufall(y + 5, x) * 12) + 2, 5, 1, '#d3e0ec');
           if (an(x, y + 1) === '8') { p(0, 11, 16, 5, '#c9d9e8'); p(0, 9, 16, 3, '#dfeaf4'); }
@@ -542,6 +545,12 @@
           p(7, -8, 1, 22, '#6dbb6a'); p(2, 0, 1, 5, '#6dbb6a'); p(14, -4, 1, 5, '#6dbb6a'); p(10, -8, 1, 22, '#2f6b3a'); [[8, -5], [9, 1], [8, 7], [9, 11]].forEach(([a, c2]) => p(a, c2, 1, 1, '#f3f7d8')); p(6, -11, 5, 2, '#e85d8a'); p(8, -12, 1, 1, '#ffd34d');
         } else if (z === '@') {  // boulder
           p(2, 4, 12, 11, '#9a9384'); p(4, 1, 8, 4, '#aaa292'); p(1, 8, 14, 7, '#8d8677'); p(5, 2, 4, 1, '#c9c2b2'); p(3, 6, 3, 1, '#b8b0a0'); p(9, 10, 5, 1, '#6f695c'); p(1, 14, 14, 1, '#6f695c');
+        } else if (z === '/') {  // stand with fans
+          p(0, 0, 16, 16, '#565c6e'); p(0, 7, 16, 1, '#3e4354'); p(0, 15, 16, 1, '#3e4354');
+          [[1, 0], [9, 0], [5, 8], [13, 8]].forEach(([a, c2], i) => { if (zufall(x * 3 + i, y * 7 + i) < 0.12) return; const f = Math.floor(zufall(x * 5 + i, y * 3) * 5), n = Math.floor(zufall(y * 5 + i, x * 3) * 5), br = a > 12 ? 3 : 5; p(a, c2 + 4, br, 3, ['#d92d20', '#ffffff', '#d92d20', '#ffd34d', '#2563eb'][f]); p(a + 1, c2 + 1, Math.min(3, br), 3, ['#f1c9a5', '#8d5a3a', '#e2b48c', '#6b4327', '#f6d5bb'][n]); p(a + 1, c2, Math.min(3, br), 1, ['#3a2430', '#d8a441', '#1b1720', '#7b4a2a', '#d92d20'][(f + n) % 5]); });
+        } else if (z === '|') {  // goal, seen from the front (as many tiles as there are signs side by side)
+          for (let i = 0; i < 4; i++) { p(0, -10 + i * 6, 16, 1, 'rgba(255,255,255,0.6)'); p(i * 4 + 1, -14, 1, 28, 'rgba(255,255,255,0.6)'); }
+          p(0, -16, 16, 3, '#ffffff'); if (an(x - 1, y) !== '|') p(0, -16, 3, 31, '#ffffff'); if (an(x + 1, y) !== '|') p(13, -16, 3, 31, '#ffffff');
         } else if (z === '1') {  // film camera on three legs
           p(2, 2, 9, 7, '#2b2e3a'); p(11, 3, 4, 5, '#565c6e'); p(14, 4, 1, 3, '#8fd0ff'); p(1, -3, 5, 5, '#3e4354'); p(7, -3, 5, 5, '#3e4354'); p(3, -1, 1, 1, '#a9b2c4'); p(9, -1, 1, 1, '#a9b2c4'); p(6, 9, 2, 6, '#8791a8'); p(3, 12, 2, 4, '#8791a8'); p(10, 12, 2, 4, '#8791a8'); p(4, 10, 7, 2, '#8791a8');
         } else if (z === '2') {  // spotlight
@@ -615,7 +624,7 @@
   function draussen(karte) {
     const an = (x, y) => (karte[y] || '')[x] || '#';
     return karte.map((zeile, y) => [...zeile].map((z, x) => {
-      if (AUSSEN.includes(z) || 'EfZXzj34568%?=+&@'.includes(z)) return true;
+      if (AUSSEN.includes(z) || 'EfZXzj34568%?=+&@/|'.includes(z)) return true;
       if (WAND.includes(z) || '#.,:_D'.includes(z)) return false;
       return [[0, 1], [-1, 0], [1, 0], [0, -1], [-2, 0], [2, 0]].map(([dx, dy]) => an(x + dx, y + dy)).filter(n => ('.,:_*' + AUSSEN).includes(n)).slice(0, 1).some(n => AUSSEN.includes(n));
     }));
@@ -625,6 +634,8 @@
   const FARBEN = { k: DUNKEL, w: '#ffffff', r: '#d92d20', R: '#a01c12', b: '#2563eb', B: '#1f3f8f', g: '#4f9a42', G: '#2f5f27', y: '#ffd34d', Y: '#d99a00',
     o: '#e8762c', n: '#7b4a2a', N: '#5a3d27', h: '#c9d0da', d: '#565c6e', p: '#ec6ba6', s: '#f1c9a5' };
   const DINGE = {
+    pfeife: ['............', '..yy........', '.y..y.......', '.y..y.......', '..yyhhhhhhhh', '...hhhhhhhhh', '..hhhhkkhhhh', '..hhhhkkhh..', '..hhhhhhhh..', '..dhhhhhhd..', '...dhhhhd...', '....dddd....'],
+    wurst: ['............', '............', '.........oo.', '........oooo', '..ssss.oooRs', '.ssssooooRss', 'sssooooRsss.', 'ssooooRsss..', '.oooRssss...', '.ooRssss....', '..oo........', '............'],
     mond: ['....yyyy....', '..yyyyy.....', '.yyyyy......', '.yyyy.....w.', 'yyyyy.......', 'yyyyy..w....', 'yyyyy.......', 'yyyyyy....y.', '.yyyyyyyyyy.', '.yyyyyyyyy..', '..yyyyyyy...', '....yyyy....'],
     sonne: ['.....yy.....', '.y...yy...y.', '..y......y..', '....yyyy....', '...yyyyyy...', 'yy.yyyyyy.yy', 'yy.yyyyyy.yy', '...yyyyyy...', '....yyyy....', '..y......y..', '.y...yy...y.', '.....yy.....'],
     muenzen: ['....yyyy....', '..yyYYYYyy..', '..yYyyyyYy..', '..yyYYYYyy..', '..YyyyyyyY..', '..yyYYYYyy..', '..YyyyyyyY..', '..yyYYYYyy..', '..YyyyyyyY..', '..yyYYYYyy..', '...YYYYYY...', '............'],
