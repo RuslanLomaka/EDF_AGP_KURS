@@ -1,0 +1,363 @@
+# The game "Husten in der Geisterbahn" in the lesson krank-im-job (```abenteuer block): a fair where the ghosts are ill and rumours run around.
+# Main kind of play: defence (art: verteidigen), hard on purpose. Rules and tile letters: abenteuer_html in site/build.py.
+# All people are invented. Translations of auftrag, merke and satz: krank-im-job.sprachen.yaml.
+titel: "Husten in der Geisterbahn"
+einleitung: "Auf dem Jahrmarkt steht die älteste Geisterbahn der Stadt. Hier arbeiten echte Gespenster. Aber heute macht niemand „Buh“, alle machen „Hatschi“! Und kleine rote Gerüchte laufen herum und flüstern falsche Dinge über Krankheit und Lohn. Es ist Ihr erster Tag im Büro. Kennen Sie die Regeln? Dann haben die Gerüchte keine Chance."
+ende:
+  titel: "Alle sind gesund. Es spukt wieder!"
+  ort: "in der Geisterbahn"
+  alle: "Sie haben alle Geheimnisse gefunden. Die Spinnen klatschen, und zwar mit acht Beinen."
+  spaeter: "Zwei Wochen später …"
+  epilog:
+    - {szene: anruf, gut: "Graf Egon meldet sich jetzt immer vor Sonnenuntergang krank. Er hat sogar das Telefon poliert. Darin sieht er sich zwar nicht, aber es glänzt schön.", sonst: "Graf Egon hat sich noch einmal als Fledermaus krankgemeldet. Frau Grusel hat das Fenster zugemacht. Jetzt übt er das Telefonieren."}
+    - {szene: schicht, gut: "Zottel singt wieder, aber erst seit er gesund ist. Die Bar ist jeden Abend voll. Die Gäste tragen Mützen und Ohrenschützer.", sonst: "Zottel hat eine Woche länger gehustet. Das Publikum dachte, das sei moderne Musik."}
+    - {szene: finale, gut: "Und Sie, {vorname}? Das Große Gerücht erzählt jetzt überall, dass Sie alle Regeln kennen. Es ist das erste Gerücht, das stimmt.", sonst: "Und Sie, {vorname}? Das Große Gerücht wohnt jetzt im Keller. Es flüstert noch, aber niemand hört mehr hin."}
+    - {aufgaben: 3, gut: "Quang, Rashida und Berta haben Ihnen eine Freikarte geschenkt. Sie gilt für die Geisterbahn, ein Leben lang. Und danach auch."}
+verteidigung:
+  viele: "Gerüchte"
+  boss: {name: "Das Große Gerücht", text: "Wer krank ist, hat keine Rechte! Das weiß doch jeder!"}
+  helfer:
+    telefon: {name: "Das Telefon", bild: handy, gegen: melden, preis: 3, antwort: "Sofort Bescheid sagen, vor Arbeitsbeginn, und auch wie lange es ungefähr dauert."}
+    stempel: {name: "Der Arztstempel", bild: stempel, gegen: nachweis, preis: 3, antwort: "Länger als drei Kalendertage krank? Dann muss die Krankschreibung da sein. Der Chef darf sie auch früher verlangen."}
+    lohn: {name: "Die Lohntüte", bild: muenzen, gegen: lohn, preis: 3, antwort: "Der Arbeitgeber zahlt bis zu sechs Wochen den vollen Lohn, wenn man schon vier Wochen da ist."}
+    kasse: {name: "Die Krankenkasse", bild: urkunde, gegen: kasse, preis: 4, antwort: "Wenn der Arbeitgeber nicht mehr zahlt, kommt das Krankengeld von mir."}
+    sonne: {name: "Die Urlaubssonne", bild: sonne, gegen: urlaub, preis: 4, antwort: "Mit Attest ab dem ersten Tag zählen Krankheitstage nicht als Urlaub."}
+    tee: {name: "Der heiße Tee", bild: kaffee, gegen: verhalten, preis: 5, antwort: "Erlaubt ist, was der Heilung nicht schadet. Party und Nebenjob gehören nicht dazu."}
+    seil: {name: "Das Absperrseil", bild: seil, gegen: alle, preis: 2, antwort: "Ich halte jedes Gerücht kurz auf."}
+  zweifel:
+    melden:
+      - "Anrufen? Ach, morgen reicht auch!"
+      - "Die Firma merkt schon selbst, dass du fehlst."
+      - "Schlaf erst aus. Bescheid sagen kannst du nach dem Mittagessen."
+      - "Sag nur: „Bin krank.“ Wie lange, das geht niemanden etwas an."
+      - "Die eAU kommt doch automatisch. Da musst du dich nicht melden."
+    nachweis:
+      - "Zum Arzt musst du erst nach zwei Wochen."
+      - "Samstag und Sonntag zählen bei den drei Tagen nicht mit."
+      - "Am ersten Tag darf der Chef keine Bescheinigung verlangen. Verboten!"
+      - "Die Bescheinigung ist abgelaufen? Egal, sie gilt einfach weiter."
+      - "Ein Foto vom Fieberthermometer genügt immer."
+    lohn:
+      - "Wer krank ist, bekommt vom Chef nur den halben Lohn."
+      - "Der erste Tag wird nie bezahlt."
+      - "Der Chef zahlt nur drei Tage, danach nichts mehr."
+      - "In Teilzeit gibt es vom Chef bei Krankheit gar kein Geld."
+      - "Bei einem Minijob muss der Chef dir an Krankheitstagen nichts zahlen."
+    kasse:
+      - "Nach sechs Wochen bekommst du von niemandem mehr Geld."
+      - "In der zweiten Woche im neuen Job krank? Dann hilft dir keiner!"
+      - "Dein Kind ist krank? Dafür gibt es nie Geld."
+      - "Krankengeld ist genauso hoch wie dein ganzer Lohn."
+      - "Krankengeld gibt es ein Leben lang."
+    urlaub:
+      - "Fieber am Strand? Pech, die freien Tage sind weg!"
+      - "In den Ferien brauchst du keinen Arzt. Glaubt dir auch so jeder."
+      - "Fünf Tage krank im Urlaub? Bleib einfach fünf Tage länger weg!"
+      - "Bist du im Ausland krank, zählt das nicht."
+    verhalten:
+      - "Mit Grippe tanzt es sich am besten. Auf zur Party!"
+      - "Krankgeschrieben? Super, dann kannst du abends kellnern."
+      - "Du darfst das Bett nicht verlassen. Nicht einmal zur Apotheke!"
+      - "Rücken kaputt? Hilf doch beim Umzug, das macht locker."
+  karten:
+    - {stufe: 1, frage: "Wann melden Sie sich krank?", antworten: ["am ersten Tag, vor Arbeitsbeginn", "am ersten Tag, nach dem Arztbesuch", "am dritten Tag"], warum: "Das Gesetz sagt „unverzüglich“, also ohne unnötiges Warten."}
+    - {stufe: 1, frage: "Was müssen Sie dem Arbeitgeber sagen?", antworten: ["dass Sie krank sind und wie lange ungefähr", "welche Krankheit Sie haben", "welche Medikamente Sie nehmen"], warum: "Die Krankheit selbst ist normalerweise Ihre Privatsache."}
+    - {stufe: 1, frage: "Wie lange zahlt der Arbeitgeber den Lohn weiter?", antworten: ["bis zu 6 Wochen", "bis zu 3 Tage", "bis zu 6 Monate"], warum: "Danach zahlt die Krankenkasse Krankengeld."}
+    - {stufe: 1, frage: "Ab wann im neuen Job zahlt der Arbeitgeber bei Krankheit?", antworten: ["nach 4 Wochen", "ab dem ersten Tag", "nach der Probezeit"], warum: "In den ersten vier Wochen hilft meistens die Krankenkasse."}
+    - {stufe: 1, frage: "Was heißt „länger als drei Kalendertage“?", antworten: ["Samstag und Sonntag zählen mit.", "Nur Arbeitstage zählen.", "Der erste Tag zählt nicht."], warum: "Kalendertage sind alle Tage im Kalender."}
+    - {stufe: 1, frage: "Darf der Chef schon am ersten Tag eine Krankschreibung verlangen?", antworten: ["Ja, ohne besonderen Grund.", "Nein, das ist verboten.", "Ja, aber nur im Winter."], warum: "Oft steht das schon im Arbeitsvertrag."}
+    - {stufe: 1, frage: "Wie heißt das andere Wort für Lohn im Gesetz?", antworten: ["Entgelt", "Attest", "Beitrag"], warum: "Darum heißt es Entgeltfortzahlungsgesetz."}
+    - {stufe: 2, frage: "Wohin schickt die Praxis die eAU?", antworten: ["an die Krankenkasse", "direkt an den Chef", "an das Finanzamt"], warum: "Der Arbeitgeber holt sie dort elektronisch ab."}
+    - {stufe: 2, frage: "Wie hoch ist das Krankengeld?", antworten: ["70 % vom Brutto, höchstens 90 % vom Netto", "genauso hoch wie der Lohn", "die Hälfte vom Netto"], warum: "Es ist also weniger als der normale Lohn."}
+    - {stufe: 2, frage: "Sie sind im Urlaub krank. Was brauchen Sie?", antworten: ["ein Attest ab dem ersten Krankheitstag", "einen Zeugen", "ein Attest ab dem vierten Tag"], warum: "Nur mit Attest zählen die Tage nicht als Urlaub."}
+    - {stufe: 2, frage: "Bis zu welchem Alter des Kindes gibt es normalerweise Kinderkrankengeld?", antworten: ["Das Kind ist unter 12.", "Das Kind ist unter 6.", "Das Kind ist unter 18."], warum: "Und Sie brauchen eine Bescheinigung aus der Kinderarztpraxis."}
+    - {stufe: 2, frage: "Die Krankschreibung endet am Freitag, Sie sind noch krank. Was tun Sie?", antworten: ["spätestens am Montag wieder in die Praxis gehen", "eine Woche warten", "nichts, sie gilt weiter"], warum: "Sie brauchen spätestens am nächsten Werktag eine neue. Samstag zählt hier nicht."}
+    - {stufe: 2, frage: "Jemand ist privat versichert und krank. Was gibt er dem Arbeitgeber?", antworten: ["eine Bescheinigung auf Papier", "die eAU", "seine Versicherungskarte"], warum: "Die eAU gibt es nur für gesetzlich Versicherte."}
+    - {stufe: 2, frage: "Dürfen Sie den Urlaub selbst um die Krankheitstage verlängern?", antworten: ["Nein, das muss die Firma erlauben.", "Ja, immer.", "Ja, aber nur im Ausland."], warum: "Sie bekommen die Tage zurück und nehmen sie später."}
+    - {stufe: 3, frage: "Wie lange gibt es Krankengeld für dieselbe Krankheit?", antworten: ["höchstens 78 Wochen in 3 Jahren", "höchstens 6 Wochen", "höchstens 10 Jahre"], warum: "Die sechs Wochen vom Arbeitgeber zählen dabei mit."}
+    - {stufe: 3, frage: "Kann während einer Krankheit eine Kündigung kommen?", antworten: ["Ja, und dann läuft eine Frist von 3 Wochen.", "Nein, das ist immer verboten.", "Ja, aber sie gilt erst nach der Krankheit."], warum: "Öffnen Sie darum Ihre Post, auch wenn Sie krank sind."}
+    - {stufe: 3, frage: "Sie sind krankgeschrieben. Was ist meistens erlaubt?", antworten: ["ein Spaziergang", "der Nebenjob in der Bar", "der Umzug eines Freundes"], warum: "Die Frage ist immer: Hilft es der Heilung oder schadet es?"}
+    - {stufe: 3, frage: "Sie sind früher wieder gesund. Was gilt?", antworten: ["Sie dürfen wieder arbeiten.", "Sie müssen bis zum letzten Tag warten.", "Sie brauchen zuerst einen Brief der Krankenkasse."], warum: "Fragen Sie bei Zweifeln in der Praxis nach."}
+    - {stufe: 3, frage: "Ein Unfall auf dem Weg zur Arbeit. Zu wem gehen Sie?", antworten: ["zu einer Durchgangsärztin oder einem Durchgangsarzt", "nur in die Apotheke", "zuerst zum Betriebsrat"], warum: "Und sagen Sie sofort in der Firma Bescheid. Dann hilft die Unfallversicherung."}
+    - {stufe: 3, frage: "Der Chef fragt: „Was haben Sie denn genau?“ Was dürfen Sie sagen?", antworten: ["„Das möchte ich lieber für mich behalten.“", "„Fragen Sie meinen Arzt.“", "„Ich bin gar nicht krank.“"], warum: "Die Krankheit müssen Sie normalerweise nicht nennen."}
+    - {stufe: 3, frage: "Welche Nummer hilft, wenn die Praxis zu ist und es nicht bis morgen warten kann?", antworten: ["116 117", "115", "11 88 0"], warum: "Bei Lebensgefahr rufen Sie sofort 112 an."}
+stufen:
+  - {ab: 0, name: "Erschrocken", text: "Die Gerüchte haben Sie noch ein bisschen erschreckt. Lesen Sie den Text noch einmal."}
+  - {ab: 6, name: "Mutig", text: "Viele Gerüchte erkennen Sie schon. Nur die leisen sind noch schwer."}
+  - {ab: 11, name: "Furchtlos", text: "Sie kennen Ihre Rechte und Pflichten. Die Gerüchte werden blass."}
+  - {ab: 15, name: "Gerüchteschreck", text: "Kein Gerücht traut sich mehr in Ihre Nähe. Sogar die Gespenster haben Respekt."}
+helden:
+  - {name: "Nayeli Ortiz", vorname: "Nayeli", anrede: "Frau Ortiz", aussehen: {haut: "#c98f66", haar: "#1f1a24", frisur: dutt, hemd: "#ea580c", hose: "#39406b"}}
+  - {name: "Bilal Rahmani", vorname: "Bilal", anrede: "Herr Rahmani", aussehen: {haut: "#d9a67c", haar: "#2b211c", frisur: kurz, bart: true, hemd: "#2563eb", hose: "#3e4354"}}
+  - {name: "Svenja Harms", vorname: "Svenja", anrede: "Frau Harms", aussehen: {haut: "#f6d5bb", haar: "#d9a441", frisur: lang, brille: true, hemd: "#15803d", hose: "#4a3527"}}
+  - {name: "Kwame Darko", vorname: "Kwame", anrede: "Herr Darko", aussehen: {haut: "#6f4529", haar: "#17131c", frisur: locken, hemd: "#ca8a04", hose: "#2f3550"}}
+orte:
+  jahrmarkt:
+    titel: "Auf dem Jahrmarkt"
+    wann: "Am Nachmittag, 16 Uhr"
+    jahreszeit: herbst
+    licht: abend
+    start: [9, 9]
+    farben: {dach: "#6d3b8f"}
+    tiere:
+      - {art: katze, von: [11, 6], bis: [15, 6], name: "Schreck, die Katze", text: "Schreck ist schwarz und kommt immer von links. Das ist ihr Beruf."}
+    karte:
+      - "ggAgXXXXXXXXXXgggggAgggg"
+      - "ggggXXXXXXXXXXggXXXXXggg"
+      - "gAggEfEfEEfEfEggXXXXXgAg"
+      - "ggggEfEfddfEfEggEfdfEggg"
+      - "gLgggggghhgggggggghggLgg"
+      - "gggggggghhgggggggghggggg"
+      - "hhhhhhhhhhhhhhhhhhhhhhhh"
+      - "gggttggghhgggggggggggbgg"
+      - "gAggggLghhgLggOggiggggAg"
+      - "gggggggghhgggggggggggggg"
+      - "pppppppppppppppppppppppp"
+  buero:
+    titel: "Das Büro hinter der Bahn"
+    wann: "Kurz danach"
+    licht: abend
+    start: [7, 7]
+    farben: {wand: "#7a5a86", boden: "#b08c66"}
+    karte:
+      - "################"
+      - "#WFWWNWUWWWWFWW#"
+      - "#RR...........P#"
+      - "#...MM.........#"
+      - "#...SS.....k...#"
+      - "#..............#"
+      - "#P..........O.C#"
+      - "#..............#"
+      - "#######D########"
+  praxis:
+    titel: "Die Praxis nebenan"
+    wann: "Um 17:30 Uhr"
+    start: [10, 8]
+    farben: {wand: "#cfe3dd"}
+    karte:
+      - "######################"
+      - "#WFWWNWWWUWWWWFWWWFWW#"
+      - "#P..SSSSS......MM.RR.#"
+      - "#..............S.....#"
+      - "#....................#"
+      - "#....................#"
+      - "#.kk...............P.#"
+      - "#....................#"
+      - "#V..................l#"
+      - "##########D###########"
+  bahn:
+    titel: "In der Geisterbahn"
+    wann: "Um 20 Uhr, es ist dunkel"
+    licht: nacht
+    start: [11, 9]
+    farben: {mauer: "#2f2a45", wand: "#4c3b63"}
+    karte:
+      - "########################"
+      - "#WIWWWIWWWWWWWWWWIWWWIW#"
+      - "#Y____________________n#"
+      - "#______________________#"
+      - "#______________________#"
+      - "#__q________________u__#"
+      - "#______________________#"
+      - "#______________________#"
+      - "#_n__________________J_#"
+      - "#______________________#"
+      - "###########D############"
+personen:
+  - {id: graf, name: "Graf Egon von Zahnweh", rolle: "Vampir, seit 1720 in der Nachtschicht", ort: jahrmarkt, steht: [12, 5], treff: [11, 5], blick: links, aussehen: {haut: "#e8e4ea", haar: "#17131c", frisur: kurz, hemd: "#7f1d1d", hose: "#1f2937", jacke: "#111827"}, nebenbei: ["„Früher war ich nie krank“, sagt der Graf. „Früher war ich allerdings auch nicht im Dienst.“", "Der Graf niest. Aus dem Ärmel fällt eine kleine Fledermaus und sagt: „Gesundheit!“"]}
+  - {id: quang, name: "Quang Do", rolle: "verkauft die Eintrittskarten", ort: jahrmarkt, steht: [6, 5], treff: [7, 5], blick: rechts, aussehen: {haut: "#eec39a", haar: "#1b1720", frisur: kurz, brille: true, hemd: "#0ea5e9", hose: "#39406b"}, nebenbei: ["„Gestern wollte ein Gast sein Geld zurück“, sagt Quang. „Er hatte keine Angst. Dabei hat er nur meine Preise noch nicht gesehen.“"]}
+  - {id: rashida, name: "Rashida Nasser", rolle: "macht Zuckerwatte", ort: jahrmarkt, steht: [3, 8], treff: [4, 8], blick: rechts, aussehen: {haut: "#c68f68", haar: "#2a1c22", frisur: tuch, hemd: "#ec4899", hose: "#4a3527"}, nebenbei: ["„Vampire bestellen immer die rote Zuckerwatte“, sagt Rashida. „Sie sind jedes Mal enttäuscht: Es ist Erdbeere.“"]}
+  - {id: cordula, name: "Cordula Grusel", rolle: "Chefin der Geisterbahn", ort: buero, steht: [8, 4], treff: [8, 5], blick: unten, aussehen: {haut: "#f3cdb4", haar: "#9333ea", frisur: dutt, brille: true, hemd: "#1f2937", hose: "#4b2e63"}, nebenbei: ["„Ich habe vor gar nichts Angst“, sagt Frau Grusel. „Nur vor der Steuererklärung.“"]}
+  - {id: siegbert, name: "Siegbert Seufz", rolle: "Geist, zuständig für kalten Wind", ort: praxis, steht: [6, 5], treff: [7, 5], blick: rechts, aussehen: {wesen: geist}, nebenbei: ["„Der Arzt wollte meinen Puls messen“, seufzt Siegbert. „Wir haben beide sehr lange gewartet.“"]}
+  - {id: aksoy, name: "Dr. Berna Aksoy", rolle: "Hausärztin, auch für Gespenster", ort: praxis, steht: [16, 5], treff: [15, 5], blick: links, aussehen: {haut: "#e2b48c", haar: "#3a2430", frisur: locken, hemd: "#f8fafc", hose: "#0f766e"}, nebenbei: ["„Bei Geistern ist das Röntgen einfach“, sagt Dr. Aksoy. „Ich sehe immer alles. Auch die Wand dahinter.“"]}
+  - {id: matteo, name: "Matteo Rinaldi", rolle: "repariert die Wagen der Bahn", ort: praxis, steht: [11, 4], treff: [11, 5], blick: unten, aussehen: {haut: "#eec3a0", haar: "#4b3a2f", frisur: locken, bart: true, hemd: "#b45309", hose: "#1e3a5f"}, nebenbei: ["„Meine Tochter ist sieben“, sagt Matteo. „Sie sagt, sie hat Fieber von der Mathematik.“"]}
+  - {id: zottel, name: "Zottel", rolle: "Yeti, erschreckt in Kurve drei", ort: bahn, steht: [6, 5], treff: [7, 5], blick: rechts, aussehen: {wesen: yeti}, nebenbei: ["„Alle fragen nach meinem Shampoo“, sagt Zottel. „Es ist Schnee.“"]}
+  - {id: fauchi, name: "Fauchi", rolle: "Drache, macht das Feuer", ort: bahn, steht: [17, 5], treff: [16, 5], blick: links, aussehen: {wesen: drache}, nebenbei: ["Fauchi hustet. Es kommt kein Feuer, nur eine Seifenblase. Er schaut ihr lange nach."]}
+  - {id: berta, name: "Berta Spuk", rolle: "Geist, spukt seit 300 Jahren", ort: bahn, steht: [12, 3], treff: [12, 4], blick: unten, aussehen: {wesen: geist, farbe: rosa}, nebenbei: ["„Ich gehe durch Wände“, sagt Berta. „Nur an der Glastür vom Supermarkt stoße ich mich immer.“"]}
+nebenaufgaben:
+  - id: schluessel
+    von: quang
+    titel: "Der Schlüssel zur Kasse"
+    bitte: "„Ich habe den Schlüssel für die Kasse verloren“, sagt Quang. „Die Katze hat zuletzt damit gespielt. Ich kann keine Karten verkaufen! Suchen Sie mit?“"
+    wartet: "„Vielleicht liegt er dort, wo die Katze gern schläft. Also überall.“"
+    ding: "Der Kassenschlüssel"
+    bild: schluessel
+    bei: [16, 9]
+    fund: "Der Schlüssel liegt neben der Bank. Er hat kleine Zahnspuren. Bringen Sie ihn zu Quang."
+    dank: "„Danke!“ Quang öffnet die Kasse. Darin sitzt die Katze. Niemand weiß, wie sie das macht."
+  - id: schokolade
+    von: rashida
+    an: aksoy
+    titel: "Schokolade für die Ärztin"
+    bitte: "„Bringen Sie Dr. Aksoy diese Schokolade?“, fragt Rashida. „Sie behandelt seit heute früh Gespenster und hat noch nichts gegessen.“"
+    wartet: "„Die Praxis ist gleich nebenan. Und nicht unterwegs probieren, ich habe gezählt!“"
+    ding: "Eine Tafel mit Gruselnüssen"
+    bild: schokolade
+    dank: "„Schokolade! Genau das hätte ich mir selbst verschrieben“, sagt Dr. Aksoy. „Dreimal täglich ein Stück. Oder einmal täglich alles.“"
+  - id: kugel
+    von: berta
+    titel: "Bertas Eisenkugel"
+    bitte: "„Meine Eisenkugel ist weg!“, ruft Berta. „Ohne Kugel und Kette bin ich kein Gespenst, sondern nur ein Bettlaken mit Meinung. Bitte helfen Sie mir!“"
+    wartet: "„Sie ist rund, schwer und rollt gern in dunkle Ecken. Wie ich früher.“"
+    ding: "Eine Eisenkugel"
+    bild: ball
+    bei: [4, 8]
+    fund: "Da ist die Kugel. Sie ist aus Gummi! Das verraten Sie besser niemandem. Bringen Sie sie zu Berta."
+    dank: "„Meine Kugel!“ Berta lässt sie fallen. Die Kugel springt dreimal. „Pssst“, sagt Berta. „Die echte war schlecht für den Rücken.“"
+entdeckungen:
+  - {ort: jahrmarkt, bei: [14, 8], name: "Die Kisten", text: "Auf einer Kiste steht: „Spinnweben, frisch, bitte nicht putzen!“"}
+  - {ort: jahrmarkt, bei: [21, 7], name: "Das Fahrrad", text: "Es gehört dem Grafen. Er fährt nur noch Rad. Fliegen macht ihm Rückenschmerzen."}
+  - {ort: buero, bei: [5, 1], name: "Das Brett", text: "„Mitarbeiter des Monats“ steht hier. Auf dem Foto sieht man niemanden. Es ist der Graf."}
+  - {ort: buero, bei: [14, 6], name: "Der Kopierer", text: "Jemand hat sein Gesicht kopiert. Es war ein Geist. Das Blatt ist weiß."}
+  - {ort: praxis, bei: [2, 6], name: "Die Spielecke", text: "Die Kinder haben ein Krankenhaus für Autos gebaut. Dort wartet man auch drei Stunden."}
+  - {ort: praxis, bei: [1, 8], name: "Der Automat", text: "Es gibt Tee mit Honig, Tee mit Zitrone und Tee mit Knoblauch. Der letzte ist nie ausverkauft. Der Graf hat sich beschwert."}
+  - {ort: bahn, bei: [3, 5], name: "Die Maschine", text: "Die Nebelmaschine. Auf einem Zettel steht: „Nicht zum Inhalieren!“ Darunter: „Schade. Zottel“."}
+  - {ort: bahn, bei: [21, 8], name: "Das Feuer", text: "Hier macht Fauchi Feuer für Kurve fünf. Jemand hat eine Bratwurst danebengelegt."}
+szenen:
+  - id: anruf
+    bei: graf
+    uhr: "16:00"
+    auftrag: "Vor der Geisterbahn steht ein blasser Mann und hustet. Fragen Sie ihn, was los ist."
+    text: "„Ich bin krank“, sagt Graf Egon. „Meine Schicht beginnt um 18 Uhr. Früher habe ich immer eine Fledermaus geschickt. Was soll ich tun?“"
+    antworten:
+      - punkte: 2
+        text: "„Rufen Sie jetzt gleich an. Sagen Sie, dass Sie krank sind und wie lange es ungefähr dauert.“"
+        wirkung: "Der Graf ruft sofort an. „Ich bin krank, wahrscheinlich bis Freitag.“ Das Gespräch dauert zwölf Sekunden. „Und dafür habe ich 300 Jahre Fledermäuse trainiert!“"
+      - punkte: 1
+        text: "„Gehen Sie zuerst zum Arzt und rufen Sie danach an.“"
+        wirkung: "Der Graf geht los. Im Wartezimmer sitzen neun Gespenster. Um 18 Uhr fragt Frau Grusel: „Wo ist der Graf?“ Zuerst anrufen, dann zum Arzt!"
+      - punkte: 0
+        text: "„Warten Sie bis morgen. Vielleicht sind Sie dann gesund.“"
+        wirkung: "Um 18 Uhr steht niemand im Sarg. Ein Kind schaut hinein und sagt: „Leer. Langweilig.“ Frau Grusel wird sehr böse."
+    tipp: "„Unverzüglich“ heißt: so früh wie möglich, am besten vor Arbeitsbeginn. Der Arztbesuch kommt danach."
+    merke: "Melden Sie sich sofort krank, vor Arbeitsbeginn. Sagen Sie auch, wie lange es ungefähr dauert."
+    satz: "Ich bin krank und kann heute leider nicht kommen."
+  - id: runde1
+    art: verteidigen
+    bei: cordula
+    uhr: "16:30"
+    auftrag: "Im Büro hinter der Bahn flüstert es aus allen Ecken. Gehen Sie zu Frau Grusel, der Chefin."
+    text: "„Gerüchte!“, ruft Frau Grusel. „Sie laufen durch mein Büro und erzählen Unsinn. Wenn meine Leute das glauben, meldet sich bald niemand mehr richtig krank. Halten Sie sie auf!“"
+    frage: "Schützen Sie das Büro! Nehmen Sie zuerst eine Lernkarte."
+    wissen: 5
+    stufe: 1
+    helfer: [telefon, stempel, lohn]
+    plan: [[1, 1, melden], [4, 2, lohn], [7, 0, nachweis], [9, 1, melden], [11, 2, nachweis], [13, 3, lohn], [15, 1, lohn], [16, 0, nachweis]]
+    wirkung:
+      - "Die Gerüchte sitzen auf dem Schreibtisch und trinken Frau Grusels Kaffee. „Lesen Sie die Abschnitte 2 bis 4“, seufzt sie. „Ich hole neuen Kaffee.“"
+      - "Geschafft! Aber ein Gerücht hat noch schnell den Kalender aufgegessen. Jetzt ist immer Dienstag."
+      - "Alle weg! Frau Grusel lächelt. Das macht sie nur einmal im Jahr. Es ist ein bisschen gruselig."
+    tipp: "Fragen Sie sich bei jedem Satz: Geht es ums Bescheidsagen, um den Arzt oder um das Geld vom Chef?"
+    merke: "Es gibt zwei Pflichten: sofort Bescheid sagen und rechtzeitig eine Krankschreibung haben. Dafür zahlt der Arbeitgeber bis zu 6 Wochen den Lohn weiter."
+    satz: "Ab wann brauchen Sie eine Krankschreibung von mir?"
+  - id: wochenende
+    bei: siegbert
+    uhr: "17:30"
+    auftrag: "In der Praxis nebenan ist es voll. Ein Geist zählt etwas an den Fingern ab. Helfen Sie ihm."
+    text: "„Ich bin seit Freitag krank“, seufzt Siegbert. „Freitag, Samstag, Sonntag, und heute ist Montag. Am Wochenende habe ich frei. Dann ist heute doch erst mein zweiter Tag, oder?“"
+    antworten:
+      - punkte: 2
+        text: "„Nein, heute ist Tag vier. Sie brauchen heute eine Krankschreibung.“"
+        wirkung: "Siegbert wird noch blasser. „Dann bleibe ich hier sitzen!“ Zehn Minuten später hat er seine Krankschreibung. Der Kugelschreiber ist dreimal durch ihn hindurchgefallen."
+      - punkte: 1
+        text: "„Das weiß ich nicht genau. Fragen Sie am besten gleich hier in der Praxis.“"
+        wirkung: "Das ist vorsichtig und hilft. Am Empfang sagt man ihm: „Es ist der vierte Tag, alle Kalendertage zählen.“ Gut, dass er gefragt hat."
+      - punkte: 0
+        text: "„Richtig, Tag zwei. Kommen Sie am Mittwoch wieder.“"
+        wirkung: "Siegbert schwebt fröhlich nach Hause. Am Mittwoch fragt Frau Grusel, wo die Krankschreibung für Montag und Dienstag ist. Siegbert seufzt lauter als je zuvor."
+    tipp: "Kalendertage sind alle Tage im Kalender. Das Wochenende zählt mit."
+    merke: "Bei „länger als 3 Kalendertage“ zählen auch Samstag und Sonntag."
+    satz: "Ich bin seit Freitag krank und brauche eine Krankschreibung."
+  - id: runde2
+    art: verteidigen
+    bei: aksoy
+    uhr: "18:15"
+    auftrag: "Im Wartezimmer kichert es unter den Stühlen. Laufen Sie zu Dr. Aksoy!"
+    text: "„Jetzt sind sie auch hier“, sagt Dr. Aksoy. „Sie erzählen meinen Patienten, dass die Krankenkasse nie zahlt und dass der Urlaub weg ist. Mein Stempel ist bereit. Und Sie?“"
+    frage: "Neue Gerüchte, neue Helfer. Hören Sie bei jedem Satz genau hin!"
+    wissen: 6
+    stufe: 2
+    helfer: [telefon, stempel, lohn, kasse, sonne, seil]
+    plan: [[1, 0, lohn], [3, 2, kasse], [5, 1, melden], [7, 3, urlaub], [8, 0, nachweis], [10, 2, kasse], [11, 1, lohn], [13, 3, melden], [14, 0, urlaub], [15, 2, nachweis], [17, 1, kasse], [18, 3, urlaub]]
+    wirkung:
+      - "Die Gerüchte haben alle Zeitschriften im Wartezimmer umgeschrieben. Zum Glück sind sie von 2009, und es merkt niemand. „Noch einmal“, sagt Dr. Aksoy."
+      - "Knapp! Ein Gerücht ist noch im Wasserspender. Es blubbert, aber man versteht es nicht."
+      - "Das Wartezimmer ist frei! Dr. Aksoy schreibt Ihnen ein Rezept: „Einmal kräftig stolz sein.“"
+    tipp: "Zwei Gerüchte sind sich ähnlich: Bei dem einen geht es um das Geld vom Chef. Bei dem anderen um die Zeit, in der der Chef nicht zahlt, oder um ein krankes Kind."
+    merke: "Nach 6 Wochen zahlt die Krankenkasse Krankengeld. Und wer im Urlaub krank ist, bekommt die Tage mit Attest zurück."
+    satz: "Wie beantrage ich Krankengeld?"
+  - id: kind
+    bei: matteo
+    uhr: "19:00"
+    auftrag: "Neben den Stühlen steht der Mechaniker Matteo mit einer kleinen Mütze in der Hand. Sprechen Sie mit ihm."
+    text: "„Meine Tochter hat Fieber, und ich bin allein mit ihr“, sagt Matteo. „Morgen kann ich nicht arbeiten. Soll ich einfach sagen, dass ich selbst krank bin?“"
+    antworten:
+      - punkte: 2
+        text: "„Nein. Sagen Sie, dass Ihr Kind krank ist, und fragen Sie Ihre Krankenkasse nach Kinderkrankengeld.“"
+        wirkung: "Dr. Aksoy gibt ihm die Bescheinigung für das Kind. Matteo ist froh. Seine Tochter auch: „Und Mathe?“ – „Mathe ist morgen auch ohne dich krank.“"
+      - punkte: 1
+        text: "„Nehmen Sie doch einfach Urlaub.“"
+        wirkung: "Das geht, wenn Frau Grusel Ja sagt. Aber dann ist ein Urlaubstag weg. Für kranke Kinder gibt es eine eigene Regel."
+      - punkte: 0
+        text: "„Ja, husten Sie am Telefon ein bisschen.“"
+        wirkung: "Matteo hustet so echt, dass Frau Grusel einen Krankenwagen schickt. Das war peinlich. Und ehrlich war es auch nicht: Das kann sogar den Job kosten."
+    tipp: "Krank ist das Kind, nicht der Vater. Für Kinder unter 12 Jahren gibt es Kinderkrankengeld von der Krankenkasse."
+    merke: "Ist Ihr Kind unter 12 krank, gibt es Kinderkrankengeld. Sie brauchen eine Bescheinigung aus der Kinderarztpraxis."
+    satz: "Mein Kind ist krank. Ich kann heute nicht arbeiten."
+  - id: schicht
+    bei: zottel
+    uhr: "20:00"
+    auftrag: "In der Geisterbahn ist es dunkel. In Kurve drei sitzt ein Yeti mit Schal. Setzen Sie sich kurz zu ihm."
+    text: "„Ich bin krankgeschrieben, Halsentzündung“, flüstert Zottel. „Aber heute Abend singe ich in der Eisbar. Das ist ja ein anderer Job. Das ist doch erlaubt, oder?“"
+    antworten:
+      - punkte: 2
+        text: "„Lieber nicht. Singen schadet Ihrem Hals. Sagen Sie den Auftritt ab.“"
+        wirkung: "Zottel sagt ab und trinkt Tee mit Honig. Sehr viel Honig. Am Ende klebt der Schal, aber der Hals wird besser."
+      - punkte: 1
+        text: "„Fragen Sie vorher Ihre Ärztin.“"
+        wirkung: "Dr. Aksoy schaut in seinen Hals und sagt nur ein Wort: „Nein.“ Fragen war gut. Aber beim Singen mit Halsentzündung ist die Antwort leicht."
+      - punkte: 0
+        text: "„Klar, abends haben Sie ja frei.“"
+        wirkung: "Zottel singt drei Lieder. In der ersten Reihe sitzt Frau Grusel. Am nächsten Tag liegt eine Abmahnung im Kühlfach."
+    tipp: "Fragen Sie immer: Hilft es der Heilung oder schadet es ihr? Ein Spaziergang ist meistens in Ordnung, ein Auftritt nicht."
+    merke: "Wer krankgeschrieben ist, tut nichts, was die Heilung verzögert. Sonst droht eine Abmahnung."
+    satz: "Ich muss leider absagen, ich bin noch krank."
+  - id: lange
+    bei: fauchi
+    uhr: "20:45"
+    auftrag: "Weiter hinten hustet ein Drache Seifenblasen. Er sieht traurig aus. Fragen Sie ihn, warum."
+    text: "„Ich bin jetzt die siebte Woche krank“, sagt Fauchi. „Seit drei Jahren mache ich hier Feuer. Aber diesen Monat kam kein Lohn mehr. Bekomme ich jetzt gar nichts?“"
+    antworten:
+      - punkte: 2
+        text: "„Doch. Nach sechs Wochen zahlt Ihre Krankenkasse Krankengeld. Rufen Sie dort morgen an.“"
+        wirkung: "Fauchi strahlt. „Weniger als mein Lohn, aber es reicht für Kohle!“ Vor Freude kommt eine winzige Flamme. Eine Kerze auf dem Tisch brennt jetzt. Romantisch."
+      - punkte: 1
+        text: "„Fragen Sie Frau Grusel, die weiß das bestimmt.“"
+        wirkung: "Frau Grusel weiß es: „Sechs Wochen zahle ich, dann die Krankenkasse.“ Die Antwort stimmt, aber Fauchi muss den Weg noch einmal gehen. Seine Beine sind sehr kurz."
+      - punkte: 0
+        text: "„Leider nein. Sparen Sie ein bisschen.“"
+        wirkung: "Fauchi legt sich auf seinen Goldschatz und weint. Es sind drei Münzen und ein Knopf. Das war ein Gerücht! Es gibt Krankengeld."
+    tipp: "Schauen Sie auf die Tabelle „Wer zahlt wann?“: Bis zur sechsten Woche zahlt der Arbeitgeber, danach die Krankenkasse."
+    merke: "Ab der 7. Woche zahlt die Krankenkasse Krankengeld. Es ist weniger als der normale Lohn."
+    satz: "Ich bin seit sechs Wochen krank. Wer zahlt jetzt?"
+  - id: finale
+    art: verteidigen
+    bei: cordula
+    ort: bahn
+    plaetze: {cordula: [11, 6]}
+    treff: [11, 7]
+    uhr: "21:30"
+    auftrag: "Alle Fackeln flackern. In der Mitte der Geisterbahn steht Frau Grusel und flüstert Ihren Namen. Schnell zu ihr!"
+    text: "„Es kommt“, sagt Frau Grusel. „Das Große Gerücht. Es sagt nur einen Satz, aber alle glauben ihn. Kein Helfer hält es auf. Nur Ihr Wissen!“"
+    frage: "Die letzte Runde. Nur richtige Lernkarten machen das Große Gerücht klein!"
+    wissen: 8
+    stufe: 3
+    helfer: [telefon, stempel, lohn, kasse, sonne, tee, seil]
+    plan: [[1, 2, verhalten], [3, 0, melden], [5, 1, lohn], [6, 3, kasse], [8, 2, nachweis], [9, 0, verhalten], [11, 1, urlaub], [12, 3, lohn], [13, 2, verhalten], [15, 0, nachweis], [16, 1, boss], [18, 3, kasse], [19, 2, urlaub], [21, 0, melden], [22, 3, verhalten]]
+    wirkung:
+      - "„BUH!“, sagt das Große Gerücht. Das Licht geht aus. Sogar die Gespenster erschrecken sich. „Lesen Sie noch einmal nach“, flüstert Frau Grusel. „Ich suche die Sicherung.“"
+      - "Das Große Gerücht ist nur noch so groß wie eine Maus. Es piepst: „Ich habe das auch nur gehört …“"
+      - "PUFF! Das Große Gerücht platzt wie ein Luftballon. Es regnet Konfetti, und alle Gespenster rufen: „Buh!“ Das ist hier Applaus."
+    tipp: "Kommt das Große Gerücht, dann nehmen Sie Lernkarten. Jede richtige Antwort trifft es."
+    merke: "Wer krank ist, hat Rechte und Pflichten. Glauben Sie keinem Gerücht, fragen Sie nach."
+    satz: "Stimmt das wirklich? Wo kann ich das nachlesen?"

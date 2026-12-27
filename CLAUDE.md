@@ -290,7 +290,8 @@ runs it, `abenteuer-bilder.js` draws, `abenteuer-spiele.js` holds the tasks betw
   studio without sound; four silent scenes to direct, four talks, side quests, epilogue), `brutto-und-netto` (hard: former pirates on their first pay
   day, on a ship and an island; three chests of gold and a queue of people who want some of it, side quests, epilogue),
   `arbeitszeit-und-pausen` (medium to hard: a weather factory above the clouds where everybody is overtired; three shift plans, each harder, four
-  talks, side quests, epilogue).
+  talks, side quests, epilogue), `krank-im-job` (hard: a ghost train at the fair where the ghosts are ill; three rounds of the defence game
+  against red rumours about sick leave, five talks, side quests, epilogue).
 
 How it is written: a ` ```abenteuer ` block holds one line,
 `datei: <slug>.abenteuer.yaml`; the file next to the article holds the content, `abenteuer_html` in `build.py` checks it.
