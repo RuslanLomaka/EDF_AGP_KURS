@@ -80,6 +80,13 @@
         if (dreht && !ruhig) { g.fillStyle = 'rgba(255,255,255,0.5)'; g.fillRect((t * 7) % b, 0, 1, h); g.fillStyle = 'rgba(0,0,0,0.5)'; for (let i = 0; i < 5; i++) g.fillRect((t * (i + 3)) % b, (t * (i + 2)) % h, 2, 2); }
       }
     };
+    /** On phones the picture stays in view (style.css); the text must start below it, not behind it. */
+    const zeigeText = () => {
+      w.zeigeAlles();
+      const text = w.feld.querySelector('.ab-meldung, .ab-auftrag');
+      const verdeckt = w.buehne.getBoundingClientRect().bottom + 8 - (text ? text.getBoundingClientRect().top : Infinity);
+      if (getComputedStyle(w.buehne).position === 'sticky' && verdeckt > 0) window.scrollBy({ top: -verdeckt, behavior: 'instant' });
+    };
     const los = w.knopf('ab-knopf ab-los', 'Film ab!', dreh);
     function zeige() {
       const gruppen = s.regler.map(r => {
@@ -105,7 +112,7 @@
       const steuer = w.el('p', 'ab-steuer');
       steuer.append(los, w.ueberspringen(s));
       w.setze(w.el('p', 'ab-auftrag', w.ersetze(s.frage)), ...gruppen, steuer);
-      w.zeigeAlles();
+      zeigeText();
     }
     function dreh() {
       const dauer = w.ruhig.matches ? 0 : 1500;
@@ -142,9 +149,10 @@
         steuer.append(w.knopf('ab-knopf', 'Zum Ergebnis', () => w.fertig(s, punkte(fehler))));
       }
       w.setze(...teile, steuer);
-      w.zeigeAlles();
+      zeigeText();
     }
     w.modus('spiel');
+    w.buehne.closest('.abenteuer').dataset.art = 'regie';
     zeige();
   };
 })();

@@ -81,7 +81,7 @@ orte:
     titel: "Das Kino „Lichtblick“"
     wann: "20 Uhr, alle Plätze sind besetzt"
     start: [2, 8]
-    farben: {wand: "#7f1d2e", mauer: "#2a1420", boden: "#6d4a5a"}
+    farben: {leinwand: true, wand: "#7f1d2e", mauer: "#2a1420", boden: "#6d4a5a"}
     karte:
       - "######################"
       - "#WWWWWWwwwwwwwwWWWWWW#"
@@ -131,7 +131,7 @@ nebenaufgaben:
     wartet: "„Ich war heute nur ganz vorn, bei der Leinwand“, sagt Herr Brösel."
     ding: "Ein kleiner Schlüssel"
     bild: schluessel
-    bei: [15, 3]
+    bei: [17, 3]
     fund: "Ein kleiner Schlüssel. Er klebt ein bisschen und riecht nach Karamell. Bringen Sie ihn Herrn Brösel."
     dank: "Klick! Es macht „plopp“ und dann „ploppploppplopp“. Herr Brösel hat Tränen in den Augen. „Die erste Tüte ist für Sie!“"
 entdeckungen:
@@ -286,7 +286,7 @@ szenen:
     auftrag: "Herr Kurz möchte mit Ihnen sprechen, vor allen Leuten auf der Bühne. Fiete hat wieder Ton! Gehen Sie zu Renate nach vorn."
     text: "„Herr Kurz sucht jemanden für das ganze Jahr“, flüstert Renate. Bei ihr hören es auch die Leute in der letzten Reihe.\n„Jetzt sind Sie selbst dran, {anrede}! Und denken Sie daran, wen Sie vor sich haben!“"
     art: regie
-    frage: "Jetzt stehen Sie selbst auf der Bühne, links im Bild. Herr Kurz wartet auf Sie. Wie zeigen Sie: Ich möchte diese Stelle?"
+    frage: "Jetzt stehen Sie selbst auf der Bühne, links im Bild. Herr Kurz wartet auf Sie, und Linh filmt natürlich mit. Wie zeigen Sie: Ich möchte diese Stelle?"
     kulisse: buehne
     partner: kurz
     mimik: ernst

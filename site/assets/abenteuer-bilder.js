@@ -343,6 +343,11 @@
             p(2, 1, 12, 10, '#7a5a3c'); p(3, 2, 10, 8, ort.licht === 'nacht' ? '#232a55' : '#9cc4dd'); p(3, 7, 10, 3, ort.licht === 'nacht' ? '#1b2146' : '#7fa9c4'); p(7, 2, 1, 8, '#7a5a3c'); p(4, 3, 2, 1, '#d8edf8'); p(9, 4, 3, 1, '#d8edf8');
           } else if (z === 'U') {
             p(4, 1, 8, 9, DUNKEL); p(5, 2, 6, 7, '#ffffff'); p(8, 3, 1, 3, DUNKEL); p(8, 5, 2, 1, '#d92d20');
+          } else if (z === 'w' && farben.leinwand) {  // the screen of a cinema; the film is over
+            let nr = 0; while (an(x - 1 - nr, y) === 'w') nr++;
+            p(0, 0, 16, 14, '#1b1622'); p(nr ? 0 : 2, 1, an(x + 1, y) === 'w' ? 16 : 14, 12, '#ece8da');
+            const E = [[0, 0, 1, 7], [1, 0, 3, 1], [1, 3, 2, 1], [1, 6, 3, 1]], buchstabe = [E, [[0, 0, 1, 7], [4, 0, 1, 7], [1, 1, 1, 2], [2, 3, 1, 1], [3, 4, 1, 2]], [[0, 0, 1, 7], [1, 0, 2, 1], [1, 6, 2, 1], [3, 1, 1, 5]], E][nr - 2];
+            if (buchstabe) buchstabe.forEach(([dx, dy, bb, hh]) => p(6 + dx, 4 + dy, bb, hh, '#1b1622'));
           } else if (z === 'w') {
             p(0, 1, 16, 10, '#8791a8'); p(0, 2, 16, 8, '#ffffff');
             if (an(x - 1, y) !== 'w') { p(0, 1, 1, 10, '#8791a8'); p(3, 4, 9, 1, '#2563eb'); p(3, 6, 6, 1, '#2563eb'); p(3, 8, 8, 1, '#a3a9ba'); }

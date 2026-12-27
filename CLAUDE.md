@@ -286,13 +286,14 @@ runs it, `abenteuer-bilder.js` draws, `abenteuer-spiele.js` holds the tasks betw
   `vorstellungsgespraech` (hard: a job interview in a circus ring; pack the folder, then dice against a lion tamer, a nosy magician and the
   director, side quests, four endings), `bewerbungshelfer` (medium: a snowed-in mountain hut; put commands into the right order for a letter robot who
   takes them literally, side quests, epilogue), `lebenslauf` (medium: a night in a museum with two ghosts who want a job; three
-  excavations, each harder, side quests, epilogue).
+  excavations, each harder, side quests, epilogue), `koerpersprache` (medium: a film
+  studio without sound; four silent scenes to direct, four talks, side quests, epilogue).
 
 How it is written: a ` ```abenteuer ` block holds one line,
 `datei: <slug>.abenteuer.yaml`; the file next to the article holds the content, `abenteuer_html` in `build.py` checks it.
 - `orte`: the places by name, each with `titel`, `wann` (small line on the chapter card), `karte`, `start` and optional
   `jahreszeit` (winter, fruehling, sommer, herbst), `licht` (tag, abend, nacht, dunkel = only a glow around the player),
-  `wetter`, `farben` (mauer, wand, boden, fassade; `dach` turns buildings into striped tents), `tiere`, `verkehr` (bicycles or cars on a row; if one can walk there,
+  `wetter`, `farben` (mauer, wand, boden, fassade; `dach` turns buildings into striped tents, `leinwand: true` the whiteboard `w` into a cinema screen), `tiere`, `verkehr` (bicycles or cars on a row; if one can walk there,
   `warnung` and `klingeln` say what happens). People, things to discover and scenes belong to a place (`ort`). A game with one
   place may keep `karte`, `start` and `wetter` at the top.
 - `art` in a scene makes it a task instead of a talk (`frage`, `wirkung` for 0, 1 and 2 points): `sammeln` (things on the
@@ -324,6 +325,11 @@ How it is written: a ` ```abenteuer ` block holds one line,
   (`text`, `grund`) do not belong there. With `luecke` (`zeit`, `frage`, three `wege` with `text`, `darum`, one `gut: true`) the player
   then finds the gap of more than three months by its dates and fills it; without one, `fertig` is the last text. The build computes
   the gaps itself. Tile `0` on a map is a deep pit. Rules are tested in `assets/graben.test.js`.
+- `art: regie` (`abenteuer-regie.js`): directing a silent film. The learner sets the body language of an actor, sees it at once and films; after
+  each take the page explains how every signal was understood. `kulisse` (buero, laden, buehne), `spielt` (person; without it the chosen figure),
+  `partner`, `mimik` (face of the partner), `titel` (card of the film) and 3 to 6 `regler`: `was` (blick, gesicht, haende, haltung, abstand, stimme),
+  `gut` with its reason `darum`, and `sonst` with two wrong options and what they look like. The names are in `REGLER` (page) and `REGIE` (`build.py`);
+  `pose` in `abenteuer-bilder.js` draws them. One mistake in all takes still gives two points, two or three give one. Rules are tested in `assets/regie.test.js`.
 - `ende.enden`: several endings (`titel`, `text`, `tipp`, `szene` + `punkte`, `geholfen` = side quests); the first that fits is shown,
   the last one has no condition.
 - `nebenaufgaben`: side quests (blue "?" over a person): somebody who is not the person of the scene asks for help, a thing is found or carried, thanks.
