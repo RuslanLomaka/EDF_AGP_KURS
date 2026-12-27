@@ -1,0 +1,194 @@
+# Translations of kuendigung-einfach-erklaert.md, made by computer. The German text is the original.
+# kurz: one line per point of "Kurz gesagt". plus: the tips with a star. spiel: per scene of the game [task, rule, phrase].
+uk:
+  kurz:
+    - "Звичайне звільнення (ordentliche Kündigung) має строк: Ви працюєте далі до кінця цього строку."
+    - "Звільнення без строку (fristlos) діє одразу. Для цього потрібна важлива причина."
+    - "Самої причини замало: роботодавець має також дотримуватися правил закону."
+    - "Деякі люди мають особливий захист від звільнення, наприклад вагітні або люди в батьківській відпустці."
+    - "Що довше Ви працюєте на фірмі, то довший строк, якщо звільняє роботодавець."
+    - "Два строки для Вас: протягом 3 днів зареєструйтеся в агентстві праці як особа, що шукає роботу. Якщо хочете захищатися: позов до суду з трудових справ протягом 3 тижнів."
+  plus:
+    t-wort: "Так само можна розірвати договір на квартиру, мобільний зв’язок і фітнес-клуб. З фітнес-клубом строк здається найдовшим."
+    t-post: "Строк може йти, навіть коли Ви в поїздці. Попросіть людину, якій довіряєте, переглядати Вашу пошту."
+    t-umschlag: "Напишіть дату на конверті й збережіть його. Також сфотографуйте лист. Усі строки починаються з цього дня."
+    t-freizeit: "Після звільнення роботодавець має на Ваше прохання дати Вам час на пошук нової роботи, наприклад на співбесіду. Запитайте заздалегідь. Так написано в § 629 BGB."
+    t-hilfsweise: "Це слово допоможе, якщо Ви помилилися з датою. Тоді просто діє наступний правильний термін."
+  spiel:
+    start: ["У «Гранд-готелі Морґенрьоте» біля моря новий директор. Зіґфрід Заузевінд усе робить швидко: їсть, говорить, а сьогодні, 12 квітня, швидко звільняє майже всіх. Через гучномовець, по телефону й листами, повними помилок. Це Ваш перший день у відділі кадрів. На столі дві печатки й книга законів. Починаємо!"]
+    "ruf": ["У гучномовці тріщить: «Пані Курт, Ви звільнені!» Підійдіть до Зейнеп на рецепції.", "Звільнення дійсне лише на папері та з власноручним підписом.", "Дайте мені це, будь ласка, письмово."]
+    "gruende": ["Ліфт стоїть. Піт тримає в руці п’ять кабелів. Допоможіть йому.", "Є три види причин: на фірмі, у поведінці, в особі працівника. Без строку можна лише з важливої причини.", "З якої причини мене звільняють?"]
+    "zettel": ["На кухні вібрує телефон. Радек дивиться на нього й упускає ложку. Підійдіть до нього.", "Звільнення телефоном чи електронною поштою недійсне, навіть якщо дата правильна.", "Це звільнення не на папері. Воно недійсне."]
+    "jahre": ["Біля дверей Вень балансує стосом тарілок і справжнім листом. Поговоріть з ним.", "Що довше Ви на фірмі, то довший строк, якщо звільняє роботодавець.", "Коли мій останній робочий день?"]
+    "brief": ["У саду між живоплотами стоїть садівник Геннінґ. Він тримає лист. Підійдіть до нього.", "Навіть якщо форма і строк правильні, причину можна перевірити: протягом 3 тижнів у суді з трудових справ.", "Чи можете Ви, будь ласка, перевірити це звільнення?"]
+    "sofort": ["На пляжі рятувальниця Аша махає мокрим листом. Біжіть до неї.", "Після звільнення: за 3 дні зареєструватися як особа, що шукає роботу, за 3 тижні подати позов.", "Я хочу зареєструватися як особа, що шукає роботу."]
+    "schutz": ["У відділі кадрів хтось уже сидить. Дуня складає з листа крокодила. Підійдіть до неї.", "Вагітні та інші групи мають особливий захист. Навіть проти неправильного звільнення треба подати позов протягом 3 тижнів.", "Я вагітна. Я маю особливий захист від звільнення."]
+    "eile": ["Раптом посеред кімнати стоїть директор з аркушем і двома ручками. Підійдіть до нього.", "Ніколи не підписуйте угоду про розірвання договору одразу. Візьміть її з собою й дайте перевірити.", "Я візьму це з собою й дам перевірити."]
+ar:
+  kurz:
+    - "الإنهاء العادي (ordentliche Kündigung) له مهلة: تواصل العمل حتى نهاية المهلة."
+    - "الإنهاء دون مهلة (fristlos) يسري فورًا، ويحتاج إلى سبب مهم."
+    - "السبب وحده لا يكفي: يجب على صاحب العمل أن يلتزم أيضًا بقواعد القانون."
+    - "لبعض الناس حماية خاصة من إنهاء العمل، مثل الحوامل أو من هم في إجازة الوالدين."
+    - "كلما طالت مدة عملك في الشركة، طالت المهلة إذا كان صاحب العمل هو من ينهي العقد."
+    - "مهلتان لك: سجّل نفسك خلال 3 أيام لدى وكالة العمل كباحث عن عمل. وإذا أردت الدفاع عن نفسك: دعوى أمام محكمة العمل خلال 3 أسابيع."
+  plus:
+    t-wort: "يمكن أيضًا إنهاء عقد السكن والهاتف ونادي الرياضة. ومع نادي الرياضة تبدو المهلة أطول من غيرها."
+    t-post: "قد تبدأ المهلة حتى وأنت مسافر. اطلب من شخص تثق به أن ينظر في بريدك."
+    t-umschlag: "اكتب التاريخ على الظرف واحتفظ به. والتقط أيضًا صورة للرسالة. كل المهل تبدأ من هذا اليوم."
+    t-freizeit: "بعد إنهاء العقد يجب على صاحب العمل، إذا طلبت، أن يمنحك وقتًا للبحث عن عمل جديد، مثلًا لمقابلة عمل. اسأل مسبقًا. هذا في المادة 629 من القانون المدني (BGB)."
+    t-hilfsweise: "تساعد هذه الكلمة إذا أخطأت في حساب التاريخ. عندها يسري ببساطة الموعد الصحيح التالي."
+  spiel:
+    start: ["لفندق «غراند هوتيل مورغنروته» على البحر مدير جديد. زيغفريد زاوزفيند يفعل كل شيء بسرعة: يأكل بسرعة، يتكلم بسرعة، واليوم، 12 أبريل، ينهي بسرعة عمل الجميع تقريبًا. عبر مكبر الصوت، وعبر الهاتف، وبرسائل مليئة بالأخطاء. إنه يومك الأول في مكتب شؤون الموظفين. على مكتبك ختمان وكتاب قوانين. هيا نبدأ!"]
+    "ruf": ["مكبر الصوت يقول: «السيدة كورت، أنتِ مفصولة!» اذهب إلى زينب في الاستقبال.", "إنهاء العقد لا يصح إلا على ورق ومع توقيع باليد.", "من فضلك أعطني ذلك مكتوبًا."]
+    "gruende": ["المصعد متوقف. بيت يحمل خمسة أسلاك في يده. ساعده.", "هناك ثلاثة أنواع من الأسباب: في الشركة، أو في السلوك، أو في الشخص. ودون مهلة فقط لسبب مهم.", "لأي سبب يُنهى عقدي؟"]
+    "zettel": ["في المطبخ يهتز هاتف. ينظر راديك إليه فتسقط الملعقة من يده. اذهب إليه.", "إنهاء العقد عبر الهاتف أو البريد الإلكتروني غير صالح، حتى لو كان التاريخ صحيحًا.", "هذا الإنهاء ليس على ورق. إنه غير صالح."]
+    "jahre": ["بجانب الباب يوازن وين كومة أطباق ورسالة حقيقية. تحدث معه.", "كلما طالت مدتك في الشركة، طالت المهلة إذا أنهى صاحب العمل العقد.", "متى يكون آخر يوم عمل لي؟"]
+    "brief": ["في الحديقة يقف البستاني هينينغ بين الشجيرات. يحمل رسالة. اذهب إليه.", "حتى لو كان الشكل والمهلة صحيحين، يمكن فحص السبب: خلال 3 أسابيع أمام محكمة العمل.", "هل يمكنكم من فضلكم فحص هذا الإنهاء؟"]
+    "sofort": ["على الشاطئ تلوّح المنقذة آشا برسالة مبللة. أسرع إليها.", "بعد إنهاء العقد: التسجيل كباحث عن عمل خلال 3 أيام، ورفع الدعوى خلال 3 أسابيع.", "أريد أن أسجل نفسي كباحث عن عمل."]
+    "schutz": ["في مكتب شؤون الموظفين تجلس دونيا وتطوي من رسالة تمساحًا. اذهب إليها.", "للحوامل وفئات أخرى حماية خاصة. وحتى ضد إنهاء خاطئ يجب رفع الدعوى خلال 3 أسابيع.", "أنا حامل. لدي حماية خاصة من إنهاء العمل."]
+    "eile": ["فجأة يقف المدير وسط المكتب ومعه ورقة وقلمان. اذهب إليه.", "لا توقّع أبدًا اتفاق إنهاء العقد فورًا. خذه معك واطلب فحصه.", "سآخذ هذا معي وأطلب فحصه."]
+fa:
+  kurz:
+    - "فسخ عادی (ordentliche Kündigung) مهلت دارد: تا پایان مهلت به کار ادامه می‌دهید."
+    - "فسخ بدون مهلت (fristlos) فوراً اثر دارد. برای آن دلیل مهمی لازم است."
+    - "دلیل به‌تنهایی کافی نیست: کارفرما باید قوانین را هم رعایت کند."
+    - "بعضی افراد در برابر اخراج حمایت ویژه دارند، مثلاً زنان باردار یا کسانی که در مرخصی والدین هستند."
+    - "هرچه بیشتر در شرکت بوده باشید، مهلت طولانی‌تر است، وقتی کارفرما فسخ می‌کند."
+    - "دو مهلت برای شما: ظرف 3 روز در ادارهٔ کار به‌عنوان جویای کار ثبت‌نام کنید. اگر می‌خواهید از خود دفاع کنید: شکایت در دادگاه کار ظرف 3 هفته."
+  plus:
+    t-wort: "قرارداد خانه، موبایل و باشگاه ورزشی را هم می‌توان فسخ کرد. مهلت باشگاه از همه طولانی‌تر به نظر می‌رسد."
+    t-post: "حتی وقتی در سفر هستید، مهلت ممکن است شروع شود. از کسی که به او اعتماد دارید بخواهید نامه‌هایتان را ببیند."
+    t-umschlag: "تاریخ را روی پاکت بنویسید و پاکت را نگه دارید. از نامه عکس هم بگیرید. همهٔ مهلت‌ها از این روز شروع می‌شوند."
+    t-freizeit: "پس از فسخ، کارفرما باید به درخواست شما برای جستجوی کار جدید وقت بدهد، مثلاً برای مصاحبه. از قبل بپرسید. این در مادهٔ 629 قانون مدنی (BGB) آمده است."
+    t-hilfsweise: "این واژه کمک می‌کند اگر در محاسبهٔ تاریخ اشتباه کرده باشید. در این صورت نزدیک‌ترین تاریخ درست معتبر است."
+  spiel:
+    start: ["گراند هتل مورگن‌روته در کنار دریا مدیر تازه‌ای دارد. زیگفرید زاوزه‌ویند همه‌کار را سریع انجام می‌دهد: سریع می‌خورد، سریع حرف می‌زند و امروز، 12 آوریل، تقریباً همه را سریع اخراج می‌کند. با بلندگو، با موبایل و با نامه‌های پر از اشتباه. امروز نخستین روز شما در کارگزینی است. روی میزتان دو مُهر و یک کتاب قانون هست. شروع می‌کنیم!"]
+    "ruf": ["از بلندگو صدا می‌آید: «خانم کورت، شما اخراج هستید!» نزد زینب در پذیرش بروید.", "فسخ فقط روی کاغذ و با امضای دستی معتبر است.", "لطفاً این را کتبی به من بدهید."]
+    "gruende": ["آسانسور ایستاده است. پیت پنج سیم در دست دارد. به او کمک کنید.", "سه نوع دلیل وجود دارد: شرکت، رفتار یا خود شخص. بدون مهلت فقط با دلیل مهم ممکن است.", "به چه دلیلی مرا اخراج می‌کنید؟"]
+    "zettel": ["در آشپزخانه موبایلی می‌لرزد. رادک نگاه می‌کند و قاشق از دستش می‌افتد. نزد او بروید.", "فسخ با موبایل یا ایمیل نامعتبر است، حتی اگر تاریخ درست باشد.", "این فسخ روی کاغذ نیست. نامعتبر است."]
+    "jahre": ["کنار در، ون یک دسته بشقاب و یک نامهٔ واقعی را نگه داشته است. با او صحبت کنید.", "هرچه بیشتر در شرکت باشید، مهلت طولانی‌تر است، وقتی کارفرما فسخ می‌کند.", "آخرین روز کاری من کی است؟"]
+    "brief": ["در باغ، هنینگ باغبان میان پرچین‌ها ایستاده است. نامه‌ای در دست دارد. نزد او بروید.", "حتی اگر شکل و مهلت درست باشد، می‌توان دلیل را بررسی کرد: ظرف 3 هفته در دادگاه کار.", "می‌توانید لطفاً این فسخ را بررسی کنید؟"]
+    "sofort": ["کنار ساحل، آشای نجات‌غریق نامهٔ خیسی را تکان می‌دهد. زود نزد او بروید.", "پس از فسخ: ظرف 3 روز ثبت‌نام به‌عنوان جویای کار، ظرف 3 هفته شکایت.", "می‌خواهم به‌عنوان جویای کار ثبت‌نام کنم."]
+    "schutz": ["در کارگزینی دونیا نشسته و از نامه‌ای تمساح کاغذی می‌سازد. نزد او بروید.", "زنان باردار و گروه‌های دیگر حمایت ویژه دارند. در برابر فسخ نادرست هم باید ظرف 3 هفته شکایت کرد.", "من باردارم. در برابر اخراج حمایت ویژه دارم."]
+    "eile": ["مدیر ناگهان وسط دفتر ایستاده، با یک برگه و دو خودکار. نزد او بروید.", "هرگز توافق‌نامهٔ پایان قرارداد را فوراً امضا نکنید. آن را با خود ببرید و بدهید بررسی کنند.", "این را با خودم می‌برم و می‌دهم بررسی کنند."]
+tr:
+  kurz:
+    - "Olağan feshin (ordentliche Kündigung) bir süresi vardır: Süre bitene kadar çalışmaya devam edersiniz."
+    - "Süresiz fesih (fristlos) hemen geçerli olur. Bunun için önemli bir neden gerekir."
+    - "Neden tek başına yetmez: İşveren yasal kurallara da uymak zorundadır."
+    - "Bazı kişiler işten çıkarılmaya karşı özel olarak korunur, örneğin hamileler veya ebeveyn iznindekiler."
+    - "İşveren feshederse, firmada ne kadar uzun çalıştıysanız süre o kadar uzundur."
+    - "Sizin için iki süre: 3 gün içinde iş kurumuna iş arayan olarak kaydolun. Karşı çıkmak istiyorsanız 3 hafta içinde iş mahkemesinde dava açın."
+  plus:
+    t-wort: "Ev, telefon ve spor salonu sözleşmesi de feshedilebilir. En uzun gelen süre spor salonununkidir."
+    t-post: "Seyahatte olsanız bile süre işleyebilir. Güvendiğiniz birinden postanıza bakmasını isteyin."
+    t-umschlag: "Tarihi zarfın üstüne yazın ve zarfı saklayın. Mektubun fotoğrafını da çekin. Bütün süreler bu günle başlar."
+    t-freizeit: "Fesihten sonra işveren, isterseniz size yeni iş aramak için zaman vermek zorundadır, örneğin bir iş görüşmesi için. Önceden sorun. Bu, BGB 629. maddede yazar."
+    t-hilfsweise: "Bu kelime, tarihi yanlış hesapladıysanız yardımcı olur. O zaman bir sonraki doğru tarih geçerli olur."
+  spiel:
+    start: ["Deniz kenarındaki Grand Hotel Morgenröte’nin yeni bir müdürü var. Siegfried Sausewind her şeyi hızlı yapar: hızlı yer, hızlı konuşur ve bugün, 12 Nisan’da, neredeyse herkesi hızlıca işten çıkarıyor. Hoparlörle, telefonla ve hata dolu mektuplarla. Bugün personel bürosunda ilk gününüz. Masanızda iki damga ve bir kanun kitabı var. Başlıyoruz!"]
+    "ruf": ["Hoparlörden ses geliyor: “Bayan Kurt, kovuldunuz!” Resepsiyondaki Zeynep’in yanına gidin.", "Fesih ancak kâğıt üzerinde ve elle atılmış imzayla geçerlidir.", "Lütfen bunu bana yazılı verin."]
+    "gruende": ["Asansör durmuş. Pit’in elinde beş kablo var. Ona yardım edin.", "Üç tür neden vardır: işletme, davranış veya kişi. Süresiz fesih ancak önemli bir nedenle olur.", "Hangi nedenle işten çıkarılıyorum?"]
+    "zettel": ["Mutfakta bir telefon titriyor. Radek bakıyor ve kaşığı düşürüyor. Yanına gidin.", "Telefonla veya e-postayla fesih geçersizdir, tarih doğru olsa bile.", "Bu fesih kâğıt üzerinde değil. Geçersiz."]
+    "jahre": ["Kapının yanında Wen bir yığın tabağı ve gerçek bir mektubu dengede tutuyor. Onunla konuşun.", "İşveren feshederse, firmada ne kadar uzunsanız süre o kadar uzundur.", "Son iş günüm ne zaman?"]
+    "brief": ["Bahçede bahçıvan Henning çitlerin arasında duruyor. Elinde bir mektup var. Yanına gidin.", "Şekil ve süre doğru olsa da neden inceletilebilir: 3 hafta içinde iş mahkemesinde.", "Bu feshi lütfen inceler misiniz?"]
+    "sofort": ["Plajda cankurtaran Asha ıslak bir mektup sallıyor. Yanına koşun.", "Fesihten sonra: 3 gün içinde iş arayan olarak kaydolun, 3 hafta içinde dava açın.", "İş arayan olarak kaydolmak istiyorum."]
+    "schutz": ["Personel bürosunda Dunja oturuyor ve bir mektuptan timsah katlıyor. Yanına gidin.", "Hamileler ve başka gruplar özel olarak korunur. Hatalı feshe karşı da 3 hafta içinde dava açmak gerekir.", "Hamileyim. İşten çıkarılmaya karşı özel korumam var."]
+    "eile": ["Müdür birden büronun ortasında duruyor, elinde bir kâğıt ve iki kalem var. Yanına gidin.", "Karşılıklı fesih anlaşmasını asla hemen imzalamayın. Yanınıza alın ve inceletin.", "Bunu yanıma alıp inceleteceğim."]
+bg:
+  kurz:
+    - "Редовното уволнение (ordentliche Kündigung) има срок: работите до края на срока."
+    - "Уволнението без срок (fristlos) важи веднага. За него трябва важна причина."
+    - "Само причина не стига: работодателят трябва да спазва и правилата на закона."
+    - "Някои хора имат особена защита срещу уволнение, например бременни или хора в родителски отпуск."
+    - "Колкото по-дълго сте във фирмата, толкова по-дълъг е срокът, когато работодателят уволнява."
+    - "Два срока за Вас: до 3 дни се регистрирайте в агенцията по труда като търсещ работа. Ако искате да се защитите: иск в трудовия съд до 3 седмици."
+  plus:
+    t-wort: "Може да се прекрати и договорът за жилище, телефон или фитнес. При фитнеса срокът изглежда най-дълъг."
+    t-post: "Срокът може да тече и когато сте на път. Помолете човек, на когото вярвате, да преглежда пощата Ви."
+    t-umschlag: "Напишете датата на плика и го запазете. Направете и снимка на писмото. Всички срокове започват от този ден."
+    t-freizeit: "След уволнение работодателят трябва при Ваше желание да Ви даде време да търсите нова работа, например за интервю. Попитайте предварително. Така пише в § 629 BGB."
+    t-hilfsweise: "Думата помага, ако сте сгрешили датата. Тогава просто важи следващата правилна дата."
+  spiel:
+    start: ["Гранд хотел „Моргенрьоте“ на морето има нов директор. Зигфрид Заузевинд прави всичко бързо: яде бързо, говори бързо и днес, 12 април, бързо уволнява почти всички. По високоговорителя, по телефона и с писма, пълни с грешки. Това е първият Ви ден в отдел „Персонал“. На бюрото Ви има два печата и книга със закони. Започваме!"]
+    "ruf": ["Високоговорителят пука: „Г-жо Курт, уволнена сте!“ Отидете при Зейнеп на рецепцията.", "Уволнението важи само на хартия и с подпис на ръка.", "Моля, дайте ми това писмено."]
+    "gruende": ["Асансьорът е спрял. Пит държи пет кабела в ръка. Помогнете му.", "Има три вида причини: във фирмата, в поведението или в човека. Без срок може само при важна причина.", "По каква причина ме уволнявате?"]
+    "zettel": ["В кухнята вибрира телефон. Радек го поглежда и изпуска лъжицата. Отидете при него.", "Уволнение по телефон или имейл е невалидно, дори датата да е вярна.", "Това уволнение не е на хартия. То е невалидно."]
+    "jahre": ["До вратата Уен крепи купчина чинии и истинско писмо. Говорете с него.", "Колкото по-дълго сте във фирмата, толкова по-дълъг е срокът, когато работодателят уволнява.", "Кога е последният ми работен ден?"]
+    "brief": ["В градината между живите плетове стои градинарят Хенинг. Той държи писмо. Отидете при него.", "Дори формата и срокът да са верни, причината може да се провери: до 3 седмици в трудовия съд.", "Можете ли, моля, да проверите това уволнение?"]
+    "sofort": ["На плажа спасителката Аша маха с мокро писмо. Бягайте при нея.", "След уволнение: до 3 дни регистрация като търсещ работа, до 3 седмици иск.", "Искам да се регистрирам като търсещ (търсеща) работа."]
+    "schutz": ["В отдел „Персонал“ Дуня седи и сгъва крокодил от писмо. Отидете при нея.", "Бременните и други групи имат особена защита. И срещу грешно уволнение трябва да се подаде иск до 3 седмици.", "Бременна съм. Имам особена защита срещу уволнение."]
+    "eile": ["Директорът изведнъж стои насред офиса с лист и две химикалки. Отидете при него.", "Никога не подписвайте веднага споразумение за прекратяване. Вземете го и го дайте за проверка.", "Ще го взема и ще го дам за проверка."]
+ro:
+  kurz:
+    - "Concedierea obișnuită (ordentliche Kündigung) are un termen: lucrați mai departe până la sfârșitul termenului."
+    - "Concedierea fără preaviz (fristlos) are efect imediat. Pentru ea este nevoie de un motiv important."
+    - "Un motiv singur nu ajunge: angajatorul trebuie să respecte și regulile legii."
+    - "Unele persoane au o protecție specială împotriva concedierii, de exemplu femeile însărcinate sau cei în concediu parental."
+    - "Cu cât sunteți de mai mult timp în firmă, cu atât termenul este mai lung, dacă angajatorul concediază."
+    - "Două termene pentru dumneavoastră: în 3 zile vă înregistrați la agenția de muncă ca persoană în căutarea unui loc de muncă. Dacă vreți să vă apărați: acțiune la tribunalul muncii în 3 săptămâni."
+  plus:
+    t-wort: "Se pot rezilia și contractul de locuință, cel de telefon și cel de la sala de fitness. La sala de fitness termenul pare cel mai lung."
+    t-post: "Termenul poate curge și când sunteți plecat. Rugați pe cineva de încredere să se uite la poșta dumneavoastră."
+    t-umschlag: "Scrieți data pe plic și păstrați plicul. Faceți și o fotografie a scrisorii. Toate termenele încep din această zi."
+    t-freizeit: "După concediere, angajatorul trebuie să vă dea, la cerere, timp pentru căutarea unui nou loc de muncă, de exemplu pentru un interviu. Întrebați înainte. Așa scrie în § 629 BGB."
+    t-hilfsweise: "Cuvântul ajută dacă ați calculat greșit data. Atunci este valabil pur și simplu următorul termen corect."
+  spiel:
+    start: ["Grand Hotel Morgenröte de la mare are un director nou. Siegfried Sausewind face totul repede: mănâncă repede, vorbește repede și azi, 12 aprilie, concediază repede aproape pe toată lumea. Prin difuzor, prin telefon și cu scrisori pline de greșeli. Este prima dumneavoastră zi la biroul de personal. Pe masă aveți două ștampile și o carte cu legi. Să începem!"]
+    "ruf": ["Difuzorul pârâie: „Doamna Kurt, sunteți concediată!” Mergeți la Zeynep, la recepție.", "O concediere este valabilă doar pe hârtie și cu semnătură de mână.", "Vă rog să-mi dați asta în scris."]
+    "gruende": ["Liftul s-a oprit. Pit ține în mână cinci cabluri. Ajutați-l.", "Există trei feluri de motive: în firmă, în comportament sau în persoană. Fără preaviz se poate doar cu un motiv important.", "Din ce motiv sunt concediat(ă)?"]
+    "zettel": ["În bucătărie vibrează un telefon. Radek se uită și scapă lingura. Mergeți la el.", "O concediere prin telefon sau e-mail nu este valabilă, chiar dacă data este corectă.", "Această concediere nu este pe hârtie. Nu este valabilă."]
+    "jahre": ["Lângă ușă, Wen ține în echilibru un teanc de farfurii și o scrisoare adevărată. Vorbiți cu el.", "Cu cât sunteți de mai mult timp în firmă, cu atât termenul este mai lung, dacă angajatorul concediază.", "Când este ultima mea zi de lucru?"]
+    "brief": ["În grădină, grădinarul Henning stă între garduri vii. El ține o scrisoare. Mergeți la el.", "Chiar dacă forma și termenul sunt corecte, motivul poate fi verificat: în 3 săptămâni, la tribunalul muncii.", "Puteți, vă rog, să verificați această concediere?"]
+    "sofort": ["Pe plajă, salvamarul Asha face semn cu o scrisoare udă. Fugiți la ea.", "După concediere: în 3 zile înregistrarea ca persoană în căutarea unui loc de muncă, în 3 săptămâni acțiunea în instanță.", "Vreau să mă înregistrez ca persoană în căutarea unui loc de muncă."]
+    "schutz": ["La biroul de personal, Dunja stă și împăturește dintr-o scrisoare un crocodil. Mergeți la ea.", "Femeile însărcinate și alte grupuri au protecție specială. Și împotriva unei concedieri greșite trebuie acționat în instanță în 3 săptămâni.", "Sunt însărcinată. Am protecție specială împotriva concedierii."]
+    "eile": ["Directorul stă deodată în mijlocul biroului, cu o foaie și două pixuri. Mergeți la el.", "Nu semnați niciodată imediat un acord de încetare. Luați-l cu dumneavoastră și cereți să fie verificat.", "Îl iau cu mine și cer să fie verificat."]
+pl:
+  kurz:
+    - "Zwykłe wypowiedzenie (ordentliche Kündigung) ma okres wypowiedzenia: do jego końca pracuje się dalej."
+    - "Wypowiedzenie bez okresu (fristlos) działa od razu. Potrzebny jest do tego ważny powód."
+    - "Sam powód nie wystarczy: pracodawca musi też przestrzegać przepisów prawa."
+    - "Niektóre osoby mają szczególną ochronę przed zwolnieniem, np. kobiety w ciąży albo osoby na urlopie rodzicielskim."
+    - "Im dłużej ktoś pracuje w firmie, tym dłuższy jest okres, gdy wypowiada pracodawca."
+    - "Dwa terminy: w ciągu 3 dni trzeba zgłosić się w urzędzie pracy jako osoba szukająca pracy. Kto chce się bronić: pozew do sądu pracy w ciągu 3 tygodni."
+  plus:
+    t-wort: "Wypowiedzieć można też mieszkanie, umowę na telefon i siłownię. Na siłowni okres wydaje się najdłuższy."
+    t-post: "Termin może biec także wtedy, gdy jest się w podróży. Proszę poprosić zaufaną osobę, żeby zaglądała do poczty."
+    t-umschlag: "Proszę zapisać datę na kopercie i ją zachować. Proszę też zrobić zdjęcie listu. Wszystkie terminy zaczynają się od tego dnia."
+    t-freizeit: "Po wypowiedzeniu pracodawca musi na prośbę dać czas na szukanie nowej pracy, np. na rozmowę kwalifikacyjną. Proszę zapytać wcześniej. Tak mówi § 629 BGB."
+    t-hilfsweise: "To słowo pomaga, gdy ktoś pomylił się przy dacie. Wtedy obowiązuje po prostu następny prawidłowy termin."
+  spiel:
+    start: ["Grand Hotel Morgenröte nad morzem ma nowego dyrektora. Siegfried Sausewind robi wszystko szybko: szybko je, szybko mówi, a dziś, 12 kwietnia, szybko zwalnia prawie wszystkich. Przez głośnik, przez telefon i listami pełnymi błędów. To Pana/Pani pierwszy dzień w dziale kadr. Na biurku leżą dwie pieczątki i księga ustaw. Zaczynamy!"]
+    "ruf": ["Z głośnika trzeszczy: „Pani Kurt, jest pani zwolniona!” Proszę iść do Zeynep w recepcji.", "Wypowiedzenie jest ważne tylko na papierze i z własnoręcznym podpisem.", "Proszę mi to dać na piśmie."]
+    "gruende": ["Winda stoi. Pit trzyma w ręce pięć kabli. Proszę mu pomóc.", "Są trzy rodzaje powodów: w firmie, w zachowaniu albo w osobie. Bez okresu wypowiedzenia tylko z ważnego powodu.", "Z jakiego powodu dostaję wypowiedzenie?"]
+    "zettel": ["W kuchni wibruje telefon. Radek patrzy i upuszcza łyżkę. Proszę do niego podejść.", "Wypowiedzenie przez telefon lub e-mail jest nieważne, nawet jeśli data się zgadza.", "To wypowiedzenie nie jest na papierze. Jest nieważne."]
+    "jahre": ["Przy drzwiach Wen balansuje stosem talerzy i prawdziwym listem. Proszę z nim porozmawiać.", "Im dłużej ktoś jest w firmie, tym dłuższy jest okres, gdy wypowiada pracodawca.", "Kiedy jest mój ostatni dzień pracy?"]
+    "brief": ["W ogrodzie między żywopłotami stoi ogrodnik Henning. Trzyma list. Proszę do niego podejść.", "Nawet gdy forma i termin się zgadzają, powód można sprawdzić: w ciągu 3 tygodni w sądzie pracy.", "Czy mogą Państwo sprawdzić to wypowiedzenie?"]
+    "sofort": ["Na plaży ratowniczka Asha macha mokrym listem. Proszę do niej pobiec.", "Po wypowiedzeniu: w ciągu 3 dni zgłosić się jako osoba szukająca pracy, w ciągu 3 tygodni złożyć pozew.", "Chcę się zgłosić jako osoba szukająca pracy."]
+    "schutz": ["W dziale kadr siedzi Dunja i składa z listu krokodyla. Proszę do niej podejść.", "Kobiety w ciąży i inne grupy mają szczególną ochronę. Także przeciw błędnemu wypowiedzeniu trzeba złożyć pozew w ciągu 3 tygodni.", "Jestem w ciąży. Mam szczególną ochronę przed zwolnieniem."]
+    "eile": ["Dyrektor nagle stoi na środku biura z kartką i dwoma długopisami. Proszę do niego podejść.", "Porozumienia o rozwiązaniu umowy nigdy nie podpisujemy od razu. Zabieramy je i dajemy do sprawdzenia.", "Wezmę to ze sobą i dam do sprawdzenia."]
+ku:
+  kurz:
+    - "Betalkirina asayî (ordentliche Kündigung) mohletek heye: hûn heta dawiya mohletê dixebitin."
+    - "Betalkirina bê mohlet (fristlos) yekser derbasdar e. Ji bo wê sedemeke girîng lazim e."
+    - "Tenê sedem têrê nake: divê kardêr qaîdeyên qanûnê jî biparêze."
+    - "Hin kes li dijî derxistina ji kar bi taybetî têne parastin, wek jinên ducanî an kesên di betlaneya dêûbavan de."
+    - "Heke kardêr betal bike: hûn çiqas dirêjtir di şîrketê de bin, mohlet ewqas dirêjtir e."
+    - "Ji bo we du mohlet: di 3 rojan de li ajansa kar xwe wek kesê ku li kar digere qeyd bikin. Heke hûn dixwazin li dijî wê derkevin: di 3 hefteyan de li dadgeha kar doz vekin."
+  plus:
+    t-wort: "Mirov dikare peymana xanî, telefonê û salona werzişê jî betal bike. Ya salona werzişê herî dirêj tê hîskirin."
+    t-post: "Dema hûn li rêwîtiyê bin jî mohlet dikare bimeşe. Ji kesekî ku hûn pê bawer in bixwazin ku li posteya we binêre."
+    t-umschlag: "Dîrokê li ser zerfê binivîsin û zerfê hilînin. Wêneyê nameyê jî bikişînin. Hemû mohlet bi vê rojê dest pê dikin."
+    t-freizeit: "Piştî betalkirinê, heke hûn bixwazin, divê kardêr ji bo lêgerîna karekî nû dem bide we, mînak ji bo hevpeyvîna kar. Ji berê ve bipirsin. Di § 629 BGB de wisa nivîsandî ye."
+    t-hilfsweise: "Ev peyv alîkar e, heke we dîrok şaş hesibandibe. Wê gavê dîroka rast a din derbasdar e."
+  spiel:
+    start: ["Grand Hotel Morgenröte ya li ber deryayê midûrekî nû heye. Siegfried Sausewind her tiştî zû dike: zû dixwe, zû diaxive û îro, 12ê nîsanê, hema her kesî zû ji kar derdixe. Bi hoparlorê, bi telefonê û bi nameyên tije şaşî. Îro roja we ya yekem a li ofîsa personelê ye. Li ser maseya we du mor û pirtûkeke qanûnan hene. Em dest pê dikin!"]
+    "ruf": ["Ji hoparlorê deng tê: «Xanim Kurt, hûn ji kar hatin derxistin!» Biçin cem Zeynepê li resepsiyonê.", "Betalkirin tenê li ser kaxezê û bi îmzeya destan derbasdar e.", "Ji kerema xwe vê bi nivîskî bidin min."]
+    "gruende": ["Asansor sekinîye. Di destê Pit de pênc kablo hene. Alîkariya wî bikin.", "Sê cureyên sedeman hene: di şîrketê de, di reftarê de an di kesî de. Bê mohlet tenê bi sedemeke girîng dibe.", "Ji ber çi sedemê ez ji kar têm derxistin?"]
+    "zettel": ["Li metbexê telefonek dihejê. Radek lê dinêre û kevçî ji destê wî dikeve. Biçin cem wî.", "Betalkirina bi telefonê an e-nameyê ne derbasdar e, heke dîrok rast be jî.", "Ev betalkirin ne li ser kaxezê ye. Ne derbasdar e."]
+    "jahre": ["Li ber derî Wen komek teyfik û nameyeke rastîn digire. Pê re biaxivin.", "Heke kardêr betal bike: hûn çiqas dirêjtir di şîrketê de bin, mohlet ewqas dirêjtir e.", "Roja min a dawî ya kar kengî ye?"]
+    "brief": ["Li baxçe baxçevan Henning di nav çeperên kesk de radiweste. Nameyek di destê wî de ye. Biçin cem wî.", "Heke şêwe û mohlet rast bin jî, mirov dikare sedemê bide kontrolkirin: di 3 hefteyan de li dadgeha kar.", "Hûn dikarin ji kerema xwe vê betalkirinê kontrol bikin?"]
+    "sofort": ["Li perava deryayê xelaskar Asha nameyeke şil dihejîne. Bazdin cem wê.", "Piştî betalkirinê: di 3 rojan de xwe wek kesê ku li kar digere qeyd bikin, di 3 hefteyan de doz vekin.", "Ez dixwazim xwe wek kesê ku li kar digere qeyd bikim."]
+    "schutz": ["Li ofîsa personelê Dunja rûniştiye û ji nameyekê timsahekî çêdike. Biçin cem wê.", "Jinên ducanî û komên din bi taybetî têne parastin. Li dijî betalkirineke şaş jî divê di 3 hefteyan de doz were vekirin.", "Ez ducanî me. Parastina min a taybet li dijî derxistina ji kar heye."]
+    "eile": ["Midûr ji nişka ve li nava ofîsê ye, kaxezek û du pênûs di destê wî de ne. Biçin cem wî.", "Peymana bidawîkirinê qet yekser îmze nekin. Bi xwe re bibin û bidin kontrolkirin.", "Ez vê bi xwe re dibim û didim kontrolkirin."]

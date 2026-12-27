@@ -437,11 +437,14 @@ def aufgabe_pruefen(s, wo, txt, ort, fail, gemeinsam=None):
         for q in paarliste("wege", 2, 4):
             for key in ("name", "fund"):
                 txt(q.get(key), f"{wo}: wege: '{key}'")
+        if s.get("brief", True) is not True:
+            fail(f"{wo}: 'brief' can only be true (a letter: stamps IN ORDNUNG and FEHLER)")
+        gut, schlecht, fund = ("IN ORDNUNG", "FEHLER", "Fehler") if s.get("brief") else ("ECHT", "FAKE", "Spur")
         if not isinstance(s.get("echt"), bool) or not isinstance(s.get("zeit"), int) or not 1 <= s["zeit"] <= len(s["wege"]):
             fail(f"{wo}: needs 'echt' (true or false) and 'zeit' (how many of the 'wege' one may use)")
         return ([f"{s['kopf']}: „" + " ".join(z["text"] for z in s["zeilen"]) + "“"]
-                + [f"Spur: {z['text']} – {z['grund']}" for z in s["zeilen"] if z.get("spur")]
-                + [f"{q['name']}: {q['fund']}" for q in s["wege"]] + [f"Stempel: {'ECHT' if s['echt'] else 'FAKE'}. {s['loesung']}"])
+                + [f"{fund}: {z['text']} – {z['grund']}" for z in s["zeilen"] if z.get("spur")]
+                + [f"{q['name']}: {q['fund']}" for q in s["wege"]] + [f"Stempel: {gut if s['echt'] else schlecht}. {s['loesung']}"])
     if s["art"] == "programm":  # put commands into the right order; a robot carries them out literally
         txt(s.get("fertig"), f"{wo}: 'fertig'")
         for i, x in enumerate(paarliste("schritte", 4, 7)):

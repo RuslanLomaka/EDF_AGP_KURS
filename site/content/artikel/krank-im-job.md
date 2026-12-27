@@ -87,7 +87,7 @@ Wichtig ist aber: Sie müssen die **Regeln kennen und einhalten**. Wer sie nicht
 ::: ergaenzung
 Achten Sie auf das Wort: Es heißt **Entgelt**fortzahlungsgesetz. **Entgelt** ist ein anderes Wort für Lohn oder Gehalt. Im Alltag sagt man auch **Lohnfortzahlung**. [Woher?]{#t-streik .plus art="wissen" text="Dieses Recht mussten sich viele erst erkämpfen. 1956 und 1957 streikten Arbeiter in Schleswig-Holstein 114 Tage lang, damit auch sie bei Krankheit weiter Lohn bekommen."}
 
-**Krankheit schützt nicht vor einer Kündigung.** Viele denken: „Wer krankgeschrieben ist, kann nicht gekündigt werden.“ Das stimmt so nicht. Ein Brief mit der Kündigung kann auch in dieser Zeit kommen. Dann ist die Frist wichtig: Sie haben nur **3 Wochen** für eine Klage.
+**Krankheit schützt nicht vor einer Kündigung.** Viele denken: „Wer krankgeschrieben ist, kann nicht gekündigt werden.“ Das stimmt so nicht. Ein Brief mit der Kündigung kann auch in dieser Zeit kommen. Dann ist die Frist wichtig: Sie haben nur **3 Wochen** für eine Klage. Was Sie dann tun, steht in der Lektion [Kündigung einfach erklärt](/artikel/kuendigung-einfach-erklaert/).
 :::
 
 ## Pflicht 1: Sofort Bescheid sagen (Anzeigepflicht) {#anzeigepflicht}
