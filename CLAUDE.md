@@ -295,12 +295,13 @@ runs it, `abenteuer-bilder.js` draws, `abenteuer-spiele.js` holds the tasks betw
   balance scale, each harder and one of them right as it is, side quests, epilogue),
   `krank-im-job` (hard: a ghost train at the fair where the ghosts are ill; three rounds of the defence game
   against red rumours about sick leave, five talks, side quests, epilogue), `kuendigung-einfach-erklaert` (hard: a grand hotel by the sea whose hasty
-  director dismisses everybody in one day; three letters to check and stamp, wire the reasons, four talks, side quests, epilogue).
+  director dismisses everybody in one day; three letters to check and stamp, wire the reasons, four talks, side quests, epilogue), `kuendigungsschutz` (hard: a Wild West park
+  whose boss dismisses the player; catch the lawful reasons, collect the papers, then a dice duel at noon at the labour court, side quests, four endings).
 
 How it is written: a ` ```abenteuer ` block holds one line,
 `datei: <slug>.abenteuer.yaml`; the file next to the article holds the content, `abenteuer_html` in `build.py` checks it.
 - `orte`: the places by name, each with `titel`, `wann` (small line on the chapter card), `karte`, `start` and optional
-  `jahreszeit` (winter, fruehling, sommer, herbst), `licht` (tag, abend, nacht, dunkel = only a glow around the player),
+  `jahreszeit` (winter, fruehling, sommer, herbst, wueste = sand), `licht` (tag, abend, nacht, dunkel = only a glow around the player),
   `wetter`, `farben` (mauer, wand, boden, fassade; `dach` turns buildings into striped tents, `leinwand: true` the whiteboard `w` into a cinema screen), `tiere`, `verkehr` (bicycles or cars on a row; if one can walk there,
   `warnung` and `klingeln` say what happens). People, things to discover and scenes belong to a place (`ort`). A game with one
   place may keep `karte`, `start` and `wetter` at the top.
@@ -320,7 +321,7 @@ How it is written: a ` ```abenteuer ` block holds one line,
   one line wrong or missed. `brief: true` makes it a letter from a firm: mark the mistakes, stamps IN ORDNUNG and FEHLER. Rules are tested in `assets/akte.test.js`.
 - `art: wuerfeln` (`abenteuer-wuerfel.js`): rounds against somebody with a die of 20. Each of the 3 to 7 `runden` has `sagt`, three
   `wege` (`text`, `kraft`: mut, geduld or ordnung, `gut`: 2 right, 1 possible, 0 wrong; the better the answer, the lower the number
-  needed), `hilft` (things from the backpack), `klappt`, `daneben` and `darum` (the reason, always shown). `kulisse`: wald, fluss, burg, zirkus;
+  needed), `hilft` (things from the backpack), `klappt`, `daneben` and `darum` (the reason, always shown). `kulisse`: wald, fluss, burg, zirkus, western, gericht;
   `aufstieg: true` lets the player raise one strength afterwards. `wuerfel` at the top holds `kekse` (second throws; each side
   quest brings one more) and `rucksack` (`id: {name, bild}`); a scene or a thing to collect hands them out with `gibt: <id>`.
   Every figure has `kraft`, together 6 points. Rules are tested in `assets/wuerfel.test.js`.
@@ -347,7 +348,7 @@ How it is written: a ` ```abenteuer ` block holds one line,
   minutes until the plan follows the law: 11 hours after `gestern`, breaks long enough for `arbeit` (4 to 10 hours), in the middle, never more than 6
   hours in one go, outside `sperre` (`von`, `bis`, `warum`), finished by `bis`. The end follows by itself. `wuensche`: 2 to 6 facts; they must name
   all these times. `wetter`: regen, schnee, regenbogen; `fertig`: the last text. The build checks that a plan is possible and the first one is wrong.
-  One wrong check still gives two points, two or three give one. Rules are tested in `assets/schicht.test.js`. Map tiles: `8` sky, `9` cloud to walk on.
+  One wrong check still gives two points, two or three give one. Rules are tested in `assets/schicht.test.js`. Map tiles: `8` sky, `9` cloud to walk on, `$` cactus.
 - `art: abrechnen` (`abenteuer-abrechnen.js`): checking a payslip. `kasse` pays, `wer` is the person whose money it is (without it the chosen figure). 5 to 10
   `posten` (`text`, `betrag` in `waehrung`, `gut` true or false, `grund`; `vergessen: true` for lines from the own time sheet that are not in the bag) under the
   headings `zettel` and `eigene`: the learner says for each whether it counts, a balance shows bag against own sum. Then `sagen` with three `wege` (`text`, `darum`,
@@ -363,7 +364,7 @@ How it is written: a ` ```abenteuer ` block holds one line,
   outside a scene), `stufen` (levels from `ab` points), `entdeckungen` (hidden jokes and facts to tap;
   they only sparkle briefly, on purpose: finding them is part of the fun, so no hints or markers).
 - `ende`: the texts of the last screen (`titel`, `ort`, `alle`). Rain, snow and leaves fall only outdoors. `klein: true` in
-  `aussehen` draws a child, `hut` a helmet, pointed hat, crown or captain's hat, `troll: true` a troll; `wesen` a dragon, ghost (`farbe: rosa` for a pink one), will-o'-the-wisp, robot, yeti or parrot (`papagei`).
+  `aussehen` draws a child, `hut` a helmet, pointed hat, crown, captain's or cowboy hat (`cowboy`), `troll: true` a troll; `wesen` a dragon, ghost (`farbe: rosa` for a pink one), will-o'-the-wisp, robot, yeti or parrot (`papagei`).
 - `szenen`: one talk each, with `uhr`, `auftrag`, `text`, three `antworten` worth 2, 1 and 0 points, each with a
   `wirkung`; `tipp` after a weak answer, `merke` (the rule), `satz` (the phrase the learner collects), optional `weiter`,
   `plaetze`, `treff`, `knopf`, `laune`. `{name}`, `{vorname}`, `{anrede}` stand for the chosen figure.

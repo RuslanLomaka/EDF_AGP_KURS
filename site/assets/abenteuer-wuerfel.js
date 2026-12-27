@@ -65,6 +65,29 @@
       [0.14, 0.78].forEach(x => { g.fillStyle = 'rgba(255,240,190,0.16)'; g.beginPath(); g.moveTo(x * b - 4, 0); g.lineTo(x * b + 4, 0); g.lineTo(x * b + 30, h); g.lineTo(x * b - 30, h); g.fill(); });
     },
   };
+  Object.assign(KULISSE, {
+    western(g, b, h, t) {  // a dusty street with wooden fronts, noon
+      const boden = Math.round(h * 0.74);
+      g.fillStyle = '#f7c873'; g.fillRect(0, 0, b, h); g.fillStyle = '#fde3a8'; g.beginPath(); g.arc(b * 0.58, h * 0.16, h * 0.1, 0, 7); g.fill();
+      g.fillStyle = '#c9805a'; [[0.3, 0.34, 0.16], [0.52, 0.42, 0.2]].forEach(([x, y, w]) => { g.fillRect(x * b, y * h, w * b, boden - y * h); g.fillRect(x * b - 5, y * h + 9, w * b + 10, boden - y * h - 9); });
+      [[0, 0.3, 0.27, '#8b5a34'], [0.72, 0.24, 0.3, '#7a4a3c']].forEach(([x, y, w, f]) => {
+        const X = Math.round(x * b), Y = Math.round(y * h), W = Math.round(w * b);
+        g.fillStyle = f; g.fillRect(X, Y, W, boden - Y); g.fillStyle = 'rgba(36,28,51,0.25)'; for (let i = Y + 5; i < boden; i += 6) g.fillRect(X, i, W, 1);
+        g.fillStyle = '#e9cf9f'; g.fillRect(X, Y, W, 3); g.fillStyle = '#4a2f24'; g.fillRect(X + W * 0.38, boden - 26, W * 0.26, 26); g.fillStyle = '#b98050'; g.fillRect(X + W * 0.38, boden - 20, W * 0.12, 11); g.fillRect(X + W * 0.52, boden - 20, W * 0.12, 11);
+      });
+      g.fillStyle = '#dba862'; g.fillRect(0, boden, b, h); g.fillStyle = '#c08d4c'; for (let i = 0; i < 24; i++) g.fillRect(i * 47 % b, boden + 3 + i * 13 % (h - boden), 4, 1);
+      const X = (t / 22) % (b + 60) - 30, Y = boden + 4 - Math.abs(Math.sin(t / 260)) * 9;  // a ball of dry grass rolls by
+      g.strokeStyle = '#8c6a35'; g.lineWidth = 1; for (let i = 0; i < 5; i++) { g.beginPath(); g.ellipse(X, Y, 7, 3 + i, t / 300 + i, 0, 7); g.stroke(); }
+    },
+    gericht(g, b, h) {  // a court room: wood, two windows, scales on the wall, the judge's bench
+      const boden = Math.round(h * 0.74);
+      g.fillStyle = '#d8cdb8'; g.fillRect(0, 0, b, h); g.fillStyle = '#8b5e3c'; g.fillRect(0, h * 0.46, b, h); g.fillStyle = '#74492c'; for (let x = 0; x < b; x += 16) g.fillRect(x, h * 0.46, 1, h);
+      [0.08, 0.84].forEach(x => { g.fillStyle = '#f3efe6'; g.fillRect(x * b, h * 0.08, 24, h * 0.3); g.fillStyle = '#a9dcf5'; g.fillRect(x * b + 2, h * 0.08 + 2, 9, h * 0.3 - 4); g.fillRect(x * b + 13, h * 0.08 + 2, 9, h * 0.3 - 4); });
+      const X = Math.round(b * 0.62), Y = Math.round(h * 0.1); g.fillStyle = '#b98b2e'; g.fillRect(X, Y, 2, 22); g.fillRect(X - 12, Y + 3, 26, 2); g.fillRect(X - 5, Y + 21, 12, 2); [-12, 12].forEach(d => { g.fillRect(X + d, Y + 5, 1, 7); g.fillRect(X + d - 4, Y + 12, 9, 2); });
+      g.fillStyle = '#5f3b22'; g.fillRect(b * 0.3, h * 0.52, b * 0.42, boden - h * 0.52); g.fillStyle = '#a8703f'; g.fillRect(b * 0.28, h * 0.5, b * 0.46, 4);
+      g.fillStyle = '#b89b78'; g.fillRect(0, boden, b, h); g.fillStyle = '#a08460'; for (let x = 0; x < b; x += 20) g.fillRect(x, boden, 1, h); g.fillStyle = '#5f3b22'; g.fillRect(0, boden - 2, b, 2);
+    },
+  });
   /** The die: a hexagon with the front face of a W20 and its number. */
   function wuerfel(g, x, y, r, zahl, dreh, farbe) {
     const ecke = (i, k) => [x + Math.cos(dreh + i * Math.PI / 3 - Math.PI / 2) * r * k, y + Math.sin(dreh + i * Math.PI / 3 - Math.PI / 2) * r * k];

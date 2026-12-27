@@ -329,7 +329,7 @@ def karten_html(path, d):
 # Film studio: 1 film camera, 2 spotlight. Sailing ship and island: 3 open sea, 4 rail, 5 mast with sail (draws far up), 6 palm tree, 7 chest of coins. Weather factory: 8 open sky, 9 floor of cloud.
 # Stone Age: % cliff, ? mouth of a cave, ! wall inside the cave with paintings, = tent of hides, + campfire with a pot, & skull of a mammoth, @ boulder.
 BEGEHBAR = ".,:_*pgDhvao9"
-KACHELN = set(BEGEHBAR + "s#WFUwTcMStKQBRPCHbALkeGyEfdZXzjimr~NlxVquIJnYO0123456789%?!=+&@")
+KACHELN = set(BEGEHBAR + "s#WFUwTcMStKQBRPCHbALkeGyEfdZXzjimr~NlxVquIJnYO0123456789%?!=+&@$")
 REGIE = {"blick": {"an", "boden", "weg", "starr"}, "gesicht": {"laecheln", "ernst", "breit", "genervt"}, "haltung": {"aufrecht", "krumm", "hocke", "beugen"},
          "haende": {"offen", "geben", "tasche", "arme", "handy", "schulter", "zeigen"}, "abstand": {"arm", "nah", "weit"},
          "stimme": {"ruhig", "laut", "leise"}}  # settings of an actor; words and drawings: abenteuer-regie.js, pose() in abenteuer-bilder.js
@@ -412,8 +412,8 @@ def aufgabe_pruefen(s, wo, txt, ort, fail, gemeinsam=None):
     if s["art"] == "wuerfeln":  # rounds against somebody; dice, backpack and cookies stand once in "wuerfel"
         if not isinstance(gemeinsam, dict) or not isinstance(gemeinsam.get("rucksack"), dict) or not isinstance(gemeinsam.get("kekse"), int):
             fail(f"{wo}: the game needs 'wuerfel' with kekse (number) and rucksack ({{id: {{name, bild}}}})")
-        if s.get("kulisse") not in ("wald", "fluss", "burg", "zirkus"):
-            fail(f"{wo}: 'kulisse' must be wald, fluss, burg or zirkus")
+        if s.get("kulisse") not in ("wald", "fluss", "burg", "zirkus", "western", "gericht"):
+            fail(f"{wo}: 'kulisse' must be wald, fluss, burg, zirkus, western or gericht")
         lesen = []
         for r in paarliste("runden", 3, 7):
             for key in ("sagt", "klappt", "daneben", "darum"):
@@ -658,7 +658,7 @@ def abenteuer_html(path, block, vorleser=None):
         jahr = o.setdefault("jahreszeit", "sommer")
         o.setdefault("wetter", {"winter": "schnee", "herbst": "laub"}.get(jahr, "keins"))
         o.setdefault("licht", "tag")
-        for key, erlaubt in (("jahreszeit", ("winter", "fruehling", "sommer", "herbst")), ("wetter", ("regen", "schnee", "laub", "keins")),
+        for key, erlaubt in (("jahreszeit", ("winter", "fruehling", "sommer", "herbst", "wueste")), ("wetter", ("regen", "schnee", "laub", "keins")),
                              ("licht", ("tag", "abend", "nacht", "dunkel"))):
             if o[key] not in erlaubt:
                 fail(quelle, f"{oid}: '{key}' must be {', '.join(erlaubt[:-1])} or {erlaubt[-1]}")
@@ -693,8 +693,8 @@ def abenteuer_html(path, block, vorleser=None):
             if a.get("farbe", "weiss") not in ("weiss", "rosa"):
                 fail(quelle, f"{wo}: 'farbe' of a ghost can be weiss or rosa")
             return
-        if isinstance(a, dict) and a.get("hut", "helm") not in ("helm", "spitz", "krone", "kapitaen"):
-            fail(quelle, f"{wo}: 'hut' can be helm, spitz, krone or kapitaen")
+        if isinstance(a, dict) and a.get("hut", "helm") not in ("helm", "spitz", "krone", "kapitaen", "cowboy"):
+            fail(quelle, f"{wo}: 'hut' can be helm, spitz, krone, kapitaen or cowboy")
         if not isinstance(a, dict) or a.get("frisur") not in FRISUREN \
                 or not all(re.fullmatch(r"#[0-9a-f]{6}", str(a.get(k, ""))) for k in ("haut", "haar", "hemd", "hose")):
             fail(quelle, f"{wo}: 'aussehen' needs frisur ({', '.join(sorted(FRISUREN))}) and the colours haut, haar, hemd, hose as #rrggbb")
