@@ -1,0 +1,202 @@
+# Translations of koerpersprache.md, made by computer. The German text is the original.
+# kurz: one line per point of "Kurz gesagt". plus: the tips with a star. spiel: per scene of the game [task, rule, phrase].
+uk:
+  kurz:
+    - "Ми завжди говоримо й тілом: обличчям, очима, руками, поставою, відстанню та голосом."
+    - "Перше враження виникає дуже швидко, за частку секунди. Тому привітання таке важливе."
+    - "Важливо, щоб слова й тіло збігалися."
+    - "На роботі в Німеччині прийнято: зоровий контакт, коротке рукостискання, достатня відстань. Крім рукостискання, жодних дотиків."
+    - "Залежно від галузі та культури є відмінності. Якщо сумніваєтеся, краще трохи офіційніше."
+    - "Мова тіла – не детектор брехні: один окремий сигнал нічого не доводить."
+  plus:
+    t-zehntel: "За цей час Ви не встигнете навіть сказати «Guten Tag». Тож Ваше обличчя було швидшим за Вашу німецьку. А в усмішки немає граматики."
+    t-aufzug: "У ліфті чужі люди стоять надто близько. Тому всі відводять погляд: на двері, на цифри, на взуття. Так кожен має хоч трохи місця для себе."
+    t-du: "Часто пропозиція звучить дуже просто: „Ich bin die Petra.“ («Я Петра»). Це означає: відтепер ми на «ти». Відповідайте: „Danke! Ich bin …“ і назвіть своє ім’я."
+    t-nicken: "Кивок часто означає лише: я слухаю. Але багато хто думає: усе ясно, усе зрозуміло. Ви чогось не зрозуміли? Тоді не кивайте, а перепитайте."
+    t-stift: "Клац, клац, клац. За дві хвилини ніхто вже не чує Вашої відповіді. Усі тільки рахують."
+    t-telefon: "Дехто ставить біля телефону маленьке дзеркало. Так видно, чи привітне обличчя під час розмови. Спробуйте вдома."
+  spiel:
+    start: ["На кіностудії «Flimmer» сьогодні знімають фільм для нових працівників: «Мій перший день на роботі». О 20-й прем’єра. Але о 8-й мікрофон падає в акваріум. Звук зник! Тепер усе має вийти без слів. Сьогодні Ви – помічник режисера."]
+    "ton": ["На подвір’ї стоїть режисерка Рената Доннер. Вона не виглядає щасливою. Поговоріть із нею.", "Ми завжди говоримо й тілом: обличчям, поглядом, руками, поставою та відстанню.", "Видно, що вона сердиться."]
+    "gruss": ["У студії 1 стоїть офіс із картону. Рокко грає кандидата на роботу. Підійдіть до Ренати.", "Подивитися, усміхнутися, коротко потиснути руку, відстань витягнутої руки: таке привітання виглядає впевнено й привітно.", "Добрий день, я Рокко Вітале."]
+    "hand": ["Пан Курц платить за фільм. Він щойно прийшов. Привітайтеся з ним.", "Не всі подають руку. Це нормально. Тоді важливі погляд, усмішка й привітне речення.", "Приємно познайомитися."]
+    "beschwerde": ["У студії 2 стоїть магазин. Рокко грає продавця, Есра – розлючену покупчиню. Підійдіть до Ренати.", "Якщо хтось скаржиться: дивитися на людину, лишатися серйозним і спокійним, руки на виду, тримати відстань. Не усміхатися широко.", "Я розумію, що Ви сердитеся."]
+    "arme": ["Операторка Лінь ображена. Підійдіть до неї та запитайте, що сталося.", "Один окремий сигнал нічого не доводить. Зважайте на ситуацію й перепитуйте.", "Усе гаразд?"]
+    "kind": ["Наступна сцена важлива: дитина загубила в магазині маму. Підійдіть до Ренати.", "З дітьми та з людьми на візку розмовляють на рівні очей: присісти навпочіпки або сісти.", "Тобі допомогти?"]
+    "kritiker": ["Прем’єра в кінотеатрі «Lichtblick»! Фільм закінчився. Запитайте критика пана Петрова, як йому.", "Жести не всюди означають те саме. У Болгарії похитування головою з боку в бік означає «так». Ввічливо перепитайте.", "Я правильно Вас зрозумів / зрозуміла?"]
+    "buehne": ["Пан Курц хоче поговорити з Вами на сцені, перед усіма. У Фіте знову є звук! Ідіть уперед до Ренати.", "Слова й тіло збігаються: дивитися на людину, усміхатися, стояти прямо, спокійні руки, спокійний голос.", "Я дуже радію цій роботі."]
+ar:
+  kurz:
+    - "نحن نتكلّم دائمًا بالجسم أيضًا: بالوجه والعينين واليدين ووضعية الجسم والمسافة والصوت."
+    - "الانطباع الأول يتكوّن بسرعة كبيرة، في جزء من الثانية. لذلك التحية مهمة جدًّا."
+    - "المهم أن تتوافق الكلمات مع الجسم."
+    - "المعتاد في العمل في ألمانيا: التواصل بالعين، مصافحة قصيرة، مسافة كافية. وما عدا المصافحة لا لمس."
+    - "توجد فروق حسب مجال العمل والثقافة. عند الشك: من الأفضل أن تكون رسميًّا أكثر قليلًا."
+    - "لغة الجسد ليست جهازًا لكشف الكذب: إشارة واحدة لا تثبت شيئًا."
+  plus:
+    t-zehntel: "في هذا الوقت لا تستطيع حتى أن تقول «Guten Tag». إذن كان وجهك أسرع من لغتك الألمانية. والابتسامة ليس لها قواعد نحو."
+    t-aufzug: "في المصعد يقف الغرباء قريبين جدًّا بعضهم من بعض. لذلك ينظر الجميع بعيدًا: إلى الباب، إلى الأرقام، إلى الأحذية. هكذا يحصل كل واحد على القليل من المساحة لنفسه."
+    t-du: "غالبًا يكون العرض بسيطًا جدًّا: „Ich bin die Petra.“ (أنا بيترا). هذا يعني: من الآن نخاطب بعضنا بـ„Du“. أجب: „Danke! Ich bin …“ وقل اسمك الأول."
+    t-nicken: "الإيماء بالرأس يعني غالبًا فقط: أنا أستمع. لكن كثيرين يظنون: كل شيء واضح ومفهوم. لم تفهم شيئًا؟ إذن لا تومئ، بل اسأل."
+    t-stift: "طق، طق، طق. بعد دقيقتين لا يسمع أحد جوابك. الجميع يعدّون فقط."
+    t-telefon: "بعض الناس يضعون مرآة صغيرة بجانب الهاتف. هكذا يرون إن كان وجههم ودودًا أثناء الكلام. جرّب ذلك في البيت."
+  spiel:
+    start: ["في استوديو الأفلام «Flimmer» يُصوَّر اليوم فيلم للموظفات والموظفين الجدد: «يومي الأول في العمل». العرض الأول في الساعة 20. لكن في الساعة 8 يسقط الميكروفون في حوض السمك. اختفى الصوت! الآن يجب أن ينجح كل شيء دون كلمات. أنت اليوم مساعد الإخراج."]
+    "ton": ["في الساحة تقف المخرجة ريناته دونر. لا تبدو سعيدة. تحدّث معها.", "نحن نتكلّم دائمًا بالجسم أيضًا: بالوجه والنظرة واليدين ووضعية الجسم والمسافة.", "يرى المرء أنها منزعجة."]
+    "gruss": ["في الاستوديو 1 مكتب من الكرتون. روكو يمثّل دور متقدّم للوظيفة. اذهب إلى ريناته.", "النظر إلى الشخص، الابتسام، مصافحة قصيرة، مسافة ذراع: هكذا تبدو التحية واثقة وودودة.", "نهارك سعيد، أنا روكو فيتاله."]
+    "hand": ["السيد كورتس يدفع تكاليف الفيلم. وصل للتو. رحّب به.", "ليس كل الناس يصافحون. هذا لا بأس به. عندها تهمّ النظرة والابتسامة وجملة ودودة.", "سعيد بالتعرّف عليك."]
+    "beschwerde": ["في الاستوديو 2 متجر. روكو يمثّل البائع، وإسراء زبونة غاضبة. اذهب إلى ريناته.", "عند الشكوى: النظر إلى الشخص، البقاء جادًّا وهادئًا، اليدان ظاهرتان، الحفاظ على المسافة. دون ابتسامة عريضة.", "أتفهّم أنك منزعج."]
+    "arme": ["المصوّرة لينه مستاءة. اذهب إليها واسألها ما الأمر.", "إشارة واحدة لا تثبت شيئًا. انظر إلى الموقف واسأل.", "هل كل شيء على ما يرام؟"]
+    "kind": ["المشهد التالي مهم: طفلة أضاعت أمها في المتجر. اذهب إلى ريناته.", "مع الأطفال ومع من يستخدمون كرسيًّا متحرّكًا نتحدّث على مستوى العينين: ننزل إلى وضع القرفصاء أو نجلس.", "هل أستطيع مساعدتك؟"]
+    "kritiker": ["العرض الأول في سينما «Lichtblick»! انتهى الفيلم. اسأل الناقد السيد بيتروف كيف كان.", "الإشارات لا تعني الشيء نفسه في كل مكان. في بلغاريا تعني هزهزة الرأس يمينًا ويسارًا «نعم». اسأل بلطف.", "هل فهمتك بشكل صحيح؟"]
+    "buehne": ["السيد كورتس يريد أن يتحدّث معك على المسرح أمام الجميع. عاد الصوت عند فيته! اذهب إلى ريناته في الأمام.", "الكلمات والجسم متوافقان: النظر إلى الشخص، الابتسام، الوقوف مستقيمًا، يدان هادئتان، صوت هادئ.", "أتطلّع بسرور كبير إلى العمل."]
+fa:
+  kurz:
+    - "ما همیشه با بدن هم حرف می‌زنیم: با صورت، چشم‌ها، دست‌ها، حالت بدن، فاصله و صدا."
+    - "اولین برداشت خیلی سریع شکل می‌گیرد، در کسری از ثانیه. برای همین سلام و احوال‌پرسی این‌قدر مهم است."
+    - "مهم این است که حرف‌ها و بدن با هم بخوانند."
+    - "در محل کار در آلمان معمول است: تماس چشمی، دست دادن کوتاه، فاصلهٔ کافی. و به‌جز دست دادن، هیچ تماس بدنی."
+    - "بسته به شغل و فرهنگ تفاوت‌هایی هست. اگر مطمئن نیستید، بهتر است کمی رسمی‌تر باشید."
+    - "زبان بدن دروغ‌سنج نیست: یک نشانه به‌تنهایی چیزی را ثابت نمی‌کند."
+  plus:
+    t-zehntel: "در این زمان حتی نمی‌توانید بگویید «Guten Tag». پس صورت شما از آلمانی‌تان سریع‌تر بود. و لبخند دستور زبان ندارد."
+    t-aufzug: "در آسانسور آدم‌های غریبه خیلی نزدیک هم می‌ایستند. برای همین همه جای دیگری را نگاه می‌کنند: در، عددها، کفش‌ها. این‌طور هر کس دست‌کم کمی جا برای خودش دارد."
+    t-du: "پیشنهاد اغلب خیلی ساده است: „Ich bin die Petra.“ (من پترا هستم). یعنی: از حالا به هم „Du“ می‌گوییم. جواب بدهید: „Danke! Ich bin …“ و نام کوچکتان را بگویید."
+    t-nicken: "سر تکان دادن اغلب فقط یعنی: گوش می‌دهم. اما خیلی‌ها فکر می‌کنند: همه چیز روشن و مفهوم است. چیزی را نفهمیده‌اید؟ پس سر تکان ندهید، بلکه بپرسید."
+    t-stift: "تیک، تیک، تیک. بعد از دو دقیقه دیگر کسی جواب شما را نمی‌شنود. همه فقط می‌شمارند."
+    t-telefon: "بعضی‌ها یک آینهٔ کوچک کنار تلفن می‌گذارند. این‌طور می‌بینند که هنگام حرف زدن چهره‌شان مهربان است یا نه. در خانه امتحان کنید."
+  spiel:
+    start: ["در استودیوی فیلم «Flimmer» امروز فیلمی برای کارکنان جدید ساخته می‌شود: «اولین روز کاری من». ساعت ۲۰ نمایش اول است. اما ساعت ۸ میکروفون در آکواریوم می‌افتد. صدا قطع شد! حالا همه چیز باید بدون کلمه پیش برود. شما امروز دستیار کارگردان هستید."]
+    "ton": ["کارگردان رناته دونر در حیاط ایستاده است. خوشحال به نظر نمی‌رسد. با او صحبت کنید.", "ما همیشه با بدن هم حرف می‌زنیم: با صورت، نگاه، دست‌ها، حالت بدن و فاصله.", "معلوم است که او عصبانی است."]
+    "gruss": ["در استودیوی ۱ یک دفتر مقوایی هست. روکو نقش متقاضی کار را بازی می‌کند. پیش رناته بروید.", "نگاه کردن، لبخند زدن، دست دادن کوتاه، فاصلهٔ یک دست: این‌طور سلام کردن مطمئن و مهربان به نظر می‌رسد.", "روز به‌خیر، من روکو ویتاله هستم."]
+    "hand": ["آقای کورتس پول فیلم را می‌دهد. تازه رسیده است. به او خوشامد بگویید.", "همه دست نمی‌دهند. اشکالی ندارد. آن وقت نگاه، لبخند و یک جملهٔ مهربان مهم است.", "از آشنایی با شما خوشحالم."]
+    "beschwerde": ["در استودیوی ۲ یک مغازه هست. روکو نقش فروشنده و اسرا نقش یک مشتری عصبانی را بازی می‌کند. پیش رناته بروید.", "هنگام شکایت: به شخص نگاه کنید، جدی و آرام بمانید، دست‌ها دیده شوند، فاصله را حفظ کنید. لبخند پهن نزنید.", "می‌فهمم که ناراحت هستید."]
+    "arme": ["فیلم‌بردار، لین، دلخور است. پیش او بروید و بپرسید چه شده است.", "یک نشانه به‌تنهایی چیزی را ثابت نمی‌کند. به موقعیت نگاه کنید و بپرسید.", "همه چیز مرتب است؟"]
+    "kind": ["صحنهٔ بعدی مهم است: بچه‌ای در مغازه مادرش را گم کرده است. پیش رناته بروید.", "با بچه‌ها و با کسانی که روی ویلچر هستند هم‌سطح چشم‌ها حرف می‌زنیم: چمباتمه بزنید یا بنشینید.", "می‌توانم کمکت کنم؟"]
+    "kritiker": ["نمایش اول در سینما «Lichtblick»! فیلم تمام شد. از منتقد، آقای پتروف، بپرسید چطور بود.", "حرکت‌ها همه‌جا یک معنی ندارند. در بلغارستان تکان دادن سر به چپ و راست یعنی «بله». مؤدبانه بپرسید.", "حرف شما را درست فهمیدم؟"]
+    "buehne": ["آقای کورتس می‌خواهد روی صحنه، جلوی همه، با شما صحبت کند. فیته دوباره صدا دارد! جلو پیش رناته بروید.", "حرف‌ها و بدن با هم می‌خوانند: نگاه کردن، لبخند زدن، صاف ایستادن، دست‌های آرام، صدای آرام.", "خیلی خوشحالم که این کار را شروع می‌کنم."]
+tr:
+  kurz:
+    - "Her zaman bedenimizle de konuşuruz: yüzümüzle, gözlerimizle, ellerimizle, duruşumuzla, mesafeyle ve sesimizle."
+    - "İlk izlenim çok hızlı oluşur, saniyenin küçük bir bölümünde. Bu yüzden selamlaşma bu kadar önemlidir."
+    - "Önemli olan, sözlerin ve bedenin birbirine uymasıdır."
+    - "Almanya’da iş yerinde alışılmış olan: göz teması, kısa bir el sıkışma, yeterli mesafe. El sıkışma dışında dokunma yoktur."
+    - "Sektöre ve kültüre göre farklar vardır. Emin değilseniz biraz daha resmî olun."
+    - "Beden dili yalan makinesi değildir: Tek bir işaret hiçbir şeyi kanıtlamaz."
+  plus:
+    t-zehntel: "Bu sürede “Guten Tag” bile diyemezsiniz. Yani yüzünüz Almancanızdan daha hızlıydı. Üstelik gülümsemenin dil bilgisi yoktur."
+    t-aufzug: "Asansörde yabancılar birbirine çok yakın durur. Bu yüzden herkes başka yere bakar: kapıya, sayılara, ayakkabılara. Böylece herkesin kendine ait azıcık bir yeri olur."
+    t-du: "Teklif çoğu zaman çok basittir: „Ich bin die Petra.“ (Ben Petra.) Bunun anlamı: Artık birbirimize „Du“ diyoruz. „Danke! Ich bin …“ diye cevap verin ve adınızı söyleyin."
+    t-nicken: "Baş sallamak çoğu zaman sadece “dinliyorum” demektir. Ama birçok kişi “her şey anlaşıldı” diye düşünür. Bir şeyi anlamadınız mı? O zaman başınızı sallamayın, sorun."
+    t-stift: "Klik, klik, klik. İki dakika sonra cevabınızı kimse duymaz. Herkes sadece sayar."
+    t-telefon: "Bazı insanlar telefonun yanına küçük bir ayna koyar. Böylece konuşurken güler yüzlü olup olmadıklarını görürler. Evde deneyin."
+  spiel:
+    start: ["“Flimmer” film stüdyosunda bugün yeni çalışanlar için bir film çekiliyor: “İşteki ilk günüm”. Gala saat 20’de. Ama saat 8’de mikrofon akvaryuma düşüyor. Ses gitti! Şimdi her şey sözsüz olmalı. Bugün yönetmen yardımcısı sizsiniz."]
+    "ton": ["Avluda yönetmen Renate Donner duruyor. Mutlu görünmüyor. Onunla konuşun.", "Her zaman bedenimizle de konuşuruz: yüz, bakış, eller, duruş ve mesafeyle.", "Kızdığı belli oluyor."]
+    "gruss": ["Stüdyo 1’de kartondan bir ofis var. Rocco iş başvurusu yapan birini oynuyor. Renate’nin yanına gidin.", "Bakmak, gülümsemek, kısaca el sıkışmak, bir kol boyu mesafe: Böyle bir selamlaşma güvenli ve dostça görünür.", "İyi günler, ben Rocco Vitale."]
+    "hand": ["Filmin parasını Bay Kurz ödüyor. Az önce geldi. Onu selamlayın.", "Herkes el sıkışmaz. Bu normaldir. O zaman bakış, gülümseme ve dostça bir cümle önemlidir.", "Tanıştığımıza memnun oldum."]
+    "beschwerde": ["Stüdyo 2’de bir mağaza var. Rocco satıcıyı, Esra öfkeli bir müşteriyi oynuyor. Renate’nin yanına gidin.", "Şikâyette: kişiye bakın, ciddi ve sakin kalın, eller görünsün, mesafeyi koruyun. Kocaman gülümsemeyin.", "Kızdığınızı anlıyorum."]
+    "arme": ["Kameraman Linh gücenmiş. Yanına gidin ve ne olduğunu sorun.", "Tek bir işaret hiçbir şeyi kanıtlamaz. Duruma bakın ve sorun.", "Her şey yolunda mı?"]
+    "kind": ["Sıradaki sahne önemli: Bir çocuk mağazada annesini kaybetmiş. Renate’nin yanına gidin.", "Çocuklarla ve tekerlekli sandalyedeki insanlarla göz hizasında konuşulur: çömelin veya oturun.", "Sana yardım edebilir miyim?"]
+    "kritiker": ["“Lichtblick” sinemasında gala! Film bitti. Eleştirmen Bay Petrov’a nasıl bulduğunu sorun.", "Hareketler her yerde aynı anlama gelmez. Bulgaristan’da başı iki yana sallamak “evet” demektir. Kibarca sorun.", "Sizi doğru anladım mı?"]
+    "buehne": ["Bay Kurz sizinle sahnede, herkesin önünde konuşmak istiyor. Fiete’nin sesi yeniden çalışıyor! Öne, Renate’nin yanına gidin.", "Sözler ve beden birbirine uyar: kişiye bakmak, gülümsemek, dik durmak, sakin eller, sakin ses.", "Bu iş için çok seviniyorum."]
+bg:
+  kurz:
+    - "Винаги говорим и с тялото: с лицето, очите, ръцете, стойката, разстоянието и гласа."
+    - "Първото впечатление се създава много бързо, за част от секундата. Затова поздравът е толкова важен."
+    - "Важно е думите и тялото да си съответстват."
+    - "На работа в Германия е прието: зрителен контакт, кратко ръкостискане, достатъчно разстояние. Освен ръкостискането няма докосвания."
+    - "Според бранша и културата има разлики. Ако се съмнявате, по-добре бъдете малко по-официални."
+    - "Езикът на тялото не е детектор на лъжата: един отделен сигнал не доказва нищо."
+  plus:
+    t-zehntel: "За това време не можете дори да кажете „Guten Tag“. Значи лицето Ви е било по-бързо от немския Ви. А усмивката няма граматика."
+    t-aufzug: "В асансьора непознати хора стоят твърде близо. Затова всички гледат другаде: към вратата, към цифрите, към обувките. Така всеки има поне малко място за себе си."
+    t-du: "Често предложението звучи съвсем просто: „Ich bin die Petra.“ (Аз съм Петра.) Това значи: отсега си говорим на „ти“. Отговорете: „Danke! Ich bin …“ и кажете малкото си име."
+    t-nicken: "В Германия кимането често значи само: слушам. Но мнозина си мислят: всичко е ясно и разбрано. Не сте разбрали нещо? Тогава не кимайте, а попитайте."
+    t-stift: "Щрак, щрак, щрак. След две минути никой вече не чува отговора Ви. Всички само броят."
+    t-telefon: "Някои хора слагат малко огледало до телефона. Така виждат дали лицето им е приветливо, докато говорят. Опитайте вкъщи."
+  spiel:
+    start: ["Във филмовото студио „Flimmer“ днес се снима филм за нови служители: „Моят първи работен ден“. В 20 часа е премиерата. Но в 8 часа микрофонът пада в аквариума. Няма звук! Сега всичко трябва да стане без думи. Днес Вие сте асистент-режисьор."]
+    "ton": ["В двора стои режисьорката Ренате Донер. Не изглежда щастлива. Говорете с нея.", "Винаги говорим и с тялото: с лицето, погледа, ръцете, стойката и разстоянието.", "Вижда се, че тя се ядосва."]
+    "gruss": ["В студио 1 има офис от картон. Роко играе кандидат за работа. Отидете при Ренате.", "Поглед, усмивка, кратко ръкостискане, една ръка разстояние: така поздравът изглежда уверен и приветлив.", "Добър ден, аз съм Роко Витале."]
+    "hand": ["Господин Курц плаща филма. Току-що дойде. Поздравете го.", "Не всички се здрависват. Това е в реда на нещата. Тогава са важни погледът, усмивката и едно приветливо изречение.", "Приятно ми е да се запознаем."]
+    "beschwerde": ["В студио 2 има магазин. Роко играе продавача, Есра – ядосана клиентка. Отидете при Ренате.", "При оплакване: гледайте човека, останете сериозни и спокойни, ръцете да се виждат, пазете разстояние. Без широка усмивка.", "Разбирам, че сте ядосани."]
+    "arme": ["Операторката Лин е обидена. Отидете при нея и попитайте какво става.", "Един отделен сигнал не доказва нищо. Гледайте ситуацията и питайте.", "Всичко наред ли е?"]
+    "kind": ["Следващата сцена е важна: едно дете е загубило майка си в магазина. Отидете при Ренате.", "С деца и с хора в инвалидна количка се говори на нивото на очите: клекнете или седнете.", "Мога ли да ти помогна?"]
+    "kritiker": ["Премиера в кино „Lichtblick“! Филмът свърши. Попитайте критика господин Петров как е било.", "Жестовете не означават навсякъде едно и също. В България поклащането на главата наляво и надясно значи „да“. Попитайте любезно.", "Правилно ли Ви разбрах?"]
+    "buehne": ["Господин Курц иска да говори с Вас на сцената, пред всички. Фите отново има звук! Отидете отпред при Ренате.", "Думите и тялото си съответстват: гледайте човека, усмихвайте се, стойте изправени, спокойни ръце, спокоен глас.", "Много се радвам на тази работа."]
+ro:
+  kurz:
+    - "Vorbim mereu și cu corpul: cu fața, ochii, mâinile, ținuta, distanța și vocea."
+    - "Prima impresie apare foarte repede, într-o fracțiune de secundă. De aceea salutul este atât de important."
+    - "Important este ca vorbele și corpul să se potrivească."
+    - "La serviciu în Germania se obișnuiește: contact vizual, o strângere de mână scurtă, distanță suficientă. În afară de strângerea de mână, fără atingeri."
+    - "În funcție de domeniu și de cultură există diferențe. Dacă nu sunteți sigur, fiți mai bine puțin mai formal."
+    - "Limbajul corpului nu este un detector de minciuni: un singur semnal nu dovedește nimic."
+  plus:
+    t-zehntel: "În acest timp nu puteți spune nici măcar „Guten Tag”. Deci fața dumneavoastră a fost mai rapidă decât germana. Iar un zâmbet nu are gramatică."
+    t-aufzug: "În lift, oameni străini stau mult prea aproape. De aceea toți privesc în altă parte: la ușă, la cifre, la pantofi. Așa are fiecare măcar puțin loc pentru sine."
+    t-du: "De multe ori oferta sună foarte simplu: „Ich bin die Petra.“ (Eu sunt Petra.) Înseamnă: de acum ne tutuim. Răspundeți: „Danke! Ich bin …“ și spuneți-vă prenumele."
+    t-nicken: "Datul din cap înseamnă adesea doar: ascult. Dar mulți cred: totul e clar, totul e înțeles. Nu ați înțeles ceva? Atunci nu dați din cap, ci întrebați."
+    t-stift: "Clic, clic, clic. După două minute nimeni nu mai aude răspunsul dumneavoastră. Toți doar numără."
+    t-telefon: "Unii oameni pun o oglindă mică lângă telefon. Așa văd dacă au o față prietenoasă când vorbesc. Încercați acasă."
+  spiel:
+    start: ["La studioul de film „Flimmer” se face azi un film pentru angajații noi: „Prima mea zi la serviciu”. La ora 20 este premiera. Dar la ora 8 microfonul cade în acvariu. Nu mai este sunet! Acum totul trebuie să meargă fără cuvinte. Astăzi sunteți asistentul de regie."]
+    "ton": ["În curte stă regizoarea Renate Donner. Nu pare fericită. Vorbiți cu ea.", "Vorbim mereu și cu corpul: cu fața, privirea, mâinile, ținuta și distanța.", "Se vede că este supărată."]
+    "gruss": ["În studioul 1 este un birou din carton. Rocco joacă un candidat la un post. Mergeți la Renate.", "A privi, a zâmbi, a da scurt mâna, distanță de un braț: așa salutul pare sigur și prietenos.", "Bună ziua, eu sunt Rocco Vitale."]
+    "hand": ["Domnul Kurz plătește filmul. Tocmai a venit. Salutați-l.", "Nu toți oamenii dau mâna. Este în regulă. Atunci contează privirea, zâmbetul și o propoziție prietenoasă.", "Mă bucur să vă cunosc."]
+    "beschwerde": ["În studioul 2 este un magazin. Rocco joacă vânzătorul, Esra o clientă furioasă. Mergeți la Renate.", "La o reclamație: priviți persoana, rămâneți serios și calm, mâinile la vedere, păstrați distanța. Nu zâmbiți larg.", "Înțeleg că sunteți supărat."]
+    "arme": ["Operatoarea de imagine Linh este supărată. Mergeți la ea și întrebați ce s-a întâmplat.", "Un singur semnal nu dovedește nimic. Uitați-vă la situație și întrebați.", "Este totul în regulă?"]
+    "kind": ["Scena următoare este importantă: un copil și-a pierdut mama în magazin. Mergeți la Renate.", "Cu copiii și cu oamenii în scaun rulant se vorbește la nivelul ochilor: lăsați-vă pe vine sau așezați-vă.", "Pot să te ajut?"]
+    "kritiker": ["Premieră la cinematograful „Lichtblick”! Filmul s-a terminat. Întrebați-l pe criticul Petrov cum a fost.", "Gesturile nu înseamnă peste tot același lucru. În Bulgaria, legănatul capului la stânga și la dreapta înseamnă „da”. Întrebați politicos.", "V-am înțeles bine?"]
+    "buehne": ["Domnul Kurz vrea să vorbească cu dumneavoastră pe scenă, în fața tuturor. Fiete are din nou sunet! Mergeți în față la Renate.", "Vorbele și corpul se potrivesc: priviți persoana, zâmbiți, stați drept, mâini liniștite, voce calmă.", "Mă bucur mult pentru acest loc de muncă."]
+pl:
+  kurz:
+    - "Zawsze mówimy też ciałem: twarzą, oczami, rękami, postawą, odległością i głosem."
+    - "Pierwsze wrażenie powstaje bardzo szybko, w ułamku sekundy. Dlatego powitanie jest tak ważne."
+    - "Ważne jest, żeby słowa i ciało do siebie pasowały."
+    - "W pracy w Niemczech przyjęte są: kontakt wzrokowy, krótki uścisk dłoni, wystarczająca odległość. Poza uściskiem dłoni żadnego dotykania."
+    - "Zależnie od branży i kultury są różnice. W razie wątpliwości lepiej trochę bardziej oficjalnie."
+    - "Mowa ciała to nie wykrywacz kłamstw: pojedynczy sygnał niczego nie dowodzi."
+  plus:
+    t-zehntel: "W tym czasie nie zdąży się nawet powiedzieć „Guten Tag”. Twarz była więc szybsza niż niemiecki. A uśmiech nie ma gramatyki."
+    t-aufzug: "W windzie obcy ludzie stoją o wiele za blisko. Dlatego wszyscy patrzą gdzie indziej: na drzwi, na cyfry, na buty. Tak każdy ma choć trochę miejsca dla siebie."
+    t-du: "Często propozycja brzmi całkiem zwyczajnie: „Ich bin die Petra.“ (Jestem Petra.) To znaczy: od teraz jesteśmy na „ty”. Proszę odpowiedzieć: „Danke! Ich bin …“ i podać swoje imię."
+    t-nicken: "Kiwanie głową często znaczy tylko: słucham. Ale wielu myśli: wszystko jasne, wszystko zrozumiane. Coś jest niezrozumiałe? Wtedy lepiej nie kiwać, tylko zapytać."
+    t-stift: "Klik, klik, klik. Po dwóch minutach nikt już nie słyszy odpowiedzi. Wszyscy tylko liczą."
+    t-telefon: "Niektórzy stawiają obok telefonu małe lusterko. Widzą wtedy, czy podczas rozmowy mają miłą twarz. Proszę spróbować w domu."
+  spiel:
+    start: ["W studiu filmowym „Flimmer” powstaje dziś film dla nowych pracowników: „Mój pierwszy dzień w pracy”. O 20 jest premiera. Ale o 8 mikrofon wpada do akwarium. Nie ma dźwięku! Teraz wszystko musi się udać bez słów. Dziś jest Pani / Pan w roli asystenta reżyserki."]
+    "ton": ["Na podwórzu stoi reżyserka Renate Donner. Nie wygląda na szczęśliwą. Proszę z nią porozmawiać.", "Zawsze mówimy też ciałem: twarzą, wzrokiem, rękami, postawą i odległością.", "Widać, że ona się złości."]
+    "gruss": ["W studiu 1 stoi biuro z tektury. Rocco gra kandydata do pracy. Proszę podejść do Renate.", "Spojrzeć, uśmiechnąć się, krótko podać rękę, odległość wyciągniętej ręki: takie powitanie wygląda pewnie i miło.", "Dzień dobry, jestem Rocco Vitale."]
+    "hand": ["Pan Kurz płaci za film. Właśnie przyszedł. Proszę go przywitać.", "Nie wszyscy podają rękę. To w porządku. Wtedy liczą się spojrzenie, uśmiech i miłe zdanie.", "Miło mi Pana / Panią poznać."]
+    "beschwerde": ["W studiu 2 stoi sklep. Rocco gra sprzedawcę, Esra wściekłą klientkę. Proszę podejść do Renate.", "Przy reklamacji: patrzeć na osobę, zachować powagę i spokój, ręce na widoku, trzymać odległość. Bez szerokiego uśmiechu.", "Rozumiem, że Pani / Pan się denerwuje."]
+    "arme": ["Operatorka Linh jest obrażona. Proszę do niej podejść i zapytać, co się stało.", "Pojedynczy sygnał niczego nie dowodzi. Proszę patrzeć na sytuację i dopytać.", "Czy wszystko w porządku?"]
+    "kind": ["Następna scena jest ważna: dziecko zgubiło w sklepie mamę. Proszę podejść do Renate.", "Z dziećmi i z osobami na wózku rozmawia się na wysokości oczu: kucnąć albo usiąść.", "Czy mogę ci pomóc?"]
+    "kritiker": ["Premiera w kinie „Lichtblick”! Film się skończył. Proszę zapytać krytyka, pana Petrowa, jak było.", "Gesty nie wszędzie znaczą to samo. W Bułgarii kołysanie głową na boki znaczy „tak”. Proszę uprzejmie dopytać.", "Czy dobrze Pana / Panią rozumiem?"]
+    "buehne": ["Pan Kurz chce z Panią / Panem porozmawiać na scenie, przed wszystkimi. Fiete znowu ma dźwięk! Proszę iść do przodu, do Renate.", "Słowa i ciało pasują do siebie: patrzeć na osobę, uśmiechać się, stać prosto, spokojne ręce, spokojny głos.", "Bardzo się cieszę na tę pracę."]
+ku:
+  kurz:
+    - "Em her tim bi laşê xwe jî diaxivin: bi rû, çav, dest, rawestan, mesafe û dengê xwe."
+    - "Bandora pêşîn pir zû çêdibe, di perçeyeke saniyeyê de. Ji ber vê yekê silavdan ewqas girîng e."
+    - "Girîng e ku gotin û laş li hev bikin."
+    - "Li Almanyayê di kar de wiha ye: nêrîna çavan, destdaneke kurt, mesafeya têr. Ji bilî destdanê, destlêdan tune."
+    - "Li gor warê kar û çandê ferq hene. Heke hûn ne piştrast bin, hinekî fermîtir baştir e."
+    - "Zimanê laş ne makîneya derewan e: Nîşaneke tenê tiştekî îspat nake."
+  plus:
+    t-zehntel: "Di vê demê de hûn nikarin „Guten Tag“ jî bibêjin. Yanî rûyê we ji almaniya we zûtir bû. Û rêzimana kenînê tune."
+    t-aufzug: "Di asansorê de mirovên xerîb pir nêzîkî hev disekinin. Ji ber vê yekê her kes li cihekî din dinêre: li derî, li hejmaran, li pêlavan. Wiha her kes qet nebe hinek cih ji xwe re dibîne."
+    t-du: "Gelek caran pêşniyar pir hêsan e: „Ich bin die Petra.“ (Ez Petra me.) Ev tê wê wateyê: Ji niha ve em ji hev re dibêjin „Du“. Bersiv bidin: „Danke! Ich bin …“ û navê xwe bibêjin."
+    t-nicken: "Serhejandina „erê“ gelek caran tenê tê wateya: Ez guhdarî dikim. Lê gelek kes difikirin: Her tişt zelal e. We tiştek fêm nekir? Wê demê serê xwe nehejînin, bipirsin."
+    t-stift: "Tik, tik, tik. Piştî du deqeyan êdî kes bersiva we nabihîze. Her kes tenê dihejmêre."
+    t-telefon: "Hin kes neynikeke biçûk datînin ber telefonê. Wiha ew dibînin ka dema axaftinê rûyê wan dostane ye an na. Li malê biceribînin."
+  spiel:
+    start: ["Îro li stûdyoya fîlman „Flimmer“ fîlmek ji bo xebatkarên nû tê kişandin: „Roja min a pêşîn di kar de“. Saet di 20an de pêşandana yekem e. Lê saet di 8an de mîkrofon dikeve akvaryumê. Deng çû! Niha divê her tişt bê gotin bibe. Hûn îro alîkarê derhêner in."]
+    "ton": ["Li hewşê derhêner Renate Donner disekine. Ew kêfxweş xuya nake. Pê re biaxivin.", "Em her tim bi laşê xwe jî diaxivin: bi rû, nêrîn, dest, rawestan û mesafeyê.", "Diyar e ku ew hêrs dibe."]
+    "gruss": ["Li Stûdyo 1 ofîseke ji kartonê heye. Rocco rola kesekî dilîze ku li kar digere. Herin cem Renate.", "Lê binêrin, bikenin, bi kurtî destê xwe bidin, mesafeya milekî: Silaveke wiha bi bawerî û dostane xuya dike.", "Roj baş, ez Rocco Vitale me."]
+    "hand": ["Birêz Kurz pereyê fîlmê dide. Ew nû hatiye. Silavê lê bikin.", "Her kes destê xwe nade. Ev tiştekî asayî ye. Wê demê nêrîn, ken û hevokeke dostane girîng in.", "Ez bi naskirina we kêfxweş im."]
+    "beschwerde": ["Li Stûdyo 2 dikanek heye. Rocco rola firoşkar dilîze, Esra jî rola xerîdareke hêrs. Herin cem Renate.", "Di giliyekî de: li kesî binêrin, cidî û aram bimînin, dest xuya bin, mesafeyê biparêzin. Zêde nekenin.", "Ez fêm dikim ku hûn hêrs in."]
+    "arme": ["Kameravan Linh dilgiran e. Herin cem wê û bipirsin ka çi bûye.", "Nîşaneke tenê tiştekî îspat nake. Li rewşê binêrin û bipirsin.", "Her tişt baş e?"]
+    "kind": ["Dîmena din girîng e: Zarokekê di dikanê de diya xwe winda kiriye. Herin cem Renate.", "Bi zarokan û bi kesên di kursiya bi teker de mirov di asta çavan de diaxive: xwe bitewînin an rûnin.", "Ez dikarim alîkariya te bikim?"]
+    "kritiker": ["Li sînemaya „Lichtblick“ pêşandana yekem! Fîlm qediya. Ji rexnegir birêz Petrov bipirsin ka çawa bû.", "Tevgerên destan û serî ne li her derê heman wateyê didin. Li Bulgaristanê hejandina serî ber bi çep û rastê ve tê wateya „erê“. Bi nazikî bipirsin.", "Min hûn rast fêm kirin?"]
+    "buehne": ["Birêz Kurz dixwaze li ser dikê, li ber her kesî, bi we re biaxive. Dengê Fiete dîsa heye! Herin pêş, cem Renate.", "Gotin û laş li hev dikin: li kesî binêrin, bikenin, rast bisekinin, destên aram, dengê aram.", "Ez ji bo vî karî pir kêfxweş im."]

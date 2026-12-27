@@ -1264,3 +1264,15 @@ button[data-u]::after { content: attr(data-u); display: block; width: 100%; font
   .muster td { padding-right: 0; }
   .muster td:first-child { padding-bottom: 0; color: var(--muted); font-weight: 700; }
 }
+/* directing a silent film: one row of buttons per setting, a card like in an old film */
+.ab-regler { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.6rem), 1fr)); gap: 0.35rem 0.45rem; margin: 0 0 0.8rem; }
+.ab-spiel .ab-reglername { grid-column: 1 / -1; margin: 0; font-weight: 750; }
+.ab-stellung { min-height: 2.75rem; padding: 0.35rem 0.6rem; font: inherit; font-weight: 600; line-height: 1.25; color: var(--fg); background: var(--card); border: 2px solid var(--control); border-radius: 10px; cursor: pointer; }
+.ab-stellung[aria-pressed="true"] { color: #1b1e2b; background: #ffd34d; border-color: #a87500; }
+.ab-stellung:disabled { cursor: default; opacity: 0.6; }
+.ab-stellung[aria-pressed="true"]:disabled { opacity: 1; background: #bfe8cd; border-color: #1c7a45; }
+.ab-spiel .ab-klappenliste { display: grid; gap: 0.4rem; margin: 0.5rem 0 0.9rem; padding: 0; list-style: none; }
+.ab-klappenliste li { margin: 0; padding: 0.45rem 0.75rem; border-left: 4px solid #1c9a57; border-radius: 0 8px 8px 0; background: var(--ton-soft); }
+.ab-klappenliste li.falsch { border-left-color: #d92d20; }
+.ab-zwischentitel { margin: 0.6rem 0 1rem; padding: 1.1rem 1rem; text-align: center; color: #f3efe2; background: #15131c; border: 3px double #f3efe2; outline: 6px solid #15131c; border-radius: 4px; }
+.ab-spiel .ab-zwischentitel p { margin: 0.15rem 0; font: italic 600 1.15rem/1.4 Georgia, "Times New Roman", serif; color: inherit; }

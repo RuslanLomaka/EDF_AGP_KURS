@@ -464,6 +464,10 @@
           p(6, -1, 1, 3, '#db2777'); p(9, -1, 1, 3, '#2563eb'); p(6, -2, 1, 1, '#ffd34d'); p(9, -2, 1, 1, '#ffd34d');
         } else if (z === 'R') {
           [['#2563eb', 0], ['#d99a00', 4], ['#7b4a2a', 8], ['#565c6e', 12]].forEach(([f, dx]) => { p(dx, 5, 4, 10, f); p(dx, 4, 4, 2, schatten(f, 0.7)); p(dx, 6, 1, 8, schatten(f, 1.25)); });
+        } else if (z === '1') {  // film camera on three legs
+          p(2, 2, 9, 7, '#2b2e3a'); p(11, 3, 4, 5, '#565c6e'); p(14, 4, 1, 3, '#8fd0ff'); p(1, -3, 5, 5, '#3e4354'); p(7, -3, 5, 5, '#3e4354'); p(3, -1, 1, 1, '#a9b2c4'); p(9, -1, 1, 1, '#a9b2c4'); p(6, 9, 2, 6, '#8791a8'); p(3, 12, 2, 4, '#8791a8'); p(10, 12, 2, 4, '#8791a8'); p(4, 10, 7, 2, '#8791a8');
+        } else if (z === '2') {  // spotlight
+          p(4, -8, 9, 8, '#3e4354'); p(3, -7, 2, 6, '#ffe9a3'); p(1, -6, 2, 4, '#fff6d6'); p(7, 0, 2, 13, '#8791a8'); p(4, 13, 8, 2, '#565c6e');
         } else if (z === 'P') {
           p(4, 10, 8, 6, '#c4622d'); p(4, 10, 8, 1, '#e58a55'); p(5, 15, 6, 1, '#8f431b');
           p(7, 2, 2, 9, '#3f7a34'); p(2, 1, 5, 3, '#4f9a42'); p(9, 0, 5, 3, '#4f9a42'); p(1, 5, 6, 3, '#5fb050'); p(9, 4, 6, 3, '#5fb050'); p(5, -3, 5, 4, '#6cc25c'); p(4, 8, 8, 2, '#3f7a34');
@@ -622,5 +626,67 @@
       p(9, 0, 6, 7, haut); p(10, 3, 1, 2, DUNKEL); p(12, 1, 4, 5, haar); p(9, 0, 7, 2, helm || haar);
     });
 
-  window.abenteuerBilder = { T, flaeche, figur, portrait, handyBild, schatten, maleWelt, draussen, ding, DINGE, tier, fahrzeug, AUSSEN };
+  /** A big actor for the silent film, 46 × 54, looking to the right. h: blick, gesicht, haende, haltung (names in abenteuer-regie.js). */
+  const posen = new Map();
+  function pose(a, h) {
+    const key = JSON.stringify([a, h.blick, h.gesicht, h.haende, h.haltung, h.wippt]);
+    if (posen.has(key)) return posen.get(key);
+    const c = flaeche(46, 54), g = c.getContext('2d');
+    const krumm = h.haltung === 'krumm', hocke = h.haltung === 'hocke', beugt = h.haltung === 'beugen';
+    const dy = (hocke ? 11 : krumm ? 2 : 0) + (h.wippt || 0);
+    const roh = (x, y, b, hh, f) => { g.fillStyle = f; g.fillRect(x + 1, y + 1, b, hh); };
+    const p = (x, y, b, hh, f) => roh(x, y + dy, b, hh, f);
+    const hose2 = schatten(a.hose, 0.82), hemd = a.jacke || a.hemd, hemd2 = schatten(hemd, 0.8);
+    // legs
+    if (hocke) { roh(9, 43, 9, 5, hose2); roh(14, 42, 11, 5, a.hose); roh(21, 45, 4, 6, a.hose); roh(10, 47, 4, 4, hose2); roh(9, 50, 7, 2, DUNKEL); roh(21, 50, 7, 2, DUNKEL); }
+    else { roh(11, 36, 4, 15, hose2); roh(17, 36, 4, 15, a.hose); roh(10, 50, 6, 2, DUNKEL); roh(17, 50, 6, 2, DUNKEL); }
+    // body; bent over it leans to the right in slices
+    const vor = y => (beugt ? Math.round((37 - y) * 0.42) : krumm ? Math.round((37 - y) * 0.12) : 0);
+    for (let y = 22; y < 38; y++) p(10 + vor(y), y, 12, 1, y > 35 ? hemd2 : hemd);
+    if (a.jacke) { p(15 + vor(24), 22, 4, 12, '#f4f4f8'); p(16 + vor(24), 23, 2, 7, a.hemd); }
+    const S = vor(24), k = (beugt ? 7 : krumm ? 3 : 0), ky = beugt ? 5 : krumm ? 3 : 0;
+    // head, three quarters to the right
+    const q = (x, y, b, hh, f) => p(x + k, y + ky, b, hh, f);
+    q(13, 20, 6, 3, schatten(a.haut, 0.82)); q(9, 8, 14, 13, a.haut); q(10, 20, 12, 1, schatten(a.haut, 0.88)); q(8, 13, 2, 4, schatten(a.haut, 0.9));
+    if (a.frisur === 'lang' || a.frisur === 'tuch') q(6, 7, 5, 19, a.haar);
+    if (a.frisur === 'glatze') { q(8, 11, 2, 7, a.haar); q(10, 7, 12, 1, a.haut); } else {
+      q(9, 5, 14, 5, a.haar); q(7, 6, 4, 9, a.haar); q(11, 5, 7, 1, schatten(a.haar, 1.25)); q(20, 9, 3, 2, a.haar);
+      if (a.frisur === 'dutt') { q(11, 1, 7, 5, a.haar); q(12, 1, 4, 1, schatten(a.haar, 1.25)); }
+      if (a.frisur === 'locken') { q(6, 5, 4, 12, a.haar); [8, 13, 18].forEach(x => q(x, 3, 4, 3, a.haar)); q(22, 7, 2, 4, a.haar); }
+    }
+    if (a.bart) { q(10, 17, 13, 4, a.haar); q(15, 17, 7, 2, a.haut); }
+    // eyes: white with a pupil that shows where one looks
+    const [ax, ay] = { an: [2, 1], boden: [1, 2], weg: [0, 1], starr: [2, 1] }[h.blick] || [1, 1], gross = h.blick === 'starr' ? 1 : 0;
+    [13, 18].forEach(x => {
+      q(x, 11 - gross, 4, 4 + gross, '#ffffff');
+      q(x + ax, 11 + ay, 2, 2, DUNKEL);
+      if (h.blick === 'boden') q(x, 10, 4, 2, schatten(a.haut, 0.85));
+      const zorn = h.gesicht === 'genervt';
+      q(x, zorn ? (x === 13 ? 9 : 10) : 9 - gross, 4, 1, schatten(a.haar, 0.7));
+      if (a.brille) { q(x, 15, 4, 1, '#39406b'); q(x - 1, 11, 1, 4, '#39406b'); q(x + 4, 11, 1, 4, '#39406b'); }
+    });
+    const rot = '#8f2d2d';
+    if (h.gesicht === 'laecheln') { q(15, 17, 1, 1, rot); q(16, 18, 4, 1, rot); q(20, 17, 1, 1, rot); }
+    else if (h.gesicht === 'breit') { q(13, 16, 9, 1, rot); q(13, 17, 9, 2, '#ffffff'); q(14, 19, 7, 1, rot); }
+    else if (h.gesicht === 'genervt') { q(16, 17, 4, 1, rot); q(15, 18, 1, 1, rot); q(20, 18, 1, 1, rot); }
+    else q(16, 18, 4, 1, rot);
+    hutGross(a, q);
+    // arms
+    const arm = (x, y, b, hh) => p(x + S, y, b, hh, hemd2), hand = (x, y) => p(x + S, y, 3, 3, a.haut), hinten = () => { arm(8, 23, 3, 12); hand(8, 34); };
+    const was = h.haende;
+    if (was === 'geben') { hinten(); arm(20, 25, 10, 3); hand(30, 25); }
+    else if (was === 'schulter') { hinten(); arm(20, 22, 13, 3); hand(33, 21); hand(33, 23); }
+    else if (was === 'zeigen') { hinten(); arm(20, 24, 9, 3); hand(29, 24); p(32 + S, 24, 4, 1, a.haut); }
+    else if (was === 'arme') { arm(8, 23, 3, 6); arm(21, 23, 3, 6); arm(8, 28, 16, 3); arm(10, 26, 12, 2); hand(21, 25); hand(8, 29); p(9 + S, 28, 14, 1, schatten(hemd, 0.6)); }
+    else if (was === 'tasche') { arm(8, 23, 3, 12); arm(21, 23, 3, 12); p(9, 35, 4, 3, hose2); p(19, 35, 4, 3, hose2); }
+    else if (was === 'handy') { hinten(); arm(20, 24, 3, 7); arm(21, 29, 6, 3); hand(26, 28); p(26 + S, 23, 4, 6, DUNKEL); p(27 + S, 24, 2, 4, '#8fd0ff'); }
+    else if (was === 'offen') { arm(8, 23, 3, 7); arm(9, 29, 6, 3); hand(14, 29); arm(21, 23, 3, 7); arm(21, 29, 4, 3); hand(25, 28); }
+    else { hinten(); arm(21, 23, 3, 12); hand(21, 34); }
+    const fertig = umriss(c);
+    posen.set(key, fertig);
+    return fertig;
+  }
+  function hutGross(a, q) { if (a.hut === 'krone') { q(10, 2, 12, 4, '#ffd34d'); [10, 15, 20].forEach(x => q(x, 0, 2, 3, '#ffd34d')); } }
+
+  window.abenteuerBilder = { T, flaeche, figur, pose, portrait, handyBild, schatten, maleWelt, draussen, ding, DINGE, tier, fahrzeug, AUSSEN };
 })();

@@ -103,7 +103,7 @@ class SyntheticSite:
         # minimal assets the layout may reference
         for name in ("style.css", "kern.js", "hinweis.js", "animation.js", "quiz.js", "lektion.js",
                      "vorlesen.js", "stand.js", "suche.js", "uebung.js", "kopieren.js", "abschnitte.js", "karten.js",
-                     "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer-programm.js", "abenteuer-graben.js", "abenteuer.js", "uhr.js", "worttipps.js"):
+                     "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer-programm.js", "abenteuer-graben.js", "abenteuer-regie.js", "abenteuer.js", "uhr.js", "worttipps.js"):
             write(self.site / "assets" / name, "/* test */\n")
         write(self.site / "themen.yaml", "- Arbeit & Geld\n- Arbeitsrecht\n- Selbstständigkeit\n")
         write(self.site / "betreiber.yaml",
@@ -832,6 +832,23 @@ karten:
                                (dict(luecke={**luecke, "zeit": "03/2025 – 09/2025"}), "must be the time without a station"),
                                (dict(funde=[{**funde[0], "zeit": "13/2025 – heute"}, *funde[1:]]), "'zeit' must look like")):
             self.spiel(szenen=[self.SPIEL["szenen"][0], {**grube, **anders}])
+            r = self.site.build(False)
+            self.assertIn(fehler, r.stderr + r.stdout)
+            self.site.cleanup()
+
+    def test_57_game_with_a_silent_film(self):
+        regler = [dict(was=was, gut=gut, darum=f"Gut {was}.", sonst={a: "Nein.", b: "Nein."}) for was, gut, a, b in (("blick", "an", "boden", "starr"), ("haende", "offen", "arme", "handy"), ("abstand", "arm", "nah", "weit"))]
+        film = dict(id="film", art="regie", bei="uwe", partner="uwe", uhr="23:00", auftrag="Los.", text="Hm.", tipp="Tipp", merke="Merke", satz="Satz", frage="Wie steht er?", wirkung=["a", "b", "c"], kulisse="buero", titel="Willkommen!", regler=regler)
+        self.spiel(szenen=[self.SPIEL["szenen"][0], film])
+        self.site.build(True)
+        html = self.seite("artikel/demo-artikel")
+        self.assertIn("abenteuer-regie.js", html)
+        for t in ("Blick: Gut blick.", "Hände: Gut haende.", "Im Film steht: Willkommen!"):
+            self.assertIn(t, html[html.index("ab-textfassung"):])
+        self.site.cleanup()
+        for anders, fehler in ((dict(kulisse="mond"), "'kulisse' must be"), (dict(partner="niemand"), "'partner'"), (dict(regler=[{**regler[0], "gut": "schielen"}, *regler[1:]]), "every one of the 'regler'"),
+                               (dict(regler=[{**regler[0], "sonst": {"boden": "Nein."}}, *regler[1:]]), "every one of the 'regler'")):
+            self.spiel(szenen=[self.SPIEL["szenen"][0], {**film, **anders}])
             r = self.site.build(False)
             self.assertIn(fehler, r.stderr + r.stdout)
             self.site.cleanup()

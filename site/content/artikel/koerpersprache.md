@@ -5,6 +5,8 @@ datum: "2026-12-17"
 reihenfolge: 1
 thema: "Kommunikation im Job"
 abschnittsnummern: true
+worttipps: true
+standard: "2026-12-22"
 stichwoerter:
   - Körpersprache
   - nonverbale Kommunikation
@@ -28,7 +30,9 @@ stichwoerter:
   - Gesten
   - Mythen
   - Pantomime
-kurz: "Wie Ihr Körper im Job mitspricht – im Vorstellungsgespräch, mit Kundinnen und Kunden und im Team. Mit den üblichen Regeln in Deutschland, Unterschieden zwischen Branchen und Kulturen und Spielen für den Kurs."
+  - Stummfilm
+  - Spiel
+kurz: "Wie Ihr Körper im Job mitspricht – im Vorstellungsgespräch, mit Kundinnen und Kunden und im Team. Mit den üblichen Regeln in Deutschland, Unterschieden zwischen Branchen und Kulturen, fertigen KI-Prompts und einem Spiel im Filmstudio."
 quelle: "Eigene Lektion auf Wunsch der Kursleitung, geprüft an Studien und offiziellen Seiten"
 ---
 
@@ -44,7 +48,7 @@ quelle: "Eigene Lektion auf Wunsch der Kursleitung, geprüft an Studien und offi
 :::
 
 ::: notiz
-**So gehen Sie vor** (ca. 90 Min.)
+**So gehen Sie vor** (ca. 120 Min., Pause nach einer Stunde)
 
 | Zeit | Was |
 |---|---|
@@ -54,10 +58,13 @@ quelle: "Eigene Lektion auf Wunsch der Kursleitung, geprüft an Studien und offi
 | 0:35 | Abschnitt 3 Abstand: Zwei Freiwillige gehen langsam aufeinander zu. Die eine Person sagt „Stopp“, wenn es unangenehm wird. Abstand in Schritten zählen. |
 | 0:45 | Abschnitte 4 und 5: Begrüßung und Vorstellungsgespräch. Kurzes Rollenspiel: Tür auf, begrüßen, hinsetzen. |
 | 1:00 | Abschnitte 6 bis 8: Kunden, Branchen, Kulturen. **Aufgabe B** mit den Szenen-Karten an der Tafel. |
-| 1:15 | Abschnitt 9 Mythen, dann **Aufgabe A** (Pantomime) als Spiel zum Schluss. Quiz als Hausaufgabe oder am nächsten Tag. |
+| 1:15 | Abschnitt 9 Mythen, dann **Aufgabe A** (Pantomime), fünf Karten. |
+| 1:25 | Abschnitt 10: das **Spiel** „Der Tag ohne Ton“, zu zweit an einem Gerät. |
+| 1:50 | Abschnitt 12: Jede Person wählt **einen** KI-Prompt, der zu ihr passt. |
+| 2:00 | Schluss: „Welches Signal möchte ich diese Woche üben?“ Quiz als Hausaufgabe. |
 
 - **An der Tafel:** Öffnen Sie die Seite und tippen Sie unter dem Titel auf **Tafelansicht**. Dann ist alles groß, und unten sind große Zahlen-Knöpfe. Übungen und Karten bedienen Sie mit dem Finger. Tipp: Speichern Sie die Seite mit `?tafel` am Ende der Adresse als Lesezeichen.
-- **Wenn die Zeit knapp ist:** Abschnitte 7 und 8 zum Selbstlesen geben, Aufgabe C (Video) als Hausaufgabe. **Nie streichen:** Begrüßung (Abschnitt 4) und „Ein Signal allein beweist nichts“.
+- **Wenn die Zeit knapp ist:** Abschnitte 7 und 8 zum Selbstlesen geben, Aufgabe C (Video) und die KI-Prompts als Hausaufgabe. **Nie streichen:** Begrüßung (Abschnitt 4) und „Ein Signal allein beweist nichts“.
 - **Mindestziel für alle:** sicher begrüßen (anschauen, lächeln, Name, Hand) und drei Signale nennen, die offen wirken.
 - **Lotsen:** Wer schnell ist, liest an der Tafel die Karten vor und achtet beim Rollenspiel auf die Zeit.
 - **Behutsam:** Körpersprache hat mit Kultur, Religion und Gesundheit zu tun. Niemand wird ausgelacht. Berührungen nur, wenn die Person einverstanden ist. Wer nicht vorspielen möchte, beobachtet.
@@ -75,7 +82,7 @@ quelle: "Eigene Lektion auf Wunsch der Kursleitung, geprüft an Studien und offi
 
 Wir sprechen nicht nur mit Worten. Auch das Gesicht (die **Mimik** [**Mi**·mik]{.aussprache}), die Hände (die **Gestik** [**Ges**·tik]{.aussprache}), die **Körperhaltung** [**Kör**·per·hal·tung]{.aussprache}, der Blick, der Abstand und die Stimme senden Botschaften. Das nennt man **Körpersprache** [**Kör**·per·spra·che]{.aussprache} oder **nonverbale Kommunikation** [**non**·ver·ba·le]{.aussprache}. Wir senden sie immer – auch wenn wir nichts sagen.
 
-**Der erste Eindruck kommt sehr schnell.** Forscherinnen und Forscher aus den USA haben Menschen Fotos von Gesichtern gezeigt – nur eine **Zehntelsekunde** lang. Schon danach hatten die Menschen ein Urteil, zum Beispiel: „Dieser Person vertraue ich.“ Mit mehr Zeit wurde das Urteil vor allem **sicherer**, aber kaum **anders**. Darum zählen im Job die ersten Momente: die Begrüßung, der Blick, das Lächeln.
+**Der erste Eindruck kommt sehr schnell.** Forscherinnen und Forscher aus den USA haben Menschen Fotos von Gesichtern gezeigt – nur eine **[Zehntelsekunde]{#t-zehntel .plus art="spass" text="In dieser Zeit können Sie nicht einmal „Guten Tag“ sagen. Ihr Gesicht war also schneller als Ihr Deutsch. Und ein Lächeln hat keine Grammatik."}** lang. Schon danach hatten die Menschen ein Urteil, zum Beispiel: „Dieser Person vertraue ich.“ Mit mehr Zeit wurde das Urteil vor allem **sicherer**, aber kaum **anders**. Darum zählen im Job die ersten Momente: die Begrüßung, der Blick, das Lächeln.
 
 **Worte und Körper sollen zusammenpassen.** Ein Beispiel: Jemand sagt im Vorstellungsgespräch „Ich freue mich sehr auf die Arbeit“ – und schaut dabei auf den Boden, mit leiser Stimme. Das passt nicht zusammen. Die andere Person glaubt dann eher dem Körper als den Worten.
 
@@ -120,7 +127,7 @@ Im Job heißt das: **Was Sie sagen, ist wichtig.** Ihre Körpersprache hilft, da
 4. Frage an die Gruppe: „Eine Kundin geht einen Schritt zurück. Was bedeutet das?“ – Antwort: **Ich stehe zu nah. Ich gebe ihr mehr Platz.**
 :::
 
-Jeder Mensch hat einen unsichtbaren Raum um sich. Kommt jemand zu nah, fühlen wir uns unwohl. Der Forscher Edward T. Hall hat dafür in den USA vier **Zonen** beschrieben:
+Jeder Mensch hat einen unsichtbaren Raum um sich. Kommt jemand zu nah, fühlen wir uns unwohl. Denken Sie an einen [vollen Aufzug]{#t-aufzug .plus art="wissen" text="Im Aufzug stehen fremde Menschen viel zu nah. Darum schauen dort alle weg: auf die Tür, auf die Zahlen, auf die Schuhe. So bekommt jeder wenigstens ein bisschen Platz für sich."}! Der Forscher Edward T. Hall hat dafür in den USA vier **Zonen** beschrieben:
 
 - **intim**, bis 45 Zentimeter: Familie, Partnerin oder Partner
 - **persönlich**, 45 Zentimeter bis 1,2 Meter: Freunde
@@ -150,7 +157,7 @@ Bei der Begrüßung entsteht der erste Eindruck. So geht es im Job in Deutschlan
 **Sie geben selbst keine Hand?** Sagen Sie es kurz und freundlich, bevor eine peinliche Situation entsteht – zum Beispiel: „Entschuldigung, ich gebe aus persönlichen Gründen keine Hand. Ich freue mich aber sehr, Sie kennenzulernen.“ Dabei lächeln und die Person anschauen. Manche legen dazu die Hand auf das Herz.
 :::
 
-**Sie oder Du?** Im Job sagen Sie zuerst **„Sie“**. Das „Du“ wird angeboten – meistens von der Person, die in der Firma höher steht, oder von Kollegen, die schon länger da sind. In manchen Firmen duzen sich alle; dann wäre „Sie“ dort eher seltsam. Im Zweifel fragen Sie: „Sagen Sie hier im Team Du oder Sie?“
+**Sie oder Du?** Im Job sagen Sie zuerst **„Sie“**. Das [„Du“ wird angeboten]{#t-du .plus art="tipp" text="Oft klingt das Angebot ganz einfach: „Ich bin die Petra.“ Das heißt: Wir sagen ab jetzt Du. Antworten Sie: „Danke! Ich bin …“ und sagen Sie Ihren Vornamen."} – meistens von der Person, die in der Firma höher steht, oder von Kollegen, die schon länger da sind. In manchen Firmen duzen sich alle; dann wäre „Sie“ dort eher seltsam. Im Zweifel fragen Sie: „Sagen Sie hier im Team Du oder Sie?“
 
 **Und was sagt man nach dem Händedruck?** Wie ein kurzes, nettes Gespräch beginnt und endet, üben Sie in [Small Talk und Pünktlichkeit](/artikel/small-talk-und-puenktlichkeit/).
 
@@ -162,11 +169,11 @@ Wie das Gespräch abläuft und welche Fragen kommen, steht in der Lektion [Das V
 
 - **Schon am Empfang** beginnt der erste Eindruck. Sitzen Sie aufrecht im Wartebereich, das Handy in der Tasche.
 - **Sitzen:** aufrecht, eher etwas nach vorn als nach hinten gelehnt, beide Füße auf dem Boden. Die Hände liegen locker auf dem Tisch oder auf den Oberschenkeln. Die Tasche steht auf dem Boden, nicht auf dem Tisch.
-- **Zuhören:** die Person anschauen, ab und zu **nicken**, nicht unterbrechen.
+- **Zuhören:** die Person anschauen, ab und zu **[nicken]{#t-nicken .plus art="tipp" text="Nicken heißt oft nur: Ich höre zu. Aber viele denken dann: Alles klar, alles verstanden. Haben Sie etwas nicht verstanden? Dann nicken Sie nicht, sondern fragen Sie nach."}**, nicht unterbrechen.
 - **Antworten:** die Person anschauen, die gefragt hat. Sitzen mehrere Personen am Tisch, schauen Sie zwischendurch auch die anderen an.
 - **Nervös?** Das ist normal – auch die Firma weiß das. Typische Zeichen sind: mit dem Stift spielen, an Haaren oder Gesicht fassen, mit dem Fuß wippen, schnell sprechen. Das hilft:
   - vorher **langsam ausatmen** (bis vier zählen);
-  - die **Hände locker zusammenlegen** – nicht mit dem Kugelschreiber klicken;
+  - die **Hände locker zusammenlegen** – nicht mit dem [Kugelschreiber klicken]{#t-stift .plus art="spass" text="Klick, klick, klick. Nach zwei Minuten hört niemand mehr Ihre Antwort. Alle zählen nur noch mit."};
   - beide Füße auf den Boden;
   - vor einer schwierigen Antwort eine kurze Pause machen: „Gute Frage – einen Moment.“
 - **Im Videogespräch:** die Kamera auf Augenhöhe, nicht zu nah an der Kamera, aufrecht sitzen. Beim Sprechen **in die Kamera** schauen, nicht auf das eigene Bild. Nicken und Lächeln etwas deutlicher als sonst – auf dem Bildschirm sieht man weniger.
@@ -178,7 +185,7 @@ Kundschaft merkt sofort, ob sie willkommen ist – meistens schon, bevor jemand 
 - **Zuwenden:** Kommt eine Kundin, schauen Sie auf, lächeln und drehen den Körper zu ihr. Das Handy legen Sie weg. Sind Sie gerade beschäftigt, zeigen Sie mit einem kurzen Blick und einem Satz: „Ich bin gleich bei Ihnen.“
 - **Offen bleiben:** Arme nicht verschränken, Hände sichtbar. Am Regal stehen Sie besser **neben** der Person als direkt vor ihr – das wirkt weniger aufdringlich.
 - **Abstand:** mindestens eine Armlänge. Laufen Sie Kundinnen und Kunden nicht dicht hinterher.
-- **Am Telefon:** Lächeln hört man. Setzen Sie sich aufrecht hin oder stehen Sie auf – die Stimme klingt dann wacher.
+- **Am Telefon:** [Lächeln hört man.]{#t-telefon .plus art="tipp" text="Manche Leute stellen einen kleinen Spiegel neben das Telefon. So sehen sie, ob sie beim Sprechen freundlich schauen. Probieren Sie es zu Hause aus."} Setzen Sie sich aufrecht hin oder stehen Sie auf – die Stimme klingt dann wacher.
 
 **Wenn jemand verärgert ist** – zum Beispiel bei einer Beschwerde – hilft eine ruhige Körpersprache:
 
@@ -188,6 +195,8 @@ Kundschaft merkt sofort, ob sie willkommen ist – meistens schon, bevor jemand 
 - Abstand halten – nicht näher kommen;
 - nicht breit lächeln: Das kann wirken, als würden Sie das Problem nicht ernst nehmen. Ein freundliches, ernstes Gesicht passt besser;
 - passende Worte dazu: „Ich verstehe, dass Sie sich ärgern. Ich kümmere mich darum.“
+
+Und wenn die Kritik **Sie** betrifft, zum Beispiel von der Chefin? Auch dann hilft ein ruhiger Körper. Was Sie dabei sagen können, steht in der Lektion [Feedback geben und annehmen](/artikel/feedback/#annehmen).
 
 ## Was ist in welcher Branche üblich? {#branchen}
 
@@ -237,6 +246,27 @@ Andere Gewohnheiten sind nicht falsch – nur **anders**. Im Job in Deutschland 
 - **„Wer nach rechts oben schaut, lügt.“** – Falsch. Forschende haben das 2012 in drei Studien geprüft: Die Richtung der Augen verrät keine Lüge.
 - **„Verschränkte Arme bedeuten immer Ablehnung.“** – Falsch. Vielleicht ist der Person kalt, sie sitzt bequem oder sie hört konzentriert zu. Ein einzelnes Signal beweist nichts. Erst **mehrere Signale zusammen** und die **Situation** sagen etwas.
 - **„Körpersprache kann man nicht ändern.“** – Falsch. Man kann sie **üben**: zum Beispiel aufrecht sitzen, ruhige Hände, Blickkontakt. Genau dafür ist dieser Kurs da.
+
+## Das Spiel: Der Tag ohne Ton {#spiel}
+
+<p class="zeit">25 Minuten</p>
+
+**Lesen Sie zuerst die Abschnitte 1 bis 9.** Dann gehen Sie in das Filmstudio „Flimmer“. Das Mikrofon ist kaputt, und heute Abend ist Premiere. Jetzt führen **Sie** Regie: Sie sagen, wie die Schauspieler schauen, stehen und ihre Hände halten. Das Publikum muss alles **ohne ein Wort** verstehen. Alle Personen sind erfunden.
+
+::: notiz
+**Tipps zum Spiel**
+
+- **Ziel:** Blick, Gesicht, Hände, Haltung und Abstand bewusst wählen, passend zur Situation.
+- **So läuft es:** zu zweit an einem Gerät. Beide sagen erst, was sie wählen und **warum**. Dann drücken sie auf „Film ab!“. Noch besser: Eine Person stellt sich wirklich so hin.
+- **Vier Szenen zum Drehen, immer schwerer:** der Bewerber, die Beschwerde, das Kind, dann die eigene Rede auf der Bühne. Dazwischen gibt es vier Gespräche.
+- **Typisches Problem:** Viele wählen auch bei der Beschwerde ein breites Lächeln. Fragen Sie: „Wie fühlt sich die Kundin jetzt?“ Und am Schluss geben viele Herrn Kurz die Hand. Er hat aber um 11 Uhr gesagt, dass er das nicht möchte.
+- **Nebenaufgaben:** Grace hat Post für Rocco, Fiete braucht eine Büroklammer, und Herr Brösel sucht einen Schlüssel.
+- **Frage an die Gruppe:** „Warum hatte Fiete die Arme verschränkt?“ – Antwort: **Ihm war kalt.** Ein Signal allein beweist nichts.
+:::
+
+```abenteuer
+datei: koerpersprache.abenteuer.yaml
+```
 
 ## Üben im Kurs {#ueben}
 
@@ -353,32 +383,7 @@ Das Video bleibt **auf Ihrem Handy**. Schicken Sie es nicht weiter und laden Sie
 
 **Das lernen Sie:** Sie sehen Ihre eigenen Gewohnheiten – und können eine davon gezielt ändern.
 
-### Aufgabe D: Mit der KI Gesten vergleichen {#ki}
-
-<p class="zeit">15 Minuten</p>
-
-::: notiz
-**Tipps zur Aufgabe D**
-
-- **Ziel:** die eigene Kultur und Deutschland vergleichen – die Teilnehmenden sind hier die Expertinnen und Experten.
-- **So läuft es:** Jede Person kopiert den Prompt, setzt ihr Land ein und liest die Antwort. Dann prüft sie: Stimmt das? Zum Schluss erzählt jede Person der Gruppe **ein** Beispiel.
-- **Typisches Problem:** Die KI verallgemeinert („In Land X machen alle …“). Besprechen Sie: In jedem Land gibt es Unterschiede, und die KI kann sich irren.
-- **Frage an die Gruppe:** „Hat die KI etwas Falsches über Ihr Land gesagt?“
-:::
-
-Kopieren Sie den Kasten in eine KI (die Werkzeuge stehen in der Lektion [KI-Spielplatz](/edv-kurs/ki-spielplatz/#werkzeuge)). Ersetzen Sie **[Land]** durch Ihr Herkunftsland.
-
-::: prompt
-Ich komme aus [Land] und arbeite jetzt in Deutschland. Nenne 5 Gesten oder Verhaltensweisen der Körpersprache, die in [Land] etwas anderes bedeuten als in Deutschland, zum Beispiel beim Blickkontakt, bei der Begrüßung, beim Abstand oder bei Handzeichen. Erkläre jede in einfachem Deutsch (Niveau B1) in höchstens 2 Sätzen. Gib zu jeder einen Tipp für die Arbeit in Deutschland.
-:::
-
-Prüfen Sie die Antwort: **Stimmt das aus Ihrer Erfahrung?** Erzählen Sie der Gruppe ein Beispiel. Die KI kann sich irren – **Sie** kennen Ihr Land besser.
-
-**Das lernen Sie:** Unterschiede bewusst sehen – ohne Vorurteile.
-
-::: profi
-Fragen Sie die KI weiter: „Welche deutsche Geste könnte in [Land] falsch verstanden werden?“ So sehen Sie beide Seiten.
-:::
+### Übungen {#uebungen}
 
 ```uebung
 typ: zuordnen
@@ -414,6 +419,14 @@ erklaerung: "Erst aufstehen, dann anschauen und lächeln, die Hand geben und den
 ```
 
 ```uebung
+typ: luecken
+frage: "Eine Beschwerde: Welche Wörter fehlen?"
+text: "Ein Kunde ist sehr verärgert. Sie werden nicht lauter, sondern sprechen [[ruhig]] und etwas langsamer. Sie schauen ihn an und [[nicken]] beim Zuhören. Ihre Arme sind nicht [[verschränkt]], und Ihre Hände sind [[sichtbar]]. Sie halten [[Abstand]]. Ein freundliches, [[ernstes]] Gesicht passt jetzt besser als ein breites Lächeln."
+ablenker: ["starren", "nah", "aufrecht", "lustiges", "versteckt"]
+erklaerung: "Ruhige Stimme, zuhören, offene Arme, genug Abstand. Ein breites Lächeln kann wirken, als würden Sie das Problem nicht ernst nehmen."
+```
+
+```uebung
 typ: zuordnen
 frage: "Mythos oder Fakt?"
 gruppen:
@@ -428,6 +441,13 @@ gruppen:
     - "Verschränkte Arme bedeuten immer Ablehnung."
     - "Nicken bedeutet überall auf der Welt Ja."
 erklaerung: "Fakten: Der erste Eindruck kommt sehr schnell, ein Lächeln versteht man fast überall, Körpersprache lässt sich üben, und Gesten wie Daumen hoch bedeuten nicht überall dasselbe. Mythen: Die 7-Prozent-Regel gilt nur für Gefühle in widersprüchlichen Botschaften, der Blick verrät keine Lüge, ein einzelnes Signal beweist nichts – und in Bulgarien heißt ein Kopfwiegen Ja."
+```
+
+```uebung
+typ: markieren
+frage: "Neuer Fall: Samir hilft am ersten Tag im Baumarkt. Tippen Sie auf die vier Stellen, die unfreundlich oder aufdringlich wirken."
+text: "Eine Kundin sucht eine Lampe. Samir schaut auf und sagt „Guten Tag“. Er [[schreibt weiter am Handy]]. Dann geht er mit ihr zum Regal. Er [[läuft dicht hinter ihr]] und lächelt. Am Regal stellt er sich neben sie. Er [[fasst sie am Arm]] und zeigt ihr zwei Lampen. Die Kundin überlegt lange. Samir wartet ruhig, aber er [[verdreht die Augen]]. Zum Schluss schaut er sie an und wünscht ihr einen schönen Tag."
+erklaerung: "Das Handy bleibt weg. Zwischen Samir und der Kundin ist mindestens eine Armlänge Platz. Berührungen sind im Laden nicht üblich. Und verdrehte Augen sieht die Kundin auch dann, wenn er nichts sagt. Gut war: aufschauen, grüßen, neben ihr stehen, warten, verabschieden."
 ```
 
 ```uebung
@@ -448,6 +468,73 @@ gruppen:
     - "Der Chef im Start-up sagt: „Nenn mich einfach Tom.“"
 erklaerung: "Passt: warten, bis man einen Platz anbietet; Handy weg bei Kundschaft; Berührungen in der Pflege vorher ankündigen. Passt nicht: Schulterklopfen, zu wenig Abstand, im Video auf das eigene Bild schauen. Duzen und eine lockere Begrüßung sind in vielen Betrieben normal, zum Beispiel im Handwerk oder im Start-up – in anderen nicht."
 ```
+
+## KI hilft: fünf fertige Prompts {#ki}
+
+Eine KI sieht Sie nicht. Sie kann aber Sätze finden, Situationen spielen und einen Übungsplan machen. Füllen Sie die Felder aus und kopieren Sie den Text in eine KI. Welche es gibt, steht in der Lektion [KI-Spielplatz](/edv-kurs/ki-spielplatz/#werkzeuge).
+
+::: notiz
+**Tipps zu den Prompts**
+
+- **Ziel:** Jede Person nimmt einen Satz oder eine Übung mit, die sie morgen benutzen kann.
+- **So läuft es:** Alle lesen nur die fünf Überschriften und wählen einen Satz, der zu ihnen passt. 10 Minuten allein arbeiten, dann zu zweit **laut und mit Körper** ausprobieren.
+- **Für die ganze Gruppe** passt der erste Prompt: Die Teilnehmenden sind hier die Expertinnen und Experten. Am Ende erzählt jede Person **ein** Beispiel.
+- **Typisches Problem:** Die KI verallgemeinert („In Land X machen alle …“). Besprechen Sie: In jedem Land gibt es Unterschiede, und die KI kann sich irren.
+- **Frage an die Gruppe:** „Hat die KI etwas Falsches über Ihr Land gesagt?“
+:::
+
+::: achtung
+**Bevor Sie eine KI benutzen**
+
+- Laden Sie **keine Fotos und keine Videos** von sich oder anderen Menschen hoch. Auch nicht für einen „Körpersprache-Test“.
+- Schreiben Sie keine Namen von Kundinnen, Kollegen oder Firmen. „Eine Kundin“ reicht.
+- Glauben Sie der KI nicht, wenn sie sagt, was ein Mensch **sicher** denkt oder ob jemand **lügt**. Das kann sie nicht wissen, und wir auch nicht (siehe [Abschnitt 9](#mythen)).
+:::
+
+### „Was bedeutet meine Geste in Deutschland?“ {#ki-gesten}
+
+::: prompt
+Ich komme aus [Land] und arbeite jetzt in Deutschland. Nenne 5 Gesten oder Verhaltensweisen der Körpersprache, die in [Land] etwas anderes bedeuten als in Deutschland, zum Beispiel beim Blickkontakt, bei der Begrüßung, beim Abstand oder bei Handzeichen. Erkläre jede in einfachem Deutsch (Niveau B1) in höchstens 2 Sätzen. Gib zu jeder einen Tipp für die Arbeit in Deutschland. Schreibe nicht „alle Menschen“, denn es gibt überall Unterschiede. Wenn du etwas nicht sicher weißt, sag das. Erfinde nichts.
+:::
+
+Prüfen Sie die Antwort: **Stimmt das aus Ihrer Erfahrung?** Die KI kann sich irren. **Sie** kennen Ihr Land besser.
+
+::: profi
+Fragen Sie die KI weiter: „Welche deutsche Geste könnte in [Land] falsch verstanden werden?“ So sehen Sie beide Seiten.
+:::
+
+### „Im Gespräch sieht jeder, wie nervös ich bin.“ {#ki-nervoes}
+
+::: prompt
+Ich habe in [wie vielen?] Tagen ein Vorstellungsgespräch als [Beruf]. Wenn ich nervös bin, mache ich immer das: [z. B. mit dem Fuß wippen]. Mach mir einen Übungsplan in einfachem Deutsch (Niveau B1). Für jeden Tag nur eine kleine Übung für den Körper, höchstens 10 Minuten, zu Hause, ohne Geräte: zum Beispiel sitzen, atmen, schauen, Pausen machen oder laut sprechen. Schreibe zu jeder Übung einen Satz, warum sie hilft. Am letzten Tag bekomme ich eine kurze Liste mit 5 Punkten für den Weg zum Gespräch. Erkläre schwierige Wörter in [meine Sprache].
+:::
+
+### „Eine Kundin schimpft, und ich weiß nicht, wohin mit mir.“ {#ki-beschwerde}
+
+::: prompt
+Wir spielen eine Szene. Ich arbeite als [Beruf], und ich lerne Deutsch (Niveau B1). Du bist eine Kundin und beschwerst dich über [Problem, z. B. eine falsche Rechnung]. Sei verärgert, aber nie beleidigend. Schreibe immer nur einen kurzen Satz und warte dann. Ich antworte und schreibe in Klammern dazu, was mein Körper macht, zum Beispiel (schaut sie an, Hände sichtbar). Reagiere auf beides, auf meine Worte und auf meinen Körper. Nach 5 Antworten stoppst du. Dann sagst du mir in einfachem Deutsch: zwei Dinge, die gut waren, und einen Tipp für meinen Körper.
+:::
+
+### „Ich gebe niemandem die Hand. Wie sage ich das nett?“ {#ki-hand}
+
+::: prompt
+Ich möchte bei der Begrüßung im Job niemandem die Hand geben. Den Grund möchte ich nicht nennen. Die Situation ist: [z. B. Vorstellungsgespräch, neue Kollegen]. Schreibe mir 4 kurze, freundliche Sätze auf Deutsch (Niveau B1), die ich gleich am Anfang sagen kann. Zwei Sätze höflich mit Sie, zwei Sätze locker für das Team. Schreibe zu jedem Satz, was ich dabei mit Gesicht, Blick und Händen machen kann. Sage mir auch, was ich antworten kann, wenn jemand nach dem Grund fragt. Übersetze die 4 Sätze in [meine Sprache], damit ich sie sicher verstehe.
+:::
+
+### „Jemand kommt mir bei der Arbeit immer zu nah.“ {#ki-abstand}
+
+::: prompt
+Bei der Arbeit kommt mir eine Person immer zu nah: [ohne Namen: wer und wann?]. Ich möchte das freundlich, aber klar sagen. Ich lerne Deutsch (Niveau B1). Gib mir 3 Sätze: einen freundlichen, einen deutlichen und einen sehr klaren, wenn es nicht aufhört. Schreibe zu jedem Satz, wie ich dabei stehe, schaue und spreche. Erkläre mir danach kurz, wen ich in einer Firma in Deutschland um Hilfe bitten kann. Sage ehrlich, wenn du etwas nicht sicher weißt, und erfinde keine Gesetze.
+:::
+
+::: info
+**Diese Menschen helfen ohne KI**
+
+- **Üben mit anderen:** Die Volkshochschule in Ihrer Nähe hat oft Kurse zu Rhetorik, Theater oder Bewerbung: [volkshochschule.de](https://www.volkshochschule.de). In den Clubs von [Toastmasters](https://www.toastmasters.de) üben Menschen das freie Sprechen vor einer Gruppe. Gäste sind dort willkommen.
+- **Vor einem Vorstellungsgespräch:** Fragen Sie bei der [Agentur für Arbeit](https://www.arbeitsagentur.de/kontakt) oder im Jobcenter nach einem Bewerbungstraining.
+- **Jemand fasst Sie an, obwohl Sie das nicht möchten?** Das müssen Sie nicht aushalten. Sie dürfen sich in der Firma beschweren. So steht es im [Allgemeinen Gleichbehandlungsgesetz, Paragraf 13](https://www.gesetze-im-internet.de/agg/__13.html). Sprechen Sie mit der Leitung, dem Betriebsrat oder einer Person, der Sie vertrauen.
+- **Für Frauen:** Das [Hilfetelefon](https://www.hilfetelefon.de) hört Tag und Nacht zu, kostenlos und in vielen Sprachen: **116 016**. Sie müssen Ihren Namen nicht sagen.
+:::
 
 ## Wörter {#woerter}
 
@@ -490,7 +577,7 @@ Die wichtigsten Wörter zuerst. Mehr Wörter finden Sie darunter.
 :   Die Gewohnheiten, Regeln und Werte einer Gruppe oder eines Landes. *In jeder Kultur gibt es andere Gesten.*
 
 <details class="weitere-woerter">
-<summary>Weitere Wörter (12)</summary>
+<summary>Weitere Wörter (16)</summary>
 
 **nonverbal** [**non**·ver·bal]{.aussprache}
 :   Ohne Worte. *Ein Lächeln ist eine nonverbale Botschaft.*
@@ -527,6 +614,18 @@ Die wichtigsten Wörter zuerst. Mehr Wörter finden Sie darunter.
 
 **die Pantomime** [Pan·to·**mi**·me]{.aussprache}
 :   Ein Spiel, bei dem man nur mit dem Körper spielt, ohne Worte. *In der Pantomime zeigt sie, dass sie müde ist.*
+
+**die Beschwerde, die Beschwerden** [Be·**schwer**·de]{.aussprache}
+:   Man sagt: Ich bin mit etwas nicht zufrieden. *Bei einer Beschwerde bleibt sie ruhig.*
+
+**aufdringlich** [**auf**·dring·lich]{.aussprache}
+:   Zu nah oder zu viel, sodass es andere stört. *Ein Verkäufer, der immer hinterherläuft, wirkt aufdringlich.*
+
+**die Regie** [Re·**schi**]{.aussprache}
+:   Die Leitung bei einem Film oder im Theater. Die Regie sagt, wie die Schauspieler spielen. *Heute führt Renate Regie.*
+
+**der Stummfilm, die Stummfilme** [**Stumm**·film]{.aussprache}
+:   Ein Film ohne Ton. *Im Stummfilm zeigen die Schauspieler alles mit dem Körper.*
 
 </details>
 
@@ -587,3 +686,5 @@ Ruhig und etwas langsamer sprechen, zuhören und nicken, die Arme nicht verschr�
 - [Your trustworthiness judged in a tenth of a second – Studie von Willis und Todorov, 2006](https://www.bps.org.uk/research-digest/your-trustworthiness-judged-tenth-second-or-less) (British Psychological Society, Englisch)
 - [Silent Messages – Albert Mehrabian über die Grenzen seiner 7-38-55-Zahlen](https://www.kaaj.com/psych/smorder.html) (Englisch)
 - [The Eyes Don't Have It: Lie Detection and Neuro-Linguistic Programming – Wiseman und andere, 2012](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0040259) (PLOS ONE, Englisch)
+- [Allgemeines Gleichbehandlungsgesetz, § 13 Beschwerderecht](https://www.gesetze-im-internet.de/agg/__13.html) (Bundesministerium der Justiz)
+- [Hilfetelefon „Gewalt gegen Frauen“](https://www.hilfetelefon.de) (Bundesamt für Familie und zivilgesellschaftliche Aufgaben)
