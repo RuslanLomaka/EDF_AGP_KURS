@@ -288,7 +288,9 @@ runs it, `abenteuer-bilder.js` draws, `abenteuer-spiele.js` holds the tasks betw
   takes them literally, side quests, epilogue), `lebenslauf` (medium: a night in a museum with two ghosts who want a job; three
   excavations, each harder, side quests, epilogue), `koerpersprache` (medium: a film
   studio without sound; four silent scenes to direct, four talks, side quests, epilogue), `brutto-und-netto` (hard: former pirates on their first pay
-  day, on a ship and an island; three chests of gold and a queue of people who want some of it, side quests, epilogue).
+  day, on a ship and an island; three chests of gold and a queue of people who want some of it, side quests, epilogue),
+  `arbeitszeit-und-pausen` (medium to hard: a weather factory above the clouds where everybody is overtired; three shift plans, each harder, four
+  talks, side quests, epilogue).
 
 How it is written: a ` ```abenteuer ` block holds one line,
 `datei: <slug>.abenteuer.yaml`; the file next to the article holds the content, `abenteuer_html` in `build.py` checks it.
@@ -336,6 +338,11 @@ How it is written: a ` ```abenteuer ` block holds one line,
   the learner pays or refuses, and at the end says what is left (`falsch`: two wrong numbers; `fertig`: the last text). `kulisse`: kajuete, insel,
   deck. `kasse: boten` at the top of the file holds name and looks of the people who come. The page never hints who cheats. One mistake still
   gives two points, two or three give one. Rules are tested in `assets/kasse.test.js`.
+- `art: schicht` (`abenteuer-schicht.js`): a shift plan. The learner moves `beginn` and one or two `pausen` (`ab`, `lang`) of `person` in steps of 15
+  minutes until the plan follows the law: 11 hours after `gestern`, breaks long enough for `arbeit` (4 to 10 hours), in the middle, never more than 6
+  hours in one go, outside `sperre` (`von`, `bis`, `warum`), finished by `bis`. The end follows by itself. `wuensche`: 2 to 6 facts; they must name
+  all these times. `wetter`: regen, schnee, regenbogen; `fertig`: the last text. The build checks that a plan is possible and the first one is wrong.
+  One wrong check still gives two points, two or three give one. Rules are tested in `assets/schicht.test.js`. Map tiles: `8` sky, `9` cloud to walk on.
 - `ende.enden`: several endings (`titel`, `text`, `tipp`, `szene` + `punkte`, `geholfen` = side quests); the first that fits is shown,
   the last one has no condition.
 - `nebenaufgaben`: side quests (blue "?" over a person): somebody who is not the person of the scene asks for help, a thing is found or carried, thanks.

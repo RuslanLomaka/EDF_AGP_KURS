@@ -103,7 +103,7 @@ class SyntheticSite:
         # minimal assets the layout may reference
         for name in ("style.css", "kern.js", "hinweis.js", "animation.js", "quiz.js", "lektion.js",
                      "vorlesen.js", "stand.js", "suche.js", "uebung.js", "kopieren.js", "abschnitte.js", "karten.js",
-                     "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer-programm.js", "abenteuer-graben.js", "abenteuer-regie.js", "abenteuer-kasse.js", "abenteuer.js", "uhr.js", "worttipps.js"):
+                     "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer-programm.js", "abenteuer-graben.js", "abenteuer-regie.js", "abenteuer-kasse.js", "abenteuer-schicht.js", "abenteuer.js", "uhr.js", "worttipps.js"):
             write(self.site / "assets" / name, "/* test */\n")
         write(self.site / "themen.yaml", "- Arbeit & Geld\n- Arbeitsrecht\n- Selbstständigkeit\n")
         write(self.site / "betreiber.yaml",
@@ -868,6 +868,22 @@ karten:
         for anders, fehler in ((dict(kulisse="mond"), "'kulisse' must be"), (dict(falsch=[2500, 2020]), "than the right rest (2020)"), (dict(kommt=[{**kommt[0], "wer": "niemand"}, *kommt[1:]]), "needs wer (amt)"),
                                (dict(kommt=[{**k, "recht": True} for k in kommt]), "people who may not")):
             self.spiel(szenen=[self.SPIEL["szenen"][0], {**tag, **anders}], kasse=kasse)
+            r = self.site.build(False)
+            self.assertIn(fehler, r.stderr + r.stdout)
+            self.site.cleanup()
+
+    def test_59_game_with_a_shift_plan(self):
+        plan = dict(id="plan", art="schicht", bei="uwe", uhr="23:00", auftrag="Los.", text="Hm.", tipp="Tipp", merke="Merke", satz="Satz", frage="Planen Sie.", wirkung=["a", "b", "c"], wetter="regen",
+                    arbeit=10, beginn="6:00", gestern="20:45", bis="19:00", pausen=[dict(ab="12:00", lang=15), dict(ab="15:00", lang=0)], sperre=dict(von="12:00", bis="14:00", warum="Besuch."), wuensche=["10 Stunden", "bis 19 Uhr"], fertig="Gut.")
+        self.spiel(szenen=[self.SPIEL["szenen"][0], plan])
+        self.site.build(True)
+        html = self.seite("artikel/demo-artikel")
+        self.assertIn("abenteuer-schicht.js", html)
+        self.assertIn("Ein Plan, der passt: 7:45 bis 18:30 Uhr", html[html.index("ab-textfassung"):])
+        self.site.cleanup()
+        for anders, fehler in ((dict(wetter="hitze"), "'wetter' must be"), (dict(bis="18:00"), "no plan can follow all rules"), (dict(beginn="6:10"), "steps of 15 minutes"),
+                               (dict(beginn="8:00", pausen=[dict(ab="11:00", lang=45), dict(ab="16:00", lang=15)]), "right from the start")):
+            self.spiel(szenen=[self.SPIEL["szenen"][0], {**plan, **anders}])
             r = self.site.build(False)
             self.assertIn(fehler, r.stderr + r.stdout)
             self.site.cleanup()

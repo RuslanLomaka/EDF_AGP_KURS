@@ -1,0 +1,304 @@
+# The game "Die Wetterfabrik" in the lesson arbeitszeit-und-pausen (```abenteuer block): above the clouds the weather is made, and everybody is tired.
+# Main kind of play: "art: schicht" (assets/abenteuer-schicht.js): move beginning and breaks until a shift follows the law.
+# All people are invented (Frau Holle comes from the fairy tale). Translations of auftrag, merke and satz: arbeitszeit-und-pausen.sprachen.yaml.
+titel: "Die Wetterfabrik"
+einleitung: "Hoch über den Wolken steht die Wetterfabrik. Hier macht man Regen, Schnee und Sonnenschein. Aber heute fällt der Regen nach oben, und unten in Kassel schneit es im Juli. Was ist los? Alle sind müde! Niemand hält sich an Pausen und Ruhezeiten. Die Fabrik braucht jemanden für die Schichtpläne: Sie!"
+ende:
+  titel: "Alle sind ausgeschlafen. Das Wetter stimmt wieder."
+  ort: "über den Wolken"
+  alle: "Sie haben alle Geheimnisse gefunden. Der Wetterhahn kräht für Sie. Aber erst um 9 Uhr, wegen der Ruhezeit."
+  spaeter: "Einen Monat später …"
+  epilog:
+    - {szene: plan-nepomuk, gut: "Nepomuk schläft jetzt jede Nacht acht Stunden. Sein Regen fällt nach unten, und zwar genau auf die Tomaten.", sonst: "Nepomuk schläft noch manchmal an der Gießkanne ein. Dann regnet es in Kassel drei Tage lang."}
+    - {szene: ueberstunden, gut: "Frau Holle hat ihre Überstunden als freie Tage bekommen. Sie war zum ersten Mal am Strand. Schnee gab es dort nur als Eis am Stiel.", sonst: "Frau Holle schreibt jetzt alle Stunden auf. Auf Kopfkissen. Das Büro ist schon halb voll."}
+    - {szene: mond, gut: "Janek hat für seine Nachtschichten freie Tage bekommen. Er hat zum ersten Mal eine Katze bei Tag gesehen. „Sie sind ja gar nicht alle grau!“", sonst: "Janek wartet noch auf seinen Ausgleich. Der Mond ist aus Mitleid nur halb voll."}
+    - {szene: plan-fest, gut: "Und Sie, {vorname}? Ihre Pläne hängen jetzt auch in der Gewitterfabrik nebenan. Dort war man wie vom Blitz getroffen.", sonst: "Und Sie, {vorname}? Sie bleiben im Planbüro. Ihr Radiergummi wird langsam kleiner, Ihre Pläne werden immer besser."}
+    - {aufgaben: 3, gut: "Leyla, Ole und Marisol haben Ihnen eine eigene Wolke geschenkt. Sie ist klein, weich und genau richtig für eine Pause von 30 Minuten."}
+stufen:
+  - {ab: 0, name: "Nebelkopf", text: "Noch ist alles ein bisschen neblig. Lesen Sie den Text noch einmal, dann wird es heller."}
+  - {ab: 6, name: "Heiter", text: "Vieles klappt schon. Nur bei den Pausen ziehen noch ein paar Wolken auf."}
+  - {ab: 11, name: "Sonnenschein", text: "Bei Ihnen haben alle Pause und genug Ruhe. Die Fabrik strahlt."}
+  - {ab: 15, name: "Wetterprofi", text: "Kein Plan ist Ihnen zu schwer. Sogar der Regenbogen kommt pünktlich."}
+helden:
+  - {name: "Selin Arslan", vorname: "Selin", anrede: "Frau Arslan", aussehen: {haut: "#e2b48c", haar: "#3a2430", frisur: lang, hemd: "#7c3aed", hose: "#39406b"}}
+  - {name: "Goran Ilić", vorname: "Goran", anrede: "Herr Ilić", aussehen: {haut: "#f3cdb4", haar: "#4b3a2f", frisur: kurz, bart: true, hemd: "#0f766e", hose: "#2f3550"}}
+  - {name: "Amina Yusuf", vorname: "Amina", anrede: "Frau Yusuf", aussehen: {haut: "#7a4e31", haar: "#1b1720", frisur: tuch, hemd: "#db2777", hose: "#3e4354"}}
+  - {name: "Till Behrens", vorname: "Till", anrede: "Herr Behrens", aussehen: {haut: "#f6d5bb", haar: "#c2703d", frisur: locken, brille: true, hemd: "#ca8a04", hose: "#4a3527"}}
+orte:
+  hof:
+    titel: "Der Wolkenhof"
+    wann: "Freitag, 5:00 Uhr"
+    jahreszeit: sommer
+    wetter: regen
+    start: [10, 8]
+    tiere:
+      - {art: ente, von: [4, 8], bis: [8, 8], name: "Eine sehr hohe Ente", text: "Sie wollte nach Süden fliegen und ist dann falsch abgebogen: nach oben."}
+    karte:
+      - "888888888888888888888888"
+      - "888XXXXXXXXX888888888888"
+      - "88AXXXXXXXXXA99998888888"
+      - "889EfEEddEfE999999998888"
+      - "8999999999999999999L9988"
+      - "88O999999999999999999988"
+      - "889999999999999999999988"
+      - "88OO999999999999~~999888"
+      - "899999999999999999998888"
+      - "888999i99999999999988888"
+      - "888888999999998888888888"
+      - "888888888888888888888888"
+  buero:
+    titel: "Das Planbüro"
+    wann: "Freitag, 6:00 Uhr"
+    start: [9, 9]
+    farben: {mauer: "#33507a", wand: "#a9cbe6", boden: "#c9d3de"}
+    karte:
+      - "####################"
+      - "#WFWWUWWNWWWWWFWWWW#"
+      - "#R................P#"
+      - "#.................R#"
+      - "#......MMM.........#"
+      - "#..................#"
+      - "#..................#"
+      - "#O.............C...#"
+      - "#OO................#"
+      - "#..................#"
+      - "#########DD#########"
+  halle:
+    titel: "Blitze und Schnee: die große Halle"
+    wann: "Freitag, 10:30 Uhr"
+    start: [10, 9]
+    farben: {mauer: "#3f3a63", wand: "#8f86bd", boden: "#b7b3cc"}
+    karte:
+      - "######################"
+      - "#WWxWWWFWWWWWFWWWWWWW#"
+      - "#q..................m#"
+      - "#q.................mm#"
+      - "#....................#"
+      - "#..e..............t..#"
+      - "#....................#"
+      - "#u...................#"
+      - "#uu.................P#"
+      - "#....................#"
+      - "##########DD##########"
+  mond:
+    titel: "Die Mondwarte"
+    wann: "In der Nacht, 1:00 Uhr"
+    jahreszeit: winter
+    wetter: keins
+    licht: nacht
+    start: [11, 8]
+    tiere:
+      - {art: katze, von: [5, 7], bis: [9, 7], name: "Kater Viertelmond", text: "Er arbeitet auch nachts. Seine Aufgabe: Er sitzt auf dem Schichtplan."}
+    karte:
+      - "888888888888888888888888"
+      - "888888888888888888888888"
+      - "888899999888889999888888"
+      - "88899999999999999L998888"
+      - "88999999999999999G999888"
+      - "889999999999999999999988"
+      - "88899L999999999999999888"
+      - "88999999999999999e998888"
+      - "888899999999999999988888"
+      - "888888899999999888888888"
+      - "888888888888888888888888"
+  fest:
+    titel: "Das Sonnendeck"
+    wann: "Sonntag, 7:00 Uhr"
+    jahreszeit: sommer
+    start: [11, 9]
+    karte:
+      - "888888888888888888888888"
+      - "888899999888888999988888"
+      - "889999999999999996999888"
+      - "899999999999999999999988"
+      - "899tt9999999999999999988"
+      - "899999999999999999999988"
+      - "889999999999999999999988"
+      - "88999999999999999996O888"
+      - "888999i99999999i99998888"
+      - "888899999999999999888888"
+      - "888888899999999888888888"
+      - "888888888888888888888888"
+personen:
+  - {id: nepomuk, name: "Nepomuk Niesel", rolle: "Regenmeister, schläft im Stehen", ort: hof, steht: [9, 6], treff: [10, 6], blick: rechts, aussehen: {haut: "#f1c9a5", haar: "#9ca3af", frisur: glatze, bart: true, hemd: "#2563eb", hose: "#1f2937", jacke: "#facc15"}, nebenbei: ["„Regen ist ganz einfach“, sagt Nepomuk. „Oben rein, unten … chrrr … raus.“", "„Ich habe nur kurz die Augen zugemacht“, sagt Nepomuk. „Gestern. Oder war das Dienstag?“"]}
+  - {id: marisol, name: "Marisol Vega", rolle: "malt die Regenbögen, alle mit der Hand", ort: hof, steht: [17, 5], treff: [16, 5], blick: links, aussehen: {haut: "#d9a982", haar: "#1f1a24", frisur: locken, hemd: "#ef4444", hose: "#2563eb"}, nebenbei: ["„Ein Regenbogen hat sieben Farben“, sagt Marisol. „Ich habe einmal Beige probiert. Es gab Beschwerden.“", "„Alle fragen nach dem Topf mit Gold“, sagt Marisol. „Niemand fragt, wer den Bogen putzt.“"]}
+  - {id: hedwig, name: "Hedwig Hagel", rolle: "Direktorin, donnert gern", ort: buero, steht: [8, 5], treff: [9, 5], blick: rechts, aussehen: {haut: "#f4dcc6", haar: "#e5e7eb", frisur: dutt, brille: true, hemd: "#ffffff", hose: "#1f2937", jacke: "#334155"}, nebenbei: ["„Früher haben wir hundert Jahre ohne Pause gearbeitet“, sagt Hedwig Hagel. „Das war die Eiszeit.“", "Auf dem Schreibtisch liegen Hagelkörner. „Falls jemand zu spät kommt“, sagt Hedwig Hagel. „Nur ein Scherz. Meistens.“"]}
+  - {id: ole, name: "Ole Windig", rolle: "Praktikant beim Wind, lässt alle Türen offen", ort: buero, steht: [14, 8], treff: [13, 8], blick: links, aussehen: {haut: "#f6d5bb", haar: "#e0b24f", frisur: lang, hemd: "#22c55e", hose: "#475569"}, nebenbei: ["„Ich mache hier den Durchzug“, sagt Ole stolz. Drei Formulare fliegen aus dem Fenster.", "„Gestern habe ich in Flensburg zwölf Hüte geschafft“, sagt Ole. „Mein Rekord!“"]}
+  - {id: zack, name: "Zack", rolle: "Blitz, 17 Jahre, macht eine Ausbildung", ort: halle, steht: [6, 5], treff: [7, 5], blick: rechts, aussehen: {haut: "#ffe066", haar: "#ffd34d", wesen: irrlicht, hemd: "#ffd34d", hose: "#ffd34d"}, nebenbei: ["„Ich bin schnell“, sagt Zack. „Bis Sie ‚Donner‘ sagen, bin ich schon beim Mittagessen.“", "„In der Berufsschule sitze ich ganz hinten“, sagt Zack. „Wegen der Vorhänge.“"]}
+  - {id: leyla, name: "Leyla Şimşek", rolle: "leitet das Blitzwerk", ort: halle, steht: [3, 7], treff: [4, 7], blick: rechts, aussehen: {haut: "#e2b48c", haar: "#2b1d24", frisur: kurz, brille: true, hut: helm, hemd: "#f97316", hose: "#1e3a8a"}, nebenbei: ["„Şimşek heißt auf Türkisch Blitz“, sagt Leyla. „Ich wollte eigentlich Floristin werden.“", "„Erst der Blitz, dann der Donner“, sagt Leyla. „Einmal war es andersherum. Das war peinlich.“"]}
+  - {id: holle, name: "Frau Holle", rolle: "Schnee, seit ungefähr 1812", ort: halle, steht: [16, 6], treff: [15, 6], blick: links, aussehen: {haut: "#f4dcc6", haar: "#f3f4f6", frisur: tuch, hemd: "#ffffff", hose: "#64748b", jacke: "#93c5fd"}, nebenbei: ["„Ich schüttle die Betten, und unten schneit es“, sagt Frau Holle. „Fragen Sie bitte nicht, was passiert, wenn ich Wäsche wasche.“", "„Kennen Sie das Märchen?“, fragt Frau Holle. „Das mit dem Gold stimmt. Das Pech war ein Versehen.“"]}
+  - {id: janek, name: "Janek Dudek", rolle: "Nachtwächter vom Mond", ort: mond, steht: [12, 5], treff: [11, 5], blick: links, aussehen: {haut: "#eec3a0", haar: "#6b4a2f", frisur: kurz, bart: true, hemd: "#1d4ed8", hose: "#111827", jacke: "#1e293b"}, nebenbei: ["„Ich mache den Mond an und wieder aus“, sagt Janek. „Einmal habe ich den Schalter vergessen. Das hieß dann Vollmond.“", "„Der Mann im Mond bin nicht ich“, sagt Janek. „Das ist Horst. Er hat gerade Urlaub.“"]}
+  - {id: kofi, name: "Kofi Asante", rolle: "poliert die Sonne, trägt immer Sonnenbrille", ort: fest, steht: [7, 5], treff: [8, 5], blick: rechts, aussehen: {haut: "#5f3a26", haar: "#17131b", frisur: kurz, brille: true, hemd: "#fde047", hose: "#ea580c"}, nebenbei: ["„Mein Sonnenschutz hat Faktor zwei Millionen“, sagt Kofi. „Er klebt ein bisschen.“", "„Die Sonne hat Flecken“, sagt Kofi. „Ich habe alles probiert. Sogar Essig.“"]}
+  - {id: penibel, name: "Ottokar Penibel", rolle: "vom Gewerbeaufsichtsamt, sieht jede Minute", ort: fest, steht: [15, 6], treff: [14, 6], blick: links, aussehen: {haut: "#f1cbaa", haar: "#1f2937", frisur: glatze, brille: true, hemd: "#ffffff", hose: "#374151", jacke: "#7c2d12"}, nebenbei: ["„Mein Hobby?“, fragt Herr Penibel. „Ich stelle Uhren richtig. In fremden Küchen.“", "Herr Penibel misst die Bank. „Zwei Zentimeter zu gemütlich“, sagt er. „Aber das ist erlaubt.“"]}
+nebenaufgaben:
+  - id: pinsel
+    von: marisol
+    titel: "Marisols Pinsel"
+    bitte: "„Meine Pinsel und Stifte sind weg!“, sagt Marisol. „Ohne sie wird der nächste Regenbogen grau. Ich habe gestern auf der Bank ganz unten links gesessen.“"
+    wartet: "„Ein grauer Regenbogen“, sagt Marisol. „Dann kann ich auch gleich Nebel machen.“"
+    ding: "Marisols Pinsel und Stifte"
+    bild: stifte
+    bei: [5, 9]
+    fund: "Neben der Bank liegen Pinsel und Stifte. Ihre Hand ist jetzt lila. Bringen Sie alles zu Marisol."
+    dank: "„Danke!“, ruft Marisol. Sie malt Ihnen einen kleinen Regenbogen auf den Ärmel. Er geht beim Waschen nicht raus. Nie wieder."
+  - id: paket
+    von: ole
+    an: kofi
+    titel: "Ein Paket für das Sonnendeck"
+    bitte: "„Dieses Paket muss am Sonntag zu Kofi auf das Sonnendeck“, sagt Ole. „Ich darf es nicht tragen. Beim letzten Mal ist mir das Paket nach Dänemark geflogen. Nehmen Sie es mit?“"
+    wartet: "„Kofi ist oben auf dem Sonnendeck“, sagt Ole. Hinter ihm geht ein Fenster auf."
+    ding: "Ein Paket für Kofi"
+    bild: paket
+    dank: "Kofi macht das Paket auf. Darin ist ein Schneeball von Frau Holle. „Für die Pause“, steht auf dem Zettel. Kofi legt ihn auf seinen Kopf. „Ahhh.“"
+  - id: donnerhammer
+    von: leyla
+    titel: "Der Donnerhammer"
+    bitte: "„Mein Donnerhammer ist weg“, sagt Leyla. „Ohne ihn macht das Gewitter nur ‚pling‘. Ich war heute früh hinten rechts beim Schnee und habe Eis geklopft.“"
+    wartet: "„Pling“, sagt Leyla traurig. „Davor hat nicht einmal ein Hamster Angst.“"
+    ding: "Der Donnerhammer"
+    bild: hammer
+    bei: [17, 3]
+    fund: "Neben dem Schnee liegt ein Hammer. Er brummt leise. Bringen Sie ihn vorsichtig zu Leyla."
+    dank: "BUMMM! Alle Lampen wackeln. „Entschuldigung“, sagt Leyla glücklich. „Ich musste das nur kurz testen.“"
+entdeckungen:
+  - {ort: hof, bei: [16, 7], name: "Der Regentank", text: "Auf dem Schild steht: „Regen, 3.000 Liter, bitte kühl lagern“. Jemand hat ein Gummiboot hineingelegt."}
+  - {ort: hof, bei: [19, 4], name: "Die Laterne", text: "Hier parken die Zugvögel. Parkzeit: höchstens zwei Stunden."}
+  - {ort: buero, bei: [8, 1], name: "Das Brett an der Wand", text: "Hier hängt das Arbeitszeitgesetz. Es hängt hinter dem Speiseplan. Der Speiseplan ist von 1994."}
+  - {ort: buero, bei: [1, 7], name: "Die Pakete", text: "„Nebel, extra dick“ steht darauf. Ein Paket ist offen. Darum findet hier niemand seinen Stift."}
+  - {ort: halle, bei: [1, 3], name: "Die Maschine", text: "Die Blitzmaschine hat drei Stufen: „klein“, „groß“ und „Handy laden“."}
+  - {ort: halle, bei: [18, 5], name: "Der Tisch", text: "Frau Holles Brotzeit. Das Brot ruft: „Zieh mich raus!“ Zum Glück ist es schon draußen."}
+  - {ort: mond, bei: [17, 3], name: "Die Lampe", text: "Das ist das Nachtlicht vom Mond. Er gibt es nicht gern zu."}
+  - {ort: mond, bei: [17, 4], name: "Der Globus", text: "Janek hat alle Orte markiert, an denen jemand wach liegt und Schafe zählt. Es sind sehr viele Schafe."}
+  - {ort: fest, bei: [4, 4], name: "Der Frühstückstisch", text: "Es gibt Eier, Sonnenseite oben. Etwas anderes hat Kofi noch nie gemacht."}
+szenen:
+  - id: nepomuk
+    bei: nepomuk
+    uhr: "5:00"
+    auftrag: "Ihr erster Tag. Im Hof fällt der Regen in die falsche Richtung. Der Regenmeister schnarcht. Sprechen Sie mit ihm."
+    text: "„Was? Wer?“ Nepomuk wacht auf. „Entschuldigung. Ich hatte bis 22 Uhr Schicht, da war Gewitter in Fulda. Und seit 5 Uhr bin ich wieder hier. So steht es im Plan. Das ist doch normal, oder?“"
+    antworten:
+      - {punkte: 2, text: "Nein. Nach Feierabend haben Sie mindestens 11 Stunden Ruhe. Heute fangen Sie erst um 9 Uhr an.", wirkung: "„Um 9 Uhr?“ Nepomuk hat Tränen in den Augen. Es kann auch Regen sein. „Dann kann ich ja frühstücken! Im Sitzen!“"}
+      - {punkte: 1, text: "Sieben Stunden Schlaf sind genug. Trinken Sie einen Kaffee.", wirkung: "Nepomuk trinkt einen Eimer Kaffee. Jetzt regnet es sehr schnell. Aber das Gesetz fragt nicht nach Schlaf und Kaffee: Es müssen 11 Stunden frei sein."}
+      - {punkte: 0, text: "Im Plan steht 5 Uhr, also ist es 5 Uhr. Weitermachen!", wirkung: "Nepomuk nickt. Dann nickt er noch einmal. Dann schläft er. In Kassel regnet es jetzt waagerecht."}
+    tipp: "Rechnen Sie: Von 22 Uhr bis 5 Uhr sind es nur 7 Stunden."
+    merke: "Zwischen Feierabend und dem nächsten Arbeitsbeginn liegen mindestens 11 Stunden Ruhe."
+    satz: "Ich hatte gestern bis 22 Uhr Schicht. Ich darf erst um 9 Uhr anfangen."
+  - id: plan-nepomuk
+    bei: hedwig
+    person: nepomuk
+    uhr: "6:00"
+    art: schicht
+    wetter: regen
+    auftrag: "Gehen Sie in das Planbüro zu Direktorin Hagel. Nepomuk braucht einen neuen Plan."
+    text: "„Pläne!“, donnert Hedwig Hagel. „Ich schreibe immer: Alle kommen um 5, alle gehen später. Das passt auf einen Zettel! Sie meinen, es geht besser? Bitte. Hier ist Nepomuks Schicht für heute.“"
+    frage: "Machen Sie einen Plan, der zum Gesetz passt. Die Regeln kennen Sie aus dem Text. Das Ende rechnet die Uhr selbst aus."
+    arbeit: 8
+    beginn: "5:00"
+    gestern: "22:00"
+    bis: "18:00"
+    pausen: [{ab: "9:00", lang: 0}]
+    wuensche: ["Er arbeitet heute 8 Stunden.", "Gestern hatte er um 22:00 Uhr Feierabend.", "Um 18:00 Uhr spielt er Karten, dann muss er fertig sein."]
+    fertig: "Nepomuk schläft aus, isst zu Mittag und gewinnt abends beim Kartenspielen. Unten regnet es wieder nach unten."
+    wirkung:
+      - "„Hm“, sagt Hedwig Hagel. Ein Hagelkorn fällt von der Decke. „Das üben Sie noch einmal. Ich übrigens auch.“"
+      - "„Gar nicht schlecht“, sagt Hedwig Hagel. „Beim nächsten Plan zuerst die Ruhezeit rechnen, dann die Pause.“"
+      - "Hedwig Hagel liest den Plan. Draußen kommt die Sonne heraus. „Das“, sagt sie leise, „ist schön.“"
+    tipp: "Zuerst der Beginn: 22 Uhr plus 11 Stunden. Dann die Pause: 30 Minuten, mitten in der Arbeit."
+    merke: "Bei mehr als 6 bis 9 Stunden Arbeit sind mindestens 30 Minuten Pause Pflicht, und zwar mitten in der Arbeitszeit."
+    satz: "Wann kann ich heute meine Pause machen?"
+  - id: zack
+    bei: zack
+    uhr: "10:30"
+    auftrag: "In der Halle flackert ein kleiner Blitz. Er macht hier eine Ausbildung. Fragen Sie, was ihm fehlt."
+    text: "„Ich bin 17“, sagt Zack, „und heute arbeite ich 5 Stunden. Ich bin schon ganz schwach. Sehen Sie? Nur noch Taschenlampe. Aber alle sagen: Unter 6 Stunden gibt es keine Pause.“"
+    antworten:
+      - {punkte: 2, text: "Das gilt für Erwachsene. Unter 18 gibt es schon bei mehr als 4,5 Stunden 30 Minuten Pause.", wirkung: "„Echt?“, ruft Zack und leuchtet auf. „Dann esse ich jetzt eine Batterie. Äh, ein Brot.“"}
+      - {punkte: 1, text: "Fragen Sie Ihre Chefin. Vielleicht ist sie nett und erlaubt eine Pause.", wirkung: "Leyla ist nett. Aber darum geht es nicht: Zack muss nicht bitten. Die Pause ist sein Recht, denn er ist noch keine 18."}
+      - {punkte: 0, text: "Stimmt. Bis 6 Stunden gibt es keine Pause. Für niemanden.", wirkung: "Zack geht aus. In ganz Hessen stehen jetzt Wolken herum und warten auf ihr Gewitter."}
+    tipp: "Wie alt ist Zack? Für Jugendliche gibt es ein eigenes Gesetz."
+    merke: "Für Jugendliche unter 18 Jahren gelten strengere Regeln: Schon bei mehr als 4,5 Stunden Arbeit gibt es 30 Minuten Pause."
+    satz: "Ich bin noch keine 18. Für mich gelten andere Pausen."
+  - id: ueberstunden
+    bei: holle
+    uhr: "11:00"
+    auftrag: "Hinten rechts schüttelt Frau Holle ihre Betten. Sie sieht müde aus. In der Hand hat sie ihren Arbeitsvertrag."
+    text: "„Im letzten Monat hatte ich 14 Überstunden“, sagt Frau Holle. „Geld gab es nicht. In meinem Vertrag steht: ‚Alle Überstunden sind mit dem Gehalt abgegolten.‘ Ich verdiene ganz normal. Da kann man nichts machen, oder?“"
+    antworten:
+      - {punkte: 2, text: "Doch! Bei normalem Gehalt ist so ein Satz meistens ungültig. Fragen Sie nach Geld oder freier Zeit.", wirkung: "„Freie Zeit?“, fragt Frau Holle. „Das hatte ich zuletzt 1857.“ Sie holt ein Heft. Alle 14 Stunden stehen darin, mit Datum. Sehr klug!"}
+      - {punkte: 1, text: "Unterschrieben ist unterschrieben. Aber schreiben Sie ab jetzt alle Stunden auf.", wirkung: "Aufschreiben ist sehr gut. Aber der Satz im Vertrag gilt bei normalem Gehalt meistens nicht, auch wenn Frau Holle ihn unterschrieben hat."}
+      - {punkte: 0, text: "Machen Sie einfach keinen Schnee mehr, dann merken es alle.", wirkung: "Frau Holle hört sofort auf. In den Alpen stehen 4.000 Menschen mit Skiern auf einer grünen Wiese. Die Direktorin bekommt sehr viele Anrufe."}
+    tipp: "Im Text steht dieser Satz auch. Ist er bei normalem Einkommen gültig?"
+    merke: "Überstunden gleicht man mit Geld oder freier Zeit aus. „Alles ist mit dem Gehalt abgegolten“ ist bei normalem Einkommen meistens ungültig."
+    satz: "Bekomme ich die Überstunden bezahlt, oder kann ich dafür frei nehmen?"
+  - id: plan-holle
+    bei: holle
+    uhr: "11:30"
+    person: holle
+    art: schicht
+    wetter: schnee
+    auftrag: "Morgen ist ein großer Tag für den Schnee. Frau Holle braucht einen guten Plan. Sprechen Sie noch einmal mit ihr."
+    text: "„Morgen ist das große Skirennen“, sagt Frau Holle. „Da arbeite ich 10 Stunden. Nächste Woche mache ich dafür weniger, das ist schon abgemacht. Aber über Mittag darf ich keine Minute weg!“"
+    frage: "Dieser Plan ist schwerer. Achtung: Bei 10 Stunden ist die Pause länger. Man darf sie auch teilen."
+    arbeit: 10
+    beginn: "7:00"
+    gestern: "21:00"
+    bis: "19:00"
+    pausen: [{ab: "12:00", lang: 30}, {ab: "16:00", lang: 0}]
+    sperre: {von: "12:00", bis: "14:00", warum: "Da ist das Rennen, und es muss schneien."}
+    wuensche: ["Sie arbeitet morgen 10 Stunden.", "Heute hat sie um 21:00 Uhr Feierabend.", "Von 12:00 bis 14:00 Uhr ist das Skirennen. Da geht keine Pause.", "Um 19:00 Uhr schließt die Halle."]
+    fertig: "Pulverschnee, genau auf die Piste! In der Pause isst Frau Holle ein Brot. Diesmal bleibt es ruhig."
+    wirkung:
+      - "Frau Holle gähnt und schüttelt aus Versehen ihr Pausenbrot aus. In Tirol schneit es Käse. Die Kinder finden es toll."
+      - "„Das geht“, sagt Frau Holle. „Merken Sie sich: Bei mehr als 9 Stunden sind es 45 Minuten. Mein Rücken vergisst das nie.“"
+      - "„Zwei Pausen!“, sagt Frau Holle. „Kind, wenn das ein Märchen wäre, würde jetzt Gold auf Sie regnen.“ Es regnet Federn. Auch schön."
+    tipp: "Bei 10 Stunden sind es 45 Minuten Pause. Teilen Sie die Pause: ein Teil vor 12 Uhr, ein Teil nach 14 Uhr."
+    merke: "Bei mehr als 9 Stunden sind 45 Minuten Pause Pflicht. Man darf sie teilen, jeder Teil hat mindestens 15 Minuten. Nie mehr als 6 Stunden am Stück."
+    satz: "Kann ich meine Pause teilen, zum Beispiel 30 und 15 Minuten?"
+  - id: mond
+    bei: janek
+    uhr: "1:00"
+    auftrag: "Es ist Nacht. Oben auf der Mondwarte brennt noch Licht. Janek arbeitet hier. Bringen Sie ihm einen Tee und fragen Sie, wie es geht."
+    text: "„Ich arbeite jede Nacht, das ganze Jahr“, sagt Janek. „Mein Bruder poliert Sterne in der Tagschicht. Er bekommt genau das Gleiche wie ich, keinen Tag und keinen Euro weniger. Ist das gerecht?“"
+    antworten:
+      - {punkte: 2, text: "Für Nachtarbeit steht Ihnen ein Ausgleich zu: bezahlte freie Tage oder ein Lohnzuschlag.", wirkung: "Janek lässt fast den Mond fallen. „Freie Tage? Am Tag? Da ist doch dieses … wie heißt es … Licht!“"}
+      - {punkte: 1, text: "Sie sollten eine Prämie bekommen, wenn die Direktorin gute Laune hat.", wirkung: "Hedwig Hagel hat zuletzt 1974 gute Laune gehabt. Zum Glück braucht Janek die nicht: Der Ausgleich für Nachtarbeit steht im Gesetz."}
+      - {punkte: 0, text: "Nachts ist es ruhig. Seien Sie froh und schlafen Sie einfach bei der Arbeit.", wirkung: "Janek macht die Augen zu, und der Mond geht aus. Unten laufen 300 Nachtwanderer in denselben Teich."}
+    tipp: "Nachtarbeit ist anstrengend für den Körper. Was sagt das Gesetz dazu? Es gibt zwei Möglichkeiten."
+    merke: "Wer regelmäßig nachts arbeitet, hat Anspruch auf einen Ausgleich: bezahlte freie Tage oder einen Lohnzuschlag."
+    satz: "Welchen Ausgleich bekomme ich für die Nachtarbeit?"
+  - id: sonntag
+    bei: kofi
+    uhr: "7:00"
+    auftrag: "Sonntag auf dem Sonnendeck. Kofi poliert die Sonne. Ihm ist heiß, und er sieht nicht froh aus."
+    text: "„Wetter braucht man auch am Sonntag, das ist klar“, sagt Kofi. „Die Fabrik hat eine Ausnahme. Ich arbeite also heute. Und dann von Montag bis Samstag wieder. Und dann ist wieder Sonntag. Fällt Ihnen etwas auf?“"
+    antworten:
+      - {punkte: 2, text: "Ja: Ihnen fehlt ein Ersatzruhetag. Den bekommen Sie innerhalb von zwei Wochen.", wirkung: "„Ein ganzer Tag?“, fragt Kofi. „Dann lege ich mich in den Schatten. Ich wollte schon immer wissen, wie das ist.“"}
+      - {punkte: 1, text: "Ja: Sie brauchen einen zusätzlichen Urlaubstag im nächsten Jahr.", wirkung: "Kofi rechnet. „Bis dahin bin ich gegrillt.“ Einen freien Tag bekommt er wirklich, aber viel früher: innerhalb von zwei Wochen."}
+      - {punkte: 0, text: "Ja: Der Sonntag heißt Sonntag, weil die Sonne da arbeiten muss.", wirkung: "Kofi lacht. Die Sonne lacht auch. Dann lacht niemand mehr, denn es hat plötzlich 47 Grad, und die Bank schmilzt."}
+    tipp: "Sonntagsarbeit ist nur mit Ausnahme erlaubt. Was muss der Arbeitgeber dann geben, und bis wann?"
+    merke: "Wer am Sonntag arbeitet, bekommt einen Ersatzruhetag innerhalb von zwei Wochen. Mindestens 15 Sonntage im Jahr sind frei."
+    satz: "Wann bekomme ich meinen freien Tag für den Sonntag?"
+  - id: plan-fest
+    bei: penibel
+    person: marisol
+    uhr: "7:15"
+    art: schicht
+    wetter: regenbogen
+    auftrag: "Ein Herr mit einer sehr genauen Uhr steht auf dem Deck. Er kommt vom Gewerbeaufsichtsamt und möchte Ihren letzten Plan sehen."
+    text: "„Penibel mein Name, Gewerbeaufsichtsamt“, sagt der Herr. „Heute macht Frau Vega den Regenbogen für ein großes Sommerfest. Ich höre, hier schläft das Personal im Stehen. Zeigen Sie mir ihren Schichtplan. Auf die Minute genau.“"
+    frage: "Das ist der schwerste Plan. Rechnen Sie zuerst: Wann darf Marisol anfangen, und wie lang muss ihre Pause sein?"
+    arbeit: 9.5
+    beginn: "6:00"
+    gestern: "20:30"
+    bis: "18:00"
+    pausen: [{ab: "11:00", lang: 15}, {ab: "17:15", lang: 15}]
+    sperre: {von: "10:30", bis: "14:00", warum: "Da steht der Regenbogen über dem Fest."}
+    wuensche: ["Sie arbeitet heute 9,5 Stunden.", "Gestern hatte sie um 20:30 Uhr Feierabend.", "Von 10:30 bis 14:00 Uhr steht der Regenbogen über dem Fest. Da geht keine Pause.", "Um 18:00 Uhr fährt der letzte Aufzug nach unten."]
+    fertig: "Der Regenbogen leuchtet in allen Farben. Herr Penibel sucht einen Fehler. Er sucht lange. Er findet keinen."
+    wirkung:
+      - "Herr Penibel holt seinen Bußgeldblock heraus. „Bis zu 30.000 Euro“, sagt er. Hedwig Hagel wird sehr leise. „Aber ich sehe, Sie lernen. Ich komme nächste Woche wieder.“"
+      - "„Im zweiten Versuch richtig“, sagt Herr Penibel und schreibt es auf. „Ich habe schon Schlimmeres gesehen. Zum Beispiel in der Zahnfee-Zentrale.“"
+      - "Herr Penibel macht etwas, das er seit elf Jahren nicht gemacht hat: Er lächelt. „Perfekt. Auf die Minute.“ Alle klatschen, und es donnert ein bisschen."
+    tipp: "20:30 Uhr plus 11 Stunden ist 7:30 Uhr. 9,5 Stunden sind mehr als 9, also 45 Minuten Pause, geteilt vor 10:30 und nach 14 Uhr."
+    merke: "So prüfen Sie jeden Plan: Sind 11 Stunden Ruhe dazwischen? Ist die Pause lang genug? Liegt sie mitten in der Arbeit?"
+    satz: "Ich glaube, in meinem Schichtplan ist ein Fehler. Können wir ihn zusammen ansehen?"

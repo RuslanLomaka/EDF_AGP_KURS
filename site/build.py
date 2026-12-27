@@ -326,9 +326,9 @@ def karten_html(path, d):
 # i bench, m snowman, r slide (two tiles), ~ pond. Inside: N notice board, l lockers, x fuse box, d closed door, V vending
 # machine, q machine, u cable drum, k toys, e work bench, G globe, y school cone.
 # Fairy tale: _ stone floor, o wooden bridge, I wall with a torch, J forge, n toadstool, Y heap of forms. Circus: * sawdust ring. Detective story: O pile of parcels.
-# Film studio: 1 film camera, 2 spotlight. Sailing ship and island: 3 open sea, 4 rail, 5 mast with sail (draws far up), 6 palm tree, 7 chest of coins.
-BEGEHBAR = ".,:_*pgDhvao"
-KACHELN = set(BEGEHBAR + "s#WFUwTcMStKQBRPCHbALkeGyEfdZXzjimr~NlxVquIJnYO01234567")
+# Film studio: 1 film camera, 2 spotlight. Sailing ship and island: 3 open sea, 4 rail, 5 mast with sail (draws far up), 6 palm tree, 7 chest of coins. Weather factory: 8 open sky, 9 floor of cloud.
+BEGEHBAR = ".,:_*pgDhvao9"
+KACHELN = set(BEGEHBAR + "s#WFUwTcMStKQBRPCHbALkeGyEfdZXzjimr~NlxVquIJnYO0123456789")
 REGIE = {"blick": {"an", "boden", "weg", "starr"}, "gesicht": {"laecheln", "ernst", "breit", "genervt"}, "haltung": {"aufrecht", "krumm", "hocke", "beugen"},
          "haende": {"offen", "geben", "tasche", "arme", "handy", "schulter", "zeigen"}, "abstand": {"arm", "nah", "weit"},
          "stimme": {"ruhig", "laut", "leise"}}  # settings of an actor; words and drawings: abenteuer-regie.js, pose() in abenteuer-bilder.js
@@ -526,7 +526,51 @@ def aufgabe_pruefen(s, wo, txt, ort, fail, gemeinsam=None):
         punkt = lambda n: f"{n:,}".replace(",", ".")
         return [f"{k['was']}: {punkt(k['betrag'])}. {'Wird abgezogen' if k['recht'] else 'Wird nicht abgezogen'}. {k['darum']}" for k in s["kommt"]] \
             + [f"Es bleiben {punkt(netto)} von {punkt(s['lohn'])} Münzen. {s['fertig']}"]
-    fail(f"{wo}: unknown 'art' (sammeln, fangen, verbinden, verteidigen, wuerfeln, akte, programm, graben, regie, kasse)")
+    if s["art"] == "schicht":  # a shift plan that must follow the law; the same rules as fehler() in abenteuer-schicht.js
+        zeit = lambda t: int(t.split(":")[0]) * 60 + int(t.split(":")[1]) if re.fullmatch(r"\d{1,2}:(00|15|30|45)", str(t)) \
+            else fail(f"{wo}: '{t}' must be a time in quotes in steps of 15 minutes, e.g. \"9:30\"")
+        if s.get("wetter") not in ("regen", "schnee", "regenbogen"):
+            fail(f"{wo}: 'wetter' must be regen, schnee or regenbogen")
+        arbeit = s.get("arbeit")
+        if not isinstance(arbeit, (int, float)) or not 4 <= arbeit <= 10 or arbeit * 4 % 1:
+            fail(f"{wo}: 'arbeit' must be 4 to 10 hours")
+        for t in (s.get("fertig"), *paarliste("wuensche", 2, 6)):
+            txt(t, f"{wo}: 'fertig' and 'wuensche'")
+        pausen, sperre, bis, frueh = paarliste("pausen", 1, 2), s.get("sperre"), zeit(s.get("bis")), 240
+        for x in pausen:
+            zeit(x.get("ab"))
+            if x.get("lang") not in (0, 15, 30, 45, 60):
+                fail(f"{wo}: pausen: 'lang' must be 0, 15, 30, 45 or 60 minutes")
+        if sperre:
+            txt(sperre.get("warum"), f"{wo}: sperre: 'warum'")
+            sperre = (zeit(sperre.get("von")), zeit(sperre.get("bis")))
+        if "gestern" in s:
+            frueh = max(frueh, zeit(s["gestern"]) - 13 * 60)
+
+        def passt(beginn, plan):
+            plan = sorted(x for x in plan if x[1])
+            schluss, summe = beginn + arbeit * 60 + sum(x[1] for x in plan), sum(x[1] for x in plan)
+            if beginn < frueh or schluss > bis or summe < (45 if arbeit > 9 else 30 if arbeit > 6 else 0):
+                return False
+            ab = beginn
+            for a, l in plan:
+                if a <= beginn or a + l >= schluss or a < ab or a - ab > 360 or sperre and a < sperre[1] and a + l > sperre[0]:
+                    return False
+                ab = a + l
+            return schluss - ab <= 360
+        if passt(zeit(s.get("beginn")), [(zeit(x["ab"]), x["lang"]) for x in pausen]):
+            fail(f"{wo}: the plan is right from the start; there must be something to do")
+        summe = 45 if arbeit > 9 else 30 if arbeit > 6 else 0
+        teile = [[summe]] + ([[summe - 15, 15], [15, summe - 15]] if len(pausen) == 2 and summe else [])
+        loesung = next(((b, list(zip((x, y), t))) for b in range(frueh, 901, 15) for t in teile for x in range(b + 15, 1380, 15)
+                        for y in (range(x + 15, 1380, 15) if len(t) == 2 else [0]) if passt(b, list(zip((x, y), t)))), None)
+        if not loesung:
+            fail(f"{wo}: no plan can follow all rules")
+        uhr = lambda n: f"{int(n // 60)}:{int(n % 60):02d}"
+        ende = loesung[0] + arbeit * 60 + sum(x[1] for x in loesung[1])
+        return s["wuensche"] + [f"Ein Plan, der passt: {uhr(loesung[0])} bis {uhr(ende)} Uhr, Pause "
+                                + " und ".join(f"ab {uhr(a)} Uhr ({l} Minuten)" for a, l in loesung[1] if l) + ". " + s["fertig"]]
+    fail(f"{wo}: unknown 'art' (sammeln, fangen, verbinden, verteidigen, wuerfeln, akte, programm, graben, regie, kasse, schicht)")
 
 
 def abenteuer_html(path, block, vorleser=None):
@@ -1329,7 +1373,8 @@ def layout(title, active, main, description="", scripts=(), noindex=False, farbe
                    *(["abenteuer-programm.js"] if "&quot;art&quot;:&quot;programm&quot;" in main else []),
                    *(["abenteuer-graben.js"] if "&quot;art&quot;:&quot;graben&quot;" in main else []),
                    *(["abenteuer-regie.js"] if "&quot;art&quot;:&quot;regie&quot;" in main else []),
-                   *(["abenteuer-kasse.js"] if "&quot;art&quot;:&quot;kasse&quot;" in main else []), "abenteuer.js")
+                   *(["abenteuer-kasse.js"] if "&quot;art&quot;:&quot;kasse&quot;" in main else []),
+                   *(["abenteuer-schicht.js"] if "&quot;art&quot;:&quot;schicht&quot;" in main else []), "abenteuer.js")
     script_tags = "".join(f'<script src="{asset(s)}"></script>'
                           for s in ("kern.js", "hinweis.js", "animation.js", *scripts))
     return f"""<!doctype html>

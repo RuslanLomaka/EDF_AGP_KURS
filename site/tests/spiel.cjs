@@ -157,6 +157,24 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
       await feld.locator('.ab-los').click();
       await feld.getByRole('button', { name: 'Zum Ergebnis' }).click({ timeout: 6000 });
     },
+    /** Checks a wrong plan once, then sets the wheels to one that follows the law (the first of all possible ones). */
+    schicht: async s => {
+      const { fehler, min } = require('../assets/abenteuer-schicht.js');
+      const soll = (() => {
+        for (let b = 240; b <= 900; b += 15) for (const l1 of [30, 45, 15]) for (let a1 = b + 15; a1 < 1380; a1 += 15) for (const l2 of s.pausen.length > 1 ? [0, 15, 30] : [0]) for (let a2 = l2 ? a1 + 15 : 900; a2 < (l2 ? 1380 : 901); a2 += 15) {
+          const plan = { beginn: b, pausen: [{ ab: a1, lang: l1 }, ...(s.pausen.length > 1 ? [{ ab: a2, lang: l2 }] : [])] };
+          if (!fehler(s, plan)) return plan;
+        }
+      })();
+      await feld.locator('.ab-planen').click();
+      await feld.locator('.ab-planpruefen').click();
+      await feld.locator('.ab-planfehler.an').waitFor();
+      const drehe = async (id, ist, ziel) => { for (let n = Math.abs(ziel - ist) / 15; n > 0; n--) await feld.locator(`[data-was="${id}${ziel > ist ? '+' : '−'}"]`).click(); };
+      await drehe('b', min(s.beginn), soll.beginn);
+      for (const [i, p] of s.pausen.entries()) { await drehe('a' + i, min(p.ab), soll.pausen[i].ab); await drehe('l' + i, p.lang, soll.pausen[i].lang); }
+      await feld.locator('.ab-planpruefen').click();
+      await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
+    },
     /** Pays the right people, makes one mistake on purpose, and knows what is left. */
     kasse: async s => {
       await feld.locator('.ab-oeffnen').click();

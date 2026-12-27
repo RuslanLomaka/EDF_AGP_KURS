@@ -1,0 +1,194 @@
+# Translations of arbeitszeit-und-pausen.md, made by computer. The German text is the original.
+# kurz: one line per point of "Kurz gesagt". plus: the tips with a star. spiel: per scene of the game [task, rule, phrase].
+uk:
+  kurz:
+    - "У робочий день (з понеділка по суботу) Ви зазвичай працюєте щонайбільше 8 годин. У середньому це 48 годин на тиждень."
+    - "10 годин на день дозволено лише тоді, коли в середньому за 6 місяців знову виходить 8 годин. Тоді один тиждень може мати до 60 годин (6 × 10)."
+    - "Після закінчення роботи Ви маєте щонайменше 11 годин відпочинку."
+    - "Перерви: понад 6 годин роботи → 30 хвилин, понад 9 годин → 45 хвилин. Перерви здебільшого не оплачуються."
+    - "Робота в неділю загалом заборонена, але є винятки, і тоді дають інший вихідний день."
+  plus:
+    t-achtstunden: "Восьмигодинний робочий день з’явився в Німеччині в листопаді 1918 року. До того на багатьох фабриках звичними були десять годин і більше, шість днів на тиждень."
+    t-feierabend: "Слово Feierabend дуже давнє. Колись це був вечір перед святом. Сьогодні він є щодня. Вигідний обмін!"
+    t-mahlzeit: "Між 11 і 14 годиною багато колег кажуть «Mahlzeit!», навіть якщо ніхто нічого не їсть. Правильна відповідь проста: «Mahlzeit!»"
+    t-zettel: "Досить маленького зошита: дата, початок, кінець, перерва. Записуйте щодня, а не лише наприкінці місяця. Тоді Вам швидше повірять."
+    t-brot: "Пекарні мають у законі власну ніч: з 22 до 5 години. Тож у Вас уранці свіжі булочки, а ніч пекарів починається раніше."
+    t-amt: "Шукайте в інтернеті «Arbeitsschutz» і назву своєї федеральної землі. Або зателефонуйте на гарячу лінію Міністерства праці й запитайте, яка установа Вам потрібна."
+  spiel:
+    start: ["Високо над хмарами стоїть фабрика погоди. Тут роблять дощ, сніг і сонце. Але сьогодні дощ падає вгору, а внизу, у Касселі, у липні йде сніг. Чому? Усі втомлені! Ніхто не дотримується перерв і часу відпочинку. Фабриці потрібен хтось, хто складе плани змін: Ви!"]
+    "nepomuk": ["Ваш перший день. У дворі дощ падає не в той бік. Майстер дощу хропе. Поговоріть з ним.", "Між кінцем роботи і наступним початком має бути щонайменше 11 годин відпочинку.", "Учора моя зміна була до 22-ї. Мені можна починати лише о 9-й."]
+    "plan-nepomuk": ["Ідіть у бюро планування до директорки Гаґель. Непомуку потрібен новий план.", "Якщо Ви працюєте понад 6 і до 9 годин, обов’язкова перерва щонайменше 30 хвилин, і саме посеред робочого часу.", "Коли я сьогодні можу зробити перерву?"]
+    "zack": ["У залі блимає маленька блискавка. Вона тут на професійному навчанні. Запитайте, чого їй бракує.", "Для молоді до 18 років правила суворіші: вже понад 4,5 години роботи дають 30 хвилин перерви.", "Мені ще немає 18. Для мене діють інші перерви."]
+    "ueberstunden": ["Ззаду праворуч пані Голле витрушує перини. Вона має втомлений вигляд. У руці в неї трудовий договір.", "Понаднормові години компенсують грошима або вільним часом. Фраза «усе вже входить у зарплату» при звичайному доході здебільшого недійсна.", "Мені оплатять понаднормові години, чи я можу взяти за них вільний час?"]
+    "plan-holle": ["Завтра великий день для снігу. Пані Голле потрібен хороший план. Поговоріть з нею ще раз.", "Понад 9 годин роботи – обов’язкові 45 хвилин перерви. Її можна поділити, кожна частина щонайменше 15 хвилин. Ніколи не більше 6 годин поспіль.", "Чи можу я поділити перерву, наприклад на 30 і 15 хвилин?"]
+    "mond": ["Ніч. Нагорі, на місячній вежі, ще світиться. Тут працює Янек. Принесіть йому чаю і запитайте, як справи.", "Хто регулярно працює вночі, має право на компенсацію: оплачувані вихідні дні або надбавку до зарплати.", "Яку компенсацію я отримую за нічну роботу?"]
+    "sonntag": ["Неділя на сонячній палубі. Кофі полірує сонце. Йому гаряче, і він невеселий.", "Хто працює в неділю, отримує інший вихідний протягом двох тижнів. Щонайменше 15 неділь на рік вільні.", "Коли я отримаю свій вихідний за неділю?"]
+    "plan-fest": ["На палубі стоїть пан із дуже точним годинником. Він з інспекції праці й хоче побачити Ваш останній план.", "Так Ви перевіряєте кожен план: чи є 11 годин відпочинку? Чи досить довга перерва? Чи вона посеред роботи?", "Здається, у моєму плані змін помилка. Можемо подивитися разом?"]
+ar:
+  kurz:
+    - "في يوم العمل (من الاثنين إلى السبت) تعمل عادةً 8 ساعات كحد أقصى. هذا يعني 48 ساعة أسبوعياً في المتوسط."
+    - "العمل 10 ساعات في اليوم مسموح فقط إذا عاد المتوسط خلال 6 أشهر إلى 8 ساعات. عندها يمكن أن يصل أسبوع واحد إلى 60 ساعة (6 × 10)."
+    - "بعد نهاية العمل لديك 11 ساعة راحة على الأقل."
+    - "الاستراحات: أكثر من 6 ساعات عمل ← 30 دقيقة، أكثر من 9 ساعات ← 45 دقيقة. غالباً لا تُدفع أجرة الاستراحات."
+    - "العمل يوم الأحد ممنوع من حيث المبدأ، مع استثناءات ويوم راحة بديل."
+  plus:
+    t-achtstunden: "جاء يوم العمل ذو الثماني ساعات إلى ألمانيا في نوفمبر 1918. قبل ذلك كانت عشر ساعات وأكثر أمراً عادياً في مصانع كثيرة، ستة أيام في الأسبوع."
+    t-feierabend: "كلمة Feierabend قديمة جداً. كانت تعني في الماضي المساء الذي يسبق يوم العيد. اليوم نحصل عليه كل يوم. صفقة جيدة!"
+    t-mahlzeit: "بين الساعة 11 و14 يقول كثير من الزملاء «Mahlzeit!» حتى لو لم يأكل أحد شيئاً. الجواب الصحيح بسيط: «Mahlzeit!»"
+    t-zettel: "يكفي دفتر صغير: التاريخ، البداية، النهاية، الاستراحة. اكتب كل يوم وليس في نهاية الشهر فقط. عندها يصدقك الناس أكثر."
+    t-brot: "للمخابز في القانون ليل خاص بها: من 22 إلى 5. لذلك تجد خبزاً طازجاً في الصباح، ويبدأ ليل الخبازين أبكر."
+    t-amt: "ابحث في الإنترنت عن «Arbeitsschutz» مع اسم ولايتك. أو اتصل بهاتف المواطنين في وزارة العمل واسأل عن الجهة المناسبة."
+  spiel:
+    start: ["عالياً فوق الغيوم يوجد مصنع الطقس. هنا يُصنع المطر والثلج وأشعة الشمس. لكن المطر اليوم يسقط إلى الأعلى، وفي مدينة كاسل يتساقط الثلج في يوليو. ما السبب؟ الجميع متعبون! لا أحد يلتزم بالاستراحات وفترات الراحة. يحتاج المصنع إلى من يضع خطط النوبات: أنت!"]
+    "nepomuk": ["يومك الأول. في الساحة يسقط المطر في الاتجاه الخاطئ. مسؤول المطر يشخر. تحدث معه.", "بين نهاية العمل وبداية العمل التالية 11 ساعة راحة على الأقل.", "كانت نوبتي أمس حتى الساعة 22. لا يُسمح لي بالبدء قبل الساعة 9."]
+    "plan-nepomuk": ["اذهب إلى مكتب التخطيط عند المديرة هاغل. نيبوموك يحتاج إلى خطة جديدة.", "عند العمل أكثر من 6 وحتى 9 ساعات تكون الاستراحة 30 دقيقة على الأقل إلزامية، وفي وسط وقت العمل.", "متى يمكنني أن آخذ استراحتي اليوم؟"]
+    "zack": ["في القاعة يومض برق صغير. إنه يتعلم مهنة هنا. اسأله ما الذي ينقصه.", "للشباب تحت 18 سنة قواعد أشد: عند أكثر من 4,5 ساعات عمل توجد استراحة 30 دقيقة.", "عمري أقل من 18. تنطبق عليّ استراحات أخرى."]
+    "ueberstunden": ["في الخلف على اليمين تنفض السيدة هوله أغطية السرير. تبدو متعبة. في يدها عقد عملها.", "تُعوَّض الساعات الإضافية بالمال أو بوقت حر. عبارة «كل شيء مشمول في الراتب» غير صالحة غالباً عند الدخل العادي.", "هل تُدفع لي الساعات الإضافية، أم يمكنني أخذ وقت حر بدلاً منها؟"]
+    "plan-holle": ["غداً يوم كبير للثلج. السيدة هوله تحتاج إلى خطة جيدة. تحدث معها مرة أخرى.", "عند أكثر من 9 ساعات تكون 45 دقيقة استراحة إلزامية. يمكن تقسيمها، وكل جزء 15 دقيقة على الأقل. لا أكثر من 6 ساعات متواصلة أبداً.", "هل يمكنني تقسيم استراحتي، مثلاً 30 و15 دقيقة؟"]
+    "mond": ["الوقت ليل. في الأعلى في مرصد القمر ما زال الضوء مشتعلاً. يعمل يانيك هنا. خذ له شاياً واسأله عن حاله.", "من يعمل ليلاً بانتظام له الحق في تعويض: أيام راحة مدفوعة أو علاوة على الأجر.", "ما التعويض الذي أحصل عليه مقابل العمل الليلي؟"]
+    "sonntag": ["يوم الأحد على سطح الشمس. كوفي يلمّع الشمس. يشعر بالحر ولا يبدو سعيداً.", "من يعمل يوم الأحد يحصل على يوم راحة بديل خلال أسبوعين. 15 يوم أحد في السنة على الأقل تكون حرة.", "متى أحصل على يوم راحتي بدل يوم الأحد؟"]
+    "plan-fest": ["يقف على السطح رجل معه ساعة دقيقة جداً. جاء من هيئة تفتيش العمل ويريد رؤية خطتك الأخيرة.", "هكذا تفحص كل خطة: هل توجد 11 ساعة راحة؟ هل الاستراحة طويلة بما يكفي؟ هل هي في وسط العمل؟", "أعتقد أن في خطة نوباتي خطأ. هل يمكننا أن ننظر فيها معاً؟"]
+fa:
+  kurz:
+    - "در هر روز کاری (دوشنبه تا شنبه) معمولاً حداکثر ۸ ساعت کار می‌کنید. این به‌طور میانگین ۴۸ ساعت در هفته است."
+    - "۱۰ ساعت در روز فقط وقتی مجاز است که میانگین ۶ ماه دوباره ۸ ساعت شود. در این صورت یک هفته می‌تواند تا ۶۰ ساعت باشد (۶ × ۱۰)."
+    - "بعد از پایان کار دست‌کم ۱۱ ساعت استراحت دارید."
+    - "استراحت: بیش از ۶ ساعت کار ← ۳۰ دقیقه، بیش از ۹ ساعت ← ۴۵ دقیقه. برای استراحت معمولاً دستمزد داده نمی‌شود."
+    - "کار در یکشنبه در اصل ممنوع است، با چند استثنا و یک روز استراحت جایگزین."
+  plus:
+    t-achtstunden: "روز کاری هشت‌ساعته در نوامبر ۱۹۱۸ به آلمان آمد. پیش از آن در بسیاری از کارخانه‌ها ده ساعت و بیشتر، شش روز در هفته، عادی بود."
+    t-feierabend: "واژهٔ Feierabend بسیار قدیمی است. در گذشته یعنی شبِ پیش از روز جشن. امروز آن را هر روز داریم. معاملهٔ خوبی است!"
+    t-mahlzeit: "بین ساعت ۱۱ تا ۱۴ بسیاری از همکاران می‌گویند «Mahlzeit!»، حتی اگر کسی چیزی نخورد. جواب درست ساده است: «Mahlzeit!»"
+    t-zettel: "یک دفتر کوچک کافی است: تاریخ، شروع، پایان، استراحت. هر روز بنویسید، نه فقط آخر ماه. آن وقت حرف شما را راحت‌تر باور می‌کنند."
+    t-brot: "نانوایی‌ها در قانون شبِ خودشان را دارند: از ساعت ۲۲ تا ۵. پس شما صبح نان تازه دارید و شبِ نانواها زودتر شروع می‌شود."
+    t-amt: "در اینترنت «Arbeitsschutz» و نام ایالت خود را جست‌وجو کنید. یا به تلفن شهروندان وزارت کار زنگ بزنید و بپرسید کدام اداره مسئول است."
+  spiel:
+    start: ["بالای ابرها کارخانهٔ آب‌وهوا قرار دارد. اینجا باران، برف و آفتاب می‌سازند. اما امروز باران رو به بالا می‌بارد و پایین در کاسل در ماه ژوئیه برف می‌آید. چرا؟ همه خسته‌اند! هیچ‌کس استراحت‌ها را رعایت نمی‌کند. کارخانه کسی را برای برنامهٔ شیفت‌ها لازم دارد: شما را!"]
+    "nepomuk": ["اولین روز شما. در حیاط باران در جهت اشتباه می‌بارد. استاد باران خروپف می‌کند. با او حرف بزنید.", "بین پایان کار و شروع بعدی کار دست‌کم ۱۱ ساعت استراحت هست.", "دیروز تا ساعت ۲۲ شیفت داشتم. اجازه دارم تازه از ساعت ۹ شروع کنم."]
+    "plan-nepomuk": ["به دفتر برنامه‌ریزی نزد مدیر، خانم هاگل، بروید. نپوموک برنامهٔ تازه‌ای لازم دارد.", "برای بیش از ۶ تا ۹ ساعت کار، دست‌کم ۳۰ دقیقه استراحت اجباری است، آن هم در میان ساعت کار.", "امروز کی می‌توانم استراحت کنم؟"]
+    "zack": ["در سالن یک آذرخش کوچک سوسو می‌زند. او اینجا کارآموزی می‌کند. بپرسید چه کم دارد.", "برای جوانان زیر ۱۸ سال قانون سخت‌گیرتر است: برای بیش از ۴٫۵ ساعت کار ۳۰ دقیقه استراحت هست.", "من هنوز ۱۸ سال ندارم. برای من استراحت‌های دیگری هست."]
+    "ueberstunden": ["عقب سمت راست، خانم هوله لحاف‌ها را می‌تکاند. خسته به نظر می‌رسد. قرارداد کارش را در دست دارد.", "اضافه‌کاری با پول یا وقت آزاد جبران می‌شود. جملهٔ «همه‌چیز در حقوق حساب شده» با درآمد معمولی بیشتر وقت‌ها بی‌اعتبار است.", "پول اضافه‌کاری را می‌گیرم، یا می‌توانم به‌جایش مرخصی بگیرم؟"]
+    "plan-holle": ["فردا روز بزرگی برای برف است. خانم هوله برنامهٔ خوبی لازم دارد. دوباره با او حرف بزنید.", "برای بیش از ۹ ساعت کار، ۴۵ دقیقه استراحت اجباری است. می‌توان آن را تقسیم کرد، هر بخش دست‌کم ۱۵ دقیقه. هرگز بیش از ۶ ساعت پشت سر هم.", "می‌توانم استراحتم را تقسیم کنم، مثلاً ۳۰ و ۱۵ دقیقه؟"]
+    "mond": ["شب است. آن بالا در رصدخانهٔ ماه هنوز چراغ روشن است. یانک اینجا کار می‌کند. برایش چای ببرید و حالش را بپرسید.", "کسی که مرتب شب‌ها کار می‌کند، حق جبران دارد: روزهای آزاد با حقوق یا فوق‌العادهٔ دستمزد.", "برای شب‌کاری چه جبرانی می‌گیرم؟"]
+    "sonntag": ["یکشنبه روی عرشهٔ خورشید. کوفی خورشید را برق می‌اندازد. گرمش است و خوشحال به نظر نمی‌رسد.", "کسی که یکشنبه کار می‌کند، ظرف دو هفته یک روز استراحت جایگزین می‌گیرد. دست‌کم ۱۵ یکشنبه در سال آزاد است.", "روز آزادم به‌جای یکشنبه کی است؟"]
+    "plan-fest": ["آقایی با ساعتی بسیار دقیق روی عرشه ایستاده است. او از ادارهٔ بازرسی کار آمده و می‌خواهد آخرین برنامهٔ شما را ببیند.", "هر برنامه را این‌طور بررسی کنید: ۱۱ ساعت استراحت هست؟ استراحت میان کار به‌اندازهٔ کافی طولانی است؟ در میانهٔ کار است؟", "فکر می‌کنم در برنامهٔ شیفت من اشتباهی هست. می‌توانیم با هم نگاه کنیم؟"]
+tr:
+  kurz:
+    - "Bir iş gününde (pazartesi–cumartesi) normalde en fazla 8 saat çalışırsınız. Bu, ortalama haftada 48 saattir."
+    - "Günde 10 saat ancak 6 aylık ortalama yeniden 8 saat olursa serbesttir. O zaman bir hafta 60 saate kadar çıkabilir (6 × 10)."
+    - "Paydostan sonra en az 11 saat dinlenme süreniz vardır."
+    - "Molalar: 6 saatten fazla çalışma → 30 dakika, 9 saatten fazla → 45 dakika. Molalar çoğunlukla ücretli değildir."
+    - "Pazar günü çalışmak kural olarak yasaktır; istisnalar vardır ve yerine bir izin günü verilir."
+  plus:
+    t-achtstunden: "Sekiz saatlik iş günü Almanya’ya Kasım 1918’de geldi. Ondan önce birçok fabrikada haftada altı gün, on saat ve daha fazlası normaldi."
+    t-feierabend: "Feierabend çok eski bir sözcüktür. Eskiden bayramdan önceki akşam demekti. Bugün her gün var. İyi bir değiş tokuş!"
+    t-mahlzeit: "Saat 11 ile 14 arasında birçok iş arkadaşı “Mahlzeit!” der, kimse bir şey yemese bile. Doğru cevap basittir: “Mahlzeit!”"
+    t-zettel: "Küçük bir defter yeter: tarih, başlangıç, bitiş, mola. Ay sonunda değil, her gün yazın. O zaman size daha kolay inanırlar."
+    t-brot: "Fırınların yasada kendi gecesi vardır: 22’den 5’e kadar. Böylece sabah taze ekmeğiniz olur, fırıncıların gecesi de daha erken başlar."
+    t-amt: "İnternette “Arbeitsschutz” ve eyaletinizin adını arayın. Ya da Çalışma Bakanlığının vatandaş hattını arayıp doğru kurumu sorun."
+  spiel:
+    start: ["Bulutların çok üstünde hava fabrikası vardır. Burada yağmur, kar ve güneş yapılır. Ama bugün yağmur yukarı yağıyor, aşağıda Kassel’de temmuzda kar yağıyor. Neden? Herkes yorgun! Kimse molalara ve dinlenme sürelerine uymuyor. Fabrikanın vardiya planları için birine ihtiyacı var: Size!"]
+    "nepomuk": ["İlk gününüz. Avluda yağmur yanlış yöne yağıyor. Yağmur ustası horluyor. Onunla konuşun.", "Paydos ile bir sonraki iş başlangıcı arasında en az 11 saat dinlenme vardır.", "Dün saat 22’ye kadar vardiyam vardı. Ancak saat 9’da başlayabilirim."]
+    "plan-nepomuk": ["Planlama bürosuna, Müdür Hagel’e gidin. Nepomuk’un yeni bir plana ihtiyacı var.", "6 saatten fazla, 9 saate kadar çalışmada en az 30 dakika mola zorunludur; hem de çalışma süresinin ortasında.", "Bugün molamı ne zaman yapabilirim?"]
+    "zack": ["Salonda küçük bir şimşek titriyor. Burada meslek eğitimi yapıyor. Nesi olduğunu sorun.", "18 yaşından küçükler için daha sıkı kurallar geçerlidir: 4,5 saatten fazla çalışmada 30 dakika mola vardır.", "Daha 18 yaşında değilim. Benim için başka molalar geçerli."]
+    "ueberstunden": ["Sağ arkada Frau Holle yorganlarını silkeliyor. Yorgun görünüyor. Elinde iş sözleşmesi var.", "Fazla mesai parayla ya da izinle karşılanır. “Hepsi maaşa dahildir” sözü normal gelirde çoğunlukla geçersizdir.", "Fazla mesaim ödenecek mi, yoksa yerine izin alabilir miyim?"]
+    "plan-holle": ["Yarın kar için büyük bir gün. Frau Holle’nin iyi bir plana ihtiyacı var. Onunla bir daha konuşun.", "9 saatten fazla çalışmada 45 dakika mola zorunludur. Bölünebilir, her bölüm en az 15 dakikadır. Asla aralıksız 6 saatten fazla olmaz.", "Molamı bölebilir miyim, örneğin 30 ve 15 dakika olarak?"]
+    "mond": ["Gece oldu. Yukarıda, Ay gözlemevinde hâlâ ışık yanıyor. Janek burada çalışıyor. Ona çay götürün ve nasıl olduğunu sorun.", "Düzenli olarak gece çalışanın karşılık hakkı vardır: ücretli izin günleri ya da ek ücret.", "Gece çalışması için nasıl bir karşılık alıyorum?"]
+    "sonntag": ["Güneş güvertesinde pazar günü. Kofi Güneş’i parlatıyor. Çok sıcaklamış, pek mutlu görünmüyor.", "Pazar günü çalışan, iki hafta içinde telafi izin günü alır. Yılda en az 15 pazar boştur.", "Pazar günü yerine izin günümü ne zaman alıyorum?"]
+    "plan-fest": ["Güvertede saati çok dakik bir bey duruyor. İş teftiş kurumundan geliyor ve son planınızı görmek istiyor.", "Her planı şöyle kontrol edin: Arada 11 saat dinlenme var mı? Mola yeterince uzun mu? İşin ortasında mı?", "Sanırım vardiya planımda bir hata var. Birlikte bakabilir miyiz?"]
+bg:
+  kurz:
+    - "В делничен ден (понеделник – събота) обикновено работите най-много 8 часа. Средно това са 48 часа седмично."
+    - "10 часа на ден са разрешени само ако средно за 6 месеца пак се получават 8 часа. Тогава една седмица може да има до 60 часа (6 × 10)."
+    - "След края на работния ден имате поне 11 часа почивка."
+    - "Паузи: над 6 часа работа → 30 минути, над 9 часа → 45 минути. Паузите най-често не се плащат."
+    - "Работата в неделя по принцип е забранена – с изключения и със заместващ почивен ден."
+  plus:
+    t-achtstunden: "Осемчасовият работен ден идва в Германия през ноември 1918 г. Преди това в много фабрики десет и повече часа, шест дни в седмицата, са били нормални."
+    t-feierabend: "Думата Feierabend е много стара. Някога това била вечерта преди празник. Днес я има всеки ден. Добра сделка!"
+    t-mahlzeit: "Между 11 и 14 часа много колеги казват „Mahlzeit!“, дори никой да не яде нищо. Правилният отговор е прост: „Mahlzeit!“"
+    t-zettel: "Стига малка тетрадка: дата, начало, край, пауза. Записвайте всеки ден, а не чак в края на месеца. Тогава по-лесно ще Ви повярват."
+    t-brot: "Пекарните имат в закона своя нощ: от 22 до 5 часа. Така сутрин имате пресни хлебчета, а нощта на пекарите започва по-рано."
+    t-amt: "Търсете в интернет „Arbeitsschutz“ и името на Вашата провинция. Или се обадете на гражданския телефон на Министерството на труда и попитайте коя служба е правилната."
+  spiel:
+    start: ["Високо над облаците стои фабриката за време. Тук се правят дъжд, сняг и слънце. Но днес дъждът вали нагоре, а долу в Касел през юли вали сняг. Защо? Всички са уморени! Никой не спазва паузите и почивките. Фабриката има нужда от някого за графиците: Вас!"]
+    "nepomuk": ["Първият Ви ден. На двора дъждът вали в грешната посока. Майсторът на дъжда хърка. Говорете с него.", "Между края на работата и следващото начало има поне 11 часа почивка.", "Вчера бях на смяна до 22 часа. Мога да започна чак в 9 часа."]
+    "plan-nepomuk": ["Идете в бюрото за графици при директорката Хагел. Непомук има нужда от нов график.", "При повече от 6 до 9 часа работа са задължителни поне 30 минути пауза, и то по средата на работното време.", "Кога мога да си направя паузата днес?"]
+    "zack": ["В залата мига малка светкавица. Тя учи тук професия. Попитайте какво ѝ липсва.", "За младежи под 18 години важат по-строги правила: още при повече от 4,5 часа работа има 30 минути пауза.", "Още нямам 18. За мен важат други паузи."]
+    "ueberstunden": ["Отзад вдясно Фрау Холе изтупва завивките. Изглежда уморена. В ръката си държи трудовия си договор.", "Извънредните часове се компенсират с пари или със свободно време. „Всичко е включено в заплатата“ при нормален доход най-често е невалидно.", "Ще ми платят ли извънредните часове, или мога да взема свободно време за тях?"]
+    "plan-holle": ["Утре е голям ден за снега. Фрау Холе има нужда от добър график. Говорете пак с нея.", "При повече от 9 часа са задължителни 45 минути пауза. Може да се раздели, всяка част е поне 15 минути. Никога повече от 6 часа без прекъсване.", "Мога ли да разделя паузата си, например на 30 и 15 минути?"]
+    "mond": ["Нощ е. Горе в лунната обсерватория още свети. Тук работи Янек. Занесете му чай и попитайте как е.", "Който редовно работи нощем, има право на компенсация: платени свободни дни или добавка към заплатата.", "Каква компенсация получавам за нощния труд?"]
+    "sonntag": ["Неделя на слънчевата палуба. Кофи полира слънцето. Горещо му е и не изглежда весел.", "Който работи в неделя, получава заместващ почивен ден в рамките на две седмици. Поне 15 недели в годината са свободни.", "Кога ще получа свободния си ден за неделята?"]
+    "plan-fest": ["На палубата стои господин с много точен часовник. Той идва от инспекцията по труда и иска да види последния Ви график.", "Така проверявате всеки график: има ли 11 часа почивка? Достатъчно дълга ли е паузата? По средата на работата ли е?", "Мисля, че в графика ми има грешка. Може ли да го погледнем заедно?"]
+ro:
+  kurz:
+    - "Într-o zi lucrătoare (luni–sâmbătă) lucrați în mod normal cel mult 8 ore. În medie, asta înseamnă 48 de ore pe săptămână."
+    - "10 ore pe zi sunt permise doar dacă media pe 6 luni ajunge din nou la 8 ore. Atunci o săptămână poate avea până la 60 de ore (6 × 10)."
+    - "După terminarea lucrului aveți cel puțin 11 ore de odihnă."
+    - "Pauze: peste 6 ore de lucru → 30 de minute, peste 9 ore → 45 de minute. Pauzele de obicei nu sunt plătite."
+    - "Munca duminica este în principiu interzisă – cu excepții și cu o zi liberă în schimb."
+  plus:
+    t-achtstunden: "Ziua de lucru de opt ore a venit în Germania în noiembrie 1918. Înainte, în multe fabrici erau normale zece ore și mai mult, șase zile pe săptămână."
+    t-feierabend: "Cuvântul Feierabend este foarte vechi. Odinioară era seara dinaintea unei sărbători. Astăzi îl avem în fiecare zi. Un schimb bun!"
+    t-mahlzeit: "Între orele 11 și 14 mulți colegi spun „Mahlzeit!”, chiar dacă nimeni nu mănâncă. Răspunsul corect este simplu: „Mahlzeit!”"
+    t-zettel: "Ajunge un caiet mic: data, începutul, sfârșitul, pauza. Scrieți în fiecare zi, nu abia la sfârșitul lunii. Atunci veți fi crezut mai ușor."
+    t-brot: "Brutăriile au în lege propria noapte: de la 22 la 5. Așa aveți dimineața chifle proaspete, iar noaptea brutarilor începe mai devreme."
+    t-amt: "Căutați pe internet „Arbeitsschutz” și numele landului dumneavoastră. Sau sunați la telefonul cetățeanului de la Ministerul Muncii și întrebați care este instituția potrivită."
+  spiel:
+    start: ["Sus, deasupra norilor, se află fabrica de vreme. Aici se fac ploaia, zăpada și soarele. Dar azi ploaia cade în sus, iar jos, la Kassel, ninge în iulie. De ce? Toți sunt obosiți! Nimeni nu respectă pauzele și timpul de odihnă. Fabrica are nevoie de cineva pentru planurile de tură: de dumneavoastră!"]
+    "nepomuk": ["Prima dumneavoastră zi. În curte ploaia cade în direcția greșită. Maestrul ploii sforăie. Vorbiți cu el.", "Între sfârșitul lucrului și următorul început sunt cel puțin 11 ore de odihnă.", "Ieri am avut tură până la ora 22. Am voie să încep abia la ora 9."]
+    "plan-nepomuk": ["Mergeți la biroul de planificare, la directoarea Hagel. Nepomuk are nevoie de un plan nou.", "La mai mult de 6 și până la 9 ore de lucru sunt obligatorii cel puțin 30 de minute de pauză, și anume în mijlocul timpului de lucru.", "Când pot să-mi fac pauza astăzi?"]
+    "zack": ["În hală pâlpâie un fulger mic. Învață aici o meserie. Întrebați ce îi lipsește.", "Pentru tinerii sub 18 ani regulile sunt mai stricte: deja la peste 4,5 ore de lucru există 30 de minute de pauză.", "Nu am încă 18 ani. Pentru mine sunt valabile alte pauze."]
+    "ueberstunden": ["În spate, la dreapta, Frau Holle își scutură plăpumile. Pare obosită. În mână are contractul de muncă.", "Orele suplimentare se compensează cu bani sau cu timp liber. „Totul este inclus în salariu” este de obicei nevalabil la un venit normal.", "Îmi plătiți orele suplimentare sau pot să-mi iau liber în schimb?"]
+    "plan-holle": ["Mâine este o zi mare pentru zăpadă. Frau Holle are nevoie de un plan bun. Vorbiți din nou cu ea.", "La peste 9 ore sunt obligatorii 45 de minute de pauză. Se pot împărți, fiecare parte are cel puțin 15 minute. Niciodată mai mult de 6 ore la rând.", "Pot să-mi împart pauza, de exemplu 30 și 15 minute?"]
+    "mond": ["Este noapte. Sus, la observatorul Lunii, mai arde lumina. Janek lucrează aici. Duceți-i un ceai și întrebați-l ce mai face.", "Cine lucrează regulat noaptea are dreptul la o compensație: zile libere plătite sau un spor la salariu.", "Ce compensație primesc pentru munca de noapte?"]
+    "sonntag": ["Duminică pe puntea soarelui. Kofi lustruiește soarele. Îi este cald și nu pare vesel.", "Cine lucrează duminica primește o zi de odihnă în schimb, în decurs de două săptămâni. Cel puțin 15 duminici pe an sunt libere.", "Când primesc ziua mea liberă pentru duminică?"]
+    "plan-fest": ["Pe punte stă un domn cu un ceas foarte exact. Vine de la inspectoratul de muncă și vrea să vadă ultimul dumneavoastră plan.", "Așa verificați orice plan: Sunt 11 ore de odihnă între ture? Este pauza destul de lungă? Este în mijlocul lucrului?", "Cred că este o greșeală în planul meu de ture. Ne putem uita împreună?"]
+pl:
+  kurz:
+    - "W dniu roboczym (od poniedziałku do soboty) pracuje się normalnie najwyżej 8 godzin. Średnio to 48 godzin w tygodniu."
+    - "10 godzin dziennie jest dozwolone tylko wtedy, gdy średnia z 6 miesięcy znów wynosi 8 godzin. Wtedy jeden tydzień może mieć do 60 godzin (6 × 10)."
+    - "Po zakończeniu pracy ma Pan/Pani co najmniej 11 godzin odpoczynku."
+    - "Przerwy: ponad 6 godzin pracy → 30 minut, ponad 9 godzin → 45 minut. Przerwy zwykle nie są płatne."
+    - "Praca w niedzielę jest zasadniczo zabroniona – z wyjątkami i z dniem wolnym w zamian."
+  plus:
+    t-achtstunden: "Ośmiogodzinny dzień pracy pojawił się w Niemczech w listopadzie 1918 roku. Wcześniej w wielu fabrykach normą było dziesięć godzin i więcej, sześć dni w tygodniu."
+    t-feierabend: "Słowo Feierabend jest bardzo stare. Dawniej był to wieczór przed świętem. Dziś mamy go codziennie. Dobra zamiana!"
+    t-mahlzeit: "Między 11 a 14 wielu kolegów mówi „Mahlzeit!”, nawet jeśli nikt nic nie je. Właściwa odpowiedź jest prosta: „Mahlzeit!”"
+    t-zettel: "Wystarczy mały zeszyt: data, początek, koniec, przerwa. Proszę zapisywać codziennie, a nie dopiero na koniec miesiąca. Wtedy łatwiej Panu/Pani uwierzą."
+    t-brot: "Piekarnie mają w ustawie własną noc: od 22 do 5. Dlatego rano są świeże bułki, a noc piekarzy zaczyna się wcześniej."
+    t-amt: "Proszę wpisać w internecie „Arbeitsschutz” i nazwę swojego landu. Albo zadzwonić na infolinię Ministerstwa Pracy i zapytać o właściwy urząd."
+  spiel:
+    start: ["Wysoko nad chmurami stoi fabryka pogody. Robi się tu deszcz, śnieg i słońce. Ale dziś deszcz pada do góry, a na dole, w Kassel, w lipcu pada śnieg. Dlaczego? Wszyscy są zmęczeni! Nikt nie przestrzega przerw ani odpoczynku. Fabryka potrzebuje kogoś do grafików: właśnie Pana/Pani!"]
+    "nepomuk": ["Pierwszy dzień. Na dziedzińcu deszcz pada w złą stronę. Mistrz deszczu chrapie. Proszę z nim porozmawiać.", "Między końcem pracy a następnym początkiem jest co najmniej 11 godzin odpoczynku.", "Wczoraj miałem/miałam zmianę do 22. Mogę zacząć dopiero o 9."]
+    "plan-nepomuk": ["Proszę iść do biura planowania, do dyrektor Hagel. Nepomuk potrzebuje nowego grafiku.", "Przy pracy ponad 6 i do 9 godzin obowiązkowa jest przerwa co najmniej 30 minut, i to w środku czasu pracy.", "Kiedy mogę dziś zrobić przerwę?"]
+    "zack": ["W hali miga mała błyskawica. Uczy się tu zawodu. Proszę zapytać, czego jej brakuje.", "Dla młodzieży poniżej 18 lat obowiązują surowsze zasady: już przy ponad 4,5 godziny pracy jest 30 minut przerwy.", "Nie mam jeszcze 18 lat. Dla mnie obowiązują inne przerwy."]
+    "ueberstunden": ["Z tyłu po prawej Frau Holle trzepie pierzyny. Wygląda na zmęczoną. W ręce trzyma umowę o pracę.", "Nadgodziny wyrównuje się pieniędzmi lub czasem wolnym. Zdanie „wszystko jest już w pensji” przy normalnych zarobkach jest zwykle nieważne.", "Czy dostanę pieniądze za nadgodziny, czy mogę odebrać za nie wolne?"]
+    "plan-holle": ["Jutro wielki dzień dla śniegu. Frau Holle potrzebuje dobrego grafiku. Proszę porozmawiać z nią jeszcze raz.", "Przy ponad 9 godzinach obowiązkowe jest 45 minut przerwy. Można ją podzielić, każda część ma co najmniej 15 minut. Nigdy więcej niż 6 godzin bez przerwy.", "Czy mogę podzielić przerwę, na przykład na 30 i 15 minut?"]
+    "mond": ["Jest noc. Na górze, w obserwatorium Księżyca, jeszcze się świeci. Pracuje tu Janek. Proszę zanieść mu herbatę i zapytać, co słychać.", "Kto regularnie pracuje w nocy, ma prawo do wyrównania: płatne dni wolne albo dodatek do wynagrodzenia.", "Jakie wyrównanie dostanę za pracę w nocy?"]
+    "sonntag": ["Niedziela na słonecznym pokładzie. Kofi poleruje Słońce. Jest mu gorąco i nie wygląda na wesołego.", "Kto pracuje w niedzielę, dostaje w zamian dzień wolny w ciągu dwóch tygodni. Co najmniej 15 niedziel w roku jest wolnych.", "Kiedy dostanę dzień wolny za niedzielę?"]
+    "plan-fest": ["Na pokładzie stoi pan z bardzo dokładnym zegarkiem. Jest z inspekcji pracy i chce zobaczyć ostatni grafik.", "Tak sprawdza się każdy grafik: Czy jest 11 godzin odpoczynku? Czy przerwa jest dość długa? Czy jest w środku pracy?", "Myślę, że w moim grafiku jest błąd. Czy możemy razem na niego spojrzeć?"]
+ku:
+  kurz:
+    - "Di rojeke kar de (duşem–şemî) hûn bi gelemperî herî zêde 8 saetan dixebitin. Ev bi navînî 48 saet di hefteyê de ye."
+    - "Rojê 10 saet tenê wê demê destûr e, eger navîniya 6 mehan dîsa bibe 8 saet. Hingê hefteyek dikare heta 60 saetan be (6 × 10)."
+    - "Piştî dawiya kar herî kêm 11 saet bêhnvedana we heye."
+    - "Navber: ji 6 saetan zêdetir kar → 30 deqe, ji 9 saetan zêdetir → 45 deqe. Ji bo navberan bi piranî pere nayê dayîn."
+    - "Karê roja yekşemê bi bingehî qedexe ye – lê îstisna hene û li şûna wê rojeke vala tê dayîn."
+  plus:
+    t-achtstunden: "Roja kar a heşt saetan di Mijdara 1918an de hat Almanyayê. Berî wê di gelek fabrîkeyan de deh saet û zêdetir, heftê şeş roj, normal bû."
+    t-feierabend: "Peyva Feierabend pir kevn e. Berê ew êvara berî cejnê bû. Îro her roj heye. Guhertineke baş!"
+    t-mahlzeit: "Di navbera saet 11 û 14 de gelek heval dibêjin «Mahlzeit!», her çend kes tiştekî nexwe jî. Bersiva rast hêsan e: «Mahlzeit!»"
+    t-zettel: "Defterek biçûk bes e: dîrok, destpêk, dawî, navber. Her roj binivîsin, ne tenê di dawiya mehê de. Hingê hêsantir ji we bawer dikin."
+    t-brot: "Di qanûnê de şeva nanpêjan cuda ye: ji saet 22 heta 5. Bi vî awayî sibehê nanê we yê teze heye, û şeva nanpêjan zûtir dest pê dike."
+    t-amt: "Li înternetê li «Arbeitsschutz» û navê eyaleta xwe bigerin. An jî telefonî xeta welatiyan a Wezareta Kar bikin û li saziya rast bipirsin."
+  spiel:
+    start: ["Li jor, li ser ewran, fabrîkeya hewayê heye. Li vir baran, berf û tav tên çêkirin. Lê îro baran ber bi jor ve dibare, û li jêr, li Kasselê, di Tîrmehê de berf dibare. Çima? Her kes westiyayî ye! Kes guh nade navber û bêhnvedanê. Ji fabrîkeyê re kesek ji bo planên şîftan lazim e: Hûn!"]
+    "nepomuk": ["Roja we ya yekem. Li hewşê baran ber bi aliyê şaş ve dibare. Hosteyê baranê dike xurexur. Pê re biaxivin.", "Di navbera dawiya kar û destpêka din de herî kêm 11 saet bêhnvedan heye.", "Duh heta saet 22 şîfta min hebû. Ez tenê ji saet 9 dikarim dest pê bikim."]
+    "plan-nepomuk": ["Herin buroya planan, cem rêveber Hagel. Ji Nepomuk re planeke nû lazim e.", "Dema kar ji 6 saetan zêdetir û heta 9 saetan be, herî kêm 30 deqe navber mecbûrî ye, û di nîvê dema kar de.", "Ez îro kengî dikarim navbera xwe bikim?"]
+    "zack": ["Li salonê birûskek biçûk diçirûse. Ew li vir pîşeyekî hîn dibe. Bipirsin çi kêmasiya wî heye.", "Ji bo ciwanên di bin 18 salî de rêgezên tundtir hene: jixwe di zêdetirî 4,5 saetan de 30 deqe navber heye.", "Ez hîn ne 18 salî me. Ji bo min navberên din hene."]
+    "ueberstunden": ["Li paş, li aliyê rastê, Frau Holle lihêfên xwe dadiweşîne. Ew westiyayî xuya dike. Di destê wê de peymana kar heye.", "Saetên zêde bi pere an bi dema vala tên dayîn. Hevoka «her tişt di meaş de ye» bi meaşekî normal bi piranî nederbasdar e.", "Hûn pereyê saetên zêde didin min, an ez dikarim li şûna wan dema vala bistînim?"]
+    "plan-holle": ["Sibê ji bo berfê rojeke mezin e. Ji Frau Holle re planeke baş lazim e. Dîsa pê re biaxivin.", "Di zêdetirî 9 saetan de 45 deqe navber mecbûrî ye. Mirov dikare wê parve bike, her beş herî kêm 15 deqe ye. Qet ji 6 saetan zêdetir li pey hev nabe.", "Ez dikarim navbera xwe parve bikim, wek mînak 30 û 15 deqe?"]
+    "mond": ["Şev e. Li jor, li çavdêrxaneya heyvê, hîn ronahî heye. Janek li vir dixebite. Jê re çayê bibin û halê wî bipirsin.", "Kesê ku bi rêkûpêk bi şev dixebite, mafê wî li ser telafiyê heye: rojên vala yên bi meaş an zêdeya meaş.", "Ez ji bo karê şevê çi telafiyê distînim?"]
+    "sonntag": ["Yekşem li ser banê tavê. Kofi rojê dibiriqîne. Germa wî ye û ne kêfxweş xuya dike.", "Kesê ku roja yekşemê dixebite, di nav du hefteyan de rojeke bêhnvedanê ya li şûnê distîne. Salê herî kêm 15 yekşem vala ne.", "Ez kengî roja xwe ya vala ji bo yekşemê distînim?"]
+    "plan-fest": ["Li ser banî mêrek bi saeteke pir rast radiweste. Ew ji fermangeha kontrola kar tê û dixwaze plana we ya dawî bibîne.", "Hûn her planê wiha kontrol bikin: 11 saet bêhnvedan heye? Navber têra xwe dirêj e? Di nîvê kar de ye?", "Ez bawer dikim di plana min a şîftan de şaşiyek heye. Em dikarin bi hev re lê binêrin?"]
