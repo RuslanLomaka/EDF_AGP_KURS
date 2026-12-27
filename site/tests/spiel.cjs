@@ -145,6 +145,18 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
       }
       await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
     },
+    /** Directs once with one mistake, then everything right. */
+    regie: async s => {
+      const stelle = (r, o) => feld.locator('.ab-stellung[data-wahl="' + r.was + '-' + o + '"]').click();
+      const [erster, ...rest] = s.regler;
+      for (const r of rest) await stelle(r, r.gut);
+      await stelle(erster, Object.keys(erster.sonst)[0]);
+      await feld.locator('.ab-los').click();
+      await feld.locator('.ab-nochmal').click({ timeout: 6000 });
+      await stelle(erster, erster.gut);
+      await feld.locator('.ab-los').click();
+      await feld.getByRole('button', { name: 'Zum Ergebnis' }).click({ timeout: 6000 });
+    },
     verbinden: async s => {
       for (const [a, b] of s.paare) {
         await feld.locator('.ab-klemme.ab-l').filter({ hasText: a }).first().click();

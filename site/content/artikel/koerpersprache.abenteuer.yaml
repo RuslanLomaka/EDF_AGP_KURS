@@ -1,0 +1,306 @@
+# The game "Film ab! Der Tag ohne Ton" in the lesson koerpersprache: a small film studio loses its sound; one day, four places.
+# Main kind of play: directing (art: regie, assets/abenteuer-regie.js): set eyes, face, hands and distance of an actor, then film.
+# All people and firms are invented. Translations of auftrag, merke and satz: koerpersprache.sprachen.yaml.
+titel: "Film ab! Der Tag ohne Ton"
+einleitung: "Im Filmstudio „Flimmer“ entsteht heute ein Film für neue Mitarbeiterinnen und Mitarbeiter: „Mein erster Tag im Job“. Um 20 Uhr ist Premiere. Aber um 8 Uhr fällt das Mikrofon in das Aquarium. Der Ton ist weg! Jetzt muss alles ohne Worte gehen. Sie sind heute die Regie-Assistenz."
+ende:
+  titel: "Der Film ist ein Erfolg!"
+  ort: "im Filmstudio Flimmer"
+  alle: "Sie haben alle Geheimnisse gefunden. Der Goldfisch bekommt Ihren Namen."
+  spaeter: "Einen Monat später …"
+  epilog:
+    - {szene: gruss, gut: "Rocco begrüßt jetzt alle Menschen kurz und freundlich. Nur seinen Friseur umarmt er noch. Der hat es ihm erlaubt.", sonst: "Rocco übt das Begrüßen weiter. Im Studio tragen jetzt einige Leute Schulterpolster."}
+    - {szene: beschwerde, gut: "Ein Kaufhaus zeigt Ihre Szene mit dem Toaster allen neuen Verkäufern. Der Toaster hat jetzt einen eigenen Fanclub.", sonst: "Die Szene mit dem Toaster läuft jetzt in einer Sendung: „Pannen beim Film“. Der Toaster ist trotzdem stolz."}
+    - {szene: arme, gut: "Linh und Fiete drehen zusammen einen neuen Film. Er spielt am Nordpol. Fiete hat dieses Mal eine Jacke mitgebracht.", sonst: "Linh und Fiete haben sich endlich ausgesprochen. Es ging die ganze Zeit nur um eine Jacke."}
+    - {szene: buehne, gut: "Und Sie, {vorname}? Auf dem Plakat steht jetzt auch Ihr Name. Klein, unten rechts. Aber er steht da!", sonst: "Und Sie, {vorname}? Sie üben Ihre Rede zu Hause vor dem Spiegel. Der Spiegel klatscht schon."}
+    - {aufgaben: 3, gut: "Das Popcorn, das Mikrofon und Roccos Mama: Sie haben allen geholfen. Im Studio heißt der bequemste Stuhl jetzt „{vorname}“."}
+stufen:
+  - {ab: 0, name: "Kabelträger", text: "Jede große Karriere beim Film beginnt mit einem Kabel."}
+  - {ab: 5, name: "Regie-Assistenz", text: "Man versteht Ihre Szenen schon ohne Ton."}
+  - {ab: 11, name: "Regie-Profi", text: "Sie sehen, was ein Blick, eine Hand und ein Schritt zurück sagen."}
+  - {ab: 15, name: "Star am Set", text: "Sie brauchen keine Worte. Aber mit Worten sind Sie auch gut."}
+helden:
+  - {name: "Carla Neumann", vorname: "Carla", anrede: "Frau Neumann", aussehen: {haut: "#f6d5bb", haar: "#a8481f", frisur: lang, hemd: "#0f766e", hose: "#2f3550"}}
+  - {name: "Idris Kaya", vorname: "Idris", anrede: "Herr Kaya", aussehen: {haut: "#d9a878", haar: "#2b2230", frisur: kurz, hemd: "#d97706", hose: "#39406b"}}
+  - {name: "Mirela Popescu", vorname: "Mirela", anrede: "Frau Popescu", aussehen: {haut: "#eebd98", haar: "#4a2a1f", frisur: dutt, brille: true, hemd: "#be185d", hose: "#3e4354"}}
+  - {name: "Tom Adeyemi", vorname: "Tom", anrede: "Herr Adeyemi", aussehen: {haut: "#8b5a3a", haar: "#1f1a24", frisur: kurz, bart: true, hemd: "#2563eb", hose: "#4a3527"}}
+orte:
+  hof:
+    titel: "Der Hof vom Studio Flimmer"
+    wann: "8 Uhr, noch ist alles gut"
+    jahreszeit: herbst
+    wetter: laub
+    start: [2, 9]
+    farben: {fassade: "#8a4b3a"}
+    karte:
+      - "gAggggggggggggggAg"
+      - "ggXXXXXXXXXXXXXXgg"
+      - "gAEfEfEEddEEfEfEgg"
+      - "gLpppppppppppppLgA"
+      - "ggppppppppppppppgg"
+      - "gippp2ppppppppppgg"
+      - "ggpppppppppppppOOg"
+      - "gApppppppp~~pppppg"
+      - "ggpppppppp~~pppppg"
+      - "gpppppppppppppppgA"
+      - "jjjjjjjjjjjjjjjjjj"
+  studio1:
+    titel: "Studio 1: ein Büro aus Pappe"
+    wann: "9 Uhr, die Pflanze ist auch aus Pappe"
+    start: [1, 7]
+    farben: {wand: "#8fa3b5", mauer: "#26293a", boden: "#a9a4b8"}
+    karte:
+      - "##################"
+      - "#WFWWUWWFWWWWNWWW#"
+      - "#P..MM.....RR...l#"
+      - "#................#"
+      - "#.2..........1...#"
+      - "#................#"
+      - "#.........S......#"
+      - "#..............u.#"
+      - "#................#"
+      - "########D#########"
+  studio2:
+    titel: "Studio 2: ein Laden, in dem man nichts kaufen kann"
+    wann: "13 Uhr, nach der Suppe"
+    start: [8, 9]
+    farben: {wand: "#d8b46a", mauer: "#3a2430", boden: "#c9a878"}
+    karte:
+      - "####################"
+      - "#WWWWNWWWWWWUWWWWWW#"
+      - "#RR.RR.RR.....m..mP#"
+      - "#..................#"
+      - "#ccc...........1...#"
+      - "#..................#"
+      - "#......2...........#"
+      - "#..O............kk.#"
+      - "#..................#"
+      - "#..................#"
+      - "########D###########"
+  kino:
+    titel: "Das Kino „Lichtblick“"
+    wann: "20 Uhr, alle Plätze sind besetzt"
+    start: [2, 8]
+    farben: {leinwand: true, wand: "#7f1d2e", mauer: "#2a1420", boden: "#6d4a5a"}
+    karte:
+      - "######################"
+      - "#WWWWWWwwwwwwwwWWWWWW#"
+      - "#P2................2P#"
+      - "#....................#"
+      - "#.................VV.#"
+      - "#..SSSSSS.SSSSSS.....#"
+      - "#....................#"
+      - "#..SSSSSS.SSSSSS..ccc#"
+      - "#....................#"
+      - "###D##################"
+personen:
+  - {id: renate, name: "Renate Donner", rolle: "Regisseurin, braucht kein Mikrofon", ort: hof, steht: [8, 4], treff: [7, 4], blick: links, aussehen: {haut: "#f1c9a5", haar: "#d1d5db", frisur: locken, hemd: "#b91c1c", hose: "#1f2937"}, nebenbei: ["„RUHE BITTE!“, ruft Renate. Es war schon ruhig. „Danke“, sagt sie.", "„Mein erster Film war drei Minuten lang“, sagt Renate. „Zwei Minuten davon war der Deckel auf der Kamera.“"]}
+  - {id: grace, name: "Grace Mensah", rolle: "baut die Requisiten", ort: hof, steht: [12, 6], treff: [11, 6], blick: links, aussehen: {haut: "#7a4a2f", haar: "#1f1a24", frisur: dutt, hemd: "#facc15", hose: "#1d4ed8"}, nebenbei: ["„Der Apfel ist aus Holz“, sagt Grace. „Rocco hat trotzdem hineingebissen. Zweimal.“", "„Ich kann alles aus Pappe bauen“, sagt Grace. „Nur mein Auto nicht. Das habe ich gemerkt, als es geregnet hat.“"]}
+  - {id: rocco, name: "Rocco Vitale", rolle: "Schauspieler, übertreibt gern", ort: studio1, steht: [6, 5], treff: [5, 5], blick: rechts, aussehen: {haut: "#e2b48c", haar: "#1f1a24", frisur: kurz, hemd: "#ffffff", hose: "#312e81", jacke: "#7c3aed"}, nebenbei: ["„Ich kann mit einer einzigen Augenbraue weinen“, sagt Rocco. Er zeigt es. Es sieht nach Zahnschmerzen aus.", "„Weniger ist mehr“, sagt Rocco. „Und wie viel mehr ist dann erst mehr?“"]}
+  - {id: esra, name: "Esra Yıldız", rolle: "Schauspielerin, spielt alle anderen Rollen", ort: studio1, steht: [9, 5], treff: [10, 5], blick: links, aussehen: {haut: "#eebd98", haar: "#5a2e1a", frisur: lang, hemd: "#0ea5e9", hose: "#334155"}, nebenbei: ["„Heute spiele ich eine Chefin, eine Kundin und eine Tür“, sagt Esra. „Die Tür ist die schwerste Rolle.“", "„Ich kann auf Kommando wütend werden“, sagt Esra. „Ich denke dann an kalte Pommes.“"]}
+  - {id: kurz, name: "Justus Kurz", rolle: "Produzent, bezahlt den Film", ort: studio1, steht: [14, 6], treff: [13, 6], blick: links, aussehen: {haut: "#f3cdb4", haar: "#a8642c", frisur: glatze, brille: true, hemd: "#475569", hose: "#1f2937"}, nebenbei: ["„Zeit ist Geld“, sagt Herr Kurz. „Und Popcorn ist auch Geld. Fragen Sie nicht, wie viel.“", "Herr Kurz lächelt. Es dauert ungefähr eine halbe Sekunde. Bei ihm ist das sehr lang."]}
+  - {id: linh, name: "Linh Pham", rolle: "Kamerafrau", ort: studio2, steht: [14, 5], treff: [13, 5], blick: links, aussehen: {haut: "#f0cfa6", haar: "#1f1a24", frisur: kurz, hemd: "#16a34a", hose: "#27272a"}, nebenbei: ["„Die Kamera sieht alles“, sagt Linh. „Auch den Spinat zwischen Roccos Zähnen.“", "„Ich filme seit zwanzig Jahren Menschen“, sagt Linh. „Am ehrlichsten sind die Füße. Sagt man. Stimmt aber auch nicht.“"]}
+  - {id: fiete, name: "Fiete Petersen", rolle: "Tontechniker ohne Ton", ort: studio2, steht: [15, 3], treff: [14, 3], blick: rechts, aussehen: {haut: "#f3cdb4", haar: "#e0b04c", frisur: kurz, bart: true, hemd: "#1e40af", hose: "#57534e"}, nebenbei: ["„Der Goldfisch hat jetzt das beste Mikrofon der Stadt“, sagt Fiete. „Er blubbert sehr deutlich.“", "„Moin“, sagt Fiete. Mehr sagt er nicht. Es ist alles gesagt."]}
+  - {id: frieda, name: "Frieda", rolle: "Fietes Tochter, 6 Jahre, spielt ein Kind", ort: studio2, steht: [10, 5], treff: [11, 5], blick: links, aussehen: {klein: true, haut: "#f6d5bb", haar: "#e0b04c", frisur: lang, hemd: "#f472b6", hose: "#7c3aed"}, nebenbei: ["„Ich spiele ein Kind“, sagt Frieda. „Dafür habe ich sechs Jahre geübt.“", "„Können Sie auch schielen?“, fragt Frieda. Sie kann es sehr gut."]}
+  - {id: broesel, name: "Herr Brösel", rolle: "macht seit 40 Jahren Popcorn", ort: kino, steht: [18, 6], treff: [17, 6], blick: links, aussehen: {haut: "#eebd98", haar: "#f3f4f6", frisur: glatze, bart: true, hemd: "#dc2626", hose: "#1f2937"}, nebenbei: ["„Süß oder salzig?“, fragt Herr Brösel. „An dieser Frage sind schon Ehen kaputtgegangen.“", "„Früher waren alle Filme ohne Ton“, sagt Herr Brösel. „Nur das Popcorn war laut.“"]}
+  - {id: dimitar, name: "Dimitar Petrov", rolle: "Filmkritiker aus Sofia", ort: kino, steht: [9, 6], treff: [8, 6], blick: links, aussehen: {haut: "#e8bd93", haar: "#6b7280", frisur: kurz, brille: true, hemd: "#111827", hose: "#374151"}, nebenbei: ["„Ich habe 3.000 Filme gesehen“, sagt Herr Petrov. „Bei 2.000 davon war ich wach.“", "„Ein guter Film braucht drei Dinge“, sagt Herr Petrov. „Leider vergesse ich immer das zweite.“"]}
+nebenaufgaben:
+  - id: post
+    von: grace
+    an: rocco
+    titel: "Post für Rocco"
+    bitte: "„Hier ist ein Brief für Rocco“, sagt Grace. „Er riecht nach Tomatensoße. Bringen Sie ihn zu ihm? Er ist in Studio 1.“"
+    wartet: "„Rocco ist in Studio 1“, sagt Grace. „Sie hören ihn schon von Weitem.“"
+    ding: "Ein Brief für Rocco"
+    bild: brief
+    dank: "Rocco liest den Brief. „Von meiner Mama!“, ruft er. „Sie schreibt: ‚Steh gerade!‘“ Er steht sofort drei Zentimeter höher."
+  - id: klammer
+    von: fiete
+    titel: "Das nasse Mikrofon"
+    bitte: "„Das Mikrofon ist fast trocken“, sagt Fiete. „Mir fehlt nur eine Büroklammer für den Kontakt. Hier irgendwo liegt eine. Dann haben wir heute Abend wieder Ton!“"
+    wartet: "„Klein, aus Metall, glänzt“, sagt Fiete. „Also die Klammer, nicht ich.“"
+    ding: "Eine Büroklammer"
+    bild: klammer
+    bei: [6, 8]
+    fund: "Da liegt eine Büroklammer. Sie glänzt. Bringen Sie Fiete die Klammer."
+    dank: "Fiete biegt die Klammer zurecht. Knack! Aus dem Lautsprecher kommt: „Blubb.“ – „Es geht wieder!“, ruft Fiete."
+  - id: schluessel
+    von: broesel
+    titel: "Der Popcorn-Schlüssel"
+    bitte: "„Eine Katastrophe!“, sagt Herr Brösel. „Der Schlüssel für die Popcorn-Maschine ist weg. Kino ohne Popcorn, das ist wie Suppe ohne Teller.“"
+    wartet: "„Ich war heute nur ganz vorn, bei der Leinwand“, sagt Herr Brösel."
+    ding: "Ein kleiner Schlüssel"
+    bild: schluessel
+    bei: [17, 3]
+    fund: "Ein kleiner Schlüssel. Er klebt ein bisschen und riecht nach Karamell. Bringen Sie ihn Herrn Brösel."
+    dank: "Klick! Es macht „plopp“ und dann „ploppploppplopp“. Herr Brösel hat Tränen in den Augen. „Die erste Tüte ist für Sie!“"
+entdeckungen:
+  - {ort: hof, bei: [5, 5], name: "Der Scheinwerfer", text: "Darauf steht: „Nicht hineinschauen!“ Daneben hat jemand geschrieben: „Zu spät.“"}
+  - {ort: hof, bei: [11, 7], name: "Das Wasser", text: "Hier wohnt der Goldfisch, wenn er Urlaub vom Aquarium hat. Er schaut Sie an. Er blinzelt nie. Fische können das nicht."}
+  - {ort: studio1, bei: [4, 2], name: "Der Computer", text: "Der Computer ist auf den Bildschirm nur aufgemalt. Er ist trotzdem schneller als der in der Buchhaltung."}
+  - {ort: studio1, bei: [1, 2], name: "Die Pflanze", text: "Die Pflanze ist aus Pappe. Jemand gießt sie jeden Tag. Sie wird langsam weich."}
+  - {ort: studio2, bei: [14, 2], name: "Der Schneemann", text: "Hier steht noch die Kulisse vom Nordpol. Die Windmaschine ist an. Brrr!"}
+  - {ort: studio2, bei: [1, 4], name: "Die Kasse", text: "In der Kasse liegt Geld aus Schokolade. Es fehlen 40 Euro. Frieda hat einen braunen Mund."}
+  - {ort: kino, bei: [19, 4], name: "Der Automat", text: "Der Automat hat nur eine Sorte: „Überraschung“. Die Überraschung ist immer Wasser."}
+szenen:
+  - id: ton
+    bei: renate
+    uhr: "8:00"
+    auftrag: "Auf dem Hof steht die Regisseurin Renate Donner. Sie sieht nicht glücklich aus. Sprechen Sie mit ihr."
+    text: "„{anrede}! Der Ton ist weg!“, ruft Renate. „Das Mikrofon liegt im Aquarium, und der Goldfisch gibt es nicht zurück. Heute Abend ist Premiere!\nWie soll ein Film ohne Worte zeigen, was die Leute denken?“"
+    antworten:
+      - {punkte: 2, text: "Mit Gesicht, Blick, Händen, Haltung und Abstand. Das versteht man auch ohne Ton.", wirkung: "„GENIAL!“, ruft Renate. Drei Tauben fliegen weg. „Ein Stummfilm! So wie früher! Sie führen Regie, und ich rufe laut!“"}
+      - {punkte: 1, text: "Wir schreiben alles, was sie sagen, groß auf Schilder.", wirkung: "„Ein paar Schilder sind gut“, sagt Renate. „Aber neunzig Minuten nur Schilder? Das ist kein Film. Das ist ein Parkplatz.“"}
+      - {punkte: 0, text: "Das geht nicht. Ohne Worte versteht man gar nichts.", wirkung: "Renate sagt nichts. Sie verdreht die Augen, holt tief Luft und zeigt auf den Himmel. „Haben Sie mich verstanden?“, fragt sie dann. Ja. Sehr gut sogar."}
+    tipp: "Womit sprechen wir ohne Worte? Lesen Sie die Abschnitte 1 und 2."
+    merke: "Wir sprechen immer auch mit dem Körper: mit Gesicht, Blick, Händen, Haltung und Abstand."
+    satz: "Man sieht, dass sie sich ärgert."
+  - id: gruss
+    ort: studio1
+    bei: renate
+    uhr: "9:00"
+    treff: [12, 5]
+    plaetze: {renate: [13, 5], kurz: [16, 6]}
+    auftrag: "In Studio 1 steht ein Büro aus Pappe. Rocco spielt einen Bewerber. Gehen Sie zu Renate."
+    text: "„Szene eins!“, ruft Renate. „Rocco kommt zum Vorstellungsgespräch. Esra spielt die Chefin und streckt ihm die Hand entgegen.“\n„Ich werfe mich vor ihr auf den Boden!“, sagt Rocco. – „Nein“, sagen alle."
+    art: regie
+    frage: "Rocco soll freundlich und sicher wirken. Stellen Sie seine Körpersprache ein. Links steht Rocco, rechts die Chefin."
+    kulisse: buero
+    spielt: rocco
+    partner: esra
+    mimik: laecheln
+    titel: "„Guten Tag, ich bin Rocco Vitale.“"
+    regler:
+      - {was: blick, gut: an, darum: "Die Chefin merkt: Er meint mich.", sonst: {boden: "Die Chefin schaut auch auf den Boden. Hat er etwas verloren?", starr: "Er blinzelt nicht. Die Chefin denkt an den Goldfisch und geht einen Schritt zurück."}}
+      - {was: gesicht, gut: laecheln, darum: "Ein echtes Lächeln versteht man fast überall.", sonst: {breit: "Zu viel! Die Chefin glaubt, er will ihr Zahnpasta verkaufen.", genervt: "Die Chefin fragt sich, ob sie zu spät kommt. Oder er. Oder die Stelle."}}
+      - {was: haende, gut: geben, darum: "Kurz und fest. Sie streckt die Hand aus, er nimmt sie.", sonst: {tasche: "Ihre Hand wartet in der Luft. Und wartet. Das ist peinlich für beide.", schulter: "Außer dem Händedruck ist im Job keine Berührung üblich. Esra schaut sehr lange auf ihre Schulter."}}
+      - {was: abstand, gut: arm, darum: "Eine Armlänge: nah genug für die Hand, weit genug für die Ruhe.", sonst: {nah: "Er steht fast in ihren Schuhen. Sie riecht, was er gefrühstückt hat.", weit: "Von dort ist es kein Gruß. Von dort ist es ein Winken im Nebel."}}
+    wirkung:
+      - "„Wir nehmen die Szene für den Film ‚Was man nie tun darf‘“, sagt Renate. Rocco verbeugt sich trotzdem."
+      - "„Es hat gedauert“, sagt Renate. „Aber jetzt würde ich ihn einstellen. Für einen halben Tag.“"
+      - "„WUNDERBAR!“, ruft Renate. „So ruhig habe ich Rocco noch nie gesehen. Ist er krank?“"
+    tipp: "Wie begrüßt man sich im Job? Lesen Sie Abschnitt 4."
+    merke: "Anschauen, lächeln, kurz die Hand geben, eine Armlänge Abstand: So wirkt die Begrüßung sicher und freundlich."
+    satz: "Guten Tag, ich bin Rocco Vitale."
+  - id: hand
+    ort: studio1
+    bei: kurz
+    uhr: "11:00"
+    plaetze: {renate: [13, 3]}
+    auftrag: "Herr Kurz bezahlt den Film. Er ist gerade gekommen. Begrüßen Sie ihn."
+    text: "Sie strecken die Hand aus. Herr Kurz lächelt kurz, aber seine Hände bleiben, wo sie sind.\n„Entschuldigung“, sagt er. „Ich gebe aus persönlichen Gründen niemandem die Hand.“"
+    antworten:
+      - {punkte: 2, text: "(anschauen, lächeln) Kein Problem. Schön, Sie kennenzulernen!", wirkung: "Herr Kurz nickt froh. „Das sagen die wenigsten so nett“, sagt er. „Letzte Woche hat mir jemand stattdessen den Ellbogen geschüttelt. Mit beiden Händen.“"}
+      - {punkte: 1, text: "(Hand schnell wegziehen, auf den Boden schauen) Oh. Ähm. Ja.", wirkung: "Beide schauen auf den Boden. Es ist ein schöner Boden. Nach zehn Sekunden kennen Sie ihn sehr gut."}
+      - {punkte: 0, text: "(seine Hand nehmen) Ach was, ich beiße nicht!", wirkung: "Herr Kurz zieht die Hand zurück. „Ich auch nicht“, sagt er. „Aber ich bezahle hier alles.“ Es wird sehr still."}
+    tipp: "Was tut man, wenn jemand keine Hand gibt? Lesen Sie Abschnitt 4."
+    merke: "Nicht alle geben die Hand. Das ist in Ordnung. Dann zählen Blick, Lächeln und ein freundlicher Satz."
+    satz: "Schön, Sie kennenzulernen."
+  - id: beschwerde
+    ort: studio2
+    bei: renate
+    uhr: "13:00"
+    treff: [6, 5]
+    plaetze: {renate: [5, 5], rocco: [3, 6], esra: [8, 4]}
+    auftrag: "In Studio 2 steht ein Laden. Rocco spielt den Verkäufer, Esra eine wütende Kundin. Gehen Sie zu Renate."
+    text: "„Der Toaster der Kundin hat das Brot nicht getoastet, sondern geworfen“, erklärt Renate. „Bis zum Nachbarn!“\nEsra denkt an kalte Pommes. Sie sieht sofort sehr böse aus."
+    art: regie
+    frage: "Die Kundin beschwert sich laut. Rocco soll sie beruhigen, ohne ein Wort. Was macht sein Körper?"
+    kulisse: laden
+    spielt: rocco
+    partner: esra
+    mimik: genervt
+    titel: "„Ich verstehe, dass Sie sich ärgern.\nIch kümmere mich darum.“"
+    regler:
+      - {was: blick, gut: an, darum: "Die Kundin merkt: Er hört mir zu.", sonst: {weg: "Er schaut zur Uhr. Die Kundin schaut jetzt auch zur Uhr. Und dann noch böser.", starr: "Zwei Menschen starren sich an. Das ist keine Beratung, das ist ein Western."}}
+      - {was: gesicht, gut: ernst, darum: "Ruhig und ernst heißt hier: Ich nehme Ihr Problem ernst.", sonst: {breit: "Die Kundin glaubt, er lacht über sie. Der Toaster fliegt fast ein zweites Mal.", genervt: "Jetzt sind zwei Leute genervt. Einer war schon genug."}}
+      - {was: haende, gut: offen, darum: "Ruhige, sichtbare Hände wirken offen.", sonst: {arme: "Verschränkte Arme und ein Streit: Das wirkt zusammen wie eine Wand.", zeigen: "Mit dem Finger auf Menschen zeigen? Die Kundin zeigt zurück. Mit dem Toaster."}}
+      - {was: abstand, gut: arm, darum: "Genug Platz für beide. Und für den Toaster.", sonst: {nah: "Wer wütend ist, braucht Platz. Zu nah wirkt wie eine Drohung.", weit: "Er steht hinter den Nudeln. Die Kundin spricht jetzt mit den Nudeln."}}
+    wirkung:
+      - "Esra ist jetzt wirklich wütend. „Das war nicht gespielt“, sagt sie. Grace versteckt den Toaster."
+      - "„Beim zweiten Blick ganz gut“, sagt Renate. „Der Toaster war aber die ganze Zeit besser.“"
+      - "„PERFEKT!“, ruft Renate. Esra lächelt. „Ich würde bei ihm sogar einen zweiten Toaster kaufen“, sagt sie."
+    tipp: "Was hilft, wenn jemand verärgert ist? Lesen Sie Abschnitt 6."
+    merke: "Bei einer Beschwerde: anschauen, ernst und ruhig bleiben, Hände sichtbar, Abstand halten. Nicht breit lächeln."
+    satz: "Ich verstehe, dass Sie sich ärgern."
+  - id: arme
+    bei: linh
+    uhr: "14:30"
+    plaetze: {renate: [5, 5], rocco: [3, 6], esra: [8, 4]}
+    auftrag: "Die Kamerafrau Linh ist beleidigt. Gehen Sie zu ihr und fragen Sie, was los ist."
+    text: "„Sehen Sie Fiete?“, flüstert Linh. „Ich habe ihm meine Idee für den nächsten Film erzählt. Und er? Verschränkt die Arme!\nDas steht in jedem Buch: Arme verschränkt, das heißt Nein. Er hasst meine Idee!“"
+    antworten:
+      - {punkte: 2, text: "Vielleicht ist ihm nur kalt. Ein Signal allein beweist nichts. Fragen Sie ihn doch!", wirkung: "Linh geht hinüber. Dann lacht sie laut. Fiete steht seit einer Stunde vor der Windmaschine, in der Kulisse „Nordpol“. „Die Idee ist t-t-toll“, sagt er."}
+      - {punkte: 1, text: "Schauen Sie einfach nicht hin. Dann ärgern Sie sich nicht.", wirkung: "Linh schaut nicht hin. Das ist schwer für eine Kamerafrau. Fiete denkt jetzt, sie ist böse auf ihn. Er friert außerdem."}
+      - {punkte: 0, text: "Ja, das ist klar. Verschränkte Arme bedeuten immer Ablehnung.", wirkung: "Linh wirft ihre Idee in den Papierkorb. „Moin, war das der Film mit den Pinguinen?“, ruft Fiete. „Den f-f-finde ich super!“"}
+    tipp: "Was bedeuten verschränkte Arme? Lesen Sie Abschnitt 9."
+    merke: "Ein einzelnes Signal beweist nichts. Schauen Sie auf die Situation, und fragen Sie nach."
+    satz: "Ist alles in Ordnung?"
+  - id: kind
+    ort: studio2
+    bei: renate
+    uhr: "16:00"
+    treff: [6, 5]
+    plaetze: {renate: [5, 5], rocco: [8, 5], esra: [3, 6]}
+    auftrag: "Die nächste Szene ist wichtig: Ein Kind hat im Laden seine Mutter verloren. Gehen Sie zu Renate."
+    text: "„Frieda sucht im Laden ihre Mama“, sagt Renate. „Rocco ist der Verkäufer. Er soll ihr Mut machen.“\n„Ich bin eins neunzig“, sagt Rocco. „Von hier oben sieht sie aus wie ein Radiergummi.“"
+    art: regie
+    frage: "Wie spricht Rocco mit einem Kind, das Angst hat? Stellen Sie ihn richtig ein."
+    kulisse: laden
+    spielt: rocco
+    partner: frieda
+    mimik: ernst
+    titel: "„Hallo! Wir finden deine Mama zusammen.“"
+    regler:
+      - {was: haltung, gut: hocke, darum: "Jetzt sind die Augen fast gleich hoch. Das heißt: auf Augenhöhe.", sonst: {aufrecht: "Frieda sieht nur Knie. Es sind freundliche Knie, aber trotzdem.", beugen: "Von oben kommt ein großes Gesicht. Frieda findet, so sehen Dinosaurier aus."}}
+      - {was: gesicht, gut: laecheln, darum: "Ein ruhiges Lächeln nimmt die Angst.", sonst: {genervt: "Frieda denkt: Er ist böse auf mich. Ihre Unterlippe zittert.", breit: "So viele Zähne! Frieda sucht jetzt zwei Dinge: ihre Mama und den Ausgang."}}
+      - {was: haende, gut: offen, darum: "Hände sichtbar und ruhig. So wirkt er sicher und freundlich.", sonst: {handy: "Er schaut Videos? Jetzt? Frieda möchte lieber mit der Kasse sprechen.", arme: "Frieda verschränkt auch die Arme. Jetzt sind es zwei, die nicht sprechen."}}
+      - {was: abstand, gut: arm, darum: "Nicht zu nah. Er ist ja ein Fremder für sie.", sonst: {nah: "Ein fremder Mann, so nah: Das macht einem Kind Angst.", weit: "Er ruft von den Dosen herüber. Frieda winkt den Dosen."}}
+    wirkung:
+      - "Frieda hat ihre Mama allein gefunden. Und Rocco auch. Er stand weinend bei den Dosen."
+      - "„Am Ende war es gut“, sagt Frieda streng. „Üben Sie noch ein bisschen.“"
+      - "Frieda gibt Rocco einen Aufkleber. „Sie dürfen auch mein Verkäufer sein“, sagt sie."
+    tipp: "Was heißt „auf Augenhöhe“? Lesen Sie Abschnitt 7."
+    merke: "Mit Kindern und mit Menschen im Rollstuhl spricht man auf Augenhöhe: in die Hocke gehen oder sich hinsetzen."
+    satz: "Kann ich dir helfen?"
+  - id: kritiker
+    ort: kino
+    bei: dimitar
+    uhr: "20:00"
+    plaetze: {renate: [11, 6], kurz: [12, 3], rocco: [7, 4], esra: [4, 3], linh: [6, 3], fiete: [15, 4]}
+    auftrag: "Premiere im Kino „Lichtblick“! Der Film ist zu Ende. Fragen Sie den Kritiker Herrn Petrov, wie es war."
+    text: "„Herr Petrov, hat Ihnen der Film gefallen?“, fragen Sie.\nHerr Petrov sagt nichts. Er wiegt langsam den Kopf, nach links und nach rechts. Renate wird weiß wie Popcorn."
+    antworten:
+      - {punkte: 2, text: "Heißt das Ja? In Bulgarien wiegt man dabei doch den Kopf.", wirkung: "„Natürlich heißt das Ja!“, ruft Herr Petrov. „Fünf Sterne! Endlich fragt mal jemand. Letztes Jahr hat ein Regisseur deshalb seinen Beruf gewechselt.“"}
+      - {punkte: 1, text: "Was hat Ihnen denn nicht gefallen?", wirkung: "„Nicht gefallen?“, fragt Herr Petrov. „Aber ich sage doch die ganze Zeit Ja!“ Er wiegt den Kopf noch deutlicher. Jetzt ist allen ein bisschen schwindelig."}
+      - {punkte: 0, text: "Oh nein! Renate, er findet ihn schrecklich!", wirkung: "Renate fällt in Ohnmacht. Sehr laut. Herr Petrov ist erschrocken: „Aber ich gebe doch fünf Sterne!“"}
+    tipp: "Was bedeutet das Wiegen des Kopfes in Bulgarien? Lesen Sie Abschnitt 8."
+    merke: "Gesten bedeuten nicht überall dasselbe. In Bulgarien heißt ein Wiegen des Kopfes „Ja“. Fragen Sie freundlich nach."
+    satz: "Habe ich Sie richtig verstanden?"
+  - id: buehne
+    ort: kino
+    bei: renate
+    uhr: "21:00"
+    treff: [10, 3]
+    plaetze: {renate: [9, 3], kurz: [12, 3], dimitar: [13, 6], rocco: [7, 4], esra: [4, 3], linh: [6, 3], fiete: [15, 4]}
+    auftrag: "Herr Kurz möchte mit Ihnen sprechen, vor allen Leuten auf der Bühne. Fiete hat wieder Ton! Gehen Sie zu Renate nach vorn."
+    text: "„Herr Kurz sucht jemanden für das ganze Jahr“, flüstert Renate. Bei ihr hören es auch die Leute in der letzten Reihe.\n„Jetzt sind Sie selbst dran, {anrede}! Und denken Sie daran, wen Sie vor sich haben!“"
+    art: regie
+    frage: "Jetzt stehen Sie selbst auf der Bühne, links im Bild. Herr Kurz wartet auf Sie, und Linh filmt natürlich mit. Wie zeigen Sie: Ich möchte diese Stelle?"
+    kulisse: buehne
+    partner: kurz
+    mimik: ernst
+    titel: "„Vielen Dank, Herr Kurz.\nIch freue mich sehr auf die Arbeit.“"
+    regler:
+      - {was: blick, gut: an, darum: "Sie schauen Herrn Kurz an. Er fühlt sich ernst genommen.", sonst: {boden: "Worte sagen „Ich freue mich“, der Blick sagt „Wo ist der Ausgang?“.", weg: "Sie schauen zum Popcorn. Das ist verständlich, aber nicht höflich."}}
+      - {was: gesicht, gut: laecheln, darum: "Worte und Gesicht passen zusammen. Darum glaubt man Ihnen.", sonst: {genervt: "„Ich freue mich“, und dann dieses Gesicht? Das passt nicht zusammen.", ernst: "Beim Streit war „ernst“ richtig. Wer sich freut, darf lächeln."}}
+      - {was: haende, gut: offen, darum: "Richtig gemerkt! Herr Kurz gibt niemandem die Hand. Ihre Hände bleiben ruhig und sichtbar.", sonst: {geben: "Oje! Herr Kurz gibt aus persönlichen Gründen niemandem die Hand. Das hat er Ihnen um 11 Uhr gesagt.", tasche: "Die Hände sind weg. Das Publikum fragt sich, was Sie in der Tasche haben. Popcorn?"}}
+      - {was: haltung, gut: aufrecht, darum: "Beide Füße fest am Boden, Schultern locker. Das gibt Ruhe, auch innen.", sonst: {krumm: "Sie sehen aus, als hätten Sie den ganzen Film allein getragen. Mit Kamera.", beugen: "Eine tiefe Verbeugung? Schön. Aber Herr Kurz spricht jetzt mit Ihren Haaren."}}
+      - {was: stimme, gut: ruhig, darum: "Ruhig, deutlich und mit Pausen. Der Ton ist wieder da, und wie!", sonst: {laut: "Renate ist begeistert. Alle anderen halten sich die Ohren zu.", leise: "Das Publikum hört nur das Popcorn. Und das Popcorn sagt nichts Nettes."}}
+    wirkung:
+      - "„Kommen Sie morgen noch einmal in mein Büro“, sagt Herr Kurz. „Dann üben wir. Ich war auch einmal sehr nervös. 1998.“"
+      - "„Zuerst habe ich gezweifelt“, sagt Herr Kurz. „Aber am Ende war es klar. Willkommen!“"
+      - "Herr Kurz lächelt. Eine ganze Sekunde lang! „Willkommen im Team“, sagt er. Das ganze Kino klatscht. Frieda pfeift."
+    tipp: "Wie wirken Sie sicher? Lesen Sie die Abschnitte 2 und 5. Und wer gibt niemandem die Hand?"
+    merke: "Worte und Körper passen zusammen: anschauen, lächeln, aufrecht stehen, ruhige Hände, ruhige Stimme."
+    satz: "Ich freue mich sehr auf die Arbeit."

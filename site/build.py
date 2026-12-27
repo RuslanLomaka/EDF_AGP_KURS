@@ -326,8 +326,12 @@ def karten_html(path, d):
 # i bench, m snowman, r slide (two tiles), ~ pond. Inside: N notice board, l lockers, x fuse box, d closed door, V vending
 # machine, q machine, u cable drum, k toys, e work bench, G globe, y school cone.
 # Fairy tale: _ stone floor, o wooden bridge, I wall with a torch, J forge, n toadstool, Y heap of forms. Circus: * sawdust ring. Detective story: O pile of parcels.
+# Film studio: 1 film camera, 2 spotlight.
 BEGEHBAR = ".,:_*pgDhvao"
-KACHELN = set(BEGEHBAR + "s#WFUwTcMStKQBRPCHbALkeGyEfdZXzjimr~NlxVquIJnYO0")
+KACHELN = set(BEGEHBAR + "s#WFUwTcMStKQBRPCHbALkeGyEfdZXzjimr~NlxVquIJnYO012")
+REGIE = {"blick": {"an", "boden", "weg", "starr"}, "gesicht": {"laecheln", "ernst", "breit", "genervt"}, "haltung": {"aufrecht", "krumm", "hocke", "beugen"},
+         "haende": {"offen", "geben", "tasche", "arme", "handy", "schulter", "zeigen"}, "abstand": {"arm", "nah", "weit"},
+         "stimme": {"ruhig", "laut", "leise"}}  # settings of an actor; words and drawings: abenteuer-regie.js, pose() in abenteuer-bilder.js
 KRAEFTE = ("mut", "geduld", "ordnung")
 FRISUREN = {"kurz", "lang", "locken", "dutt", "glatze", "tuch"}
 DINGE = set("handschuh stifte radierer schokolade seil ball kaffee hammer brokkoli brief buch schluessel ordner stempel mond sonne muenzen urkunde helm gruppe paket handy lupe klammer".split())  # abenteuer-bilder.js
@@ -486,7 +490,22 @@ def aufgabe_pruefen(s, wo, txt, ort, fail, gemeinsam=None):
         else:
             txt(s.get("fertig"), f"{wo}: 'fertig'")
         return lesen + [f"Bleibt draußen: {f['text']} – {f['grund']}" for f in s["keller"]]
-    fail(f"{wo}: unknown 'art' (sammeln, fangen, verbinden, verteidigen, wuerfeln, akte, programm, graben)")
+    if s["art"] == "regie":  # a silent film: set the body language of an actor, film it, see what the other person understood
+        if s.get("kulisse") not in ("buero", "laden", "buehne"):
+            fail(f"{wo}: 'kulisse' must be buero, laden or buehne")
+        if s.get("mimik", "ernst") not in REGIE["gesicht"]:
+            fail(f"{wo}: 'mimik' (face of the partner) must be one of {', '.join(sorted(REGIE['gesicht']))}")
+        txt(s.get("titel"), f"{wo}: 'titel' (the card of the silent film)")
+        lesen = []
+        for r in paarliste("regler", 3, 6):
+            sonst = r.get("sonst")
+            if r.get("was") not in REGIE or not isinstance(sonst, dict) or len(sonst) != 2 or len({r.get("gut"), *sonst} & REGIE[r["was"]]) != 3:
+                fail(f"{wo}: every one of the 'regler' needs was ({', '.join(REGIE)}), gut (the right option) and sonst (two other options with their reason)")
+            for t in (r.get("darum"), *sonst.values()):
+                txt(t, f"{wo}: regler: {r['was']}: a reason")
+            lesen.append(f"{r['was'].replace('haende', 'Hände').capitalize()}: {r['darum']}")
+        return lesen + [f"Im Film steht: {s['titel']}"]
+    fail(f"{wo}: unknown 'art' (sammeln, fangen, verbinden, verteidigen, wuerfeln, akte, programm, graben, regie)")
 
 
 def abenteuer_html(path, block, vorleser=None):
@@ -634,6 +653,8 @@ def abenteuer_html(path, block, vorleser=None):
         if "knopf" in s:
             txt(s["knopf"], f"{wo}: 'knopf'")
         if "art" in s:  # a task instead of a talk
+            if s["art"] == "regie" and (s.get("partner") not in personen or s.get("spielt", s["bei"]) not in personen):
+                fail(quelle, f"{wo}: 'partner' (and 'spielt', if somebody else than the learner acts) must be one of {', '.join(personen)}")
             s["lesen"] = aufgabe_pruefen(s, wo, txt, lambda o, w, frei: ort(o, w, frei, hier), lambda t: fail(quelle, t), d.get("wuerfel" if s["art"] == "wuerfeln" else "verteidigung"))
             if not isinstance(s.get("wirkung"), list) or len(s["wirkung"]) != 3 or not all(isinstance(t, str) and t.strip() for t in s["wirkung"]):
                 fail(quelle, f"{wo}: 'wirkung' needs three reactions: for 0, 1 and 2 points")
@@ -1280,7 +1301,8 @@ def layout(title, active, main, description="", scripts=(), noindex=False, farbe
                    *(["abenteuer-wuerfel.js"] if "&quot;art&quot;:&quot;wuerfeln&quot;" in main else []),
                    *(["abenteuer-akte.js"] if "&quot;art&quot;:&quot;akte&quot;" in main else []),
                    *(["abenteuer-programm.js"] if "&quot;art&quot;:&quot;programm&quot;" in main else []),
-                   *(["abenteuer-graben.js"] if "&quot;art&quot;:&quot;graben&quot;" in main else []), "abenteuer.js")
+                   *(["abenteuer-graben.js"] if "&quot;art&quot;:&quot;graben&quot;" in main else []),
+                   *(["abenteuer-regie.js"] if "&quot;art&quot;:&quot;regie&quot;" in main else []), "abenteuer.js")
     script_tags = "".join(f'<script src="{asset(s)}"></script>'
                           for s in ("kern.js", "hinweis.js", "animation.js", *scripts))
     return f"""<!doctype html>

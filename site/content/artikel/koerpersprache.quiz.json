@@ -9,11 +9,11 @@
           "correct": true
         },
         {
-          "text": "Nach etwa fünf Minuten Gespräch",
+          "text": "In den ersten zwei bis drei Minuten",
           "correct": false
         },
         {
-          "text": "Erst nach dem ersten Arbeitstag",
+          "text": "Erst nach einem längeren Gespräch",
           "correct": false
         }
       ],
@@ -57,11 +57,11 @@
           "correct": true
         },
         {
-          "text": "So nah, dass man flüstern kann",
+          "text": "Etwa 45 Zentimeter, das wirkt persönlich und nett",
           "correct": false
         },
         {
-          "text": "Mindestens fünf Meter",
+          "text": "Mindestens vier Meter, das wirkt höflich",
           "correct": false
         }
       ],
@@ -81,11 +81,11 @@
           "correct": true
         },
         {
-          "text": "Ein Klopfen auf die Schulter",
+          "text": "Ein leichtes Klopfen auf die Schulter als Lob",
           "correct": false
         },
         {
-          "text": "Eine kurze Umarmung am Morgen",
+          "text": "Eine kurze Umarmung, wenn man sich duzt",
           "correct": false
         }
       ],
@@ -105,11 +105,11 @@
           "correct": true
         },
         {
-          "text": "Lang und sehr kräftig, Blick zur Seite",
+          "text": "Fest und lang, damit Sie stark wirken",
           "correct": false
         },
         {
-          "text": "Locker mit zwei Fingern, Blick nach unten",
+          "text": "Ganz weich, damit es höflich wirkt",
           "correct": false
         }
       ],
@@ -125,15 +125,15 @@
       "question": "Sie geben aus religiösen Gründen keine Hand. Was ist eine gute Lösung?",
       "answers": [
         {
-          "text": "Es freundlich sagen und die Person anschauen",
+          "text": "Es kurz und freundlich sagen und die Person anschauen",
           "correct": true
         },
         {
-          "text": "Die Hand einfach übersehen und schweigen",
+          "text": "Nichts sagen und die Hände in die Taschen stecken",
           "correct": false
         },
         {
-          "text": "Das Gespräch lieber absagen",
+          "text": "Nur dieses eine Mal trotzdem die Hand geben",
           "correct": false
         }
       ],
@@ -153,11 +153,11 @@
           "correct": true
         },
         {
-          "text": "Auf das eigene Bild",
+          "text": "Auf das Gesicht der anderen Person",
           "correct": false
         },
         {
-          "text": "Auf die Tastatur",
+          "text": "Auf das eigene Bild, um die Haltung zu prüfen",
           "correct": false
         }
       ],
@@ -177,11 +177,11 @@
           "correct": true
         },
         {
-          "text": "Lauter werden, damit er Sie hört",
+          "text": "Etwas lauter sprechen, damit Sie sicher wirken",
           "correct": false
         },
         {
-          "text": "Breit lächeln und die Arme verschränken",
+          "text": "Näher kommen und viel lächeln",
           "correct": false
         }
       ],
@@ -205,7 +205,7 @@
           "correct": false
         },
         {
-          "text": "Vielleicht",
+          "text": "Ich weiß es nicht",
           "correct": false
         }
       ],
@@ -225,11 +225,11 @@
           "correct": true
         },
         {
-          "text": "Sie lehnt Sie ganz sicher ab",
+          "text": "Sie lehnt Ihre Idee ab",
           "correct": false
         },
         {
-          "text": "Sie sagt gerade nicht die Wahrheit",
+          "text": "Sie sagt nicht die ganze Wahrheit",
           "correct": false
         }
       ],
@@ -249,11 +249,11 @@
           "correct": true
         },
         {
-          "text": "Das ist ein sicheres Zeichen für eine Lüge",
+          "text": "Die Person erfindet gerade etwas",
           "correct": false
         },
         {
-          "text": "Die Person ist sehr müde",
+          "text": "Die Person erinnert sich gerade an etwas",
           "correct": false
         }
       ],
@@ -273,11 +273,11 @@
           "correct": true
         },
         {
-          "text": "Sofort mit „Du“, das ist überall üblich",
+          "text": "Mit „Du“, denn Kollegen duzen sich immer",
           "correct": false
         },
         {
-          "text": "Nur mit dem Nachnamen, ohne Gruß",
+          "text": "Mit „Du“ und dem Nachnamen",
           "correct": false
         }
       ],
