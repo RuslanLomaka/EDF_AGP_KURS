@@ -101,7 +101,7 @@ personen:
   - {id: radek, name: "Radek Novotný", rolle: "Koch, seit einem Jahr im Hotel", ort: kueche, steht: [5, 4], treff: [6, 4], blick: rechts, aussehen: {haut: "#f3cdb4", haar: "#4b3a2f", frisur: glatze, bart: true, hemd: "#f8fafc", hose: "#334155"}, nebenbei: ["„Der Direktor isst Suppe mit der Gabel“, sagt Radek. „Das geht schneller, sagt er. Er hat immer noch Hunger.“"]}
   - {id: wen, name: "Wen Zhang", rolle: "Kellner, seit neun Jahren im Hotel", ort: kueche, steht: [12, 4], treff: [12, 5], blick: unten, aussehen: {haut: "#eec39a", haar: "#1b1720", frisur: kurz, hemd: "#1f2937", hose: "#111827"}, nebenbei: ["„Ich kann elf Teller tragen“, sagt Wen. „Zehn sicher. Der elfte entscheidet selbst.“"]}
   - {id: tilda, name: "Tilda Quast", rolle: "spült und weiß alles", ort: kueche, steht: [16, 4], treff: [16, 5], blick: unten, aussehen: {haut: "#e8bd95", haar: "#9ca3af", frisur: dutt, brille: true, hemd: "#0ea5e9", hose: "#475569"}, nebenbei: ["„Am Teller sehe ich, wie es den Gästen geht“, sagt Tilda. „Zimmer 30 ist verliebt. Er hat nichts gegessen.“"]}
-  - {id: henning, name: "Henning Moor", rolle: "Gärtner, seit drei Jahren im Hotel", ort: garten, steht: [14, 4], treff: [13, 4], blick: links, aussehen: {haut: "#f0c8a8", haar: "#d9a441", frisur: kurz, bart: true, hut: spitz, hemd: "#4d7c0f", hose: "#5d3a22"}, nebenbei: ["„Ich rede mit den Tomaten“, sagt Henning. „Sie werden rot. Ich glaube, sie mögen mich.“"]}
+  - {id: henning, name: "Henning Moor", rolle: "Gärtner, seit drei Jahren im Hotel", ort: garten, steht: [14, 4], treff: [13, 4], blick: links, aussehen: {haut: "#f0c8a8", haar: "#d9a441", frisur: kurz, bart: true, hemd: "#4d7c0f", hose: "#5d3a22"}, nebenbei: ["„Ich rede mit den Tomaten“, sagt Henning. „Sie werden rot. Ich glaube, sie mögen mich.“"]}
   - {id: asha, name: "Asha Verma", rolle: "Bademeisterin am Strand", ort: garten, steht: [18, 9], treff: [17, 9], blick: links, aussehen: {haut: "#b97a50", haar: "#1b1720", frisur: lang, hemd: "#ef4444", hose: "#fbbf24"}, nebenbei: ["„Im April schwimmt hier nur eine Person“, sagt Asha. „Frau Fiorella. Sie singt dabei. Darum schwimmt hier nur eine Person.“"]}
   - {id: juna, name: "Juna", rolle: "macht Ferien, ist acht Jahre alt", ort: garten, steht: [6, 4], treff: [7, 4], blick: rechts, aussehen: {haut: "#7a4e31", haar: "#1b1720", frisur: locken, hemd: "#facc15", hose: "#2563eb", klein: true}, nebenbei: ["„Der Direktor hat meine Sandburg gekündigt“, sagt Juna. „Mündlich! Sie steht noch.“"]}
   - {id: dunja, name: "Dunja Marić", rolle: "Chefin vom Zimmerservice, seit elf Jahren im Hotel", ort: buero, steht: [5, 5], treff: [6, 5], blick: rechts, aussehen: {haut: "#eec3a0", haar: "#6b4a2f", frisur: lang, hemd: "#ec4899", hose: "#334155"}, nebenbei: ["„Ich falte Handtücher zu Schwänen“, sagt Dunja. „Heute wurden es Krokodile. Ich war wütend.“"]}
@@ -137,8 +137,8 @@ nebenaufgaben:
     fund: "Der Ball liegt neben dem Baum. Die Ente sitzt darauf und brütet. Sie gibt ihn nur ungern her. Bringen Sie ihn zu Juna."
     dank: "„Danke! Er darf wieder arbeiten“, sagt Juna. „Eine Kündigung ohne Papier gilt ja nicht. Das weiß doch jeder.“"
 entdeckungen:
-  - {ort: halle, bei: [15, 1], name: "Das Schwarze Brett", text: "„Yoga gegen Eile, jeden Montag, 60 Minuten.“ Der Direktor hat sich eingetragen. Für die ersten fünf Minuten."}
   - {ort: halle, bei: [1, 7], name: "Der Automat", text: "Hier gibt es Zahnbürsten, Schokolade und Entschuldigungskarten. Die Karten sind seit heute früh ausverkauft."}
+  - {ort: halle, bei: [15, 1], name: "Das Schwarze Brett", text: "„Yoga gegen Eile, jeden Montag, 60 Minuten.“ Der Direktor hat sich eingetragen. Für die ersten fünf Minuten."}
   - {ort: kueche, bei: [6, 5], name: "Der Küchentisch", text: "Hier steht Suppe Nummer 7. Suppe Nummer 1 bis 6 waren dem Direktor zu langsam."}
   - {ort: kueche, bei: [1, 6], name: "Die Kisten", text: "In den Kisten sind 400 Uhren. Der Direktor hat sie bestellt. Sie gehen alle fünf Minuten vor."}
   - {ort: garten, bei: [3, 6], name: "Der Teich", text: "Auf einem Schild steht: „Privat. Herzog, Zimmer 12“."}
@@ -237,7 +237,7 @@ szenen:
     brief: true
     bei: henning
     uhr: "12:30"
-    auftrag: "Im Garten sitzt niemand auf der Bank. Alle stehen um den Gärtner Henning herum. Er hält einen Brief."
+    auftrag: "Im Garten steht der Gärtner Henning zwischen den Hecken. Er hält einen Brief. Gehen Sie zu ihm."
     text: "„Der Garten soll ein Parkplatz werden“, sagt Henning leise. „Ich bin seit drei Jahren hier. Der Brief riecht nach Fisch. Da stimmt doch bestimmt etwas nicht!“"
     frage: "Prüfen Sie auch diesen Brief. Aber Vorsicht: Seltsam ist nicht dasselbe wie falsch!"
     kopf: "Brief an Henning Moor, Gärtner, seit drei Jahren im Hotel. Angekommen am 12. April."

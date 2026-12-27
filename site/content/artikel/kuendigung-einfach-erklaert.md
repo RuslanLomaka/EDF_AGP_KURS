@@ -232,7 +232,7 @@ Bitte bestätigen Sie mir schriftlich, dass Sie die Kündigung bekommen haben, u
 
 Mit freundlichen Grüßen
 
-[Unterschrift mit der Hand]
+(Unterschrift mit der Hand)
 :::
 
 [Warum „hilfsweise“?]{#t-hilfsweise .plus art="wissen" text="Das Wort hilft, wenn Sie sich beim Datum verrechnet haben. Dann gilt einfach der nächste richtige Termin."}
