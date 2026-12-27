@@ -210,6 +210,19 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
       }
       await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
     },
+    /** Chairs the meeting with one mistake (the step of the ladder), and the right answer everywhere else. */
+    sitzung: async s => {
+      await feld.locator('.ab-eroeffnen').click();
+      await feld.locator('.ab-stufe-' + (s.stufe % 3 + 1)).click();
+      await feld.locator('.ab-naechste').click();
+      for (const r of s.runde) {
+        await feld.locator('.ab-weg').filter({ hasText: r.wege[0] }).click();
+        await feld.locator('.ab-naechste').click();
+      }
+      await feld.locator('.ab-satzwahl').filter({ hasText: s.beschluss[0] }).click();
+      await feld.locator('.ab-naechste').click();
+      await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
+    },
     verbinden: async s => {
       for (const [a, b] of s.paare) {
         await feld.locator('.ab-klemme.ab-l').filter({ hasText: a }).first().click();

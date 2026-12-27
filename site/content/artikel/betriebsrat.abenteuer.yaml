@@ -1,0 +1,375 @@
+# The game "Nach dem Fest" in the lesson betriebsrat (```abenteuer block): a toy workshop in the snow whose staff elects a works council.
+# Main kind of play: "art: sitzung" (assets/abenteuer-sitzung.js): chair a meeting, find the step of the ladder, win over four colleagues,
+# word the decision and vote. The firm and all people are invented.
+# Translations of auftrag, merke and satz are in betriebsrat.sprachen.yaml under the same scene ids.
+titel: "Nach dem Fest"
+einleitung: "Es ist Januar. In der Spielzeugwerkstatt Winterbart im Dorf Tannenklingel sind alle müde, sogar die Schaukelpferde. Doch der Chef hat eine neue Idee: Er macht jetzt auch Ostern! Mit Nachtschicht, Drohnen und Kameras in den Schneekugeln. Eine Vertretung für die 62 Beschäftigten gibt es nicht. Noch nicht. Ihre Aufgabe: Gründen Sie einen Betriebsrat und leiten Sie drei Sitzungen."
+ende:
+  titel: "Feierabend in Tannenklingel"
+  ort: "in der Werkstatt"
+  alle: "Sie haben alle Geheimnisse gefunden. Der Schneemann zieht vor Ihnen den Hut. Er hat dafür lange geübt."
+  spaeter: "Am nächsten Weihnachtsabend …"
+  epilog:
+    - {szene: wahl, gut: "Finn ist jetzt 18 und will beim nächsten Mal selbst in den Betriebsrat. Sein Plakat hängt schon. Es ist sehr groß.", sonst: "Elif prüft die Wählerliste noch immer. Das Rentier Agathe steht dreimal darauf."}
+    - {szene: nacht, gut: "Nachts ist es still in der Werkstatt. Nur wer möchte, arbeitet spät. Olli möchte. Er sagt, nachts lachen die Teddys.", sonst: "Über die Nachtschicht wird noch verhandelt. Das Osterei Nummer 1 ist fertig. Es ist eckig."}
+    - {szene: rentier, gut: "Svenja arbeitet wieder im Stall. Agathe hat vor Freude den Kalender vom Chef gegessen.", sonst: "Svenja hat ihr Recht bekommen, aber der Weg war lang. Agathe hat jeden Tag am Tor gewartet."}
+    - {szene: kugeln, gut: "In den Schneekugeln ist nur Schnee. Herr Winterbart sagt jetzt: „Gute Idee! Von mir!“ Alle lassen ihn.", sonst: "In einer Schneekugel steckt noch eine Kamera. Sie filmt seit Monaten nur Schnee."}
+    - {aufgaben: 3, gut: "Und Sie, {vorname}? Zum Dank durften Sie einmal im großen Schlitten sitzen. Mit Glocke! Es war kalt und wunderbar."}
+stufen:
+  - {ab: 0, name: "Neue Stimme", text: "Ihre Idee ist gut. Das Gesetz dazu dürfen Sie noch einmal lesen."}
+  - {ab: 6, name: "Mitglied", text: "Sie hören zu, fragen nach und kennen schon viele Regeln."}
+  - {ab: 11, name: "Vorsitz", text: "Sie wissen, wann der Betriebsrat mitredet und wann er mitbestimmt."}
+  - {ab: 15, name: "Gute Seele der Werkstatt", text: "Besser geht es nicht. Sogar die Schaukelpferde nicken."}
+helden:
+  - {name: "Eleni Papadaki", vorname: "Eleni", anrede: "Frau Papadaki", aussehen: {haut: "#eec39a", haar: "#2b1d24", frisur: lang, hemd: "#2563eb", hose: "#1f2937", hut: zipfel, hutfarbe: "#2563eb"}}
+  - {name: "Mariusz Zielinski", vorname: "Mariusz", anrede: "Herr Zielinski", aussehen: {haut: "#f3cdb4", haar: "#8a5a36", frisur: kurz, bart: true, hemd: "#b91c1c", hose: "#334155", hut: zipfel, hutfarbe: "#b91c1c"}}
+  - {name: "Halima Warsame", vorname: "Halima", anrede: "Frau Warsame", aussehen: {haut: "#7a4a2e", haar: "#d99a00", frisur: tuch, hemd: "#0f766e", hose: "#3e4354"}}
+  - {name: "Till Brandner", vorname: "Till", anrede: "Herr Brandner", aussehen: {haut: "#f6d5bb", haar: "#d8a441", frisur: locken, brille: true, hemd: "#7c3aed", hose: "#1e293b", hut: zipfel, hutfarbe: "#7c3aed"}}
+team:
+  tadeusz: {name: "Tadeusz Klimek", rolle: "Holzspielzeug", aussehen: {haut: "#f1c4a0", haar: "#9ca3af", frisur: glatze, bart: true, hemd: "#a16207", hose: "#4a3527", hut: zipfel, hutfarbe: "#a16207"}}
+  nkechi: {name: "Nkechi Eze", rolle: "Verpackung", aussehen: {haut: "#6b4327", haar: "#17131c", frisur: dutt, hemd: "#db2777", hose: "#334155"}}
+  olli: {name: "Olli Zwirn", rolle: "Teddys und Schleifen", aussehen: {haut: "#f4dcc6", haar: "#d92d20", frisur: locken, hemd: "#15803d", hose: "#1f2937", hut: zipfel, hutfarbe: "#15803d"}}
+  priya: {name: "Priya Raman", rolle: "Schneekugeln", aussehen: {haut: "#b97a4e", haar: "#1b1720", frisur: lang, brille: true, hemd: "#7dd3fc", hose: "#1e293b"}}
+orte:
+  hof:
+    titel: "Der Hof im Schnee"
+    wann: "Donnerstag, 7. Januar, 8:00 Uhr"
+    jahreszeit: winter
+    start: [9, 9]
+    farben: {fassade: "#a8553f"}
+    karte:
+      - "AXXXXXXXXXXXXXXXXXXA"
+      - "AEfEEfEEEddEEEfEEfEA"
+      - "gggggggggggggggggggg"
+      - "gggggggg.pp.gggggggg"
+      - "gAgggLggpppggLggmgAg"
+      - "ggggggggpppggggggggg"
+      - "gg^gggggpppggggggg^g"
+      - "ggggOOggpppggiigggAg"
+      - "ggggggggpppggggggggg"
+      - "gAggggggpppgggggAggg"
+      - "zzzzzzzzpppzzzzzzzzz"
+    tiere:
+      - {art: hund, von: [12, 8], bis: [16, 8]}
+  halle:
+    titel: "Die Spielzeughalle"
+    wann: "14. Januar, 10:00 Uhr"
+    start: [9, 9]
+    farben: {mauer: "#5a3d27", wand: "#d9b98a"}
+    karte:
+      - "####################"
+      - "#WFWWUWWFWWWWNWWFWW#"
+      - "#,,,,,,,,,,,,,,,,,,#"
+      - "#,ee,,,,ee,,,,ee,,k#"
+      - "#,,,,,,,,,,,,,,,,,,#"
+      - "#,,,,,,,,,,,,,,,,,,#"
+      - "#k,,,,tt,,,,,OO,,,,#"
+      - "#,,,,,,,,,,,,,,,,,,#"
+      - "#RR,,,,,,,,,,,,,^,,#"
+      - "#,,,,,,,,,,,,,,,,,,#"
+      - "#########D##########"
+  schuppen:
+    titel: "Die Schlittengarage"
+    wann: "3. Februar, 13:00 Uhr"
+    start: [3, 8]
+    farben: {mauer: "#3e4354", wand: "#8d9bb0", boden: "#cfc6b8"}
+    karte:
+      - "##################"
+      - "#WWFWWWxWWWFWWUWW#"
+      - "#,,,,,,,,,,,,,,,,#"
+      - "#,ee,,,,,,,,,RRR,#"
+      - "#,,,,,,[],,,,,,,,#"
+      - "#,,,,,,,,,,,,,,,,#"
+      - "#q,,,,,,,,,,tt,,,#"
+      - "#,,,,,,,,,,,,,,,O#"
+      - "#,,,,,,,,,,,,,,OO#"
+      - "###D##############"
+  stall:
+    titel: "Der Stall bei Nacht"
+    wann: "18. Februar, 19:00 Uhr"
+    jahreszeit: winter
+    licht: nacht
+    start: [15, 9]
+    farben: {fassade: "#7a5a3d"}
+    karte:
+      - "AAXXXXXXXXXXAAAAAAAA"
+      - "A~EfEEddEEfEAgggggAA"
+      - "gggggggggggggggLgggA"
+      - "gzzzzzzggggggggggggg"
+      - "ggggggggggggpppppggg"
+      - "ggggggggggppppppppgg"
+      - "gzzzzzzgggppggggppgA"
+      - "gggggggggpppggggpppg"
+      - "gLggiigggppgg^ggppgg"
+      - "ggggggggggggggggppgA"
+      - "jjjjjjjjjjjjjjjjjjjj"
+    tiere:
+      - {art: ren, von: [1, 4], bis: [6, 4]}
+      - {art: ren, von: [6, 5], bis: [2, 5]}
+personen:
+  - {id: nkechi, name: "Nkechi Eze", rolle: "Verpackung", ort: hof, steht: [9, 4], treff: [9, 5], blick: unten, aussehen: {haut: "#6b4327", haar: "#17131c", frisur: dutt, hemd: "#db2777", hose: "#334155"}, nebenbei: ["„Im Dezember habe ich 4.112 Pakete gepackt“, sagt Nkechi. „In einem davon ist mein Mittagessen.“"]}
+  - {id: winterbart, name: "Klaus Winterbart", rolle: "Chef, trägt gern Rot", ort: hof, steht: [13, 5], treff: [12, 5], blick: links, aussehen: {haut: "#f4cdb8", haar: "#ffffff", frisur: kurz, bart: true, hemd: "#d92d20", hose: "#a01c12", hut: zipfel, hutfarbe: "#d92d20"}, nebenbei: ["„Ich bin NICHT der, für den Sie mich halten“, sagt Herr Winterbart. „Der Bart ist Zufall. Der Schlitten auch.“"]}
+  - {id: gerlinde, name: "Gerlinde Winterbart", rolle: "macht die Buchhaltung", ort: hof, steht: [5, 5], treff: [6, 5], blick: rechts, aussehen: {haut: "#f3cdb4", haar: "#e5e7eb", frisur: dutt, brille: true, hemd: "#15803d", hose: "#4a3527"}, nebenbei: ["„Mein Mann hat jede Nacht eine Idee“, sagt Gerlinde. „Ich habe jede Nacht einen Taschenrechner.“"]}
+  - {id: elif, name: "Elif Toprak", rolle: "Wahlvorstand, liest sonst Wunschbriefe", ort: halle, steht: [9, 5], treff: [10, 5], blick: rechts, aussehen: {haut: "#e2b48c", haar: "#3a2430", frisur: kurz, hemd: "#facc15", hose: "#1f2937", hut: zipfel, hutfarbe: "#d99a00"}, nebenbei: ["„Ein Kind wünscht sich einen Bruder“, sagt Elif. „Ich habe geschrieben: Bitte an die Eltern schicken.“"]}
+  - {id: tadeusz, name: "Tadeusz Klimek", rolle: "Holzspielzeug", ort: halle, steht: [3, 5], treff: [4, 5], blick: rechts, aussehen: {haut: "#f1c4a0", haar: "#9ca3af", frisur: glatze, bart: true, hemd: "#a16207", hose: "#4a3527", hut: zipfel, hutfarbe: "#a16207"}, nebenbei: ["„Dieses Schaukelpferd hört auf den Namen Blitz“, sagt Tadeusz. „Es hört aber nicht gut.“"]}
+  - {id: finn, name: "Finn Petzold", rolle: "Auszubildender, 17 Jahre", ort: halle, steht: [14, 7], treff: [13, 7], blick: links, aussehen: {haut: "#f6d5bb", haar: "#c2703d", frisur: kurz, hemd: "#0ea5e9", hose: "#334155", hut: zipfel, hutfarbe: "#0ea5e9"}, nebenbei: ["„Ich habe heute einen Teddy mit drei Ohren genäht“, sagt Finn. „Er hört jetzt besser als Blitz.“"]}
+  - {id: bogdan, name: "Bogdan Ilie", rolle: "repariert den Schlitten", ort: schuppen, steht: [7, 6], treff: [6, 6], blick: links, aussehen: {haut: "#eec39a", haar: "#1f1a24", frisur: kurz, bart: true, hemd: "#475569", hose: "#1f2937"}, nebenbei: ["„Der Schlitten muss jedes Jahr zum TÜV“, sagt Bogdan. „Der Prüfer fragt immer nach dem Airbag für den Sack.“"]}
+  - {id: olli, name: "Olli Zwirn", rolle: "Teddys und Schleifen", ort: schuppen, steht: [12, 5], treff: [11, 5], blick: links, aussehen: {haut: "#f4dcc6", haar: "#d92d20", frisur: locken, hemd: "#15803d", hose: "#1f2937", hut: zipfel, hutfarbe: "#15803d"}, nebenbei: ["„Ich kann alles in eine Schleife binden“, sagt Olli. „Auch Spaghetti. Fragen Sie meine Frau.“"]}
+  - {id: priya, name: "Priya Raman", rolle: "Schneekugeln", ort: schuppen, steht: [14, 7], treff: [13, 7], blick: links, aussehen: {haut: "#b97a4e", haar: "#1b1720", frisur: lang, brille: true, hemd: "#7dd3fc", hose: "#1e293b"}, nebenbei: ["„Jede Kugel wird 20 Mal geschüttelt“, sagt Priya. „Ich habe starke Arme und träume von Schnee.“"]}
+  - {id: svenja, name: "Svenja Holm", rolle: "pflegt die Rentiere", ort: stall, steht: [9, 4], treff: [10, 4], blick: rechts, aussehen: {haut: "#f6d5bb", haar: "#d8a441", frisur: lang, hemd: "#7f1d1d", hose: "#4a3527", hut: zipfel, hutfarbe: "#ffffff"}, nebenbei: ["„Agathe mag Radio“, sagt Svenja. „Aber keine Weihnachtslieder. Das ist für sie Arbeit.“"]}
+  - {id: chef2, name: "Klaus Winterbart", rolle: "Chef, kann nicht schlafen", ort: stall, steht: [15, 5], treff: [14, 5], blick: links, aussehen: {haut: "#f4cdb8", haar: "#ffffff", frisur: kurz, bart: true, hemd: "#d92d20", hose: "#a01c12", hut: zipfel, hutfarbe: "#d92d20"}, nebenbei: ["„Früher habe ich alles allein entschieden“, sagt Herr Winterbart. „Das war schnell. Und oft falsch.“"]}
+nebenaufgaben:
+  - id: moehre
+    von: gerlinde
+    an: svenja
+    titel: "Eine Möhre für Agathe"
+    bitte: "„Das Rentier Agathe hat heute Geburtstag“, sagt Gerlinde. „Bringen Sie Svenja bitte diese Möhre? Im Winter wohnt Agathe hinten im Stall. Und sagen Sie es meinem Mann nicht. Er wollte die Möhre für den Schneemann.“"
+    wartet: "„Svenja ist abends im Stall. Die Möhre hält noch ein paar Wochen. Sie ist aus dem Erzgebirge.“"
+    ding: "Eine große Möhre"
+    bild: moehre
+    dank: "Svenja gibt Agathe die Möhre. Agathe kaut sehr lange. Dann küsst sie Ihren Ärmel. Der Ärmel ist jetzt orange."
+  - id: handschuh
+    von: finn
+    titel: "Der linke Handschuh"
+    bitte: "„Mein linker Handschuh ist weg“, sagt Finn. „Ich habe ihn heute Morgen einem Teddy geliehen. Der Teddy sagt nichts dazu.“"
+    wartet: "„Vielleicht liegt er bei den Regalen. Oder der Teddy trägt ihn noch.“"
+    ding: "Ein linker Handschuh"
+    bild: handschuh
+    bei: [4, 8]
+    fund: "Der Handschuh liegt neben dem Regal. Darin schläft ein sehr kleiner Teddy. Sie legen ihn vorsichtig zurück und bringen Finn den Handschuh."
+    dank: "Finn zieht den Handschuh an. „Warm!“, sagt er. „Der Teddy hat gut geheizt.“"
+  - id: glocke
+    von: priya
+    titel: "Die goldene Glocke"
+    bitte: "„Am Schlitten fehlt die Glocke“, flüstert Priya. „Ohne Glocke hört ihn niemand. Bogdan weiß es noch nicht. Er war gestern so glücklich.“"
+    wartet: "„Sie ist klein, golden und sehr stolz“, sagt Priya. „Sie muss hier in der Garage sein.“"
+    ding: "Eine goldene Glocke"
+    bild: glocke
+    bei: [2, 5]
+    fund: "Die Glocke liegt unter der Werkbank. Beim Aufheben klingelt sie beleidigt. Bringen Sie sie zu Priya."
+    dank: "Priya hängt die Glocke an den Schlitten. Pling! Draußen im Stall antwortet ein Rentier. Es war nicht nett."
+entdeckungen:
+  - {ort: hof, bei: [16, 4], name: "Der Schneemann", text: "Der Schneemann hat keine Nase, aber ein Namensschild: „Herr Frost, Nachtwache“. Er ist nie zu spät gekommen."}
+  - {ort: hof, bei: [4, 7], name: "Die Pakete im Schnee", text: "„Zurück an den Absender“, steht auf einem Paket. „Kind hat jetzt andere Wünsche.“ Im Paket bellt es leise."}
+  - {ort: halle, bei: [13, 1], name: "Das Schwarze Brett", text: "„Betriebsratswahl! 62 Beschäftigte, 5 Plätze“, steht dort. Darunter hat jemand geschrieben: „Kandidiert Blitz? Er ist aus Holz, aber ehrlich.“"}
+  - {ort: halle, bei: [18, 3], name: "Die Bauklötze", text: "Aus den Bauklötzen hat jemand das Wort „PAUSE“ gebaut. Seit Mittwoch steht es da. Niemand räumt es weg."}
+  - {ort: schuppen, bei: [8, 4], name: "Der große Schlitten", text: "Im Handschuhfach liegen eine Weltkarte, 14 Kekse und ein Strafzettel aus Paris: „Parken auf dem Dach“."}
+  - {ort: schuppen, bei: [13, 3], name: "Das Regal", text: "Im Regal stehen Ordner für jedes Jahr. Auf dem Ordner 1987 steht: „Alle bekamen Socken. Nie wieder darüber sprechen.“"}
+  - {ort: stall, bei: [5, 8], name: "Die Bank am Zaun", text: "Auf der Bank liegt ein Kreuzworträtsel. Ein Wort fehlt: „Tier mit Geweih, 7 Buchstaben“. Daneben sind Bissspuren."}
+  - {ort: stall, bei: [1, 1], name: "Der Teich", text: "Auf dem Eis sind Spuren von Schlittschuhen. Es sind immer vier nebeneinander."}
+szenen:
+  - id: anfrage
+    bei: nkechi
+    uhr: "8:00"
+    auftrag: "Auf dem Hof steht Nkechi vor 300 leeren Kartons. Sie sieht aus wie jemand mit einem Plan. Gehen Sie zu ihr."
+    text: "„Gut, dass du kommst, {vorname}!“, sagt Nkechi. „Der Chef will jetzt auch Ostern machen. Und das auch nachts! Ich finde, wir brauchen einen Betriebsrat. Wir sind 62 Leute. Aber Olli sagt: Den gibt es nur, wenn der Chef es erlaubt. Stimmt das?“"
+    antworten:
+      - punkte: 2
+        text: "„Nein. Ab fünf Beschäftigten dürfen wir einen wählen. Eine Erlaubnis brauchen wir nicht.“"
+        wirkung: "Nkechi malt sofort ein Plakat. „WIR WÄHLEN!“ Es ist so groß, dass man es im Nachbardorf lesen kann. Dort überlegen sie jetzt auch."
+      - punkte: 1
+        text: "„Vielleicht müssen wir bis zur großen Wahl im Frühjahr 2030 warten.“"
+        wirkung: "„Bis 2030?“, ruft Nkechi. „Dann ist das Osterei ja schlecht!“ Zum Glück stimmt es nicht: Gibt es noch keinen Betriebsrat, kann man jederzeit wählen."
+      - punkte: 0
+        text: "„Ja, der Chef muss den Betriebsrat erst genehmigen.“"
+        wirkung: "Hinter Ihnen hört man eine tiefe Stimme: „Ho … nein.“ Es ist Herr Winterbart. Sogar er weiß: Niemand darf die Wahl verhindern."
+    tipp: "Denken Sie an die Zahl 5. Und daran, wer die Wahl will: die Belegschaft, nicht der Chef."
+    merke: "Ab 5 Beschäftigten darf die Belegschaft einen Betriebsrat wählen. Der Chef muss es nicht erlauben und darf es nicht verhindern."
+    satz: "Wir möchten einen Betriebsrat wählen."
+  - id: wahl
+    art: sammeln
+    bei: elif
+    uhr: "10:00"
+    auftrag: "In der Halle schreibt Elif die Wählerliste. Der Wind hat alle Karten vom Tisch geweht. Gehen Sie zu ihr."
+    text: "„Ich bin der Wahlvorstand!“, sagt Elif stolz. „Aber jetzt liegen die Karten mit den Namen überall. Und Herr Winterbart hat ein paar eigene dazugelegt. Hilf mir bitte: Wer darf wählen?“"
+    frage: "Wer darf den Betriebsrat wählen? Gehen Sie zu den Karten in der Halle."
+    wahl: "Kommt diese Person auf die Wählerliste?"
+    ja: "Auf die Liste"
+    nein: "Nicht auf die Liste"
+    tasche: "Auf der Wählerliste"
+    dinge:
+      - {bild: brief, name: "Finn, 17, Auszubildender", bei: [17, 5], gut: true, text: "Wählen darf man ab 16, auch in der Ausbildung. Gewählt werden kann Finn erst mit 18."}
+      - {bild: schluessel, name: "Klaus Winterbart, Chef", bei: [6, 2], text: "Der Chef ist der Arbeitgeber. Er wählt nicht mit. Er hat sich trotzdem dreimal eingetragen."}
+      - {bild: stifte, name: "Gülay, seit zwei Wochen da", bei: [12, 9], gut: true, text: "Zum Wählen braucht man keine Wartezeit. Die sechs Monate gelten nur, wenn man gewählt werden will."}
+      - {bild: paket, name: "Rolf, bringt jeden Tag die Post", bei: [17, 9], text: "Rolf ist nett, aber er arbeitet für die Post und nicht in dieser Werkstatt."}
+      - {bild: klammer, name: "Ionela, arbeitet zehn Stunden pro Woche", bei: [6, 8], gut: true, text: "Teilzeit und Minijob zählen auch. Jede Person hat eine Stimme, egal wie viele Stunden sie arbeitet."}
+      - {bild: moehre, name: "Agathe, Rentier", bei: [12, 4], text: "Agathe arbeitet schwer, aber nur einmal im Jahr. Und sie frisst Stimmzettel."}
+      - {bild: hammer, name: "Kwame, Leiharbeiter seit fünf Monaten", bei: [2, 7], gut: true, text: "Leiharbeiter dürfen mitwählen, wenn sie länger als drei Monate im Betrieb arbeiten."}
+      - {bild: ball, name: "Mia, 9, Tochter von Olli", bei: [5, 4], text: "Mia testet das Spielzeug sehr gründlich. Aber sie ist nicht angestellt und keine 16."}
+    wirkung:
+      - "Elif liest die Liste vor. Beim Namen „Agathe“ wird es still. „Wir fangen noch einmal an“, sagt sie."
+      - "„Fast!“, sagt Elif und nimmt leise eine Karte weg. „Der Rest ist richtig.“"
+      - "Die Liste stimmt! Am Nachmittag wird gewählt, geheim und mit Keksen. Fünf Leute sind im Betriebsrat. Sie haben den Vorsitz!"
+    tipp: "Wer im Betrieb angestellt und mindestens 16 ist, darf wählen. Alter und Vertrag sind wichtig, nicht die Stunden."
+    merke: "Wählen dürfen alle Beschäftigten ab 16: auch Auszubildende, Teilzeitkräfte und Neue. Der Chef wählt nicht mit."
+    satz: "Stehe ich auf der Wählerliste?"
+  - id: nacht
+    art: sitzung
+    bei: tadeusz
+    uhr: "15:00"
+    auftrag: "Die erste Sitzung! Tadeusz hat Stühle gebaut. Einer davon schaukelt. Gehen Sie zu ihm."
+    text: "„Alle fünf sind da, {anrede}“, sagt Tadeusz. „Der Chef hat schon einen Plan an die Tür gehängt. Mit einem Osterhasen darauf. Der Hase sieht müde aus. Fangen wir an?“"
+    frage: "Sie leiten die Sitzung. Der Betriebsrat hat fünf Mitglieder. Überzeugen Sie die anderen mit dem, was im Gesetz steht."
+    kulisse: werkstatt
+    plan: "Bis Ostern soll auch nachts gearbeitet werden, von 22 bis 6 Uhr. Ab morgen."
+    stufe: 3
+    stufedarum: "Es geht um Beginn und Ende der Arbeitszeit. Hier hat der Betriebsrat das stärkste Recht."
+    runde:
+      - wer: tadeusz
+        sagt: "„Der Plan hängt schon an der Tür. Ist die Sache damit nicht entschieden?“"
+        wege: ["„Nein. Ohne unser Ja darf er den neuen Plan nicht einführen.“", "„Ja. Was an der Tür hängt, gilt wie ein Vertrag.“", "„Ja, aber wir dürfen unsere Meinung darunterschreiben.“"]
+        darum: "Bei der Arbeitszeit entscheiden Arbeitgeber und Betriebsrat gemeinsam. Der Hase auf dem Plan ändert daran nichts."
+      - wer: nkechi
+        sagt: "„Und wenn wir uns nicht einigen? Dann reden wir ja bis Weihnachten!“"
+        wege: ["„Dann entscheidet die Einigungsstelle, mit einer neutralen Person als Vorsitz.“", "„Dann entscheidet der Chef allein, denn er bezahlt die Löhne.“", "„Dann entscheidet die Gewerkschaft für beide Seiten.“"]
+        darum: "In der Einigungsstelle sitzen gleich viele Leute von beiden Seiten und eine neutrale Person."
+      - wer: olli
+        sagt: "„Dürfen wir für unser Ja auch etwas verlangen? Ich möchte nicht erst am Abend hören, dass ich nachts arbeite.“"
+        wege: ["„Ja. Wir können verhandeln, zum Beispiel: Schichten früh ankündigen.“", "„Nein. Wir dürfen nur Ja oder Nein sagen, sonst nichts.“", "„Ja, am besten verlangen wir für uns fünf mehr Lohn.“"]
+        darum: "Verhandeln gehört dazu. Vorteile für die Mitglieder selbst sind aber verboten."
+      - wer: priya
+        sagt: "„Ich bin dagegen, Olli ist dafür. Wer gewinnt denn jetzt?“"
+        wege: ["„Die Mehrheit. Bei gleich vielen Stimmen ist der Antrag abgelehnt.“", "„Ich. Wer den Vorsitz hat, hat auch das letzte Wort.“", "„Niemand. Wir müssen alle fünf die gleiche Meinung haben.“"]
+        darum: "Der Vorsitz spricht für den Betriebsrat, aber er entscheidet nicht allein."
+    beschluss: ["„Wir stimmen nur zu, wenn die Schichten vier Wochen vorher feststehen und Nächte freiwillig sind.“", "„Die Nachtschicht ist verboten. Wer trotzdem kommt, zahlt Strafe an den Betriebsrat.“", "„Wir finden Nachtarbeit nicht schön, aber der Chef soll das bitte allein entscheiden.“"]
+    beschlussdarum: "Ein Ja mit Bedingungen ist ein gutes Ergebnis. Strafen darf der Betriebsrat nicht verteilen."
+    fertig: ["Herr Winterbart liest den Beschluss. „Freiwillig?“, fragt er. „Wer arbeitet denn freiwillig nachts?“ Olli hebt die Hand. Er mag die Stille und die Teddys.", "Ohne Mehrheit gibt es keinen Beschluss. Alle schauen auf den Schaukelstuhl. Der Schaukelstuhl enthält sich."]
+    wirkung:
+      - "Der Chef wartet vor der Tür. „Und?“, fragt er. „Wir üben noch“, sagt Tadeusz ehrlich. Lesen Sie Abschnitt 3 noch einmal."
+      - "„Beschlossen!“, ruft Tadeusz. Bei einer Frage haben alle kurz ins Gesetz geschaut. Dafür ist es da."
+      - "Fünf Hände, ein Beschluss! Tadeusz ist gerührt und baut Ihnen einen Stuhl mit Namen. Er schaukelt auch."
+    tipp: "Fragen Sie zuerst: Geht es um die Arbeitszeit? Dann braucht der Chef Ihr Ja. Und jede Entscheidung braucht eine Mehrheit."
+    merke: "Bei der Arbeitszeit hat der Betriebsrat Mitbestimmung. Er entscheidet in einer Sitzung mit Mehrheit."
+    satz: "Darüber stimmen wir ab."
+  - id: leiter
+    art: verbinden
+    bei: bogdan
+    uhr: "13:00"
+    auftrag: "In der Garage liegt Bogdan unter dem Schlitten. Man sieht nur seine Schuhe. Gehen Sie zu ihm."
+    text: "„Die Lichter am Schlitten sind aus“, sagt eine Stimme von unten. „Herr Winterbart hat an jedes Kabel einen Zettel gehängt. Er wollte die Regeln vom Betriebsrat lernen. Jetzt ist alles durcheinander. Er auch.“"
+    frage: "Was passt zusammen? Verbinden Sie die Kabel."
+    fertig: "Klick! Vorne am Schlitten wird es rot, dann grün, dann sehr hell."
+    paare:
+      - ["neuer Schichtplan", "nur mit Zustimmung"]
+      - ["Plan für ein neues Lager", "informieren und beraten"]
+      - ["Kündigung", "vorher anhören"]
+      - ["Streit ohne Lösung", "Einigungsstelle"]
+    wirkung:
+      - "Der Schlitten blinkt links und rechts gleichzeitig. „Das heißt: Ich weiß nicht, wohin“, sagt Bogdan."
+      - "Fast alle Lichter brennen. „Für einen Flug bei Vollmond reicht es“, sagt Bogdan."
+      - "Der Schlitten leuchtet wie ein Jahrmarkt. Bogdan kommt unter ihm hervor und hat Tränen in den Augen. Oder Öl."
+    tipp: "Arbeitszeit: gemeinsam entscheiden. Bauen: früh sagen und beraten. Kündigung: vorher anhören."
+    merke: "Je nach Thema hat der Betriebsrat andere Rechte: informiert werden, mitreden, mitbestimmen."
+    satz: "Haben Sie schon den Betriebsrat gefragt?"
+  - id: streik
+    bei: olli
+    uhr: "14:00"
+    auftrag: "Olli steht auf einem Hocker und malt ein Schild. Der Hocker wackelt, das Schild auch. Gehen Sie zu ihm."
+    text: "„Der Chef hört mir nie zu!“, ruft Olli. Auf dem Schild steht: „DER BETRIEBSRAT STREIKT!“ „Alle legen morgen die Arbeit hin. Ich rufe es gleich durch die Halle. Als Betriebsrat, mit Megafon! Machst du mit, {vorname}?“"
+    antworten:
+      - punkte: 2
+        text: "„Der Betriebsrat darf nicht zum Streik aufrufen. Wir verhandeln. Streiks macht die Gewerkschaft.“"
+        wirkung: "Olli steigt vom Hocker. „Dann male ich eben etwas anderes“, sagt er. Jetzt steht auf dem Schild: „DER BETRIEBSRAT TRIFFT SICH UM DREI.“ Mit Schleife."
+      - punkte: 1
+        text: "„Warte lieber bis nächste Woche. Heute sind viele krank.“"
+        wirkung: "„Also nächste Woche!“, sagt Olli und malt weiter. Halt! Auch nächste Woche darf der Betriebsrat nicht zum Streik aufrufen."
+      - punkte: 0
+        text: "„Ja, gib mir das Megafon! Der Betriebsrat streikt!“"
+        wirkung: "Das Megafon pfeift. Draußen legen sich zwei Rentiere hin. Leider ist ein Streik vom Betriebsrat verboten. Die Rentiere bleiben trotzdem liegen."
+    tipp: "Wer darf in Deutschland zum Streik aufrufen? Es gibt dafür eine andere Organisation."
+    merke: "Der Betriebsrat darf nicht streiken, er verhandelt. Zum Streik kann eine Gewerkschaft aufrufen."
+    satz: "Lassen Sie uns eine Lösung suchen."
+  - id: drohnen
+    art: sitzung
+    bei: priya
+    uhr: "15:00"
+    auftrag: "Die zweite Sitzung ist neben dem Schlitten. Priya hat Kekse und schlechte Nachrichten. Gehen Sie zu ihr."
+    text: "„Der Chef will Drohnen kaufen“, sagt Priya. „Vierzig Stück! Der Schlitten kommt ins Museum. Bogdan weiß es noch nicht. Er poliert gerade die Kufen. Diese Sitzung wird schwieriger, {anrede}.“"
+    frage: "Leiten Sie die zweite Sitzung. Achtung: Dieses Mal gilt vielleicht eine andere Stufe."
+    kulisse: stube
+    plan: "Im Sommer baut die Firma eine neue Halle für 40 Drohnen. Der alte Schlitten kommt ins Museum."
+    stufe: 2
+    stufedarum: "Bei neuen Hallen und Maschinen muss der Chef früh informieren und mit Ihnen beraten. Aber am Ende entscheidet er."
+    runde:
+      - wer: olli
+        sagt: "„Dann sagen wir einfach Nein. Ohne uns baut hier niemand!“"
+        wege: ["„Unser Nein stoppt den Bau nicht. Aber wir können gute Vorschläge machen.“", "„Genau. Bei neuen Gebäuden haben wir ein Veto.“", "„Wir dürfen dazu gar nichts sagen. Das ist allein seine Sache.“"]
+        darum: "Mitwirkung heißt: mitreden und Vorschläge machen. Ein Veto gibt es hier nicht."
+      - wer: priya
+        sagt: "„Der Chef will uns die Baupläne zeigen, wenn das Dach fertig ist. Geht das?“"
+        wege: ["„Nein. Er muss uns rechtzeitig informieren und die Unterlagen zeigen.“", "„Ja. Baupläne sind geheim, bis das Haus steht.“", "„Ja, wenn er uns dafür zur Einweihung einlädt.“"]
+        darum: "Wer erst am Ende etwas erfährt, kann nicht mehr mitreden. Darum muss die Information früh kommen."
+      - wer: nkechi
+        sagt: "„Eine Kollegin hat eine Idee gegen den Lärm. Sie ist aber nicht im Betriebsrat. Und jetzt?“"
+        wege: ["„Wir reden über ihre Idee. Alle Beschäftigten dürfen uns Themen vorschlagen.“", "„Pech für sie. Ideen dürfen nur von gewählten Mitgliedern kommen.“", "„Sie soll bei der nächsten Wahl kandidieren und so lange warten.“"]
+        darum: "Der Betriebsrat ist für die ganze Belegschaft da. Gute Ideen kommen oft von den Leuten an der Maschine."
+      - wer: tadeusz
+        sagt: "„Ich kenne nur Holz. Zu Drohnen gibt es ein Seminar für Betriebsräte. Wer bezahlt das?“"
+        wege: ["„Der Arbeitgeber, wenn wir das Wissen für unsere Aufgabe brauchen.“", "„Du selbst, denn der Betriebsrat ist ein Ehrenamt.“", "„Die Kollegen. Wir sammeln in der Pause.“"]
+        darum: "Notwendige Schulungen zahlt der Arbeitgeber, auch Reise und Hotel. Der Betriebsrat beschließt, wer fährt."
+    beschluss: ["„Wir schlagen vor: leise Motoren, Schulungen für alle und neue Aufgaben für das Team vom Stall.“", "„Wir lehnen die Halle ab. Damit darf sie nicht gebaut werden.“", "„Wir stellen uns morgen alle vor den Bagger und arbeiten nicht mehr.“"]
+    beschlussdarum: "Bei der Mitwirkung zählt der gute Vorschlag. Ein Verbot oder ein Streik ist nicht möglich."
+    fertig: ["Herr Winterbart liest die Vorschläge zweimal. „Leise Motoren“, sagt er. „Daran habe ich nicht gedacht.“ Agathe schaut durch das Fenster. Sie hat daran gedacht.", "Ohne Mehrheit gibt es keine Vorschläge. Eine Drohne fliegt durch die Garage und nimmt einen Keks mit."]
+    wirkung:
+      - "Priya gibt Ihnen einen Keks. „Der ist gegen Verwirrung“, sagt sie. Lesen Sie noch einmal, was „Mitwirkung“ heißt."
+      - "„Gut gemacht!“, sagt Priya. „Nur bei einer Sache war ich kurz im Schneesturm.“"
+      - "Fünf Hände in der Luft! Der Schlitten bekommt vorne einen Ehrenplatz in der neuen Halle. Bogdan umarmt erst ihn, dann Sie."
+    tipp: "Neue Hallen und Maschinen: Der Chef muss früh informieren und beraten. Entscheiden darf er am Ende selbst."
+    merke: "Bei neuen Hallen oder Maschinen redet der Betriebsrat mit. Ein Veto hat er dort nicht."
+    satz: "Wir haben einen Vorschlag."
+  - id: rentier
+    bei: svenja
+    uhr: "19:00"
+    auftrag: "Im Stall brennt noch Licht. Svenja sitzt bei den Rentieren und hat einen Brief in der Hand. Gehen Sie zu ihr."
+    text: "„Das ist meine Kündigung“, sagt Svenja leise. „Der Chef sagt, Drohnen fressen kein Heu. Hat er euch im Betriebsrat vorher gefragt?“ Sie überlegen. Nein, das hat er nicht! „Und was heißt das jetzt für mich?“"
+    antworten:
+      - punkte: 2
+        text: "„Ohne Anhörung ist die Kündigung unwirksam. Geh trotzdem in den nächsten drei Wochen zum Arbeitsgericht.“"
+        wirkung: "Svenja atmet auf. Agathe auch, aber lauter. „Morgen früh gehe ich hin“, sagt Svenja. „Agathe wollte mitkommen. Ich habe Nein gesagt.“"
+      - punkte: 1
+        text: "„Das war falsch vom Chef. Wirf den Brief einfach weg.“"
+        wirkung: "Agathe frisst den Umschlag sofort. Den Brief kann Svenja noch retten. Zum Glück! Denn auch gegen eine falsche Kündigung muss man in drei Wochen klagen."
+      - punkte: 0
+        text: "„Da kann man nichts machen. Gekündigt ist gekündigt.“"
+        wirkung: "Agathe dreht Ihnen den Rücken zu. Sie hat recht: Vor jeder Kündigung muss der Chef den Betriebsrat anhören. Das hat er vergessen."
+    tipp: "Zwei Dinge sind wichtig: Wurde der Betriebsrat vorher gehört? Und wie lange hat Svenja Zeit für eine Klage?"
+    merke: "Ohne Anhörung des Betriebsrats ist eine Kündigung unwirksam. Klagen muss man trotzdem in drei Wochen."
+    satz: "Wurde der Betriebsrat vorher angehört?"
+  - id: kugeln
+    art: sitzung
+    bei: chef2
+    uhr: "20:00"
+    auftrag: "Unter der Laterne wartet Herr Winterbart. Er hat eine Schneekugel dabei, und die Kugel schaut Sie an. Gehen Sie zu ihm."
+    text: "„Meine beste Idee!“, sagt Herr Winterbart. „In jeder Kugel steckt eine kleine Kamera. So sehe ich, wer wie schnell arbeitet. Früher habe ich auch immer gewusst, wer brav war.“ Die anderen vier sitzen schon im Stall. Es ist die schwerste Sitzung."
+    frage: "Leiten Sie die letzte Sitzung. Hier geht es auch um die Rechte und Pflichten der Mitglieder."
+    kulisse: stall
+    plan: "Ab März steht an jedem Arbeitsplatz eine Schneekugel mit Kamera. Der Chef will sehen, wer wie schnell arbeitet."
+    stufe: 3
+    stufedarum: "Mit dieser Technik kann man Beschäftigte überwachen. Dafür braucht der Chef die Zustimmung des Betriebsrats."
+    runde:
+      - wer: nkechi
+        sagt: "„Jetzt sagt er plötzlich, die Kameras sind nur für die Sicherheit. Dann dürfen wir nicht mehr mitbestimmen, oder?“"
+        wege: ["„Doch. Die Technik kann zeigen, wer wie arbeitet. Das reicht.“", "„Stimmt. Bei der Sicherheit entscheidet er allein.“", "„Doch, aber erst, wenn sich jemand beschwert.“"]
+        darum: "Es zählt, was die Technik kann. Es zählt nicht nur, was der Chef verspricht."
+      - wer: priya
+        sagt: "„Er hat uns gezeigt, wie die Kugel gebaut ist, und ausdrücklich gesagt: geheim! Darf ich das zu Hause erzählen?“"
+        wege: ["„Nein. Das bleibt geheim, auch nach deiner Zeit im Betriebsrat.“", "„Ja. Die Schweigepflicht gilt nur im Betrieb.“", "„Ja, aber erst nach der nächsten Wahl.“"]
+        darum: "Geheimnisse der Firma darf ein Mitglied nicht weitererzählen, auch nicht beim Abendessen."
+      - wer: olli
+        sagt: "„Er bietet uns fünf einen Extra-Lohn an, wenn wir schnell Ja sagen. Ich hätte da eine Idee für ein Fahrrad …“"
+        wege: ["„Nein. Für das Amt gibt es kein extra Geld. Er darf uns nicht bevorzugen.“", "„Gern, wenn alle fünf genau das Gleiche bekommen.“", "„Gern, wenn wir es ehrlich in das Protokoll schreiben.“"]
+        darum: "Das Amt ist ein Ehrenamt. Wer Geld für ein Ja nimmt, ist nicht mehr unabhängig."
+      - wer: tadeusz
+        sagt: "„Und wenn er böse wird und mir kündigt?“"
+        wege: ["„Mitglieder sind besonders geschützt. Eine ordentliche Kündigung ist jetzt grundsätzlich nicht erlaubt.“", "„Dann musst du gehen. Für uns gilt nichts anderes als für alle.“", "„Keine Angst. Uns kann niemand kündigen, auch nicht bei einem Diebstahl.“"]
+        darum: "Der Schutz gilt in der Amtszeit und ein Jahr danach. Bei einem sehr schweren Grund ist eine fristlose Kündigung aber möglich, wenn der Betriebsrat oder das Gericht zustimmt."
+    beschluss: ["„Wir stimmen den Kameras nicht zu. Unser Vorschlag: Die Maschinen zählen die Stücke, ohne Namen.“", "„Wir erlauben die Kameras, aber nur bei Leuten, die oft zu spät kommen.“", "„Wir bitten den Chef, möglichst kleine Kameras zu kaufen.“"]
+    beschlussdarum: "Ein Nein mit einem guten Vorschlag. Und alle im Betrieb müssen gerecht behandelt werden."
+    fertig: ["Herr Winterbart schaut lange in die Kugel. „Ohne Namen“, sagt er. „Das ist fair.“ Er nimmt die Kamera heraus und schüttelt die Kugel. Es schneit. Alle schauen zu, auch die Rentiere.", "Ohne Mehrheit kein Beschluss. Die Schneekugel blinkt zufrieden. Agathe schaut sie sehr böse an."]
+    wirkung:
+      - "„Morgen treffen wir uns noch einmal“, sagt Tadeusz. „Mit mehr Tee und dem Gesetz.“ Lesen Sie den Abschnitt über die Mitglieder noch einmal."
+      - "Der Beschluss steht! „Das war knapp“, sagt Nkechi. „Aber knapp ist auch eine Mehrheit.“"
+      - "Fünf Stimmen! Herr Winterbart gibt Ihnen die Hand. „Ich habe Hilfe gebraucht“, sagt er. „Ich wusste es nur nicht.“ Über dem Stall fliegt etwas sehr Schnelles vorbei."
+    tipp: "Kann man mit der Technik Beschäftigte überwachen? Dann gilt die oberste Stufe. Und: Mitglieder bekommen Schutz, aber keine Geschenke."
+    merke: "Kameras zur Kontrolle gehen nur mit Zustimmung. Mitglieder bekommen kein extra Geld, sind aber vor Kündigung geschützt."
+    satz: "Damit sind wir nicht einverstanden."
