@@ -708,6 +708,7 @@
       person,
       klein,
       rucksack: WUERFEL ? WUERFEL.rucksack : {},
+      kasse: d.kasse,
       held: () => held,
       modus,
       gehe,

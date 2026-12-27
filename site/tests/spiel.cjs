@@ -157,6 +157,16 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
       await feld.locator('.ab-los').click();
       await feld.getByRole('button', { name: 'Zum Ergebnis' }).click({ timeout: 6000 });
     },
+    /** Pays the right people, makes one mistake on purpose, and knows what is left. */
+    kasse: async s => {
+      for (const [i, k] of s.kommt.entries()) {
+        await feld.locator(k.recht === (i > 0) ? '.ab-zahlen' : '.ab-ablehnen').click();
+        await feld.locator('.ab-naechste').click();
+      }
+      const netto = s.kommt.reduce((n, k) => n - (k.recht ? k.betrag : 0), s.lohn);
+      await feld.locator('.ab-summe').filter({ hasText: String(netto).replace(/(\d{3})$/, '.$1') }).click();
+      await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
+    },
     verbinden: async s => {
       for (const [a, b] of s.paare) {
         await feld.locator('.ab-klemme.ab-l').filter({ hasText: a }).first().click();

@@ -326,9 +326,9 @@ def karten_html(path, d):
 # i bench, m snowman, r slide (two tiles), ~ pond. Inside: N notice board, l lockers, x fuse box, d closed door, V vending
 # machine, q machine, u cable drum, k toys, e work bench, G globe, y school cone.
 # Fairy tale: _ stone floor, o wooden bridge, I wall with a torch, J forge, n toadstool, Y heap of forms. Circus: * sawdust ring. Detective story: O pile of parcels.
-# Film studio: 1 film camera, 2 spotlight.
+# Film studio: 1 film camera, 2 spotlight. Sailing ship and island: 3 open sea, 4 rail, 5 mast with sail (draws far up), 6 palm tree, 7 chest of coins.
 BEGEHBAR = ".,:_*pgDhvao"
-KACHELN = set(BEGEHBAR + "s#WFUwTcMStKQBRPCHbALkeGyEfdZXzjimr~NlxVquIJnYO012")
+KACHELN = set(BEGEHBAR + "s#WFUwTcMStKQBRPCHbALkeGyEfdZXzjimr~NlxVquIJnYO01234567")
 REGIE = {"blick": {"an", "boden", "weg", "starr"}, "gesicht": {"laecheln", "ernst", "breit", "genervt"}, "haltung": {"aufrecht", "krumm", "hocke", "beugen"},
          "haende": {"offen", "geben", "tasche", "arme", "handy", "schulter", "zeigen"}, "abstand": {"arm", "nah", "weit"},
          "stimme": {"ruhig", "laut", "leise"}}  # settings of an actor; words and drawings: abenteuer-regie.js, pose() in abenteuer-bilder.js
@@ -505,7 +505,28 @@ def aufgabe_pruefen(s, wo, txt, ort, fail, gemeinsam=None):
                 txt(t, f"{wo}: regler: {r['was']}: a reason")
             lesen.append(f"{r['was'].replace('haende', 'Hände').capitalize()}: {r['darum']}")
         return lesen + [f"Im Film steht: {s['titel']}"]
-    fail(f"{wo}: unknown 'art' (sammeln, fangen, verbinden, verteidigen, wuerfeln, akte, programm, graben, regie)")
+    if s["art"] == "kasse":  # pay day: who may take money from the gross pay? what is left is the net pay
+        if s.get("kulisse") not in ("kajuete", "insel", "deck"):
+            fail(f"{wo}: 'kulisse' must be kajuete, insel or deck")
+        if not isinstance(s.get("lohn"), int) or not 500 <= s["lohn"] <= 9000:
+            fail(f"{wo}: 'lohn' must be a whole number from 500 to 9000")
+        for t in (s.get("fertig"), *paarliste("zettel", 2, 6)):
+            txt(t, f"{wo}: 'fertig' and 'zettel'")
+        boten = (gemeinsam or {}).get("boten", {})
+        for k in paarliste("kommt", 5, 10):
+            for key in ("was", "sagt", "darum"):
+                txt(k.get(key), f"{wo}: kommt: '{key}'")
+            if k.get("wer") not in boten or not isinstance(k.get("betrag"), int) or not isinstance(k.get("recht"), bool):
+                fail(f"{wo}: kommt: '{k['was']}' needs wer ({', '.join(boten)}), betrag (whole number) and recht (true or false)")
+        if len({k["recht"] for k in s["kommt"]}) != 2:
+            fail(f"{wo}: 'kommt' needs people who may take money and people who may not")
+        netto = s["lohn"] - sum(k["betrag"] for k in s["kommt"] if k["recht"])
+        if netto <= 0 or not isinstance(s.get("falsch"), list) or len(s["falsch"]) != 2 or len({netto, *s["falsch"]}) != 3 or not all(isinstance(n, int) for n in s["falsch"]):
+            fail(f"{wo}: 'falsch' needs two other numbers than the right rest ({netto})")
+        punkt = lambda n: f"{n:,}".replace(",", ".")
+        return [f"{k['was']}: {punkt(k['betrag'])}. {'Wird abgezogen' if k['recht'] else 'Wird nicht abgezogen'}. {k['darum']}" for k in s["kommt"]] \
+            + [f"Es bleiben {punkt(netto)} von {punkt(s['lohn'])} Münzen. {s['fertig']}"]
+    fail(f"{wo}: unknown 'art' (sammeln, fangen, verbinden, verteidigen, wuerfeln, akte, programm, graben, regie, kasse)")
 
 
 def abenteuer_html(path, block, vorleser=None):
@@ -614,6 +635,9 @@ def abenteuer_html(path, block, vorleser=None):
         aussehen(h.get("aussehen"), h["name"])
         if "wuerfel" in d and (not isinstance(h.get("kraft"), dict) or set(h["kraft"]) != set(KRAEFTE) or sum(h["kraft"].values()) != 6):
             fail(quelle, f"{h['name']}: 'kraft' needs {', '.join(KRAEFTE)}, together 6 points")
+    for bid, b in ((d.get("kasse") or {}).get("boten") or {}).items():
+        txt(b.get("name"), f"kasse: boten: {bid}: 'name'")
+        aussehen(b.get("aussehen"), f"kasse: boten: {bid}")
     personen = {}
     for p in liste("personen", 1, 24):
         pid = txt(p.get("id"), "personen: 'id'")
@@ -653,9 +677,11 @@ def abenteuer_html(path, block, vorleser=None):
         if "knopf" in s:
             txt(s["knopf"], f"{wo}: 'knopf'")
         if "art" in s:  # a task instead of a talk
+            if s.get("person", s["bei"]) not in personen:
+                fail(quelle, f"{wo}: 'person' must be one of {', '.join(personen)}")
             if s["art"] == "regie" and (s.get("partner") not in personen or s.get("spielt", s["bei"]) not in personen):
                 fail(quelle, f"{wo}: 'partner' (and 'spielt', if somebody else than the learner acts) must be one of {', '.join(personen)}")
-            s["lesen"] = aufgabe_pruefen(s, wo, txt, lambda o, w, frei: ort(o, w, frei, hier), lambda t: fail(quelle, t), d.get("wuerfel" if s["art"] == "wuerfeln" else "verteidigung"))
+            s["lesen"] = aufgabe_pruefen(s, wo, txt, lambda o, w, frei: ort(o, w, frei, hier), lambda t: fail(quelle, t), d.get({"wuerfeln": "wuerfel", "kasse": "kasse"}.get(s["art"], "verteidigung")))
             if not isinstance(s.get("wirkung"), list) or len(s["wirkung"]) != 3 or not all(isinstance(t, str) and t.strip() for t in s["wirkung"]):
                 fail(quelle, f"{wo}: 'wirkung' needs three reactions: for 0, 1 and 2 points")
         antworten = s.get("antworten") if "art" not in s else [{"punkte": 2 - n, "text": "–", "wirkung": s["wirkung"][2 - n]} for n in range(3)]
@@ -1302,7 +1328,8 @@ def layout(title, active, main, description="", scripts=(), noindex=False, farbe
                    *(["abenteuer-akte.js"] if "&quot;art&quot;:&quot;akte&quot;" in main else []),
                    *(["abenteuer-programm.js"] if "&quot;art&quot;:&quot;programm&quot;" in main else []),
                    *(["abenteuer-graben.js"] if "&quot;art&quot;:&quot;graben&quot;" in main else []),
-                   *(["abenteuer-regie.js"] if "&quot;art&quot;:&quot;regie&quot;" in main else []), "abenteuer.js")
+                   *(["abenteuer-regie.js"] if "&quot;art&quot;:&quot;regie&quot;" in main else []),
+                   *(["abenteuer-kasse.js"] if "&quot;art&quot;:&quot;kasse&quot;" in main else []), "abenteuer.js")
     script_tags = "".join(f'<script src="{asset(s)}"></script>'
                           for s in ("kern.js", "hinweis.js", "animation.js", *scripts))
     return f"""<!doctype html>
