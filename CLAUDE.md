@@ -298,7 +298,8 @@ runs it, `abenteuer-bilder.js` draws, `abenteuer-spiele.js` holds the tasks betw
   director dismisses everybody in one day; three letters to check and stamp, wire the reasons, four talks, side quests, epilogue), `kuendigungsschutz` (hard: a Wild West park
   whose boss dismisses the player; catch the lawful reasons, collect the papers, then a dice duel at noon at the labour court, side quests, four endings),
   `abmahnung` (hard: a football club on the day of its final; the learner is the referee for the staff in three rounds, each harder: no card, yellow or red, wire the
-  floodlight, four talks, side quests, epilogue).
+  floodlight, four talks, side quests, epilogue), `betriebsrat` (hard: a toy workshop in the snow in January; the staff elects a works council, the learner makes the list of
+  voters and chairs three meetings, each harder, wires the sleigh, three talks, side quests, epilogue).
 
 How it is written: a ` ```abenteuer ` block holds one line,
 `datei: <slug>.abenteuer.yaml`; the file next to the article holds the content, `abenteuer_html` in `build.py` checks it.
@@ -363,6 +364,11 @@ How it is written: a ` ```abenteuer ` block holds one line,
   mistake after a warning is red. Optional after yellow: `saetze`, three sentences for the letter, the exact one first, and `satzdarum`. `fertig`: the last text. `kulisse`: rasen,
   kabine, flutlicht. `team` at the top of the file holds name, `rolle` and looks of the people. One mistake still gives two points, two or three give one. Rules are tested in
   `assets/pfiff.test.js`. Map tiles: `(` pitch, `)` white line on it, `/` stand with fans, `|` goal.
+- `art: sitzung` (`abenteuer-sitzung.js`): a meeting of the works council with five votes. The boss has a `plan`; the learner picks the `stufe` of the ladder (1 information, 2 Mitwirkung,
+  3 Mitbestimmung; `stufedarum`), answers the doubts of four different people from `team` (`runde`: `wer`, `sagt`, three `wege`, the right one first, `darum`: a right answer raises a
+  hand), chooses the wording (`beschluss`: three sentences, the lawful one first; `beschlussdarum`) and lets them vote. `fertig`: two texts, with a majority (3 of 5) and without. `kulisse`:
+  werkstatt, stube, stall. One mistake still gives two points, more with a majority one, no majority none. Rules are tested in `assets/sitzung.test.js`. Map tiles: `[` `]` back and
+  front of a sleigh, `^` fir tree with candles; `tiere` also has a `ren` (reindeer); `hut: zipfel` with `hutfarbe` is a knitted cap.
 - `ende.enden`: several endings (`titel`, `text`, `tipp`, `szene` + `punkte`, `geholfen` = side quests); the first that fits is shown,
   the last one has no condition.
 - `nebenaufgaben`: side quests (blue "?" over a person): somebody who is not the person of the scene asks for help, a thing is found or carried, thanks.

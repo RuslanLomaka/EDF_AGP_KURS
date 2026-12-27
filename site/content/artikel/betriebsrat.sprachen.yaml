@@ -1,0 +1,186 @@
+# Translations of betriebsrat.md, made by computer. The German text is the original.
+# kurz: one line per point of "Kurz gesagt". plus: the tips with a star. spiel: per scene of the game [task, rule, phrase].
+uk:
+  kurz:
+    - "Betriebsrat (виробнича рада) представляє всіх працівників підприємства перед роботодавцем – незалежно від того, чи є вони у профспілці."
+    - "Обрати її можна, якщо є щонайменше 5 працівників. Але вона не обов’язкова."
+    - "Голосувати можуть усі від 16 років. Обраним може бути той, кому 18 і хто працює на підприємстві 6 місяців."
+    - "Рада працює 4 роки. Наступні великі вибори – у 2030 році (з 1 березня до 31 травня). Якщо ради ще немає, обрати її можна будь-коли."
+    - "Її права мають три сходинки: отримувати інформацію – висловлювати думку – вирішувати разом."
+    - "Перед кожним звільненням роботодавець має вислухати раду. Інакше звільнення недійсне."
+    - "Члени ради не отримують додаткових грошей, але особливо захищені від звільнення: під час повноважень і ще 1 рік після них."
+  plus:
+    t-kaffee: "Там добре розмовляти, але ухвалити нічого не можна. Для рішення потрібне справжнє засідання із запрошенням і порядком денним. Каву можна взяти із собою."
+    t-aerger: "Ні. Через скаргу роботодавець не може ставити Вас у гірше становище. Так написано в законі (§ 84 BetrVG)."
+    t-widerspruch: "Вона може допомогти в суді. Хто вчасно подав позов, після правильного заперечення часто може вимагати працювати далі до кінця процесу."
+  spiel:
+    start: ["Січень. У майстерні іграшок «Вінтербарт» у селі Танненклінгель усі втомлені, навіть коні-гойдалки. Але шеф має нову ідею: тепер він робить іще й Великдень! З нічною зміною, дронами й камерами в снігових кулях. Представництва для 62 працівників немає. Поки що немає. Ваше завдання: створіть виробничу раду й проведіть три засідання."]
+    "anfrage": ["На подвір’ї стоїть Нкечі перед 300 порожніми коробками. Схоже, у неї є план. Підійдіть до неї.", "Якщо є 5 працівників, колектив може обрати раду. Шеф не мусить це дозволяти й не може заборонити.", "Ми хочемо обрати виробничу раду."]
+    "wahl": ["У цеху Еліф пише список виборців. Вітер здув зі столу всі картки. Підійдіть до неї.", "Голосувати можуть усі працівники від 16 років: також учні, люди на неповній ставці й новенькі. Шеф не голосує.", "Чи є я у списку виборців?"]
+    "nacht": ["Перше засідання! Тадеуш змайстрував стільці. Один із них гойдається. Підійдіть до нього.", "Щодо робочого часу рада вирішує разом із шефом. Вона ухвалює рішення на засіданні більшістю.", "Ми проголосуємо за це."]
+    "leiter": ["У гаражі Богдан стоїть перед санями. У кожній руці в нього шість кабелів. Підійдіть до нього.", "Залежно від теми рада має різні права: отримувати інформацію, висловлювати думку, вирішувати разом.", "Ви вже запитали виробничу раду?"]
+    "streik": ["Біля столу Оллі малює плакат. Плакат більший за нього. Підійдіть до нього.", "Рада не може страйкувати, вона веде переговори. До страйку може закликати профспілка.", "Шукаймо рішення разом."]
+    "drohnen": ["Друге засідання – біля саней. Прія має печиво й погані новини. Підійдіть до неї.", "Щодо нових цехів чи машин рада висловлює думку. Права вето там у неї немає.", "У нас є пропозиція."]
+    "rentier": ["У стайні ще горить світло. Свенья стоїть біля оленів і тримає листа. Підійдіть до неї.", "Без заслуховування ради звільнення недійсне. Подати позов усе одно треба за три тижні.", "Чи вислухали раду заздалегідь?"]
+    "kugeln": ["Під ліхтарем чекає пан Вінтербарт. У нього снігова куля, і куля дивиться на Вас. Підійдіть до нього.", "Камери для контролю можливі лише за згодою. Члени ради не отримують додаткових грошей, але захищені від звільнення.", "Ми з цим не згодні."]
+ar:
+  kurz:
+    - "يمثل الـ Betriebsrat (مجلس العاملين) جميع العاملين في المنشأة أمام صاحب العمل، سواء كانوا في نقابة أم لا."
+    - "يمكن انتخابه ابتداءً من 5 عاملين. لكنه ليس إلزاميًا."
+    - "يحق التصويت لكل من بلغ 16 سنة. ويمكن انتخاب من بلغ 18 سنة ويعمل في المنشأة منذ 6 أشهر."
+    - "مدة المجلس 4 سنوات. الانتخابات الكبيرة القادمة في 2030 (من 1 مارس إلى 31 مايو). وإذا لم يكن هناك مجلس بعد، يمكن الانتخاب في أي وقت."
+    - "لحقوقه ثلاث درجات: الحصول على المعلومات، ثم إبداء الرأي، ثم المشاركة في القرار."
+    - "قبل كل إنهاء عمل يجب على صاحب العمل أن يستمع إلى المجلس. وإلا كان الإنهاء باطلًا."
+    - "لا يحصل الأعضاء على مال إضافي، لكن لهم حماية خاصة من إنهاء العمل: خلال مدة ولايتهم وسنة واحدة بعدها."
+  plus:
+    t-kaffee: "هناك يمكن الحديث جيدًا، لكن لا يمكن اتخاذ قرار. القرار يحتاج إلى جلسة حقيقية بدعوة وجدول أعمال. ويمكن للقهوة أن تأتي معكم."
+    t-aerger: "لا. لا يجوز لصاحب العمل أن يضرّ بك بسبب شكوى. هكذا يقول القانون (§ 84 BetrVG)."
+    t-widerspruch: "قد يساعد أمام المحكمة. من يرفع الدعوى في الوقت المحدد يمكنه غالبًا، بعد اعتراض صحيح من المجلس، أن يطلب مواصلة العمل حتى نهاية القضية."
+  spiel:
+    start: ["إنه شهر يناير. في ورشة الألعاب فينتربارت في قرية تانينكلينغل الجميع متعبون، حتى الأحصنة الهزازة. لكن المدير لديه فكرة جديدة: سيعمل الآن لعيد الفصح أيضًا! مع عمل ليلي وطائرات مسيّرة وكاميرات في كرات الثلج. لا يوجد من يمثل العاملين الـ 62. ليس بعد. مهمتك: أسس مجلسًا للعاملين وأدر ثلاث جلسات."]
+    "anfrage": ["في الساحة تقف نكيتشي أمام 300 صندوق فارغ. يبدو أن لديها خطة. اذهب إليها.", "ابتداءً من 5 عاملين يحق للعاملين انتخاب مجلس. لا يحتاج ذلك إلى إذن المدير ولا يجوز له منعه.", "نود أن ننتخب مجلسًا للعاملين."]
+    "wahl": ["في القاعة تكتب إليف قائمة الناخبين. الريح أطارت كل البطاقات عن الطاولة. اذهب إليها.", "يحق التصويت لكل العاملين من عمر 16: المتدربين أيضًا والعاملين بدوام جزئي والجدد. المدير لا يصوّت.", "هل اسمي في قائمة الناخبين؟"]
+    "nacht": ["الجلسة الأولى! صنع تاديوش كراسي. أحدها يهتز. اذهب إليه.", "في أوقات العمل يشارك المجلس في القرار. ويتخذ قراراته في جلسة بالأغلبية.", "سنصوّت على ذلك."]
+    "leiter": ["في المرآب يقف بوغدان أمام الزلاجة. في كل يد يحمل ستة أسلاك. اذهب إليه.", "حسب الموضوع للمجلس حقوق مختلفة: المعلومات، وإبداء الرأي، والمشاركة في القرار.", "هل سألتم مجلس العاملين؟"]
+    "streik": ["بجانب الطاولة يرسم أولي لافتة. إنها أكبر منه. اذهب إليه.", "لا يجوز للمجلس أن يُضرب، بل يتفاوض. النقابة هي التي يمكنها الدعوة إلى الإضراب.", "لنبحث معًا عن حل."]
+    "drohnen": ["الجلسة الثانية بجانب الزلاجة. لدى بريا بسكويت وأخبار سيئة. اذهب إليها.", "عند إنشاء قاعات جديدة أو شراء آلات يبدي المجلس رأيه. ليس له هناك حق النقض.", "لدينا اقتراح."]
+    "rentier": ["ما زال الضوء مشتعلًا في الإسطبل. تقف سفينيا عند الرنّات وفي يدها رسالة. اذهب إليها.", "إنهاء العمل دون الاستماع إلى المجلس باطل. لكن يجب رفع الدعوى خلال ثلاثة أسابيع رغم ذلك.", "هل تم الاستماع إلى المجلس مسبقًا؟"]
+    "kugeln": ["تحت المصباح ينتظر السيد فينتربارت. معه كرة ثلج، والكرة تنظر إليك. اذهب إليه.", "كاميرات المراقبة لا تجوز إلا بموافقة المجلس. لا يحصل الأعضاء على مال إضافي، لكنهم محميون من إنهاء العمل.", "نحن لا نوافق على ذلك."]
+fa:
+  kurz:
+    - "Betriebsrat (شورای کارکنان) همهٔ کارکنان یک محل کار را در برابر کارفرما نمایندگی می‌کند؛ چه عضو سندیکا باشند چه نباشند."
+    - "از 5 کارمند به بالا می‌توان آن را انتخاب کرد. اما اجباری نیست."
+    - "همه از 16 سالگی حق رأی دارند. کسی می‌تواند انتخاب شود که 18 ساله باشد و 6 ماه در آنجا کار کرده باشد."
+    - "دورهٔ شورا 4 سال است. انتخابات بزرگ بعدی در سال 2030 است (1 مارس تا 31 مه). اگر هنوز شورایی نیست، هر زمان می‌توان انتخاب کرد."
+    - "حقوق آن سه پله دارد: خبر گرفتن – نظر دادن – با هم تصمیم گرفتن."
+    - "پیش از هر اخراج، کارفرما باید نظر شورا را بشنود. وگرنه اخراج بی‌اعتبار است."
+    - "اعضا پول اضافی نمی‌گیرند، اما در برابر اخراج حمایت ویژه دارند: در دورهٔ خود و 1 سال پس از آن."
+  plus:
+    t-kaffee: "آنجا خوب می‌شود حرف زد، اما نمی‌شود تصمیم رسمی گرفت. تصمیم به جلسه‌ای واقعی با دعوت‌نامه و دستور جلسه نیاز دارد. قهوه هم می‌تواند بیاید."
+    t-aerger: "نه. کارفرما حق ندارد به‌خاطر شکایت به شما ضرر برساند. در قانون چنین آمده است (§ 84 BetrVG)."
+    t-widerspruch: "می‌تواند در دادگاه کمک کند. کسی که به‌موقع شکایت کند، پس از اعتراض درست شورا اغلب می‌تواند بخواهد که تا پایان دادرسی به کار ادامه دهد."
+  spiel:
+    start: ["ماه ژانویه است. در کارگاه اسباب‌بازی وینتربارت در روستای تاننکلینگل همه خسته‌اند، حتی اسب‌های گهواره‌ای. اما رئیس فکر تازه‌ای دارد: حالا عید پاک را هم انجام می‌دهد! با شیفت شب، پهپاد و دوربین در گوی‌های برفی. برای 62 کارمند هیچ نمایندگی وجود ندارد. هنوز نه. وظیفهٔ شما: شورای کارکنان تشکیل دهید و سه جلسه را اداره کنید."]
+    "anfrage": ["در حیاط نکچی جلوی 300 جعبهٔ خالی ایستاده است. به نظر می‌رسد نقشه‌ای دارد. نزد او بروید.", "از 5 کارمند به بالا کارکنان می‌توانند شورا انتخاب کنند. اجازهٔ رئیس لازم نیست و او حق جلوگیری ندارد.", "می‌خواهیم شورای کارکنان انتخاب کنیم."]
+    "wahl": ["در سالن الیف فهرست رأی‌دهندگان را می‌نویسد. باد همهٔ کارت‌ها را از میز برده است. نزد او بروید.", "همهٔ کارکنان از 16 سالگی حق رأی دارند: کارآموزان، پاره‌وقت‌ها و تازه‌واردها هم. رئیس رأی نمی‌دهد.", "آیا نام من در فهرست رأی‌دهندگان هست؟"]
+    "nacht": ["اولین جلسه! تادئوش صندلی ساخته است. یکی از آن‌ها تاب می‌خورد. نزد او بروید.", "دربارهٔ ساعت کار، شورا در تصمیم شریک است. در جلسه و با اکثریت تصمیم می‌گیرد.", "در این باره رأی می‌گیریم."]
+    "leiter": ["در گاراژ بوگدان جلوی سورتمه ایستاده است. در هر دست شش سیم دارد. نزد او بروید.", "بسته به موضوع، شورا حقوق متفاوتی دارد: خبر گرفتن، نظر دادن، با هم تصمیم گرفتن.", "آیا از شورای کارکنان پرسیده‌اید؟"]
+    "streik": ["کنار میز اولی یک تابلو نقاشی می‌کند. تابلو از خودش بزرگ‌تر است. نزد او بروید.", "شورا حق اعتصاب ندارد، مذاکره می‌کند. سندیکا می‌تواند به اعتصاب دعوت کند.", "بیایید دنبال راه‌حل بگردیم."]
+    "drohnen": ["جلسهٔ دوم کنار سورتمه است. پریا بیسکویت و خبرهای بد دارد. نزد او بروید.", "دربارهٔ سالن یا دستگاه‌های تازه، شورا نظر می‌دهد. آنجا حق وتو ندارد.", "ما یک پیشنهاد داریم."]
+    "rentier": ["در اصطبل هنوز چراغ روشن است. سوِنیا کنار گوزن‌ها ایستاده و نامه‌ای در دست دارد. نزد او بروید.", "اخراج بدون شنیدن نظر شورا بی‌اعتبار است. با این حال باید تا سه هفته شکایت کرد.", "آیا پیش از آن نظر شورا را شنیده‌اند؟"]
+    "kugeln": ["زیر چراغ آقای وینتربارت منتظر است. یک گوی برفی دارد و گوی به شما نگاه می‌کند. نزد او بروید.", "دوربین برای کنترل فقط با موافقت ممکن است. اعضا پول اضافی نمی‌گیرند، اما در برابر اخراج حمایت می‌شوند.", "ما با این موافق نیستیم."]
+tr:
+  kurz:
+    - "Betriebsrat (işyeri temsilciliği), işverene karşı işyerindeki tüm çalışanları temsil eder; sendika üyesi olup olmamaları fark etmez."
+    - "5 çalışandan itibaren seçilebilir. Ama zorunlu değildir."
+    - "16 yaşından itibaren herkes oy kullanabilir. 18 yaşında olan ve 6 aydır işyerinde çalışan seçilebilir."
+    - "Görev süresi 4 yıldır. Bir sonraki büyük seçim 2030’dadır (1 Mart – 31 Mayıs). Henüz temsilcilik yoksa her zaman seçim yapılabilir."
+    - "Haklarının üç basamağı vardır: bilgi almak – görüş bildirmek – birlikte karar vermek."
+    - "İşveren her fesihten önce temsilciliği dinlemelidir. Yoksa fesih geçersizdir."
+    - "Üyeler ek para almaz ama feshe karşı özel olarak korunur: görev süresince ve sonraki 1 yıl boyunca."
+  plus:
+    t-kaffee: "Orada iyi konuşulur ama karar alınamaz. Karar için davetli ve gündemli gerçek bir toplantı gerekir. Kahve de gelebilir."
+    t-aerger: "Hayır. İşveren şikâyet ettiğiniz için size zarar veremez. Yasada böyle yazar (§ 84 BetrVG)."
+    t-widerspruch: "Mahkemede yardımcı olabilir. Zamanında dava açan kişi, doğru bir itirazdan sonra çoğu zaman dava bitene kadar çalışmaya devam etmeyi isteyebilir."
+  spiel:
+    start: ["Aylardan ocak. Tannenklingel köyündeki Winterbart oyuncak atölyesinde herkes yorgun, sallanan atlar bile. Ama patronun yeni bir fikri var: Artık Paskalya işini de yapacak! Gece vardiyası, dronlar ve kar kürelerinde kameralarla. 62 çalışanın bir temsilciliği yok. Henüz yok. Göreviniz: Bir işyeri temsilciliği kurun ve üç toplantı yönetin."]
+    "anfrage": ["Avluda Nkechi 300 boş kutunun önünde duruyor. Bir planı var gibi görünüyor. Yanına gidin.", "5 çalışandan itibaren çalışanlar temsilcilik seçebilir. Patronun izni gerekmez ve patron bunu engelleyemez.", "İşyeri temsilciliği seçmek istiyoruz."]
+    "wahl": ["Salonda Elif seçmen listesini yazıyor. Rüzgâr bütün kartları masadan uçurmuş. Yanına gidin.", "16 yaşından itibaren tüm çalışanlar oy kullanabilir: çıraklar, yarı zamanlılar ve yeniler de. Patron oy kullanmaz.", "Seçmen listesinde var mıyım?"]
+    "nacht": ["İlk toplantı! Tadeusz sandalye yapmış. Biri sallanıyor. Yanına gidin.", "Çalışma saatlerinde temsilcilik birlikte karar verir. Toplantıda çoğunlukla karar alır.", "Bunu oylayacağız."]
+    "leiter": ["Garajda Bogdan kızağın önünde duruyor. Her elinde altı kablo var. Yanına gidin.", "Konuya göre temsilciliğin farklı hakları vardır: bilgi almak, görüş bildirmek, birlikte karar vermek.", "İşyeri temsilciliğine sordunuz mu?"]
+    "streik": ["Masanın yanında Olli bir pankart boyuyor. Pankart ondan büyük. Yanına gidin.", "Temsilcilik grev yapamaz, müzakere eder. Greve sendika çağırabilir.", "Gelin bir çözüm arayalım."]
+    "drohnen": ["İkinci toplantı kızağın yanında. Priya’nın kurabiyeleri ve kötü haberleri var. Yanına gidin.", "Yeni salon veya makinelerde temsilcilik görüş bildirir. Orada veto hakkı yoktur.", "Bir önerimiz var."]
+    "rentier": ["Ahırda hâlâ ışık yanıyor. Svenja ren geyiklerinin yanında, elinde bir mektupla duruyor. Yanına gidin.", "Temsilcilik dinlenmeden yapılan fesih geçersizdir. Yine de üç hafta içinde dava açmak gerekir.", "Temsilcilik önceden dinlendi mi?"]
+    "kugeln": ["Fenerin altında Bay Winterbart bekliyor. Elinde bir kar küresi var ve küre size bakıyor. Yanına gidin.", "Denetim kameraları yalnızca onayla olur. Üyeler ek para almaz ama feshe karşı korunur.", "Buna razı değiliz."]
+bg:
+  kurz:
+    - "Betriebsrat (работническият съвет) представлява всички служители в предприятието пред работодателя – без значение дали са в профсъюз."
+    - "Може да се избере при поне 5 служители. Но не е задължителен."
+    - "Да гласуват могат всички от 16 години. Избран може да бъде този, който е на 18 и работи в предприятието от 6 месеца."
+    - "Мандатът е 4 години. Следващите големи избори са през 2030 г. (1 март – 31 май). Ако още няма съвет, може да се избира по всяко време."
+    - "Правата му имат три стъпала: да получава информация – да дава мнение – да решава заедно."
+    - "Преди всяко уволнение работодателят трябва да изслуша съвета. Иначе уволнението е недействително."
+    - "Членовете не получават допълнителни пари, но са специално защитени от уволнение: по време на мандата и 1 година след него."
+  plus:
+    t-kaffee: "Там се говори добре, но нищо не може да се реши. За решение трябва истинско заседание с покана и дневен ред. Кафето може да дойде."
+    t-aerger: "Не. Работодателят не бива да Ви ощетява заради оплакване. Така пише в закона (§ 84 BetrVG)."
+    t-widerspruch: "То може да помогне в съда. Който подаде иск навреме, след правилно възражение често може да поиска да работи до края на делото."
+  spiel:
+    start: ["Януари е. В работилницата за играчки „Винтербарт“ в село Таненклингел всички са уморени, дори дървените кончета. Но шефът има нова идея: вече прави и Великден! С нощна смяна, дронове и камери в снежните топки. Представителство за 62-мата служители няма. Още няма. Задачата Ви: създайте работнически съвет и водете три заседания."]
+    "anfrage": ["На двора Нкечи стои пред 300 празни кашона. Изглежда, че има план. Отидете при нея.", "При поне 5 служители хората могат да изберат съвет. Шефът не трябва да разрешава и не бива да пречи.", "Искаме да изберем работнически съвет."]
+    "wahl": ["В халето Елиф пише списъка на избирателите. Вятърът е издухал всички картички от масата. Отидете при нея.", "Да гласуват могат всички служители от 16 години: и учениците, и хората на непълен ден, и новите. Шефът не гласува.", "В списъка на избирателите ли съм?"]
+    "nacht": ["Първото заседание! Тадеуш е направил столове. Единият се люлее. Отидете при него.", "За работното време съветът решава заедно с шефа. Той взема решения на заседание с мнозинство.", "Ще гласуваме за това."]
+    "leiter": ["В гаража Богдан стои пред шейната. Във всяка ръка държи шест кабела. Отидете при него.", "Според темата съветът има различни права: да получава информация, да дава мнение, да решава заедно.", "Попитахте ли вече работническия съвет?"]
+    "streik": ["До масата Оли рисува плакат. Плакатът е по-голям от него. Отидете при него.", "Съветът не бива да стачкува, той преговаря. Към стачка може да призове профсъюзът.", "Нека потърсим решение."]
+    "drohnen": ["Второто заседание е до шейната. Прия има бисквити и лоши новини. Отидете при нея.", "За нови халета или машини съветът дава мнение. Там няма право на вето.", "Имаме предложение."]
+    "rentier": ["В обора още свети. Свеня стои при елените и държи писмо. Отидете при нея.", "Без изслушване на съвета уволнението е недействително. Въпреки това искът трябва да се подаде до три седмици.", "Изслушан ли е съветът предварително?"]
+    "kugeln": ["Под фенера чака господин Винтербарт. Държи снежна топка и топката Ви гледа. Отидете при него.", "Камери за контрол може да има само със съгласие. Членовете не получават допълнителни пари, но са защитени от уволнение.", "Не сме съгласни с това."]
+ro:
+  kurz:
+    - "Betriebsrat (consiliul angajaților) îi reprezintă pe toți angajații firmei în fața angajatorului – indiferent dacă sunt sau nu în sindicat."
+    - "Poate fi ales de la 5 angajați. Dar nu este obligatoriu."
+    - "Pot vota toți de la 16 ani. Poate fi ales cine are 18 ani și lucrează de 6 luni în firmă."
+    - "Consiliul are un mandat de 4 ani. Următoarele alegeri mari sunt în 2030 (1 martie – 31 mai). Dacă nu există încă un consiliu, se poate alege oricând."
+    - "Drepturile lui au trei trepte: să fie informat – să își spună părerea – să decidă împreună."
+    - "Înainte de fiecare concediere, angajatorul trebuie să asculte consiliul. Altfel concedierea nu este valabilă."
+    - "Membrii nu primesc bani în plus, dar sunt protejați special împotriva concedierii: în timpul mandatului și încă 1 an după aceea."
+  plus:
+    t-kaffee: "Acolo se poate vorbi bine, dar nu se poate hotărî nimic. O hotărâre cere o ședință adevărată, cu invitație și ordine de zi. Cafeaua poate veni și ea."
+    t-aerger: "Nu. Angajatorul nu are voie să vă dezavantajeze din cauza unei plângeri. Așa scrie în lege (§ 84 BetrVG)."
+    t-widerspruch: "Poate ajuta la tribunal. Cine depune acțiunea la timp poate cere adesea, după o obiecție corectă, să lucreze în continuare până la sfârșitul procesului."
+  spiel:
+    start: ["Este ianuarie. În atelierul de jucării Winterbart din satul Tannenklingel toți sunt obosiți, chiar și căluții de lemn. Dar șeful are o idee nouă: acum face și Paștele! Cu tură de noapte, drone și camere în globurile de zăpadă. Cei 62 de angajați nu au un consiliu. Nu încă. Sarcina dumneavoastră: înființați un consiliu al angajaților și conduceți trei ședințe."]
+    "anfrage": ["În curte, Nkechi stă în fața a 300 de cutii goale. Pare că are un plan. Mergeți la ea.", "De la 5 angajați, personalul poate alege un consiliu. Șeful nu trebuie să permită și nu are voie să împiedice.", "Vrem să alegem un consiliu al angajaților."]
+    "wahl": ["În hală, Elif scrie lista de alegători. Vântul a suflat toate cartonașele de pe masă. Mergeți la ea.", "Pot vota toți angajații de la 16 ani: și ucenicii, și cei cu normă parțială, și cei noi. Șeful nu votează.", "Sunt pe lista de alegători?"]
+    "nacht": ["Prima ședință! Tadeusz a făcut scaune. Unul se leagănă. Mergeți la el.", "Despre timpul de lucru consiliul decide împreună cu șeful. Hotărăște în ședință, cu majoritate.", "Vom vota asta."]
+    "leiter": ["În garaj, Bogdan stă în fața saniei. În fiecare mână are șase cabluri. Mergeți la el.", "În funcție de temă, consiliul are drepturi diferite: să fie informat, să își spună părerea, să decidă împreună.", "Ați întrebat deja consiliul angajaților?"]
+    "streik": ["Lângă masă, Olli pictează un afiș. Este mai mare decât el. Mergeți la el.", "Consiliul nu are voie să facă grevă, el negociază. La grevă poate chema un sindicat.", "Haideți să căutăm o soluție."]
+    "drohnen": ["A doua ședință este lângă sanie. Priya are biscuiți și vești proaste. Mergeți la ea.", "La hale sau mașini noi, consiliul își spune părerea. Acolo nu are drept de veto.", "Avem o propunere."]
+    "rentier": ["În grajd mai este lumină. Svenja stă lângă reni și are o scrisoare în mână. Mergeți la ea.", "Fără ascultarea consiliului, concedierea nu este valabilă. Totuși, acțiunea trebuie depusă în trei săptămâni.", "A fost ascultat consiliul înainte?"]
+    "kugeln": ["Sub felinar așteaptă domnul Winterbart. Are un glob de zăpadă, iar globul se uită la dumneavoastră. Mergeți la el.", "Camerele de control sunt posibile doar cu acord. Membrii nu primesc bani în plus, dar sunt protejați împotriva concedierii.", "Nu suntem de acord cu asta."]
+pl:
+  kurz:
+    - "Betriebsrat (rada zakładowa) reprezentuje wszystkich pracowników zakładu wobec pracodawcy – bez względu na to, czy należą do związku zawodowego."
+    - "Można ją wybrać od 5 pracowników. Nie jest jednak obowiązkowa."
+    - "Głosować mogą wszyscy od 16 lat. Wybrany może być ten, kto ma 18 lat i pracuje w zakładzie od 6 miesięcy."
+    - "Kadencja trwa 4 lata. Następne duże wybory są w 2030 roku (1 marca – 31 maja). Jeśli rady jeszcze nie ma, można ją wybrać w każdej chwili."
+    - "Jej prawa mają trzy stopnie: otrzymywać informacje – wyrażać opinię – współdecydować."
+    - "Przed każdym wypowiedzeniem pracodawca musi wysłuchać rady. Inaczej wypowiedzenie jest nieważne."
+    - "Członkowie nie dostają dodatkowych pieniędzy, ale są szczególnie chronieni przed zwolnieniem: w czasie kadencji i 1 rok po niej."
+  plus:
+    t-kaffee: "Tam dobrze się rozmawia, ale nie można niczego uchwalić. Uchwała wymaga prawdziwego posiedzenia z zaproszeniem i porządkiem obrad. Kawa może przyjść."
+    t-aerger: "Nie. Z powodu skargi pracodawca nie może nikogo gorzej traktować. Tak jest w ustawie (§ 84 BetrVG)."
+    t-widerspruch: "Może pomóc w sądzie. Kto złoży pozew na czas, po prawidłowym sprzeciwie często może żądać dalszej pracy aż do końca procesu."
+  spiel:
+    start: ["Jest styczeń. W warsztacie zabawek Winterbart we wsi Tannenklingel wszyscy są zmęczeni, nawet konie na biegunach. Ale szef ma nowy pomysł: teraz robi też Wielkanoc! Z nocną zmianą, dronami i kamerami w śnieżnych kulach. Nikt nie reprezentuje 62 pracowników. Jeszcze nie. Zadanie: założyć radę zakładową i poprowadzić trzy posiedzenia."]
+    "anfrage": ["Na podwórzu Nkechi stoi przed 300 pustymi kartonami. Wygląda, jakby miała plan. Proszę do niej podejść.", "Od 5 pracowników załoga może wybrać radę. Szef nie musi na to pozwalać i nie może tego utrudniać.", "Chcemy wybrać radę zakładową."]
+    "wahl": ["W hali Elif pisze listę wyborców. Wiatr zdmuchnął ze stołu wszystkie karteczki. Proszę do niej podejść.", "Głosować mogą wszyscy pracownicy od 16 lat: także uczniowie zawodu, osoby na część etatu i nowi. Szef nie głosuje.", "Czy jestem na liście wyborców?"]
+    "nacht": ["Pierwsze posiedzenie! Tadeusz zrobił krzesła. Jedno się buja. Proszę do niego podejść.", "O czasie pracy rada współdecyduje. Podejmuje uchwały na posiedzeniu, większością głosów.", "Zagłosujemy nad tym."]
+    "leiter": ["W garażu Bogdan stoi przed saniami. W każdej ręce ma sześć kabli. Proszę do niego podejść.", "Zależnie od tematu rada ma różne prawa: otrzymywać informacje, wyrażać opinię, współdecydować.", "Czy pytali Państwo już radę zakładową?"]
+    "streik": ["Obok stołu Olli maluje transparent. Jest większy od niego. Proszę do niego podejść.", "Rada nie może strajkować, ona negocjuje. Do strajku może wezwać związek zawodowy.", "Poszukajmy rozwiązania."]
+    "drohnen": ["Drugie posiedzenie jest obok sań. Priya ma ciastka i złe wiadomości. Proszę do niej podejść.", "Przy nowych halach lub maszynach rada wyraża opinię. Prawa weta tam nie ma.", "Mamy propozycję."]
+    "rentier": ["W stajni jeszcze pali się światło. Svenja stoi przy reniferach i ma w ręce list. Proszę do niej podejść.", "Bez wysłuchania rady wypowiedzenie jest nieważne. Mimo to pozew trzeba złożyć w trzy tygodnie.", "Czy rada została wcześniej wysłuchana?"]
+    "kugeln": ["Pod latarnią czeka pan Winterbart. Ma śnieżną kulę, a kula patrzy. Proszę do niego podejść.", "Kamery do kontroli są możliwe tylko za zgodą. Członkowie nie dostają dodatkowych pieniędzy, ale są chronieni przed zwolnieniem.", "Nie zgadzamy się na to."]
+ku:
+  kurz:
+    - "Betriebsrat (şêwra karkeran) hemû karkerên cihê kar li hember kardêr temsîl dike – ferq nake ku ew di sendîkayê de ne an na."
+    - "Ji 5 karkeran û pê ve mirov dikare wê hilbijêre. Lê ew ne mecbûrî ye."
+    - "Ji 16 saliyê her kes dikare deng bide. Kesê ku 18 salî ye û 6 meh in li wir dixebite, dikare were hilbijartin."
+    - "Dema şêwrê 4 sal e. Hilbijartina mezin a din di 2030 de ye (1ê adarê heta 31ê gulanê). Heke hîn şêwr tune be, mirov her dem dikare hilbijêre."
+    - "Mafên wê sê pêpelûk in: agahdar bûn – nêrîn gotin – bi hev re biryar dan."
+    - "Berî her derxistina ji kar divê kardêr li şêwrê guhdarî bike. An na, derxistin ne derbasdar e."
+    - "Endam pereyê zêde nagirin, lê li dijî derxistina ji kar bi taybetî parastî ne: di dema wezîfeyê de û 1 sal piştî wê."
+  plus:
+    t-kaffee: "Li wir mirov baş dikare biaxive, lê nikare biryarê bide. Ji bo biryarê civîneke rast bi vexwendin û rojev lazim e. Qehwe jî dikare were."
+    t-aerger: "Na. Ji ber gilîkirinê kardêr nikare zirarê bide we. Di qanûnê de wisa dinivîse (§ 84 BetrVG)."
+    t-widerspruch: "Ew dikare li dadgehê alîkar be. Kesê ku di wextê de dozê veke, piştî îtirazeke rast pir caran dikare bixwaze ku heta dawiya dozê bixebite."
+  spiel:
+    start: ["Meha rêbendanê ye. Di atolyeya pêlîstokan a Winterbart de, li gundê Tannenklingel, her kes westiyayî ye, hespên darîn jî. Lê şef fikreke nû heye: Êdî ew Paskalyayê jî çêdike! Bi şeva kar, dron û kamerayên di gogên berfê de. Ji bo 62 karkeran temsîliyet tune ye. Hîn tune ye. Erka we: Şêwra karkeran ava bikin û sê civînan bi rê ve bibin."]
+    "anfrage": ["Li hewşê Nkechi li ber 300 qutiyên vala sekinî ye. Wisa xuya ye ku planeke wê heye. Biçin cem wê.", "Ji 5 karkeran û pê ve karker dikarin şêwrê hilbijêrin. Destûra şef ne lazim e û ew nikare rê lê bigire.", "Em dixwazin şêwra karkeran hilbijêrin."]
+    "wahl": ["Di salonê de Elif lîsteya dengdêran dinivîse. Bayê hemû kart ji ser masê birine. Biçin cem wê.", "Hemû karker ji 16 saliyê dikarin deng bidin: şagirt, kesên nîv-dem û yên nû jî. Şef deng nade.", "Ez di lîsteya dengdêran de me?"]
+    "nacht": ["Civîna yekem! Tadeusz kursî çêkirine. Yek ji wan dihejiyê. Biçin cem wî.", "Li ser dema kar şêwr bi şef re biryarê dide. Ew di civînê de bi piraniyê biryarê dide.", "Em ê li ser vê deng bidin."]
+    "leiter": ["Di garajê de Bogdan li ber kaşokê sekinî ye. Di her destî de şeş kablo hene. Biçin cem wî.", "Li gorî mijarê mafên şêwrê cuda ne: agahdar bûn, nêrîn gotin, bi hev re biryar dan.", "We ji şêwra karkeran pirsî?"]
+    "streik": ["Li kêleka masê Olli pankartekê çêdike. Ew ji wî mezintir e. Biçin cem wî.", "Şêwr nikare grevê bike, ew danûstandinê dike. Sendîka dikare banga grevê bike.", "Werin em li çareyekê bigerin."]
+    "drohnen": ["Civîna duyem li kêleka kaşokê ye. Li ba Priya biskuwît û nûçeyên xirab hene. Biçin cem wê.", "Ji bo salon an makîneyên nû şêwr nêrîna xwe dibêje. Li wir mafê wê yê vetoyê tune ye.", "Pêşniyareke me heye."]
+    "rentier": ["Di axur de hîn ronahî heye. Svenja li cem ajelên ren sekinî ye û nameyek di destê wê de ye. Biçin cem wê.", "Bê guhdarîkirina şêwrê derxistina ji kar ne derbasdar e. Dîsa jî divê di sê hefteyan de doz bê vekirin.", "Berê li şêwrê hat guhdarîkirin?"]
+    "kugeln": ["Li bin fenerê birêz Winterbart li bendê ye. Gogeke berfê di destê wî de ye û gog li we dinihêre. Biçin cem wî.", "Kamerayên kontrolê tenê bi erêkirinê dibin. Endam pereyê zêde nagirin, lê li dijî derxistina ji kar parastî ne.", "Em bi vê ne razî ne."]

@@ -245,8 +245,8 @@ szenen:
     art: verbinden
     bei: bogdan
     uhr: "13:00"
-    auftrag: "In der Garage liegt Bogdan unter dem Schlitten. Man sieht nur seine Schuhe. Gehen Sie zu ihm."
-    text: "„Die Lichter am Schlitten sind aus“, sagt eine Stimme von unten. „Herr Winterbart hat an jedes Kabel einen Zettel gehängt. Er wollte die Regeln vom Betriebsrat lernen. Jetzt ist alles durcheinander. Er auch.“"
+    auftrag: "In der Garage steht Bogdan vor dem Schlitten. In jeder Hand hat er sechs Kabel. Gehen Sie zu ihm."
+    text: "„Die Lichter am Schlitten sind aus“, sagt Bogdan. „Herr Winterbart hat an jedes Kabel einen Zettel gehängt. Er wollte die Regeln vom Betriebsrat lernen. Jetzt ist alles durcheinander. Er auch.“"
     frage: "Was passt zusammen? Verbinden Sie die Kabel."
     fertig: "Klick! Vorne am Schlitten wird es rot, dann grün, dann sehr hell."
     paare:
@@ -257,19 +257,19 @@ szenen:
     wirkung:
       - "Der Schlitten blinkt links und rechts gleichzeitig. „Das heißt: Ich weiß nicht, wohin“, sagt Bogdan."
       - "Fast alle Lichter brennen. „Für einen Flug bei Vollmond reicht es“, sagt Bogdan."
-      - "Der Schlitten leuchtet wie ein Jahrmarkt. Bogdan kommt unter ihm hervor und hat Tränen in den Augen. Oder Öl."
+      - "Der Schlitten leuchtet wie ein Jahrmarkt. Bogdan hat Tränen in den Augen. Oder Öl."
     tipp: "Arbeitszeit: gemeinsam entscheiden. Bauen: früh sagen und beraten. Kündigung: vorher anhören."
     merke: "Je nach Thema hat der Betriebsrat andere Rechte: informiert werden, mitreden, mitbestimmen."
     satz: "Haben Sie schon den Betriebsrat gefragt?"
   - id: streik
     bei: olli
     uhr: "14:00"
-    auftrag: "Olli steht auf einem Hocker und malt ein Schild. Der Hocker wackelt, das Schild auch. Gehen Sie zu ihm."
+    auftrag: "Neben dem Tisch malt Olli ein Schild. Es ist größer als er. Gehen Sie zu ihm."
     text: "„Der Chef hört mir nie zu!“, ruft Olli. Auf dem Schild steht: „DER BETRIEBSRAT STREIKT!“ „Alle legen morgen die Arbeit hin. Ich rufe es gleich durch die Halle. Als Betriebsrat, mit Megafon! Machst du mit, {vorname}?“"
     antworten:
       - punkte: 2
         text: "„Der Betriebsrat darf nicht zum Streik aufrufen. Wir verhandeln. Streiks macht die Gewerkschaft.“"
-        wirkung: "Olli steigt vom Hocker. „Dann male ich eben etwas anderes“, sagt er. Jetzt steht auf dem Schild: „DER BETRIEBSRAT TRIFFT SICH UM DREI.“ Mit Schleife."
+        wirkung: "Olli legt den Pinsel weg. „Dann male ich eben etwas anderes“, sagt er. Jetzt steht auf dem Schild: „DER BETRIEBSRAT TRIFFT SICH UM DREI.“ Mit Schleife."
       - punkte: 1
         text: "„Warte lieber bis nächste Woche. Heute sind viele krank.“"
         wirkung: "„Also nächste Woche!“, sagt Olli und malt weiter. Halt! Auch nächste Woche darf der Betriebsrat nicht zum Streik aufrufen."
@@ -320,7 +320,7 @@ szenen:
   - id: rentier
     bei: svenja
     uhr: "19:00"
-    auftrag: "Im Stall brennt noch Licht. Svenja sitzt bei den Rentieren und hat einen Brief in der Hand. Gehen Sie zu ihr."
+    auftrag: "Im Stall brennt noch Licht. Svenja steht bei den Rentieren und hat einen Brief in der Hand. Gehen Sie zu ihr."
     text: "„Das ist meine Kündigung“, sagt Svenja leise. „Der Chef sagt, Drohnen fressen kein Heu. Hat er euch im Betriebsrat vorher gefragt?“ Sie überlegen. Nein, das hat er nicht! „Und was heißt das jetzt für mich?“"
     antworten:
       - punkte: 2

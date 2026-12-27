@@ -5,8 +5,8 @@ datum: "2026-11-17"
 reihenfolge: 1
 thema: "Arbeitsrecht"
 abschnittsnummern: true
-#worttipps: true
-#standard: "2026-12-22"
+worttipps: true
+standard: "2026-12-22"
 stichwoerter:
   - Betriebsrat
   - Betriebsratswahl
@@ -444,7 +444,7 @@ erklaerung: "Im Betrieb hilft der Betriebsrat, im öffentlichen Dienst der Perso
 
 <p class="zeit">25 Minuten</p>
 
-**Lesen Sie zuerst die Abschnitte 1 bis 6. Dieses Spiel ist schwer!** In der Spielzeugwerkstatt Winterbart ist das große Fest vorbei. Alle sind müde. Da hat der Chef eine Idee, und dann noch eine, und dann noch eine. Sie gründen mit den Kollegen einen Betriebsrat und leiten drei Sitzungen: Wer hat Zweifel? Was steht im Gesetz? Und bekommen Sie eine Mehrheit? Ob der Chef wirklich der ist, für den ihn alle halten, verrät das Spiel nicht. Alle Personen sind erfunden, auch die Rentiere.
+**Lesen Sie zuerst die Abschnitte 1 bis 7. Dieses Spiel ist schwer!** In der Spielzeugwerkstatt Winterbart ist das große Fest vorbei. Alle sind müde. Da hat der Chef eine Idee, und dann noch eine, und dann noch eine. Sie gründen mit den Kollegen einen Betriebsrat und leiten drei Sitzungen: Wer hat Zweifel? Was steht im Gesetz? Und bekommen Sie eine Mehrheit? Ob der Chef wirklich der ist, für den ihn alle halten, verrät das Spiel nicht. Alle Personen sind erfunden, auch die Rentiere.
 
 ::: notiz
 **Tipps zum Spiel**
