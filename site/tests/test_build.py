@@ -103,7 +103,7 @@ class SyntheticSite:
         # minimal assets the layout may reference
         for name in ("style.css", "kern.js", "hinweis.js", "animation.js", "quiz.js", "lektion.js",
                      "vorlesen.js", "stand.js", "suche.js", "uebung.js", "kopieren.js", "abschnitte.js", "karten.js",
-                     "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer-programm.js", "abenteuer-graben.js", "abenteuer-regie.js", "abenteuer-abrechnen.js", "abenteuer-kasse.js", "abenteuer-schicht.js", "abenteuer.js", "uhr.js", "worttipps.js"):
+                     "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer-programm.js", "abenteuer-graben.js", "abenteuer-regie.js", "abenteuer-abrechnen.js", "abenteuer-kasse.js", "abenteuer-schicht.js", "abenteuer-pfiff.js", "abenteuer.js", "uhr.js", "worttipps.js"):
             write(self.site / "assets" / name, "/* test */\n")
         write(self.site / "themen.yaml", "- Arbeit & Geld\n- Arbeitsrecht\n- Selbstständigkeit\n")
         write(self.site / "betreiber.yaml",
@@ -855,6 +855,28 @@ karten:
         for anders, fehler in ((dict(kulisse="mond"), "'kulisse' must be"), (dict(partner="niemand"), "'partner'"), (dict(regler=[{**regler[0], "gut": "schielen"}, *regler[1:]]), "every one of the 'regler'"),
                                (dict(regler=[{**regler[0], "sonst": {"boden": "Nein."}}, *regler[1:]]), "every one of the 'regler'")):
             self.spiel(szenen=[self.SPIEL["szenen"][0], {**film, **anders}])
+            r = self.site.build(False)
+            self.assertIn(fehler, r.stderr + r.stdout)
+            self.site.cleanup()
+
+    def test_61_game_with_a_referee(self):
+        fall = lambda wer, karte, **k: dict(wer=wer, karte=karte, was="Etwas passiert.", darum="Darum.", **k)
+        faelle = [fall("ida", "keine"), fall("ida", "gelb", thema="spaet", notiz="zu spät", saetze=["Am 3. Mai.", "Oft.", "Immer."], satzdarum="Datum!"), fall("ida", "gelb", thema="handy", notiz="Handy"),
+                  fall("ida", "rot", thema="spaet"), fall("tom", "rot", thema="helm"), fall("ida", "keine", thema="spaet", vorbei=True)]
+        runde = dict(id="runde", art="pfiff", bei="uwe", uhr="23:00", auftrag="Los.", text="Hm.", tipp="Tipp", merke="Merke", satz="Satz", frage="Welche Karte?", wirkung=["a", "b", "c"], kulisse="rasen",
+                     heft=[dict(wer="tom", thema="helm", was="ohne Helm")], faelle=faelle, fertig="Aus.")
+        aussehen = self.SPIEL["helden"][0]["aussehen"]
+        team = {"ida": dict(name="Ida", rolle="Kasse", aussehen=aussehen), "tom": dict(name="Tom", rolle="Rasen", aussehen=aussehen)}
+        self.spiel(szenen=[self.SPIEL["szenen"][0], runde], team=team)
+        self.site.build(True)
+        html = self.seite("artikel/demo-artikel")
+        self.assertIn("abenteuer-pfiff.js", html)
+        for t in ("Ida: Etwas passiert. – Gelbe Karte (Abmahnung). Darum. So steht es in der Abmahnung: Am 3. Mai.", "Tom: Etwas passiert. – Rote Karte"):
+            self.assertIn(t, html[html.index("ab-textfassung"):])
+        self.site.cleanup()
+        for anders, fehler in ((dict(kulisse="mond"), "'kulisse' must be"), (dict(heft=[]), "it is gelb"), (dict(faelle=[{**faelle[0], "wer": "eva"}, *faelle[1:]]), "needs wer (ida, tom)"),
+                               (dict(faelle=[faelle[0]] * 5), "all three")):
+            self.spiel(szenen=[self.SPIEL["szenen"][0], {**runde, **anders}], team=team)
             r = self.site.build(False)
             self.assertIn(fehler, r.stderr + r.stdout)
             self.site.cleanup()

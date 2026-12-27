@@ -1,0 +1,351 @@
+# The game "Anpfiff!" in the lesson abmahnung (```abenteuer block): a football club whose president shows yellow cards to everybody.
+# Main kind of play: "art: pfiff" (assets/abenteuer-pfiff.js): no card, yellow (warning) or red (dismissal possible)? The notebook decides
+# whether a new mistake is similar to an old one. All people and the club are invented.
+# Translations of auftrag, merke and satz are in abmahnung.sprachen.yaml under the same scene ids.
+titel: "Anpfiff!"
+einleitung: "Der FC Morgenrot spielt heute um den Aufstieg. Zum ersten Mal seit dreißig Jahren! Leider ist die Präsidentin so nervös, dass sie allen eine gelbe Karte zeigt: dem Busfahrer, dem Huhn und der Eckfahne. Jetzt weiß niemand mehr, was wirklich verboten ist. Sie sind neu im Büro des Vereins. Ihre Aufgabe: Sie werden der Schiedsrichter für das Team hinter dem Team."
+ende:
+  titel: "Abpfiff! Der FC Morgenrot steigt auf."
+  ort: "im Stadion"
+  alle: "Sie haben alle Geheimnisse gefunden. Die Eckfahne verneigt sich vor Ihnen. Vielleicht war es auch der Wind."
+  spaeter: "Eine Saison später …"
+  epilog:
+    - {szene: karten, gut: "Enrique ist wieder gesund. Er fährt den Mannschaftsbus und hupt immer, wenn er Sie sieht.", sonst: "Enrique ist wieder gesund. Seine gelbe Karte benutzt er als Lesezeichen."}
+    - {szene: zettel, gut: "Sevda schreibt jetzt auch ihre Speisekarte ganz genau: „Bratwurst, 142 Gramm, heute um 14:07 Uhr gedreht“.", sonst: "Sevda bekommt noch immer Zettel ohne Datum. Sie legt sie auf den Grill."}
+    - {szene: huhn, gut: "Jérôme kommt pünktlich. Er hat sich einen Wecker gekauft, der kräht. Seine Nachbarn haben eine Gegendarstellung geschrieben.", sonst: "Jérôme fragt jetzt immer, was er da unterschreibt. Sogar bei Autogrammen."}
+    - {szene: finale, gut: "Und Sie, {vorname}? Die Präsidentin hat Ihnen ihre gelbe Karte geschenkt. Sie braucht sie nicht mehr. Sie spricht jetzt mit den Leuten.", sonst: "Und Sie, {vorname}? Sie blättern noch oft im Notizbuch. Das machen gute Schiedsrichter auch."}
+    - {aufgaben: 3, gut: "Timur ist jetzt offiziell der beste Balljunge der Liga. Er pfeift, wenn jemand seine Wurst anschaut."}
+stufen:
+  - {ab: 0, name: "Zuschauer", text: "Sie sitzen noch auf der Bank. Aber die Aussicht ist gut."}
+  - {ab: 6, name: "Linienrichter", text: "Sie sehen viele Fehler. Manchmal ist die Fahne noch zu schnell oben."}
+  - {ab: 11, name: "Schiedsrichter", text: "Gelb, Rot oder keine Karte: Sie entscheiden fair und schauen vorher ins Notizbuch."}
+  - {ab: 15, name: "Final-Schiedsrichter", text: "Besser geht es nicht. Sogar der Rasen steht für Sie auf."}
+helden:
+  - {name: "Ivelina Stoyanova", vorname: "Ivelina", anrede: "Frau Stoyanova", aussehen: {haut: "#f1c9a5", haar: "#5b3a24", frisur: lang, hemd: "#7c3aed", hose: "#1f2937"}}
+  - {name: "Marlon Fischer", vorname: "Marlon", anrede: "Herr Fischer", aussehen: {haut: "#8d5a3a", haar: "#1b1720", frisur: locken, hemd: "#0ea5e9", hose: "#1e293b"}}
+  - {name: "Nura Abdi", vorname: "Nura", anrede: "Frau Abdi", aussehen: {haut: "#7a4a2e", haar: "#0f766e", frisur: tuch, hemd: "#f97316", hose: "#3e4354"}}
+  - {name: "Jakob Lindholm", vorname: "Jakob", anrede: "Herr Lindholm", aussehen: {haut: "#f6d5bb", haar: "#d8a441", frisur: kurz, brille: true, bart: true, hemd: "#334155", hose: "#4a3527"}}
+team:
+  enrique: {name: "Enrique Morales", rolle: "Busfahrer", aussehen: {haut: "#c98d5e", haar: "#2b1d24", frisur: kurz, bart: true, hemd: "#1d4ed8", hose: "#1f2937"}}
+  ansgar: {name: "Ansgar Lauterbeck", rolle: "Stadionsprecher", aussehen: {haut: "#f3cdb4", haar: "#9ca3af", frisur: kurz, hemd: "#ffffff", hose: "#1f2937", jacke: "#7c3aed"}}
+  thuy: {name: "Thuy Nguyen", rolle: "Kasse", aussehen: {haut: "#eec39a", haar: "#1b1720", frisur: dutt, hemd: "#db2777", hose: "#334155"}}
+  ottmar: {name: "Ottmar Halm", rolle: "Platzwart", aussehen: {haut: "#f1c4a0", haar: "#c2703d", frisur: glatze, bart: true, hemd: "#4d7c0f", hose: "#4a3527"}}
+  udo: {name: "Udo Schröter", rolle: "Ordner am Eingang", aussehen: {haut: "#f4dcc6", haar: "#6b4a2f", frisur: kurz, hemd: "#fb923c", hose: "#1e293b"}}
+  mirjana: {name: "Mirjana Kos", rolle: "wäscht die Trikots", aussehen: {haut: "#f1cbaa", haar: "#7f1d1d", frisur: locken, hemd: "#f9a8d4", hose: "#475569"}}
+  jerome: {name: "Jérôme Dubois", rolle: "das Huhn, Maskottchen", aussehen: {haut: "#d9a67c", haar: "#d92d20", frisur: locken, hemd: "#ffffff", hose: "#f59e0b"}}
+  sevda: {name: "Sevda Arslan", rolle: "Grillmeisterin", aussehen: {haut: "#e2b48c", haar: "#3a2430", frisur: lang, hemd: "#b91c1c", hose: "#1f2937"}}
+  detlef: {name: "Detlef Dampf", rolle: "verkauft Schals", aussehen: {haut: "#f3cdb4", haar: "#1f2937", frisur: kurz, bart: true, hemd: "#dc2626", hose: "#1f2937"}}
+orte:
+  vorplatz:
+    titel: "Vor dem Stadion"
+    wann: "Samstag, 22. Mai, 9:00 Uhr"
+    jahreszeit: fruehling
+    start: [9, 9]
+    farben: {fassade: "#b8483f"}
+    karte:
+      - "XXXXXXXXXXXXXXXXXXXX"
+      - "EfEEfEEEddEEEfEEfEEE"
+      - "pppppppppppppppppppp"
+      - "pppppppppppppppppppp"
+      - "pppLppppppppppLppppp"
+      - "pppppppppppppppppppp"
+      - "ggggggggppppgggggggg"
+      - "gAggiiggppppggcccgAg"
+      - "ggggggggppppgggggggg"
+      - "ggAgggggppppggggAggg"
+      - "jjjjjjjjppppjjjjjjjj"
+  platz:
+    titel: "Der Rasen"
+    wann: "10:30 Uhr, noch vier Stunden bis zum Anpfiff"
+    jahreszeit: fruehling
+    start: [9, 10]
+    karte:
+      - "////////////////////"
+      - "////////////////////"
+      - "hhhhhhhhhhhhhhhhhhhh"
+      - "))))))))|||)))))))))"
+      - "((((()((((((()(((((("
+      - "((((()((((((()(((((("
+      - "((((()))))))))(((((("
+      - "(((((((((((((((((((("
+      - "(((((((((((((((((((("
+      - "))))))))))))))))))))"
+      - "(((((((((((((((((((("
+      - "zzzzzzzzzzzzzzzzzzzz"
+  keller:
+    titel: "Unter der Tribüne"
+    wann: "13:00 Uhr"
+    start: [9, 8]
+    farben: {mauer: "#3e4354", wand: "#c9d4df"}
+    karte:
+      - "####################"
+      - "#llllllWNWWFWWWWUWW#"
+      - "#,,,,,,,,,,,,,RRRR,#"
+      - "#,,,,,,,,,,,,,,,,,,#"
+      - "#,,ii,,ii,,,,,,,,,,#"
+      - "#,,,,,,,,,,,,,tt,,,#"
+      - "#,,,,,,,,,,,,,,,,,,#"
+      - "#V,,,,,,,,,,,,,,,,O#"
+      - "#,,,,,,,,,,,,,,,,,,#"
+      - "#########D##########"
+  abend:
+    titel: "Das Finale unter Flutlicht"
+    wann: "19:30 Uhr, zweite Halbzeit"
+    jahreszeit: fruehling
+    licht: abend
+    start: [9, 10]
+    karte:
+      - "////////////////////"
+      - "////////////////////"
+      - "hhLhhhhhhhhhhhhhhLhh"
+      - "))))))))|||)))))))))"
+      - "((((()((((((()(((((("
+      - "((((()((((((()(((((("
+      - "((((()))))))))(((((("
+      - "(((((((((((((((((((("
+      - "(((((((((((((((((((("
+      - "))))))))))))))))))))"
+      - "((L((((((((((((((L(("
+      - "zzzzzzzzzzzzzzzzzzzz"
+personen:
+  - {id: wummer, name: "Wilhelmine Wummer", rolle: "Präsidentin vom FC Morgenrot", ort: vorplatz, steht: [9, 4], treff: [9, 5], blick: unten, aussehen: {haut: "#f3cdb4", haar: "#e5e7eb", frisur: dutt, brille: true, hemd: "#ffffff", hose: "#1f2937", jacke: "#b91c1c"}, nebenbei: ["„Ich habe heute schon 41 gelbe Karten gezeigt“, sagt Frau Wummer. „Eine davon mir selbst. Ich war zu laut.“"]}
+  - {id: beata, name: "Beata Kaminska", rolle: "Betriebsrätin und Gärtnerin", ort: vorplatz, steht: [5, 5], treff: [6, 5], blick: rechts, aussehen: {haut: "#f1c9a5", haar: "#c2703d", frisur: kurz, hemd: "#15803d", hose: "#4a3527"}, nebenbei: ["„Wer eine Abmahnung bekommt, kann zu mir kommen“, sagt Beata. „Wer Blattläuse hat, auch.“"]}
+  - {id: thuy, name: "Thuy Nguyen", rolle: "Kasse", ort: vorplatz, steht: [15, 6], treff: [14, 6], blick: links, aussehen: {haut: "#eec39a", haar: "#1b1720", frisur: dutt, hemd: "#db2777", hose: "#334155"}, nebenbei: ["„Ein Mann wollte mit einem Knopf bezahlen“, sagt Thuy. „Es war ein schöner Knopf. Aber nein.“"]}
+  - {id: ottmar, name: "Ottmar Halm", rolle: "Platzwart", ort: platz, steht: [6, 5], treff: [7, 5], blick: rechts, aussehen: {haut: "#f1c4a0", haar: "#c2703d", frisur: glatze, bart: true, hemd: "#4d7c0f", hose: "#4a3527"}, nebenbei: ["„Ich rede mit dem Rasen“, sagt Ottmar. „Er sagt nicht viel. Aber er wächst mir über den Kopf.“"]}
+  - {id: ansgar, name: "Ansgar Lauterbeck", rolle: "Stadionsprecher", ort: platz, steht: [15, 5], treff: [14, 5], blick: links, aussehen: {haut: "#f3cdb4", haar: "#9ca3af", frisur: kurz, hemd: "#ffffff", hose: "#1f2937", jacke: "#7c3aed"}, nebenbei: ["„UND JETZT“, ruft Ansgar, „MIT DER NUMMER ZWÖLF … MEIN PAUSENBROT!“ Ohne Mikrofon ist er noch lauter."]}
+  - {id: timur, name: "Timur", rolle: "Balljunge, 10 Jahre", ort: platz, steht: [3, 7], treff: [4, 7], blick: rechts, aussehen: {haut: "#dfb08a", haar: "#1f1a24", frisur: kurz, klein: true, hemd: "#d92d20", hose: "#ffffff"}, nebenbei: ["„Ich hole alle Bälle“, sagt Timur. „Gestern auch einen, der gar nicht uns gehörte. Er war orange und eine Melone.“"]}
+  - {id: sevda, name: "Sevda Arslan", rolle: "Grillmeisterin", ort: keller, steht: [10, 5], treff: [11, 5], blick: rechts, aussehen: {haut: "#e2b48c", haar: "#3a2430", frisur: lang, hemd: "#b91c1c", hose: "#1f2937"}, nebenbei: ["„Meine Wurst hat noch nie jemand beleidigt“, sagt Sevda. „Und sie hat auch noch nie jemanden beleidigt.“"]}
+  - {id: mirjana, name: "Mirjana Kos", rolle: "wäscht die Trikots", ort: keller, steht: [5, 3], treff: [6, 3], blick: rechts, aussehen: {haut: "#f1cbaa", haar: "#7f1d1d", frisur: locken, hemd: "#f9a8d4", hose: "#475569"}, nebenbei: ["„Rosa ist auch eine Farbe“, sagt Mirjana. „Eine sehr mutige Farbe für elf Verteidiger.“"]}
+  - {id: jerome, name: "Jérôme Dubois", rolle: "das Huhn, Maskottchen", ort: keller, steht: [4, 7], treff: [5, 7], blick: rechts, aussehen: {haut: "#d9a67c", haar: "#d92d20", frisur: locken, hemd: "#ffffff", hose: "#f59e0b"}, nebenbei: ["„Ich bin Schauspieler“, sagt Jérôme. „Mein Traum war Hamlet. Es wurde ein Huhn. Aber mit viel Gefühl.“"]}
+  - {id: eberhard, name: "Opa Eberhard", rolle: "hütet das Archiv seit 1974", ort: keller, steht: [16, 3], treff: [15, 3], blick: links, aussehen: {haut: "#f4dcc6", haar: "#f3f4f6", frisur: glatze, bart: true, brille: true, hemd: "#a16207", hose: "#4b5563"}, nebenbei: ["„Hier liegt alles“, sagt Eberhard. „Tore, Verträge und mein Mittagessen von 1998. Bitte nicht öffnen.“"]}
+  - {id: ikenna, name: "Ikenna Obi", rolle: "Torwart", ort: keller, steht: [12, 7], treff: [11, 7], blick: links, aussehen: {haut: "#6b4327", haar: "#17131c", frisur: kurz, hemd: "#facc15", hose: "#1f2937"}, nebenbei: ["„Ich halte alles“, sagt Ikenna. „Bälle, Türen, Versprechen. Nur meinen Mund nicht, sagt meine Frau.“"]}
+nebenaufgaben:
+  - id: wurst
+    von: thuy
+    an: timur
+    titel: "Eine Wurst für Timur"
+    bitte: "„Timur steht seit sieben Uhr auf dem Rasen und hat noch nichts gegessen“, sagt Thuy. „Können Sie ihm diese Wurst bringen? Aber Vorsicht: Das Huhn ist auch hungrig.“"
+    wartet: "„Timur ist auf dem Rasen. Er ist klein und rennt. Die Wurst ist warm und rennt nicht.“"
+    ding: "Eine Wurst mit Senf"
+    bild: wurst
+    dank: "Timur isst die Wurst in vier Sekunden. „Neuer Rekord!“, sagt er. „Der alte war auch von mir.“"
+  - id: pfeife
+    von: timur
+    titel: "Die Pfeife im Gras"
+    bitte: "„Die Pfeife vom Schiedsrichter ist weg“, flüstert Timur. „Ich habe nur kurz hineingepustet. Dann bin ich erschrocken, und sie ist geflogen.“"
+    wartet: "„Sie ist silbern und liegt irgendwo rechts im Gras. Glaube ich. Oder links.“"
+    ding: "Eine silberne Pfeife"
+    bild: pfeife
+    bei: [17, 8]
+    fund: "Die Pfeife steckt im Rasen wie eine kleine Blume. Ein Käfer sitzt darauf und wartet auf den Anpfiff. Bringen Sie sie zu Timur."
+    dank: "Timur pustet noch einmal. Dieses Mal hält er sie fest. Auf dem Parkplatz bleiben drei Autos stehen."
+  - id: handschuh
+    von: ikenna
+    titel: "Der Glückshandschuh"
+    bitte: "„Mein linker Handschuh ist weg!“, sagt Ikenna. „Mit rechts halte ich Bälle. Mit links halte ich das Glück fest.“"
+    wartet: "„Er riecht nach Sieg“, sagt Ikenna. „Oder nach Käse. Das ist sehr ähnlich.“"
+    ding: "Ein Torwarthandschuh"
+    bild: handschuh
+    bei: [17, 6]
+    fund: "Der Handschuh liegt hinter den Kartons. Er riecht wirklich nach Käse. Bringen Sie ihn zu Ikenna."
+    dank: "Ikenna zieht den Handschuh an und fängt sofort etwas. Es ist nur eine Fliege. Aber was für eine Parade!"
+entdeckungen:
+  - {ort: vorplatz, bei: [2, 9], name: "Der Baum vor dem Stadion", text: "Im Baum hängen elf Bälle. Der älteste ist von 1981. Auf ihm wohnt ein Vogel mit Dauerkarte."}
+  - {ort: vorplatz, bei: [14, 7], name: "Der Kiosk", text: "„Bratwurst heute mit Verspätung“, steht auf dem Schild. Darunter klebt eine gelbe Karte. Für die Wurst."}
+  - {ort: platz, bei: [9, 3], name: "Das Tor", text: "Im Netz ist ein Loch, so groß wie ein Fußball. Ikenna sagt, das Loch war schon immer da. Der Ball war schuld."}
+  - {ort: platz, bei: [18, 1], name: "Die Tribüne", text: "Ein Fan sitzt schon seit gestern auf seinem Platz. „Letztes Mal habe ich keinen Parkplatz bekommen“, sagt er. „Ich komme mit dem Rad.“"}
+  - {ort: keller, bei: [1, 7], name: "Der Automat", text: "Der Automat hat nur eine Sorte: „Siegerbrause“. Seit dreißig Jahren hat sie niemand gekauft. Man wollte ehrlich bleiben."}
+  - {ort: keller, bei: [8, 1], name: "Die Pinnwand", text: "„Taktik für heute“, steht dort. Darunter ein Kreis, elf Pfeile und ein Kaffeefleck. Der Trainer sagt, der Fleck ist Absicht."}
+  - {ort: abend, bei: [3, 1], name: "Der lauteste Fan", text: "Er ruft seit zwei Stunden „Tor!“. Einmal hatte er recht."}
+  - {ort: abend, bei: [9, 3], name: "Das Tor am Abend", text: "Am Pfosten klebt ein Zettel: „Bitte leise schießen. Hier brütet eine Amsel.“ Der Gegner hat sich daran gehalten."}
+szenen:
+  - id: karten
+    bei: wummer
+    uhr: "9:00"
+    auftrag: "Vor dem Stadion steht die Präsidentin und zeigt einer Taube die gelbe Karte. Gehen Sie zu ihr."
+    text: "„Gut, dass Sie da sind, {anrede}!“, ruft Frau Wummer. „Unser Busfahrer Enrique hat 39 Grad Fieber. Heute! Am Tag des Finales! Um sechs Uhr hat er sich krankgemeldet. Ich schreibe ihm sofort eine Abmahnung.“"
+    antworten:
+      - punkte: 2
+        text: "„Für Fieber kann er nichts, und er hat Bescheid gesagt. Dafür gibt es keine Abmahnung.“"
+        wirkung: "Frau Wummer steckt die Karte langsam wieder ein. „Stimmt“, sagt sie. „Der arme Mann. Ich schicke ihm eine Suppe. Und einen Schal.“"
+      - punkte: 1
+        text: "„Vielleicht warten Sie damit bis Montag? Heute haben wir so viel zu tun.“"
+        wirkung: "„Gute Idee, am Montag also“, sagt Frau Wummer. Moment! Auch am Montag kann Enrique nichts für sein Fieber."
+      - punkte: 0
+        text: "„Ja, wer am wichtigsten Tag fehlt, bekommt eine Abmahnung.“"
+        wirkung: "Hinter Ihnen hustet jemand. Es ist die Taube. „Sie auch?“, fragt Frau Wummer. So geht das nicht: Krankheit ist kein Fehlverhalten!"
+    tipp: "Fragen Sie immer zuerst: Kann die Person ihr Verhalten steuern?"
+    merke: "Eine Abmahnung gibt es nur für Verhalten, das man steuern kann. Für Krankheit gibt es keine."
+    satz: "Ich melde mich für heute krank."
+  - id: runde1
+    art: pfiff
+    bei: ottmar
+    uhr: "10:30"
+    auftrag: "Auf dem Rasen warten die ersten Fälle. Der Platzwart Ottmar mäht noch. Laufen Sie zu ihm."
+    text: "„Sie sind also unser Schiedsrichter fürs Büro“, sagt Ottmar und stellt den Mäher ab. „Hier ist Ihr Notizbuch. Schreiben Sie jede gelbe Karte auf. Sonst weiß am Abend niemand mehr, wer was gemacht hat.“"
+    frage: "Sechs Fälle vom Vormittag. Welche Karte passt? Schauen Sie immer auch in Ihr Notizbuch."
+    kulisse: rasen
+    faelle:
+      - {wer: ansgar, karte: gelb, thema: fehlen, was: "Ansgar war am Donnerstag den ganzen Tag nicht da. Angerufen hat er nicht. Er war angeln.", notiz: "am Donnerstag unentschuldigt gefehlt", darum: "Er hat unentschuldigt gefehlt. Das konnte er steuern. Der Fisch ist keine Entschuldigung."}
+      - {wer: thuy, karte: keine, was: "Thuy hat ihre 30 Minuten Pause gemacht. Genau da wollte die Präsidentin ein Eis bezahlen.", darum: "Die Pause steht im Gesetz. Wer sein Recht benutzt, macht keinen Fehler."}
+      - {wer: ottmar, karte: gelb, thema: sicherheit, was: "Ottmar fährt den großen Rasenmäher in Badeschuhen. Schutzschuhe sind Pflicht, und er weiß das.", notiz: "ohne Schutzschuhe gemäht", darum: "Das ist ein Verstoß gegen die Sicherheitsregeln. Seine Zehen sagen danke."}
+      - {wer: udo, karte: rot, schwer: true, thema: diebstahl, was: "Udo nimmt heimlich Geld aus der Kasse am Eingang. Er sagt: „Ich passe nur darauf auf. Bei mir zu Hause.“", darum: "Diebstahl ist ein sehr schwerer Fall. Da braucht es vorher keine Abmahnung."}
+      - {wer: ottmar, karte: gelb, thema: privat, was: "Ottmar telefoniert eine Stunde lang privat mit dem Vereinshandy. Das ist verboten. Er erzählt seinem Schwager vom Rasen.", notiz: "privat mit dem Vereinshandy telefoniert", darum: "Er hat schon Gelb, aber für etwas ganz anderes: die Schuhe. Für das Telefonieren hatte er noch keine Warnung."}
+      - {wer: enrique, karte: keine, was: "Enrique ruft an: Der Arzt schreibt ihn noch drei Tage krank. Die Bescheinigung ist da.", darum: "Er ist krank und hat alles richtig gemacht. Gute Besserung!"}
+    fertig: "Ottmar pfeift durch die Zähne. „Nicht schlecht. Und jetzt gehe ich Schuhe holen.“"
+    wirkung:
+      - "Auf dem Rasen liegen überall Karten, wie im Herbst. Ottmar holt den Laubbläser. Schauen Sie sich die Gründe noch einmal an."
+      - "Ottmar nickt. „Fast alles richtig. Eine Karte ist in den Mäher gekommen. Jetzt sind es viele kleine Karten.“"
+      - "Ottmar klatscht, und der Rasen wackelt ein bisschen mit. „Endlich jemand, der vorher nachdenkt!“"
+    tipp: "Drei Fragen helfen: Konnte die Person es steuern? War es sehr schwer? Steht das Gleiche schon im Notizbuch?"
+    merke: "Wer für einen Fehler abgemahnt ist, hat für einen ganz anderen Fehler noch keine Warnung bekommen."
+    satz: "Entschuldigung, das kommt nicht wieder vor."
+  - id: licht
+    art: verbinden
+    bei: ansgar
+    uhr: "11:30"
+    auftrag: "Das Flutlicht geht nicht an, und Ansgar flucht leise. Also so, dass es nur die halbe Stadt hört. Gehen Sie zu ihm."
+    text: "„Jemand hat die Kabel vertauscht!“, ruft Ansgar. „An jedem Kabel hängt ein Zettel mit einem Satz aus einer Abmahnung. Jeder Satz hat eine Aufgabe. Wenn alles passt, geht das Licht an. Ich darf nichts anfassen. Seit dem Vorfall mit der Hupe.“"
+    frage: "Welche Aufgabe hat welcher Satz? Verbinden Sie die Kabel."
+    fertig: "Klick, klick, summ! Über dem Rasen beginnt es zu flackern."
+    paare:
+      - ["„Am 5. Mai um 8:40 Uhr“", "genau beschreiben"]
+      - ["„Das verletzt Ihre Pflicht“", "kritisieren"]
+      - ["„Sonst folgt die Kündigung“", "warnen"]
+      - ["„Meine Sicht ist anders“", "Gegendarstellung"]
+    wirkung:
+      - "Es wird hell, aber nur in der Umkleide der Gäste. Die Gäste winken. Ansgar winkt nicht."
+      - "Drei Lampen brennen, eine blinkt. „Das nennen wir Stimmung“, sagt Ansgar."
+      - "Das ganze Stadion leuchtet! Im Dorf nebenan stehen die Hühner auf. „ES WERDE LICHT!“, ruft Ansgar. Er hat zehn Jahre auf diesen Satz gewartet."
+    tipp: "Beschreiben, kritisieren, warnen: Das steht in der Abmahnung. Die Gegendarstellung schreiben Sie selbst."
+    merke: "Eine Abmahnung hat drei Aufgaben: genau beschreiben, kritisieren und vor der Kündigung warnen."
+    satz: "Was genau ist passiert, und wann?"
+  - id: zettel
+    bei: sevda
+    uhr: "13:00"
+    auftrag: "Unter der Tribüne steht die Grillmeisterin Sevda mit einem Zettel in der Hand. Ihr Grill ist aus. Das ist ein schlechtes Zeichen."
+    text: "Sevda liest vor: „Abmahnung! Ihre Bratwurst ist oft unpünktlich. So geht das nicht!“ Sie sieht Sie an. „Oft? Wann denn? Und was heißt: So geht das nicht? Bin ich jetzt gekündigt?“"
+    antworten:
+      - punkte: 2
+        text: "„Nein. Hier fehlen Datum und Uhrzeit, und eine Warnung vor der Kündigung steht auch nicht da. Das reicht nicht.“"
+        wirkung: "Sevda atmet auf und macht den Grill wieder an. „Dann war es nur ein Zettel“, sagt sie. „Ein Zettel brennt übrigens sehr gut.“"
+      - punkte: 1
+        text: "„Das ist sehr ungenau. Aber wenn „Abmahnung“ darübersteht, ist es wohl eine.“"
+        wirkung: "„Wenn ich „Torte“ auf eine Wurst schreibe, ist es dann eine Torte?“, fragt Sevda. Gute Frage! Die Überschrift allein reicht nicht."
+      - punkte: 0
+        text: "„Ja, eine Abmahnung ist fast eine Kündigung. Packen Sie schon einmal die Zange ein.“"
+        wirkung: "Sevda drückt ihre Zange ans Herz. Halt! Eine Abmahnung ist nur eine Warnung, und dieser Zettel ist nicht einmal das."
+    tipp: "Suchen Sie im Brief drei Dinge: Was ist wann passiert? Welche Pflicht ist verletzt? Was droht beim nächsten Mal?"
+    merke: "Ein Satz wie „Sie sind oft unpünktlich“ reicht nicht. Datum, Uhrzeit, Ort und Art des Fehlers müssen dabeistehen."
+    satz: "Können Sie mir das bitte genauer sagen?"
+  - id: runde2
+    art: pfiff
+    bei: mirjana
+    uhr: "14:00"
+    auftrag: "In der Kabine hängen elf rosa Trikots. Mirjana steht davor und sagt: „Ich kann alles erklären.“ Gehen Sie zu ihr."
+    text: "„Bevor Sie etwas zu den Trikots sagen“, flüstert Mirjana, „hier sind die Fälle vom Mittag. Es wird schwerer. Einige Namen kennen Sie schon.“"
+    frage: "Sechs neue Fälle. Vorsicht: Manche Personen stehen schon im Notizbuch. Ist es der gleiche Fehler?"
+    kulisse: kabine
+    heft:
+      - {wer: ansgar, thema: fehlen, was: "am Donnerstag unentschuldigt gefehlt"}
+      - {wer: ottmar, thema: sicherheit, was: "ohne Schutzschuhe gemäht"}
+      - {wer: ottmar, thema: privat, was: "privat mit dem Vereinshandy telefoniert"}
+    faelle:
+      - {wer: mirjana, karte: keine, was: "Mirjana ist seit gestern hier. Niemand hat ihr die Waschmaschine erklärt. Jetzt sind alle Trikots rosa.", darum: "Sie ist neu und wusste es nicht besser. Hier fehlt eine Einarbeitung, keine Karte."}
+      - {wer: ottmar, karte: rot, thema: sicherheit, was: "Ottmar trägt jetzt Schutzschuhe. Aber er sägt ohne Schutzbrille. Er kennt die Regel und lacht nur.", darum: "Schuhe oder Brille: Beides ist Sicherheit. Der neue Fehler ist ähnlich, und die Warnung hatte er schon."}
+      - wer: jerome
+        karte: gelb
+        thema: spaet
+        was: "Jérôme kam am 8. und am 15. Mai 40 Minuten zu spät und sagte nicht Bescheid. Die Mannschaft lief ohne Huhn ein."
+        notiz: "am 8. und 15. Mai 40 Minuten zu spät"
+        darum: "Das ist seine erste Warnung. Jetzt müssen Sie sie nur noch genau aufschreiben."
+        saetze: ["„Am 8. und am 15. Mai kamen Sie je 40 Minuten zu spät, ohne Bescheid zu sagen.“", "„Sie kommen in letzter Zeit dauernd zu spät, und das Huhn fehlt der ganzen Mannschaft.“", "„Im Mai waren Sie mehrmals viel zu spät, das haben alle im Stadion gesehen.“"]
+        satzdarum: "Tag, Dauer und Art des Fehlers: So weiß Jérôme genau, was gemeint ist."
+      - {wer: ansgar, karte: gelb, thema: privat, was: "Ansgar fragt über alle Lautsprecher: „Schatz, was gibt es zum Abendessen?“ Private Gespräche mit der Technik vom Verein sind verboten.", notiz: "privat über die Lautsprecher gesprochen", darum: "Er hat schon Gelb, aber für das Fehlen. Das hier ist ein anderer Fehler. Es gibt übrigens Nudeln."}
+      - {wer: sevda, karte: keine, was: "Sevda hat gemeldet, dass ein Kabel am Grill kaputt ist. Der Technik-Chef findet sie frech.", darum: "Wer eine Gefahr meldet, macht alles richtig. Das ist sogar wichtig."}
+      - {wer: ansgar, karte: keine, thema: fehlen, vorbei: true, was: "Die Präsidentin möchte Ansgar jetzt auch noch kündigen. Wegen genau dem Donnerstag, für den er schon Gelb hat. Neu passiert ist nichts.", darum: "Für diesen Donnerstag hat er seine Karte schon. Erst wenn etwas Neues passiert, geht es weiter."}
+    fertig: "Mirjana hängt das letzte Trikot auf. „Rosa Trikots, klare Regeln“, sagt sie. „So gewinnt man Spiele.“"
+    wirkung:
+      - "Mirjana wäscht Ihr Notizbuch bei 90 Grad. „Dann können Sie noch einmal ganz von vorne anfangen“, sagt sie freundlich."
+      - "„Fast perfekt“, sagt Mirjana. „Wie meine Wäsche. Nur ein bisschen rosa an den falschen Stellen.“"
+      - "Mirjana schenkt Ihnen ein rosa Trikot mit der Nummer 1. „Für den besten Schiedsrichter im Keller!“"
+    tipp: "Ähnlicher Fehler nach einer Warnung: Rot ist möglich. Anderer Fehler: wieder Gelb. Gleicher alter Vorfall: keine neue Karte."
+    merke: "Einschlägig heißt: Der neue Fehler ist ähnlich wie der abgemahnte. Nur dann zählt die alte Warnung."
+    satz: "Das war ein anderer Fall."
+  - id: huhn
+    bei: jerome
+    uhr: "15:30"
+    auftrag: "Neben dem Automaten steht ein trauriges Huhn. Es ist Jérôme. Gehen Sie zu ihm."
+    text: "Jérôme hat noch einen zweiten Brief bekommen. „Hier steht, ich habe am 10. Mai den Kopf vom Kostüm verloren. Aber da war ich im Urlaub! Der Techniker sagt: Unterschreib hier, sofort. Was mache ich?“"
+    antworten:
+      - punkte: 2
+        text: "„Du musst nicht unterschreiben. Oder schreib dazu: „Empfang bestätigt, inhaltlich nicht anerkannt.“ Dann lass dich beraten.“"
+        wirkung: "Jérôme schreibt den Satz unter den Brief, mit einer Feder. „Beata vom Betriebsrat hilft mir bei der Gegendarstellung“, sagt er. Das Huhn sieht wieder fröhlich aus."
+      - punkte: 1
+        text: "„Unterschreib gar nichts, wirf den Brief weg und sag kein Wort dazu.“"
+        wirkung: "Nicht unterschreiben ist erlaubt. Aber Wegwerfen hilft nicht: In der Akte liegt der Brief trotzdem. Besser ist eine Gegendarstellung."
+      - punkte: 0
+        text: "„Unterschreib schnell, dann ist die Sache vorbei.“"
+        wirkung: "Jérôme nimmt den Stift. Halt! Wer den Inhalt anerkennt, gibt einen Fehler zu, den er nicht gemacht hat."
+    tipp: "Es gibt zwei Arten von Unterschrift: „Ich habe den Brief bekommen“ und „Der Brief hat recht“."
+    merke: "Eine Abmahnung muss man nicht unterschreiben. Stimmt sie nicht, hilft eine Gegendarstellung für die Personalakte."
+    satz: "Ich bestätige nur den Empfang."
+  - id: akte
+    bei: eberhard
+    uhr: "16:30"
+    auftrag: "Im Archiv raschelt es. Zwischen den Regalen sucht Opa Eberhard eine sehr alte Akte. Helfen Sie ihm."
+    text: "Eberhard bläst Staub von einer Mappe. „Eine Abmahnung für Ottmar, von vor acht Jahren! Er kam zu spät. Seitdem war er mit der Zeit immer pünktlich. Zählt das Papier noch? Gibt es da nicht ein Gesetz mit zwei Jahren?“"
+    antworten:
+      - punkte: 2
+        text: "„Eine feste Frist steht in keinem Gesetz. Aber nach so langer Zeit ohne neuen Fehler hat sie ihre Wirkung wohl verloren.“"
+        wirkung: "Eberhard niest dreimal. „So ist es“, sagt er. „Ich lege sie zu den Dingen, die nicht mehr beißen. Neben mein Mittagessen von 1998.“"
+      - punkte: 1
+        text: "„Nach zwei Jahren ist jede Abmahnung automatisch gelöscht.“"
+        wirkung: "„Automatisch?“, fragt Eberhard. „Hier ist nichts automatisch, nicht einmal die Tür.“ Oft sind es zwei bis drei Jahre, aber eine feste Regel gibt es nicht."
+      - punkte: 0
+        text: "„Eine Abmahnung gilt für immer. Noch einmal zu spät, und er fliegt.“"
+        wirkung: "Draußen hört man Ottmar aufschreien. Nein! Nach langer Zeit ohne Fehler kann eine Warnung ihre Wirkung verlieren."
+    tipp: "Denken Sie an zwei Dinge: eine feste Frist im Gesetz und die Wirkung nach langer Zeit. Nur eines davon gibt es."
+    merke: "Eine feste Frist gibt es nicht. Nach langer Zeit ohne neue Fehler kann eine Abmahnung ihre Wirkung verlieren."
+    satz: "Ich möchte bitte meine Personalakte ansehen."
+  - id: finale
+    art: pfiff
+    bei: wummer
+    ort: abend
+    plaetze: {wummer: [10, 7]}
+    treff: [9, 7]
+    uhr: "19:30"
+    auftrag: "Zweite Halbzeit, es steht 0:0. Die Präsidentin ruft Sie an die Mittellinie. Jetzt kommen die schwersten Fälle!"
+    text: "„Alle schauen auf das Spiel“, sagt Frau Wummer. „Und hinter dem Tor geht alles schief. Acht Fälle, {anrede}! Ich habe meine Karten in den Fluss geworfen. Heute entscheiden Sie.“"
+    frage: "Acht Fälle bis zum Abpfiff. Lesen Sie genau und schauen Sie jedes Mal ins Notizbuch."
+    kulisse: flutlicht
+    heft:
+      - {wer: ansgar, thema: fehlen, was: "am Donnerstag unentschuldigt gefehlt"}
+      - {wer: ansgar, thema: privat, was: "privat über die Lautsprecher gesprochen"}
+      - {wer: ottmar, thema: sicherheit, was: "ohne Schutzschuhe gemäht"}
+      - {wer: ottmar, thema: privat, was: "privat mit dem Vereinshandy telefoniert"}
+      - {wer: jerome, thema: spaet, was: "am 8. und 15. Mai 40 Minuten zu spät"}
+    faelle:
+      - wer: jerome
+        karte: gelb
+        thema: sicherheit
+        was: "Jérôme klettert ohne Helm auf das Gerüst. Der Helm passt nicht über den Hühnerkopf. Die Regel kennt er."
+        notiz: "am 22. Mai ohne Helm auf dem Gerüst"
+        darum: "Er hat Gelb für die Verspätung. Der Helm ist ein neues Thema, also gibt es eine neue Warnung."
+        saetze: ["„Am 22. Mai um 19:35 Uhr waren Sie ohne Helm auf dem Gerüst hinter dem Tor.“", "„Sie nehmen die Sicherheit im Stadion leider überhaupt nicht ernst, und das wissen Sie.“", "„Am 22. Mai haben Sie sich im Stadion falsch verhalten.“"]
+        satzdarum: "Ein Datum allein reicht nicht. Es muss auch klar sein, was passiert ist und wo."
+      - {wer: thuy, karte: keine, was: "Thuy gibt einem Fan aus Versehen einen Euro zu viel zurück. Das passiert ihr zum ersten Mal, und sie sagt es sofort.", darum: "Ein kleines Versehen, ehrlich gemeldet: Da reicht ein freundliches Wort."}
+      - {wer: ansgar, karte: rot, thema: fehlen, was: "Ansgar ist in der Halbzeit einfach nach Hause gegangen, ohne Bescheid zu sagen. Seine Lieblingsserie läuft.", darum: "Er fehlt wieder unentschuldigt. Genau dafür hatte er schon eine Warnung."}
+      - {wer: ottmar, karte: gelb, thema: spaet, was: "Ottmar kommt 50 Minuten zu spät aus der Pause und hat niemandem etwas gesagt. Er musste den Rasen trösten.", notiz: "am 22. Mai 50 Minuten zu spät aus der Pause", darum: "Er hat zwei Karten, aber keine für Verspätung. Die alte von vor acht Jahren wirkt nicht mehr."}
+      - {wer: detlef, karte: rot, schwer: true, thema: gewalt, was: "Detlef schlägt einem Kollegen ins Gesicht. Es ging um einen Schal.", darum: "Gewalt ist ein sehr schwerer Fall. Hier braucht es vorher keine Warnung."}
+      - {wer: mirjana, karte: keine, was: "Mirjana sagt Nein: Sie möchte nicht 14 Stunden am Stück arbeiten. Die Präsidentin fragt: „Ist das nicht Arbeitsverweigerung?“", darum: "14 Stunden verbietet das Gesetz. Dazu darf man Nein sagen."}
+      - {wer: jerome, karte: keine, was: "TOR! Der FC Morgenrot steigt auf. Nach der Arbeit gibt es eine freiwillige Feier. Jérôme kommt eine Stunde zu spät zum Kuchen.", darum: "Die Feier ist freiwillig und keine Arbeitszeit. Er verpasst nur den Kuchen."}
+      - {wer: jerome, karte: rot, thema: spaet, was: "Am nächsten Spieltag beginnt seine Schicht um 9:00 Uhr. Jérôme kommt um 9:50 Uhr und hat nicht angerufen.", darum: "Wieder zu spät, wieder ohne Bescheid: Das ist der gleiche Fehler wie im Mai. Jetzt ist eine Kündigung möglich. Sicher ist sie nicht."}
+    fertig: "Abpfiff! Frau Wummer schaut in Ihr Notizbuch. „Rot heißt nicht, dass ich morgen allen kündige“, sagt sie leise. „Ich rede zuerst mit jedem. Und Jérôme bekommt einen Wecker.“"
+    wirkung:
+      - "Die Fans singen trotzdem. Frau Wummer gibt Ihnen die Hand. „Schwere Fälle“, sagt sie. „Nächste Woche ist wieder ein Spiel.“ Lesen Sie Abschnitt 4 noch einmal."
+      - "„Stark gepfiffen!“, sagt Frau Wummer. „Zwei Entscheidungen schauen wir uns noch einmal im Video an.“"
+      - "Das ganze Stadion steht auf. Sogar der Rasen! Die Mannschaft trägt Sie auf den Schultern über den Platz, vorbei an einem weinenden Huhn."
+    tipp: "Fragen Sie bei jedem Fall: Ist es überhaupt eine Pflicht? Ist es der gleiche Fehler wie im Notizbuch? Oder ist es ein sehr schwerer Fall?"
+    merke: "Nach einer einschlägigen Abmahnung ist eine Kündigung möglich. Bei sehr schweren Fällen geht es auch ohne."
+    satz: "Es tut mir leid. Ich möchte das besser machen."

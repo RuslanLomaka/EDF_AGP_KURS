@@ -713,6 +713,7 @@
       klein,
       rucksack: WUERFEL ? WUERFEL.rucksack : {},
       kasse: d.kasse,
+      team: d.team,
       held: () => held,
       modus,
       gehe,

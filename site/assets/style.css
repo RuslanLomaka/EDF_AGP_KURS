@@ -1287,8 +1287,8 @@ button[data-u]::after { content: attr(data-u); display: block; width: 100%; font
 .muster td[style*="right"] { white-space: nowrap; font-variant-numeric: tabular-nums; }
 .muster table:has(td[style*="right"]) td:first-child { white-space: normal; }
 /* directing a silent film: one row of buttons per setting, a card like in an old film */
-.abenteuer:is([data-art="regie"], [data-art="kasse"], [data-art="schicht"]) .ab-welt { cursor: default; touch-action: manipulation; }
-@media (max-width: 49.99rem) and (min-height: 40rem) { .abenteuer:is([data-art="regie"], [data-art="kasse"], [data-art="schicht"]) .ab-buehne { position: sticky; top: 2.9rem; z-index: 1; } }  /* the actor stays in view while one chooses */
+.abenteuer:is([data-art="regie"], [data-art="kasse"], [data-art="schicht"], [data-art="pfiff"]) .ab-welt { cursor: default; touch-action: manipulation; }
+@media (max-width: 49.99rem) and (min-height: 40rem) { .abenteuer:is([data-art="regie"], [data-art="kasse"], [data-art="schicht"], [data-art="pfiff"]) .ab-buehne { position: sticky; top: 2.9rem; z-index: 1; } }  /* the actor stays in view while one chooses */
 .ab-regler { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.6rem), 1fr)); gap: 0.35rem 0.45rem; margin: 0 0 0.8rem; }
 .ab-spiel .ab-reglername { grid-column: 1 / -1; margin: 0; font-weight: 750; }
 .ab-stellung { min-height: 2.75rem; padding: 0.35rem 0.6rem; font: inherit; font-weight: 600; line-height: 1.25; color: var(--fg); background: var(--card); border: 2px solid var(--control); border-radius: 10px; cursor: pointer; }
@@ -1312,6 +1312,14 @@ button[data-u]::after { content: attr(data-u); display: block; width: 100%; font
 .ab-antwortkasten { margin: 0.5rem 0 0.8rem; padding: 0.6rem 0.9rem; border-left: 4px solid #1c9a57; border-radius: 0 8px 8px 0; background: var(--ton-soft); }
 .ab-antwortkasten.falsch { border-left-color: #d92d20; }
 .ab-spiel .ab-lohnliste { margin: 0 0 0.6rem; padding: 0; list-style: none; font-variant-numeric: tabular-nums; }
+/* referee: three cards to choose from, the notebook with the yellow ones */
+.ab-karten { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.4rem; margin: 0 0 0.8rem; }
+.ab-karten .ab-stellung { min-height: 3.2rem; padding: 0.35rem 0.2rem; font-size: clamp(0.75rem, 3.6vw, 1rem); }
+.ab-zeige-gelb { color: #1b1e2b; background: #ffd34d; border-color: #a87500; }
+.ab-zeige-rot { color: #ffffff; background: #b3261e; border-color: #7f1d1d; }
+.ab-notizbuch { margin: 0.2rem 0 0.9rem; padding: 0.5rem 0.9rem; border: 1px solid var(--ton-rand); border-left: 6px solid #ffd34d; border-radius: 4px 10px 10px 4px; background: var(--card); }
+.ab-spiel .ab-notizbuch p { margin: 0; }
+.ab-spiel .ab-notizbuch ul { margin: 0.2rem 0 0; padding: 0; list-style: none; }
 /* shift plan: a line of the day from 4 to 24 o'clock and wheels with − and + */
 .ab-balken { position: relative; height: 2.4rem; border: 1px solid var(--control); border-radius: 9px; background: var(--card); overflow: hidden; }
 .ab-stueckzeit { position: absolute; top: 0; bottom: 0; left: calc(var(--ab) * 100%); width: calc(var(--lang) * 100%); display: grid; place-items: center; font-size: 0.8rem; font-weight: 800; color: #1b1e2b; }

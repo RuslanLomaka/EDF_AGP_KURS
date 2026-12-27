@@ -1,0 +1,186 @@
+# Translations of abmahnung.md, made by computer. The German text is the original.
+# kurz: one line per point of "Kurz gesagt". plus: the tips with a star. spiel: per scene of the game [task, rule, phrase].
+uk:
+  kurz:
+    - "Abmahnung – це попередження від роботодавця через неправильну поведінку: жовта картка перед червоною (звільненням)."
+    - "Вона має три завдання: точно описати поведінку, розкритикувати її та попередити про звільнення."
+    - "Типові причини: запізнення, відсутність без поважної причини, порушення правил безпеки."
+    - "Не через хворобу: у ній ніхто не винен."
+    - "Ви можете написати пояснення зі свого боку (Gegendarstellung). Його мають покласти до Вашої особової справи."
+  plus:
+    t-ampel: "Англійський керівник суддів стояв у Лондоні в заторі й дивився на світлофори: жовтий означає «обережно», червоний – «стоп». На чемпіонаті світу 1970 року картки з’явилися вперше. Так усі розуміють одне одного навіть без спільної мови."
+    t-chef: "Тоді кажуть: «Я ще був на зустрічі». Але й для начальників діє правило: хто вимагає пунктуальності, має сам бути пунктуальним."
+    t-lohn: "Ні, це попередження, а не грошовий штраф. Але за години, коли людина була відсутня без поважної причини, здебільшого не платять. Причина у відсутності, а не в листі."
+    t-drei: "Багато хто так думає, але в законі немає жодного числа. Часто вистачає одного попередження, якщо потім стається те саме. За малих помилок може знадобитися кілька."
+    t-ruhe: "Переспіть із цим одну ніч. Не пишіть повідомлень, поки Ви сердиті. Інакше повідомлення лежатиме в справі довше, ніж злість у Вашому животі."
+  spiel:
+    start: ["Футбольний клуб «Моргенрот» сьогодні грає за вихід у вищу лігу. Уперше за тридцять років! На жаль, президентка така нервова, що всім показує жовту картку: водієві автобуса, курці й кутовому прапорцю. Тепер ніхто не знає, що справді заборонено. Ви нова людина в офісі клубу. Ваше завдання: стати суддею для команди, яка стоїть за командою."]
+    "karten": ["Перед стадіоном стоїть президентка й показує жовту картку голубові. Підійдіть до неї.", "Попередження буває лише за поведінку, якою можна керувати. За хворобу його не дають.", "Сьогодні я на лікарняному."]
+    "runde1": ["На полі чекають перші справи. Доглядач газону Оттмар ще косить. Біжіть до нього.", "Хто має попередження за одну помилку, ще не попереджений про зовсім іншу.", "Вибачте, це більше не повториться."]
+    "licht": ["Прожектори не вмикаються, і Ансґар тихо лається. Тобто так, що чує лише пів міста. Підійдіть до нього.", "Попередження має три завдання: точно описати, розкритикувати й попередити про звільнення.", "Що саме сталося і коли?"]
+    "zettel": ["Під трибуною стоїть майстриня гриля Севда з папірцем у руці. Її гриль вимкнений. Це поганий знак.", "Речення на кшталт «Ви часто запізнюєтеся» замало. Потрібні дата, час, місце й вид помилки.", "Чи можете Ви сказати це точніше?"]
+    "runde2": ["У роздягальні висять одинадцять рожевих футболок. Мір’яна стоїть перед ними й каже: «Я можу все пояснити». Підійдіть до неї.", "Einschlägig означає: нова помилка схожа на ту, за яку було попередження. Лише тоді старе попередження рахується.", "Це був інший випадок."]
+    "huhn": ["Біля автомата стоїть сумна курка. Це Жером. Підійдіть до нього.", "Попередження не обов’язково підписувати. Якщо воно неправильне, допоможе пояснення для особової справи.", "Я підтверджую лише отримання."]
+    "akte": ["В архіві щось шелестить. Між полицями дідусь Ебергард шукає дуже стару справу. Допоможіть йому.", "Твердого строку немає. Після довгого часу без нових помилок попередження може втратити дію.", "Я хочу подивитися свою особову справу."]
+    "finale": ["Другий тайм, рахунок 0:0. Президентка кличе Вас до центральної лінії. Тепер найважчі справи!", "Після попередження за схожу помилку звільнення можливе. У дуже тяжких випадках – і без нього.", "Мені шкода. Я хочу робити це краще."]
+ar:
+  kurz:
+    - "الـ Abmahnung إنذار من صاحب العمل بسبب سلوك خاطئ: البطاقة الصفراء قبل الحمراء (إنهاء العمل)."
+    - "له ثلاث وظائف: أن يصف السلوك بدقة، وأن ينتقده، وأن يحذر من إنهاء العمل."
+    - "أسباب شائعة: التأخر، والتغيب دون عذر، ومخالفة قواعد السلامة."
+    - "ليس بسبب المرض، فلا ذنب لأحد فيه."
+    - "يمكنك أن تكتب ردًا يشرح وجهة نظرك (Gegendarstellung). ويجب أن يوضع في ملفك الوظيفي."
+  plus:
+    t-ampel: "كان مسؤول حكام إنجليزي عالقًا في زحام لندن ورأى إشارات المرور: الأصفر يعني انتبه، والأحمر يعني قف. وفي كأس العالم 1970 ظهرت البطاقات لأول مرة. هكذا يفهم الجميع بعضهم حتى دون لغة مشتركة."
+    t-chef: "عندها يُقال: «كنت ما زلت في موعد». لكن القاعدة تسري على المديرين أيضًا: من يطلب الالتزام بالمواعيد فليلتزم بها بنفسه."
+    t-lohn: "لا، الإنذار تحذير وليس غرامة. لكن الساعات التي يتغيب فيها الشخص دون عذر لا تُدفع غالبًا. السبب هو الغياب وليس الرسالة."
+    t-drei: "يظن كثيرون ذلك، لكن القانون لا يذكر أي عدد. غالبًا يكفي إنذار واحد إذا تكرر الشيء نفسه بعده. وفي الأخطاء الصغيرة قد يلزم أكثر من إنذار."
+    t-ruhe: "نم ليلة قبل أن تجيب. لا تكتب رسالة وأنت غاضب، وإلا بقيت الرسالة في الملف أطول من بقاء الغضب في بطنك."
+  spiel:
+    start: ["يلعب نادي مورغنروت اليوم من أجل الصعود. لأول مرة منذ ثلاثين سنة! لكن رئيسة النادي متوترة جدًا وتُظهر البطاقة الصفراء للجميع: لسائق الحافلة وللدجاجة ولراية الزاوية. لم يعد أحد يعرف ما الممنوع حقًا. أنت جديد في مكتب النادي. مهمتك: أن تكون الحكم للفريق الذي يعمل خلف الفريق."]
+    "karten": ["أمام الملعب تقف الرئيسة وتُظهر البطاقة الصفراء لحمامة. اذهب إليها.", "الإنذار فقط لسلوك يمكن التحكم فيه. لا إنذار بسبب المرض.", "أبلغكم أنني مريض اليوم."]
+    "runde1": ["على العشب تنتظر الحالات الأولى. ما زال أوتمار المسؤول عن الملعب يقص العشب. أسرع إليه.", "من أُنذر بسبب خطأ لم يُنذر بعد بسبب خطأ مختلف تمامًا.", "عذرًا، لن يتكرر ذلك."]
+    "licht": ["أضواء الملعب لا تعمل، وأنسغار يشتم بصوت خافت. أي أن نصف المدينة فقط يسمعه. اذهب إليه.", "للإنذار ثلاث وظائف: الوصف الدقيق، والنقد، والتحذير من إنهاء العمل.", "ماذا حدث بالضبط ومتى؟"]
+    "zettel": ["تحت المدرج تقف سيفدا خبيرة الشواء وفي يدها ورقة. شوايتها مطفأة. هذه علامة سيئة.", "جملة مثل «أنت تتأخر كثيرًا» لا تكفي. يجب ذكر التاريخ والساعة والمكان ونوع الخطأ.", "هل يمكنكم قول ذلك بدقة أكبر من فضلكم؟"]
+    "runde2": ["في غرفة الملابس أحد عشر قميصًا ورديًا. تقف ميريانا أمامها وتقول: «يمكنني أن أشرح كل شيء». اذهب إليها.", "Einschlägig تعني: الخطأ الجديد يشبه الخطأ الذي أُنذرت بسببه. عندها فقط يُحسب الإنذار القديم.", "كانت تلك حالة أخرى."]
+    "huhn": ["بجانب آلة المشروبات تقف دجاجة حزينة. إنه جيروم. اذهب إليه.", "لا يجب توقيع الإنذار. وإن كان غير صحيح فالرد الكتابي في الملف الوظيفي يساعد.", "أؤكد الاستلام فقط."]
+    "akte": ["صوت خشخشة في الأرشيف. بين الرفوف يبحث الجد إبرهارد عن ملف قديم جدًا. ساعده.", "لا توجد مدة ثابتة. بعد وقت طويل دون أخطاء جديدة قد يفقد الإنذار أثره.", "أود الاطلاع على ملفي الوظيفي من فضلكم."]
+    "finale": ["الشوط الثاني والنتيجة 0:0. تناديك الرئيسة إلى خط الوسط. الآن تأتي أصعب الحالات!", "بعد إنذار بسبب خطأ مشابه يصبح إنهاء العمل ممكنًا. وفي الحالات الشديدة جدًا يمكن ذلك دون إنذار.", "أنا آسف. أريد أن أفعل ذلك بشكل أفضل."]
+fa:
+  kurz:
+    - "Abmahnung هشدار کارفرما به‌خاطر رفتار نادرست است: کارت زرد پیش از کارت قرمز (اخراج)."
+    - "سه وظیفه دارد: رفتار را دقیق شرح دهد، از آن انتقاد کند و دربارهٔ اخراج هشدار دهد."
+    - "دلایل رایج: دیر آمدن، غیبت بدون عذر، رعایت نکردن مقررات ایمنی."
+    - "نه به‌خاطر بیماری؛ در بیماری کسی مقصر نیست."
+    - "می‌توانید پاسخی از دید خود بنویسید (Gegendarstellung). باید در پروندهٔ پرسنلی شما گذاشته شود."
+  plus:
+    t-ampel: "یک مسئول انگلیسی داوران در ترافیک لندن مانده بود و چراغ‌های راهنما را دید: زرد یعنی احتیاط، قرمز یعنی ایست. در جام جهانی 1970 برای اولین بار کارت به کار رفت. این‌طور همه بدون زبان مشترک هم یکدیگر را می‌فهمند."
+    t-chef: "آن وقت می‌گویند: «هنوز در جلسه بودم.» اما برای رئیس‌ها هم همین است: کسی که وقت‌شناسی می‌خواهد، بهتر است خودش وقت‌شناس باشد."
+    t-lohn: "نه، این هشدار است و جریمهٔ پولی نیست. اما برای ساعت‌هایی که کسی بدون عذر غایب است، معمولاً مزد نمی‌دهند. دلیلش غیبت است، نه نامه."
+    t-drei: "خیلی‌ها چنین فکر می‌کنند، اما در قانون هیچ عددی نیامده. اغلب یک اخطار کافی است اگر بعد از آن همان کار تکرار شود. در خطاهای کوچک شاید چند اخطار لازم باشد."
+    t-ruhe: "یک شب صبر کنید. تا وقتی عصبانی هستید پیامی ننویسید. وگرنه پیام بیشتر در پرونده می‌ماند تا خشم در دل شما."
+  spiel:
+    start: ["باشگاه مورگن‌روت امروز برای صعود بازی می‌کند. اولین بار در سی سال! متأسفانه خانم رئیس آن‌قدر عصبی است که به همه کارت زرد نشان می‌دهد: به رانندهٔ اتوبوس، به مرغ و به پرچم کرنر. حالا هیچ‌کس نمی‌داند چه چیزی واقعاً ممنوع است. شما در دفتر باشگاه تازه‌وارد هستید. وظیفهٔ شما: داورِ تیمی می‌شوید که پشت تیم کار می‌کند."]
+    "karten": ["جلوی ورزشگاه خانم رئیس ایستاده و به یک کبوتر کارت زرد نشان می‌دهد. نزد او بروید.", "اخطار فقط برای رفتاری است که بتوان آن را کنترل کرد. برای بیماری اخطار نیست.", "امروز بیمار هستم و اطلاع می‌دهم."]
+    "runde1": ["روی چمن اولین موردها منتظرند. اوتمار، مسئول زمین، هنوز چمن می‌زند. نزد او بدوید.", "کسی که برای یک خطا اخطار گرفته، برای خطایی کاملاً متفاوت هنوز هشداری نگرفته است.", "ببخشید، دیگر تکرار نمی‌شود."]
+    "licht": ["نورافکن‌ها روشن نمی‌شوند و آنسگار آهسته غر می‌زند. یعنی طوری که فقط نصف شهر می‌شنود. نزد او بروید.", "اخطار سه وظیفه دارد: شرح دقیق، انتقاد و هشدار دربارهٔ اخراج.", "دقیقاً چه اتفاقی افتاده و کِی؟"]
+    "zettel": ["زیر جایگاه، سودا استاد کباب با کاغذی در دست ایستاده است. منقلش خاموش است. این نشانهٔ بدی است.", "جمله‌ای مثل «شما اغلب دیر می‌آیید» کافی نیست. تاریخ، ساعت، مکان و نوع خطا باید باشد.", "می‌توانید لطفاً دقیق‌تر بگویید؟"]
+    "runde2": ["در رختکن یازده پیراهن صورتی آویزان است. میریانا جلوی آن‌ها ایستاده و می‌گوید: «همه‌چیز را می‌توانم توضیح بدهم.» نزد او بروید.", "Einschlägig یعنی خطای تازه شبیه همان خطایی است که برایش اخطار گرفته‌اند. فقط آن وقت هشدار قدیمی حساب می‌شود.", "آن مورد دیگری بود."]
+    "huhn": ["کنار دستگاه نوشیدنی مرغ غمگینی ایستاده است. او ژروم است. نزد او بروید.", "لازم نیست اخطار را امضا کنید. اگر درست نیست، پاسخ کتبی برای پروندهٔ پرسنلی کمک می‌کند.", "فقط دریافت را تأیید می‌کنم."]
+    "akte": ["در بایگانی صدای خش‌خش می‌آید. بابابزرگ ابرهارد بین قفسه‌ها دنبال پرونده‌ای بسیار قدیمی می‌گردد. به او کمک کنید.", "مهلت ثابتی وجود ندارد. پس از مدت طولانی بدون خطای تازه، اخطار ممکن است اثرش را از دست بدهد.", "لطفاً می‌خواهم پروندهٔ پرسنلی‌ام را ببینم."]
+    "finale": ["نیمهٔ دوم، نتیجه 0:0 است. خانم رئیس شما را به خط وسط صدا می‌زند. حالا سخت‌ترین موردها می‌آیند!", "پس از اخطار برای خطایی مشابه، اخراج ممکن است. در موردهای بسیار سنگین بدون اخطار هم می‌شود.", "متأسفم. می‌خواهم بهتر انجامش بدهم."]
+tr:
+  kurz:
+    - "Abmahnung, işverenin hatalı davranış nedeniyle yaptığı uyarıdır: kırmızı karttan (fesih) önceki sarı kart."
+    - "Üç görevi vardır: davranışı tam olarak anlatmak, onu eleştirmek ve fesih konusunda uyarmak."
+    - "Tipik nedenler: geç gelmek, mazeretsiz gelmemek, güvenlik kurallarına uymamak."
+    - "Hastalık yüzünden olmaz; kimse hasta olduğu için suçlu değildir."
+    - "Kendi görüşünüzü yazabilirsiniz (Gegendarstellung). Bu yazı personel dosyanıza konmalıdır."
+  plus:
+    t-ampel: "İngiliz bir hakem sorumlusu Londra’da trafikte bekliyordu ve ışıkları gördü: Sarı dikkat, kırmızı dur demektir. 1970 Dünya Kupası’nda ilk kez kart kullanıldı. Böylece ortak dil olmadan da herkes anlaşır."
+    t-chef: "O zaman “Daha toplantıdaydım” denir. Ama patronlar için de geçerlidir: Dakiklik isteyen, kendisi de dakik olmalı."
+    t-lohn: "Hayır, bu bir uyarıdır, para cezası değildir. Ama mazeretsiz gelinmeyen saatler için çoğunlukla ücret ödenmez. Bunun nedeni gelmemektir, mektup değil."
+    t-drei: "Birçok kişi böyle sanır ama yasada bir sayı yoktur. Sonra aynı şey tekrarlanırsa çoğu zaman bir ihtar yeter. Küçük hatalarda birden fazlası gerekebilir."
+    t-ruhe: "Üzerine bir gece uyuyun. Öfkeliyken mesaj yazmayın. Yoksa mesaj dosyada, öfkenin karnınızda kaldığından daha uzun kalır."
+  spiel:
+    start: ["FC Morgenrot bugün üst lige çıkmak için oynuyor. Otuz yıldır ilk kez! Ne yazık ki başkan o kadar gergin ki herkese sarı kart gösteriyor: otobüs şoförüne, tavuğa ve köşe bayrağına. Artık kimse neyin gerçekten yasak olduğunu bilmiyor. Siz kulübün ofisinde yenisiniz. Göreviniz: Takımın arkasındaki takımın hakemi olmak."]
+    "karten": ["Stadın önünde başkan bir güvercine sarı kart gösteriyor. Yanına gidin.", "İhtar yalnızca kontrol edilebilen davranış için verilir. Hastalık için verilmez.", "Bugün hasta olduğumu bildiriyorum."]
+    "runde1": ["Sahada ilk olaylar bekliyor. Saha görevlisi Ottmar hâlâ çim biçiyor. Yanına koşun.", "Bir hata için ihtar alan, bambaşka bir hata için henüz uyarılmamıştır.", "Özür dilerim, bir daha olmayacak."]
+    "licht": ["Projektörler yanmıyor ve Ansgar sessizce söyleniyor. Yani yalnızca şehrin yarısı duyuyor. Yanına gidin.", "İhtarın üç görevi vardır: tam anlatmak, eleştirmek ve fesih konusunda uyarmak.", "Tam olarak ne oldu ve ne zaman?"]
+    "zettel": ["Tribünün altında ızgara ustası Sevda elinde bir kâğıtla duruyor. Izgarası sönük. Bu kötü bir işaret.", "“Sık sık geç kalıyorsunuz” gibi bir cümle yetmez. Tarih, saat, yer ve hatanın türü yazmalıdır.", "Bunu lütfen daha açık söyler misiniz?"]
+    "runde2": ["Soyunma odasında on bir pembe forma asılı. Mirjana önünde duruyor ve “Her şeyi açıklayabilirim” diyor. Yanına gidin.", "Einschlägig şu demektir: Yeni hata, ihtar verilen hataya benzer. Eski uyarı ancak o zaman sayılır.", "O başka bir olaydı."]
+    "huhn": ["Otomatın yanında üzgün bir tavuk duruyor. Bu Jérôme. Yanına gidin.", "İhtarı imzalamak zorunda değilsiniz. Doğru değilse, personel dosyası için karşı açıklama yardımcı olur.", "Yalnızca teslim aldığımı onaylıyorum."]
+    "akte": ["Arşivde bir hışırtı var. Eberhard Dede rafların arasında çok eski bir dosya arıyor. Ona yardım edin.", "Sabit bir süre yoktur. Uzun süre yeni hata olmazsa ihtar etkisini yitirebilir.", "Personel dosyamı görmek istiyorum lütfen."]
+    "finale": ["İkinci yarı, skor 0:0. Başkan sizi orta çizgiye çağırıyor. Şimdi en zor olaylar geliyor!", "Benzer bir hata için ihtardan sonra fesih mümkündür. Çok ağır olaylarda ihtarsız da olur.", "Üzgünüm. Bunu daha iyi yapmak istiyorum."]
+bg:
+  kurz:
+    - "Abmahnung е предупреждение от работодателя заради неправилно поведение: жълтият картон преди червения (уволнението)."
+    - "То има три задачи: да опише точно поведението, да го критикува и да предупреди за уволнение."
+    - "Типични причини: закъснения, отсъствие без извинение, неспазване на правилата за безопасност."
+    - "Не заради болест: за нея човек няма вина."
+    - "Можете да напишете възражение от своята гледна точка (Gegendarstellung). То трябва да влезе в личното Ви досие."
+  plus:
+    t-ampel: "Английски шеф на съдиите стоял в задръстване в Лондон и гледал светофарите: жълто значи внимание, червено значи стоп. На Световното първенство през 1970 г. за първи път имало картони. Така всички се разбират и без общ език."
+    t-chef: "Тогава се казва: „Още бях на среща.“ Но и за шефовете важи: който иска точност, трябва сам да е точен."
+    t-lohn: "Не, това е предупреждение, а не парична глоба. Но за часовете, в които някой отсъства без извинение, обикновено не се плаща. Причината е отсъствието, а не писмото."
+    t-drei: "Много хора мислят така, но в закона няма число. Често стига едно предупреждение, ако после се случи същото. При малки грешки може да са нужни няколко."
+    t-ruhe: "Преспете една нощ. Не пишете съобщения, докато сте ядосани. Иначе съобщението ще стои в досието по-дълго, отколкото гневът в корема Ви."
+  spiel:
+    start: ["Футболният клуб „Моргенрот“ днес играе за влизане в горната лига. За първи път от тридесет години! За съжаление президентката е толкова нервна, че показва жълт картон на всички: на шофьора, на кокошката и на ъгловото флагче. Вече никой не знае какво наистина е забранено. Вие сте от скоро в офиса на клуба. Задачата Ви: да бъдете съдия на екипа зад отбора."]
+    "karten": ["Пред стадиона президентката показва жълт картон на един гълъб. Отидете при нея.", "Предупреждение има само за поведение, което човек може да контролира. За болест няма.", "Обаждам се, че днес съм болен/болна."]
+    "runde1": ["На терена чакат първите случаи. Отмар, който се грижи за тревата, още коси. Бягайте при него.", "Който е предупреден за една грешка, още не е предупреден за съвсем друга.", "Извинете, няма да се повтори."]
+    "licht": ["Прожекторите не светват и Ансгар тихо ругае. Тоест така, че го чува само половината град. Отидете при него.", "Предупреждението има три задачи: да опише точно, да критикува и да предупреди за уволнение.", "Какво точно се случи и кога?"]
+    "zettel": ["Под трибуната стои Севда, майсторката на скарата, с листче в ръка. Скарата ѝ е изгасена. Това е лош знак.", "Изречение като „Често закъснявате“ не стига. Трябват дата, час, място и вид на грешката.", "Можете ли да ми го кажете по-точно, моля?"]
+    "runde2": ["В съблекалнята висят единадесет розови фланелки. Миряна стои пред тях и казва: „Мога да обясня всичко.“ Отидете при нея.", "Einschlägig значи: новата грешка прилича на тази от предупреждението. Само тогава старото предупреждение се брои.", "Това беше друг случай."]
+    "huhn": ["До автомата стои тъжна кокошка. Това е Жером. Отидете при него.", "Предупреждението не е задължително да се подписва. Ако не е вярно, помага възражение за личното досие.", "Потвърждавам само получаването."]
+    "akte": ["В архива нещо шумоли. Между рафтовете дядо Еберхард търси много стара папка. Помогнете му.", "Няма твърд срок. След дълго време без нови грешки предупреждението може да загуби действието си.", "Искам да видя личното си досие, моля."]
+    "finale": ["Второ полувреме, резултатът е 0:0. Президентката Ви вика на средната линия. Сега идват най-трудните случаи!", "След предупреждение за сходна грешка е възможно уволнение. При много тежки случаи може и без него.", "Съжалявам. Искам да го правя по-добре."]
+ro:
+  kurz:
+    - "Abmahnung este un avertisment al angajatorului pentru un comportament greșit: cartonașul galben înaintea celui roșu (concedierea)."
+    - "Are trei sarcini: să descrie exact comportamentul, să îl critice și să avertizeze asupra concedierii."
+    - "Motive tipice: întârzieri, absențe nemotivate, nerespectarea regulilor de siguranță."
+    - "Nu din cauza bolii: pentru ea nimeni nu are vină."
+    - "Puteți scrie o explicație din punctul dumneavoastră de vedere (Gegendarstellung). Ea trebuie pusă în dosarul de personal."
+  plus:
+    t-ampel: "Un șef englez al arbitrilor stătea în Londra în ambuteiaj și vedea semafoarele: galben înseamnă atenție, roșu înseamnă stop. La Campionatul Mondial din 1970 au existat pentru prima dată cartonașe. Așa se înțeleg toți și fără o limbă comună."
+    t-chef: "Atunci se spune: „Eram încă într-o întâlnire.” Dar și pentru șefi este valabil: cine cere punctualitate ar trebui să fie el însuși punctual."
+    t-lohn: "Nu, este un avertisment, nu o amendă. Dar pentru orele în care cineva lipsește nemotivat de obicei nu se plătește salariu. Motivul este absența, nu scrisoarea."
+    t-drei: "Mulți cred asta, dar în lege nu scrie niciun număr. Adesea ajunge un avertisment, dacă apoi se întâmplă același lucru. La greșeli mici pot fi necesare mai multe."
+    t-ruhe: "Dormiți o noapte înainte. Nu scrieți mesaje cât timp sunteți supărat(ă). Altfel mesajul rămâne în dosar mai mult decât furia în burta dumneavoastră."
+  spiel:
+    start: ["FC Morgenrot joacă azi pentru promovare. Pentru prima dată în treizeci de ani! Din păcate, președinta este atât de nervoasă, încât arată tuturor cartonașul galben: șoferului, găinii și steagului de la colț. Acum nimeni nu mai știe ce este cu adevărat interzis. Sunteți nou(ă) în biroul clubului. Sarcina dumneavoastră: să fiți arbitrul echipei din spatele echipei."]
+    "karten": ["În fața stadionului, președinta arată cartonașul galben unui porumbel. Mergeți la ea.", "Avertismentul se dă doar pentru un comportament care poate fi controlat. Pentru boală nu se dă.", "Vă anunț că azi sunt bolnav(ă)."]
+    "runde1": ["Pe gazon așteaptă primele cazuri. Îngrijitorul Ottmar încă tunde iarba. Fugiți la el.", "Cine este avertizat pentru o greșeală nu a fost încă avertizat pentru una cu totul diferită.", "Îmi cer scuze, nu se va mai întâmpla."]
+    "licht": ["Reflectoarele nu se aprind, iar Ansgar înjură încet. Adică îl aude doar jumătate de oraș. Mergeți la el.", "Avertismentul are trei sarcini: să descrie exact, să critice și să avertizeze asupra concedierii.", "Ce s-a întâmplat exact și când?"]
+    "zettel": ["Sub tribună stă Sevda, maestra grătarului, cu un bilet în mână. Grătarul ei este stins. Acesta este un semn rău.", "O propoziție ca „Întârziați des” nu ajunge. Trebuie data, ora, locul și felul greșelii.", "Îmi puteți spune asta mai exact, vă rog?"]
+    "runde2": ["În vestiar atârnă unsprezece tricouri roz. Mirjana stă în fața lor și spune: „Pot să explic totul.” Mergeți la ea.", "Einschlägig înseamnă: greșeala nouă seamănă cu cea din avertisment. Numai atunci contează avertismentul vechi.", "Acela a fost un alt caz."]
+    "huhn": ["Lângă automat stă o găină tristă. Este Jérôme. Mergeți la el.", "Un avertisment nu trebuie semnat. Dacă nu este corect, ajută o explicație scrisă pentru dosarul de personal.", "Confirm doar primirea."]
+    "akte": ["În arhivă se aude un foșnet. Între rafturi, bunicul Eberhard caută un dosar foarte vechi. Ajutați-l.", "Nu există un termen fix. După mult timp fără greșeli noi, un avertisment își poate pierde efectul.", "Aș dori să îmi văd dosarul de personal, vă rog."]
+    "finale": ["Repriza a doua, scorul este 0:0. Președinta vă cheamă la linia de mijloc. Acum vin cele mai grele cazuri!", "După un avertisment pentru o greșeală asemănătoare, concedierea este posibilă. În cazuri foarte grave se poate și fără el.", "Îmi pare rău. Vreau să fac asta mai bine."]
+pl:
+  kurz:
+    - "Abmahnung to ostrzeżenie od pracodawcy z powodu niewłaściwego zachowania: żółta kartka przed czerwoną (wypowiedzeniem)."
+    - "Ma trzy zadania: dokładnie opisać zachowanie, skrytykować je i ostrzec przed wypowiedzeniem."
+    - "Typowe powody: spóźnienia, nieobecność nieusprawiedliwiona, nieprzestrzeganie zasad bezpieczeństwa."
+    - "Nie z powodu choroby: za nią nikt nie ponosi winy."
+    - "Można napisać wyjaśnienie ze swojej strony (Gegendarstellung). Musi ono trafić do akt osobowych."
+  plus:
+    t-ampel: "Angielski szef sędziów stał w Londynie w korku i patrzył na światła: żółte znaczy uwaga, czerwone znaczy stop. Na mistrzostwach świata w 1970 roku kartki pojawiły się po raz pierwszy. Tak wszyscy się rozumieją nawet bez wspólnego języka."
+    t-chef: "Wtedy mówi się: „Byłem jeszcze na spotkaniu”. Ale szefów też to dotyczy: kto wymaga punktualności, sam powinien być punktualny."
+    t-lohn: "Nie, to ostrzeżenie, a nie kara pieniężna. Ale za godziny nieusprawiedliwionej nieobecności zwykle nie ma wypłaty. Powodem jest nieobecność, a nie list."
+    t-drei: "Wielu tak myśli, ale w ustawie nie ma żadnej liczby. Często wystarcza jedno upomnienie, gdy potem dzieje się to samo. Przy małych błędach może być potrzebnych kilka."
+    t-ruhe: "Warto się z tym przespać. Nie pisać wiadomości w złości. Inaczej wiadomość zostanie w aktach dłużej niż złość w brzuchu."
+  spiel:
+    start: ["FC Morgenrot gra dziś o awans. Pierwszy raz od trzydziestu lat! Niestety pani prezes jest tak zdenerwowana, że wszystkim pokazuje żółtą kartkę: kierowcy autobusu, kurze i chorągiewce w narożniku. Teraz nikt nie wie, co naprawdę jest zabronione. W biurze klubu jest Pan/Pani od niedawna. Zadanie: zostać sędzią zespołu, który stoi za zespołem."]
+    "karten": ["Przed stadionem pani prezes pokazuje żółtą kartkę gołębiowi. Proszę do niej podejść.", "Upomnienie jest tylko za zachowanie, na które ma się wpływ. Za chorobę go nie ma.", "Zgłaszam, że dziś jestem chory/chora."]
+    "runde1": ["Na murawie czekają pierwsze sprawy. Ottmar, który dba o trawę, jeszcze kosi. Proszę do niego pobiec.", "Kto ma upomnienie za jeden błąd, nie był jeszcze ostrzeżony za zupełnie inny.", "Przepraszam, to się więcej nie powtórzy."]
+    "licht": ["Reflektory się nie włączają, a Ansgar cicho przeklina. To znaczy tak, że słyszy go tylko pół miasta. Proszę do niego podejść.", "Upomnienie ma trzy zadania: dokładnie opisać, skrytykować i ostrzec przed wypowiedzeniem.", "Co dokładnie się stało i kiedy?"]
+    "zettel": ["Pod trybuną stoi mistrzyni grilla Sevda z kartką w ręce. Jej grill jest zgaszony. To zły znak.", "Zdanie „Często się Pan/Pani spóźnia” nie wystarcza. Potrzebne są data, godzina, miejsce i rodzaj błędu.", "Czy może mi to Pan/Pani powiedzieć dokładniej?"]
+    "runde2": ["W szatni wisi jedenaście różowych koszulek. Mirjana stoi przed nimi i mówi: „Mogę wszystko wyjaśnić”. Proszę do niej podejść.", "Einschlägig znaczy: nowy błąd jest podobny do tego z upomnienia. Tylko wtedy liczy się stare ostrzeżenie.", "To był inny przypadek."]
+    "huhn": ["Obok automatu stoi smutna kura. To Jérôme. Proszę do niego podejść.", "Upomnienia nie trzeba podpisywać. Jeśli jest nieprawdziwe, pomaga pisemne wyjaśnienie do akt osobowych.", "Potwierdzam tylko odbiór."]
+    "akte": ["W archiwum coś szeleści. Między regałami dziadek Eberhard szuka bardzo starej teczki. Proszę mu pomóc.", "Stałego terminu nie ma. Po długim czasie bez nowych błędów upomnienie może stracić skutek.", "Chcę zobaczyć swoje akta osobowe."]
+    "finale": ["Druga połowa, wynik 0:0. Pani prezes woła na linię środkową. Teraz najtrudniejsze sprawy!", "Po upomnieniu za podobny błąd wypowiedzenie jest możliwe. W bardzo ciężkich przypadkach także bez niego.", "Przykro mi. Chcę to robić lepiej."]
+ku:
+  kurz:
+    - "Abmahnung hişyariya kardêr e ji ber reftareke şaş: karta zer berî karta sor (derxistina ji kar)."
+    - "Sê erkên wê hene: reftarê bi rastî binivîse, wê rexne bike û li ser derxistina ji kar hişyar bike."
+    - "Sedemên asayî: derengmayîn, nehatina bê agahdarî, guhnedana rêzikên ewlehiyê."
+    - "Ne ji ber nexweşiyê: kes ji bo wê ne sûcdar e."
+    - "Hûn dikarin nêrîna xwe binivîsin (Gegendarstellung). Divê ew têkeve dosyaya we ya karker."
+  plus:
+    t-ampel: "Berpirsekî hakeman ê îngilîz li Londonê di trafîkê de sekinî bû û li çirayan dinihêrî: zer tê wateya hay jê hebe, sor tê wateya raweste. Di Kûpaya Cîhanê ya 1970 de cara yekem kart hebûn. Wisa her kes bê zimanekî hevpar jî ji hev fêm dike."
+    t-chef: "Wê gavê tê gotin: «Ez hîn di civînekê de bûm.» Lê ji bo şefan jî wisa ye: Kî bixwaze ku mirov di wextê de bên, divê ew bi xwe jî di wextê de were."
+    t-lohn: "Na, ev hişyarî ye, ne cezayê pereyan e. Lê ji bo saetên ku mirov bê agahdarî neyê, bi piranî mûçe nayê dayîn. Sedem nehatin e, ne name ye."
+    t-drei: "Gelek kes wisa difikirin, lê di qanûnê de hejmar tune ye. Pir caran hişyariyek bes e, heke paşê heman tişt dîsa bibe. Di şaşiyên biçûk de dibe ku çend hişyarî lazim bin."
+    t-ruhe: "Şevekê li ser razên. Heta ku hûn bi hêrs bin, peyaman nenivîsin. An na, peyam di dosyayê de ji hêrsa di zikê we de dirêjtir dimîne."
+  spiel:
+    start: ["FC Morgenrot îro ji bo derketina lîga jor dilîze. Di sî salan de cara yekem! Mixabin seroka klûbê ewqas bi heyecan e ku karta zer nîşanî her kesî dide: nîşanî ajokarê otobusê, mirîşkê û ala goşeyê. Niha kes nizane çi bi rastî qedexe ye. Hûn di ofîsa klûbê de nû ne. Erka we: bibin hakemê tîma li pişt tîmê."]
+    "karten": ["Li ber stadyumê serok karta zer nîşanî kevokekê dide. Biçin cem wê.", "Hişyarî tenê ji bo reftara ku mirov dikare kontrol bike tê dayîn. Ji bo nexweşiyê tune ye.", "Ez agahdar dikim ku ez îro nexweş im."]
+    "runde1": ["Li ser çîmenê bûyerên pêşîn li bendê ne. Ottmar, berpirsê qadê, hîn çîmenê dibire. Bazdin cem wî.", "Kesê ku ji bo şaşiyekê hişyarî girtiye, ji bo şaşiyeke bi tevahî cuda hîn nehatiye hişyarkirin.", "Bibore, careke din nabe."]
+    "licht": ["Projektor vênakevin û Ansgar hêdî dike pitepit. Ango tenê nîvê bajêr dibihîze. Biçin cem wî.", "Sê erkên hişyariyê hene: bi rastî nivîsandin, rexnekirin û hişyarkirina li ser derxistina ji kar.", "Bi rastî çi bû û kengî?"]
+    "zettel": ["Di bin trîbunê de Sevda, hostaya grîlê, bi kaxezekê di destê xwe de sekinî ye. Grîla wê vemirî ye. Ev nîşaneke xirab e.", "Hevokeke wek «Hûn pir caran dereng tên» ne bes e. Divê dîrok, saet, cih û cureyê şaşiyê hebin.", "Hûn dikarin ji kerema xwe vê zelaltir bibêjin?"]
+    "runde2": ["Di odeya cilan de yazdeh fanoreyên pembe daliqandî ne. Mirjana li ber wan e û dibêje: «Ez dikarim her tiştî rave bikim.» Biçin cem wê.", "Einschlägig tê wê wateyê: Şaşiya nû dişibe ya ku ji bo wê hişyarî hatiye dayîn. Tenê wê gavê hişyariya kevn tê hejmartin.", "Ew bûyereke din bû."]
+    "huhn": ["Li kêleka otomatê mirîşkeke xemgîn sekinî ye. Ew Jérôme ye. Biçin cem wî.", "Ne mecbûrî ye ku hişyarî bê îmzekirin. Heke ne rast be, bersiveke nivîskî ji bo dosyaya karker alîkar e.", "Ez tenê wergirtinê piştrast dikim."]
+    "akte": ["Di arşîvê de xişexiş heye. Kalê Eberhard di navbera refan de li dosyayeke pir kevn digere. Alîkariya wî bikin.", "Mohleteke sabît tune ye. Piştî demeke dirêj bê şaşiyên nû, hişyarî dikare bandora xwe winda bike.", "Ez dixwazim dosyaya xwe ya karker bibînim, ji kerema xwe."]
+    "finale": ["Nîveka duyem, encam 0:0 ye. Serok gazî we dike xeta navîn. Niha bûyerên herî dijwar tên!", "Piştî hişyariyekê ji bo şaşiyeke wekhev, derxistina ji kar mimkun e. Di bûyerên pir giran de bê hişyarî jî dibe.", "Ez xemgîn im. Ez dixwazim vê çêtir bikim."]
