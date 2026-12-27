@@ -244,6 +244,26 @@ woerter:
   "aufdringlich": {uk: "нав’язливий", ar: "مُلِحّ، متطفّل", fa: "مزاحم، سمج", tr: "sırnaşık, fazla ısrarcı", bg: "натрапчив", ro: "băgăcios, insistent", pl: "natarczywy, natrętny", ku: "aciz dike, zêde nêzîk", formen: ["aufdringlicher"]}
   "die Regie": {uk: "режисура, постановка", ar: "الإخراج (في فيلم أو مسرح)", fa: "کارگردانی", tr: "yönetmenlik, reji", bg: "режисура", ro: "regie", pl: "reżyseria", ku: "derhênerî"}
   "der Stummfilm, die Stummfilme": {uk: "німе кіно", ar: "فيلم صامت", fa: "فیلم صامت", tr: "sessiz film", bg: "ням филм", ro: "film mut", pl: "film niemy", ku: "fîlma bêdeng"}
+  "das Bruttogehalt": {uk: "зарплата brutto (до відрахувань)", ar: "الراتب الإجمالي", fa: "حقوق ناخالص", tr: "brüt maaş", bg: "брутна заплата", ro: "salariu brut", pl: "pensja brutto", ku: "meaşê brut", formen: ["Brutto"]}
+  "das Nettogehalt": {uk: "зарплата netto (після відрахувань)", ar: "الراتب الصافي", fa: "حقوق خالص", tr: "net maaş", bg: "нетна заплата", ro: "salariu net", pl: "pensja netto", ku: "meaşê net", formen: ["Netto"]}
+  "der Abzug, die Abzüge": {uk: "відрахування", ar: "الخصم", fa: "کسر، کسورات", tr: "kesinti", bg: "удръжка", ro: "reținere", pl: "potrącenie", ku: "birîn"}
+  "der Beitrag, die Beiträge": {uk: "внесок", ar: "الاشتراك", fa: "حق بیمه، سهم", tr: "prim, katkı payı", bg: "вноска", ro: "contribuție", pl: "składka", ku: "heq, beşdarî", formen: ["Beitrags"]}
+  "die Sozialversicherung": {uk: "соціальне страхування", ar: "التأمين الاجتماعي", fa: "تأمین اجتماعی", tr: "sosyal sigorta", bg: "социално осигуряване", ro: "asigurări sociale", pl: "ubezpieczenia społeczne", ku: "sîgorteya civakî", formen: ["Sozialversicherungen"]}
+  "ebenfalls": {uk: "також", ar: "أيضاً", fa: "همچنین", tr: "aynı şekilde, de", bg: "също", ro: "de asemenea", pl: "również", ku: "herwiha, jî"}
+  "gelten": {uk: "діяти, бути чинним", ar: "يسري، ينطبق", fa: "معتبر بودن، شامل شدن", tr: "geçerli olmak", bg: "важа, в сила съм", ro: "a fi valabil", pl: "obowiązywać", ku: "derbasdar bûn", formen: ["gilt", "galt"]}
+  "der Arbeitnehmer, die Arbeitnehmerin": {uk: "працівник / працівниця", ar: "العامل / العاملة", fa: "کارمند، کارگر", tr: "çalışan", bg: "работник / работничка", ro: "angajat / angajată", pl: "pracownik / pracownica", ku: "karker", formen: ["Arbeitnehmern"]}
+  "der Arbeitgeber, die Arbeitgeberin": {uk: "роботодавець / роботодавиця", ar: "صاحب العمل / صاحبة العمل", fa: "کارفرما", tr: "işveren", bg: "работодател / работодателка", ro: "angajator / angajatoare", pl: "pracodawca / pracodawczyni", ku: "kardêr", formen: ["Arbeitgebers"]}
+  "über etwas verfügen": {uk: "розпоряджатися чимось", ar: "يتصرف في شيء", fa: "اختیار چیزی را داشتن", tr: "bir şeyi serbestçe kullanmak", bg: "разполагам с нещо", ro: "a dispune de ceva", pl: "dysponować czymś", ku: "bi azadî bi kar anîn"}
+  "die Lebenshaltungskosten": {uk: "витрати на життя", ar: "تكاليف المعيشة", fa: "هزینه‌های زندگی", tr: "geçim masrafları", bg: "разходи за живот", ro: "costul vieții", pl: "koszty utrzymania", ku: "lêçûnên jiyanê"}
+  "die Steuerklasse, die Steuerklassen": {uk: "податковий клас", ar: "الفئة الضريبية", fa: "کلاس مالیاتی", tr: "vergi sınıfı", bg: "данъчен клас", ro: "clasă de impozitare", pl: "klasa podatkowa", ku: "sinifa bacê"}
+  "der Brutto-Netto-Rechner": {uk: "калькулятор brutto-netto", ar: "حاسبة الراتب الصافي", fa: "ماشین‌حساب حقوق خالص", tr: "brüt-net hesaplayıcı", bg: "калкулатор брутно-нетно", ro: "calculator brut-net", pl: "kalkulator brutto-netto", ku: "hesabkera brut-net", formen: ["Brutto-Netto-Rechners"]}
+  "die Einkommensteuer": {uk: "прибутковий податок", ar: "ضريبة الدخل", fa: "مالیات بر درآمد", tr: "gelir vergisi", bg: "данък върху доходите", ro: "impozit pe venit", pl: "podatek dochodowy", ku: "baca dahatê"}
+  "die Lohnsteuer": {uk: "податок на зарплату", ar: "ضريبة الأجور", fa: "مالیات حقوق", tr: "ücret vergisi", bg: "данък върху заплатата", ro: "impozit pe salariu", pl: "podatek od wynagrodzenia", ku: "baca meaş"}
+  "die Kirchensteuer": {uk: "церковний податок", ar: "ضريبة الكنيسة", fa: "مالیات کلیسا", tr: "kilise vergisi", bg: "църковен данък", ro: "impozit bisericesc", pl: "podatek kościelny", ku: "baca dêrê"}
+  "die Gehaltsabrechnung, die Gehaltsabrechnungen": {uk: "розрахунковий листок", ar: "كشف الراتب", fa: "فیش حقوقی", tr: "maaş bordrosu", bg: "фиш за заплата", ro: "fluturaș de salariu", pl: "pasek wypłaty", ku: "bordroya meaş"}
+  "die Steuererklärung, die Steuererklärungen": {uk: "податкова декларація", ar: "الإقرار الضريبي", fa: "اظهارنامهٔ مالیاتی", tr: "vergi beyannamesi", bg: "данъчна декларация", ro: "declarație fiscală", pl: "zeznanie podatkowe", ku: "beyannameya bacê"}
+  "der Stundenlohn, die Stundenlöhne": {uk: "погодинна оплата", ar: "الأجر بالساعة", fa: "دستمزد ساعتی", tr: "saat ücreti", bg: "почасово заплащане", ro: "salariu pe oră", pl: "stawka godzinowa", ku: "heqê saetê"}
+  "der Zuschlag, die Zuschläge": {uk: "надбавка, доплата", ar: "العلاوة، المبلغ الإضافي", fa: "مبلغ اضافی", tr: "ek ödeme, zam", bg: "добавка", ro: "supliment", pl: "dodatek, dopłata", ku: "zêdekirin, pereyê zêde"}
 knoepfe:
   "Würfeln": {uk: "Кинути кубик", ar: "ارمِ النرد", fa: "تاس بینداز", tr: "Zar at", bg: "Хвърли зара", ro: "Aruncă zarul", pl: "Rzuć kostką", ku: "Zarê bavêje"}
   "Keks essen, neu würfeln": {uk: "З’їсти печиво й кинути ще раз", ar: "كُلْ بسكويتة وارمِ من جديد", fa: "بیسکویت بخور و دوباره تاس بینداز", tr: "Kurabiye ye, yeniden zar at", bg: "Изяж бисквита и хвърли пак", ro: "Mănâncă un biscuit și aruncă din nou", pl: "Zjedz ciastko i rzuć jeszcze raz", ku: "Biskuwîtekî bixwe, dîsa bavêje"}
@@ -307,3 +327,8 @@ knoepfe:
   "ruhig und deutlich": {uk: "спокійно й чітко", ar: "هادئ وواضح", fa: "آرام و واضح", tr: "sakin ve anlaşılır", bg: "спокойно и ясно", ro: "calm și clar", pl: "spokojnie i wyraźnie", ku: "aram û zelal"}
   "laut und schnell": {uk: "голосно й швидко", ar: "عالٍ وسريع", fa: "بلند و سریع", tr: "yüksek sesle ve hızlı", bg: "силно и бързо", ro: "tare și repede", pl: "głośno i szybko", ku: "bi dengê bilind û zû"}
   "ganz leise": {uk: "дуже тихо", ar: "منخفض جدًّا", fa: "خیلی آهسته", tr: "çok sessiz", bg: "съвсем тихо", ro: "foarte încet", pl: "bardzo cicho", ku: "pir hêdî, bêdeng"}
+  "Auszahlen": {uk: "Виплатити", ar: "ادفع", fa: "بپرداز", tr: "Öde", bg: "Плати", ro: "Plătește", pl: "Wypłać", ku: "Bide"}
+  "Ablehnen": {uk: "Відмовити", ar: "ارفض", fa: "رد کن", tr: "Reddet", bg: "Откажи", ro: "Refuză", pl: "Odmów", ku: "Red bike"}
+  "Der Nächste, bitte!": {uk: "Наступний, будь ласка!", ar: "التالي من فضلك!", fa: "نفر بعدی، لطفاً!", tr: "Sıradaki lütfen!", bg: "Следващият, моля!", ro: "Următorul, vă rog!", pl: "Następny, proszę!", ku: "Yê din, ji kerema xwe!"}
+  "Kiste schließen": {uk: "Закрити скриню", ar: "أغلق الصندوق", fa: "صندوق را ببند", tr: "Sandığı kapat", bg: "Затвори сандъка", ro: "Închide cufărul", pl: "Zamknij skrzynię", ku: "Sindoqê bigire"}
+  "Kiste öffnen": {uk: "Відкрити скриню", ar: "افتح الصندوق", fa: "صندوق را باز کن", tr: "Sandığı aç", bg: "Отвори сандъка", ro: "Deschide cufărul", pl: "Otwórz skrzynię", ku: "Sindoqê veke"}

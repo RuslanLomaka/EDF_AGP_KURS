@@ -287,7 +287,8 @@ runs it, `abenteuer-bilder.js` draws, `abenteuer-spiele.js` holds the tasks betw
   director, side quests, four endings), `bewerbungshelfer` (medium: a snowed-in mountain hut; put commands into the right order for a letter robot who
   takes them literally, side quests, epilogue), `lebenslauf` (medium: a night in a museum with two ghosts who want a job; three
   excavations, each harder, side quests, epilogue), `koerpersprache` (medium: a film
-  studio without sound; four silent scenes to direct, four talks, side quests, epilogue).
+  studio without sound; four silent scenes to direct, four talks, side quests, epilogue), `brutto-und-netto` (hard: former pirates on their first pay
+  day, on a ship and an island; three chests of gold and a queue of people who want some of it, side quests, epilogue).
 
 How it is written: a ` ```abenteuer ` block holds one line,
 `datei: <slug>.abenteuer.yaml`; the file next to the article holds the content, `abenteuer_html` in `build.py` checks it.
@@ -330,6 +331,11 @@ How it is written: a ` ```abenteuer ` block holds one line,
   `partner`, `mimik` (face of the partner), `titel` (card of the film) and 3 to 6 `regler`: `was` (blick, gesicht, haende, haltung, abstand, stimme),
   `gut` with its reason `darum`, and `sonst` with two wrong options and what they look like. The names are in `REGLER` (page) and `REGIE` (`build.py`);
   `pose` in `abenteuer-bilder.js` draws them. One mistake in all takes still gives two points, two or three give one. Rules are tested in `assets/regie.test.js`.
+- `art: kasse` (`abenteuer-kasse.js`): pay day. A chest holds the gross pay (`lohn`) of `person` (without it the chosen figure), `zettel` lists 2 to 6
+  facts about them. The 5 to 10 people in `kommt` want money one after the other (`wer`, `was`, `betrag`, `sagt`, `recht` true or false, `darum`);
+  the learner pays or refuses, and at the end says what is left (`falsch`: two wrong numbers; `fertig`: the last text). `kulisse`: kajuete, insel,
+  deck. `kasse: boten` at the top of the file holds name and looks of the people who come. The page never hints who cheats. One mistake still
+  gives two points, two or three give one. Rules are tested in `assets/kasse.test.js`.
 - `ende.enden`: several endings (`titel`, `text`, `tipp`, `szene` + `punkte`, `geholfen` = side quests); the first that fits is shown,
   the last one has no condition.
 - `nebenaufgaben`: side quests (blue "?" over a person): somebody who is not the person of the scene asks for help, a thing is found or carried, thanks.
@@ -339,7 +345,7 @@ How it is written: a ` ```abenteuer ` block holds one line,
   outside a scene), `stufen` (levels from `ab` points), `entdeckungen` (hidden jokes and facts to tap;
   they only sparkle briefly, on purpose: finding them is part of the fun, so no hints or markers).
 - `ende`: the texts of the last screen (`titel`, `ort`, `alle`). Rain, snow and leaves fall only outdoors. `klein: true` in
-  `aussehen` draws a child, `hut` a helmet, pointed hat or crown, `troll: true` a troll; `wesen` a dragon, ghost (`farbe: rosa` for a pink one), will-o'-the-wisp, robot or yeti.
+  `aussehen` draws a child, `hut` a helmet, pointed hat, crown or captain's hat, `troll: true` a troll; `wesen` a dragon, ghost (`farbe: rosa` for a pink one), will-o'-the-wisp, robot or yeti.
 - `szenen`: one talk each, with `uhr`, `auftrag`, `text`, three `antworten` worth 2, 1 and 0 points, each with a
   `wirkung`; `tipp` after a weak answer, `merke` (the rule), `satz` (the phrase the learner collects), optional `weiter`,
   `plaetze`, `treff`, `knopf`, `laune`. `{name}`, `{vorname}`, `{anrede}` stand for the chosen figure.

@@ -27,7 +27,7 @@
     .toString(16).padStart(2, '0')).join('');
 
   const figurenLager = new Map();
-  // ---- creatures and hats of the fairy tale: aussehen may hold wesen (drache, geist, irrlicht, roboter, yeti), hut (helm, spitz, krone), troll
+  // ---- creatures and hats of the fairy tale: aussehen may hold wesen (drache, geist, irrlicht, roboter, yeti), hut (helm, spitz, krone, kapitaen), troll
   /** Filled ellipse with hard pixel edges. */
   const oval = (g, cx, cy, rx, ry, f) => { g.fillStyle = f; for (let y = Math.ceil(cy - ry); y <= cy + ry; y++) { const b = rx * Math.sqrt(Math.max(0, 1 - ((y - cy) / ry) ** 2)); g.fillRect(Math.round(cx - b), y, Math.max(1, Math.round(2 * b)), 1); } };
   const WESEN = {
@@ -90,6 +90,9 @@
     } else if (a.hut === 'spitz') {
       if (gross) { p(5, 10, 38, 4, '#5b3a86'); p(13, 5, 22, 6, '#6d47a0'); p(17, 1, 14, 5, '#6d47a0'); p(21, 0, 7, 2, '#5b3a86'); p(13, 8, 22, 3, '#ffd34d'); }
       else { p(0, 3, 16, 2, '#5b3a86'); p(3, 0, 10, 3, '#6d47a0'); p(5, -3, 6, 3, '#6d47a0'); p(7, -6, 3, 3, '#6d47a0'); p(9, -7, 3, 2, '#5b3a86'); p(3, 1, 10, 1, '#ffd34d'); }
+    } else if (a.hut === 'kapitaen') {  // hat of a pirate captain
+      if (gross) { p(3, 8, 42, 6, '#1f2430'); p(8, 4, 32, 5, '#1f2430'); p(15, 0, 18, 5, '#1f2430'); p(3, 13, 42, 2, '#ffd34d'); p(21, 3, 6, 4, '#ffffff'); p(22, 7, 4, 2, '#ffffff'); p(22, 4, 1, 2, '#1f2430'); p(25, 4, 1, 2, '#1f2430'); }
+      else { p(0, 2, 16, 2, '#1f2430'); p(2, 0, 12, 2, '#1f2430'); p(4, -3, 8, 3, '#1f2430'); p(0, 4, 16, 1, '#ffd34d'); p(7, -1, 2, 2, '#ffffff'); }
     } else if (a.hut === 'krone') {
       if (gross) { p(14, 3, 20, 5, '#ffd34d'); [14, 20, 26, 32].forEach(x => p(x, 0, 3, 4, '#ffd34d')); p(14, 7, 20, 1, '#d99a00'); p(18, 4, 2, 2, '#d92d20'); p(27, 4, 2, 2, '#2563eb'); }
       else { p(4, -2, 8, 3, '#ffd34d'); p(4, -4, 1, 2, '#ffd34d'); p(7, -4, 2, 2, '#ffd34d'); p(11, -4, 1, 2, '#ffd34d'); p(6, -1, 1, 1, '#d92d20'); p(9, -1, 1, 1, '#2563eb'); }
@@ -289,6 +292,7 @@
       const z = an(x, y);
       if (('.,:_*' + AUSSEN).includes(z)) return z;
       if (z === 'D') return '.';
+      if (z === '4') return 'o';
       for (const [dx, dy] of [[0, 1], [-1, 0], [1, 0], [0, -1], [-2, 0], [2, 0], [0, 2]]) {
         const n = an(x + dx, y + dy);
         if (('.,:_*' + AUSSEN).includes(n)) return n;
@@ -398,7 +402,7 @@
           p(0, 0, 16, 16, '#7b7791'); p(0, 15, 16, 1, '#625e78'); p(y % 2 ? 7 : 15, 0, 1, 16, '#625e78'); p(0, 0, 16, 1, '#8d89a3');
           if (zufall(x * 3, y * 7) > 0.7) p(Math.floor(zufall(x, y) * 10) + 2, 6, 3, 1, '#625e78');
         } else if (u === 'o') {  // wooden bridge
-          p(0, 0, 16, 16, '#b07a46'); [0, 5, 10, 15].forEach(dx => p(dx, 0, 1, 16, '#7d5230')); p(0, 0, 16, 2, '#8b5e3c'); p(0, 14, 16, 2, '#6b4a2f'); p(2, 6, 2, 1, '#7d5230'); p(12, 9, 2, 1, '#7d5230');
+          p(0, 0, 16, 16, '#b07a46'); [0, 5, 10, 15].forEach(dx => p(dx, 0, 1, 16, '#7d5230')); if (an(x, y - 1) !== 'o') p(0, 0, 16, 2, '#8b5e3c'); if (an(x, y + 1) !== 'o') p(0, 14, 16, 2, '#6b4a2f'); p(2, 6, 2, 1, '#7d5230'); p(12, 9, 2, 1, '#7d5230');
         } else if (u === '*') {  // sawdust ring of a circus with a red rim
           p(0, 0, 16, 16, '#e3bd7c');
           for (let i = 0; i < 6; i++) p(Math.floor(zufall(x * 2 + i, y + i) * 14), Math.floor(zufall(y * 2 + i, x + i) * 15), 2, 1, i % 2 ? '#f0d09a' : '#c99f5c');
@@ -469,6 +473,21 @@
           p(6, -1, 1, 3, '#db2777'); p(9, -1, 1, 3, '#2563eb'); p(6, -2, 1, 1, '#ffd34d'); p(9, -2, 1, 1, '#ffd34d');
         } else if (z === 'R') {
           [['#2563eb', 0], ['#d99a00', 4], ['#7b4a2a', 8], ['#565c6e', 12]].forEach(([f, dx]) => { p(dx, 5, 4, 10, f); p(dx, 4, 4, 2, schatten(f, 0.7)); p(dx, 6, 1, 8, schatten(f, 1.25)); });
+        } else if (z === '3') {  // the open sea
+          p(0, 0, 16, 16, '#2f7fb0'); [[2, 3, 5], [9, 8, 4], [4, 13, 6]].forEach(([dx, dy, l]) => p((dx + Math.floor(zufall(x, y) * 6)) % 11, dy, l, 1, zufall(y, x + dy) > 0.5 ? '#6fb3d9' : '#24688f'));
+          if ('h6'.includes(an(x, y - 1))) p(0, 0, 16, 3, '#e8f6fb'); if ('h6'.includes(an(x, y + 1))) p(0, 13, 16, 3, '#e8f6fb');
+          if ('h6'.includes(an(x - 1, y))) p(0, 0, 3, 16, '#e8f6fb'); if ('h6'.includes(an(x + 1, y))) p(13, 0, 3, 16, '#e8f6fb');
+        } else if (z === '4') {  // rail of a ship
+          const unten = an(x, y + 1) === '3', seite = an(x, y - 1) === '4' || an(x, y + 1) === '4';
+          if (seite) { p(5, 0, 6, 16, '#7b4a2a'); p(5, 0, 2, 16, '#a8703f'); p(4, 5, 8, 4, '#5a3d27'); }
+          else { p(0, unten ? 6 : 2, 16, 3, '#a8703f'); p(0, unten ? 9 : 5, 16, 1, '#5a3d27'); [2, 10].forEach(dx => p(dx, unten ? 9 : 5, 3, 7, '#7b4a2a')); if (unten) { p(0, 14, 16, 2, '#5a3d27'); } }
+        } else if (z === '5') {  // mast with its sail
+          p(6, -44, 4, 60, '#7b4a2a'); p(6, -44, 1, 60, '#a8703f'); p(-18, -40, 52, 3, '#5a3d27'); p(-16, -37, 48, 20, '#f4ecd6'); p(-14, -17, 44, 3, '#e2d6b6'); [-4, 8, 20].forEach(dx => p(dx, -37, 1, 20, '#dccfae')); p(4, 12, 8, 4, '#5a3d27');
+          p(2, -32, 12, 10, '#ffd34d'); p(4, -30, 8, 1, '#a87500'); p(4, -27, 8, 1, '#a87500'); p(4, -24, 8, 1, '#a87500'); p(1, -31, 1, 8, '#d99a00'); p(14, -31, 1, 8, '#d99a00');
+        } else if (z === '6') {  // palm tree
+          p(6, -10, 4, 25, '#9a6b3f'); [-6, -1, 4, 9].forEach(dy => p(6, dy, 4, 1, '#6b4a2f')); p(-3, -17, 10, 4, '#3f9a4a'); p(9, -17, 10, 4, '#3f9a4a'); p(-6, -14, 5, 4, '#2f7a3a'); p(17, -14, 5, 4, '#2f7a3a'); p(4, -21, 8, 5, '#5fb95f'); p(0, -11, 5, 5, '#2f7a3a'); p(11, -11, 5, 5, '#2f7a3a'); p(6, -12, 2, 3, '#7b4a2a'); p(9, -12, 2, 3, '#7b4a2a');
+        } else if (z === '7') {  // chest full of coins
+          p(1, 2, 14, 5, '#ffd34d'); p(3, 0, 4, 3, '#ffe9a3'); p(8, 1, 5, 2, '#d99a00'); p(0, 6, 16, 9, '#7b4a2a'); p(0, 6, 16, 2, '#a8703f'); p(2, 6, 2, 9, '#d99a00'); p(12, 6, 2, 9, '#d99a00'); p(7, 9, 2, 3, '#ffd34d'); p(0, 14, 16, 1, '#5a3d27');
         } else if (z === '1') {  // film camera on three legs
           p(2, 2, 9, 7, '#2b2e3a'); p(11, 3, 4, 5, '#565c6e'); p(14, 4, 1, 3, '#8fd0ff'); p(1, -3, 5, 5, '#3e4354'); p(7, -3, 5, 5, '#3e4354'); p(3, -1, 1, 1, '#a9b2c4'); p(9, -1, 1, 1, '#a9b2c4'); p(6, 9, 2, 6, '#8791a8'); p(3, 12, 2, 4, '#8791a8'); p(10, 12, 2, 4, '#8791a8'); p(4, 10, 7, 2, '#8791a8');
         } else if (z === '2') {  // spotlight
@@ -542,7 +561,7 @@
   function draussen(karte) {
     const an = (x, y) => (karte[y] || '')[x] || '#';
     return karte.map((zeile, y) => [...zeile].map((z, x) => {
-      if (AUSSEN.includes(z) || 'EfZXzj'.includes(z)) return true;
+      if (AUSSEN.includes(z) || 'EfZXzj3456'.includes(z)) return true;
       if (WAND.includes(z) || '#.,:_D'.includes(z)) return false;
       return [[0, 1], [-1, 0], [1, 0], [0, -1], [-2, 0], [2, 0]].map(([dx, dy]) => an(x + dx, y + dy)).filter(n => ('.,:_*' + AUSSEN).includes(n)).slice(0, 1).some(n => AUSSEN.includes(n));
     }));
