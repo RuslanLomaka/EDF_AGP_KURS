@@ -166,6 +166,7 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
           if (!fehler(s, plan)) return plan;
         }
       })();
+      await feld.locator('.ab-planen').click();
       await feld.locator('.ab-planpruefen').click();
       await feld.locator('.ab-planfehler.an').waitFor();
       const drehe = async (id, ist, ziel) => { for (let n = Math.abs(ziel - ist) / 15; n > 0; n--) await feld.locator(`[data-was="${id}${ziel > ist ? '+' : '−'}"]`).click(); };

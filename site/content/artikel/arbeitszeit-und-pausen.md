@@ -154,7 +154,7 @@ Wichtig:
 - **Müssen Sie Überstunden machen?** Grundsätzlich **nein** – nur, wenn es im **Arbeitsvertrag** oder im **Tarifvertrag** steht.
 - **Ausnahme Notfall:** In einem Notfall darf der Arbeitgeber Überstunden auch ohne solche Regel anordnen.
 - **Ausgleich:** Überstunden werden **bezahlt** oder mit **Freizeit ausgeglichen** (Freizeitausgleich).
-- **Achtung bei diesem Satz im Arbeitsvertrag:** „Alle Überstunden sind mit dem Gehalt abgegolten.“ Bei normalen Einkommen ist so eine pauschale Regel **meistens ungültig**. [Merkspruch]{#t-zettel .plus art="tipp" text="Ein kleines Heft reicht: Datum, Beginn, Ende, Pause. Schreiben Sie es jeden Tag auf, nicht erst am Monatsende. Dann glaubt man Ihnen eher."}
+- **Achtung bei diesem Satz im Arbeitsvertrag:** „Alle Überstunden sind mit dem Gehalt abgegolten.“ Bei normalen Einkommen ist so eine pauschale Regel **meistens ungültig**. [So geht’s]{#t-zettel .plus art="tipp" text="Ein kleines Heft reicht: Datum, Beginn, Ende, Pause. Schreiben Sie es jeden Tag auf, nicht erst am Monatsende. Dann glaubt man Ihnen eher."}
 
 **So fragen Sie freundlich:** „Ich habe im November sechs Überstunden gemacht. Bekomme ich sie bezahlt, oder kann ich dafür frei nehmen?“ Tipps für schwierige Gespräche stehen in der Lektion [Feedback](/artikel/feedback/).
 
@@ -376,7 +376,7 @@ erklaerung: "Die Ruhepause liegt in der Arbeit, die Ruhezeit zwischen zwei Arbei
 - **So läuft es:** zu zweit an einem Gerät. Eine Person liest die Karte vor, die andere stellt die Zeiten ein. Nach jedem Plan tauschen.
 - **Drei Pläne, immer schwerer:** Nepomuk (8 Stunden), Frau Holle (10 Stunden, über Mittag geht keine Pause), Marisol (9,5 Stunden, fast der ganze Tag ist gesperrt).
 - **Typisches Problem:** Alle ändern nur die Pause, und der Plan wird zu spät fertig. Regel: Zuerst den Beginn ausrechnen (Feierabend plus 11 Stunden), dann die Pausen.
-- **Nebenaufgaben:** Marisol sucht ihre Pinsel, Ole hat ein Paket für den Mond, Leyla vermisst ihren Donnerhammer.
+- **Nebenaufgaben:** Marisol sucht ihre Pinsel, Ole hat ein Paket für das Sonnendeck, Leyla vermisst ihren Donnerhammer.
 - **Frage an die Gruppe:** „Warum braucht Frau Holle zwei Pausen?“ – Antwort: **Eine Pause allein reicht nicht: Vorher oder nachher wären es mehr als 6 Stunden am Stück.**
 :::
 

@@ -70,11 +70,12 @@
       const balken = w.el('div', 'ab-balken');
       balken.append(teil('arbeit', plan.beginn, schluss, ''));
       if (s.gestern) balken.append(teil('ruhe', VON, Math.min(plan.beginn, min(s.gestern) - 13 * 60), ''));
-      plan.pausen.filter(p => p.lang).forEach(p => balken.append(teil('pause', p.ab, p.ab + p.lang, 'P')));
+      if (s.sperre) balken.append(teil('sperre', min(s.sperre.von), min(s.sperre.bis), ''));
+      plan.pausen.filter(p => p.lang).forEach(p => balken.append(teil('pause', p.ab, p.ab + p.lang, p.lang > 15 ? 'P' : '')));
       balken.setAttribute('aria-hidden', 'true'); a.setAttribute('aria-hidden', 'true');
       for (let n = 4; n <= 24; n += 4) a.append(w.el('span', '', String(n)));
       const text = w.el('p', 'ab-plantext'), stark = w.el('strong', '', uhr(plan.beginn) + ' bis ' + uhr(schluss) + ' Uhr');
-      text.append(stark, ' · Arbeit: ' + dauer(s.arbeit * 60) + ' · Pause: ' + dauer(plan.pausen.reduce((n, p) => n + p.lang, 0)));
+      text.append(stark, ' · Arbeit ' + dauer(s.arbeit * 60) + ' · Pause ' + dauer(plan.pausen.reduce((n, p) => n + p.lang, 0)));
       e.append(balken, a, text);
       return e;
     }
@@ -100,7 +101,7 @@
       karte.append(w.el('p', 'ab-name', 'Schicht von ' + wer.name), liste);
       steuer.append(w.knopf('ab-knopf ab-planpruefen', 'Plan prüfen', pruefe), w.ueberspringen(s));
       feld = w.el('p', 'ab-planfehler'); feld.setAttribute('role', 'status');
-      w.setze(...(was === undefined ? [w.el('p', 'ab-auftrag', w.ersetze(s.frage))] : []), karte, leiste(), raeder, feld, steuer);
+      w.setze(karte, leiste(), raeder, feld, steuer);
       const wieder = was && [...w.feld.querySelectorAll('.ab-dreh')].find(b => b.dataset.was === was);
       if (wieder) wieder.focus({ preventScroll: true }); else if (was === undefined) w.zeigeBuehne();
     }
@@ -116,6 +117,10 @@
       w.zeigeBuehne();
     }
     w.modus('spiel');
-    zeige();
+    // first the task alone: on a phone it would disappear under the picture
+    const an = w.el('p', 'ab-steuer');
+    an.append(w.knopf('ab-knopf ab-planen', 'Plan ansehen', () => zeige()), w.ueberspringen(s));
+    w.setze(w.el('p', 'ab-auftrag', w.ersetze(s.frage)), an);
+    w.zeigeBuehne();
   };
 })();

@@ -352,3 +352,4 @@ knoepfe:
   "Kiste schließen": {uk: "Закрити скриню", ar: "أغلق الصندوق", fa: "صندوق را ببند", tr: "Sandığı kapat", bg: "Затвори сандъка", ro: "Închide cufărul", pl: "Zamknij skrzynię", ku: "Sindoqê bigire"}
   "Kiste öffnen": {uk: "Відкрити скриню", ar: "افتح الصندوق", fa: "صندوق را باز کن", tr: "Sandığı aç", bg: "Отвори сандъка", ro: "Deschide cufărul", pl: "Otwórz skrzynię", ku: "Sindoqê veke"}
   "Plan prüfen": {uk: "Перевірити план", ar: "فحص الخطة", fa: "بررسی برنامه", tr: "Planı kontrol et", bg: "Провери плана", ro: "Verifică planul", pl: "Sprawdź plan", ku: "Planê kontrol bike"}
+  "Plan ansehen": {uk: "Подивитися план", ar: "عرض الخطة", fa: "دیدن برنامه", tr: "Plana bak", bg: "Виж плана", ro: "Vezi planul", pl: "Zobacz plan", ku: "Li planê binêre"}

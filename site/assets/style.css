@@ -1296,6 +1296,7 @@ button[data-u]::after { content: attr(data-u); display: block; width: 100%; font
 .ab-stueckzeit.arbeit { background: #3f8fd6; }
 .ab-stueckzeit.pause { background: #ffd34d; }
 .ab-stueckzeit.ruhe { background: repeating-linear-gradient(135deg, #5b4b8a 0 6px, #6f5ea3 6px 12px); }
+.ab-stueckzeit.sperre { background: repeating-linear-gradient(45deg, transparent 0 5px, #d92d20 5px 8px); }
 .ab-stunden { display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--muted); font-variant-numeric: tabular-nums; }
 .ab-spiel .ab-plantext { margin: 0.1rem 0 0.6rem; }
 .ab-raeder { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.6rem), 1fr)); gap: 0.4rem 0.7rem; margin: 0 0 0.6rem; }

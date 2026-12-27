@@ -16,7 +16,7 @@ ende:
     - {aufgaben: 3, gut: "Leyla, Ole und Marisol haben Ihnen eine eigene Wolke geschenkt. Sie ist klein, weich und genau richtig für eine Pause von 30 Minuten."}
 stufen:
   - {ab: 0, name: "Nebelkopf", text: "Noch ist alles ein bisschen neblig. Lesen Sie den Text noch einmal, dann wird es heller."}
-  - {ab: 6, name: "Heiter bis wolkig", text: "Vieles klappt schon. Nur bei den Pausen ziehen noch ein paar Wolken auf."}
+  - {ab: 6, name: "Heiter", text: "Vieles klappt schon. Nur bei den Pausen ziehen noch ein paar Wolken auf."}
   - {ab: 11, name: "Sonnenschein", text: "Bei Ihnen haben alle Pause und genug Ruhe. Die Fabrik strahlt."}
   - {ab: 15, name: "Wetterprofi", text: "Kein Plan ist Ihnen zu schwer. Sogar der Regenbogen kommt pünktlich."}
 helden:
@@ -39,9 +39,9 @@ orte:
       - "88AXXXXXXXXXA99998888888"
       - "889EfEEddEfE999999998888"
       - "8999999999999999999L9988"
+      - "88O999999999999999999988"
       - "889999999999999999999988"
-      - "889999999999999999999988"
-      - "8899999999999999~~999888"
+      - "88OO999999999999~~999888"
       - "899999999999999999998888"
       - "888999i99999999999988888"
       - "888888999999998888888888"
@@ -94,10 +94,10 @@ orte:
       - "888888888888888888888888"
       - "888899999888889999888888"
       - "88899999999999999L998888"
-      - "889999999999999999999888"
+      - "88999999999999999G999888"
       - "889999999999999999999988"
       - "88899L999999999999999888"
-      - "889999999999999999998888"
+      - "88999999999999999e998888"
       - "888899999999999999988888"
       - "888888899999999888888888"
       - "888888888888888888888888"
@@ -109,13 +109,13 @@ orte:
     karte:
       - "888888888888888888888888"
       - "888899999888888999988888"
-      - "889999999999999999999888"
+      - "889999999999999996999888"
       - "899999999999999999999988"
       - "899tt9999999999999999988"
       - "899999999999999999999988"
       - "889999999999999999999988"
-      - "8899999999999999999A9888"
-      - "888999i99999999999998888"
+      - "88999999999999999996O888"
+      - "888999i99999999i99998888"
       - "888899999999999999888888"
       - "888888899999999888888888"
       - "888888888888888888888888"
@@ -143,13 +143,13 @@ nebenaufgaben:
     dank: "„Danke!“, ruft Marisol. Sie malt Ihnen einen kleinen Regenbogen auf den Ärmel. Er geht beim Waschen nicht raus. Nie wieder."
   - id: paket
     von: ole
-    an: janek
-    titel: "Ein Paket für den Mond"
-    bitte: "„Dieses Paket muss zu Janek auf den Mond“, sagt Ole. „Ich darf es nicht tragen. Beim letzten Mal ist mir das Paket nach Dänemark geflogen. Nehmen Sie es mit?“"
-    wartet: "„Janek arbeitet nachts, oben in der Mondwarte“, sagt Ole. Hinter ihm geht ein Fenster auf."
-    ding: "Ein Paket für den Mond"
+    an: kofi
+    titel: "Ein Paket für das Sonnendeck"
+    bitte: "„Dieses Paket muss am Sonntag zu Kofi auf das Sonnendeck“, sagt Ole. „Ich darf es nicht tragen. Beim letzten Mal ist mir das Paket nach Dänemark geflogen. Nehmen Sie es mit?“"
+    wartet: "„Kofi ist oben auf dem Sonnendeck“, sagt Ole. Hinter ihm geht ein Fenster auf."
+    ding: "Ein Paket für Kofi"
     bild: paket
-    dank: "Janek macht das Paket auf. Es ist Käse. „Sehr witzig, Ole“, sagt Janek. Dann probiert er. „Hm. Eigentlich sehr gut.“"
+    dank: "Kofi macht das Paket auf. Darin ist ein Schneeball von Frau Holle. „Für die Pause“, steht auf dem Zettel. Kofi legt ihn auf seinen Kopf. „Ahhh.“"
   - id: donnerhammer
     von: leyla
     titel: "Der Donnerhammer"
@@ -168,6 +168,7 @@ entdeckungen:
   - {ort: halle, bei: [1, 3], name: "Die Maschine", text: "Die Blitzmaschine hat drei Stufen: „klein“, „groß“ und „Handy laden“."}
   - {ort: halle, bei: [18, 5], name: "Der Tisch", text: "Frau Holles Brotzeit. Das Brot ruft: „Zieh mich raus!“ Zum Glück ist es schon draußen."}
   - {ort: mond, bei: [17, 3], name: "Die Lampe", text: "Das ist das Nachtlicht vom Mond. Er gibt es nicht gern zu."}
+  - {ort: mond, bei: [17, 4], name: "Der Globus", text: "Janek hat alle Orte markiert, an denen jemand wach liegt und Schafe zählt. Es sind sehr viele Schafe."}
   - {ort: fest, bei: [4, 4], name: "Der Frühstückstisch", text: "Es gibt Eier, Sonnenseite oben. Etwas anderes hat Kofi noch nie gemacht."}
 szenen:
   - id: nepomuk
