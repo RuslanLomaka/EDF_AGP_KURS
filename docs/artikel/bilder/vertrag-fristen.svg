@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Wann bekommen Sie es schriftlich?</title>
+<rect width="400" height="400" fill="#ffffff"/>
+<text x="200" y="30" font-size="20.5" fill="#161a2e" font-weight="700" text-anchor="middle">Wann bekommen Sie es schriftlich?</text>
+<path d="M66 92 V300" stroke="#c9d0db" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 13"/>
+<rect x="118" y="48" width="270" height="88" rx="10" fill="#eef0ff"/>
+<circle cx="118" cy="92" r="16" fill="#4338ca"/><text x="118" y="98.5" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">1</text>
+<text x="144" y="74" font-size="15.5" fill="#4338ca" font-weight="700" text-anchor="start">spätestens am 1. Arbeitstag</text>
+<text x="144" y="98" font-size="16.5" fill="#161a2e" font-weight="400" text-anchor="start">Namen, Lohn,</text>
+<text x="144" y="120" font-size="16.5" fill="#161a2e" font-weight="400" text-anchor="start">Arbeitszeit</text>
+<rect x="30" y="54" width="66" height="74" rx="8" fill="#ffffff" stroke="#4338ca" stroke-width="2.5"/>
+<path d="M30 74 V62 a8 8 0 0 1 8 -8 h50 a8 8 0 0 1 8 8 V74 Z" fill="#4338ca"/>
+<text x="63" y="70" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">TAG</text>
+<text x="63" y="116" font-size="38" fill="#161a2e" font-weight="700" text-anchor="middle">1</text>
+<path d="M46 49 v9 M80 49 v9" stroke="#5b6672" stroke-width="4" stroke-linecap="round"/>
+<rect x="118" y="146" width="270" height="88" rx="10" fill="#fff4e2"/>
+<circle cx="118" cy="190" r="16" fill="#b45309"/><text x="118" y="196.5" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">2</text>
+<text x="144" y="172" font-size="15.5" fill="#b45309" font-weight="700" text-anchor="start">spätestens nach 7 Tagen</text>
+<text x="144" y="196" font-size="16.5" fill="#161a2e" font-weight="400" text-anchor="start">Beginn, Ort, Aufgaben,</text>
+<text x="144" y="218" font-size="16.5" fill="#161a2e" font-weight="400" text-anchor="start">Probezeit, Überstunden</text>
+<rect x="30" y="152" width="66" height="74" rx="8" fill="#ffffff" stroke="#b45309" stroke-width="2.5"/>
+<path d="M30 172 V160 a8 8 0 0 1 8 -8 h50 a8 8 0 0 1 8 8 V172 Z" fill="#b45309"/>
+<text x="63" y="168" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">TAGE</text>
+<text x="63" y="214" font-size="38" fill="#161a2e" font-weight="700" text-anchor="middle">7</text>
+<path d="M46 147 v9 M80 147 v9" stroke="#5b6672" stroke-width="4" stroke-linecap="round"/>
+<rect x="118" y="244" width="270" height="88" rx="10" fill="#fdeef5"/>
+<circle cx="118" cy="288" r="16" fill="#be185d"/><text x="118" y="294.5" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+<text x="144" y="270" font-size="15.5" fill="#be185d" font-weight="700" text-anchor="start">spätestens nach 1 Monat</text>
+<text x="144" y="294" font-size="16.5" fill="#161a2e" font-weight="400" text-anchor="start">Urlaub, Kündigung,</text>
+<text x="144" y="316" font-size="16.5" fill="#161a2e" font-weight="400" text-anchor="start">alles andere</text>
+<rect x="30" y="250" width="66" height="74" rx="8" fill="#ffffff" stroke="#be185d" stroke-width="2.5"/>
+<path d="M30 270 V258 a8 8 0 0 1 8 -8 h50 a8 8 0 0 1 8 8 V270 Z" fill="#be185d"/>
+<text x="63" y="266" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">MONAT</text>
+<text x="63" y="312" font-size="38" fill="#161a2e" font-weight="700" text-anchor="middle">1</text>
+<path d="M46 245 v9 M80 245 v9" stroke="#5b6672" stroke-width="4" stroke-linecap="round"/>
+<rect x="30" y="344" width="358" height="44" rx="10" fill="#eaf7ef" stroke="#15803d" stroke-width="2"/>
+<path d="M46 366 l8 8 l14 -17" fill="none" stroke="#15803d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="80" y="372" font-size="17" fill="#14532d" font-weight="700" text-anchor="start">Am besten: alles vor dem 1. Tag</text>
+</svg>

@@ -1,0 +1,305 @@
+{
+ "title": "Arbeitsvertrag und Lohnabrechnung",
+ "questions": [
+  {
+   "question": "Die neue Chefin legt Ihnen den Vertrag hin: „Bitte gleich unterschreiben.“ Was ist am besten?",
+   "answers": [
+    {
+     "text": "Ich nehme ihn mit, lese ihn zu Hause und bringe ihn morgen zurück",
+     "correct": true
+    },
+    {
+     "text": "Ich unterschreibe, denn sonst ist die Stelle sofort weg",
+     "correct": false
+    },
+    {
+     "text": "Ich unterschreibe und lese ihn danach in Ruhe zu Hause",
+     "correct": false
+    }
+   ],
+   "explanation": "Ein Tag Zeit zum Lesen ist ganz normal. Nach der Unterschrift gilt der Vertrag, auch wenn Sie ihn nicht gelesen haben.",
+   "sources": [
+    {
+     "title": "Arbeiten in Deutschland (DGB)",
+     "url": "https://www.dgb.de/service/ratgeber/arbeiten-in-deutschland/"
+    }
+   ]
+  },
+  {
+   "question": "Was müssen Sie spätestens am ersten Arbeitstag schriftlich haben?",
+   "answers": [
+    {
+     "text": "Name und Adresse der Firma, Lohn und Arbeitszeit",
+     "correct": true
+    },
+    {
+     "text": "Nichts, die Firma hat für alles einen Monat Zeit",
+     "correct": false
+    },
+    {
+     "text": "Nur den Dienstplan für die erste Woche",
+     "correct": false
+    }
+   ],
+   "explanation": "Diese drei Dinge müssen am ersten Tag da sein. Arbeitsort, Aufgaben und Probezeit folgen spätestens nach sieben Tagen, der Rest nach einem Monat.",
+   "sources": [
+    {
+     "title": "§ 2 Nachweisgesetz",
+     "url": "https://www.gesetze-im-internet.de/nachwg/__2.html"
+    }
+   ]
+  },
+  {
+   "question": "Sie arbeiten seit drei Wochen in einem Café. Einen Vertrag auf Papier gibt es nicht. Was stimmt?",
+   "answers": [
+    {
+     "text": "Ich habe trotzdem Recht auf Lohn und Urlaub",
+     "correct": true
+    },
+    {
+     "text": "Ohne Papier habe ich leider keine Rechte",
+     "correct": false
+    },
+    {
+     "text": "Der Vertrag beginnt erst mit der Unterschrift",
+     "correct": false
+    }
+   ],
+   "explanation": "Auch ein mündlicher Vertrag gilt. In einem Café muss die Firma Ihnen die Bedingungen aber auf Papier geben. Schreiben Sie bis dahin Ihre Stunden auf.",
+   "sources": [
+    {
+     "title": "§ 611a BGB – Arbeitsvertrag",
+     "url": "https://www.gesetze-im-internet.de/bgb/__611a.html"
+    },
+    {
+     "title": "§ 2 Nachweisgesetz",
+     "url": "https://www.gesetze-im-internet.de/nachwg/__2.html"
+    }
+   ]
+  },
+  {
+   "question": "Sie arbeiten 30 Stunden pro Woche und bekommen 2.080 € brutto im Monat. Wie rechnen Sie den Stundenlohn aus?",
+   "answers": [
+    {
+     "text": "2.080 geteilt durch 130, das sind 16 €",
+     "correct": true
+    },
+    {
+     "text": "2.080 geteilt durch 120, das sind 17,33 €",
+     "correct": false
+    },
+    {
+     "text": "2.080 geteilt durch 30, das sind 69,33 €",
+     "correct": false
+    }
+   ],
+   "explanation": "Stunden pro Woche × 13 ÷ 3 sind die Stunden pro Monat, hier 130. Wer mit vier Wochen rechnet (120 Stunden), bekommt eine zu hohe Zahl.",
+   "sources": [
+    {
+     "title": "Ratgeber Mindestlohn (DGB)",
+     "url": "https://www.dgb.de/service/ratgeber/mindestlohn/"
+    }
+   ]
+  },
+  {
+   "question": "In Ihrem Vertrag stehen für 2027 nur 13,90 € pro Stunde. Sie haben schon unterschrieben. Was gilt?",
+   "answers": [
+    {
+     "text": "Die Firma muss trotzdem 14,60 € zahlen",
+     "correct": true
+    },
+    {
+     "text": "Es bleibt bei 13,90 €, weil ich unterschrieben habe",
+     "correct": false
+    },
+    {
+     "text": "Es bleibt bei 13,90 €, bis die Probezeit vorbei ist",
+     "correct": false
+    }
+   ],
+   "explanation": "Ab dem 1. Januar 2027 ist der Mindestlohn 14,60 €. Weniger ist nicht erlaubt, auch nicht mit Unterschrift und auch nicht in der Probezeit.",
+   "sources": [
+    {
+     "title": "§ 3 Mindestlohngesetz",
+     "url": "https://www.gesetze-im-internet.de/milog/__3.html"
+    },
+    {
+     "title": "Das ändert sich 2027 (Bundesministerium für Arbeit und Soziales)",
+     "url": "https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/das-aendert-sich-im-neuen-jahr.html"
+    }
+   ]
+  },
+  {
+   "question": "Ihr Vertrag ist bis zum 31. August befristet. Was passiert an diesem Tag?",
+   "answers": [
+    {
+     "text": "Der Vertrag endet von selbst, ohne Kündigung",
+     "correct": true
+    },
+    {
+     "text": "Die Firma muss vorher schriftlich kündigen",
+     "correct": false
+    },
+    {
+     "text": "Der Vertrag wird automatisch um ein Jahr länger",
+     "correct": false
+    }
+   ],
+   "explanation": "Ein befristeter Vertrag endet am letzten Tag von selbst. Darum melden Sie sich drei Monate vorher arbeitsuchend, auch wenn die Firma verlängern möchte.",
+   "sources": [
+    {
+     "title": "§ 14 Teilzeit- und Befristungsgesetz",
+     "url": "https://www.gesetze-im-internet.de/tzbfg/__14.html"
+    }
+   ]
+  },
+  {
+   "question": "Frau Yilmaz arbeitet an zwei Tagen pro Woche, immer acht Stunden. Wie viel Urlaub bekommt sie mindestens im Jahr?",
+   "answers": [
+    {
+     "text": "8 Tage",
+     "correct": true
+    },
+    {
+     "text": "20 Tage",
+     "correct": false
+    },
+    {
+     "text": "Keinen, weil es ein Minijob ist",
+     "correct": false
+    }
+   ],
+   "explanation": "Mindestens vier Wochen sind für alle Pflicht. Bei zwei Arbeitstagen pro Woche sind das acht Tage, auch im Minijob.",
+   "sources": [
+    {
+     "title": "§ 3 Bundesurlaubsgesetz",
+     "url": "https://www.gesetze-im-internet.de/burlg/__3.html"
+    }
+   ]
+  },
+  {
+   "question": "Auf Ihrer Abrechnung fehlen Überstunden. Im Vertrag steht eine Ausschlussfrist von drei Monaten. Was bedeutet das?",
+   "answers": [
+    {
+     "text": "Ich muss das Geld in dieser Zeit schriftlich verlangen",
+     "correct": true
+    },
+    {
+     "text": "Die Firma hat drei Monate Zeit zum Bezahlen",
+     "correct": false
+    },
+    {
+     "text": "In den ersten drei Monaten bekomme ich keine Überstunden bezahlt",
+     "correct": false
+    }
+   ],
+   "explanation": "Nach der Ausschlussfrist verlieren Sie das Geld. Eine E-Mail reicht. Nur für den Mindestlohn gilt die Frist nicht.",
+   "sources": [
+    {
+     "title": "Ratgeber Mindestlohn (DGB)",
+     "url": "https://www.dgb.de/service/ratgeber/mindestlohn/"
+    }
+   ]
+  },
+  {
+   "question": "Sie finden Ihre Steuer-ID nicht und sagen dem Lohnbüro nichts. Was passiert?",
+   "answers": [
+    {
+     "text": "Es rechnet mit Steuerklasse VI, und ich bekomme weniger Geld",
+     "correct": true
+    },
+    {
+     "text": "Es ruft beim Finanzamt an und lässt sich die Nummer geben",
+     "correct": false
+    },
+    {
+     "text": "Ich zahle in dieser Zeit gar keine Steuern",
+     "correct": false
+    }
+   ],
+   "explanation": "Ohne Steuer-ID gilt Steuerklasse VI, also der höchste Abzug. Die Nummer können Sie beim Bundeszentralamt für Steuern neu anfragen. Sie kommt per Post.",
+   "sources": [
+    {
+     "title": "§ 39c Einkommensteuergesetz",
+     "url": "https://www.gesetze-im-internet.de/estg/__39c.html"
+    }
+   ]
+  },
+  {
+   "question": "Welcher Abzug auf der Lohnabrechnung ist nicht normal?",
+   "answers": [
+    {
+     "text": "Strafe für ein kaputtes Glas",
+     "correct": true
+    },
+    {
+     "text": "Pflegeversicherung (PV)",
+     "correct": false
+    },
+    {
+     "text": "Lohnsteuer (LSt)",
+     "correct": false
+    }
+   ],
+   "explanation": "Steuern und Sozialversicherung sind Pflicht. Geht aus Versehen ein Glas kaputt, darf die Firma das nicht einfach vom Lohn abziehen. Fragen Sie nach.",
+   "sources": [
+    {
+     "title": "§ 108 Gewerbeordnung – Abrechnung des Lohns",
+     "url": "https://www.gesetze-im-internet.de/gewo/__108.html"
+    },
+    {
+     "title": "Arbeiten in Deutschland (DGB)",
+     "url": "https://www.dgb.de/service/ratgeber/arbeiten-in-deutschland/"
+    }
+   ]
+  },
+  {
+   "question": "Der Chef schreibt per WhatsApp: „Sie sind gekündigt!“ Was gilt?",
+   "answers": [
+    {
+     "text": "Nichts, denn eine Kündigung braucht Papier und eine echte Unterschrift",
+     "correct": true
+    },
+    {
+     "text": "Die Kündigung gilt, wenn ich die Nachricht gelesen habe",
+     "correct": false
+    },
+    {
+     "text": "Die Kündigung gilt nach zwei Wochen, auch ohne Papier",
+     "correct": false
+    }
+   ],
+   "explanation": "Eine Kündigung ist nur schriftlich gültig, mit echter Unterschrift. Gehen Sie weiter zur Arbeit und holen Sie sich Rat.",
+   "sources": [
+    {
+     "title": "§ 623 BGB – Kündigung nur auf Papier",
+     "url": "https://www.gesetze-im-internet.de/bgb/__623.html"
+    }
+   ]
+  },
+  {
+   "question": "Was machen Sie mit alten Lohnabrechnungen?",
+   "answers": [
+    {
+     "text": "Bis zur Rente aufheben",
+     "correct": true
+    },
+    {
+     "text": "Nach einem Jahr wegwerfen",
+     "correct": false
+    },
+    {
+     "text": "Nur die letzten drei aufheben",
+     "correct": false
+    }
+   ],
+   "explanation": "Die Rentenversicherung empfiehlt, Verträge und Abrechnungen aufzuheben, bis der Rentenanspruch geklärt ist. Fehlt dort ein Jahr, haben Sie den Beweis.",
+   "sources": [
+    {
+     "title": "Diese Dokumente für die Rente aufheben (Deutsche Rentenversicherung)",
+     "url": "https://www.ihre-vorsorge.de/rente/nachrichten/rentenanspruch-diese-dokumente-unbedingt-aufbewahren"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Vom Brutto zum Netto</title>
+<rect width="400" height="400" fill="#ffffff"/>
+<text x="200" y="30" font-size="21" fill="#161a2e" font-weight="700" text-anchor="middle">Vom Brutto zum Netto</text>
+<path d="M10 298 h380" stroke="#5b6672" stroke-width="2"/>
+<rect x="16" y="66.0" width="80" height="232.0" rx="4" fill="#4338ca"/>
+<path d="M96 66.0 h16" stroke="#5b6672" stroke-width="2" stroke-dasharray="3 3"/>
+<rect x="112" y="66.0" width="80" height="12.9" rx="4" fill="#b91c1c"/>
+<path d="M192 78.9 h16" stroke="#5b6672" stroke-width="2" stroke-dasharray="3 3"/>
+<rect x="208" y="78.9" width="80" height="49.1" rx="4" fill="#b45309"/>
+<path d="M288 128.0 h16" stroke="#5b6672" stroke-width="2" stroke-dasharray="3 3"/>
+<rect x="304" y="128.0" width="80" height="170.0" rx="4" fill="#15803d"/>
+<circle cx="56" cy="150" r="18" fill="#2e2a8f"/><text x="56" y="156.5" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">1</text>
+<circle cx="152" cy="104.89417910447762" r="18" fill="#b91c1c"/><text x="152" y="111.39417910447762" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">2</text>
+<circle cx="248" cy="153.96152985074627" r="18" fill="#b45309"/><text x="248" y="160.46152985074627" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+<circle cx="344" cy="210" r="18" fill="#0f5f2d"/><text x="344" y="216.5" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">4</text>
+<text x="56" y="322" font-size="16.5" fill="#4338ca" font-weight="700" text-anchor="middle">Brutto</text>
+<text x="56" y="343" font-size="15" fill="#161a2e" font-weight="700" text-anchor="middle">2.144,00 €</text>
+<text x="152" y="322" font-size="16.5" fill="#b91c1c" font-weight="700" text-anchor="middle">Steuern</text>
+<text x="152" y="343" font-size="15" fill="#161a2e" font-weight="700" text-anchor="middle">− 119,16 €</text>
+<text x="248" y="322" font-size="15" fill="#b45309" font-weight="700" text-anchor="middle">Versicherung</text>
+<text x="248" y="343" font-size="15" fill="#161a2e" font-weight="700" text-anchor="middle">− 453,45 €</text>
+<text x="344" y="322" font-size="16.5" fill="#15803d" font-weight="700" text-anchor="middle">Netto</text>
+<text x="344" y="343" font-size="15" fill="#161a2e" font-weight="700" text-anchor="middle">1.571,39 €</text>
+<rect x="14" y="354" width="372" height="36" rx="8" fill="#eaf7ef"/>
+<text x="200" y="378" font-size="17" fill="#14532d" font-weight="700" text-anchor="middle">Das Netto kommt auf Ihr Konto.</text>
+<text x="152" y="146.89417910447762" font-size="15" fill="#161a2e" font-weight="400" text-anchor="middle">für den</text>
+<text x="152" y="164.89417910447762" font-size="15" fill="#161a2e" font-weight="400" text-anchor="middle">Staat</text>
+<text x="248" y="193.96152985074627" font-size="15" fill="#161a2e" font-weight="400" text-anchor="middle">Arzt, Rente,</text>
+<text x="248" y="211.96152985074627" font-size="15" fill="#161a2e" font-weight="400" text-anchor="middle">Pflege, Zeit</text>
+<text x="248" y="229.96152985074627" font-size="15" fill="#161a2e" font-weight="400" text-anchor="middle">ohne Arbeit</text>
+</svg>

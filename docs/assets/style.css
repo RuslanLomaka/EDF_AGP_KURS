@@ -715,6 +715,7 @@ html.ampel-offen { overflow: hidden; }
   .schnellnav .titel { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .schnellnav .nr { min-width: 2.75rem; height: 2.75rem; font-size: 1.05rem; background: var(--ton-soft); color: var(--ton); }
   .schnellnav a[aria-current="true"] .nr { background: var(--ton); color: var(--card); }
+  @media (min-width: 50rem) { .schnellnav ol { display: flex; flex-wrap: wrap; justify-content: center; max-width: 56rem; } }  /* tablets: up to 18 numbers in one row */
   body:has(.schnellnav) { padding-bottom: calc(var(--schnellnav-h, 5rem) + 0.5rem); }
   html:has(.schnellnav) { scroll-padding-bottom: calc(var(--schnellnav-h, 5rem) + 0.8rem); }
   body:has(.schnellnav) .hinweis-dialog { bottom: calc(var(--schnellnav-h, 5rem) + 0.6rem); }
@@ -1130,6 +1131,22 @@ button[data-u]::after { content: attr(data-u); display: block; width: 100%; font
 .ab-spalt:disabled { color: #4d4637; background: #d9d2bf; cursor: default; }
 .ab-luecke { background: #8a5a00; }
 .ab-luecke .ab-liegt { background: #ffe9a3; }
+/* payday: the lines of the slip with "zählt" / "zählt nicht", afterwards with their reasons */
+@media (max-width: 49.99rem) and (min-height: 40rem) { .abenteuer[data-art="abrechnen"] .ab-buehne { position: sticky; top: 2.9rem; z-index: 1; } }  /* the balance stays in view */
+.ab-spiel .ab-abrechnung { display: grid; gap: 0.4rem; margin: 0.4rem 0 1rem; padding: 0; list-style: none; }
+.ab-spiel .ab-posten { display: grid; grid-template-columns: 1fr auto; gap: 0.35rem 0.8rem; align-items: center; margin: 0; padding: 0.5rem 0.75rem; border: 1px solid #cfc7ad; border-radius: 8px; background: #fffdf2; color: #241c33; line-height: 1.35; }
+.ab-betrag { font-size: 1.1rem; font-variant-numeric: tabular-nums; white-space: nowrap; color: #1f6b2a; }
+.ab-betrag.minus { color: #a3271b; }
+.ab-ja-nein { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: 0.45rem; }
+.ab-posten .ab-stellung { color: #241c33; background: #ffffff; border-color: #857c66; }
+.ab-posten .ab-stellung[aria-pressed="true"] { background: #ffd34d; border-color: #7a5600; }
+.ab-grund { grid-column: 1 / -1; }
+.ab-posten.zaehltnicht { background: #f1ebe0; }
+.ab-posten.zaehltnicht .ab-was, .ab-posten.zaehltnicht .ab-betrag { text-decoration: line-through; }
+.ab-spiel .ab-posten.daneben { border: 2px solid #c0392b; }
+.ab-kasse { font-weight: 650; }
+.ab-wiegen:disabled { opacity: 0.45; cursor: default; }
+@media (min-width: 40rem) { .ab-ja-nein { grid-column: 3; grid-template-columns: 6rem 8rem; } .ab-spiel .ab-posten:not(.ab-klar) { grid-template-columns: 1fr 4rem auto; } .ab-betrag { text-align: right; } }
 /* the case file: paper with lines to tap, findings, stamp */
 .ab-akte { position: relative; display: grid; gap: 0.35rem; margin: 0.8rem 0; padding: 0.8rem; border: 1px solid #cfc7ad; border-radius: 4px; background: #fffdf2; color: #241c33; box-shadow: 0 2px 8px rgb(0 0 0 / 0.18); }
 .ab-spiel .ab-akte-kopf { margin: 0 0 0.3rem; padding-bottom: 0.4rem; border-bottom: 2px solid #241c33; font-weight: 750; }
@@ -1260,10 +1277,15 @@ button[data-u]::after { content: attr(data-u); display: block; width: 100%; font
 .muster td { border: 0; padding: 0.25rem 0.8rem 0.35rem 0; vertical-align: top; background: none; }
 .muster td:first-child { white-space: nowrap; }
 @media (max-width: 34rem) {
-  .muster table, .muster tbody, .muster tr, .muster td { display: block; width: 100%; }
+  .muster table:not(:has(td[style*="right"])), .muster table:not(:has(td[style*="right"])) :is(tbody, tr, td) { display: block; width: 100%; }
   .muster td { padding-right: 0; }
-  .muster td:first-child { padding-bottom: 0; color: var(--muted); font-weight: 700; }
+  .muster table:not(:has(td[style*="right"])) td:first-child { padding-bottom: 0; color: var(--muted); font-weight: 700; }
 }
+/* a table with amounts (e.g. a payslip) stays a table on every screen; lines between the rows */
+.muster table:has(td[style*="right"]) { width: 100%; }
+.muster table:has(td[style*="right"]) td { padding: 0.35rem 0.4rem 0.35rem 0; border-bottom: 1px solid var(--line); }
+.muster td[style*="right"] { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.muster table:has(td[style*="right"]) td:first-child { white-space: normal; }
 /* directing a silent film: one row of buttons per setting, a card like in an old film */
 .abenteuer:is([data-art="regie"], [data-art="kasse"], [data-art="schicht"]) .ab-welt { cursor: default; touch-action: manipulation; }
 @media (max-width: 49.99rem) and (min-height: 40rem) { .abenteuer:is([data-art="regie"], [data-art="kasse"], [data-art="schicht"]) .ab-buehne { position: sticky; top: 2.9rem; z-index: 1; } }  /* the actor stays in view while one chooses */

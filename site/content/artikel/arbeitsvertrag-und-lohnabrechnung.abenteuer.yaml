@@ -1,0 +1,380 @@
+# The game "Zahltag in der Steinzeit" in the lesson arbeitsvertrag-und-lohnabrechnung (```abenteuer block): a family firm that is 40,000 years old.
+# Main kind of play: "art: abrechnen" (assets/abenteuer-abrechnen.js): on payday the learner decides which lines of the slip count, a balance
+# shows the difference. All people and the firm are invented; the rules stand in the lesson.
+# Translations of auftrag, merke and satz are in arbeitsvertrag-und-lohnabrechnung.sprachen.yaml under the same scene ids.
+titel: "Zahltag in der Steinzeit"
+einleitung: "Sie haben im Internet eine Stelle gefunden: „Arbeit an der frischen Luft, altes Familienunternehmen.“ Das Unternehmen ist wirklich alt, nämlich 40.000 Jahre. „Fels & Töchter“ sucht Beeren, hütet das Feuer und bezahlt mit Muscheln. Alle haben einen richtigen Vertrag. Nur Zahlmeister Knauser rechnet noch ein bisschen wie früher. Lesen Sie gut, zählen Sie nach, und lassen Sie sich nichts vormachen!"
+ende:
+  titel: "Alle Beutel stimmen. Die Steinzeit wird gerecht."
+  ort: "im Lager von Fels & Töchter"
+  alle: "Sie haben alle Geheimnisse gefunden. Paragraf zitiert Sie ab heute: „Krah! Paragraf {vorname}!“"
+  spaeter: "Drei Monate später …"
+  epilog:
+    - {szene: tomasz, gut: "Tomasz führt jetzt selbst einen Stundenzettel. Er hängt neben dem Rezept für die Suppe. Einmal hat er beides verwechselt. Es gab acht Stunden Zwiebeln.", sonst: "Tomasz zählt jetzt jede Muschel dreimal. Den Teller hat er geklebt. Er ist jetzt sein Lieblingsteller."}
+    - {szene: hinnerk, gut: "Hinnerk versteht seine Abrechnung und erklärt sie allen, auch dem Mammut. Das Mammut zahlt weiter keine Steuern.", sonst: "Hinnerk ist immer noch ein bisschen böse auf die Steuer. Aber seinen Rücken hat die Krankenkasse bezahlt. Das fand er gut."}
+    - {szene: eigene, gut: "Knut Knauser hat einen Kurs besucht: „Rechnen mit Plus“. Er sagt, es sei ein ganz neues Gefühl.", sonst: "Knut Knauser rechnet jetzt langsamer. Frieda Fels schaut ihm dabei über die Schulter. Über beide Schultern."}
+    - {szene: ordner, gut: "Und Sie, {vorname}? In Ihrem Regal stehen ein unbefristeter Vertrag und drei richtige Abrechnungen. Das Regal ist sehr stabil. Es muss.", sonst: "Und Sie, {vorname}? Sie haben einen unbefristeten Vertrag und ein neues Regal. Die Abrechnungen aus dem ersten Monat liegen im See."}
+    - {aufgaben: 3, gut: "Pelle hat ein neues Eis erfunden: Sorte „Mindestlohn“. Es kostet genau 14,60 Muscheln, und weniger geht nicht. Für Sie ist es gratis."}
+stufen:
+  - {ab: 0, name: "Faustkeil", text: "Praktisch, aber noch nicht geschliffen. Schauen Sie die Abschnitte 3 und 7 noch einmal an."}
+  - {ab: 7, name: "Sammeltalent", text: "Sie zählen nach. Ein paar Muscheln sind noch im Gras verschwunden."}
+  - {ab: 13, name: "Spürnase", text: "Sie folgen jeder Muschel bis zum Ende. Fast jeder Beutel stimmt."}
+  - {ab: 18, name: "Schrecken aller Zahlmeister", text: "Sie lesen jede Zeile, bleiben freundlich und haben immer einen Stundenzettel dabei. Knauser nimmt vor Ihnen die Mütze ab."}
+helden:
+  - {name: "Jonna Becker", vorname: "Jonna", anrede: "Frau Becker", aussehen: {haut: "#f3cdb4", haar: "#c2571f", frisur: lang, hemd: "#2563eb", hose: "#2f3550"}}
+  - {name: "Milan Petrović", vorname: "Milan", anrede: "Herr Petrović", aussehen: {haut: "#eec3a0", haar: "#3a2a22", frisur: kurz, bart: true, hemd: "#0e7490", hose: "#3e4354"}}
+  - {name: "Hoa Nguyen", vorname: "Hoa", anrede: "Frau Nguyen", aussehen: {haut: "#efc79a", haar: "#1f1a24", frisur: dutt, brille: true, hemd: "#be185d", hose: "#39406b"}}
+  - {name: "Rafael Duarte", vorname: "Rafael", anrede: "Herr Duarte", aussehen: {haut: "#b9805a", haar: "#1f1a24", frisur: locken, hemd: "#15803d", hose: "#4a3527"}}
+orte:
+  lager:
+    titel: "Das Lager von Fels & Töchter"
+    wann: "Ihr erster Tag, 8:00 Uhr"
+    jahreszeit: sommer
+    start: [5, 8]
+    tiere:
+      - {art: mammut, von: [16, 9], bis: [20, 9], name: "Berta, das Mammut", text: "Sie arbeitet hier als Rasenmäher. Bezahlt wird sie mit Rasen. Brutto gleich netto."}
+    karte: &lager
+      - "%%%%%%%%%%%%%%%%%%%%%%"
+      - "%%%%%%%%%%%%%%%ggggAgg"
+      - "%%%%??%%%%%ggggggggggg"
+      - "%%%%??%%gggggggggggggg"
+      - "gggghhggggggg=gggggggA"
+      - "g@gghhggggggggggg=gggg"
+      - "gggghhhhhggggggggggggg"
+      - "gggggghhhh+hhhgggg&ggg"
+      - "gA@ggggggghhhhhggggggg"
+      - "gggggggggggghhhhgggggg"
+      - "ggggAggggggggghhhggggA"
+  hoehle:
+    titel: "In der Höhle vom Zahlmeister"
+    wann: "Kurz danach. Heute ist Zahltag."
+    start: [10, 8]
+    farben: {mauer: "#3a2f28", wand: "#8f7a66", stein: "#a8937b"}
+    karte: &hoehle
+      - "######################"
+      - "#!!!!!!!!!!!!!!!!!!!!#"
+      - "#@__________________&#"
+      - "#____________________#"
+      - "#____@@@_____________#"
+      - "#______________+_____#"
+      - "#____________________#"
+      - "#__@______________@__#"
+      - "#____________________#"
+      - "##########__##########"
+  tal:
+    titel: "Im Tal am See"
+    wann: "Am nächsten Morgen"
+    jahreszeit: sommer
+    start: [6, 9]
+    tiere:
+      - {art: ente, von: [12, 9], bis: [18, 9], name: "Dagmar, die Ente", text: "Sie lebt hier unbefristet. Sie hat nie etwas unterschrieben."}
+    karte:
+      - "AgggggggggAggggggggggA"
+      - "gggggggggggggggggggggg"
+      - "gggg=ggggggggghhhhhhhh"
+      - "gggggggggggghhh3333333"
+      - "gggggggggghhh333333333"
+      - "gg@gggggghh33333333333"
+      - "ggggggggghh33333333333"
+      - "gAgggggggghhh333333333"
+      - "ggg@gggggggghhh3333333"
+      - "gggggggghhhhhhhhhhhhhh"
+      - "AgggghhhggggggggggggAg"
+  gewitter:
+    titel: "Gewitter!"
+    wann: "Sechs Wochen später, in der Nacht"
+    licht: nacht
+    wetter: regen
+    start: [5, 8]
+    karte: *lager
+  zahltag:
+    titel: "Wieder in der Höhle"
+    wann: "Eine Woche später: Ihr Zahltag"
+    licht: abend
+    start: [10, 8]
+    farben: {mauer: "#3a2f28", wand: "#8f7a66", stein: "#a8937b"}
+    karte: *hoehle
+  abend:
+    titel: "Abend am Feuer"
+    wann: "Am selben Tag, kurz vor Sonnenuntergang"
+    licht: abend
+    start: [5, 8]
+    karte: *lager
+personen:
+  - {id: frieda, name: "Frieda Fels", rolle: "Chefin von Fels & Töchter", ort: lager, steht: [14, 7], treff: [13, 7], blick: links, aussehen: {haut: "#f1c9a5", haar: "#d9dde6", frisur: lang, hemd: "#a8703f", hose: "#5d3a22"}, nebenbei: ["„Meine Oma hat die Firma gegründet“, sagt Frieda Fels. „Und das Feuer. Also, sie hat es zuerst gefunden.“", "„Wir sind modern“, sagt Frieda Fels. „Seit letzter Woche haben wir eine zweite Keule.“"]}
+  - {id: paragraf, name: "Paragraf", rolle: "Papagei, hat 40 Jahre bei einer Anwältin gewohnt", ort: lager, steht: [9, 4], treff: [9, 5], blick: unten, aussehen: {wesen: papagei}, nebenbei: ["„Krah! Papier und Unterschrift!“, ruft Paragraf. Papier gibt es hier noch nicht. Er wartet.", "„Keks!“, sagt Paragraf. „Oder gibt es dazu eine Regel?“"]}
+  - {id: meike, name: "Meike Tamm", rolle: "passt auf das Feuer auf", ort: lager, steht: [12, 8], treff: [12, 9], blick: unten, aussehen: {haut: "#f3cdb4", haar: "#d8a441", frisur: dutt, hemd: "#d97706", hose: "#4a3527"}, nebenbei: ["„Ich passe auf das Feuer auf“, sagt Meike. „Wenn es ausgeht, bin ich schuld. Wenn es angeht, auch.“", "„Das Rad? Kenne ich“, sagt Meike. „Viel zu rund. Das wird nichts.“"]}
+  - {id: lotte, name: "Lotte Tamm", rolle: "Meikes Tochter, 8 Jahre", ort: lager, steht: [16, 6], treff: [15, 6], blick: links, aussehen: {haut: "#f3cdb4", haar: "#d8a441", frisur: lang, hemd: "#e5484d", hose: "#8b5e3c", klein: true}, nebenbei: ["„Wenn ich groß bin, werde ich Papagei“, sagt Lotte. „Dann muss man nur krah sagen.“", "„Ich habe auch einen Vertrag“, sagt Lotte. „Mit Mama. Eine halbe Stunde Mammut reiten pro Tag, unbefristet.“"]}
+  - {id: knauser, name: "Knut Knauser", rolle: "Zahlmeister, rechnet am liebsten mit Minus", ort: hoehle, steht: [6, 3], treff: [7, 3], blick: rechts, aussehen: {haut: "#f4dcc6", haar: "#6b7280", frisur: glatze, brille: true, hemd: "#6b5a4c", hose: "#3a2618", jacke: "#5b3a2a"}, nebenbei: ["„Plus ist ein sehr gefährliches Zeichen“, sagt Knauser. „Man weiß nie, wo es aufhört.“", "Knauser zählt einen Haufen Kieselsteine. Einer fehlt. Er schaut Sie lange an."]}
+  - {id: tomasz, name: "Tomasz Wrona", rolle: "Koch", ort: hoehle, steht: [14, 6], treff: [13, 6], blick: links, aussehen: {haut: "#f0c8a8", haar: "#6b4a2f", frisur: kurz, bart: true, hemd: "#e9dcc0", hose: "#5d3a22"}, nebenbei: ["„Heute gibt es Mammutsuppe“, sagt Tomasz. „Ohne Mammut. Es wollte nicht.“", "„Am besten schmeckt es bei Regen“, sagt Tomasz. „Dann wird die Suppe von selbst mehr.“"]}
+  - {id: hinnerk, name: "Hinnerk Boje", rolle: "ältester Jäger, seit 41 Jahren dabei", ort: tal, steht: [9, 7], treff: [8, 7], blick: links, aussehen: {haut: "#e8bd95", haar: "#f3f4f6", frisur: kurz, bart: true, hemd: "#7c4a21", hose: "#3a2618"}, nebenbei: ["„Ich jage seit 41 Jahren Mammuts“, sagt Hinnerk. „Gefangen habe ich noch keins. Aber eins grüßt mich inzwischen.“", "„In acht Monaten beginnt meine Rente“, sagt Hinnerk. „Dann male ich. An die Wand.“"]}
+  - {id: ines, name: "Ines Ferreira", rolle: "berät alle, die arbeiten, kostenlos und im Freien", ort: tal, steht: [6, 3], treff: [7, 3], blick: rechts, aussehen: {haut: "#c98d5e", haar: "#2b2230", frisur: locken, brille: true, hemd: "#0f766e", hose: "#4a3527"}, nebenbei: ["„Die Beratung kostet nichts“, sagt Ines Ferreira. „Nur den Stein zum Sitzen müssen Sie selbst mitbringen.“", "„Die meisten Leute kommen zu spät“, sagt Ines. „Dabei ist mein Zelt das einzige im ganzen Tal.“"]}
+  - {id: pelle, name: "Pelle Strand", rolle: "verkauft Eis, leider in der Eiszeit", ort: tal, steht: [16, 2], treff: [15, 2], blick: links, aussehen: {haut: "#f1cbaa", haar: "#e6c35c", frisur: locken, hemd: "#f472b6", hose: "#5d3a22"}, nebenbei: ["„Ich verkaufe Eis. In der Eiszeit“, sagt Pelle. „Das Geschäft läuft nicht so gut. Alle haben schon welches.“", "„Im Sommer verkaufe ich Handschuhe“, sagt Pelle. „Ich glaube, in meinem Plan ist ein Fehler.“"]}
+nebenaufgaben:
+  - id: ball
+    von: lotte
+    titel: "Lottes Ball"
+    bitte: "„Mein Ball ist weg!“, sagt Lotte. „Ich habe nur einmal ganz leicht geschossen. Dann hat Paragraf ‚Foul!‘ gerufen, und dann war er weg. Hilfst du mir?“"
+    wartet: "„Er ist bestimmt zu den Felsen gerollt“, sagt Lotte. „Ganz links, wo ich nicht hindarf.“"
+    ding: "Ein bunter Ball"
+    bild: ball
+    bei: [1, 6]
+    fund: "Der Ball liegt hinter dem Felsen. Etwas Großes hat schon einmal hineingebissen und ihn dann höflich zurückgelegt. Bringen Sie ihn Lotte."
+    dank: "„Danke!“, ruft Lotte. „Du bekommst dafür einen Stundenlohn: einen halben Keks.“ Die andere Hälfte sind die Steuern."
+  - id: post
+    von: meike
+    an: ines
+    titel: "Post für das Tal"
+    bitte: "„Dieser Brief muss ins Tal, zu Ines Ferreira“, sagt Meike. „Ich kann nicht weg, sonst geht das Feuer aus. Nimmst du ihn mit? Aber nicht falten! Er ist aus Stein.“"
+    wartet: "„Ines hat ihr Zelt am Rand vom Tal“, sagt Meike. „Man erkennt sie leicht. Sie ist die Einzige mit einem Locher.“"
+    ding: "Ein Brief an Ines Ferreira"
+    bild: brief
+    dank: "„Endlich, die Post!“, ruft Ines Ferreira. Sie liest und lacht. „Eine Köchin hat ihren Lohn bekommen, alle drei Monate. Sie schickt mir ein Rezept für Pudding.“"
+  - id: schluessel
+    von: pelle
+    titel: "Der Schlüssel zum Eis"
+    bitte: "„Eine Katastrophe!“, sagt Pelle. „Der Schlüssel zu meiner Eiskiste ist weg. Jetzt gibt es im ganzen Tal kein Eis mehr! Also, außer auf den Bergen. Ich war heute nur unten am See, im Sand.“"
+    wartet: "„Suchen Sie unten im Sand!“, ruft Pelle. „Und schnell. Gleich kommt mein Kunde.“"
+    ding: "Ein kleiner Schlüssel"
+    bild: schluessel
+    bei: [10, 9]
+    fund: "Hier glänzt etwas im Sand: ein Schlüssel mit einem kleinen Eis als Anhänger. Dagmar, die Ente, hat ihn bewacht. Bringen Sie ihn Pelle."
+    dank: "„Gerettet!“, ruft Pelle. „Ab heute bekommen Sie hier Eis, unbefristet. Ohne Probezeit!“"
+entdeckungen:
+  - {ort: lager, bei: [18, 7], name: "Der Mammutschädel", text: "An einem Stoßzahn hängt eine Mütze, am anderen ein nasser Mantel. Auf einem Schild steht: „Garderobe. Wir haften nicht.“"}
+  - {ort: lager, bei: [2, 8], name: "Der Felsen mit der Schrift", text: "Jemand hat in den Stein gemeißelt: „Uwe war hier.“ Darunter steht: „Uwe, bitte frag vorher. Das war unser Vertrag.“"}
+  - {ort: hoehle, bei: [1, 2], name: "Knausers Steine", text: "Drei Stapel Steintafeln: „Abzüge“, „Mehr Abzüge“ und „Ideen für neue Abzüge“. Der dritte Stapel ist leer. Frieda Fels hat daraus eine Treppe gebaut."}
+  - {ort: hoehle, bei: [20, 2], name: "Die Flöte aus Knochen", text: "Sie ist echt! In Höhlen auf der Schwäbischen Alb hat man solche Flöten gefunden. Sie sind rund 40.000 Jahre alt. Tomasz benutzt diese hier leider als Suppenlöffel."}
+  - {ort: hoehle, bei: [10, 1], name: "Die Bilder an der Wand", text: "Ein Mammut, elf Striche und eine Hand. Knauser sagt: „Das ist eine Rechnung.“ Tomasz sagt: „Das ist die Speisekarte.“"}
+  - {ort: tal, bei: [2, 5], name: "Das erste Rad", text: "Auf dem Stein ist ein Rad gezeichnet. Es ist viereckig. Darunter steht: „Version 3. Fast fertig.“"}
+  - {ort: tal, bei: [3, 8], name: "Das Kerbholz", text: "Ein Stock mit vielen kleinen Schnitten, ein „Kerbholz“. Damit hat man früher Schulden gezählt. Heute sagt man noch: „Er hat etwas auf dem Kerbholz.“ Das heißt: Er hat etwas Verbotenes getan."}
+szenen:
+  - id: vertrag
+    bei: frieda
+    uhr: "8:00"
+    auftrag: "Willkommen in der Steinzeit! Am Feuer steht die Chefin. Sie hat eine große Steintafel im Arm und einen Meißel in der Hand."
+    text: "„Ah, {anrede}! Schön, dass Sie da sind“, sagt Frieda Fels. „Hier ist Ihr Vertrag. Bitte gleich unterschreiben, dort unten. Die Beeren warten nicht!“ Auf einem Ast sitzt ein Papagei mit Brille und schaut Sie sehr genau an."
+    antworten:
+      - {punkte: 2, text: "Vielen Dank, ich freue mich! Ich möchte den Vertrag zuerst in Ruhe lesen. Geht das bis zum Mittag?", wirkung: "„Natürlich“, sagt die Chefin. „Er ist ja in Stein gemeißelt. Danach ist Ändern sehr viel Arbeit.“ „Krah! Klug!“, ruft der Papagei. So viel Lob bekommt hier sonst nur das Mammut."}
+      - {punkte: 1, text: "Können Sie mir kurz erzählen, was darin steht? Dann unterschreibe ich.", wirkung: "„Arbeit, Muscheln, Urlaub, das Übliche“, sagt die Chefin. „Aber lesen müssen Sie schon selbst. Ich vergesse nämlich immer die kleinen Buchstaben unten.“ Sie gibt Ihnen Zeit bis zum Mittag."}
+      - {punkte: 0, text: "Gern! Wo ist unten? Ich unterschreibe immer sofort.", wirkung: "Sie nehmen den Meißel. „Halt! Krah!“, ruft der Papagei und setzt sich auf die Tafel. „Oh, das war die falsche“, sagt die Chefin. „Sie haben gerade fast ein Mammut gekauft. Lesen Sie zuerst. Bitte.“"}
+    tipp: "Ein Vertrag gilt, sobald Sie unterschrieben haben. Was kommt also zuerst?"
+    merke: "Lesen Sie jeden Vertrag in Ruhe, bevor Sie unterschreiben. Um Zeit zu bitten, ist ganz normal."
+    satz: "Ich möchte den Vertrag zuerst in Ruhe lesen."
+  - id: kleingedruckt
+    bei: paragraf
+    uhr: "9:00"
+    art: verbinden
+    auftrag: "Sie lesen den Vertrag. Manche Wörter sind länger als ein Mammut. Zum Glück sitzt vor der Höhle ein Fachmann."
+    text: "„Krah! Kleingedrucktes!“, sagt Paragraf. Er setzt sich die Brille gerade. „Ich habe 40 Jahre bei einer Anwältin gewohnt. Dann bin ich falsch abgebogen. Ich kenne alle Wörter. Zeig mal her!“"
+    frage: "Was bedeutet das? Verbinden Sie jedes Wort mit der richtigen Erklärung."
+    fertig: "Alles richtig! Paragraf schlägt vor Freude mit den Flügeln. Das Feuer geht fast aus, und Meike sagt ein sehr altes Wort."
+    paare:
+      - ["befristet", "hat ein Ende, ohne Kündigung"]
+      - ["Probezeit", "beide können schnell kündigen"]
+      - ["brutto", "vor Steuern und Versicherung"]
+      - ["Überstunde", "mehr Arbeit, als im Vertrag steht"]
+      - ["Ausschlussfrist", "danach ist fehlender Lohn weg"]
+    wirkung:
+      - "„Krah“, sagt Paragraf leise. „Du hast brutto mit einer Kündigung verbunden.“ Er erklärt Ihnen alles noch einmal. Es kostet drei Kekse."
+      - "„Fast!“, sagt Paragraf. „Das üben wir. Sag mir nach: Aus-schluss-frist. Und jetzt mit Schnabel.“"
+      - "„Krah! Perfekt!“, ruft Paragraf. „Du kannst bei der Anwältin anfangen. In 40.000 Jahren. Man bekommt dort sehr gute Kekse.“"
+    tipp: "Zerlegen Sie die langen Wörter: Über-Stunde, Probe-Zeit, Ausschluss-Frist."
+    merke: "Befristet heißt: Der Vertrag endet von selbst. Ausschlussfrist heißt: Fehlenden Lohn müssen Sie schnell verlangen, oft in drei Monaten."
+    satz: "Was bedeutet dieses Wort in meinem Vertrag?"
+  - id: urlaub
+    bei: frieda
+    uhr: "10:30"
+    auftrag: "Jetzt verstehen Sie alles. Aber eine Zahl im Vertrag ist komisch. Gehen Sie zur Chefin."
+    text: "„Und, alles in Ordnung?“, fragt Frieda Fels. Sie zeigen auf eine Zeile: „Arbeitszeit: fünf Tage pro Woche. Urlaub: zehn Tage im Jahr.“ „Ach das“, sagt sie. „Das steht da seit meiner Oma. Damals gab es noch kein Wochenende.“"
+    antworten:
+      - {punkte: 2, text: "Bei fünf Tagen pro Woche sind mindestens 20 Tage Pflicht. Können Sie das bitte ändern?", wirkung: "„20? Donnerwetter, Sie haben recht!“, sagt die Chefin. Sie klopft die Zehn weg und meißelt eine 28. „Wenn schon, denn schon.“ Es staubt sehr. Hinten jubelt Hinnerk. Er hatte noch den Vertrag von der Oma."}
+      - {punkte: 1, text: "Zehn Tage finde ich wenig. Bekomme ich vielleicht zwölf?", wirkung: "„Zwölf? Abgemacht!“, sagt die Chefin. „Krah! Zwanzig!“, ruft der Papagei. „Das ist Gesetz!“ Die Chefin wird rot und meißelt eine 20. Gut gefragt haben Sie. Aber die Zahl kennen ist noch besser."}
+      - {punkte: 0, text: "Zehn Tage, das ist in Ordnung. Steht ja so im Vertrag.", wirkung: "„Krah! Ungültig!“, ruft Paragraf und wirft vor Schreck seinen Keks ins Feuer. Die Chefin schaut im Gesetz nach. Dann meißelt sie eine 20. Der Keks ist leider sehr knusprig."}
+    tipp: "Vier Wochen Urlaub bekommen alle. Wie viele Arbeitstage sind das bei Ihnen?"
+    merke: "Wer an fünf Tagen pro Woche arbeitet, bekommt mindestens 20 Tage Urlaub im Jahr. Weniger ist ungültig, auch wenn es im Vertrag steht."
+    satz: "Können Sie die Urlaubstage bitte ändern?"
+  - id: papiere
+    bei: knauser
+    uhr: "13:00"
+    art: sammeln
+    auftrag: "Sie haben gelesen, gefragt und unterschrieben. Jetzt braucht der Zahlmeister noch etwas von Ihnen."
+    text: "„Name? Aha. Gewicht? Nein, das ist für die Pakete“, sagt Knut Knauser. „Ich brauche Ihre Unterlagen für den Lohn. Leider hat das Mammut in Ihre Tasche geschaut. Mit dem ganzen Kopf. Alles liegt auf dem Boden.“"
+    frage: "Was braucht das Lohnbüro wirklich? Gehen Sie zu den Dingen in der Höhle."
+    wahl: "Geben Sie das dem Zahlmeister?"
+    ja: "Abgeben"
+    nein: "Behalten"
+    tasche: "Auf Knausers Stein"
+    dinge:
+      - {bild: brief, name: "Der Brief mit der Steuer-ID", bei: [11, 3], gut: true, text: "Elf Zahlen, ein Leben lang gültig. Ohne sie rechnet Knauser mit Steuerklasse VI. Das wäre teuer."}
+      - {bild: ordner, name: "Name der Krankenkasse", bei: [18, 4], gut: true, text: "Knauser wollte gern selbst eine aussuchen. Aber die Krankenkasse wählen Sie, nicht er."}
+      - {bild: muenzen, name: "Die Kontonummer (IBAN)", bei: [2, 5], gut: true, text: "Irgendwohin muss der Lohn ja. 60 Muscheln in der Hosentasche klappern sehr."}
+      - {bild: urkunde, name: "Die Sozialversicherungsnummer", bei: [12, 8], gut: true, text: "Unter dieser Nummer sammelt die Rentenversicherung Ihre Jahre. Beim ersten Job kommt sie automatisch per Post."}
+      - {bild: handy, name: "Ihr Handy mit der PIN fürs Konto", bei: [19, 7], text: "Netz gibt es hier erst in 40.000 Jahren. Und auch dann gilt: Die PIN braucht niemand außer Ihnen."}
+      - {bild: buch, name: "Ihr Reisepass, das Original", bei: [9, 6], text: "Zeigen ja, abgeben nein. Knauser möchte ihn „nur zur Sicherheit“ unter einen Felsen legen. Nein, danke."}
+      - {bild: schokolade, name: "Eine Tafel Schokolade", bei: [4, 8], text: "Knauser schaut sehr interessiert. Für die Abrechnung braucht er sie trotzdem nicht."}
+    wirkung:
+      - "Knauser legt Ihren Pass unter einen Felsen. „Krah!“, ruft es von draußen. Frieda Fels kommt und hebt den Felsen hoch, mit einer Hand. Bitte den Pass nie wieder abgeben!"
+      - "„Fast alles da“, sagt Knauser. „Etwas fehlt, und etwas gehört Ihnen.“ Die Schokolade gibt er nur langsam zurück."
+      - "„Alles da, nichts zu viel“, sagt Knauser. Er klingt ein bisschen enttäuscht. Er mag Schokolade."
+    tipp: "Das Lohnbüro braucht Nummern für Steuer, Rente, Krankenkasse und Konto. Und sonst?"
+    merke: "Nach der Unterschrift braucht die Firma Steuer-ID, Sozialversicherungsnummer, Krankenkasse und IBAN. Pass und PIN bleiben immer bei Ihnen."
+    satz: "Meinen Pass kann ich Ihnen zeigen, aber nicht hierlassen."
+  - id: tomasz
+    bei: tomasz
+    uhr: "14:00"
+    art: abrechnen
+    auftrag: "Hinten in der Höhle sitzt der Koch am Feuer und schaut traurig in einen kleinen Beutel."
+    text: "„Vier Wochen habe ich gekocht“, sagt Tomasz. „Und dann noch das Sonnenfest mit vier Überstunden. Aber mein Beutel ist so leicht! Knauser sagt, das stimmt so. Können wir zusammen nachrechnen? Da drüben steht die Waage.“"
+    frage: "Was zählt wirklich? Entscheiden Sie bei jeder Zeile. Rechts auf der Waage liegt Ihre Rechnung."
+    wer: tomasz
+    kasse: knauser
+    waehrung: "Muscheln"
+    zettel: "Auf dem Zettel von Knauser"
+    eigene: "Auf dem Stundenzettel von Tomasz"
+    posten:
+      - {text: "Vier Wochen Küche", betrag: 60, gut: true, grund: "So steht es im Vertrag."}
+      - {text: "Lohnsteuer (LSt)", betrag: -6, gut: true, grund: "Die Steuer geht an den Staat. Das ist normal."}
+      - {text: "Krankenversicherung (KV)", betrag: -5, gut: true, grund: "So ist die Heilerin schon bezahlt, bevor Tomasz sie braucht."}
+      - {text: "Strafe für einen kaputten Teller", betrag: -8, gut: false, grund: "Der Teller ist aus Versehen gefallen. Das ist das Risiko der Firma."}
+      - {text: "Gebühr für das Auszahlen", betrag: -3, gut: false, grund: "Lohn bezahlen ist Pflicht. Dafür darf man kein Geld nehmen."}
+      - {text: "Vier Überstunden beim Sonnenfest", betrag: 8, gut: true, vergessen: true, grund: "Die Chefin hat ihn darum gebeten. Im Vertrag stehen zwei Muscheln pro Überstunde."}
+    sagen: "Tomasz ist aufgeregt. Was soll er zu Knauser sagen?"
+    wege:
+      - {text: "„In meiner Abrechnung fehlen 19 Muscheln. Hier ist mein Stundenzettel. Können wir kurz schauen?“", gut: true, darum: "Freundlich, mit genauer Zahl und mit Beweis. Knauser schaut auf den Stundenzettel. Dann legt er 19 Muscheln auf den Stein, eine nach der anderen."}
+      - {text: "„Du Dieb! Heute gibt es keine Suppe, und morgen auch nicht!“", darum: "Wer schreit, bekommt selten recht. Und das ganze Lager hat Hunger."}
+      - {text: "„Mein Beutel ist irgendwie leicht. Ist aber nicht so schlimm.“", darum: "So klingt es, als wäre alles in Ordnung. Sagen Sie genau, was fehlt."}
+    wirkung:
+      - "„Moment“, sagt Tomasz. „Jetzt habe ich weniger als vorher.“ Meike kommt mit einem Stück Kohle und rechnet an der Wand. Zusammen finden Sie am Ende doch noch alle 19 Muscheln."
+      - "„19 Muscheln!“, sagt Tomasz. „Ein paar Zeilen waren schwierig, aber jetzt verstehe ich sie.“ Er gibt Ihnen einen Teller Suppe. Es ist der geklebte."
+      - "„19 Muscheln! Davon kaufe ich neue Teller“, ruft Tomasz. „Nein. Die kauft die Firma!“ Er lernt schnell."
+    tipp: "Steuern und Versicherungen sind normal. Und was ist mit Strafen und Gebühren?"
+    merke: "Normale Abzüge sind Steuern und Sozialversicherung. Strafen für kleine Missgeschicke gehören nicht auf die Abrechnung, Überstunden schon."
+    satz: "In meiner Abrechnung fehlt etwas. Können wir kurz schauen?"
+  - id: hinnerk
+    bei: hinnerk
+    uhr: "9:00"
+    art: abrechnen
+    auftrag: "Unten im Tal sitzt der alte Hinnerk am See und schimpft mit dem Wasser. Das Wasser hört nicht zu."
+    text: "„Betrogen hat er mich!“, ruft Hinnerk. „70 Muscheln stehen im Vertrag, und 55 sind im Beutel! Ich habe alles aufgeschrieben, sogar das Angeln. Rechnen Sie nach. Dann gehen wir zu Knauser, und ich werde laut!“"
+    frage: "Was zählt bei Hinnerk? Passen Sie auf: Diesmal ist es anders."
+    wer: hinnerk
+    kulisse: lager
+    kasse: knauser
+    waehrung: "Muscheln"
+    zettel: "Auf dem Zettel von Knauser"
+    eigene: "Auf dem Stundenzettel von Hinnerk"
+    posten:
+      - {text: "Lohn für vier Wochen", betrag: 70, gut: true, grund: "Genau wie im Vertrag. Das ist das Brutto."}
+      - {text: "Zuschlag für Nachtwachen", betrag: 6, gut: true, grund: "Drei Nächte am Feuer, je zwei Muscheln. Knauser hat richtig gerechnet!"}
+      - {text: "Lohnsteuer (LSt)", betrag: -8, gut: true, grund: "Die zahlen alle, auch nach 41 Jahren."}
+      - {text: "Rentenversicherung (RV)", betrag: -7, gut: true, grund: "Daraus bekommt Hinnerk bald seine Rente."}
+      - {text: "Krankenversicherung (KV)", betrag: -6, gut: true, grund: "Sie bezahlt gerade die Behandlung für seinen Rücken."}
+      - {text: "Angeln am freien Sonntag", betrag: 9, gut: false, vergessen: true, grund: "Freizeit ist keine Arbeitszeit, auch wenn man nichts fängt."}
+      - {text: "Mittagspause in der Hängematte", betrag: 5, gut: false, vergessen: true, grund: "Pausen sind frei und werden normalerweise nicht bezahlt."}
+    sagen: "Hinnerk hat schon den Hut aufgesetzt und will zu Knauser. Was sagen Sie?"
+    wege:
+      - {text: "„Der Beutel stimmt, Hinnerk. 70 Muscheln sind brutto. Steuern und Versicherung gehen bei allen weg.“", gut: true, darum: "Hinnerk rechnet mit den Fingern nach. Dann setzt er den Hut wieder ab. „Brutto“, murmelt er. „41 Jahre, und keiner sagt mir das.“"}
+      - {text: "„Gehen Sie sofort zum Arbeitsgericht!“", darum: "Das Gericht kommt zuletzt. Und hier gibt es keinen Fehler."}
+      - {text: "„Nehmen Sie sich die 15 Muscheln heimlich aus der Höhle.“", darum: "Das wäre Diebstahl. Dafür kann man die Arbeit verlieren, auch nach 41 Jahren."}
+    wirkung:
+      - "Hinnerk geht zu Knauser und wird laut. Knauser zeigt ihm jede Zeile. Sie stimmen alle. Hinnerk wird sehr leise. „Nächstes Mal rechnen wir zweimal“, sagt er."
+      - "„So, so, brutto“, sagt Hinnerk. „Das klingt wie ein Vetter von mir. Der hat auch immer mehr versprochen.“"
+      - "„Danke“, sagt Hinnerk. „Fast hätte ich mich vor dem ganzen Lager blamiert.“ Er schenkt Ihnen eine Muschel. Brutto für netto."
+    tipp: "Nicht jeder Abzug ist ein Fehler. Schauen Sie auf die Abkürzungen: LSt, RV, KV."
+    merke: "Im Vertrag steht der Lohn brutto. Auf dem Konto ist weniger, weil Steuern und Sozialversicherung weggehen."
+    satz: "Der Betrag im Vertrag ist brutto."
+  - id: gekuendigt
+    bei: ines
+    uhr: "11:00"
+    auftrag: "Oben am Rand vom Tal steht ein Zelt. Hier berät Ines Ferreira alle, die arbeiten."
+    text: "„Gut, dass Sie kommen“, sagt Ines Ferreira. „Der Koch war gerade hier. Ein Nachbar hat ihm heute Morgen vom anderen Berg zugerufen: Tomasz, du bist gekündigt! Knauser hat es angeblich gesagt. Tomasz packt schon seine Töpfe. Was raten Sie ihm?“"
+    antworten:
+      - {punkte: 2, text: "Eine Kündigung gilt nur auf Papier mit Unterschrift. Tomasz soll weiterarbeiten und nachfragen.", wirkung: "„Genau!“, sagt Ines. „Sie können gleich hierbleiben, ich habe noch einen Stein frei.“ Am Mittag kommt heraus: Der Nachbar hatte „gekündigt“ verstanden. Knauser hatte „Kümmel“ gerufen."}
+      - {punkte: 1, text: "Tomasz soll zu Hause warten, bis ein Brief kommt.", wirkung: "„Vorsicht“, sagt Ines. „Wer einfach nicht mehr kommt, bekommt später vielleicht Ärger. Bis ein Papier da ist, geht die Arbeit weiter.“ Zum Glück war es nur ein Nachbar mit schlechten Ohren."}
+      - {punkte: 0, text: "Pech gehabt. Gesagt ist gesagt.", wirkung: "„Dann wären hier alle schon hundertmal gekündigt“, sagt Ines. „Paragraf ruft das jeden Morgen, weil es so schön klingt.“ Sie holt Tomasz und seine Töpfe zurück."}
+    tipp: "Was braucht eine Kündigung, damit sie gilt?"
+    merke: "Eine Kündigung ist nur auf Papier mit echter Unterschrift gültig. Gerufen, per Telefon oder per Nachricht gilt sie nicht."
+    satz: "Haben Sie die Kündigung schriftlich, mit Unterschrift?"
+  - id: gewitter
+    bei: meike
+    ort: gewitter
+    plaetze: {frieda: [14, 7], paragraf: [9, 4], meike: [12, 8]}
+    treff: [12, 9]
+    uhr: "23:00"
+    art: fangen
+    auftrag: "Ein Gewitter! Alle arbeiten länger, damit das Feuer nicht ausgeht. Meike ruft nach Ihnen."
+    text: "„Halt das Fell fest!“, ruft Meike. „Und halt deinen Stundenzettel fest! Der Wind hat alle Notizen in die Luft geworfen. Fang nur die, die man später als Beweis braucht. Den Rest kann das Mammut essen!“"
+    frage: "Was gehört auf einen Stundenzettel? Fangen Sie nur das."
+    bild: gewitter
+    faellt:
+      - {text: "Beginn 8:00", gut: true}
+      - {text: "Ende 23:30", gut: true}
+      - {text: "Pause 60 Min.", gut: true}
+      - {text: "Datum: 4. April", gut: true}
+      - {text: "2 Überstunden", gut: true}
+      - {text: "Wer hat gefragt?", gut: true}
+      - {text: "Mir ist kalt!"}
+      - {text: "Meike ist nett"}
+      - {text: "Suppe ist aus"}
+      - {text: "Berta schnarcht"}
+      - {text: "Lottes Witz"}
+      - {text: "Ich will Eis"}
+    wirkung:
+      - "Auf Ihrem Zettel steht jetzt: „Berta schnarcht, mir ist kalt“. „Das zahlt Knauser nie“, sagt Meike. Am Morgen schreiben Sie zusammen alles neu."
+      - "„Fast alles gerettet“, sagt Meike. „Die eine Zahl weißt du sicher noch. Schreib sie gleich auf, bevor sie auch wegfliegt.“"
+      - "„Datum, Beginn, Pause, Ende“, liest Meike. „Dagegen hat auch Knauser keine Chance. Und jetzt halt das Fell fest, da kommt noch ein Blitz!“"
+    tipp: "Ein Stundenzettel braucht Zahlen: Tag, Beginn, Pause, Ende. Und wer Sie um die Überstunden gebeten hat."
+    merke: "Schreiben Sie jeden Tag Datum, Beginn, Pause und Ende auf. Bei Überstunden notieren Sie auch, wer Sie darum gebeten hat."
+    satz: "Ich habe meine Stunden jeden Tag aufgeschrieben."
+  - id: eigene
+    bei: knauser
+    ort: zahltag
+    plaetze: {knauser: [6, 3], tomasz: [14, 6]}
+    treff: [7, 3]
+    uhr: "17:00"
+    art: abrechnen
+    auftrag: "Zahltag! Diesmal geht es um Ihr eigenes Geld. Knauser lächelt. Das ist kein gutes Zeichen."
+    text: "„Ihr Beutel, bitte sehr“, sagt Knut Knauser. „Sie waren zwei Tage krank, und die Mütze war auch nicht billig. Beim Gewitter waren Sie länger da? Ach. Davon weiß ich nichts.“ Zum Glück haben Sie Ihren Stundenzettel."
+    frage: "Neun Zeilen, und nicht alle sind einfach. Was zählt? Entscheiden Sie bei jeder Zeile."
+    kasse: knauser
+    waehrung: "Muscheln"
+    zettel: "Auf dem Zettel von Knauser"
+    eigene: "Auf Ihrem Stundenzettel"
+    posten:
+      - {text: "Lohn für vier Wochen", betrag: 64, gut: true, grund: "So steht es im Vertrag."}
+      - {text: "Lohnsteuer (LSt)", betrag: -7, gut: true, grund: "Normal. Sie haben die Steuer-ID abgegeben, darum ist es nicht mehr."}
+      - {text: "Rentenversicherung (RV)", betrag: -6, gut: true, grund: "Das ist Pflicht, und später bekommen Sie eine Rente."}
+      - {text: "Arbeitslosenversicherung (AV)", betrag: -1, gut: true, grund: "Auch Pflicht. Sie hilft, wenn die Arbeit einmal weg ist."}
+      - {text: "Zwei Tage krank, kein Lohn", betrag: -6, gut: false, grund: "Sie sind länger als vier Wochen dabei und waren krankgemeldet. Dann bezahlt die Firma weiter."}
+      - {text: "Mütze und Fellweste", betrag: -4, gut: false, grund: "Davon steht nichts in Ihrem Vertrag, und niemand hat mit Ihnen darüber gesprochen."}
+      - {text: "Vorschuss vom Tag im Tal", betrag: -5, gut: true, grund: "Die fünf Muscheln haben Sie im Tal schon bekommen. Sie haben dafür unterschrieben."}
+      - {text: "Sechs Überstunden beim Gewitter", betrag: 12, gut: true, vergessen: true, grund: "Meike hat Sie darum gebeten, und Sie haben alles aufgeschrieben."}
+      - {text: "Jeden Morgen der Weg zur Höhle", betrag: 6, gut: false, vergessen: true, grund: "Der Weg zur Arbeit ist normalerweise keine Arbeitszeit."}
+    sagen: "Knauser sagt: „Überstunden? Da schaue ich im Winter mal nach.“ Was machen Sie?"
+    wege:
+      - {text: "Ich schreibe ihm einen Brief: 22 Muscheln, mit Stundenzettel, bitte in den nächsten zwei Wochen.", gut: true, darum: "Schriftlich, mit Betrag und Termin. So verpassen Sie auch keine Ausschlussfrist. Knauser liest den Brief zweimal. Dann zählt er seufzend 22 Muscheln auf den Stein."}
+      - {text: "Gut, dann warte ich bis zum Winter.", darum: "Im Winter ist die Ausschlussfrist vielleicht vorbei. Dann ist das Geld für die Überstunden weg."}
+      - {text: "Ich unterschreibe, dass alles stimmt. Dann ist Knauser wieder nett.", darum: "Unterschreiben Sie nie, dass alles bezahlt ist, wenn es nicht stimmt."}
+    wirkung:
+      - "Knauser freut sich ein bisschen zu sehr. Da kommt Meike herein. „Das Gewitter war am 4. April, und ich war dabei“, sagt sie. Am Ende bekommen Sie Ihr Geld doch."
+      - "„Ein paar Zeilen haben Sie übersehen“, sagt Knauser. „Gut, dass Ihr Papagei nicht hier ist.“ „Krah!“, ruft es vom Eingang."
+      - "„In 30 Jahren hat noch niemand die Mütze gefunden“, sagt Knauser leise. Er gibt Ihnen die Hand. Sie zählen danach Ihre Finger. Es sind noch alle da."
+    tipp: "Gehen Sie Zeile für Zeile vor. Steht es im Vertrag? Haben Sie es schon bekommen? Haben Sie einen Beweis?"
+    merke: "Fehlt Lohn, verlangen Sie ihn schriftlich: mit Betrag, Stundenzettel und einem Termin in zwei Wochen."
+    satz: "Bitte zahlen Sie den fehlenden Lohn bis zum 26. April nach."
+  - id: ordner
+    bei: frieda
+    ort: abend
+    plaetze: {frieda: [14, 7], paragraf: [9, 4], meike: [12, 8]}
+    treff: [13, 7]
+    uhr: "19:30"
+    auftrag: "Die Sonne geht unter. Die Chefin winkt Ihnen zu und hat schon wieder eine Steintafel im Arm."
+    text: "„Sie haben unsere Firma gerechter gemacht“, sagt Frieda Fels. „Hier ist Ihr neuer Vertrag, unbefristet. Lesen Sie ihn in Ruhe, das kennen wir ja schon. Aber sagen Sie: Was machen Sie mit dem alten Vertrag und den Abrechnungen?“"
+    antworten:
+      - {punkte: 2, text: "Die kommen ins Regal und bleiben dort bis zur Rente.", wirkung: "„Krah! Richtig!“, ruft Paragraf. Hinnerk nickt. „41 Jahre, 492 Steintafeln“, sagt er stolz. „Wir mussten schon zweimal in eine größere Höhle umziehen.“ Dann essen alle Mammutsuppe. Berta isst mit."}
+      - {punkte: 1, text: "Die hebe ich bis zum Ende vom Jahr auf, für die Steuererklärung.", wirkung: "„Für die Steuererklärung ist das gut“, sagt die Chefin. „Aber denken Sie auch an die Rente. Fehlt dort später ein Jahr, brauchen Sie den Beweis.“ Sie schenkt Ihnen ein Regal. Es ist auch aus Stein."}
+      - {punkte: 0, text: "Die sind so schön flach. Ich lasse sie mit Lotte über den See springen.", wirkung: "Lotte jubelt. „Januar“ springt viermal, „Februar“ fünfmal, und „Vertrag“ geht sofort unter. Hinnerk hält sich die Augen zu. Meike muss tauchen."}
+    tipp: "Wer möchte in 30 Jahren wissen, wann Sie gearbeitet haben?"
+    merke: "Heben Sie Verträge, Lohnabrechnungen und Nachweise der Sozialversicherung auf, bis Ihre Rente geklärt ist."
+    satz: "Meine Abrechnungen hebe ich bis zur Rente auf."

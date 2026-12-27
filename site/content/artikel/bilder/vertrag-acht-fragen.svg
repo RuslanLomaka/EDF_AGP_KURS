@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Acht Fragen an den Vertrag</title>
+<rect width="400" height="400" fill="#ffffff"/>
+<text x="200" y="30" font-size="21" fill="#161a2e" font-weight="700" text-anchor="middle">Acht Fragen an den Vertrag</text>
+<rect x="20" y="48" width="366" height="342" rx="6" fill="#cfd6e4"/>
+<rect x="14" y="44" width="366" height="342" rx="6" fill="#ffffff" stroke="#5b6672" stroke-width="2"/>
+<rect x="24" y="56" width="171" height="60" rx="8" fill="#eef0ff"/>
+<circle cx="43" cy="76" r="14" fill="#4338ca"/><text x="43" y="82.5" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">1</text>
+<text x="66" y="82" font-size="16.5" fill="#4338ca" font-weight="700" text-anchor="start">Wer?</text>
+<text x="66" y="103" font-size="16" fill="#161a2e" font-weight="400" text-anchor="start">Firma und Sie</text>
+<g transform="translate(175 73) scale(0.82)"><circle cx="0" cy="-7" r="6.5" stroke="#4338ca" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M-12 13 a12 12 0 0 1 24 0" stroke="#4338ca" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="199" y="56" width="171" height="60" rx="8" fill="#e6f6fa"/>
+<circle cx="218" cy="76" r="14" fill="#0e7490"/><text x="218" y="82.5" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">2</text>
+<text x="241" y="82" font-size="16.5" fill="#0e7490" font-weight="700" text-anchor="start">Von wann</text>
+<text x="241" y="103" font-size="16" fill="#161a2e" font-weight="400" text-anchor="start">bis wann?</text>
+<g transform="translate(350 73) scale(0.82)"><rect x="-12" y="-10" width="24" height="22" rx="3" stroke="#0e7490" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M-12 -2 h24 M-6 -14 v6 M6 -14 v6" stroke="#0e7490" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="24" y="122" width="171" height="60" rx="8" fill="#f4eeff"/>
+<circle cx="43" cy="142" r="14" fill="#7c3aed"/><text x="43" y="148.5" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+<text x="66" y="148" font-size="16.5" fill="#7c3aed" font-weight="700" text-anchor="start">Probezeit?</text>
+<text x="66" y="169" font-size="16" fill="#161a2e" font-weight="400" text-anchor="start">Wie lange?</text>
+<g transform="translate(175 139) scale(0.82)"><path d="M-10 -13 h20 M-10 13 h20 M-8 -13 c0 9 5 9 8 13 c3 -4 8 -4 8 -13 M-8 13 c0 -9 5 -9 8 -13 c3 4 8 4 8 13" stroke="#7c3aed" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="199" y="122" width="171" height="60" rx="8" fill="#eaf7ef"/>
+<circle cx="218" cy="142" r="14" fill="#15803d"/><text x="218" y="148.5" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">4</text>
+<text x="241" y="148" font-size="16.5" fill="#15803d" font-weight="700" text-anchor="start">Was und wo</text>
+<text x="241" y="169" font-size="16" fill="#161a2e" font-weight="400" text-anchor="start">arbeite ich?</text>
+<g transform="translate(350 139) scale(0.82)"><path d="M0 14 c-9 -10 -11 -14 -11 -18 a11 11 0 0 1 22 0 c0 4 -2 8 -11 18 Z" stroke="#15803d" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="-4" r="3.5" fill="#15803d"/></g>
+<rect x="24" y="188" width="171" height="60" rx="8" fill="#fdeef5"/>
+<circle cx="43" cy="208" r="14" fill="#be185d"/><text x="43" y="214.5" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">5</text>
+<text x="66" y="214" font-size="16.5" fill="#be185d" font-weight="700" text-anchor="start">Wie viele</text>
+<text x="66" y="235" font-size="16" fill="#161a2e" font-weight="400" text-anchor="start">Stunden?</text>
+<g transform="translate(175 205) scale(0.82)"><circle cx="0" cy="0" r="12.5" stroke="#be185d" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 -7 v7 l5 4" stroke="#be185d" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="199" y="188" width="171" height="60" rx="8" fill="#fff4e2"/>
+<circle cx="218" cy="208" r="14" fill="#b45309"/><text x="218" y="214.5" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">6</text>
+<text x="241" y="214" font-size="16.5" fill="#b45309" font-weight="700" text-anchor="start">Wie viel</text>
+<text x="241" y="235" font-size="16" fill="#161a2e" font-weight="400" text-anchor="start">Lohn (brutto)?</text>
+<g transform="translate(350 205) scale(0.82)"><circle cx="0" cy="0" r="12.5" stroke="#b45309" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="0" y="6" font-size="17" fill="#b45309" font-weight="700" text-anchor="middle">€</text></g>
+<rect x="24" y="254" width="171" height="60" rx="8" fill="#e6f6fa"/>
+<circle cx="43" cy="274" r="14" fill="#0e7490"/><text x="43" y="280.5" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">7</text>
+<text x="66" y="280" font-size="16.5" fill="#0e7490" font-weight="700" text-anchor="start">Wie viele</text>
+<text x="66" y="301" font-size="16" fill="#161a2e" font-weight="400" text-anchor="start">Tage Urlaub?</text>
+<g transform="translate(175 271) scale(0.82)"><circle cx="0" cy="0" r="6" stroke="#0e7490" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 -13 v2 M0 11 v2 M-13 0 h2 M11 0 h2 M-9 -9 l1.5 1.5 M7.5 7.5 l1.5 1.5 M-9 9 l1.5 -1.5 M7.5 -7.5 l1.5 -1.5" stroke="#0e7490" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="199" y="254" width="171" height="60" rx="8" fill="#f1f4f8"/>
+<circle cx="218" cy="274" r="14" fill="#475569"/><text x="218" y="280.5" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">8</text>
+<text x="241" y="280" font-size="16.5" fill="#475569" font-weight="700" text-anchor="start">Wie kündigt</text>
+<text x="241" y="301" font-size="16" fill="#161a2e" font-weight="400" text-anchor="start">man?</text>
+<g transform="translate(350 271) scale(0.82)"><rect x="-13" y="-9" width="26" height="19" rx="2" stroke="#475569" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M-12 -8 l12 10 l12 -10" stroke="#475569" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path d="M34 362 h172" stroke="#5b6672" stroke-width="2"/>
+<path d="M50 356 c8 -22 14 -20 12 -4 c-1 8 8 -14 14 -10 c4 3 -3 12 4 10 c8 -2 10 -14 16 -10 c5 3 -2 11 6 9 c10 -3 14 -8 26 -6" fill="none" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<g transform="translate(142 350) rotate(-42)"><rect x="2" y="-5" width="52" height="10" rx="2" fill="#d97706"/><rect x="44" y="-5" width="10" height="10" fill="#be185d"/><path d="M2 -5 L-10 0 L2 5 Z" fill="#f3d9b0"/><path d="M-6 -1.7 L-10 0 L-6 1.7 Z" fill="#161a2e"/></g>
+<text x="214" y="346" font-size="16" fill="#161a2e" font-weight="700" text-anchor="start">Alles klar? Erst</text>
+<text x="214" y="367" font-size="15.5" fill="#161a2e" font-weight="700" text-anchor="start">dann unterschreiben.</text>
+</svg>

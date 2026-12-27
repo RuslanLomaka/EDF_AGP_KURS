@@ -189,7 +189,10 @@
       } }));
       ort.tiere.forEach((a, i) => {
         const [x, y, rechts] = tierPlatz(a, i, t);
-        alle.push({ y, zeichne: () => g.drawImage(tier(a.art, rechts, Math.floor(t / 160) % 2), Math.round(x) - 1 - ox, Math.round(y) + 1 - oy) });
+        alle.push({ y, zeichne: () => {
+          const bild = tier(a.art, rechts, Math.floor(t / (a.art === 'mammut' ? 420 : 160)) % 2);
+          g.drawImage(bild, Math.round(x) + 9 - Math.round(bild.width / 2) - 1 - ox, Math.round(y) + 15 - bild.height - oy);
+        } });
       });
       fahren(t).forEach(v => alle.push({ y: v.y, zeichne: () => {
         const b = fahrzeug(v.art, v.rechts, Math.floor(t / 130) % 2, v.nr);
@@ -271,6 +274,7 @@
       karte.forEach((zeile, y) => [...zeile].forEach((c, x) => {
         if (c === 'f') { g.fillStyle = 'rgba(255,224,130,0.75)'; g.fillRect(x * T + 3 - ox, y * T + 2 - oy, 4, 9); g.fillRect(x * T + 9 - ox, y * T + 2 - oy, 4, 9); }
         if (c === 'L') schein(x * T + 8 - ox, y * T - 6 - oy, 30, 0.75);
+        if (c === '+') schein(x * T + 8 - ox, y * T + 4 - oy, 44 + Math.sin(performance.now() / 130 + x) * 3, 0.7);  // campfire
         if (c === 'f') schein(x * T + 8 - ox, y * T + 14 - oy, 20, 0.35);
         if (c === 'I') schein(x * T + 8 - ox, y * T + 6 - oy, 34 + Math.sin(performance.now() / 130 + x) * 2, 0.6);
       }));

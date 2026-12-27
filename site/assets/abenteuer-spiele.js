@@ -64,7 +64,7 @@
     z.weitersuchen();
   };
 
-  /** fangen: things fall slowly; catch the good ones, let the others fall. faellt: [{text, gut}], frage, bild (tafel, himmel).
+  /** fangen: things fall slowly; catch the good ones, let the others fall. faellt: [{text, gut}], frage, bild (tafel, himmel, gewitter).
    *  Mouse or finger, arrow keys or the two buttons. With less motion the same things come one by one as a question. */
   spiele.fangen = (s, w) => {
     const z = w.stand(), alle = w.kern.mische ? w.kern.mische(s.faellt.slice()) : s.faellt;
@@ -105,6 +105,16 @@
       delete w.cv.dataset.ziel;
     };
     const HINTEN = {
+      // a night with thunder in the Stone Age: hills, tents of hides, rain, now and then a pale light behind the clouds
+      gewitter: (g, b, h, t) => {
+        g.fillStyle = '#26304f'; g.fillRect(0, 0, b, h);
+        const hell = (t / 1000) % 7 < 0.5 ? 0.14 : 0; g.fillStyle = 'rgba(210,225,255,' + hell + ')'; g.fillRect(0, 0, b, h);
+        g.fillStyle = '#3a4568'; for (let i = 0; i * 40 < b + 40; i++) { g.beginPath(); g.arc(i * 40, 4, 22 + i * 7 % 9, 0, 7); g.fill(); }
+        [['#2f3d4a', 44, 31, 9], ['#263238', 30, 23, 6]].forEach(([f, hoch, breit, hub]) => { g.fillStyle = f; for (let x = 0; x < b; x += 3) { const y = h - hoch + Math.round(Math.sin(x / breit) * hub); g.fillRect(x, y, 3, h - y); } });
+        [0.16, 0.8].forEach(ort => { for (let i = 0; i < 24; i++) { g.fillStyle = i % 8 < 4 ? '#7a5638' : '#6d4c31'; g.fillRect(Math.round(b * ort - i * 0.55), h - 40 + i, Math.ceil(i * 1.1) + 2, 1); } });
+        g.fillStyle = 'rgba(200,222,255,0.45)'; for (let i = 0; i < 46; i++) g.fillRect((i * 53 + t / 14) % b, (i * 37 + t / 4) % (h - 16), 1, 5);
+        g.fillStyle = '#4f5b34'; g.fillRect(0, h - 17, b, 17); g.fillStyle = '#65733f'; for (let i = 0; i < b; i += 6) g.fillRect(i, h - 18 - i % 3, 2, 4);
+      },
       tafel: (g, b, h) => {
         g.fillStyle = '#7a5a3c'; g.fillRect(0, 0, b, h);
         g.fillStyle = '#235040'; g.fillRect(6, 6, b - 12, h - 34);

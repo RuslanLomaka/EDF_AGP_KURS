@@ -103,7 +103,7 @@ class SyntheticSite:
         # minimal assets the layout may reference
         for name in ("style.css", "kern.js", "hinweis.js", "animation.js", "quiz.js", "lektion.js",
                      "vorlesen.js", "stand.js", "suche.js", "uebung.js", "kopieren.js", "abschnitte.js", "karten.js",
-                     "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer-programm.js", "abenteuer-graben.js", "abenteuer-regie.js", "abenteuer-kasse.js", "abenteuer-schicht.js", "abenteuer.js", "uhr.js", "worttipps.js"):
+                     "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer-programm.js", "abenteuer-graben.js", "abenteuer-regie.js", "abenteuer-abrechnen.js", "abenteuer-kasse.js", "abenteuer-schicht.js", "abenteuer.js", "uhr.js", "worttipps.js"):
             write(self.site / "assets" / name, "/* test */\n")
         write(self.site / "themen.yaml", "- Arbeit & Geld\n- Arbeitsrecht\n- Selbstständigkeit\n")
         write(self.site / "betreiber.yaml",
@@ -693,7 +693,7 @@ karten:
                                (dict(ende={"titel": "Geschafft!"}), "ende: 'ort'"),
                                (dict(wetter="hagel"), "regen, schnee, laub or keins"),
                                (dict(karte=["WWWWWW", "W..W.W", "W..W.W", "WWWW.W", "WWWWWW"], personen=[{**self.SPIEL["personen"][0], "steht": [4, 2], "treff": [4, 3]}]), "the way is blocked"),
-                               (dict(karte=["WWWWWW", "W....W", "W..?.W", "W....W", "WWWWWW"]), "unknown letters"),
+                               (dict(karte=["WWWWWW", "W....W", "W..ß.W", "W....W", "WWWWWW"]), "unknown letters"),
                                (dict(szenen=[szene[0], {**szene[1], "weiter": "eins"}]), "later scene"),
                                (dict(szenen=[szene[0], {**szene[1], "antworten": szene[1]["antworten"][:2]}]), "3 'antworten'"),
                                (dict(stufen=[{"ab": 0, "name": "N", "text": "T"}, {"ab": 9, "name": "N", "text": "T"}]), "at most 4 points")):
@@ -849,6 +849,26 @@ karten:
         for anders, fehler in ((dict(kulisse="mond"), "'kulisse' must be"), (dict(partner="niemand"), "'partner'"), (dict(regler=[{**regler[0], "gut": "schielen"}, *regler[1:]]), "every one of the 'regler'"),
                                (dict(regler=[{**regler[0], "sonst": {"boden": "Nein."}}, *regler[1:]]), "every one of the 'regler'")):
             self.spiel(szenen=[self.SPIEL["szenen"][0], {**film, **anders}])
+            r = self.site.build(False)
+            self.assertIn(fehler, r.stderr + r.stdout)
+            self.site.cleanup()
+
+    def test_60_game_with_a_payday(self):
+        posten = [dict(text="Lohn", betrag=60, gut=True, grund="Vertrag."), dict(text="Steuer", betrag=-6, gut=True, grund="Normal."), dict(text="Teller", betrag=-8, gut=False, grund="Risiko der Firma."),
+                  dict(text="Kasse", betrag=-5, gut=True, grund="Arzt."), dict(text="Überstunden", betrag=8, gut=True, vergessen=True, grund="Notiert.")]
+        zahltag = dict(id="zahltag", art="abrechnen", bei="uwe", kasse="uwe", uhr="14:00", auftrag="Los.", text="Hm.", tipp="Tipp", merke="Merke", satz="Satz", frage="Was zählt?", wirkung=["a", "b", "c"],
+                       waehrung="Taler", zettel="Auf dem Zettel", eigene="Auf dem Stundenzettel", sagen="Und?", posten=posten,
+                       wege=[dict(text="Freundlich fragen", gut=True, darum="So geht es."), dict(text="Schreien", darum="Nein."), dict(text="Schweigen", darum="Nein.")])
+        self.spiel(szenen=[self.SPIEL["szenen"][0], zahltag])
+        self.site.build(True)
+        html = self.seite("artikel/demo-artikel")
+        self.assertIn("abenteuer-abrechnen.js", html)
+        for t in ("Teller (−8): zählt nicht. Risiko der Firma.", "Überstunden (+8): zählt.", "Im Beutel: 41 Taler. Richtig: 57 Taler.", "Freundlich fragen – So geht es."):
+            self.assertIn(t, html[html.index("ab-textfassung"):])
+        self.site.cleanup()
+        for anders, fehler in ((dict(kasse="niemand"), "'kasse'"), (dict(posten=[{**posten[0], "betrag": "60"}, *posten[1:]]), "needs betrag"), (dict(posten=[{**q, "gut": True} for q in posten]), "at least one line must not count"),
+                               (dict(posten=[*posten[:4], {**posten[4], "gut": False, "vergessen": False, "betrag": 80}]), "must not hold more"), (dict(wege=zahltag["wege"][1:]), "'wege' needs three ways")):
+            self.spiel(szenen=[self.SPIEL["szenen"][0], {**zahltag, **anders}])
             r = self.site.build(False)
             self.assertIn(fehler, r.stderr + r.stdout)
             self.site.cleanup()

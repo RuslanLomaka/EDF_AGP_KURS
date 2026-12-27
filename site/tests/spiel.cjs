@@ -157,6 +157,18 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
       await feld.locator('.ab-los').click();
       await feld.getByRole('button', { name: 'Zum Ergebnis' }).click({ timeout: 6000 });
     },
+    /** Decides every line with one mistake, tries a wrong way first where one mistake is still free, then the right one. */
+    abrechnen: async s => {
+      for (const [i, q] of s.posten.entries()) {
+        const richtig = i ? q.gut : !q.gut;
+        await feld.locator('.ab-posten').filter({ has: p.locator('.ab-was', { hasText: q.text }) }).locator('.ab-stellung').nth(richtig ? 0 : 1).click();
+      }
+      await feld.locator('.ab-wiegen').click();
+      if (await feld.locator('.ab-posten.daneben').count() !== 1) throw new Error('payday: exactly one line should be marked as wrong');
+      await feld.getByRole('button', { name: 'Und jetzt?' }).click();
+      await feld.locator('.ab-antwort').filter({ hasText: s.wege.find(x => x.gut).text }).click();
+      await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
+    },
     /** Checks a wrong plan once, then sets the wheels to one that follows the law (the first of all possible ones). */
     schicht: async s => {
       const { fehler, min } = require('../assets/abenteuer-schicht.js');

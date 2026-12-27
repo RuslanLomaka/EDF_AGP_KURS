@@ -53,6 +53,7 @@ materials/feedback/           forms of the article on feedback; generator/erstel
 materials/small-talk/         cards of the article on small talk; generator/erstellen.cjs rebuilds them
 materials/bildungssystem/     form of the lesson on the education system; generator/erstellen.cjs rebuilds it
 materials/lebenslauf/         worksheet and template of the lesson on the CV; generator/erstellen.cjs rebuilds them
+materials/arbeitsvertrag/     forms of the lesson on contract and payslip; generator/erstellen.cjs rebuilds them
 entwuerfe/                    own-words notes on handouts not yet turned into articles (not published)
 deploy/                       compose.yaml + nginx.conf for the web server on the Pi
 .github/workflows/deploy.yml  build on every push, deploy from main
@@ -290,7 +291,9 @@ runs it, `abenteuer-bilder.js` draws, `abenteuer-spiele.js` holds the tasks betw
   studio without sound; four silent scenes to direct, four talks, side quests, epilogue), `brutto-und-netto` (hard: former pirates on their first pay
   day, on a ship and an island; three chests of gold and a queue of people who want some of it, side quests, epilogue),
   `arbeitszeit-und-pausen` (medium to hard: a weather factory above the clouds where everybody is overtired; three shift plans, each harder, four
-  talks, side quests, epilogue), `krank-im-job` (hard: a ghost train at the fair where the ghosts are ill; three rounds of the defence game
+  talks, side quests, epilogue), `arbeitsvertrag-und-lohnabrechnung` (hard: a family firm in the Stone Age that pays with shells; three paydays on a
+  balance scale, each harder and one of them right as it is, side quests, epilogue),
+  `krank-im-job` (hard: a ghost train at the fair where the ghosts are ill; three rounds of the defence game
   against red rumours about sick leave, five talks, side quests, epilogue).
 
 How it is written: a ` ```abenteuer ` block holds one line,
@@ -344,6 +347,12 @@ How it is written: a ` ```abenteuer ` block holds one line,
   hours in one go, outside `sperre` (`von`, `bis`, `warum`), finished by `bis`. The end follows by itself. `wuensche`: 2 to 6 facts; they must name
   all these times. `wetter`: regen, schnee, regenbogen; `fertig`: the last text. The build checks that a plan is possible and the first one is wrong.
   One wrong check still gives two points, two or three give one. Rules are tested in `assets/schicht.test.js`. Map tiles: `8` sky, `9` cloud to walk on.
+- `art: abrechnen` (`abenteuer-abrechnen.js`): checking a payslip. `kasse` pays, `wer` is the person whose money it is (without it the chosen figure). 5 to 10
+  `posten` (`text`, `betrag` in `waehrung`, `gut` true or false, `grund`; `vergessen: true` for lines from the own time sheet that are not in the bag) under the
+  headings `zettel` and `eigene`: the learner says for each whether it counts, a balance shows bag against own sum. Then `sagen` with three `wege` (`text`, `darum`,
+  one `gut: true`): how to say it to the paymaster. `kulisse`: hoehle, lager. The build checks that the bag never holds more than what is right. One mistake still
+  gives two points, two or three give one. Rules are tested in `assets/abrechnen.test.js`. Map tiles of the Stone Age: `%` cliff, `?` mouth of a cave, `!` cave wall
+  with paintings, `=` tent, `+` campfire, `&` mammoth skull, `@` boulder; `tiere` also has a `mammut`; `farben.stein` makes `_` the floor of a cave.
 - `ende.enden`: several endings (`titel`, `text`, `tipp`, `szene` + `punkte`, `geholfen` = side quests); the first that fits is shown,
   the last one has no condition.
 - `nebenaufgaben`: side quests (blue "?" over a person): somebody who is not the person of the scene asks for help, a thing is found or carried, thanks.
@@ -353,7 +362,7 @@ How it is written: a ` ```abenteuer ` block holds one line,
   outside a scene), `stufen` (levels from `ab` points), `entdeckungen` (hidden jokes and facts to tap;
   they only sparkle briefly, on purpose: finding them is part of the fun, so no hints or markers).
 - `ende`: the texts of the last screen (`titel`, `ort`, `alle`). Rain, snow and leaves fall only outdoors. `klein: true` in
-  `aussehen` draws a child, `hut` a helmet, pointed hat, crown or captain's hat, `troll: true` a troll; `wesen` a dragon, ghost (`farbe: rosa` for a pink one), will-o'-the-wisp, robot or yeti.
+  `aussehen` draws a child, `hut` a helmet, pointed hat, crown or captain's hat, `troll: true` a troll; `wesen` a dragon, ghost (`farbe: rosa` for a pink one), will-o'-the-wisp, robot, yeti or parrot (`papagei`).
 - `szenen`: one talk each, with `uhr`, `auftrag`, `text`, three `antworten` worth 2, 1 and 0 points, each with a
   `wirkung`; `tipp` after a weak answer, `merke` (the rule), `satz` (the phrase the learner collects), optional `weiter`,
   `plaetze`, `treff`, `knopf`, `laune`. `{name}`, `{vorname}`, `{anrede}` stand for the chosen figure.
@@ -464,7 +473,7 @@ front matter.
   "Am Handy oder PC" (own copy in Google Drive, Google account needed), followed by step-by-step instructions.
   Printouts only for reading or cutting out stay PDF only, under "Nur zum Ausdrucken". The masters live in the owner's
   Drive folder "Compi Dompi GmbH", one subfolder per topic ("Vorstellungsgespräch – Vorlagen",
-  "Kommunikation im Job – Vorlagen", "Bildungssystem – Vorlagen", "Lebenslauf – Vorlagen"): inherited sharing is off (course members are editors of the parent folder),
+  "Kommunikation im Job – Vorlagen", "Bildungssystem – Vorlagen", "Lebenslauf – Vorlagen", "Arbeitsvertrag – Vorlagen"): inherited sharing is off (course members are editors of the parent folder),
   anyone with the link can view, only the owner edits. Change a master there, not
   by re-creating it, so the links stay the same; keep the PDF in `materials/` in step with it.
 

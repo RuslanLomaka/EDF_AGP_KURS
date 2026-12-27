@@ -218,7 +218,7 @@ Fragen Sie die KI: „Schreibe mir eine Antwort, mit der ich höflich ablehne un
 ::: info
 **Welche Daten will ein echter Arbeitgeber?**
 
-Ihre Kontodaten, Ihre Steuer-ID und die Sozialversicherungsnummer braucht die Firma für den Lohn – aber erst **nach** dem Arbeitsvertrag. Vorher schicken Sie Lebenslauf und Zeugnisse, sonst nichts.
+Ihre Kontodaten, Ihre Steuer-ID und die Sozialversicherungsnummer braucht die Firma für den Lohn – aber erst **nach** dem Arbeitsvertrag (mehr dazu in der Lektion [Arbeitsvertrag und Lohnabrechnung](/artikel/arbeitsvertrag-und-lohnabrechnung/#unterlagen)). Vorher schicken Sie Lebenslauf und Zeugnisse, sonst nichts.
 
 **Und der Ausweis?** Im Gespräch **vor Ort** dürfen Sie Ausweis oder Aufenthaltstitel zeigen. Die Firma muss wissen, ob Sie in Deutschland arbeiten dürfen. Ein **Foto davon im Chat** schicken Sie nicht. Was Sie zum Gespräch mitnehmen, steht in der Lektion [Das Vorstellungsgespräch](/artikel/vorstellungsgespraech/).
 

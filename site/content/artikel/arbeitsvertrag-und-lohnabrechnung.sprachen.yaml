@@ -1,0 +1,202 @@
+# Translations of arbeitsvertrag-und-lohnabrechnung.md, made by computer. The German text is the original.
+# kurz: one line per point of "Kurz gesagt". plus: the tips with a star. spiel: per scene of the game [task, rule, phrase].
+uk:
+  kurz:
+    - "Спершу читайте, потім підписуйте. Договір можна взяти додому й поставити запитання."
+    - "Зарплату й робочий час Ви маєте отримати письмово в перший робочий день, усе важливе – щонайпізніше через місяць."
+    - "Порахуйте свою погодинну оплату. З 1 січня 2027 року майже для всіх обов’язкові щонайменше 14,60 € брутто."
+    - "Щомісяця перевіряйте розрахунковий лист: години, зарплату, вирахування, гроші на рахунку."
+    - "Чогось бракує? Питайте швидко й письмово, бо часто є лише три місяці."
+  plus:
+    t-zeit: "Добра фірма рада, коли Ви читаєте уважно: така людина згодом уважно читатиме й рахунки та замовлення. Один-два дні – це звично. Одразу запитайте: до якого числа Вам потрібен договір?"
+    t-monat: "Чому 13 поділити на 3? У трьох місяцях 13 тижнів. Хто рахує просто чотири тижні, отримує погодинну оплату, яка здається вищою, ніж є."
+    t-urlaub: "У законі написано 24 дні. Він із 1963 року й рахує ще шість робочих днів на тиждень. Хто працює п’ять днів, має тому 20 днів. І те, й те – чотири тижні."
+    t-pirat: "У правилах було, наприклад: о восьмій вечора гасять світло. А хто на роботі втратить ногу або руку, отримує 800 доларів зі спільної каси. Але в піратів краще все одно нічого не підписувати."
+    t-steuer: "Das Steuer чи die Steuer? Das Steuer – це кермо в авто або на кораблі. Die Steuer – податок, його отримує держава. Маленький артикль, велика різниця."
+  spiel:
+    start: ["Ви знайшли роботу в інтернеті: «Праця на свіжому повітрі, старе сімейне підприємство». Підприємство й справді старе: йому 40 000 років. «Fels & Töchter» збирає ягоди, стереже вогонь і платить мушлями. Усі мають справжній договір. Лише скарбник Кнаузер рахує ще трохи по-старому. Уважно читайте, перераховуйте й не дайте себе обдурити!"]
+    vertrag: ["Ласкаво просимо в кам’яний вік! Біля вогню стоїть начальниця. Під пахвою в неї велика кам’яна плита, а в руці – зубило.", "Спокійно прочитайте кожен договір, перш ніж підписувати. Просити час – цілком нормально.", "Я хотів би / хотіла б спершу спокійно прочитати договір."]
+    kleingedruckt: ["Ви читаєте договір. Деякі слова довші за мамонта. На щастя, перед печерою сидить фахівець.", "Befristet означає: договір закінчується сам. Ausschlussfrist означає: зарплату, якої бракує, треба вимагати швидко, часто за три місяці.", "Що означає це слово в моєму договорі?"]
+    urlaub: ["Тепер Ви все розумієте. Але одне число в договорі дивне. Ідіть до начальниці.", "Хто працює п’ять днів на тиждень, має щонайменше 20 днів відпустки на рік. Менше – недійсно, навіть якщо так написано в договорі.", "Чи можете Ви, будь ласка, змінити дні відпустки?"]
+    papiere: ["Ви прочитали, запитали й підписали. Тепер скарбникові ще дещо від Вас потрібно.", "Після підпису фірмі потрібні податковий номер, номер соціального страхування, лікарняна каса та IBAN. Паспорт і PIN завжди лишаються у Вас.", "Паспорт я можу показати, але не залишити тут."]
+    tomasz: ["У глибині печери біля вогню сидить кухар і сумно дивиться в маленький мішечок.", "Звичайні вирахування – це податки й соціальне страхування. Штрафам за дрібні негаразди в розрахунку не місце, а понаднормовим годинам – місце.", "У моєму розрахунку чогось бракує. Можемо швидко подивитися?"]
+    hinnerk: ["Унизу в долині біля озера сидить старий Гіннерк і свариться з водою. Вода не слухає.", "У договорі стоїть зарплата брутто. На рахунку менше, бо відраховують податки й соціальне страхування.", "Сума в договорі – брутто."]
+    gekuendigt: ["Угорі на краю долини стоїть намет. Тут Інес Феррейра консультує всіх, хто працює.", "Звільнення дійсне лише на папері зі справжнім підписом. Вигукнуте, по телефону чи в повідомленні – недійсне.", "Чи маєте Ви звільнення письмово, з підписом?"]
+    gewitter: ["Гроза! Усі працюють довше, щоб вогонь не згас. Майке кличе Вас.", "Щодня записуйте дату, початок, перерву й кінець. При понаднормових – також, хто Вас про них попросив.", "Я щодня записував / записувала свої години."]
+    eigene: ["День зарплати! Цього разу йдеться про Ваші гроші. Кнаузер усміхається. Це поганий знак.", "Якщо бракує зарплати, вимагайте її письмово: із сумою, табелем годин і терміном два тижні.", "Будь ласка, доплатіть зарплату, якої бракує, до 26 квітня."]
+    ordner: ["Сонце сідає. Начальниця махає Вам і знову тримає кам’яну плиту.", "Зберігайте договори, розрахункові листи й довідки соціального страхування, доки не з’ясовано Вашу пенсію.", "Свої розрахункові листи я зберігаю до пенсії."]
+ar:
+  kurz:
+    - "اقرأ أولًا، ثم وقّع. يحق لك أن تأخذ العقد إلى البيت وأن تطرح أسئلة."
+    - "يجب أن تحصل على الأجر وساعات العمل كتابيًّا في أول يوم عمل، وعلى كل ما هو مهم خلال شهر على الأكثر."
+    - "احسب أجرك بالساعة. ابتداءً من 1 يناير 2027 الحد الأدنى للجميع تقريبًا هو 14,60 € إجمالي (brutto)."
+    - "راجع كشف الراتب كل شهر: الساعات، الأجر، الخصومات، المبلغ في الحساب."
+    - "هل ينقص شيء؟ اسأل بسرعة وكتابيًّا، فغالبًا لديك ثلاثة أشهر فقط."
+  plus:
+    t-zeit: "الشركة الجيدة تفرح عندما تقرأ بدقة: فمن يفعل ذلك سيقرأ لاحقًا الفواتير والطلبات بدقة أيضًا. يوم أو يومان أمر معتاد. اسأل مباشرة: حتى متى تحتاجون العقد؟"
+    t-monat: "لماذا 13 مقسومة على 3؟ في ثلاثة أشهر 13 أسبوعًا. من يحسب أربعة أسابيع فقط يحصل على أجر بالساعة يبدو أعلى من الحقيقة."
+    t-urlaub: "في القانون 24 يومًا. القانون من عام 1963 ويحسب ستة أيام عمل في الأسبوع. لذلك من يعمل خمسة أيام يحصل على 20 يومًا. كلاهما أربعة أسابيع."
+    t-pirat: "في القواعد مثلًا: في الثامنة مساءً تُطفأ الأنوار. ومن يفقد ساقًا أو ذراعًا في العمل يحصل على 800 دولار من الصندوق. ومع ذلك لا توقّع عند القراصنة."
+    t-steuer: "Das Steuer أم die Steuer؟ Das Steuer هو المقود في السيارة أو السفينة. أما die Steuer فهي الضريبة وتأخذها الدولة. أداة صغيرة وفرق كبير."
+  spiel:
+    start: ["وجدت عملًا في الإنترنت: «عمل في الهواء الطلق، شركة عائلية قديمة». الشركة قديمة فعلًا: عمرها 40 ألف سنة. شركة «Fels & Töchter» تجمع التوت وتحرس النار وتدفع بالأصداف. لدى الجميع عقد حقيقي. فقط أمين الصندوق كناوزر ما زال يحسب قليلًا كما في الماضي. اقرأ جيدًا، وأعد الحساب، ولا تدع أحدًا يخدعك!"]
+    vertrag: ["أهلًا بك في العصر الحجري! المديرة تقف عند النار. تحمل لوحًا حجريًّا كبيرًا وفي يدها إزميل.", "اقرأ كل عقد بهدوء قبل أن توقّع. طلب بعض الوقت أمر عادي تمامًا.", "أريد أولًا أن أقرأ العقد بهدوء."]
+    kleingedruckt: ["أنت تقرأ العقد. بعض الكلمات أطول من الماموث. لحسن الحظ يجلس خبير أمام الكهف.", "Befristet تعني: العقد ينتهي من تلقاء نفسه. Ausschlussfrist تعني: عليك المطالبة بالأجر الناقص بسرعة، غالبًا خلال ثلاثة أشهر.", "ماذا تعني هذه الكلمة في عقدي؟"]
+    urlaub: ["الآن تفهم كل شيء. لكن هناك رقمًا غريبًا في العقد. اذهب إلى المديرة.", "من يعمل خمسة أيام في الأسبوع يحصل على 20 يوم إجازة في السنة على الأقل. الأقل من ذلك غير صالح حتى لو كُتب في العقد.", "هل يمكنكم من فضلكم تغيير أيام الإجازة؟"]
+    papiere: ["قرأت وسألت ووقّعت. الآن يحتاج أمين الصندوق إلى شيء منك.", "بعد التوقيع تحتاج الشركة إلى الرقم الضريبي ورقم التأمين الاجتماعي وصندوق التأمين الصحي وIBAN. جواز السفر والرقم السري يبقيان معك دائمًا.", "يمكنني أن أريكم جواز سفري، لكن لا يمكنني تركه هنا."]
+    tomasz: ["في آخر الكهف يجلس الطباخ عند النار وينظر بحزن إلى كيس صغير.", "الخصومات العادية هي الضرائب والتأمين الاجتماعي. الغرامات على الأخطاء الصغيرة لا مكان لها في الكشف، أما الساعات الإضافية فنعم.", "هناك شيء ناقص في كشف راتبي. هل يمكننا أن ننظر معًا قليلًا؟"]
+    hinnerk: ["في الوادي عند البحيرة يجلس العجوز هينرك ويوبّخ الماء. الماء لا يسمع.", "في العقد يُكتب الأجر الإجمالي. في الحساب يصل أقل لأن الضرائب والتأمين الاجتماعي تُخصم.", "المبلغ في العقد إجمالي (brutto)."]
+    gekuendigt: ["في الأعلى على طرف الوادي خيمة. هنا تقدّم إينيس فيريرا المشورة لكل من يعمل.", "إنهاء العقد صالح فقط على ورق وبتوقيع حقيقي. بالصراخ أو بالهاتف أو برسالة لا يصلح.", "هل لديك إنهاء العقد كتابيًّا وبتوقيع؟"]
+    gewitter: ["عاصفة رعدية! الجميع يعملون وقتًا أطول حتى لا تنطفئ النار. مايكه تناديك.", "اكتب كل يوم التاريخ والبداية والاستراحة والنهاية. وعند الساعات الإضافية اكتب أيضًا من طلبها منك.", "كتبت ساعات عملي كل يوم."]
+    eigene: ["يوم الدفع! هذه المرة الأمر يخص مالك أنت. كناوزر يبتسم. هذه ليست علامة جيدة.", "إذا نقص الأجر فاطلبه كتابيًّا: مع المبلغ وكشف الساعات وموعد خلال أسبوعين.", "من فضلكم ادفعوا الأجر الناقص حتى 26 أبريل."]
+    ordner: ["الشمس تغرب. المديرة تلوّح لك وتحمل لوحًا حجريًّا من جديد.", "احتفظ بالعقود وكشوف الراتب وإثباتات التأمين الاجتماعي حتى يُحسم أمر تقاعدك.", "أحتفظ بكشوف راتبي حتى التقاعد."]
+fa:
+  kurz:
+    - "اول بخوانید، بعد امضا کنید. می‌توانید قرارداد را به خانه ببرید و سؤال بپرسید."
+    - "دستمزد و ساعت کار را باید روز اول کار به‌صورت کتبی داشته باشید، همهٔ چیزهای مهم را حداکثر بعد از یک ماه."
+    - "دستمزد ساعتی خود را حساب کنید. از ۱ ژانویهٔ ۲۰۲۷ برای تقریباً همه حداقل ۱۴٫۶۰ یورو ناخالص اجباری است."
+    - "هر ماه فیش حقوقی را بررسی کنید: ساعت‌ها، دستمزد، کسورات، پول در حساب."
+    - "چیزی کم است؟ سریع و کتبی بپرسید، چون اغلب فقط سه ماه وقت دارید."
+  plus:
+    t-zeit: "شرکت خوب خوشحال می‌شود که دقیق می‌خوانید: چنین کسی بعداً صورت‌حساب‌ها و سفارش‌ها را هم دقیق می‌خواند. یک یا دو روز وقت معمول است. همان‌جا بپرسید: قرارداد را تا کی لازم دارید؟"
+    t-monat: "چرا ۱۳ تقسیم بر ۳؟ سه ماه ۱۳ هفته دارد. کسی که فقط با چهار هفته حساب کند، دستمزد ساعتی‌ای می‌گیرد که بیشتر از واقعیت به نظر می‌رسد."
+    t-urlaub: "در قانون ۲۴ روز نوشته شده است. این قانون از سال ۱۹۶۳ است و هنوز با شش روز کاری در هفته حساب می‌کند. پس کسی که پنج روز کار می‌کند ۲۰ روز می‌گیرد. هر دو چهار هفته است."
+    t-pirat: "مثلاً در قوانین آمده بود: ساعت هشت شب چراغ‌ها خاموش می‌شود. و هر کس در کار پا یا دستش را از دست بدهد، ۸۰۰ دلار از صندوق می‌گیرد. با این حال پیش دزدان دریایی چیزی امضا نکنید."
+    t-steuer: "Das Steuer یا die Steuer؟ Das Steuer فرمان ماشین یا سکان کشتی است. die Steuer مالیات است و به دولت می‌رسد. یک حرف تعریف کوچک، یک فرق بزرگ."
+  spiel:
+    start: ["در اینترنت کاری پیدا کرده‌اید: «کار در هوای آزاد، شرکت خانوادگی قدیمی». شرکت واقعاً قدیمی است: ۴۰ هزار سال. شرکت «Fels & Töchter» توت جمع می‌کند، از آتش نگهبانی می‌کند و با صدف دستمزد می‌دهد. همه قرارداد واقعی دارند. فقط کناوزر، مسئول پرداخت، هنوز کمی مثل قدیم حساب می‌کند. خوب بخوانید، دوباره بشمارید و نگذارید فریبتان بدهند!"]
+    vertrag: ["به عصر سنگ خوش آمدید! رئیس کنار آتش ایستاده است. یک لوح سنگی بزرگ در بغل و یک قلم سنگ‌تراشی در دست دارد.", "هر قرارداد را قبل از امضا با آرامش بخوانید. خواستن وقت کاملاً عادی است.", "می‌خواهم اول قرارداد را با آرامش بخوانم."]
+    kleingedruckt: ["قرارداد را می‌خوانید. بعضی کلمه‌ها از ماموت درازترند. خوشبختانه جلوی غار یک کارشناس نشسته است.", "Befristet یعنی: قرارداد خودبه‌خود تمام می‌شود. Ausschlussfrist یعنی: دستمزد کم‌شده را باید سریع بخواهید، اغلب ظرف سه ماه.", "این کلمه در قرارداد من یعنی چه؟"]
+    urlaub: ["حالا همه چیز را می‌فهمید. اما یک عدد در قرارداد عجیب است. پیش رئیس بروید.", "کسی که پنج روز در هفته کار می‌کند، حداقل ۲۰ روز مرخصی در سال دارد. کمتر از آن معتبر نیست، حتی اگر در قرارداد نوشته شده باشد.", "می‌توانید لطفاً روزهای مرخصی را تغییر دهید؟"]
+    papiere: ["خواندید، پرسیدید و امضا کردید. حالا مسئول پرداخت هنوز چیزی از شما لازم دارد.", "بعد از امضا شرکت شمارهٔ مالیاتی، شمارهٔ بیمهٔ اجتماعی، بیمهٔ درمانی و IBAN را لازم دارد. پاسپورت و رمز همیشه پیش خودتان می‌ماند.", "پاسپورتم را می‌توانم نشان بدهم، اما نمی‌توانم اینجا بگذارم."]
+    tomasz: ["ته غار آشپز کنار آتش نشسته و غمگین به یک کیسهٔ کوچک نگاه می‌کند.", "کسورات عادی مالیات و بیمهٔ اجتماعی است. جریمه برای اشتباه‌های کوچک جایی در فیش ندارد، اما اضافه‌کاری دارد.", "در فیش من چیزی کم است. می‌توانیم کوتاه نگاه کنیم؟"]
+    hinnerk: ["پایین در دره، کنار دریاچه، هینرک پیر نشسته و با آب دعوا می‌کند. آب گوش نمی‌دهد.", "در قرارداد دستمزد ناخالص نوشته می‌شود. در حساب کمتر است، چون مالیات و بیمهٔ اجتماعی کم می‌شود.", "مبلغ قرارداد ناخالص (brutto) است."]
+    gekuendigt: ["بالا در کنارهٔ دره یک چادر هست. اینس فریرا اینجا به همهٔ کسانی که کار می‌کنند مشاوره می‌دهد.", "اخراج فقط روی کاغذ با امضای واقعی معتبر است. با فریاد، تلفن یا پیام معتبر نیست.", "آیا اخراج را کتبی و با امضا دارید؟"]
+    gewitter: ["رعد و برق! همه بیشتر کار می‌کنند تا آتش خاموش نشود. مایکه شما را صدا می‌زند.", "هر روز تاریخ، شروع، استراحت و پایان را بنویسید. در اضافه‌کاری بنویسید چه کسی آن را از شما خواسته است.", "ساعت‌های کارم را هر روز نوشته‌ام."]
+    eigene: ["روز پرداخت! این بار دربارهٔ پول خود شماست. کناوزر لبخند می‌زند. این نشانهٔ خوبی نیست.", "اگر دستمزد کم است، آن را کتبی بخواهید: با مبلغ، برگهٔ ساعت‌ها و مهلت دو هفته‌ای.", "لطفاً دستمزد کم‌شده را تا ۲۶ آوریل پرداخت کنید."]
+    ordner: ["خورشید غروب می‌کند. رئیس برایتان دست تکان می‌دهد و باز یک لوح سنگی در بغل دارد.", "قراردادها، فیش‌های حقوقی و مدارک بیمهٔ اجتماعی را نگه دارید تا وضع بازنشستگی‌تان روشن شود.", "فیش‌هایم را تا بازنشستگی نگه می‌دارم."]
+tr:
+  kurz:
+    - "Önce okuyun, sonra imzalayın. Sözleşmeyi eve götürebilir ve soru sorabilirsiniz."
+    - "Ücret ve çalışma süresini ilk iş gününde yazılı almalısınız, önemli olan her şeyi en geç bir ay sonra."
+    - "Saat ücretinizi hesaplayın. 1 Ocak 2027’den itibaren neredeyse herkes için en az brüt 14,60 € zorunludur."
+    - "Her ay maaş bordrosunu kontrol edin: saatler, ücret, kesintiler, hesaptaki para."
+    - "Bir şey eksik mi? Hızlı ve yazılı sorun, çünkü çoğu zaman yalnızca üç ayınız var."
+  plus:
+    t-zeit: "İyi bir firma dikkatle okumanıza sevinir: Böyle biri sonra faturaları ve siparişleri de dikkatle okur. Bir iki gün süre olağandır. Hemen sorun: Sözleşmeye ne zamana kadar ihtiyacınız var?"
+    t-monat: "Neden 13 bölü 3? Üç ayda 13 hafta vardır. Yalnızca dört haftayla hesaplayan kişi, olduğundan yüksek görünen bir saat ücreti bulur."
+    t-urlaub: "Yasada 24 gün yazar. Yasa 1963’ten kalmadır ve haftada altı iş günüyle hesaplar. Bu yüzden beş gün çalışan 20 gün alır. İkisi de dört haftadır."
+    t-pirat: "Kurallarda örneğin şu vardı: Akşam saat sekizde ışıklar söner. İşte bacağını ya da kolunu kaybeden, kasadan 800 dolar alır. Yine de korsanlara imza atmayın."
+    t-steuer: "Das Steuer mi, die Steuer mi? Das Steuer arabada direksiyon, gemide dümendir. Die Steuer vergidir ve devlete gider. Küçük bir artikel, büyük bir fark."
+  spiel:
+    start: ["İnternette bir iş buldunuz: “Açık havada çalışma, eski aile şirketi.” Şirket gerçekten eski: tam 40.000 yaşında. “Fels & Töchter” meyve topluyor, ateşi koruyor ve maaşı deniz kabuğuyla ödüyor. Herkesin gerçek bir sözleşmesi var. Yalnızca kasadar Knauser hâlâ biraz eskisi gibi hesaplıyor. İyi okuyun, yeniden sayın ve kandırılmayın!"]
+    vertrag: ["Taş Devri’ne hoş geldiniz! Ateşin başında patron duruyor. Kolunun altında büyük bir taş levha, elinde bir keski var.", "Her sözleşmeyi imzalamadan önce sakince okuyun. Süre istemek çok normaldir.", "Sözleşmeyi önce sakince okumak istiyorum."]
+    kleingedruckt: ["Sözleşmeyi okuyorsunuz. Bazı kelimeler mamuttan uzun. Neyse ki mağaranın önünde bir uzman oturuyor.", "Befristet demek: Sözleşme kendiliğinden biter. Ausschlussfrist demek: Eksik ücreti hızlı istemelisiniz, çoğu zaman üç ay içinde.", "Sözleşmemdeki bu kelime ne demek?"]
+    urlaub: ["Artık her şeyi anlıyorsunuz. Ama sözleşmedeki bir sayı garip. Patrona gidin.", "Haftada beş gün çalışan, yılda en az 20 gün izin alır. Daha azı, sözleşmede yazsa bile geçersizdir.", "İzin günlerini lütfen değiştirebilir misiniz?"]
+    papiere: ["Okudunuz, sordunuz ve imzaladınız. Şimdi kasadarın sizden bir şeylere daha ihtiyacı var.", "İmzadan sonra firmaya vergi numarası, sosyal sigorta numarası, hastalık kasası ve IBAN gerekir. Pasaport ve PIN her zaman sizde kalır.", "Pasaportumu gösterebilirim ama burada bırakamam."]
+    tomasz: ["Mağaranın dibinde aşçı ateşin başında oturuyor ve üzgün üzgün küçük bir keseye bakıyor.", "Normal kesintiler vergi ve sosyal sigortadır. Küçük kazalar için ceza bordroya girmez, fazla mesai ise girer.", "Bordromda bir şey eksik. Kısaca bakabilir miyiz?"]
+    hinnerk: ["Aşağıda vadide yaşlı Hinnerk gölün kenarında oturuyor ve suya kızıyor. Su dinlemiyor.", "Sözleşmede ücret brüt yazar. Hesapta daha az vardır, çünkü vergi ve sosyal sigorta kesilir.", "Sözleşmedeki tutar brüttür."]
+    gekuendigt: ["Yukarıda vadinin kenarında bir çadır var. Ines Ferreira burada çalışan herkese danışmanlık yapıyor.", "İşten çıkarma yalnızca kâğıt üzerinde ve gerçek imzayla geçerlidir. Bağırarak, telefonla ya da mesajla geçerli değildir.", "İşten çıkarmayı yazılı ve imzalı aldınız mı?"]
+    gewitter: ["Fırtına ve şimşek! Ateş sönmesin diye herkes daha uzun çalışıyor. Meike sizi çağırıyor.", "Her gün tarihi, başlangıcı, molayı ve bitişi yazın. Fazla mesaide, bunu sizden kimin istediğini de not edin.", "Çalışma saatlerimi her gün yazdım."]
+    eigene: ["Maaş günü! Bu sefer konu sizin paranız. Knauser gülümsüyor. Bu iyi bir işaret değil.", "Ücret eksikse yazılı isteyin: tutar, saat çizelgesi ve iki haftalık bir süreyle.", "Lütfen eksik ücreti 26 Nisan’a kadar ödeyin."]
+    ordner: ["Güneş batıyor. Patron size el sallıyor ve kolunun altında yine bir taş levha var.", "Sözleşmeleri, bordroları ve sosyal sigorta belgelerini emekliliğiniz netleşene kadar saklayın.", "Bordrolarımı emekliliğe kadar saklıyorum."]
+bg:
+  kurz:
+    - "Първо четете, после подписвайте. Можете да вземете договора вкъщи и да задавате въпроси."
+    - "Заплатата и работното време трябва да имате писмено в първия работен ден, всичко важно – най-късно след един месец."
+    - "Изчислете часовата си ставка. От 1 януари 2027 г. почти за всички са задължителни поне 14,60 € бруто."
+    - "Проверявайте всеки месец фиша за заплата: часове, заплата, удръжки, пари по сметката."
+    - "Липсва ли нещо? Питайте бързо и писмено, защото често имате само три месеца."
+  plus:
+    t-zeit: "Добрата фирма се радва, когато четете внимателно: такъв човек после чете точно и фактури, и поръчки. Един-два дни са нещо обичайно. Попитайте веднага: до кога Ви трябва договорът?"
+    t-monat: "Защо 13 делено на 3? Три месеца имат 13 седмици. Който смята просто с четири седмици, получава часова ставка, която изглежда по-висока, отколкото е."
+    t-urlaub: "В закона пише 24 дни. Той е от 1963 г. и още смята с шест работни дни в седмицата. Затова който работи пет дни, получава 20 дни. И двете са четири седмици."
+    t-pirat: "В правилата пишеше например: в осем вечерта светлините се гасят. А който на работа загуби крак или ръка, получава 800 долара от касата. Все пак при пирати по-добре не подписвайте."
+    t-steuer: "Das Steuer или die Steuer? Das Steuer е волан в кола или рул на кораб. Die Steuer е данък и отива при държавата. Малък член, голяма разлика."
+  spiel:
+    start: ["Намерихте работа в интернет: „Труд на чист въздух, стара семейна фирма“. Фирмата наистина е стара: на 40 000 години. „Fels & Töchter“ бере горски плодове, пази огъня и плаща с миди. Всички имат истински договор. Само касиерът Кнаузер още смята малко по старому. Четете добре, пребройте отново и не се оставяйте да Ви излъжат!"]
+    vertrag: ["Добре дошли в каменната ера! До огъня стои шефката. Под мишница държи голяма каменна плоча, а в ръката – длето.", "Прочетете спокойно всеки договор, преди да подпишете. Да поискате време е съвсем нормално.", "Искам първо спокойно да прочета договора."]
+    kleingedruckt: ["Четете договора. Някои думи са по-дълги от мамут. За щастие пред пещерата седи специалист.", "Befristet значи: договорът свършва сам. Ausschlussfrist значи: липсващата заплата трябва да поискате бързо, често до три месеца.", "Какво означава тази дума в моя договор?"]
+    urlaub: ["Вече разбирате всичко. Но едно число в договора е странно. Отидете при шефката.", "Който работи пет дни в седмицата, има поне 20 дни отпуск в годината. По-малко е невалидно, дори да пише в договора.", "Можете ли, моля, да промените дните отпуск?"]
+    papiere: ["Прочетохте, попитахте и подписахте. Сега касиерът има нужда от още нещо от Вас.", "След подписа фирмата има нужда от данъчен номер, осигурителен номер, здравна каса и IBAN. Паспортът и ПИН кодът винаги остават при Вас.", "Мога да Ви покажа паспорта си, но не и да го оставя."]
+    tomasz: ["В дъното на пещерата готвачът седи до огъня и тъжно гледа в малка торбичка.", "Нормалните удръжки са данъци и социално осигуряване. Глобите за дребни неволи нямат място във фиша, извънредните часове – да.", "Във фиша ми липсва нещо. Може ли да погледнем набързо?"]
+    hinnerk: ["Долу в долината старият Хинерк седи край езерото и се кара на водата. Водата не слуша.", "В договора заплатата е бруто. По сметката е по-малко, защото се удържат данъци и социално осигуряване.", "Сумата в договора е бруто."]
+    gekuendigt: ["Горе в края на долината има палатка. Тук Инес Ферейра съветва всички, които работят.", "Уволнението е валидно само на хартия с истински подпис. Извикано, по телефона или със съобщение – не важи.", "Имате ли уволнението писмено, с подпис?"]
+    gewitter: ["Гръмотевична буря! Всички работят по-дълго, за да не угасне огънят. Майке Ви вика.", "Записвайте всеки ден дата, начало, почивка и край. При извънредни часове запишете и кой Ви е помолил.", "Записвах часовете си всеки ден."]
+    eigene: ["Ден за заплата! Този път става дума за Вашите пари. Кнаузер се усмихва. Това не е добър знак.", "Ако липсва заплата, поискайте я писмено: със сума, лист с часовете и срок от две седмици.", "Моля, доплатете липсващата заплата до 26 април."]
+    ordner: ["Слънцето залязва. Шефката Ви маха и пак държи каменна плоча.", "Пазете договорите, фишовете и осигурителните документи, докато пенсията Ви бъде изяснена.", "Пазя фишовете си до пенсия."]
+ro:
+  kurz:
+    - "Întâi citiți, apoi semnați. Aveți voie să luați contractul acasă și să puneți întrebări."
+    - "Salariul și programul de lucru trebuie să le aveți în scris în prima zi de lucru, tot ce e important cel târziu după o lună."
+    - "Calculați-vă salariul pe oră. De la 1 ianuarie 2027, pentru aproape toți sunt obligatorii cel puțin 14,60 € brut."
+    - "Verificați în fiecare lună fluturașul de salariu: ore, salariu, rețineri, banii din cont."
+    - "Lipsește ceva? Întrebați repede și în scris, căci adesea aveți doar trei luni."
+  plus:
+    t-zeit: "O firmă bună se bucură când citiți atent: un astfel de om va citi atent și facturile și comenzile. Una sau două zile sunt ceva obișnuit. Întrebați direct: până când aveți nevoie de contract?"
+    t-monat: "De ce 13 împărțit la 3? Trei luni au 13 săptămâni. Cine calculează doar cu patru săptămâni obține un salariu pe oră care pare mai mare decât este."
+    t-urlaub: "În lege scrie 24 de zile. Legea este din 1963 și socotește încă șase zile de lucru pe săptămână. De aceea, cine lucrează cinci zile primește 20 de zile. Ambele înseamnă patru săptămâni."
+    t-pirat: "În reguli scria, de exemplu: la ora opt seara se sting luminile. Iar cine își pierde la lucru un picior sau un braț primește 800 de dolari din casă. Totuși, la pirați mai bine nu semnați."
+    t-steuer: "Das Steuer sau die Steuer? Das Steuer este volanul mașinii sau cârma vaporului. Die Steuer este impozitul și merge la stat. Un articol mic, o diferență mare."
+  spiel:
+    start: ["Ați găsit un post pe internet: „Muncă în aer liber, firmă veche de familie”. Firma chiar e veche: are 40.000 de ani. „Fels & Töchter” culege fructe de pădure, păzește focul și plătește cu scoici. Toți au un contract adevărat. Doar casierul Knauser mai socotește puțin ca pe vremuri. Citiți bine, numărați din nou și nu vă lăsați păcălit!"]
+    vertrag: ["Bun venit în Epoca de Piatră! Lângă foc stă șefa. Ține sub braț o tablă mare de piatră și în mână o daltă.", "Citiți în liniște orice contract înainte să semnați. Să cereți timp este absolut normal.", "Aș vrea întâi să citesc contractul în liniște."]
+    kleingedruckt: ["Citiți contractul. Unele cuvinte sunt mai lungi decât un mamut. Din fericire, în fața peșterii stă un specialist.", "Befristet înseamnă: contractul se termină de la sine. Ausschlussfrist înseamnă: salariul lipsă trebuie cerut repede, adesea în trei luni.", "Ce înseamnă acest cuvânt din contractul meu?"]
+    urlaub: ["Acum înțelegeți totul. Dar un număr din contract e ciudat. Mergeți la șefă.", "Cine lucrează cinci zile pe săptămână are cel puțin 20 de zile de concediu pe an. Mai puțin nu este valabil, chiar dacă scrie în contract.", "Puteți, vă rog, să schimbați zilele de concediu?"]
+    papiere: ["Ați citit, ați întrebat și ați semnat. Acum casierul mai are nevoie de ceva de la Dvs.", "După semnare, firma are nevoie de numărul fiscal, numărul de asigurări sociale, casa de sănătate și IBAN. Pașaportul și PIN-ul rămân mereu la Dvs.", "Pot să vă arăt pașaportul, dar nu pot să-l las aici."]
+    tomasz: ["În fundul peșterii, bucătarul stă lângă foc și se uită trist într-un săculeț.", "Reținerile normale sunt impozitele și asigurările sociale. Amenzile pentru mici ghinioane nu au ce căuta pe fluturaș, orele suplimentare da.", "Pe fluturașul meu lipsește ceva. Putem să ne uităm puțin?"]
+    hinnerk: ["Jos în vale, bătrânul Hinnerk stă lângă lac și ceartă apa. Apa nu ascultă.", "În contract salariul este brut. În cont ajunge mai puțin, pentru că se rețin impozitele și asigurările sociale.", "Suma din contract este brută."]
+    gekuendigt: ["Sus, la marginea văii, este un cort. Aici Ines Ferreira îi sfătuiește pe toți cei care lucrează.", "O concediere este valabilă doar pe hârtie, cu semnătură adevărată. Strigată, la telefon sau prin mesaj nu este valabilă.", "Aveți concedierea în scris, cu semnătură?"]
+    gewitter: ["Furtună cu fulgere! Toți lucrează mai mult, ca să nu se stingă focul. Meike vă strigă.", "Notați zilnic data, începutul, pauza și sfârșitul. La ore suplimentare notați și cine v-a rugat.", "Mi-am notat orele în fiecare zi."]
+    eigene: ["Zi de salariu! De data asta e vorba de banii Dvs. Knauser zâmbește. Nu e semn bun.", "Dacă lipsește salariu, cereți-l în scris: cu suma, fișa de pontaj și un termen de două săptămâni.", "Vă rog să plătiți salariul lipsă până la 26 aprilie."]
+    ordner: ["Soarele apune. Șefa vă face cu mâna și ține iar o tablă de piatră sub braț.", "Păstrați contractele, fluturașii și dovezile de asigurări sociale până când pensia Dvs. este clarificată.", "Îmi păstrez fluturașii până la pensie."]
+pl:
+  kurz:
+    - "Najpierw czytaj, potem podpisuj. Umowę można zabrać do domu i zadawać pytania."
+    - "Płacę i czas pracy trzeba dostać na piśmie pierwszego dnia pracy, wszystko, co ważne – najpóźniej po miesiącu."
+    - "Oblicz swoją stawkę godzinową. Od 1 stycznia 2027 r. prawie dla wszystkich obowiązuje co najmniej 14,60 € brutto."
+    - "Co miesiąc sprawdzaj pasek wypłaty: godziny, płacę, potrącenia, pieniądze na koncie."
+    - "Czegoś brakuje? Pytaj szybko i na piśmie, bo często masz tylko trzy miesiące."
+  plus:
+    t-zeit: "Dobra firma cieszy się, gdy ktoś czyta dokładnie: taka osoba później dokładnie przeczyta też rachunki i zamówienia. Dzień lub dwa to norma. Od razu zapytaj: do kiedy potrzebują Państwo umowy?"
+    t-monat: "Dlaczego 13 podzielić przez 3? Trzy miesiące mają 13 tygodni. Kto liczy po prostu cztery tygodnie, dostaje stawkę, która wygląda na wyższą, niż jest."
+    t-urlaub: "W ustawie są 24 dni. Pochodzi z 1963 roku i liczy jeszcze sześć dni pracy w tygodniu. Kto pracuje pięć dni, dostaje więc 20 dni. Jedno i drugie to cztery tygodnie."
+    t-pirat: "W regulaminie było na przykład: o ósmej wieczorem gasną światła. A kto przy pracy straci nogę lub rękę, dostaje 800 dolarów z kasy. U piratów lepiej mimo to nic nie podpisywać."
+    t-steuer: "Das Steuer czy die Steuer? Das Steuer to kierownica w aucie albo ster na statku. Die Steuer to podatek, dostaje go państwo. Mały rodzajnik, duża różnica."
+  spiel:
+    start: ["W internecie jest oferta: „Praca na świeżym powietrzu, stara firma rodzinna”. Firma naprawdę jest stara: ma 40 000 lat. „Fels & Töchter” zbiera jagody, pilnuje ognia i płaci muszlami. Wszyscy mają prawdziwą umowę. Tylko płatnik Knauser liczy jeszcze trochę po staremu. Czytaj uważnie, przeliczaj i nie daj się nabrać!"]
+    vertrag: ["Witamy w epoce kamienia! Przy ogniu stoi szefowa. Pod pachą ma wielką kamienną tablicę, a w ręce dłuto.", "Każdą umowę przeczytaj spokojnie, zanim ją podpiszesz. Prośba o czas jest zupełnie normalna.", "Chciałbym / Chciałabym najpierw spokojnie przeczytać umowę."]
+    kleingedruckt: ["Czytasz umowę. Niektóre słowa są dłuższe niż mamut. Na szczęście przed jaskinią siedzi fachowiec.", "Befristet znaczy: umowa kończy się sama. Ausschlussfrist znaczy: brakującej płacy trzeba żądać szybko, często w trzy miesiące.", "Co znaczy to słowo w mojej umowie?"]
+    urlaub: ["Teraz rozumiesz wszystko. Ale jedna liczba w umowie jest dziwna. Idź do szefowej.", "Kto pracuje pięć dni w tygodniu, ma co najmniej 20 dni urlopu w roku. Mniej jest nieważne, nawet jeśli tak stoi w umowie.", "Czy mogą Państwo zmienić liczbę dni urlopu?"]
+    papiere: ["Umowa przeczytana, pytania zadane, podpis złożony. Teraz płatnik czegoś jeszcze od Ciebie potrzebuje.", "Po podpisaniu firma potrzebuje numeru podatkowego, numeru ubezpieczenia społecznego, kasy chorych i IBAN. Paszport i PIN zawsze zostają u Ciebie.", "Paszport mogę pokazać, ale nie mogę go tu zostawić."]
+    tomasz: ["W głębi jaskini kucharz siedzi przy ogniu i smutno patrzy do małego woreczka.", "Normalne potrącenia to podatki i ubezpieczenie społeczne. Kary za drobne wpadki nie należą do rozliczenia, nadgodziny tak.", "W moim rozliczeniu czegoś brakuje. Możemy krótko spojrzeć?"]
+    hinnerk: ["Na dole w dolinie stary Hinnerk siedzi nad jeziorem i kłóci się z wodą. Woda nie słucha.", "W umowie płaca jest brutto. Na koncie jest mniej, bo odchodzą podatki i ubezpieczenie społeczne.", "Kwota w umowie jest brutto."]
+    gekuendigt: ["Na górze, na skraju doliny, stoi namiot. Ines Ferreira doradza tu wszystkim, którzy pracują.", "Wypowiedzenie jest ważne tylko na papierze z prawdziwym podpisem. Wykrzyczane, przez telefon lub w wiadomości jest nieważne.", "Czy ma Pan / Pani wypowiedzenie na piśmie, z podpisem?"]
+    gewitter: ["Burza! Wszyscy pracują dłużej, żeby ogień nie zgasł. Meike Cię woła.", "Codziennie zapisuj datę, początek, przerwę i koniec. Przy nadgodzinach zanotuj też, kto o nie prosił.", "Codziennie zapisywałem / zapisywałam swoje godziny."]
+    eigene: ["Dzień wypłaty! Tym razem chodzi o Twoje pieniądze. Knauser się uśmiecha. To nie jest dobry znak.", "Jeśli brakuje płacy, zażądaj jej na piśmie: z kwotą, kartą godzin i terminem dwóch tygodni.", "Proszę dopłacić brakującą płacę do 26 kwietnia."]
+    ordner: ["Słońce zachodzi. Szefowa macha i znów ma pod pachą kamienną tablicę.", "Przechowuj umowy, paski wypłat i dokumenty ubezpieczenia społecznego, aż Twoja emerytura będzie wyjaśniona.", "Paski wypłat przechowuję do emerytury."]
+ku:
+  kurz:
+    - "Pêşî bixwînin, paşê îmze bikin. Hûn dikarin peymanê bibin malê û pirsan bikin."
+    - "Meaş û dema kar divê hûn di roja yekem a kar de bi nivîskî bistînin, her tiştê girîng herî dereng piştî mehekê."
+    - "Heqdestê xwe yê saetê hesab bikin. Ji 1ê Çileya 2027an ve hema ji bo her kesî herî kêm 14,60 € brut mecbûrî ye."
+    - "Her meh bordroya meaşê kontrol bikin: saet, meaş, birrîn, pereyê di hesabê de."
+    - "Tiştek kêm e? Zû û bi nivîskî bipirsin, ji ber ku gelek caran tenê sê meh dema we heye."
+  plus:
+    t-zeit: "Şîrketeke baş kêfxweş dibe dema ku hûn bi baldarî dixwînin: Kesekî wisa paşê fatûre û sîparîşan jî bi baldarî dixwîne. Rojek an du roj asayî ye. Yekser bipirsin: Heta kengî peyman ji we re lazim e?"
+    t-monat: "Çima 13 parve 3? Di sê mehan de 13 hefte hene. Yê ku tenê bi çar hefteyan hesab dike, heqdestekî saetê dibîne ku ji rastiyê bilindtir xuya dike."
+    t-urlaub: "Di qanûnê de 24 roj dinivîse. Qanûn ji sala 1963an e û hîn bi şeş rojên kar di hefteyê de hesab dike. Ji ber vê yekê yê ku pênc rojan dixebite 20 roj distîne. Herdu jî çar hefte ne."
+    t-pirat: "Di rêzikan de mînak wisa hebû: Êvarê saet di heştan de çira vedimirin. Û yê ku di kar de lingekî an destekî xwe winda bike, 800 dolar ji sindoqê distîne. Dîsa jî li ba korsanan îmze nekin."
+    t-steuer: "Das Steuer an die Steuer? Das Steuer direksiyona erebeyê an sukana keştiyê ye. Die Steuer bac e û diçe dewletê. Artîkeleke biçûk, ferqeke mezin."
+  spiel:
+    start: ["We li ser înternetê karek dît: “Kar li hewaya vekirî, şîrketeke malbatî ya kevn.” Şîrket bi rastî kevn e: 40.000 salî ye. “Fels & Töchter” fêkiyên daristanê dicivîne, agir diparêze û bi sedefan meaş dide. Peymaneke rast a her kesî heye. Tenê berpirsê pereyan Knauser hîn hinekî wek berê hesab dike. Baş bixwînin, ji nû ve bijmêrin û nehêlin ku we bixapînin!"]
+    vertrag: ["Bi xêr hatin Serdema Kevirî! Serokê şîrketê, jinek, li ber agir radiweste. Di bin milê wê de kevirekî mezin ê nivîsandî û di destê wê de îskeneyek heye.", "Her peymanê berî îmzekirinê bi aramî bixwînin. Daxwaza demê tiştekî pir normal e.", "Ez dixwazim pêşî peymanê bi aramî bixwînim."]
+    kleingedruckt: ["Hûn peymanê dixwînin. Hin peyv ji mamûtekî dirêjtir in. Baş e ku li ber şikeftê pisporek rûniştiye.", "Befristet tê wateya: Peyman bi xwe diqede. Ausschlussfrist tê wateya: Divê hûn meaşê kêm zû bixwazin, gelek caran di sê mehan de.", "Ev peyv di peymana min de tê çi wateyê?"]
+    urlaub: ["Niha hûn her tiştî fêm dikin. Lê hejmarek di peymanê de ecêb e. Biçin ba serokê.", "Yê ku heftê pênc rojan dixebite, salê herî kêm 20 roj betlane distîne. Kêmtir ne derbasdar e, heta ku di peymanê de binivîse jî.", "Ji kerema xwe hûn dikarin rojên betlaneyê biguherînin?"]
+    papiere: ["We xwend, pirsî û îmze kir. Niha ji berpirsê pereyan re hîn tiştek ji we lazim e.", "Piştî îmzeyê ji şîrketê re hejmara bacê, hejmara sîgorteya civakî, sîgorteya tenduristiyê û IBAN lazim in. Pasaport û PIN her tim li ba we dimînin.", "Ez dikarim pasaporta xwe nîşan bidim, lê nikarim li vir bihêlim."]
+    tomasz: ["Li kûrahiya şikeftê aşpêj li ber agir rûniştiye û bi xemgînî li kîsikekî biçûk dinêre.", "Birrînên normal bac û sîgorteya civakî ne. Cezayên ji bo xeletiyên biçûk nakevin bordroyê, lê saetên zêde dikevin.", "Di bordroya min de tiştek kêm e. Em dikarin kurt lê binêrin?"]
+    hinnerk: ["Li jêr di geliyê de Hinnerkê kal li ber golê rûniştiye û bi avê re şer dike. Av guh nade.", "Di peymanê de meaş brut e. Di hesabê de kêmtir e, ji ber ku bac û sîgorteya civakî tên birrîn.", "Mîqdara di peymanê de brut e."]
+    gekuendigt: ["Li jor, li qeraxa geliyê, konek heye. Li vir Ines Ferreira şêwirê dide her kesê ku dixebite.", "Derxistina ji kar tenê li ser kaxezê û bi îmzeya rastîn derbasdar e. Bi qîrînê, bi telefonê an bi peyamê ne derbasdar e.", "Gelo derxistina ji kar bi nivîskî û bi îmze li ba we heye?"]
+    gewitter: ["Bahoz û birûsk! Her kes dirêjtir dixebite, da ku agir netemire. Meike gazî we dike.", "Her roj dîrok, destpêk, navber û dawiyê binivîsin. Di saetên zêde de kî ji we xwestiye jî binivîsin.", "Min her roj saetên xwe nivîsandin."]
+    eigene: ["Roja meaşê! Vê carê mijar pereyê we ye. Knauser dikene. Ev ne nîşaneke baş e.", "Ger meaş kêm be, bi nivîskî bixwazin: bi mîqdar, kaxeza saetan û demeke du hefteyan.", "Ji kerema xwe meaşê kêm heta 26ê Nîsanê bidin."]
+    ordner: ["Roj diçe ava. Serok destê xwe ji we re dihejîne û dîsa kevirekî nivîsandî di bin milê wê de ye.", "Peyman, bordro û belgeyên sîgorteya civakî biparêzin heta ku teqawidiya we zelal bibe.", "Ez bordroyên xwe heta teqawidiyê diparêzim."]

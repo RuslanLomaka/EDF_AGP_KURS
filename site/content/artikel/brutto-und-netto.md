@@ -267,7 +267,7 @@ Außerdem:
 - **Vom Stundenlohn zum Monat:** Stundenlohn × Stunden pro Woche × 4,33. Beispiel: 16\ € × 40 × 4,33 = rund 2.770\ € brutto. [Warum 4,33?]{#t-wochen .plus art="wissen" text="Ein Jahr hat 52 Wochen und 12 Monate. 52 geteilt durch 12 ist 4,33. Wer nur mal vier rechnet, vergisst vier Wochen im Jahr."}
 - **Der Mindestlohn** ist auch brutto: 13,90\ € pro Stunde im Jahr 2026 und **14,60\ € ab 1.\ Januar 2027**.
 - **Jobs mit dem Netto vergleichen**, nicht mit dem Brutto.
-- **Gehaltsabrechnung prüfen:** Dort stehen das Brutto, jeder einzelne Abzug und das Netto (siehe [Die Gehaltsabrechnung lesen](#abrechnung)).
+- **Gehaltsabrechnung prüfen:** Dort stehen das Brutto, jeder einzelne Abzug und das Netto (siehe [Die Gehaltsabrechnung lesen](#abrechnung)). Wie Sie sie in fünf Minuten prüfen, steht in der Lektion [Arbeitsvertrag und Lohnabrechnung](/artikel/arbeitsvertrag-und-lohnabrechnung/#pruefen).
 :::
 
 ::: achtung

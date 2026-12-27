@@ -383,7 +383,7 @@ Viele Firmen machen das erste Gespräch **per Video** oder **am Telefon**. Berei
 - **Danke sagen:** Eine kurze E-Mail am selben oder am nächsten Tag ist nicht Pflicht, aber ein guter Eindruck.
 - **Warten:** Hat die Firma einen Termin genannt? Dann warten Sie bis dahin. Kommt danach etwa **eine Woche** lang keine Antwort, rufen Sie freundlich an.
 - **Bei einer Absage** [**Ab**·sa·ge]{.aussprache}: Nicht persönlich nehmen – oft hatten mehrere Menschen gute Chancen. Sie dürfen höflich fragen, was Sie besser machen können. Jedes Gespräch ist Übung für das nächste.
-- **Bei einer Zusage:** Lesen Sie den **Arbeitsvertrag** in Ruhe, bevor Sie unterschreiben. Bekommen Sie Geld von der Agentur für Arbeit oder vom Jobcenter? Dann melden Sie die neue Arbeit **sofort** dort.
+- **Bei einer Zusage:** Lesen Sie den **Arbeitsvertrag** in Ruhe, bevor Sie unterschreiben. Worauf Sie achten müssen, steht in der Lektion [Arbeitsvertrag und Lohnabrechnung](/artikel/arbeitsvertrag-und-lohnabrechnung/#genau-lesen). Bekommen Sie Geld von der Agentur für Arbeit oder vom Jobcenter? Dann melden Sie die neue Arbeit **sofort** dort.
 
 **Eine Danke-E-Mail** können Sie so schreiben (ändern Sie Namen, Stelle und Datum):
 
