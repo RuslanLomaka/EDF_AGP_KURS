@@ -27,7 +27,7 @@
     .toString(16).padStart(2, '0')).join('');
 
   const figurenLager = new Map();
-  // ---- creatures and hats of the fairy tale: aussehen may hold wesen (drache, geist, irrlicht, roboter, yeti, papagei), hut (helm, spitz, krone, kapitaen), troll
+  // ---- creatures and hats of the fairy tale: aussehen may hold wesen (drache, geist, irrlicht, roboter, yeti, papagei), hut (helm, spitz, krone, kapitaen, cowboy), troll
   /** Filled ellipse with hard pixel edges. */
   const oval = (g, cx, cy, rx, ry, f) => { g.fillStyle = f; for (let y = Math.ceil(cy - ry); y <= cy + ry; y++) { const b = rx * Math.sqrt(Math.max(0, 1 - ((y - cy) / ry) ** 2)); g.fillRect(Math.round(cx - b), y, Math.max(1, Math.round(2 * b)), 1); } };
   const WESEN = {
@@ -100,6 +100,9 @@
     } else if (a.hut === 'kapitaen') {  // hat of a pirate captain
       if (gross) { p(3, 8, 42, 6, '#1f2430'); p(8, 4, 32, 5, '#1f2430'); p(15, 0, 18, 5, '#1f2430'); p(3, 13, 42, 2, '#ffd34d'); p(21, 3, 6, 4, '#ffffff'); p(22, 7, 4, 2, '#ffffff'); p(22, 4, 1, 2, '#1f2430'); p(25, 4, 1, 2, '#1f2430'); }
       else { p(0, 2, 16, 2, '#1f2430'); p(2, 0, 12, 2, '#1f2430'); p(4, -3, 8, 3, '#1f2430'); p(0, 4, 16, 1, '#ffd34d'); p(7, -1, 2, 2, '#ffffff'); }
+    } else if (a.hut === 'cowboy') {
+      if (gross) { p(3, 10, 42, 4, '#7a4a26'); p(3, 8, 5, 3, '#7a4a26'); p(40, 8, 5, 3, '#7a4a26'); p(13, 2, 22, 9, '#94602f'); p(15, 0, 7, 3, '#94602f'); p(26, 0, 7, 3, '#94602f'); p(13, 8, 22, 2, '#3a2418'); p(22, 7, 4, 4, '#ffd34d'); }
+      else { p(-1, 3, 18, 2, '#7a4a26'); p(-1, 2, 2, 1, '#7a4a26'); p(15, 2, 2, 1, '#7a4a26'); p(4, -2, 8, 5, '#94602f'); p(5, -3, 2, 1, '#94602f'); p(9, -3, 2, 1, '#94602f'); p(4, 1, 8, 1, '#3a2418'); p(7, 1, 2, 1, '#ffd34d'); }
     } else if (a.hut === 'krone') {
       if (gross) { p(14, 3, 20, 5, '#ffd34d'); [14, 20, 26, 32].forEach(x => p(x, 0, 3, 4, '#ffd34d')); p(14, 7, 20, 1, '#d99a00'); p(18, 4, 2, 2, '#d92d20'); p(27, 4, 2, 2, '#2563eb'); }
       else { p(4, -2, 8, 3, '#ffd34d'); p(4, -4, 1, 2, '#ffd34d'); p(7, -4, 2, 2, '#ffd34d'); p(11, -4, 1, 2, '#ffd34d'); p(6, -1, 1, 1, '#d92d20'); p(9, -1, 1, 1, '#2563eb'); }
@@ -284,6 +287,7 @@
     fruehling: { gras: ['#93c973', '#b4e08f', '#73ad58'], baum: ['#e58fb4', '#f4b3cd', '#ffdce9'] },
     sommer: { gras: ['#79b45f', '#8fc873', '#5f9a4a'], baum: ['#3f7a34', '#4f9a42', '#6cc25c'] },
     herbst: { gras: ['#a9a653', '#c4bd69', '#8c873d'], baum: ['#b4481c', '#d9741f', '#f2a93b'] },
+    wueste: { gras: ['#e3b778', '#f0cd97', '#c99a58'], baum: ['#8a7a3a', '#a39247', '#c2b063'] },
   };
 
   /** Draws every tile of a place once into one big picture. ort: karte (rows of characters, see KACHELN in build.py),
@@ -533,6 +537,9 @@
           p(4, 4, 8, 7, '#e8762c'); p(6, 2, 4, 8, '#ffb03a'); p(7, 5, 2, 5, '#fff0b8'); p(0, -6, 1, 19, '#6b4a2f'); p(15, -6, 1, 19, '#6b4a2f'); p(0, -7, 16, 2, '#8b5e3c'); p(4, -4, 8, 6, '#3e4354'); p(4, -4, 8, 1, '#c98f56'); p(7, -6, 2, 2, '#565c6e');
         } else if (z === '&') {  // skull of a mammoth with its tusks
           p(4, 2, 8, 9, '#e9dcc0'); p(5, 0, 6, 3, '#f5ecd8'); p(5, 5, 2, 2, '#4a382f'); p(9, 5, 2, 2, '#4a382f'); p(7, 9, 2, 4, '#cbb994'); [[2, 9], [1, 11], [0, 13], [-1, 11], [-2, 8]].forEach(([a, c2]) => { p(a, c2, 3, 2, '#f5ecd8'); p(13 - a, c2, 3, 2, '#f5ecd8'); });
+        } else if (z === '$') {  // cactus
+          p(2, 14, 12, 2, 'rgba(36,28,51,0.2)'); p(6, -9, 5, 24, '#3f8a4a'); p(1, -1, 3, 7, '#3f8a4a'); p(1, 4, 6, 3, '#3f8a4a'); p(13, -5, 3, 8, '#3f8a4a'); p(10, 1, 6, 3, '#3f8a4a');
+          p(7, -8, 1, 22, '#6dbb6a'); p(2, 0, 1, 5, '#6dbb6a'); p(14, -4, 1, 5, '#6dbb6a'); p(10, -8, 1, 22, '#2f6b3a'); [[8, -5], [9, 1], [8, 7], [9, 11]].forEach(([a, c2]) => p(a, c2, 1, 1, '#f3f7d8')); p(6, -11, 5, 2, '#e85d8a'); p(8, -12, 1, 1, '#ffd34d');
         } else if (z === '@') {  // boulder
           p(2, 4, 12, 11, '#9a9384'); p(4, 1, 8, 4, '#aaa292'); p(1, 8, 14, 7, '#8d8677'); p(5, 2, 4, 1, '#c9c2b2'); p(3, 6, 3, 1, '#b8b0a0'); p(9, 10, 5, 1, '#6f695c'); p(1, 14, 14, 1, '#6f695c');
         } else if (z === '1') {  // film camera on three legs

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Der Weg vor dem Arbeitsgericht in vier Schritten. 1: Die Kündigung kommt an. 2: Klage beim Arbeitsgericht, innerhalb von 3 Wochen. 3: Die Güteverhandlung, ein erstes Gespräch beim Gericht. 4: Einigung (Vergleich) oder ein zweiter Termin mit Urteil.</title>
+<rect width="400" height="400" fill="#ffffff"/>
+<text x="200" y="32" font-size="20" fill="#1f4e79" text-anchor="middle" font-weight="700">Der Weg vor dem Arbeitsgericht</text>
+<path d="M44 80 V318" stroke="#c5d3e0" stroke-width="6" stroke-linecap="round"/>
+<g font-weight="700" font-size="19" fill="#fff" text-anchor="middle">
+<circle cx="44" cy="80" r="19" fill="#1f4e79"/><text x="44" y="87">1</text>
+<circle cx="44" cy="158" r="19" fill="#c62828"/><text x="44" y="165">2</text>
+<circle cx="44" cy="238" r="19" fill="#1f4e79"/><text x="44" y="245">3</text>
+<circle cx="44" cy="318" r="19" fill="#2e7d32"/><text x="44" y="325">4</text></g>
+<g font-size="18" font-weight="700" fill="#24303c"><text x="78" y="76">Die Kündigung kommt an</text><text x="78" y="154">Klage beim Gericht</text><text x="78" y="234">Güteverhandlung</text></g>
+<g font-size="15.5" fill="#4a5663"><text x="78" y="97">Datum aufschreiben!</text><text x="78" y="255">ein erstes Gespräch</text></g>
+<text x="78" y="175" font-size="15.5" fill="#c62828" font-weight="700">innerhalb von 3 Wochen</text>
+<g fill="none" stroke="#1f4e79" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"><path d="M322 62 h46 v32 h-46 z M322 62 l23 18 l23 -18"/><path d="M345 138 v36 M328 146 h34 M333 176 h24 M328 146 l-8 16 h16 z M362 146 l-8 16 h16 z"/><path d="M322 246 v-9 a8 8 0 0 1 16 0 v9 M352 246 v-9 a8 8 0 0 1 16 0 v9"/></g>
+<circle cx="330" cy="221" r="6" fill="#1f4e79"/><circle cx="360" cy="221" r="6" fill="#1f4e79"/>
+<rect x="76" y="290" width="126" height="64" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2.5"/><rect x="258" y="290" width="126" height="64" rx="10" fill="#eef3f8" stroke="#1f4e79" stroke-width="2.5"/>
+<g text-anchor="middle" fill="#24303c"><text x="139" y="317" font-size="17" font-weight="700">Einigung</text><text x="139" y="339" font-size="15">„Vergleich“</text><text x="321" y="317" font-size="17" font-weight="700">2. Termin</text><text x="321" y="339" font-size="15">mit Urteil</text><text x="230" y="327" font-size="15">oder</text><text x="200" y="384" font-size="15">Viele Verfahren enden mit einer Einigung.</text></g>
+</svg>

@@ -1,0 +1,390 @@
+# The game "Duell um zwölf" in the lesson kuendigungsschutz (```abenteuer block): a Wild West theme park whose boss dismisses the player.
+# Main kind of play: dice (art: wuerfeln), first a rehearsal, then the duel at noon at the labour court. Hard on purpose.
+# All people are invented. Translations of auftrag, merke and satz: kuendigungsschutz.sprachen.yaml.
+titel: "Duell um zwölf"
+einleitung: "Der Westernpark „Zum Rostigen Kaktus“ liegt mitten in der Heide. Der Sand kommt mit dem Lkw, die Kakteen sind aus Plastik. Seit zwei Jahren arbeiten Sie hier an der Kasse. Der Parkchef Gustav Goldzahn trägt einen Sheriffstern und nimmt ihn auch nachts nicht ab. Heute früh lag ein Brief in Ihrem Spind: „Sie sind gekündigt. Diese Stadt ist zu klein für uns beide.“ Mit Unterschrift. Das wird ein langer Tag!"
+wuerfel:
+  kekse: 2
+  rucksack:
+    brief: {name: "Kündigungsbrief mit Datum", bild: brief}
+    vertrag: {name: "Arbeitsvertrag", bild: ordner}
+    anzeige: {name: "Stellenanzeige vom Park", bild: buch}
+    foto: {name: "Foto vom ganzen Team", bild: gruppe}
+ende:
+  titel: "Die Sonne geht unter. Im Sand sieht man Ihre Spuren."
+  ort: "im Westernpark"
+  alle: "Sie haben alle Geheimnisse gefunden. Der größte Kaktus gehört jetzt Ihnen. Bitte vorsichtig tragen."
+  enden:
+    - {titel: "Das Ende im Sonnenuntergang", szene: duell, punkte: 2, geholfen: 3, text: "Die Kündigung ist vom Tisch. Am Eingang wartet das ganze Team: Konstantin macht Fotos, Nilufar spielt Klavier, und Frau Brandl verteilt Brokkoli.\nGustav Goldzahn gibt Ihnen die Hand. „Die Stadt ist groß genug“, sagt er leise. Er hat gezählt: elf Leute und ein bisschen Platz.", tipp: "Mehr geht nicht. Dieses Ende sehen nur wenige."}
+    - {titel: "Das Ende mit Hut", szene: duell, punkte: 2, text: "Sie einigen sich vor Gericht: Die Kündigung ist vom Tisch, und Sie arbeiten weiter an der Kasse. Gustav Goldzahn nimmt vor Ihnen den Hut ab.\nDarunter ist noch ein kleiner Hut. Das haben alle vermutet.", tipp: "Es gibt ein noch schöneres Ende. Dafür müssen Sie unterwegs drei Leuten helfen."}
+    - {titel: "Das Ende mit Abfindung", szene: duell, punkte: 1, text: "Heute gibt es keine klare Antwort. Sie nehmen den Vorschlag mit und lassen ihn prüfen. Eine Woche später steht der Vergleich: Der Job endet, Sie bekommen eine Abfindung und ein gutes Zeugnis.\nIn der nächsten Stelle gibt es keinen Sheriff. Nur eine Kaffeemaschine, die schießt.", tipp: "Es gibt noch andere Enden. Lesen Sie die Abschnitte 3, 4 und 7 noch einmal, und spielen Sie neu."}
+    - {titel: "Das Ende im Staub", text: "Die Argumente haben heute nicht gereicht. Die Richterin gibt einen zweiten Termin, und Sie holen sich eine Anwältin für Arbeitsrecht.\n„Das hätte ich gleich tun sollen“, sagen Sie. Der Büschel aus Gras rollt vorbei und nickt.", tipp: "Aufgeben müssen Sie nicht. Es gibt noch drei andere Enden."}
+stufen:
+  - {ab: 0, name: "Greenhorn", text: "So heißen im Western alle, die neu sind. Auch der Sheriff war einmal eins."}
+  - {ab: 6, name: "Reiter", text: "Sie sitzen fest im Sattel. Nur beim Zählen wackelt es noch."}
+  - {ab: 11, name: "Hilfssheriff", text: "6 Monate, mehr als 10, 3 Wochen: Die Zahlen sitzen."}
+  - {ab: 15, name: "Legende", text: "Man wird Lieder über Sie singen. Nilufar übt schon den Refrain: „Drei Wochen, drei Wochen!“"}
+helden:
+  - {name: "Lucía Herrera", vorname: "Lucía", anrede: "Frau Herrera", kraft: {mut: 2, geduld: 2, ordnung: 2}, aussehen: {haut: "#d9a67c", haar: "#3a2430", frisur: lang, hut: cowboy, hemd: "#0f766e", hose: "#2f3550"}}
+  - {name: "Tobias Renner", vorname: "Tobias", anrede: "Herr Renner", kraft: {mut: 1, geduld: 2, ordnung: 3}, aussehen: {haut: "#f6d5bb", haar: "#b5502c", frisur: kurz, bart: true, hut: cowboy, hemd: "#b91c1c", hose: "#39406b"}}
+  - {name: "Yasmin Haddad", vorname: "Yasmin", anrede: "Frau Haddad", kraft: {mut: 3, geduld: 2, ordnung: 1}, aussehen: {haut: "#e0b08a", haar: "#5b3a86", frisur: tuch, hemd: "#d97706", hose: "#3e4354"}}
+  - {name: "Samuel Boateng", vorname: "Samuel", anrede: "Herr Boateng", kraft: {mut: 2, geduld: 3, ordnung: 1}, aussehen: {haut: "#6b4327", haar: "#17131c", frisur: locken, hut: cowboy, hemd: "#2563eb", hose: "#4a3527"}}
+orte:
+  strasse:
+    titel: "Die Hauptstraße im Westernpark"
+    wann: "Dienstag, 2. März, 9 Uhr"
+    jahreszeit: wueste
+    start: [9, 9]
+    farben: {fassade: "#a8703f"}
+    karte:
+      - "XXXXXXXXXXXXXXXXXXXX"
+      - "EfEdEfEEfEEdEfEEfEfE"
+      - "oooooooooooooooooooo"
+      - "gggggggggggggggggggg"
+      - "gg$ggggggggggggggggg"
+      - "gggggggggggggggggggg"
+      - "hhhhhhhhhhhhhhhhhhhh"
+      - "gggggggggggggggggggg"
+      - "g$ggg@ggggggg+ggg$gg"
+      - "gggggggggggggggggggg"
+      - "gg$ggggggggggg$ggggg"
+      - "zzzzzzzzzzzzzzzzzzzz"
+  saloon:
+    titel: "Der Saloon"
+    wann: "Am Mittag"
+    start: [9, 7]
+    farben: {mauer: "#4a2f24", wand: "#b98050", boden: "#8f5d38"}
+    karte:
+      - "####################"
+      - "#WFWWUWWWWNWWWWFWWW#"
+      - "#ccccc........RR..P#"
+      - "#..................#"
+      - "#..................#"
+      - "#.....tt......tt...#"
+      - "#O.................#"
+      - "#..................#"
+      - "#########D##########"
+  wagen:
+    titel: "Ihr Wohnwagen hinter dem Park"
+    wann: "Montag, 22. März, am Abend"
+    start: [7, 7]
+    farben: {mauer: "#5e7f43", wand: "#f0d9a8", boden: "#c98f56"}
+    karte:
+      - "################"
+      - "#WFWWWWFWWWUWFW#"
+      - "#B...R....KKQ..#"
+      - "#..............#"
+      - "#..............#"
+      - "#......t.......#"
+      - "#P............O#"
+      - "#..............#"
+      - "#######D########"
+  gericht:
+    titel: "Das Arbeitsgericht"
+    wann: "Dienstag, 23. März"
+    start: [9, 8]
+    farben: {mauer: "#3e4354", wand: "#d8cdb8", boden: "#b89b78"}
+    karte:
+      - "####################"
+      - "#WFWWUWWWWWWWNWFWWW#"
+      - "#RR....tttttt....RR#"
+      - "#..................#"
+      - "#..................#"
+      - "#..................#"
+      - "#P................P#"
+      - "#V.....tt..tt......#"
+      - "#..................#"
+      - "#########D##########"
+personen:
+  - {id: rosalie, name: "Rosalie Hufnagl", rolle: "Schmiedin, seit 17 Jahren im Park", ort: strasse, steht: [5, 4], treff: [6, 4], blick: rechts, aussehen: {haut: "#f0c8a8", haar: "#8a8f98", frisur: dutt, hemd: "#7c2d12", hose: "#3e4354"}, nebenbei: ["„Unsere Pferde sind aus Holz“, sagt Rosalie. „Die Hufeisen mache ich trotzdem. Man weiß ja nie.“"]}
+  - {id: jurek, name: "Jurek Malinowski", rolle: "bedient die Windmaschine", ort: strasse, steht: [14, 5], treff: [13, 5], blick: links, aussehen: {haut: "#f3cdb4", haar: "#d8a441", frisur: locken, hemd: "#0ea5e9", hose: "#4a3527"}, nebenbei: ["„Ich mache hier den Wind“, sagt Jurek. „Eine Stunde am Tag weht er allein. Dann habe ich Pause.“"]}
+  - {id: kwabena, name: "Kwabena Asante", rolle: "Chef der Postkutsche", ort: strasse, steht: [10, 4], treff: [10, 5], blick: unten, aussehen: {haut: "#6b4327", haar: "#17131c", frisur: kurz, hut: cowboy, hemd: "#f1f5f9", hose: "#1f2937"}, nebenbei: ["„Meine Kutsche fährt immer im Kreis“, sagt Kwabena. „Verspätung ist da schwer zu messen.“"]}
+  - {id: konstantin, name: "Konstantin Weiß", rolle: "Fotograf", ort: strasse, steht: [16, 7], treff: [15, 7], blick: links, aussehen: {haut: "#f6d5bb", haar: "#374151", frisur: kurz, brille: true, hemd: "#475569", hose: "#1f2937", jacke: "#334155"}, nebenbei: ["„Bitte nicht lächeln!“, sagt Konstantin. „Im Wilden Westen hat niemand gelächelt. Die Zähne waren schuld.“"]}
+  - {id: moritz, name: "Moritz Engel", rolle: "Barkeeper im Saloon", ort: saloon, steht: [4, 3], treff: [5, 3], blick: rechts, aussehen: {haut: "#f1cbaa", haar: "#6b3a24", frisur: kurz, bart: true, hemd: "#f8fafc", hose: "#1f2937", jacke: "#7f1d1d"}, nebenbei: ["„Whisky haben wir nicht“, sagt Moritz. „Aber Apfelsaft. Wenn Sie ihn böse trinken, merkt es niemand.“"]}
+  - {id: karacho, name: "Lady Karacho", rolle: "Star der Stunt-Show", ort: saloon, steht: [14, 4], treff: [13, 4], blick: links, aussehen: {haut: "#c68a5f", haar: "#7f1d1d", frisur: locken, hut: cowboy, hemd: "#db2777", hose: "#1f2937"}, nebenbei: ["„Ich falle achtmal am Tag vom Dach“, sagt Lady Karacho. „Im Urlaub falle ich nur vom Sofa.“"]}
+  - {id: nilufar, name: "Nilufar Rahmati", rolle: "spielt Klavier", ort: saloon, steht: [10, 4], treff: [9, 4], blick: links, aussehen: {haut: "#dfb08a", haar: "#1f1a24", frisur: dutt, hemd: "#6d28d9", hose: "#312e81"}, nebenbei: ["„Wenn die Tür aufgeht, muss ich sofort aufhören zu spielen“, sagt Nilufar. „Darum habe ich noch nie ein Lied zu Ende gespielt.“"]}
+  - {id: bao, name: "Bao Le", rolle: "Freund und Nachbar", ort: wagen, steht: [4, 4], treff: [5, 4], blick: rechts, aussehen: {haut: "#eec39a", haar: "#1b1720", frisur: kurz, hemd: "#16a34a", hose: "#334155"}, nebenbei: ["„Mein Wohnwagen steht auf drei Rädern“, sagt Bao. „Das vierte ist im Urlaub.“"]}
+  - {id: brandl, name: "Frau Brandl", rolle: "Nachbarin mit sehr großem Garten", ort: wagen, steht: [11, 4], treff: [10, 4], blick: links, aussehen: {haut: "#f3cdb4", haar: "#e5e7eb", frisur: locken, brille: true, hemd: "#65a30d", hose: "#475569"}, nebenbei: ["„Dieses Jahr habe ich nur 90 Brokkoli“, seufzt Frau Brandl. „Ein schlechtes Jahr.“"]}
+  - {id: soenmez, name: "Meryem Sönmez", rolle: "arbeitet in der Rechtsantragstelle", ort: gericht, steht: [4, 4], treff: [5, 4], blick: rechts, aussehen: {haut: "#e2b48c", haar: "#2b2230", frisur: lang, brille: true, hemd: "#0f766e", hose: "#1f2937"}, nebenbei: ["„Ich schreibe jeden Tag sechs Klagen“, sagt Frau Sönmez. „Zu Hause beschwere ich mich nie. Das ist mein Feierabend.“"]}
+  - {id: wachmann, name: "Xaver Brandl", rolle: "passt am Eingang auf", ort: gericht, steht: [14, 7], treff: [14, 6], blick: oben, aussehen: {haut: "#f3cdb4", haar: "#c2703d", frisur: kurz, hemd: "#1d4ed8", hose: "#1e293b"}, nebenbei: ["„Cowboyhüte sind erlaubt“, sagt Xaver. „Lassos nicht. Fragen Sie nicht, warum es diese Regel gibt.“"]}
+  - {id: goldzahn, name: "Gustav Goldzahn", rolle: "Parkchef, hält sich für einen Sheriff", ort: gericht, steht: [12, 5], treff: [11, 5], blick: links, aussehen: {haut: "#f1c9a5", haar: "#4b3a2f", frisur: kurz, bart: true, hut: cowboy, hemd: "#fbbf24", hose: "#3a2418", jacke: "#5b3a24"}, nebenbei: ["„Mein Stern ist echt“, sagt Goldzahn. „Echtes Plastik.“"]}
+nebenaufgaben:
+  - id: linse
+    von: konstantin
+    titel: "Die Lupe des Fotografen"
+    bitte: "„Meine Lupe ist weg!“, ruft Konstantin. „Ohne sie sehe ich nicht, ob jemand heimlich gelächelt hat. Suchen Sie mit?“"
+    wartet: "„Sie ist rund, aus Glas und sehr durchsichtig. Das macht es schwer.“"
+    ding: "Eine Lupe"
+    bild: lupe
+    bei: [3, 8]
+    fund: "Die Lupe liegt im Sand. Eine Ameise steht dahinter und sieht aus wie ein Pferd. Bringen Sie die Lupe zu Konstantin."
+    dank: "„Danke!“ Konstantin schaut auf sein letztes Bild. „Da! Rosalie hat 2019 gelächelt. Ich wusste es.“"
+  - id: schluessel
+    von: nilufar
+    titel: "Der Schlüssel der Pianistin"
+    bitte: "„Ich habe meinen Schlüssel verloren“, sagt Nilufar. „Nein, nicht den Notenschlüssel. Den vom Klavier. Ich spiele seit einer Stunde auf dem Deckel.“"
+    wartet: "„Klopf, klopf, klopf. Das war Mozart“, sagt Nilufar. „Mit Schlüssel klingt er besser.“"
+    ding: "Ein Klavierschlüssel"
+    bild: schluessel
+    bei: [16, 6]
+    fund: "Der Schlüssel liegt unter dem Tisch, in einem Glas Apfelsaft. Bringen Sie ihn zu Nilufar."
+    dank: "Nilufar öffnet das Klavier. Innen schläft eine Maus. „Jetzt weiß ich, warum das hohe C immer so weich war“, sagt sie."
+  - id: brokkoli
+    von: brandl
+    an: wachmann
+    titel: "Brokkoli für Xaver"
+    bitte: "„Sie müssen zum Arbeitsgericht?“, fragt Frau Brandl. „Dort arbeitet mein Xaver! Der Junge isst kein Gemüse. Geben Sie ihm diesen Brokkoli. Mit Gruß von Mama.“"
+    wartet: "„Er soll ihn sofort essen. Und eine Mütze aufsetzen.“"
+    ding: "Ein Brokkoli mit Schleife"
+    bild: brokkoli
+    dank: "Xaver wird rot. „Mama!“, flüstert er. Er prüft den Brokkoli mit dem Metalldetektor. Dann isst er ihn. „Eigentlich ganz gut“, sagt er. „Sagen Sie es ihr bitte nicht.“"
+entdeckungen:
+  - {ort: strasse, bei: [2, 4], name: "Der Kaktus", text: "Auf der Rückseite steht: „Bitte nicht gießen. Plastik.“ Darunter hat jemand geschrieben: „Zu spät.“"}
+  - {ort: strasse, bei: [5, 8], name: "Der Felsen", text: "Der Felsen ist innen hohl. Hier macht Jurek Mittagspause, und man hört ihn kauen."}
+  - {ort: saloon, bei: [10, 1], name: "Das Brett im Saloon", text: "„GESUCHT: Reiter für Holzpferd, ab sofort. G. Goldzahn, Parkchef.“ Der Zettel ist von heute. Interessant!"}
+  - {ort: saloon, bei: [1, 6], name: "Die Kisten im Saloon", text: "Auf den Kisten steht „Dynamit“. Innen sind Papierservietten. Die sind aber wirklich sehr trocken."}
+  - {ort: wagen, bei: [1, 2], name: "Der Kuchen im Wohnwagen", text: "Bao hat gebacken. Im Kuchen steckt ein Hufeisen. Es bringt Glück, aber man braucht gute Zähne."}
+  - {ort: wagen, bei: [14, 6], name: "Die Kartons", text: "In den Kartons sind 200 Sheriffsterne. Der Chef hat sie bestellt und in Ihrem Wohnwagen „kurz abgestellt“. Vor einem Jahr."}
+  - {ort: gericht, bei: [1, 7], name: "Der Automat", text: "Kaffee, Tee, Suppe. Alles kommt aus demselben Knopf und schmeckt nach Suppe. Das Gericht prüft den Fall noch."}
+  - {ort: gericht, bei: [13, 1], name: "Der Aushang im Gericht", text: "„Verhandlungen heute: Brezel gegen Bäcker, Schnurrbart gegen Friseur, Sie gegen Goldzahn.“ Der Schnurrbart ist auf morgen verschoben."}
+szenen:
+  - id: zaehlen
+    bei: rosalie
+    uhr: "9:00"
+    auftrag: "Sie halten den Brief in der Hand. Fragen Sie Rosalie. Die Schmiedin kennt alle im Park."
+    text: "„Gilt der Kündigungsschutz bei uns überhaupt?“, fragt Rosalie. „Zähl mit: neun Leute in Vollzeit, dich eingerechnet. Vier mit 20 Stunden. Und drei Auszubildende. Du bist seit zwei Jahren hier.“"
+    antworten:
+      - punkte: 2
+        text: "„9 plus 4 mal 0,5 sind 11. Azubis zählen nicht mit. Mehr als 10, also gilt das Gesetz!“"
+        wirkung: "Rosalie schlägt vor Freude auf den Amboss. Es klingt wie eine Glocke. „Elf! Und der Goldzahn hat immer gesagt, wir sind nur eine Handvoll.“"
+      - punkte: 1
+        text: "„Hier arbeiten 16 Leute, also mehr als 10. Das Gesetz gilt!“"
+        wirkung: "Das Ergebnis stimmt, aber die Rechnung nicht. „Azubis zählen nicht, und wer 20 Stunden arbeitet, zählt halb“, sagt Rosalie. „Rechne lieber richtig, bevor der Chef es tut.“"
+      - punkte: 0
+        text: "„In Vollzeit sind wir nur neun. Also gilt es leider nicht.“"
+        wirkung: "Rosalie hält Ihnen vier Hufeisen vor die Nase. „Und die vier mit 20 Stunden? Sind das Geister?“ Teilzeit zählt anteilig mit!"
+    tipp: "Vollzeit zählt 1, bis 30 Stunden 0,75, bis 20 Stunden 0,5. Auszubildende zählen nicht."
+    merke: "Das Kündigungsschutzgesetz gilt nach mehr als 6 Monaten und bei mehr als 10 Beschäftigten. Teilzeit zählt anteilig."
+    satz: "Wie viele Beschäftigte hat die Firma?"
+  - id: sturm
+    art: fangen
+    bei: jurek
+    uhr: "9:30"
+    auftrag: "Jurek hat die Windmaschine zu stark eingestellt. Überall fliegen Zettel! Laufen Sie zu ihm."
+    text: "„Das ist die Zettelsammlung vom Chef“, ruft Jurek gegen den Wind. „Da stehen alle Gründe, aus denen er kündigen will! Fang nur die, die das Gesetz erlaubt. Der Rest darf bis nach Dänemark fliegen.“"
+    frage: "Welche Gründe erlaubt das Gesetz? Fangen Sie nur diese."
+    faellt:
+      - {text: "Diebstahl", gut: true}
+      - {text: "Keine Aufträge", gut: true}
+      - {text: "Abteilung zu", gut: true}
+      - {text: "Arbeitet nie", gut: true}
+      - {text: "Dauerhaft krank", gut: true}
+      - {text: "Falscher Hut"}
+      - {text: "Falsche Religion"}
+      - {text: "Lacht zu laut"}
+      - {text: "Fragt nach Lohn"}
+      - {text: "Aus dem Ausland"}
+      - {text: "Mag Brokkoli"}
+    wirkung:
+      - "In Ihrer Hand steht: „Mag Brokkoli“. Jurek schüttelt den Kopf. „Dann müsste er halb Deutschland kündigen.“"
+      - "„Fast!“, ruft Jurek. Ein Zettel klebt an Ihrer Stirn. Darauf steht der Grund, der Ihnen noch fehlt."
+      - "Jurek stellt den Wind ab. „Verhalten, Person, Betrieb“, liest er. „Und auf dem Rest steht nur schlechte Laune.“"
+    tipp: "Jeder erlaubte Grund passt zu einer Säule: Verhalten, Person oder Betrieb."
+    merke: "Erlaubte Gründe liegen im Verhalten, in der Person oder im Betrieb. Herkunft und Religion sind nie ein Grund."
+    satz: "Was ist der Grund für die Kündigung?"
+  - id: kutsche
+    bei: kwabena
+    uhr: "10:30"
+    auftrag: "Kwabena wartet auf die Postkutsche und kaut auf einem Strohhalm. Er sieht besorgt aus. Gehen Sie zu ihm."
+    text: "„Eine Kutsche wird verkauft, also fällt eine Stelle weg“, sagt Kwabena. „Der Chef will Nurten kündigen: 57 Jahre alt, 17 Jahre hier. Leszek hat drei Kinder und ist neun Jahre da. Piet ist 24, ohne Kinder, und kam vor einem Jahr. Was sage ich dem Chef?“"
+    antworten:
+      - punkte: 2
+        text: "„Er muss eine Sozialauswahl machen: Alter, Jahre in der Firma, Unterhalt, Schwerbehinderung. Danach trifft es Piet am wenigsten hart.“"
+        wirkung: "Kwabena nickt. „Dann rede ich auch gleich mit Piet. Vielleicht gibt es für ihn eine Stelle am Holzpferd.“ Piet kommt vorbei. Er hat das Pferd schon gestreichelt."
+      - punkte: 1
+        text: "„Nurten ist am längsten hier. Das muss er doch beachten!“"
+        wirkung: "Stimmt! Aber die Jahre in der Firma sind nur eins von vier Merkmalen. Auch Alter, Unterhalt und Schwerbehinderung zählen."
+      - punkte: 0
+        text: "„Der Chef darf frei wählen. Es ist ja seine Kutsche.“"
+        wirkung: "Der Chef wirft eine Münze. Sie fällt in den Sand und ist weg. Kwabena seufzt: „So geht das doch nicht.“ Er hat recht. Es gibt Regeln."
+    tipp: "Bei einer betriebsbedingten Kündigung zählen vier Merkmale. Lesen Sie „Betriebsbedingte Kündigung“ in Abschnitt 4."
+    merke: "Vor einer betriebsbedingten Kündigung kommt die Sozialauswahl: Alter, Jahre in der Firma, Unterhaltspflichten, Schwerbehinderung."
+    satz: "Warum haben Sie gerade mich ausgewählt?"
+  - id: klein
+    bei: moritz
+    uhr: "12:00"
+    auftrag: "Im Saloon ist es still. Der Barkeeper Moritz putzt seit zehn Minuten dasselbe Glas. Sprechen Sie mit ihm."
+    text: "„Der Saloon gehört nicht zum Park“, sagt Moritz. „Das ist eine eigene Firma mit fünf Leuten. Mein Chef will mir kündigen. Nach sechs Jahren! Habe ich denn gar keine Rechte?“"
+    antworten:
+      - punkte: 2
+        text: "„Das Kündigungsschutzgesetz gilt hier nicht. Aber die Frist, die Form und das Verbot von Diskriminierung gelten auch in kleinen Firmen.“"
+        wirkung: "Moritz stellt endlich das Glas weg. „Also Papier, Unterschrift und zwei Monate Frist. Das ist besser als nichts.“ Er gießt Ihnen einen Apfelsaft ein. Einen doppelten."
+      - punkte: 1
+        text: "„Lassen Sie sich schnell beraten. In kleinen Firmen ist der Schutz schwächer.“"
+        wirkung: "Beraten ist immer gut. Was genau gilt, hätte Moritz aber gern gleich gewusst: Frist, Form und Schutz vor Diskriminierung."
+      - punkte: 0
+        text: "„Nach sechs Jahren? Da gilt das Kündigungsschutzgesetz auf jeden Fall!“"
+        wirkung: "Moritz ruft fröhlich seinen Chef an. Der lacht: „Bei fünf Leuten?“ Jetzt putzt Moritz zwei Gläser zugleich. Die Größe der Firma zählt eben auch."
+    tipp: "Für das Gesetz müssen beide Bedingungen stimmen: die Zeit und die Größe der Firma."
+    merke: "In kleinen Firmen gilt das Kündigungsschutzgesetz nicht. Frist, Form und das Verbot von Diskriminierung gelten trotzdem."
+    satz: "Welche Kündigungsfrist gilt für mich?"
+  - id: probe
+    bei: karacho
+    uhr: "13:00"
+    auftrag: "Lady Karacho steht am Tisch und mischt Karten. Sie will mit Ihnen für das Gericht üben. Gehen Sie zu ihr."
+    text: "„Ich spiele jetzt den Goldzahn“, sagt Lady Karacho und malt sich einen Schnurrbart auf. „Ich bin gemein, laut und habe unrecht. Und du bleibst ruhig. Hier ist der Würfel!“"
+    art: wuerfeln
+    kulisse: western
+    aufstieg: true
+    frage: "Vier Runden zum Üben. Eine Antwort darf danebengehen."
+    runden:
+      - sagt: "„Du bist gekündigt! Ich sage es laut, vor allen Leuten. Das reicht ja wohl!“"
+        wege:
+          - {text: "Es reicht nicht. Ich brauche einen Brief auf Papier, mit Ihrer Unterschrift.", kraft: ordnung, gut: 2}
+          - {text: "Bitte sagen Sie das noch einmal, wenn Sie ruhiger sind. Dann reden wir darüber.", kraft: geduld, gut: 1}
+          - {text: "Sie haben es vor Zeugen gesagt, also gilt es leider. Ich hole meine Sachen.", kraft: mut, gut: 0}
+        klappt: "Lady Karacho fällt vor Schreck vom Stuhl. Sie fällt sehr schön. Das ist ihr Beruf."
+        daneben: "„Ha!“, ruft Lady Karacho und zieht dem Schnurrbart eine Locke."
+        darum: "Eine Kündigung gilt nur auf Papier und mit einer Unterschrift mit der Hand. Zeugen ändern daran nichts."
+      - sagt: "„Na gut, hier hast du Papier. Aber den Grund verrate ich nicht!“"
+        wege:
+          - {text: "Dann ist der Brief automatisch ungültig, und ich muss nichts mehr tun.", kraft: mut, gut: 0}
+          - {text: "Vor Gericht müssen Sie den Grund nennen und ihn auch beweisen.", kraft: ordnung, gut: 2}
+          - {text: "Ich schreibe Ihnen und frage höflich nach dem Grund.", kraft: geduld, gut: 1}
+        klappt: "„Beweisen?“ Lady Karacho sucht in allen Taschen. Sie findet nur ein Kartenspiel und ein Butterbrot."
+        daneben: "Lady Karacho grinst. Der Schnurrbart grinst mit."
+        darum: "Im Brief muss der Grund meistens nicht stehen. Aber vor Gericht muss der Arbeitgeber ihn beweisen, wenn das Kündigungsschutzgesetz gilt."
+      - sagt: "„Geh doch klagen! Wenn du verlierst, bezahlst du meinen teuren Anwalt!“"
+        wege:
+          - {text: "In der ersten Instanz zahlt jede Seite ihren Anwalt selbst. Und eine Klage geht auch ohne Anwalt.", kraft: mut, gut: 2}
+          - {text: "Darüber spreche ich zuerst mit meiner Gewerkschaft oder einer Beratung.", kraft: geduld, gut: 1}
+          - {text: "Das ist mir zu gefährlich. Dann klage ich lieber nicht.", kraft: ordnung, gut: 0}
+        klappt: "Lady Karacho wirft ihren Hut in die Luft. Er kommt nicht zurück. Er hängt jetzt an der Lampe."
+        daneben: "„So habe ich schon viele erschreckt“, sagt Lady Karacho mit tiefer Stimme."
+        darum: "Vor dem Arbeitsgericht zahlt in der ersten Instanz jede Seite ihren Anwalt selbst, auch wer gewinnt."
+      - sagt: "„Ach, geh einfach. Eine Abfindung bekommt sowieso jeder. Das steht im Gesetz!“"
+        wege:
+          - {text: "Genau, ein halber Monatslohn pro Jahr ist mir sicher. Danke!", kraft: ordnung, gut: 0}
+          - {text: "Einen allgemeinen Anspruch gibt es nicht. Man kann aber darüber verhandeln.", kraft: geduld, gut: 2}
+          - {text: "Dann schreiben Sie mir bitte auf, wie viel das genau ist.", kraft: mut, gut: 1}
+        klappt: "„Mist, gut vorbereitet!“ Lady Karacho wischt sich den Schnurrbart ab. Er geht nicht ab. Es war der Stift für Kisten."
+        daneben: "Lady Karacho lacht: „Das glauben alle. Darum sage ich es ja.“"
+        darum: "Eine Abfindung steht nicht automatisch jedem zu. Oft einigt man sich aber vor Gericht darauf."
+    wirkung:
+      - "„Noch einmal!“, sagt Lady Karacho. „Sonst frisst dich der Goldzahn zum Frühstück.“ Lesen Sie die Abschnitte 5 und 7."
+      - "„Nicht schlecht“, sagt Lady Karacho. „Einmal hast du gewackelt. Ich wackle auch, aber nur auf dem Dach.“"
+      - "„Du bist bereit“, sagt Lady Karacho feierlich. Der Schnurrbart ist zwei Wochen später immer noch da."
+    tipp: "Bleiben Sie ruhig und nennen Sie die Regel. Wer Regeln kennt, braucht kleinere Zahlen."
+    merke: "Gilt das Kündigungsschutzgesetz, muss der Arbeitgeber den Grund vor Gericht beweisen. Jede Seite zahlt zuerst ihren Anwalt selbst."
+    satz: "Können Sie das beweisen?"
+  - id: papiere
+    art: sammeln
+    bei: bao
+    uhr: "19:00"
+    auftrag: "Morgen müssen Sie zum Gericht. Ihr Freund Bao hilft Ihnen packen. In Ihrem Wohnwagen liegt alles durcheinander. Reden Sie mit ihm."
+    text: "„Du willst zur Rechtsantragstelle?“, fragt Bao. „Dann packen wir jetzt. Aber nur, was wirklich hilft! Letztes Mal hatte ich beim Amt drei Kochlöffel dabei.“"
+    frage: "Was nehmen Sie mit zum Gericht? Gehen Sie zu den Dingen."
+    wahl: "Kommt das in die Tasche?"
+    ja: "Einpacken"
+    nein: "Liegen lassen"
+    tasche: "In Ihrer Tasche"
+    dinge:
+      - {bild: brief, name: "Der Kündigungsbrief mit Umschlag", bei: [8, 3], gut: true, gibt: brief, text: "Auf dem Umschlag steht Ihr Datum: 2. März. Damit beginnt die Frist."}
+      - {bild: ordner, name: "Ihr Arbeitsvertrag", bei: [2, 6], gut: true, gibt: vertrag, text: "Hier steht, seit wann Sie im Park arbeiten: seit zwei Jahren."}
+      - {bild: buch, name: "Die Anzeige aus der Zeitung", bei: [12, 6], gut: true, gibt: anzeige, text: "„Westernpark sucht neue Leute für die Kasse.“ Vom 3. März, einen Tag nach Ihrer Kündigung! Das ist ein guter Beweis."}
+      - {bild: gruppe, name: "Das Foto vom ganzen Team", bei: [9, 6], gut: true, gibt: foto, text: "Konstantin hat alle fotografiert und die Namen und Stunden daruntergeschrieben. So kann man zählen."}
+      - {bild: seil, name: "Ein Lasso", bei: [4, 7], text: "„Falls er wegläuft“, sagt Bao. Nein. Lassos sind im Gericht verboten."}
+      - {bild: schokolade, name: "Schokolade für die Richterin", bei: [2, 3], text: "Geschenke für das Gericht sind keine gute Idee. Die Schokolade essen Sie jetzt selbst."}
+      - {bild: hammer, name: "Ein Hammer", bei: [13, 3], text: "Der Hammer der Richterin? Den gibt es nur im Film. Deutsche Gerichte haben keinen."}
+    wirkung:
+      - "Die Tasche klappert. Bao hört ein Lasso. „Wir packen noch einmal“, sagt er und holt Tee."
+      - "Fast alles da. Bao schaut hinein: „Ein Teil fehlt noch. Oder eins ist zu viel. Aber keine Kochlöffel. Gut!“"
+      - "Vier Beweise, kein Lasso. Bao salutiert mit einem Kochlöffel."
+    tipp: "Wichtig sind der Brief mit Datum, der Vertrag und alles, was Ihre Argumente beweist."
+    merke: "Zum Gericht nehmen Sie den Kündigungsbrief, den Arbeitsvertrag, Lohnabrechnungen und Beweise mit."
+    satz: "Ich habe alle Unterlagen dabei."
+  - id: frist
+    bei: soenmez
+    uhr: "9:10"
+    auftrag: "Heute ist Dienstag, der 23. März. In der Rechtsantragstelle wartet Frau Sönmez. Gehen Sie zu ihr."
+    text: "„Der Brief kam am Dienstag, dem 2. März?“, fragt Frau Sönmez und schaut auf den Kalender. „Ich habe nächste Woche noch schöne Termine frei. Oder haben Sie es eilig?“"
+    antworten:
+      - punkte: 2
+        text: "„Sehr eilig! Heute sind die drei Wochen um. Die Klage muss heute beim Gericht sein.“"
+        wirkung: "Frau Sönmez lächelt. „Das wollte ich hören.“ Ihre Finger fliegen über die Tastatur. Um 9:31 Uhr ist die Klage da. „Beim nächsten Mal kommen Sie bitte nicht am letzten Tag. Mein Herz!“"
+      - punkte: 1
+        text: "„Ich glaube, die Frist ist bald um. Können Sie bitte nachsehen?“"
+        wirkung: "Gut, dass Sie fragen! Frau Sönmez zählt: 9., 16., 23. März. „Bald? Heute!“ Sie springt auf. So schnell hat hier noch niemand geschrieben."
+      - punkte: 0
+        text: "„Nächste Woche passt gut. Mein letzter Arbeitstag ist ja erst Ende April.“"
+        wirkung: "Frau Sönmez hält sich am Tisch fest. „Nein, nein, nein! Die Frist beginnt mit dem Brief, nicht mit dem letzten Arbeitstag!“ Sie schreibt die Klage sofort. Glück gehabt."
+    tipp: "Zählen Sie vom Tag, an dem der Brief ankommt: drei Wochen, gleicher Wochentag."
+    merke: "Die Klage muss innerhalb von 3 Wochen nach dem Zugang des Briefs beim Arbeitsgericht sein."
+    satz: "Ich möchte gegen die Kündigung klagen."
+  - id: duell
+    bei: goldzahn
+    uhr: "12:00"
+    auftrag: "Zwei Wochen später, zwölf Uhr: die Güteverhandlung. Gustav Goldzahn steht breitbeinig im Saal. Gehen Sie zu ihm."
+    text: "Die Uhr schlägt zwölf. Irgendwo rollt ein Büschel Gras durch den Flur. „Howdy“, sagt Goldzahn. Die Richterin sagt: „Guten Tag genügt. Und nehmen Sie bitte den Hut ab, ich sehe die Uhr nicht.“"
+    art: wuerfeln
+    kulisse: gericht
+    frage: "Das Duell: sechs Runden. Beweise aus der Tasche helfen, wenn sie passen."
+    runden:
+      - sagt: "„Mein Park ist winzig! Neun Leute in Vollzeit. Dieses Kündigungsschutz-Dings gilt bei mir gar nicht!“"
+        wege:
+          - {text: "Neun in Vollzeit und vier mit 20 Stunden, das macht elf. Das sind mehr als zehn.", kraft: ordnung, gut: 2}
+          - {text: "Winzig? Es gibt 40 Plastikkakteen und eine Achterbahn. Das kann nicht stimmen.", kraft: mut, gut: 0}
+          - {text: "Bitte zählen Sie auch die Leute in Teilzeit mit. Das müssen Sie tun.", kraft: geduld, gut: 1}
+        hilft: [foto]
+        klappt: "Die Richterin zählt auf dem Foto mit. „Elf. Und zwei davon lächeln.“ Goldzahn schaut weg."
+        daneben: "„Ein Zwergenpark!“, ruft Goldzahn. Die Richterin schreibt ein Fragezeichen."
+        darum: "Teilzeit zählt anteilig: bis 20 Stunden 0,5. Neun plus zwei sind elf, und das Gesetz gilt bei mehr als zehn."
+      - sagt: "„Es lag am Verhalten! Am 14. Februar kam die Kasse zwei Minuten zu spät auf. Zwei Minuten!“"
+        wege:
+          - {text: "Das tut mir leid. Dann ist die Kündigung wohl in Ordnung.", kraft: geduld, gut: 0}
+          - {text: "Zwei Minuten sind doch nicht viel. Das passiert allen einmal.", kraft: mut, gut: 1}
+          - {text: "Wegen so einer Kleinigkeit gab es nie eine Abmahnung. Die kommt normalerweise zuerst.", kraft: ordnung, gut: 2}
+        klappt: "„Gab es eine Abmahnung?“, fragt die Richterin. Goldzahn zeigt auf seinen Stern. „Das ist keine Abmahnung“, sagt sie."
+        daneben: "„Zwei Minuten sind im Wilden Westen eine Ewigkeit!“, ruft Goldzahn."
+        darum: "Bei kleinen Fehlern braucht der Arbeitgeber vorher meistens eine Abmahnung. Einmal zwei Minuten zu spät reicht nicht für eine Kündigung."
+      - sagt: "„Gut, dann eben betriebsbedingt! Keine Gäste, kein Geld, keine Arbeit an der Kasse. Traurig, traurig.“"
+        wege:
+          - {text: "Der Park ist am Wochenende immer voll. Das sieht doch jeder, der vorbeifährt.", kraft: mut, gut: 1}
+          - {text: "Sie suchen seit dem 3. März neue Leute für die Kasse. Die Arbeit ist also noch da.", kraft: ordnung, gut: 2}
+          - {text: "Wenn kein Geld da ist, kann man wirklich nichts machen.", kraft: geduld, gut: 0}
+        hilft: [anzeige]
+        klappt: "Die Richterin liest die Anzeige vor. Zweimal. Goldzahn wird so rot wie die Kakteenblüten."
+        daneben: "Goldzahn dreht seine leeren Hosentaschen nach außen. Ein Goldstück fällt heraus. Er stellt den Fuß darauf."
+        darum: "Betriebsbedingt heißt: Die Arbeit fällt wirklich weg. Wer für dieselbe Stelle neue Leute sucht, hat noch Arbeit."
+      - sagt: "„Dann liegt es an der Person! Drei Tage Schnupfen im Januar. Ein kranker Cowboy ist kein Cowboy!“"
+        wege:
+          - {text: "Drei Tage Schnupfen sind keine lange Krankheit. Ich bin gesund und kann arbeiten.", kraft: geduld, gut: 2}
+          - {text: "Wer krank ist, darf nie eine Kündigung bekommen. Das ist verboten.", kraft: ordnung, gut: 0}
+          - {text: "Sie hatten im Januar auch Schnupfen. Alle haben es gehört.", kraft: mut, gut: 1}
+        klappt: "In diesem Moment niest Goldzahn. „Gesundheit“, sagt die Richterin. „Soll ich Ihnen jetzt auch kündigen?“"
+        daneben: "Goldzahn hustet dramatisch und zeigt auf Sie."
+        darum: "Personenbedingt kann man zum Beispiel wegen einer langen Krankheit ohne Besserung kündigen. Drei Tage reichen nicht. Aber: Auch wer krank ist, kann eine Kündigung bekommen."
+      - sagt: "„Alles egal! Die Klage kam zu spät. Drei Wochen sind drei Wochen, und dann noch der Postweg!“"
+        wege:
+          - {text: "Es war knapp, aber so genau nimmt das hier sicher niemand.", kraft: mut, gut: 0}
+          - {text: "Der Brief kam am 2. März, die Klage war am 23. März hier im Gericht. Das ist genau rechtzeitig.", kraft: ordnung, gut: 2}
+          - {text: "Bitte schauen Sie auf den Stempel vom Gericht. Dort steht das Datum.", kraft: geduld, gut: 1}
+        hilft: [brief]
+        klappt: "Die Richterin hebt den Umschlag hoch. „2. März. Sauber aufgeschrieben. Davon könnte sich der halbe Westen eine Scheibe abschneiden.“"
+        daneben: "Goldzahn zählt an den Fingern. Er kommt auf fünf Wochen. Er hat sehr viele Finger, sagt er."
+        darum: "Die 3 Wochen beginnen, wenn der Brief ankommt. Vom Dienstag, 2. März, bis zum Dienstag, 23. März. Genau dann war die Klage beim Gericht."
+      - sagt: "„Letztes Angebot: 300 Euro und ein Plastikkaktus. Aber Sie unterschreiben jetzt sofort. Bevor die Sonne untergeht!“"
+        wege:
+          - {text: "Her mit dem Stift! 300 Euro sind besser als nichts.", kraft: mut, gut: 0}
+          - {text: "Das ist zu wenig. Ich will zwei Kakteen und mehr Geld.", kraft: ordnung, gut: 1}
+          - {text: "Ich möchte jeden Punkt verstehen und das in Ruhe prüfen lassen. Heute unterschreibe ich das nicht.", kraft: geduld, gut: 2}
+        klappt: "„Eine kluge Antwort“, sagt die Richterin. Es ist Viertel nach zwölf. Bis die Sonne untergeht, ist noch viel Zeit."
+        daneben: "Goldzahn stellt den Kaktus auf den Tisch. Er quietscht. Also, der Kaktus."
+        darum: "Unterschreiben Sie einen Vergleich nur, wenn Sie alles verstanden haben. Man darf fragen, verhandeln und um Zeit bitten."
+    wirkung:
+      - "Goldzahn bläst über seine Fingerspitzen. „Dieses Mal habe ich schneller gezogen.“ Die Richterin schreibt schon den zweiten Termin auf. Noch ist nichts verloren!"
+      - "Unentschieden! Die Richterin schaut von links nach rechts. „Reden Sie noch einmal in Ruhe miteinander“, sagt sie."
+      - "Goldzahn legt langsam seinen Stern auf den Tisch. „Ich nehme die Kündigung zurück“, sagt er. Der Büschel Gras rollt aus dem Saal. Seine Arbeit ist getan."
+    tipp: "Zu jedem Angriff gibt es eine Regel. Lesen Sie die Abschnitte 3, 4 und 7 noch einmal."
+    merke: "In der Güteverhandlung sucht das Gericht eine Einigung. Unterschreiben Sie nur, was Sie verstehen."
+    satz: "Können Sie das bitte einfacher sagen?"
