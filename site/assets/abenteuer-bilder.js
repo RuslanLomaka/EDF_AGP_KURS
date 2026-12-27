@@ -271,7 +271,7 @@
   const zufall = (x, y) => { const n = Math.sin(x * 127.1 + y * 311.7) * 43758.5453; return n - Math.floor(n); };
 
   const WAND = 'WFUwTNxldI';  // tiles drawn as the front of a wall inside
-  const AUSSEN = 'gpshvao';   // floors outdoors
+  const AUSSEN = 'gpshvao9';   // floors outdoors
   const JAHR = {  // grass (floor, light, dark) and trees (dark, middle, light) in each season
     winter: { gras: ['#eef3f8', '#ffffff', '#c3d3e2'], baum: ['#3f7a34', '#4f9a42', '#6cc25c'] },
     fruehling: { gras: ['#93c973', '#b4e08f', '#73ad58'], baum: ['#e58fb4', '#f4b3cd', '#ffdce9'] },
@@ -403,6 +403,9 @@
           if (zufall(x * 3, y * 7) > 0.7) p(Math.floor(zufall(x, y) * 10) + 2, 6, 3, 1, '#625e78');
         } else if (u === 'o') {  // wooden bridge
           p(0, 0, 16, 16, '#b07a46'); [0, 5, 10, 15].forEach(dx => p(dx, 0, 1, 16, '#7d5230')); if (an(x, y - 1) !== 'o') p(0, 0, 16, 2, '#8b5e3c'); if (an(x, y + 1) !== 'o') p(0, 14, 16, 2, '#6b4a2f'); p(2, 6, 2, 1, '#7d5230'); p(12, 9, 2, 1, '#7d5230');
+        } else if (u === '9') {  // floor of cloud, with a soft rim where the sky begins
+          p(0, 0, 16, 16, '#eef4fa'); p(Math.floor(zufall(x, y) * 9), Math.floor(zufall(y, x) * 12) + 1, 6, 2, '#ffffff'); p(Math.floor(zufall(x + 5, y) * 10), Math.floor(zufall(y + 5, x) * 12) + 2, 5, 1, '#d3e0ec');
+          if (an(x, y + 1) === '8') { p(0, 11, 16, 5, '#c9d9e8'); p(0, 9, 16, 3, '#dfeaf4'); }
         } else if (u === '*') {  // sawdust ring of a circus with a red rim
           p(0, 0, 16, 16, '#e3bd7c');
           for (let i = 0; i < 6; i++) p(Math.floor(zufall(x * 2 + i, y + i) * 14), Math.floor(zufall(y * 2 + i, x + i) * 15), 2, 1, i % 2 ? '#f0d09a' : '#c99f5c');
@@ -473,6 +476,13 @@
           p(6, -1, 1, 3, '#db2777'); p(9, -1, 1, 3, '#2563eb'); p(6, -2, 1, 1, '#ffd34d'); p(9, -2, 1, 1, '#ffd34d');
         } else if (z === 'R') {
           [['#2563eb', 0], ['#d99a00', 4], ['#7b4a2a', 8], ['#565c6e', 12]].forEach(([f, dx]) => { p(dx, 5, 4, 10, f); p(dx, 4, 4, 2, schatten(f, 0.7)); p(dx, 6, 1, 8, schatten(f, 1.25)); });
+        } else if (z === '8') {  // the open sky, with the round edges of the cloud reaching into it
+          const nachts = ort.licht === 'nacht';
+          p(0, 0, 16, 16, nachts ? '#1d2a55' : '#7cc0ea'); if (zufall(x * 3, y * 7) > 0.8) p(Math.floor(zufall(x, y) * 12), Math.floor(zufall(y, x) * 12), nachts ? 2 : 6, nachts ? 2 : 1, nachts ? '#ffe9a3' : '#a9d8f3');
+          if (an(x, y - 1) === '9') { p(0, 0, 16, 2, '#b4c8da'); p(2, 2, 12, 3, '#c9d9e8'); p(4, 5, 8, 2, '#c9d9e8'); }
+          if (an(x, y + 1) === '9') { p(1, 13, 14, 3, '#ffffff'); p(4, 10, 8, 3, '#ffffff'); }
+          if (an(x - 1, y) === '9') { p(0, 2, 3, 12, '#eef4fa'); p(3, 5, 2, 6, '#eef4fa'); }
+          if (an(x + 1, y) === '9') { p(13, 2, 3, 12, '#eef4fa'); p(11, 5, 2, 6, '#eef4fa'); }
         } else if (z === '3') {  // the open sea
           p(0, 0, 16, 16, '#2f7fb0'); [[2, 3, 5], [9, 8, 4], [4, 13, 6]].forEach(([dx, dy, l]) => p((dx + Math.floor(zufall(x, y) * 6)) % 11, dy, l, 1, zufall(y, x + dy) > 0.5 ? '#6fb3d9' : '#24688f'));
           if ('h6'.includes(an(x, y - 1))) p(0, 0, 16, 3, '#e8f6fb'); if ('h6'.includes(an(x, y + 1))) p(0, 13, 16, 3, '#e8f6fb');
@@ -561,7 +571,7 @@
   function draussen(karte) {
     const an = (x, y) => (karte[y] || '')[x] || '#';
     return karte.map((zeile, y) => [...zeile].map((z, x) => {
-      if (AUSSEN.includes(z) || 'EfZXzj3456'.includes(z)) return true;
+      if (AUSSEN.includes(z) || 'EfZXzj34568'.includes(z)) return true;
       if (WAND.includes(z) || '#.,:_D'.includes(z)) return false;
       return [[0, 1], [-1, 0], [1, 0], [0, -1], [-2, 0], [2, 0]].map(([dx, dy]) => an(x + dx, y + dy)).filter(n => ('.,:_*' + AUSSEN).includes(n)).slice(0, 1).some(n => AUSSEN.includes(n));
     }));
