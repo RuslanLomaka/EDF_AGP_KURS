@@ -1,0 +1,186 @@
+# Translations of krank-im-job.md, made by computer. The German text is the original.
+# kurz: one line per point of "Kurz gesagt". plus: the tips with a star. spiel: per scene of the game [task, rule, phrase].
+uk:
+  kurz:
+    - "Повідомте про хворобу одразу: у перший день хвороби, до початку роботи."
+    - "Якщо Ви хворієте довше ніж 3 календарні дні, Вам потрібен лікарняний від лікаря. Роботодавець може вимагати його вже з 1-го дня."
+    - "Роботодавець далі платить Вашу зарплату до 6 тижнів, якщо Ви вже працюєте там щонайменше 4 тижні."
+    - "Після цього лікарняна каса платить Krankengeld (допомогу через хворобу)."
+    - "Якщо Ви захворіли у відпустці, дні хвороби з довідкою лікаря не рахуються як відпустка."
+  plus:
+    t-streik: "Багатьом довелося виборювати це право. У 1956 і 1957 роках робітники в Шлезвіг-Гольштейні страйкували 114 днів, щоб теж отримувати зарплату під час хвороби."
+    t-besserung: "Хворим кажуть «Gute Besserung!» (одужуйте). Коли хтось чхає, кажуть «Gesundheit!» А хто чхне тричі, іноді чує: «Ну все, досить!»"
+    t-vertrag: "Пошукайте у своєму трудовому договорі слово «Arbeitsunfähigkeit» або «Krankheit». Там написано, з якого дня Ваша фірма хоче лікарняний."
+    t-ausland: "За кордоном теж треба піти до лікаря й узяти довідку. Одразу напишіть фірмі та лікарняній касі, вкажіть і свою адресу там."
+    t-suppe: "Майже в кожній країні від застуди допомагає курячий суп. У Німеччині теж. Запитайте рецепт у колег, і матимете тему для легкої розмови."
+  spiel:
+    start: ["На ярмарку стоїть найстаріша в місті кімната жахів на рейках. Тут працюють справжні привиди. Але сьогодні ніхто не каже «Бу», усі кажуть «Апчхи»! А маленькі червоні чутки бігають навколо й шепочуть неправду про хворобу та зарплату. Це Ваш перший день в офісі. Ви знаєте правила? Тоді чутки не мають шансів."]
+    "anruf": ["Перед кімнатою жахів стоїть блідий чоловік і кашляє. Запитайте, що сталося.", "Повідомте про хворобу одразу, до початку роботи. Скажіть також, скільки це приблизно триватиме.", "Я хворий (хвора) і, на жаль, не можу сьогодні прийти."]
+    "runde1": ["В офісі за атракціоном шепоче з усіх кутів. Підійдіть до пані Ґрузель, директорки.", "Є два обов’язки: одразу повідомити й вчасно мати лікарняний. За це роботодавець платить зарплату до 6 тижнів.", "З якого дня Вам потрібен мій лікарняний?"]
+    "wochenende": ["У лікарській практиці поруч повно людей. Один привид щось рахує на пальцях. Допоможіть йому.", "У правилі «довше ніж 3 календарні дні» рахуються також субота й неділя.", "Я хворію з п’ятниці, і мені потрібен лікарняний."]
+    "runde2": ["У приймальні хтось хихоче під стільцями. Біжіть до докторки Аксой!", "Після 6 тижнів лікарняна каса платить Krankengeld. А хто захворів у відпустці, з довідкою отримує ці дні назад.", "Як подати заяву на Krankengeld?"]
+    "kind": ["Біля стільців стоїть механік Маттео з маленькою шапкою в руці. Поговоріть з ним.", "Якщо Ваша дитина, молодша 12 років, хвора, є Kinderkrankengeld. Потрібна довідка від дитячого лікаря.", "Моя дитина хвора. Я не можу сьогодні працювати."]
+    "schicht": ["У кімнаті жахів темно. На третьому повороті сидить єті в шарфі. Присядьте до нього.", "Хто на лікарняному, не робить нічого, що сповільнює одужання. Інакше можлива Abmahnung (письмове попередження).", "На жаль, мушу відмовитися, я ще хворію."]
+    "lange": ["Далі дракон кашляє мильними бульбашками. Він сумний. Запитайте чому.", "З 7-го тижня лікарняна каса платить Krankengeld. Це менше, ніж звичайна зарплата.", "Я хворію вже шість тижнів. Хто тепер платить?"]
+    "finale": ["Усі смолоскипи мерехтять. Посередині стоїть пані Ґрузель і шепоче Ваше ім’я. Швидко до неї!", "Хто хворіє, має права й обов’язки. Не вірте чуткам, перепитуйте.", "Це справді так? Де я можу це прочитати?"]
+ar:
+  kurz:
+    - "أبلغ عن مرضك فورًا: في أول يوم مرض وقبل بداية العمل."
+    - "إذا استمر المرض أكثر من 3 أيام تقويمية، فأنت تحتاج إلى إجازة مرضية من الطبيب. ويجوز لصاحب العمل أن يطلبها من اليوم الأول."
+    - "يستمر صاحب العمل في دفع أجرك حتى 6 أسابيع، إذا كنت تعمل هناك منذ 4 أسابيع على الأقل."
+    - "بعد ذلك يدفع صندوق التأمين الصحي تعويض المرض (Krankengeld)."
+    - "إذا مرضت أثناء الإجازة السنوية، فإن أيام المرض مع شهادة طبية لا تُحسب من الإجازة."
+  plus:
+    t-streik: "اضطر كثيرون إلى النضال من أجل هذا الحق. في عامي 1956 و1957 أضرب العمال في شليسفيغ هولشتاين 114 يومًا كي يحصلوا هم أيضًا على الأجر عند المرض."
+    t-besserung: "نقول للمريض «Gute Besserung!» (بالشفاء). وعند العطس نقول «Gesundheit!» ومن يعطس ثلاث مرات يسمع أحيانًا: «يكفي الآن!»"
+    t-vertrag: "ابحث في عقد عملك عن كلمة «Arbeitsunfähigkeit» أو «Krankheit». هناك مكتوب من أي يوم تريد شركتك إجازة مرضية."
+    t-ausland: "في الخارج أيضًا يجب أن تذهب إلى الطبيب وتأخذ شهادة. أرسل فورًا رسالة إلى شركتك وإلى صندوق التأمين الصحي، مع عنوانك هناك."
+    t-suppe: "في كل بلد تقريبًا يساعد حساء الدجاج عند الزكام. وفي ألمانيا أيضًا. اسأل زملاءك عن الوصفة، فيكون لديك موضوع لحديث خفيف."
+  spiel:
+    start: ["في مدينة الملاهي يوجد أقدم قطار أشباح في المدينة. هنا تعمل أشباح حقيقية. لكن اليوم لا أحد يقول «بوو»، الجميع يعطسون! وإشاعات حمراء صغيرة تجري في المكان وتهمس بأشياء خاطئة عن المرض والأجر. إنه يومك الأول في المكتب. هل تعرف القواعد؟ إذن لا فرصة للإشاعات."]
+    "anruf": ["أمام قطار الأشباح يقف رجل شاحب ويسعل. اسأله ما الأمر.", "أبلغ عن مرضك فورًا قبل بداية العمل. وقل أيضًا كم سيستمر تقريبًا.", "أنا مريض ولا أستطيع الحضور اليوم للأسف."]
+    "runde1": ["في المكتب خلف القطار همس من كل الزوايا. اذهب إلى السيدة غروزل، المديرة.", "هناك واجبان: الإبلاغ فورًا، والحصول على الإجازة المرضية في الوقت المناسب. ومقابل ذلك يدفع صاحب العمل الأجر حتى 6 أسابيع.", "من أي يوم تحتاجون إلى إجازة مرضية مني؟"]
+    "wochenende": ["العيادة المجاورة مزدحمة. شبح يعدّ شيئًا على أصابعه. ساعده.", "في قاعدة «أكثر من 3 أيام تقويمية» يُحسب السبت والأحد أيضًا.", "أنا مريض منذ يوم الجمعة وأحتاج إلى إجازة مرضية."]
+    "runde2": ["في غرفة الانتظار ضحك خافت تحت الكراسي. أسرع إلى الدكتورة أكسوي!", "بعد 6 أسابيع يدفع صندوق التأمين الصحي تعويض المرض. ومن يمرض في إجازته يستعيد الأيام مع شهادة طبية.", "كيف أقدّم طلبًا للحصول على Krankengeld؟"]
+    "kind": ["بجانب الكراسي يقف الميكانيكي ماتيو وفي يده قبعة صغيرة. تحدث معه.", "إذا مرض طفلك وعمره أقل من 12 سنة، فهناك Kinderkrankengeld. تحتاج إلى شهادة من عيادة طبيب الأطفال.", "طفلي مريض. لا أستطيع العمل اليوم."]
+    "schicht": ["قطار الأشباح مظلم. عند المنعطف الثالث يجلس يتي ومعه وشاح. اجلس معه قليلًا.", "من لديه إجازة مرضية لا يفعل شيئًا يؤخر الشفاء. وإلا فقد يأتي إنذار (Abmahnung).", "للأسف يجب أن أعتذر، ما زلت مريضًا."]
+    "lange": ["في الخلف تنين يسعل فقاعات صابون. يبدو حزينًا. اسأله عن السبب.", "ابتداءً من الأسبوع السابع يدفع صندوق التأمين الصحي تعويض المرض. وهو أقل من الأجر العادي.", "أنا مريض منذ ستة أسابيع. من يدفع الآن؟"]
+    "finale": ["كل المشاعل ترتجف. في الوسط تقف السيدة غروزل وتهمس باسمك. أسرع إليها!", "للمريض حقوق وعليه واجبات. لا تصدق أي إشاعة، بل اسأل.", "هل هذا صحيح فعلًا؟ أين يمكنني أن أقرأ ذلك؟"]
+fa:
+  kurz:
+    - "بیماری خود را فوراً اطلاع دهید: در روز اول بیماری و پیش از شروع کار."
+    - "اگر بیماری بیش از 3 روز تقویمی طول بکشد، گواهی استعلاجی از پزشک لازم دارید. کارفرما می‌تواند آن را از روز اول هم بخواهد."
+    - "کارفرما تا 6 هفته مزد شما را می‌پردازد، اگر دست‌کم 4 هفته آنجا کار کرده باشید."
+    - "پس از آن، بیمهٔ درمانی کمک‌هزینهٔ بیماری (Krankengeld) می‌دهد."
+    - "اگر در مرخصی بیمار شوید، روزهای بیماری با گواهی پزشک جزو مرخصی حساب نمی‌شوند."
+  plus:
+    t-streik: "بسیاری مجبور شدند برای این حق مبارزه کنند. در سال‌های 1956 و 1957 کارگران در شلسویگ-هولشتاین 114 روز اعتصاب کردند تا آن‌ها هم در بیماری مزد بگیرند."
+    t-besserung: "به بیمار می‌گویند «Gute Besserung!» (زود خوب شوید). هنگام عطسه می‌گویند «Gesundheit!» و کسی که سه بار عطسه کند، گاهی می‌شنود: «دیگر بس است!»"
+    t-vertrag: "در قرارداد کارتان دنبال واژهٔ «Arbeitsunfähigkeit» یا «Krankheit» بگردید. آنجا نوشته است که شرکت از کدام روز گواهی استعلاجی می‌خواهد."
+    t-ausland: "در خارج از کشور هم باید به پزشک بروید و گواهی بگیرید. فوراً به شرکت و بیمهٔ درمانی خود پیام بدهید و نشانی خود در آنجا را هم بنویسید."
+    t-suppe: "تقریباً در هر کشوری سوپ مرغ برای سرماخوردگی خوب است. در آلمان هم همین‌طور. دستور پخت را از همکارانتان بپرسید، تا موضوعی برای گپ کوتاه داشته باشید."
+  spiel:
+    start: ["در شهربازی قدیمی‌ترین قطار وحشت شهر قرار دارد. اینجا ارواح واقعی کار می‌کنند. اما امروز هیچ‌کس «بوو» نمی‌گوید، همه عطسه می‌کنند! شایعه‌های کوچک قرمز هم این‌طرف و آن‌طرف می‌دوند و چیزهای نادرستی دربارهٔ بیماری و مزد زمزمه می‌کنند. امروز نخستین روز شما در دفتر است. قوانین را می‌دانید؟ پس شایعه‌ها شانسی ندارند."]
+    "anruf": ["جلوی قطار وحشت مردی رنگ‌پریده ایستاده و سرفه می‌کند. بپرسید چه شده است.", "بیماری را فوراً و پیش از شروع کار اطلاع دهید. بگویید تقریباً چقدر طول می‌کشد.", "من بیمارم و متأسفانه امروز نمی‌توانم بیایم."]
+    "runde1": ["در دفتر پشت قطار از همهٔ گوشه‌ها زمزمه می‌آید. نزد خانم گروزل، رئیس، بروید.", "دو وظیفه وجود دارد: فوراً خبر دادن و به‌موقع گواهی استعلاجی داشتن. در عوض کارفرما تا 6 هفته مزد را می‌پردازد.", "از چه روزی گواهی استعلاجی من را لازم دارید؟"]
+    "wochenende": ["مطب کناری شلوغ است. روحی با انگشتانش چیزی را می‌شمارد. به او کمک کنید.", "در قاعدهٔ «بیش از 3 روز تقویمی» شنبه و یکشنبه هم حساب می‌شوند.", "از جمعه بیمارم و گواهی استعلاجی لازم دارم."]
+    "runde2": ["در اتاق انتظار زیر صندلی‌ها صدای خندهٔ ریز می‌آید. زود نزد دکتر آکسوی بروید!", "پس از 6 هفته بیمهٔ درمانی Krankengeld می‌دهد. و هر کس در مرخصی بیمار شود، با گواهی پزشک آن روزها را پس می‌گیرد.", "چطور برای Krankengeld درخواست بدهم؟"]
+    "kind": ["کنار صندلی‌ها ماتئوی مکانیک با کلاهی کوچک در دست ایستاده است. با او صحبت کنید.", "اگر فرزند زیر 12 سال شما بیمار باشد، Kinderkrankengeld وجود دارد. گواهی از مطب پزشک کودکان لازم است.", "فرزندم بیمار است. امروز نمی‌توانم کار کنم."]
+    "schicht": ["قطار وحشت تاریک است. سر پیچ سوم یک یتی با شال‌گردن نشسته. کمی کنارش بنشینید.", "کسی که گواهی استعلاجی دارد، کاری نمی‌کند که بهبودی را عقب بیندازد. وگرنه شاید اخطار کتبی (Abmahnung) بگیرد.", "متأسفانه باید لغو کنم، هنوز بیمارم."]
+    "lange": ["کمی آن‌طرف‌تر اژدهایی حباب صابون سرفه می‌کند. غمگین به نظر می‌رسد. علتش را بپرسید.", "از هفتهٔ هفتم بیمهٔ درمانی Krankengeld می‌پردازد. این پول کمتر از مزد معمولی است.", "شش هفته است که بیمارم. حالا چه کسی پول می‌دهد؟"]
+    "finale": ["همهٔ مشعل‌ها سوسو می‌زنند. خانم گروزل در وسط ایستاده و نام شما را زمزمه می‌کند. زود نزد او بروید!", "کسی که بیمار است، حقوق و وظایفی دارد. هیچ شایعه‌ای را باور نکنید، بپرسید.", "واقعاً درست است؟ کجا می‌توانم آن را بخوانم؟"]
+tr:
+  kurz:
+    - "Hasta olduğunuzu hemen bildirin: hastalığın ilk gününde, iş başlamadan önce."
+    - "Hastalık 3 takvim gününden uzun sürerse doktordan rapor almanız gerekir. İşveren raporu ilk günden de isteyebilir."
+    - "En az 4 haftadır orada çalışıyorsanız işveren ücretinizi 6 haftaya kadar ödemeye devam eder."
+    - "Sonrasında sağlık sigortası hastalık parası (Krankengeld) öder."
+    - "İzindeyken hastalanırsanız, raporlu hastalık günleri izinden sayılmaz."
+  plus:
+    t-streik: "Birçok kişi bu hak için mücadele etmek zorunda kaldı. 1956 ve 1957’de Schleswig-Holstein’daki işçiler, hastalıkta kendileri de ücret alabilsin diye 114 gün grev yaptı."
+    t-besserung: "Hastalara “Gute Besserung!” (geçmiş olsun) denir. Biri hapşırınca “Gesundheit!” denir. Üç kez hapşıran bazen şunu duyar: “Yeter artık!”"
+    t-vertrag: "İş sözleşmenizde “Arbeitsunfähigkeit” veya “Krankheit” kelimesini arayın. Firmanızın kaçıncı günden itibaren rapor istediği orada yazar."
+    t-ausland: "Yurt dışında da doktora gidip rapor almanız gerekir. Firmanıza ve sağlık sigortanıza hemen haber verin, oradaki adresinizi de yazın."
+    t-suppe: "Neredeyse her ülkede soğuk algınlığına tavuk çorbası iyi gelir. Almanya’da da öyle. Tarifi iş arkadaşlarınıza sorun, hemen bir sohbet konunuz olur."
+  spiel:
+    start: ["Panayırda şehrin en eski korku treni duruyor. Burada gerçek hayaletler çalışıyor. Ama bugün kimse “Böö” demiyor, herkes “Hapşu” diyor! Küçük kırmızı söylentiler de ortalıkta dolaşıp hastalık ve ücret hakkında yanlış şeyler fısıldıyor. Bugün ofiste ilk gününüz. Kuralları biliyor musunuz? O zaman söylentilerin hiç şansı yok."]
+    "anruf": ["Korku treninin önünde solgun bir adam duruyor ve öksürüyor. Ne olduğunu sorun.", "Hastalığınızı hemen, iş başlamadan önce bildirin. Yaklaşık ne kadar süreceğini de söyleyin.", "Hastayım, maalesef bugün gelemiyorum."]
+    "runde1": ["Trenin arkasındaki ofiste her köşeden fısıltı geliyor. Müdür Bayan Grusel’in yanına gidin.", "İki yükümlülük vardır: hemen haber vermek ve raporu zamanında almak. Karşılığında işveren ücreti 6 haftaya kadar öder.", "Benden kaçıncı günden itibaren rapor istiyorsunuz?"]
+    "wochenende": ["Yandaki muayenehane kalabalık. Bir hayalet parmaklarıyla bir şey sayıyor. Ona yardım edin.", "“3 takvim gününden uzun” kuralında cumartesi ve pazar da sayılır.", "Cumadan beri hastayım ve rapora ihtiyacım var."]
+    "runde2": ["Bekleme odasında sandalyelerin altından kıkırdamalar geliyor. Dr. Aksoy’a koşun!", "6 haftadan sonra sağlık sigortası Krankengeld öder. İzinde hastalanan da raporla o günleri geri alır.", "Krankengeld için nasıl başvururum?"]
+    "kind": ["Sandalyelerin yanında tamirci Matteo, elinde küçük bir şapkayla duruyor. Onunla konuşun.", "12 yaşından küçük çocuğunuz hastaysa Kinderkrankengeld vardır. Çocuk doktorundan belge gerekir.", "Çocuğum hasta. Bugün çalışamıyorum."]
+    "schicht": ["Korku treninin içi karanlık. Üçüncü virajda atkılı bir yeti oturuyor. Biraz yanına oturun.", "Raporlu olan kişi iyileşmeyi geciktirecek hiçbir şey yapmaz. Yoksa yazılı uyarı (Abmahnung) gelebilir.", "Maalesef iptal etmem gerekiyor, hâlâ hastayım."]
+    "lange": ["Biraz ileride bir ejderha öksürürken sabun köpüğü çıkarıyor. Üzgün görünüyor. Nedenini sorun.", "7. haftadan itibaren sağlık sigortası Krankengeld öder. Bu, normal ücretten azdır.", "Altı haftadır hastayım. Şimdi kim ödüyor?"]
+    "finale": ["Bütün meşaleler titriyor. Ortada Bayan Grusel duruyor ve adınızı fısıldıyor. Çabuk yanına gidin!", "Hasta olan kişinin hakları ve yükümlülükleri vardır. Hiçbir söylentiye inanmayın, sorun.", "Bu gerçekten doğru mu? Bunu nerede okuyabilirim?"]
+bg:
+  kurz:
+    - "Съобщете веднага, че сте болни: в първия ден на болестта, преди началото на работата."
+    - "Ако болестта трае повече от 3 календарни дни, Ви трябва болничен от лекар. Работодателят може да го поиска още от 1-вия ден."
+    - "Работодателят продължава да плаща заплатата Ви до 6 седмици, ако работите там вече поне 4 седмици."
+    - "След това здравната каса плаща Krankengeld (обезщетение при болест)."
+    - "Ако се разболеете по време на отпуск, дните на болест с медицинска бележка не се броят за отпуск."
+  plus:
+    t-streik: "Мнозина е трябвало да се борят за това право. През 1956 и 1957 г. работниците в Шлезвиг-Холщайн стачкуват 114 дни, за да получават и те заплата при болест."
+    t-besserung: "На болните се казва „Gute Besserung!“ (бързо оздравяване). При кихане се казва „Gesundheit!“ А който кихне три пъти, понякога чува: „Стига вече!“"
+    t-vertrag: "Потърсете в трудовия си договор думата „Arbeitsunfähigkeit“ или „Krankheit“. Там пише от кой ден фирмата Ви иска болничен."
+    t-ausland: "И в чужбина трябва да отидете на лекар и да вземете бележка. Веднага пишете на фирмата и на здравната каса, посочете и адреса си там."
+    t-suppe: "Почти във всяка страна при настинка помага пилешка супа. В Германия също. Попитайте колегите си за рецептата и ще имате тема за лек разговор."
+  spiel:
+    start: ["На панаира стои най-старото влакче на ужасите в града. Тук работят истински призраци. Но днес никой не казва „Бау“, всички казват „Апчих“! А малки червени слухове тичат наоколо и шепнат неверни неща за болестта и заплатата. Това е първият Ви ден в офиса. Знаете ли правилата? Тогава слуховете нямат шанс."]
+    "anruf": ["Пред влакчето на ужасите стои блед мъж и кашля. Попитайте го какво има.", "Съобщете веднага, че сте болни, преди началото на работата. Кажете и колко ще трае приблизително.", "Болен съм (болна съм) и за съжаление днес не мога да дойда."]
+    "runde1": ["В офиса зад влакчето се шепне от всички ъгли. Отидете при г-жа Грузел, шефката.", "Има две задължения: да съобщите веднага и да имате навреме болничен. Затова работодателят плаща заплатата до 6 седмици.", "От кой ден Ви трябва болничен от мен?"]
+    "wochenende": ["В съседния лекарски кабинет е пълно. Един призрак брои нещо на пръсти. Помогнете му.", "При „повече от 3 календарни дни“ се броят и събота, и неделя.", "Болен съм (болна съм) от петък и ми трябва болничен."]
+    "runde2": ["В чакалнята някой се кикоти под столовете. Бягайте при д-р Аксой!", "След 6 седмици здравната каса плаща Krankengeld. А който се разболее в отпуск, с бележка си връща дните.", "Как да подам молба за Krankengeld?"]
+    "kind": ["До столовете стои механикът Матео с малка шапка в ръка. Говорете с него.", "Ако детето Ви под 12 години е болно, има Kinderkrankengeld. Трябва Ви бележка от детския лекар.", "Детето ми е болно. Днес не мога да работя."]
+    "schicht": ["Във влакчето е тъмно. На третия завой седи йети с шал. Поседнете малко при него.", "Който е в болничен, не прави нищо, което забавя оздравяването. Иначе може да дойде Abmahnung (писмено предупреждение).", "За съжаление трябва да откажа, още съм болен (болна)."]
+    "lange": ["По-навътре един дракон кашля сапунени мехури. Изглежда тъжен. Попитайте го защо.", "От 7-ата седмица здравната каса плаща Krankengeld. То е по-малко от нормалната заплата.", "Болен съм (болна съм) от шест седмици. Кой плаща сега?"]
+    "finale": ["Всички факли трептят. В средата стои г-жа Грузел и шепне името Ви. Бързо при нея!", "Който е болен, има права и задължения. Не вярвайте на слухове, питайте.", "Това наистина ли е вярно? Къде мога да го прочета?"]
+ro:
+  kurz:
+    - "Anunțați imediat că sunteți bolnav: în prima zi de boală, înainte de începerea lucrului."
+    - "Dacă boala durează mai mult de 3 zile calendaristice, aveți nevoie de concediu medical de la medic. Angajatorul îl poate cere chiar din prima zi."
+    - "Angajatorul vă plătește în continuare salariul până la 6 săptămâni, dacă lucrați acolo de cel puțin 4 săptămâni."
+    - "După aceea, casa de sănătate plătește Krankengeld (indemnizație de boală)."
+    - "Dacă vă îmbolnăviți în concediu, zilele de boală cu certificat medical nu se socotesc ca zile de concediu."
+  plus:
+    t-streik: "Mulți au trebuit să lupte pentru acest drept. În 1956 și 1957, muncitorii din Schleswig-Holstein au făcut grevă 114 zile, ca să primească și ei salariu când sunt bolnavi."
+    t-besserung: "Bolnavilor li se spune „Gute Besserung!” (însănătoșire grabnică). Când cineva strănută, se spune „Gesundheit!” Iar cine strănută de trei ori aude uneori: „Gata, ajunge!”"
+    t-vertrag: "Căutați în contractul de muncă cuvântul „Arbeitsunfähigkeit” sau „Krankheit”. Acolo scrie din ce zi dorește firma un concediu medical."
+    t-ausland: "Și în străinătate trebuie să mergeți la medic și să cereți un certificat. Scrieți imediat firmei și casei de sănătate, cu adresa dumneavoastră de acolo."
+    t-suppe: "Aproape în orice țară, la răceală ajută supa de pui. Și în Germania. Cereți rețeta colegilor și aveți imediat un subiect de conversație."
+  spiel:
+    start: ["La bâlci se află cel mai vechi tren al groazei din oraș. Aici lucrează fantome adevărate. Dar azi nimeni nu spune „Bau”, toți spun „Hapciu”! Iar niște zvonuri mici și roșii aleargă peste tot și șoptesc lucruri false despre boală și salariu. Este prima dumneavoastră zi la birou. Cunoașteți regulile? Atunci zvonurile nu au nicio șansă."]
+    "anruf": ["În fața trenului groazei stă un bărbat palid și tușește. Întrebați-l ce s-a întâmplat.", "Anunțați boala imediat, înainte de începerea lucrului. Spuneți și cât va dura aproximativ.", "Sunt bolnav(ă) și, din păcate, azi nu pot veni."]
+    "runde1": ["În biroul din spatele trenului se șoptește din toate colțurile. Mergeți la doamna Grusel, șefa.", "Există două obligații: să anunțați imediat și să aveți la timp concediul medical. În schimb, angajatorul plătește salariul până la 6 săptămâni.", "Din ce zi aveți nevoie de un concediu medical de la mine?"]
+    "wochenende": ["Cabinetul de alături este plin. O fantomă numără ceva pe degete. Ajutați-o.", "La „mai mult de 3 zile calendaristice” se numără și sâmbăta, și duminica.", "Sunt bolnav(ă) de vineri și am nevoie de concediu medical."]
+    "runde2": ["În sala de așteptare se chicotește sub scaune. Fugiți la doamna doctor Aksoy!", "După 6 săptămâni, casa de sănătate plătește Krankengeld. Iar cine se îmbolnăvește în concediu primește zilele înapoi, cu certificat.", "Cum cer Krankengeld?"]
+    "kind": ["Lângă scaune stă mecanicul Matteo, cu o căciuliță în mână. Vorbiți cu el.", "Dacă aveți un copil bolnav sub 12 ani, există Kinderkrankengeld. Aveți nevoie de un certificat de la medicul pediatru.", "Copilul meu este bolnav. Azi nu pot lucra."]
+    "schicht": ["În trenul groazei este întuneric. La curba a treia stă un yeti cu fular. Așezați-vă puțin lângă el.", "Cine este în concediu medical nu face nimic care întârzie vindecarea. Altfel riscă un avertisment (Abmahnung).", "Din păcate trebuie să anulez, sunt încă bolnav(ă)."]
+    "lange": ["Mai în spate, un dragon tușește baloane de săpun. Pare trist. Întrebați-l de ce.", "Din a 7-a săptămână, casa de sănătate plătește Krankengeld. Este mai puțin decât salariul normal.", "Sunt bolnav(ă) de șase săptămâni. Cine plătește acum?"]
+    "finale": ["Toate torțele pâlpâie. În mijloc stă doamna Grusel și vă șoptește numele. Repede la ea!", "Cine este bolnav are drepturi și obligații. Nu credeți niciun zvon, întrebați.", "Chiar este adevărat? Unde pot citi asta?"]
+pl:
+  kurz:
+    - "Chorobę trzeba zgłosić od razu: pierwszego dnia choroby, przed rozpoczęciem pracy."
+    - "Jeśli choroba trwa dłużej niż 3 dni kalendarzowe, potrzebne jest zwolnienie od lekarza. Pracodawca może go żądać już od 1. dnia."
+    - "Pracodawca płaci wynagrodzenie dalej, do 6 tygodni, jeśli pracuje Pan/Pani tam już co najmniej 4 tygodnie."
+    - "Potem kasa chorych płaci Krankengeld (zasiłek chorobowy)."
+    - "Jeśli zachoruje Pan/Pani na urlopie, dni choroby z zaświadczeniem lekarskim nie liczą się jako urlop."
+  plus:
+    t-streik: "Wielu ludzi musiało o to prawo walczyć. W latach 1956 i 1957 robotnicy w Szlezwiku-Holsztynie strajkowali 114 dni, żeby też dostawać wynagrodzenie podczas choroby."
+    t-besserung: "Chorym mówi się „Gute Besserung!” (szybkiego powrotu do zdrowia). Gdy ktoś kicha, mówi się „Gesundheit!” A kto kichnie trzy razy, czasem słyszy: „No, już wystarczy!”"
+    t-vertrag: "Proszę poszukać w umowie o pracę słowa „Arbeitsunfähigkeit” albo „Krankheit”. Tam jest napisane, od którego dnia firma chce zwolnienie."
+    t-ausland: "Za granicą też trzeba iść do lekarza i wziąć zaświadczenie. Proszę od razu napisać do firmy i do kasy chorych, podając też adres pobytu."
+    t-suppe: "Prawie w każdym kraju na przeziębienie pomaga rosół. W Niemczech też. Proszę zapytać kolegów o przepis, a temat do pogawędki gotowy."
+  spiel:
+    start: ["W wesołym miasteczku stoi najstarszy w mieście pociąg strachu. Pracują tu prawdziwe duchy. Ale dziś nikt nie mówi „Buu”, wszyscy mówią „A psik”! A małe czerwone plotki biegają dookoła i szepczą nieprawdę o chorobie i wynagrodzeniu. To Pana/Pani pierwszy dzień w biurze. Zna Pan/Pani zasady? W takim razie plotki nie mają szans."]
+    "anruf": ["Przed pociągiem strachu stoi blady mężczyzna i kaszle. Proszę zapytać, co się stało.", "Chorobę zgłaszamy od razu, przed rozpoczęciem pracy. Mówimy też, ile mniej więcej potrwa.", "Jestem chory (chora) i niestety nie mogę dziś przyjść."]
+    "runde1": ["W biurze za pociągiem szepcze z każdego kąta. Proszę iść do pani Grusel, szefowej.", "Są dwa obowiązki: od razu powiadomić i na czas mieć zwolnienie. W zamian pracodawca płaci wynagrodzenie do 6 tygodni.", "Od którego dnia potrzebują Państwo mojego zwolnienia?"]
+    "wochenende": ["W przychodni obok jest pełno. Duch liczy coś na palcach. Proszę mu pomóc.", "W zasadzie „dłużej niż 3 dni kalendarzowe” liczą się też sobota i niedziela.", "Jestem chory (chora) od piątku i potrzebuję zwolnienia."]
+    "runde2": ["W poczekalni coś chichocze pod krzesłami. Szybko do dr Aksoy!", "Po 6 tygodniach kasa chorych płaci Krankengeld. A kto zachoruje na urlopie, z zaświadczeniem odzyskuje te dni.", "Jak złożyć wniosek o Krankengeld?"]
+    "kind": ["Obok krzeseł stoi mechanik Matteo z małą czapką w ręce. Proszę z nim porozmawiać.", "Gdy choruje dziecko poniżej 12 lat, przysługuje Kinderkrankengeld. Potrzebne jest zaświadczenie od pediatry.", "Moje dziecko jest chore. Nie mogę dziś pracować."]
+    "schicht": ["W pociągu strachu jest ciemno. Na trzecim zakręcie siedzi yeti w szaliku. Proszę się do niego na chwilę przysiąść.", "Kto jest na zwolnieniu, nie robi nic, co opóźnia powrót do zdrowia. Inaczej grozi Abmahnung (upomnienie).", "Niestety muszę odwołać, jestem jeszcze chory (chora)."]
+    "lange": ["Trochę dalej smok kaszle bańkami mydlanymi. Wygląda na smutnego. Proszę zapytać dlaczego.", "Od 7. tygodnia kasa chorych płaci Krankengeld. To mniej niż zwykłe wynagrodzenie.", "Choruję od sześciu tygodni. Kto teraz płaci?"]
+    "finale": ["Wszystkie pochodnie migoczą. Na środku stoi pani Grusel i szepcze Pana/Pani imię. Szybko do niej!", "Kto choruje, ma prawa i obowiązki. Proszę nie wierzyć plotkom, tylko pytać.", "Czy to na pewno prawda? Gdzie mogę to przeczytać?"]
+ku:
+  kurz:
+    - "Nexweşiya xwe yekser ragihînin: di roja yekem a nexweşiyê de, berî destpêka kar."
+    - "Heke nexweşî ji 3 rojên salnameyê dirêjtir bidome, ji we re rapora bijîşk lazim e. Kardêr dikare wê ji roja 1emîn ve jî bixwaze."
+    - "Kardêr heta 6 hefteyan heqdestê we dide, heke hûn herî kêm 4 hefte ne li wir dixebitin."
+    - "Piştî wê sîgorteya tenduristiyê Krankengeld (pereyê nexweşiyê) dide."
+    - "Heke hûn di betlaneyê de nexweş bikevin, rojên nexweşiyê yên bi rapor wek betlane nayên hesibandin."
+  plus:
+    t-streik: "Gelek kes neçar man ji bo vî mafî têbikoşin. Di 1956 û 1957an de karkerên li Schleswig-Holsteinê 114 rojan grev kirin, da ku ew jî di nexweşiyê de heqdest bistînin."
+    t-besserung: "Ji nexweşan re dibêjin «Gute Besserung!» (bila derbas be). Dema yek dipişke, dibêjin «Gesundheit!» Yê ku sê caran bipişke, carinan dibihîze: «Êdî bes e!»"
+    t-vertrag: "Di peymana karê xwe de li peyva «Arbeitsunfähigkeit» an «Krankheit» bigerin. Li wir nivîsandî ye ku şîrket ji kîjan rojê ve raporê dixwaze."
+    t-ausland: "Li derveyî welêt jî divê hûn biçin cem bijîşk û raporekê bistînin. Yekser ji şîrketê û sîgorteya tenduristiyê re peyamekê bişînin, navnîşana xwe ya li wir jî binivîsin."
+    t-suppe: "Hema li her welatî ji bo zikamê şorbeya mirîşkê baş e. Li Almanyayê jî. Rêçeteyê ji hevkarên xwe bipirsin, wê gavê mijareke we ya axaftinê heye."
+  spiel:
+    start: ["Li cihê lîstikan trêna tirsê ya herî kevn a bajêr heye. Li vir xeyaletên rastîn dixebitin. Lê îro kes nabêje «Bû», her kes dibêje «Hepşû»! Gotegotên biçûk û sor jî li dora xwe bazdidin û li ser nexweşî û heqdest tiştên şaş dipistînin. Îro roja we ya yekem a li ofîsê ye. Hûn rêbazan dizanin? Wê gavê şansê gotegotan tune."]
+    "anruf": ["Li ber trêna tirsê mêrekî rengzer radiweste û dikuxe. Jê bipirsin çi bûye.", "Nexweşiya xwe yekser, berî destpêka kar ragihînin. Her wiha bêjin dê nêzîkî çiqas bidome.", "Ez nexweş im û mixabin îro nikarim bêm."]
+    "runde1": ["Li ofîsa li pişt trênê ji her quncikê pistepist tê. Biçin cem xanim Grusel, serokê.", "Du erk hene: yekser agahdar kirin û di wextê xwe de rapor hebûn. Ji bo wê kardêr heta 6 hefteyan heqdest dide.", "Ji kîjan rojê ve ji we re rapora min lazim e?"]
+    "wochenende": ["Li klînîka li tenişt qerebalix e. Xeyaletek bi tiliyên xwe tiştekî dihejmêre. Alîkariya wî bikin.", "Di rêbaza «ji 3 rojên salnameyê dirêjtir» de şemî û yekşem jî têne hesibandin.", "Ez ji roja înê ve nexweş im û rapor ji min re lazim e."]
+    "runde2": ["Li odeya bendewariyê ji bin kursiyan kenê nizm tê. Bazdin cem Dr. Aksoy!", "Piştî 6 hefteyan sîgorteya tenduristiyê Krankengeld dide. Yê ku di betlaneyê de nexweş bikeve, bi rapor wan rojan paşve distîne.", "Ez çawa daxwaza Krankengeldê bikim?"]
+    "kind": ["Li tenişt kursiyan mekanîk Matteo radiweste, kumekî biçûk di destê wî de ye. Pê re biaxivin.", "Heke zarokê we yê di bin 12 salî de nexweş be, Kinderkrankengeld heye. Belgeyek ji bijîşkê zarokan lazim e.", "Zarokê min nexweş e. Îro nikarim bixebitim."]
+    "schicht": ["Di trêna tirsê de tarî ye. Li zivirîna sêyem yetiyek bi şalekê rûniştiye. Hinekî li cem wî rûnin.", "Yê ku rapora wî heye, tiştekî ku başbûnê dereng dixe nake. An na dibe ku Abmahnung (hişyariya nivîskî) were.", "Mixabin divê ez betal bikim, ez hîn nexweş im."]
+    "lange": ["Hinekî pêştir ejderhayek bi kuxikê bilqên sabûnê derdixe. Xemgîn xuya dike. Sedemê jê bipirsin.", "Ji hefteya 7emîn ve sîgorteya tenduristiyê Krankengeld dide. Ew ji heqdestê asayî kêmtir e.", "Ez şeş hefte ne nexweş im. Niha kî pere dide?"]
+    "finale": ["Hemû meşale dilerizin. Li navîn xanim Grusel radiweste û navê we dipistîne. Zû biçin cem wê!", "Yê ku nexweş e, maf û erkên wî hene. Ji tu gotegotê bawer nekin, bipirsin.", "Ma ev bi rastî wisa ye? Ez dikarim vê li ku bixwînim?"]
