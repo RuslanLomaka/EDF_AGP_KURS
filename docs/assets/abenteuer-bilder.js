@@ -27,7 +27,7 @@
     .toString(16).padStart(2, '0')).join('');
 
   const figurenLager = new Map();
-  // ---- creatures and hats of the fairy tale: aussehen may hold wesen (drache, geist, irrlicht, roboter, yeti, papagei), hut (helm, spitz, krone, kapitaen, cowboy), troll
+  // ---- creatures and hats of the fairy tale: aussehen may hold wesen (drache, geist, irrlicht, roboter, yeti, papagei), hut (helm, spitz, zipfel, krone, kapitaen, cowboy), troll
   /** Filled ellipse with hard pixel edges. */
   const oval = (g, cx, cy, rx, ry, f) => { g.fillStyle = f; for (let y = Math.ceil(cy - ry); y <= cy + ry; y++) { const b = rx * Math.sqrt(Math.max(0, 1 - ((y - cy) / ry) ** 2)); g.fillRect(Math.round(cx - b), y, Math.max(1, Math.round(2 * b)), 1); } };
   const WESEN = {
@@ -103,6 +103,10 @@
     } else if (a.hut === 'cowboy') {
       if (gross) { p(3, 10, 42, 4, '#7a4a26'); p(3, 8, 5, 3, '#7a4a26'); p(40, 8, 5, 3, '#7a4a26'); p(13, 2, 22, 9, '#94602f'); p(15, 0, 7, 3, '#94602f'); p(26, 0, 7, 3, '#94602f'); p(13, 8, 22, 2, '#3a2418'); p(22, 7, 4, 4, '#ffd34d'); }
       else { p(-1, 3, 18, 2, '#7a4a26'); p(-1, 2, 2, 1, '#7a4a26'); p(15, 2, 2, 1, '#7a4a26'); p(4, -2, 8, 5, '#94602f'); p(5, -3, 2, 1, '#94602f'); p(9, -3, 2, 1, '#94602f'); p(4, 1, 8, 1, '#3a2418'); p(7, 1, 2, 1, '#ffd34d'); }
+    } else if (a.hut === 'zipfel') {  // knitted cap with a bobble, in the colour hutfarbe
+      const f = a.hutfarbe || '#d92d20', f2 = schatten(f, 0.78);
+      if (gross) { p(10, 9, 28, 5, '#ffffff'); p(12, 4, 24, 6, f); p(18, 1, 19, 4, f); p(12, 8, 24, 1, f2); p(35, 2, 6, 9, f2); p(35, 10, 7, 6, '#ffffff'); }
+      else { p(2, 2, 12, 2, '#ffffff'); p(3, -1, 10, 3, f); p(5, -4, 8, 3, f); p(3, 1, 10, 1, f2); p(12, -3, 3, 4, f2); p(13, 1, 3, 3, '#ffffff'); }
     } else if (a.hut === 'krone') {
       if (gross) { p(14, 3, 20, 5, '#ffd34d'); [14, 20, 26, 32].forEach(x => p(x, 0, 3, 4, '#ffd34d')); p(14, 7, 20, 1, '#d99a00'); p(18, 4, 2, 2, '#d92d20'); p(27, 4, 2, 2, '#2563eb'); }
       else { p(4, -2, 8, 3, '#ffd34d'); p(4, -4, 1, 2, '#ffd34d'); p(7, -4, 2, 2, '#ffd34d'); p(11, -4, 1, 2, '#ffd34d'); p(6, -1, 1, 1, '#d92d20'); p(9, -1, 1, 1, '#2563eb'); }
@@ -551,6 +555,12 @@
         } else if (z === '|') {  // goal, seen from the front (as many tiles as there are signs side by side)
           for (let i = 0; i < 4; i++) { p(0, -10 + i * 6, 16, 1, 'rgba(255,255,255,0.6)'); p(i * 4 + 1, -14, 1, 28, 'rgba(255,255,255,0.6)'); }
           p(0, -16, 16, 3, '#ffffff'); if (an(x - 1, y) !== '|') p(0, -16, 3, 31, '#ffffff'); if (an(x + 1, y) !== '|') p(13, -16, 3, 31, '#ffffff');
+        } else if (z === '[' || z === ']') {  // a big red sleigh, two tiles: [ is the back with the sack, ] the front
+          const l = z === '['; p(0, 13, 16, 2, '#d99a00'); if (!l) { p(14, 5, 2, 9, '#d99a00'); p(11, 3, 4, 2, '#d99a00'); }
+          p(l ? 1 : 0, 3, l ? 15 : 12, 8, '#d92d20'); p(l ? 1 : 0, 9, l ? 15 : 12, 2, '#a01c12'); p(l ? 1 : 0, 3, l ? 15 : 12, 1, '#ffd34d'); p(4, 11, 2, 2, '#7d5230'); p(10, 11, 2, 2, '#7d5230');
+          if (l) { p(1, -4, 4, 8, '#d92d20'); p(6, -7, 9, 10, '#a8703f'); p(8, -9, 5, 3, '#8b5e3c'); p(7, -5, 2, 6, '#c08a55'); p(3, 5, 5, 3, '#ffd34d'); } else { p(3, 0, 7, 4, '#7b4a2a'); p(3, 0, 7, 1, '#a8703f'); }
+        } else if (z === '^') {  // fir tree with candles
+          p(7, 11, 3, 4, '#7b4a2a'); p(2, 6, 13, 6, '#2f6b3a'); p(3, 1, 11, 6, '#3f7a34'); p(5, -4, 7, 6, '#4f9a42'); p(7, -8, 3, 5, '#4f9a42'); p(7, -11, 3, 3, '#ffd34d'); [[4, 9, '#d92d20'], [11, 8, '#ffd34d'], [7, 5, '#2563eb'], [5, 3, '#ffd34d'], [11, 3, '#d92d20'], [8, 0, '#ffffff'], [8, 10, '#ffffff']].forEach(([a, c2, f]) => p(a, c2, 2, 2, f));
         } else if (z === '1') {  // film camera on three legs
           p(2, 2, 9, 7, '#2b2e3a'); p(11, 3, 4, 5, '#565c6e'); p(14, 4, 1, 3, '#8fd0ff'); p(1, -3, 5, 5, '#3e4354'); p(7, -3, 5, 5, '#3e4354'); p(3, -1, 1, 1, '#a9b2c4'); p(9, -1, 1, 1, '#a9b2c4'); p(6, 9, 2, 6, '#8791a8'); p(3, 12, 2, 4, '#8791a8'); p(10, 12, 2, 4, '#8791a8'); p(4, 10, 7, 2, '#8791a8');
         } else if (z === '2') {  // spotlight
@@ -634,6 +644,8 @@
   const FARBEN = { k: DUNKEL, w: '#ffffff', r: '#d92d20', R: '#a01c12', b: '#2563eb', B: '#1f3f8f', g: '#4f9a42', G: '#2f5f27', y: '#ffd34d', Y: '#d99a00',
     o: '#e8762c', n: '#7b4a2a', N: '#5a3d27', h: '#c9d0da', d: '#565c6e', p: '#ec6ba6', s: '#f1c9a5' };
   const DINGE = {
+    glocke: ['.....yy.....', '....y..y....', '.....yy.....', '....yyyy....', '...yywyyY...', '...ywyyyY...', '..yywyyyYY..', '..yyyyyyYY..', '.yyyyyyyyYY.', '.YYYYYYYYYY.', '.....nn.....', '............'],
+    moehre: ['........g.g.', '.......ggg..', '......googg.', '.....oooo...', '....ooooo...', '...oorooo...', '...ooooo....', '..ooroo.....', '..oooo......', '.oooo.......', '.oo.........', '............'],
     pfeife: ['............', '..yy........', '.y..y.......', '.y..y.......', '..yyhhhhhhhh', '...hhhhhhhhh', '..hhhhkkhhhh', '..hhhhkkhh..', '..hhhhhhhh..', '..dhhhhhhd..', '...dhhhhd...', '....dddd....'],
     wurst: ['............', '............', '.........oo.', '........oooo', '..ssss.oooRs', '.ssssooooRss', 'sssooooRsss.', 'ssooooRsss..', '.oooRssss...', '.ooRssss....', '..oo........', '............'],
     mond: ['....yyyy....', '..yyyyy.....', '.yyyyy......', '.yyyy.....w.', 'yyyyy.......', 'yyyyy..w....', 'yyyyy.......', 'yyyyyy....y.', '.yyyyyyyyyy.', '.yyyyyyyyy..', '..yyyyyyy...', '....yyyy....'],
@@ -690,7 +702,7 @@
     }
     return lager.get(key);
   }
-  /** hund, katze, ente or mammut (bigger than a tile); phase 0 or 1 moves the legs. */
+  /** hund, katze, ente, ren or mammut (bigger than a tile); phase 0 or 1 moves the legs. */
   const tier = (art, rechts, phase) => art === 'mammut' ? gespiegelt(art, 32, 24, rechts, phase, p => {
     const f = '#8a5a36', f2 = '#6b4327', f3 = '#a87347';
     p(9, 4, 19, 12, f); p(13, 1, 12, 4, f); p(28, 7, 2, 7, f2); p(3, 3, 10, 10, f); p(5, 0, 7, 4, f3); p(9, 5, 4, 6, f2); p(5, 6, 1, 2, DUNKEL);
@@ -698,6 +710,7 @@
     for (let x = 9; x < 28; x += 3) p(x, 15, 2, 3 + x % 2, f2); p(14, 3, 8, 1, f3);
     p(10 + phase, 17, 4, 6, f); p(15 - phase, 17, 3, 6, f2); p(21 + phase, 17, 4, 6, f); p(26 - phase, 17, 3, 6, f2);
   }) : gespiegelt(art, 18, 14, rechts, phase, p => {
+    if (art === 'ren') { const f = '#8a5a36', f2 = '#6b4327'; p(5, 5, 11, 4, f); p(14, 4, 3, 2, '#f3efe6'); p(4, 3, 4, 4, f); p(1, 3, 5, 3, f); p(0, 4, 2, 2, '#d92d20'); p(3, 3, 1, 1, DUNKEL); p(5, 0, 1, 3, '#d9b98a'); p(3, 0, 5, 1, '#d9b98a'); p(3, -1, 1, 1, '#d9b98a'); p(7, -1, 1, 1, '#d9b98a'); p(6 + phase, 9, 2, 4, f2); p(8 - phase, 9, 1, 4, f); p(12 - phase, 9, 2, 4, f2); p(15, 9, 1, 4 - phase, f); return; }
     if (art === 'ente') { p(5, 6, 9, 4, '#f3efe6'); p(13, 5, 2, 2, '#f3efe6'); p(4, 2, 4, 5, '#2f7a4f'); p(2, 4, 2, 1, '#e8762c'); p(5, 3, 1, 1, DUNKEL); p(7, 10, 1, 2, '#e8762c'); p(10, 10, 1, 2 - phase, '#e8762c'); return; }
     const [f, f2] = art === 'hund' ? ['#b9783f', '#8b5529'] : ['#6b7080', '#4b5060'];
     p(4, 5, 10, 4, f); p(1, 2, 5, 5, f); p(1, art === 'hund' ? 2 : 1, 1, 2, f2); p(5, art === 'hund' ? 2 : 1, 1, art === 'hund' ? 3 : 2, f2); p(2, 4, 1, 1, DUNKEL); p(0, 5, 1, 1, DUNKEL);
@@ -781,7 +794,7 @@
     posen.set(key, fertig);
     return fertig;
   }
-  function hutGross(a, q) { if (a.hut === 'krone') { q(10, 2, 12, 4, '#ffd34d'); [10, 15, 20].forEach(x => q(x, 0, 2, 3, '#ffd34d')); } }
+  function hutGross(a, q) { if (a.hut === 'zipfel') { const f = a.hutfarbe || '#d92d20'; q(8, 5, 16, 3, '#ffffff'); q(9, 1, 14, 4, f); q(6, 0, 11, 3, f); q(5, 2, 3, 6, schatten(f, 0.78)); q(4, 7, 4, 4, '#ffffff'); } if (a.hut === 'krone') { q(10, 2, 12, 4, '#ffd34d'); [10, 15, 20].forEach(x => q(x, 0, 2, 3, '#ffd34d')); } }
 
   window.abenteuerBilder = { T, flaeche, figur, pose, portrait, handyBild, schatten, maleWelt, draussen, ding, DINGE, tier, fahrzeug, AUSSEN };
 })();

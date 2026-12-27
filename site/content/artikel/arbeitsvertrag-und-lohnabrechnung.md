@@ -235,7 +235,7 @@ Vorsicht bei diesem Satz: „Alle Überstunden sind mit dem Gehalt bezahlt.“ O
 
 Die **Ausschlussfrist** [**Aus**·schluss·frist]{.aussprache} steht oft ganz am Ende und klingt langweilig. Sie kann aber viel Geld kosten. Sie bedeutet: Fehlt Lohn, müssen Sie ihn **innerhalb dieser Zeit** verlangen, meistens in **drei Monaten**. Danach verlieren Sie das Geld. Eine E-Mail reicht. Nur der Mindestlohn ist geschützt: Für ihn gilt eine solche Frist nicht.
 
-Gilt in Ihrer Firma ein **Tarifvertrag** [Ta·**rif**·ver·trag]{.aussprache}? Dann stehen dort oft noch bessere Regeln, manchmal aber auch kürzere Fristen. Was das ist, lesen Sie in der Lektion [Gewerkschaften](/artikel/gewerkschaften/#verhandeln).
+Gilt in Ihrer Firma ein **Tarifvertrag** [Ta·**rif**·ver·trag]{.aussprache}? Dann stehen dort oft noch bessere Regeln, manchmal aber auch kürzere Fristen. Was das ist, lesen Sie in der Lektion [Gewerkschaften](/artikel/gewerkschaften/#verhandeln). Gibt es in Ihrer Firma einen Betriebsrat? Dann können Sie dort nachfragen, zum Beispiel in der Sprechstunde. Mehr dazu in der Lektion [Was ist ein Betriebsrat?](/artikel/betriebsrat/#hilfe)
 
 ## Warnzeichen: Hier unterschreiben Sie nicht {#warnzeichen}
 

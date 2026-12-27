@@ -103,7 +103,7 @@ class SyntheticSite:
         # minimal assets the layout may reference
         for name in ("style.css", "kern.js", "hinweis.js", "animation.js", "quiz.js", "lektion.js",
                      "vorlesen.js", "stand.js", "suche.js", "uebung.js", "kopieren.js", "abschnitte.js", "karten.js",
-                     "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer-programm.js", "abenteuer-graben.js", "abenteuer-regie.js", "abenteuer-abrechnen.js", "abenteuer-kasse.js", "abenteuer-schicht.js", "abenteuer-pfiff.js", "abenteuer.js", "uhr.js", "worttipps.js"):
+                     "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer-programm.js", "abenteuer-graben.js", "abenteuer-regie.js", "abenteuer-abrechnen.js", "abenteuer-kasse.js", "abenteuer-schicht.js", "abenteuer-pfiff.js", "abenteuer-sitzung.js", "abenteuer.js", "uhr.js", "worttipps.js"):
             write(self.site / "assets" / name, "/* test */\n")
         write(self.site / "themen.yaml", "- Arbeit & Geld\n- Arbeitsrecht\n- Selbstständigkeit\n")
         write(self.site / "betreiber.yaml",
@@ -877,6 +877,26 @@ karten:
         for anders, fehler in ((dict(kulisse="mond"), "'kulisse' must be"), (dict(heft=[]), "it is gelb"), (dict(faelle=[{**faelle[0], "wer": "eva"}, *faelle[1:]]), "needs wer (ida, tom)"),
                                (dict(faelle=[faelle[0]] * 5), "all three")):
             self.spiel(szenen=[self.SPIEL["szenen"][0], {**runde, **anders}], team=team)
+            r = self.site.build(False)
+            self.assertIn(fehler, r.stderr + r.stdout)
+            self.site.cleanup()
+
+    def test_62_game_with_a_council_meeting(self):
+        runde = [dict(wer=w, sagt=f"Frage {w}?", wege=["Gut.", "Falsch.", "Quatsch."], darum="Darum.") for w in ("ida", "tom", "eva", "jan")]
+        sitzung = dict(id="sitzung", art="sitzung", bei="uwe", uhr="23:00", auftrag="Los.", text="Hm.", tipp="Tipp", merke="Merke", satz="Satz", frage="Sind alle da?", wirkung=["a", "b", "c"], kulisse="stube",
+                       plan="Nachtschicht.", stufe=3, stufedarum="Es geht um Zeit.", runde=runde, beschluss=["Wir stimmen zu, wenn …", "Wir streiken.", "Egal."], beschlussdarum="Ja.", fertig=["Beschlossen.", "Leider nicht."])
+        aussehen = self.SPIEL["helden"][0]["aussehen"]
+        team = {w: dict(name=w.title(), rolle="Werkstatt", aussehen={**aussehen, "hut": "zipfel", "hutfarbe": "#15803d"}) for w in ("ida", "tom", "eva", "jan")}
+        self.spiel(szenen=[self.SPIEL["szenen"][0], sitzung], team=team)
+        self.site.build(True)
+        html = self.seite("artikel/demo-artikel")
+        self.assertIn("abenteuer-sitzung.js", html)
+        for t in ("Stufe 3, Mitbestimmung: Es geht um Zeit.", "Tom: Frage tom? – Gut. Darum.", "Der Beschluss: Wir stimmen zu, wenn …"):
+            self.assertIn(t, html[html.index("ab-textfassung"):])
+        self.site.cleanup()
+        for anders, fehler in ((dict(kulisse="mond"), "'kulisse' must be"), (dict(stufe=4), "'stufe' must be"), (dict(runde=[runde[0]] * 4), "four different people"),
+                               (dict(beschluss=["Ja.", "Ja.", "Nein."]), "three different sentences"), (dict(fertig="Aus."), "two texts")):
+            self.spiel(szenen=[self.SPIEL["szenen"][0], {**sitzung, **anders}], team=team)
             r = self.site.build(False)
             self.assertIn(fehler, r.stderr + r.stdout)
             self.site.cleanup()
