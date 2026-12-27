@@ -164,7 +164,7 @@ async function verteilt(liste, n, tu) {  // n pages at the same time
   const spiele = oeffentlich.filter(s => s.html.includes('data-abenteuer="'));
   // the clock of the pictures runs three times as fast, so that the version with movement does not take minutes
   const schnell = () => { const r = window.requestAnimationFrame.bind(window); window.requestAnimationFrame = f => r(t => f(t * 3)); };
-  await Promise.all(spiele.flatMap(s => {
+  const partien = spiele.flatMap(s => {
     const spielen = async (art, wie, flott) => {
       const c = await kontext(art);
       if (flott) await c.addInitScript(schnell);
@@ -175,8 +175,10 @@ async function verteilt(liste, n, tu) {  // n pages at the same time
       fehler.push(...f.map(t => s.url + ' ' + t));
       await c.close();
     };
-    return [spielen(PC, { entdecke: true }), spielen(PHONE, { reihe: [0, 2] }), spielen({ ...PC, reducedMotion: 'no-preference' }, {}, true)];
-  }));
+    return [() => spielen(PC, { entdecke: true }), () => spielen(PHONE, { reihe: [0, 2] }), () => spielen({ ...PC, reducedMotion: 'no-preference' }, {}, true)];
+  });
+  // twelve at a time: with all of them at once the figures walk so slowly that a step runs into its time limit
+  await Promise.all(Array.from({ length: 12 }, async () => { while (partien.length) await partien.shift()(); }));
   console.log(spiele.length + ' game(s) played');
 
   await b.close();

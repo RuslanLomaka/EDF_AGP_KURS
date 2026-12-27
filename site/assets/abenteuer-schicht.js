@@ -87,6 +87,12 @@
       e.append(w.el('span', 'ab-radname', name), knopf('−', 'weniger', runter), w.el('strong', '', wert), knopf('+', 'mehr', rauf));
       return e;
     }
+    /** The sticky picture must not cover the beginning of a new screen. */
+    function sichtbar() {
+      w.zeigeBuehne();
+      const verdeckt = w.buehne.getBoundingClientRect().bottom + 8 - w.feld.getBoundingClientRect().top;
+      if (getComputedStyle(w.buehne).position === 'sticky' && verdeckt > 0) window.scrollBy({ top: -verdeckt, behavior: 'instant' });
+    }
     const grenze = (n, a, b) => Math.max(a, Math.min(b, n));
     function zeige(was) {
       const raeder = w.el('div', 'ab-raeder'), steuer = w.el('p', 'ab-steuer'), liste = w.el('ul');
@@ -103,7 +109,7 @@
       feld = w.el('p', 'ab-planfehler'); feld.setAttribute('role', 'status');
       w.setze(karte, leiste(), raeder, feld, steuer);
       const wieder = was && [...w.feld.querySelectorAll('.ab-dreh')].find(b => b.dataset.was === was);
-      if (wieder) wieder.focus({ preventScroll: true }); else if (was === undefined) w.zeigeBuehne();
+      if (wieder) wieder.focus({ preventScroll: true }); else if (was === undefined) sichtbar();
     }
     function pruefe() {
       const f = fehler(s, plan);
@@ -114,7 +120,7 @@
       e.append(w.el('strong', '', '✓ Der Plan passt! '), w.ersetze(s.fertig));
       steuer.append(w.knopf('ab-knopf', 'Zum Ergebnis', () => w.fertig(s, punkte(falsch))));
       w.setze(leiste(), e, steuer);
-      w.zeigeBuehne();
+      sichtbar();
     }
     w.modus('spiel');
     // first the task alone: on a phone it would disappear under the picture
