@@ -395,6 +395,7 @@
       return '.';
     };
     for (let y = 0; y < h; y++) {
+      const breit = [];  // things wider than a tile come after their row, or the ground of the next tile cuts them off
       for (let x = 0; x < b; x++) {
         const X = x * T, Y = y * T, z = an(x, y);
         const p = (px, py, pb, ph, f) => { g.fillStyle = f; g.fillRect(X + px, Y + py, pb, ph); };
@@ -612,16 +613,32 @@
           if (seite) { p(5, 0, 6, 16, '#7b4a2a'); p(5, 0, 2, 16, '#a8703f'); p(4, 5, 8, 4, '#5a3d27'); }
           else { p(0, unten ? 6 : 2, 16, 3, '#a8703f'); p(0, unten ? 9 : 5, 16, 1, '#5a3d27'); [2, 10].forEach(dx => p(dx, unten ? 9 : 5, 3, 7, '#7b4a2a')); if (unten) { p(0, 14, 16, 2, '#5a3d27'); } }
         } else if (z === '5') {  // mast with its sail
+          breit.push(() => {
           p(6, -44, 4, 60, '#7b4a2a'); p(6, -44, 1, 60, '#a8703f'); p(-18, -40, 52, 3, '#5a3d27'); p(-16, -37, 48, 20, '#f4ecd6'); p(-14, -17, 44, 3, '#e2d6b6'); [-4, 8, 20].forEach(dx => p(dx, -37, 1, 20, '#dccfae')); p(4, 12, 8, 4, '#5a3d27');
           p(2, -32, 12, 10, '#ffd34d'); p(4, -30, 8, 1, '#a87500'); p(4, -27, 8, 1, '#a87500'); p(4, -24, 8, 1, '#a87500'); p(1, -31, 1, 8, '#d99a00'); p(14, -31, 1, 8, '#d99a00');
+          });
         } else if (z === '6') {  // palm tree
+          breit.push(() => {
           p(6, -10, 4, 25, '#9a6b3f'); [-6, -1, 4, 9].forEach(dy => p(6, dy, 4, 1, '#6b4a2f')); p(-3, -17, 10, 4, '#3f9a4a'); p(9, -17, 10, 4, '#3f9a4a'); p(-6, -14, 5, 4, '#2f7a3a'); p(17, -14, 5, 4, '#2f7a3a'); p(4, -21, 8, 5, '#5fb95f'); p(0, -11, 5, 5, '#2f7a3a'); p(11, -11, 5, 5, '#2f7a3a'); p(6, -12, 2, 3, '#7b4a2a'); p(9, -12, 2, 3, '#7b4a2a');
+          });
         } else if (z === '7') {  // chest full of coins
           p(1, 2, 14, 5, '#ffd34d'); p(3, 0, 4, 3, '#ffe9a3'); p(8, 1, 5, 2, '#d99a00'); p(0, 6, 16, 9, '#7b4a2a'); p(0, 6, 16, 2, '#a8703f'); p(2, 6, 2, 9, '#d99a00'); p(12, 6, 2, 9, '#d99a00'); p(7, 9, 2, 3, '#ffd34d'); p(0, 14, 16, 1, '#5a3d27');
         } else if (z === '=') {  // tent of hides on wooden poles
-          [[-9, -26, 1], [23, -26, -1]].forEach(([a, c2, r]) => { for (let i = 0; i < 8; i++) p(a + r * i * 2 + 1, c2 - 6 + i * 2, 2, 2, '#6b4a2f'); });
-          for (let i = 0; i < 38; i++) { const br = 6 + Math.round(i * 0.75); p(8 - br / 2, -23 + i, br, 1, i % 12 < 6 ? '#c08a58' : '#b27c4b'); p(8 - br / 2, -23 + i, 2, 1, '#dcae7d'); p(8 + br / 2 - 2, -23 + i, 2, 1, '#8b5a34'); }
-          for (let i = 0; i < 18; i++) p(8 - i / 3, -3 + i, Math.ceil(i / 1.5) + 1, 1, '#3a2618'); [[-1, -8], [14, -2], [3, -15]].forEach(([a, c2]) => p(a, c2, 4, 1, '#6b4a2f'));
+          breit.push(() => {
+          p(-12, 13, 41, 3, 'rgba(36,28,51,0.22)');
+          for (let k = 0; k < 11; k++) [-1, 0, 1].forEach(r => p(7 + Math.round(r * k * 0.55), -24 - k + (r ? 0 : 2), 2, 1, r > 0 ? '#5a3d27' : '#8b5e3c'));  // the poles cross at the tip
+          for (let k = 0; k < 39; k++) {  // k rows below the tip; the light comes from the left, seams run down from the tip
+            const h = 2 + Math.round(k * 0.45), yy = -24 + k, naht = Math.round(h * 0.55);
+            p(8 - h, yy, h * 2, 1, '#c98f56'); p(8 - h, yy, h - naht, 1, '#dcae7d'); p(8 + naht, yy, h - naht, 1, '#a8703f');
+            if (k > 7) { p(8 - naht, yy, 1, 1, '#a8703f'); p(7 + naht, yy, 1, 1, '#8b5a34'); }
+            p(7 - h, yy, 1, 1, '#5a3d27'); p(8 + h, yy, 1, 1, '#5a3d27');
+            if (k === 11 || k === 16) p(8 - h, yy, h * 2, 1, '#a8432c');
+            if (k > 11 && k < 16) for (let q = 8 - h; q < 8 + h; q++) if (((q + 40) % 6 < 3 ? (q + 40) % 6 : 5 - (q + 40) % 6) === k - 12 - (k > 14 ? 1 : 0)) p(q, yy, 1, 1, '#a8432c');  // painted band
+          }
+          p(6, -24, 4, 2, '#5a3d27');
+          for (let k = 0; k < 17; k++) { const h = 1 + Math.floor(k * 0.36); p(7 - h, -2 + k, h * 2 + 2, 1, '#8b5a34'); p(8 - h, -2 + k, h * 2, 1, '#2f1f16'); if (k > 3) p(8 + h - Math.ceil(h / 2), -2 + k, Math.ceil(h / 2), 1, '#e8c596'); }  // door with a flap folded back
+          [-13, 27].forEach(a => p(a, 12, 2, 3, '#6b4a2f'));
+          });
         } else if (z === '+') {  // campfire with a pot of soup
           [[1, 12], [5, 14], [9, 14], [13, 12]].forEach(([a, c2]) => p(a - 1, c2, 4, 2, '#8d8f99')); p(2, 11, 12, 2, '#6b4a2f'); p(4, 10, 9, 1, '#8b5e3c');
           p(4, 4, 8, 7, '#e8762c'); p(6, 2, 4, 8, '#ffb03a'); p(7, 5, 2, 5, '#fff0b8'); p(0, -6, 1, 19, '#6b4a2f'); p(15, -6, 1, 19, '#6b4a2f'); p(0, -7, 16, 2, '#8b5e3c'); p(4, -4, 8, 6, '#3e4354'); p(4, -4, 8, 1, '#c98f56'); p(7, -6, 2, 2, '#565c6e');
@@ -661,8 +678,10 @@
           [[1, 34, 0], [5, 46, 1], [9, 38, 2], [13, 42, 0]].forEach(([dx, hoch, f], i) => { const biegt = Math.floor(zufall(x + i, y) * 5) - 2, l = hoch - Math.floor(zufall(y, x + i) * 12); for (let k = 0; k < l; k += 2) p(dx + Math.round(biegt * (k / l) ** 2 * 2), 14 - k, k > l * 0.7 ? 1 : k > l * 0.35 ? 2 : 3, 2, ['#4f9a42', '#6cc25c', '#3f7a34'][f]); });
           p(0, 14, 16, 2, '#4c8a3c');
         } else if (z === '>') {  // toadstool with a door
+          breit.push(() => {
           p(2, -4, 12, 19, '#f4ecd6'); p(2, -4, 2, 19, '#ddd0ae'); p(6, 5, 5, 10, '#7b4a2a'); p(9, 10, 1, 1, '#ffd34d'); p(4, 0, 3, 3, '#8fd0ff'); p(10, 0, 3, 3, '#8fd0ff');
           p(-7, -9, 30, 6, '#d92d20'); p(-5, -14, 26, 5, '#d92d20'); p(-1, -18, 18, 4, '#d92d20'); p(-7, -4, 30, 1, '#a01c12'); [[-3, -12, 4, 3], [5, -16, 5, 3], [15, -13, 4, 3], [9, -8, 4, 3], [0, -7, 3, 2], [19, -7, 3, 2]].forEach(([a, c2, bb, hh]) => p(a, c2, bb, hh, '#fffdf2'));
+          });
         } else if (z === '{') {  // daisy as high as a street lamp
           p(7, -20, 2, 35, '#4f9a42'); p(3, 2, 5, 2, '#4f9a42'); p(9, -4, 5, 2, '#4f9a42'); p(6, -34, 4, 16, '#ffffff'); p(0, -28, 16, 4, '#ffffff'); p(1, -33, 4, 4, '#ffffff'); p(11, -33, 4, 4, '#ffffff'); p(1, -23, 4, 4, '#ffffff'); p(11, -23, 4, 4, '#ffffff'); p(5, -29, 6, 6, '#ffd34d'); p(5, -24, 6, 1, '#d99a00');
         } else if (z === '}') {  // dewdrop
@@ -755,6 +774,7 @@
           p(7, -8, 2, 24, '#3e4354'); p(4, -11, 8, 4, '#565c6e'); p(5, -8, 6, 2, '#ffe9a3'); p(5, 14, 6, 2, '#3e4354');
         }
       }
+      breit.forEach(male => male());
     }
     return c;
   }
