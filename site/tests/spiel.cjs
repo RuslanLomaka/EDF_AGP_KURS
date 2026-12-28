@@ -244,6 +244,19 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
       await feld.locator('.ab-naechste').click();
       await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
     },
+    /** Gives every guest the right role, except the first one, then finds the good version. */
+    freigeben: async s => {
+      await feld.locator('.ab-aufklappen').click();
+      for (const [i, q] of s.gaeste.entries()) {
+        await feld.locator('.ab-rolle-' + (i ? q.rolle : q.rolle === 'lesen' ? 'bearbeiten' : 'lesen')).click();
+        await feld.locator('.ab-naechste').click();
+      }
+      if (s.zurueck) {
+        await feld.locator('.ab-version').nth(s.zurueck.versionen.findIndex(v => v.gut)).click();
+        await feld.locator('.ab-naechste').click();
+      }
+      await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
+    },
     /** Marks what is too hot, one wrong thing into the pot, the right ear. */
     kochen: async s => {
       await feld.locator('.ab-anheizen').click();

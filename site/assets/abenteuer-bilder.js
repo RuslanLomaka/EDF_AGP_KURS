@@ -27,10 +27,25 @@
     .toString(16).padStart(2, '0')).join('');
 
   const figurenLager = new Map();
-  // ---- creatures and hats of the fairy tale: aussehen may hold wesen (drache, geist, irrlicht, roboter, yeti, papagei, schnecke, ameise, grille, wespe, marienkaefer, muecke, krake, hai, krabbe, storch), hut (helm, spitz, zipfel, krone, kapitaen, cowboy, pharao, koch), troll
+  // ---- creatures and hats of the fairy tale: aussehen may hold wesen (drache, geist, irrlicht, roboter, yeti, papagei, schnecke, ameise, grille, wespe, marienkaefer, muecke, krake, hai, krabbe, storch, eule, besen), hut (helm, spitz, zipfel, krone, kapitaen, cowboy, pharao, koch), troll
   /** Filled ellipse with hard pixel edges. */
   const oval = (g, cx, cy, rx, ry, f) => { g.fillStyle = f; for (let y = Math.ceil(cy - ry); y <= cy + ry; y++) { const b = rx * Math.sqrt(Math.max(0, 1 - ((y - cy) / ry) ** 2)); g.fillRect(Math.round(cx - b), y, Math.max(1, Math.round(2 * b)), 1); } };
   const WESEN = {
+    // an enchanted broom with eyes and thin arms, 20 × 38
+    besen: [20, 38, (g, p) => {
+      p(9, 0, 3, 22, '#a8703f'); p(9, 0, 1, 22, '#d39a63'); p(5, 6, 5, 5, '#ffffff'); p(11, 6, 5, 5, '#ffffff'); p(6, 8, 2, 2, DUNKEL); p(12, 8, 2, 2, DUNKEL); p(8, 13, 5, 1, DUNKEL);
+      p(2, 17, 7, 2, '#a8703f'); p(1, 14, 2, 4, '#a8703f'); p(12, 17, 6, 2, '#a8703f'); p(17, 18, 2, 4, '#a8703f');
+      p(6, 21, 9, 3, '#d92d20'); for (let y = 24; y < 36; y++) { const b = 9 + Math.floor((y - 24) * 0.8); p(10 - Math.floor(b / 2), y, b, 1, y % 3 ? '#e3b85c' : '#c08f36'); } [3, 7, 11, 15].forEach(x => p(x, 30, 1, 7, '#a87500'));
+    }],
+    // an owl with glasses, the librarian, facing left, 26 × 32
+    eule: [26, 32, (g, p) => {
+      const [f, h, d, b] = ['#8b5e3c', '#b98a5c', '#5a3d27', '#f0dfc0'];
+      oval(g, 13, 20, 10, 10, f); oval(g, 11, 22, 6, 8, b); for (let y = 17; y < 28; y += 3) for (let x = 7 + (y % 2); x < 16; x += 3) p(x, y, 1, 1, h);  // body
+      p(20, 14, 4, 12, d); p(21, 12, 2, 3, d); oval(g, 12, 9, 10, 8, f); p(2, 0, 3, 5, d); p(4, 2, 3, 3, f); p(19, 0, 3, 5, d); p(17, 2, 3, 3, f);  // wing, head, ears
+      oval(g, 7, 10, 4, 4, b); oval(g, 16, 10, 4, 4, b); p(6, 9, 3, 3, DUNKEL); p(15, 9, 3, 3, DUNKEL); p(6, 9, 1, 1, '#ffffff'); p(15, 9, 1, 1, '#ffffff');
+      p(3, 6, 9, 1, '#ffd34d'); p(12, 6, 9, 1, '#ffd34d'); p(11, 9, 1, 2, '#ffd34d'); p(10, 12, 3, 4, '#f2a93b'); p(11, 15, 1, 2, '#c4622d');  // glasses, beak
+      p(8, 29, 4, 2, '#f2a93b'); p(14, 29, 4, 2, '#f2a93b');
+    }],
     // a round green dragon with reading glasses and a stamp on a chain, facing left, 48 × 44
     drache: [48, 44, (g, p) => {
       const [f, h, d, bauch] = ['#4f9a5b', '#7cc47f', '#357043', '#f0dc9a'];
