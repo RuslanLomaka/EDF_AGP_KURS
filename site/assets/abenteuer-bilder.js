@@ -27,7 +27,7 @@
     .toString(16).padStart(2, '0')).join('');
 
   const figurenLager = new Map();
-  // ---- creatures and hats of the fairy tale: aussehen may hold wesen (drache, geist, irrlicht, roboter, yeti, papagei, schnecke, ameise, grille, wespe, marienkaefer, muecke), hut (helm, spitz, zipfel, krone, kapitaen, cowboy), troll
+  // ---- creatures and hats of the fairy tale: aussehen may hold wesen (drache, geist, irrlicht, roboter, yeti, papagei, schnecke, ameise, grille, wespe, marienkaefer, muecke), hut (helm, spitz, zipfel, krone, kapitaen, cowboy, pharao), troll
   /** Filled ellipse with hard pixel edges. */
   const oval = (g, cx, cy, rx, ry, f) => { g.fillStyle = f; for (let y = Math.ceil(cy - ry); y <= cy + ry; y++) { const b = rx * Math.sqrt(Math.max(0, 1 - ((y - cy) / ry) ** 2)); g.fillRect(Math.round(cx - b), y, Math.max(1, Math.round(2 * b)), 1); } };
   const WESEN = {
@@ -145,6 +145,9 @@
       const f = a.hutfarbe || '#d92d20', f2 = schatten(f, 0.78);
       if (gross) { p(10, 9, 28, 5, '#ffffff'); p(12, 4, 24, 6, f); p(18, 1, 19, 4, f); p(12, 8, 24, 1, f2); p(35, 2, 6, 9, f2); p(35, 10, 7, 6, '#ffffff'); }
       else { p(2, 2, 12, 2, '#ffffff'); p(3, -1, 10, 3, f); p(5, -4, 8, 3, f); p(3, 1, 10, 1, f2); p(12, -3, 3, 4, f2); p(13, 1, 3, 3, '#ffffff'); }
+    } else if (a.hut === 'pharao') {  // striped cloth of a pharaoh, down to the shoulders, with a small golden snake
+      if (gross) { p(10, 3, 28, 9, '#ffd34d'); p(7, 8, 6, 26, '#ffd34d'); p(35, 8, 6, 26, '#ffd34d'); [5, 9].forEach(y => p(10, y, 28, 2, '#2563a8')); [13, 18, 23, 28].forEach(y => { p(7, y, 6, 2, '#2563a8'); p(35, y, 6, 2, '#2563a8'); }); p(22, 1, 4, 8, '#d99a00'); p(23, 2, 2, 2, '#d92d20'); }
+      else { p(2, 0, 12, 4, '#ffd34d'); p(1, 2, 2, 11, '#ffd34d'); p(13, 2, 2, 11, '#ffd34d'); p(2, 2, 12, 1, '#2563a8'); [5, 8, 11].forEach(y => { p(1, y, 2, 1, '#2563a8'); p(13, y, 2, 1, '#2563a8'); }); p(7, -2, 2, 4, '#d99a00'); }
     } else if (a.hut === 'krone') {
       if (gross) { p(14, 3, 20, 5, '#ffd34d'); [14, 20, 26, 32].forEach(x => p(x, 0, 3, 4, '#ffd34d')); p(14, 7, 20, 1, '#d99a00'); p(18, 4, 2, 2, '#d92d20'); p(27, 4, 2, 2, '#2563eb'); }
       else { p(4, -2, 8, 3, '#ffd34d'); p(4, -4, 1, 2, '#ffd34d'); p(7, -4, 2, 2, '#ffd34d'); p(11, -4, 1, 2, '#ffd34d'); p(6, -1, 1, 1, '#d92d20'); p(9, -1, 1, 1, '#2563eb'); }
@@ -582,6 +585,21 @@
           p(4, 4, 8, 7, '#e8762c'); p(6, 2, 4, 8, '#ffb03a'); p(7, 5, 2, 5, '#fff0b8'); p(0, -6, 1, 19, '#6b4a2f'); p(15, -6, 1, 19, '#6b4a2f'); p(0, -7, 16, 2, '#8b5e3c'); p(4, -4, 8, 6, '#3e4354'); p(4, -4, 8, 1, '#c98f56'); p(7, -6, 2, 2, '#565c6e');
         } else if (z === '&') {  // skull of a mammoth with its tusks
           p(4, 2, 8, 9, '#e9dcc0'); p(5, 0, 6, 3, '#f5ecd8'); p(5, 5, 2, 2, '#4a382f'); p(9, 5, 2, 2, '#4a382f'); p(7, 9, 2, 4, '#cbb994'); [[2, 9], [1, 11], [0, 13], [-1, 11], [-2, 8]].forEach(([a, c2]) => { p(a, c2, 3, 2, '#f5ecd8'); p(13 - a, c2, 3, 2, '#f5ecd8'); });
+        } else if (z === 'Δ') {  // pyramid: as big as the rectangle of these signs, built in steps
+          let x0 = x, y0 = y, b0 = 1, h0 = 1; while (an(x0 - 1, y) === 'Δ') x0 -= 1; while (an(x, y0 - 1) === 'Δ') y0 -= 1; while (an(x0 + b0, y) === 'Δ') b0 += 1; while (an(x, y0 + h0) === 'Δ') h0 += 1;
+          for (let i = 0; i < 4; i++) {
+            const v = ((y - y0) * 16 + i * 4 + 4) / (h0 * 16), mitte = b0 * 8 - (x - x0) * 16, halb = v * b0 * 8, li = Math.max(0, Math.round(mitte - halb)), re = Math.min(16, Math.round(mitte + halb));
+            if (re <= li) continue;
+            p(li, i * 4, re - li, 4, '#e0ae62'); const m = Math.min(re, Math.max(li, mitte + 2)); if (re > m) p(m, i * 4, re - m, 4, '#b98544'); p(li, i * 4 + 3, re - li, 1, '#9a6b35');
+            for (let q = (i % 2) * 5 + 3; q < 16; q += 9) if (q > li && q < re) p(q, i * 4, 1, 3, '#9a6b35');
+          }
+        } else if (z === '§' || z === '£') {  // sphinx, two tiles: § is the head, £ the back; it looks like a cat
+          if (z === '£') { p(0, 4, 13, 9, '#d9a860'); p(0, 4, 13, 1, '#f0cd97'); p(9, 6, 5, 7, '#c79148'); p(13, 3, 2, 6, '#c79148'); p(0, 13, 16, 2, '#a8783f'); }
+          else { p(3, 4, 13, 9, '#d9a860'); p(0, 10, 10, 3, '#d9a860'); p(0, 12, 10, 1, '#c79148'); p(3, -8, 11, 14, '#ffd34d'); [-6, -2, 2].forEach(q => p(3, q, 11, 1, '#2563a8')); p(5, -6, 7, 9, '#d9a860'); p(3, -11, 3, 4, '#d9a860'); p(11, -11, 3, 4, '#d9a860'); p(6, -3, 1, 2, '#3a2618'); p(10, -3, 1, 2, '#3a2618'); p(8, 0, 1, 1, '#7a4a26'); p(0, 13, 16, 2, '#a8783f'); }
+        } else if (z === '¦') {  // obelisk with signs
+          p(2, 14, 12, 2, 'rgba(36,28,51,0.2)'); p(3, 11, 10, 4, '#c79148'); p(5, -17, 6, 28, '#e0ae62'); p(10, -17, 1, 28, '#b98544'); p(6, -20, 4, 3, '#ffd34d'); p(7, -22, 2, 2, '#ffd34d'); [[6, -13, 3, 1], [7, -11, 1, 3], [6, -6, 3, 2], [6, -1, 1, 3], [8, -1, 1, 3], [6, 5, 3, 1]].forEach(q => p(...q, '#7a4a26'));
+        } else if (z === '¤') {  // sacks of grain
+          [[0, 6], [8, 6], [4, 0]].forEach(([a, c2]) => { p(a, c2, 8, 9, '#8b5e3c'); p(a + 1, c2 + 1, 6, 7, '#d9b98a'); p(a + 2, c2, 4, 2, '#f0d9ae'); p(a + 3, c2 + 4, 2, 3, '#d99a00'); });
         } else if (z === '$') {  // cactus
           p(2, 14, 12, 2, 'rgba(36,28,51,0.2)'); p(6, -9, 5, 24, '#3f8a4a'); p(1, -1, 3, 7, '#3f8a4a'); p(1, 4, 6, 3, '#3f8a4a'); p(13, -5, 3, 8, '#3f8a4a'); p(10, 1, 6, 3, '#3f8a4a');
           p(7, -8, 1, 22, '#6dbb6a'); p(2, 0, 1, 5, '#6dbb6a'); p(14, -4, 1, 5, '#6dbb6a'); p(10, -8, 1, 22, '#2f6b3a'); [[8, -5], [9, 1], [8, 7], [9, 11]].forEach(([a, c2]) => p(a, c2, 1, 1, '#f3f7d8')); p(6, -11, 5, 2, '#e85d8a'); p(8, -12, 1, 1, '#ffd34d');
@@ -754,7 +772,7 @@
     }
     return lager.get(key);
   }
-  /** hund, katze, ente, schmetterling, ren or mammut (bigger than a tile); phase 0 or 1 moves the legs. */
+  /** hund, katze, ente, schmetterling, ren, kamel or mammut (bigger than a tile); phase 0 or 1 moves the legs. */
   const tier = (art, rechts, phase) => art === 'mammut' ? gespiegelt(art, 32, 24, rechts, phase, p => {
     const f = '#8a5a36', f2 = '#6b4327', f3 = '#a87347';
     p(9, 4, 19, 12, f); p(13, 1, 12, 4, f); p(28, 7, 2, 7, f2); p(3, 3, 10, 10, f); p(5, 0, 7, 4, f3); p(9, 5, 4, 6, f2); p(5, 6, 1, 2, DUNKEL);
@@ -762,6 +780,7 @@
     for (let x = 9; x < 28; x += 3) p(x, 15, 2, 3 + x % 2, f2); p(14, 3, 8, 1, f3);
     p(10 + phase, 17, 4, 6, f); p(15 - phase, 17, 3, 6, f2); p(21 + phase, 17, 4, 6, f); p(26 - phase, 17, 3, 6, f2);
   }) : gespiegelt(art, 18, 14, rechts, phase, p => {
+    if (art === 'kamel') { const f = '#c98f56', f2 = '#a8703f'; p(5, 5, 11, 4, f); p(8, 2, 5, 3, f); p(9, 1, 3, 1, f); p(3, 2, 2, 6, f); p(0, 1, 5, 3, f); p(0, 3, 1, 1, f2); p(2, 1, 1, 1, DUNKEL); p(7, 4, 7, 2, '#d92d20'); p(7, 5, 7, 1, '#ffd34d'); p(6 + phase, 9, 1, 4, f2); p(8 - phase, 9, 1, 4, f); p(12 + phase, 9, 1, 4, f2); p(15 - phase, 9, 1, 4, f); return; }
     if (art === 'ren') { const f = '#8a5a36', f2 = '#6b4327'; p(5, 5, 11, 4, f); p(14, 4, 3, 2, '#f3efe6'); p(4, 3, 4, 4, f); p(1, 3, 5, 3, f); p(0, 4, 2, 2, '#d92d20'); p(3, 3, 1, 1, DUNKEL); p(5, 0, 1, 3, '#d9b98a'); p(3, 0, 5, 1, '#d9b98a'); p(3, -1, 1, 1, '#d9b98a'); p(7, -1, 1, 1, '#d9b98a'); p(6 + phase, 9, 2, 4, f2); p(8 - phase, 9, 1, 4, f); p(12 - phase, 9, 2, 4, f2); p(15, 9, 1, 4 - phase, f); return; }
     if (art === 'schmetterling') { const h = phase ? 3 : 7; p(8, 5, 2, 7, DUNKEL); p(6, 3, 1, 2, DUNKEL); p(11, 3, 1, 2, DUNKEL); p(8 - h, 2, h, 5, '#f2a93b'); p(10, 2, h, 5, '#f2a93b'); p(9 - h, 7, h - 1, 4, '#d9612b'); p(10, 7, h - 1, 4, '#d9612b'); p(9 - h, 3, 2, 2, '#2563eb'); p(8 + h, 3, 2, 2, '#2563eb'); return; }
     if (art === 'ente') { p(5, 6, 9, 4, '#f3efe6'); p(13, 5, 2, 2, '#f3efe6'); p(4, 2, 4, 5, '#2f7a4f'); p(2, 4, 2, 1, '#e8762c'); p(5, 3, 1, 1, DUNKEL); p(7, 10, 1, 2, '#e8762c'); p(10, 10, 1, 2 - phase, '#e8762c'); return; }
@@ -847,7 +866,7 @@
     posen.set(key, fertig);
     return fertig;
   }
-  function hutGross(a, q) { if (a.hut === 'zipfel') { const f = a.hutfarbe || '#d92d20'; q(8, 5, 16, 3, '#ffffff'); q(9, 1, 14, 4, f); q(6, 0, 11, 3, f); q(5, 2, 3, 6, schatten(f, 0.78)); q(4, 7, 4, 4, '#ffffff'); } if (a.hut === 'krone') { q(10, 2, 12, 4, '#ffd34d'); [10, 15, 20].forEach(x => q(x, 0, 2, 3, '#ffd34d')); } }
+  function hutGross(a, q) { if (a.hut === 'zipfel') { const f = a.hutfarbe || '#d92d20'; q(8, 5, 16, 3, '#ffffff'); q(9, 1, 14, 4, f); q(6, 0, 11, 3, f); q(5, 2, 3, 6, schatten(f, 0.78)); q(4, 7, 4, 4, '#ffffff'); } if (a.hut === 'pharao') { q(8, 0, 16, 6, '#ffd34d'); q(8, 2, 16, 1, '#2563a8'); q(6, 3, 4, 17, '#ffd34d'); q(22, 3, 3, 17, '#ffd34d'); [7, 11, 15].forEach(y => { q(6, y, 4, 1, '#2563a8'); q(22, y, 3, 1, '#2563a8'); }); q(16, 0, 2, 4, '#d99a00'); } if (a.hut === 'krone') { q(10, 2, 12, 4, '#ffd34d'); [10, 15, 20].forEach(x => q(x, 0, 2, 3, '#ffd34d')); } }
 
   window.abenteuerBilder = { T, flaeche, figur, pose, portrait, handyBild, schatten, maleWelt, draussen, ding, DINGE, tier, fahrzeug, AUSSEN };
 })();
