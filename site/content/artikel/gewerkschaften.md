@@ -5,8 +5,8 @@ datum: "2026-11-01"
 reihenfolge: 5
 thema: "Arbeitsrecht"
 abschnittsnummern: true
-#worttipps: true
-#standard: "2026-12-22"
+worttipps: true
+standard: "2026-12-22"
 stichwoerter:
   - Gewerkschaft
   - Gewerkschaften
@@ -197,7 +197,7 @@ Gewerkschaften **beraten** ihre Mitglieder und **helfen** bei Fragen und Problem
 
 Das sind Beispiele. Den genauen Beitrag legt jede Gewerkschaft selbst fest. Was „brutto“ heißt, steht in der Lektion [Brutto und netto](/artikel/brutto-und-netto/).
 
-- **Ab wann hilft der Rechtsschutz?** Bei vielen Gewerkschaften erst **nach einigen Monaten**. Fragen Sie danach, bevor Sie unterschreiben. Wer erst nach der Kündigung eintritt, bekommt oft keine Hilfe für diesen Fall.
+- **Ab wann hilft der Rechtsschutz?** Beratung gibt es oft sofort. Hilfe **vor Gericht** gibt es meistens erst **nach drei Monaten** Mitgliedschaft. Warten Sie also nicht, bis die Kündigung da ist, und fragen Sie nach der Regel Ihrer Gewerkschaft.
 - **Muss ich es der Firma sagen?** Nein. Auch im [Vorstellungsgespräch](/artikel/vorstellungsgespraech/) darf man nach überwiegender Meinung **nicht danach fragen**. [Und die Steuer?]{#t-steuer .plus art="tipp" text="Heben Sie die Bescheinigung über Ihren Beitrag auf. Sie können den Beitrag in der Steuererklärung angeben und bekommen vielleicht einen Teil zurück."}
 
 ## Welche Gewerkschaften gibt es? {#welche}
@@ -619,6 +619,7 @@ Die Bedingungen in den Fabriken waren schlecht: **lange Arbeitstage**, **wenig L
 - [§ 4 Tarifvertragsgesetz – Wirkung des Tarifvertrags](https://www.gesetze-im-internet.de/tvg/__4.html)
 - [Tarifbindung 2025 bei 49 Prozent](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/03/PD26_097_623.html) (Statistisches Bundesamt)
 - [Urabstimmung](https://www.igmetall.de/tarif/tariflexikon/urabstimmung) (IG Metall, Tariflexikon)
+- [Beratung und Rechtsschutz](https://www.igmetall.de/service/leistungen/sachkundige-beratung-und-kostenlose-prozessvertretung) (IG Metall)
 - [Bahnstreik: Wie komme ich zur Arbeit?](https://www.igmetall.de/service/ratgeber/wie-kommt-man-trotz-bahnstreik-zur-arbeit) (IG Metall) und [Streik, Hochwasser, Schneechaos](https://www.ihk-muenchen.de/ratgeber/recht/arbeitsrecht/bestehende-arbeitsverhaeltnisse-kuendigung-sozialversicherung/streik-hochwasser-schneechaos/) (IHK München)
 - [Fragerecht des Arbeitgebers bei Vorstellungsgesprächen](https://www.ihk.de/konstanz/recht-und-steuern/arbeitsrecht/begruendung-von-arbeitsverhaeltnissen/fragerechtdesarbeitgebersbeivorstellungsgespraechen-1671846) (IHK Konstanz)
 - [Arbeitskämpfe in Ägypten – die ersten Streiks der Geschichte](https://www.lernhelfer.de/schuelerlexikon/geschichte/artikel/arbeitskaempfe-aegypten-die-ersten-streiks-der-geschichte) (Lernhelfer)

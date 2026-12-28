@@ -217,6 +217,8 @@ Eine **Verspätung** [Ver·**spä**·tung]{.aussprache} kann allen passieren. Wi
 
 > „Guten Morgen, hier ist Olena Kovalenko. Mein Bus hat Verspätung. Ich bin etwa um 8:10 Uhr da. Es tut mir leid.“
 
+Was bei einem **Streik** von Bus und Bahn gilt, steht in der Lektion [Gewerkschaften](/artikel/gewerkschaften/#streik-bahn).
+
 Und wenn Sie dann ankommen? Kurz entschuldigen, anfangen zu arbeiten. In eine laufende Besprechung gehen Sie leise hinein, setzen sich und erklären den Grund später.
 
 ::: achtung
