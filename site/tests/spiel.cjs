@@ -244,6 +244,19 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
       await feld.locator('.ab-naechste').click();
       await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
     },
+    /** Marks what is too hot, one wrong thing into the pot, the right ear. */
+    kochen: async s => {
+      await feld.locator('.ab-anheizen').click();
+      for (const [i, r] of s.roh.entries()) if (r.scharf) await feld.locator('.ab-teil-' + i).click();
+      await feld.locator('.ab-abschmecken').click();
+      await feld.locator('.ab-naechste').click();
+      for (const [i, q] of s.toepfe.entries()) {
+        await feld.locator('.ab-weg').filter({ hasText: q.wege[i ? 0 : 1] }).click();
+        await feld.locator('.ab-naechste').click();
+      }
+      await feld.locator('.ab-ohr-' + s.ohr.was).click();
+      await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
+    },
     /** One wrong answer (the first question), then the package that works. */
     tarif: async s => {
       await feld.locator('.ab-eroeffnen').click();
