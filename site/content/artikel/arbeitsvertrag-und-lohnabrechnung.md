@@ -10,6 +10,10 @@ standard: "2026-12-22"
 stichwoerter:
   - Arbeitsvertrag
   - Vertrag unterschreiben
+  - Ausbildungsvertrag
+  - Ausbildung
+  - Azubi
+  - Ausbildungsvergütung
   - Vertrag prüfen
   - Probezeit
   - befristet
@@ -54,6 +58,7 @@ quelle: "Eigene Lektion auf Wunsch der Kursleitung, geprüft an Gesetzestexten u
 - Rechnen Sie Ihren **Stundenlohn** aus. Ab dem 1. Januar 2027 sind für fast alle mindestens **14,60 € brutto** Pflicht.
 - Prüfen Sie **jeden Monat die Lohnabrechnung**: Stunden, Lohn, Abzüge, Geld auf dem Konto.
 - Fehlt etwas? **Schnell und schriftlich** nachfragen, denn oft haben Sie nur **drei Monate** Zeit.
+- Für eine Ausbildung gibt es einen eigenen Vertrag: den **Ausbildungsvertrag**. Nach der Probezeit kann der Betrieb fast nicht mehr kündigen.
 :::
 
 ::: notiz
@@ -71,7 +76,8 @@ quelle: "Eigene Lektion auf Wunsch der Kursleitung, geprüft an Gesetzestexten u
 | 0:10 | Bild „Vom Brutto zum Netto“ und die Muster-Abrechnung, Zeile für Zeile. |
 | 0:35 | Prüfen und nachfragen: die fünf Schritte, dann die E-Mail. |
 | 0:50 | **Aufgabe C** (Rollenspiel im Lohnbüro). |
-| 1:15 | Quiz. Das Spiel ist Hausaufgabe oder Zusatz für Schnelle (25 Min.). |
+| 1:10 | „Der Ausbildungsvertrag“ (Abschnitt 9), wenn jemand eine Ausbildung plant. Sonst zum Selbstlesen. |
+| 1:20 | Quiz. Das Spiel ist Hausaufgabe oder Zusatz für Schnelle (25 Min.). |
 
 - **Wenn die Zeit knapp ist:** „Was Sie aufheben“ zum Selbstlesen geben. **Nie streichen:** Stundenlohn ausrechnen und Aufgabe C.
 - **Mindestziel für alle:** Jede Person kann ihren Stundenlohn ausrechnen und kennt den Satz „Ich möchte den Vertrag zuerst in Ruhe lesen“.
@@ -380,6 +386,100 @@ Kaufen Sie einen Ordner und schreiben Sie „Arbeit“ darauf. Er ist später vi
 Die **Lohnsteuerbescheinigung** [**Lohn**·steu·er·be·schei·ni·gung]{.aussprache} bekommen Sie am Anfang des neuen Jahres oder am Ende der Arbeit. Dort steht alles, was Sie im Jahr verdient und an Steuern bezahlt haben.
 
 **Das lohnt sich:** Mit einer **Steuererklärung** [**Steu**·er·er·klä·rung]{.aussprache} bekommen viele Menschen Geld zurück, im Durchschnitt waren es zuletzt 1.240 €. Besonders gut sind die Chancen, wenn Sie nur einen Teil vom Jahr gearbeitet haben. Müssen Sie keine abgeben, haben Sie für eine freiwillige Erklärung **vier Jahre** Zeit.
+
+## Der Ausbildungsvertrag {#ausbildungsvertrag}
+
+<p class="bild"><img src="/artikel/bilder/ausbildungsvertrag-weg.svg" alt="Der Weg mit einem Ausbildungsvertrag, vier Stationen. 1: Vertrag, vor dem ersten Tag. 2: Probezeit, 1 bis 4 Monate, beide können sofort kündigen. 3: Ausbildung in Betrieb und Berufsschule, der Betrieb kann nur aus einem wichtigen Grund kündigen. 4: Prüfung bestanden, der Vertrag endet am selben Tag." width="400" height="400"></p>
+
+::: notiz
+**So erklären Sie das Bild**
+
+1. „Alle schauen auf die 1. Der Vertrag ist fertig, **bevor** die Ausbildung beginnt.“
+2. „Die 2 ist die Probezeit: mindestens einen, höchstens vier Monate. Da können beide sofort Schluss machen.“
+3. „Die 3 ist die lange Zeit in Betrieb und Schule. Jetzt braucht der Betrieb für eine Kündigung einen sehr wichtigen Grund.“
+4. „Die 4: Prüfung bestanden! Am selben Tag endet der Vertrag.“
+5. Frage: „Was braucht man am Tag nach der Prüfung?“ (Einen neuen Vertrag, einen **Arbeitsvertrag**.)
+:::
+
+Sie möchten einen Beruf lernen, zum Beispiel Köchin oder Elektroniker? Dann bekommen Sie keinen normalen Arbeitsvertrag, sondern einen **Ausbildungsvertrag** [**Aus**·bil·dungs·ver·trag]{.aussprache}. Der Unterschied: Bei der Arbeit zählt, was Sie **tun**. In der Ausbildung zählt, was Sie **lernen**. Wer eine Ausbildung macht, heißt **Auszubildende** oder **Auszubildender**, kurz: **Azubi** [A·**zu**·bi]{.aussprache}.
+
+Viele Regeln sind gleich, zum Beispiel bei Urlaub und Krankheit. Diese sind anders:
+
+| | Arbeitsvertrag | Ausbildungsvertrag |
+|---------|---------|---------|
+| **Schriftlich** | Teile erst nach 1 Monat | alles **vor dem Beginn** |
+| **Probezeit** | höchstens 6 Monate | 1 bis **4 Monate** |
+| **Geld** | Mindestlohn | **Ausbildungsvergütung**, jedes Jahr mehr |
+| **Kündigung in der Probezeit** | meistens 2 Wochen Frist | sofort, ohne Frist |
+| **Kündigung danach durch die Firma** | mit Frist | nur aus einem **wichtigen Grund** |
+| **Ende** | meistens offen | nach der Ausbildungszeit oder mit der bestandenen Prüfung |
+
+**Das muss im Ausbildungsvertrag stehen:**
+
+- der **Beruf**, den Sie lernen, und wie die Ausbildung aufgebaut ist
+- Beginn und Dauer, Ausbildungsort und tägliche Ausbildungszeit
+- Probezeit, Vergütung, Urlaub und was es für Überstunden gibt
+- wann man kündigen kann
+- ob Sie das **Berichtsheft** auf Papier oder am Computer schreiben
+
+Der Vertrag darf auch digital kommen, wenn Sie ihn speichern und drucken können. Sind Sie unter 18, müssen auch Ihre Eltern zustimmen. Der Betrieb meldet den Vertrag bei der **Kammer** an.
+
+### Wie viel Geld gibt es? {#ausbildungsverguetung}
+
+Für die Ausbildung gilt der Mindestlohn nicht. Es gibt aber eine **Mindestvergütung**. Beginnt die Ausbildung 2027, sind das brutto im Monat:
+
+| 1. Jahr | 2. Jahr | 3. Jahr | 4. Jahr |
+|---|---|---|---|
+| 764 € | 902 € | 1.031 € | 1.070 € |
+
+Viele Betriebe zahlen mehr. Gibt es in der Branche einen Tarifvertrag, muss auch ein Betrieb ohne Tarifvertrag mindestens **80 Prozent** davon zahlen. In einigen Tarifverträgen steht weniger als die Mindestvergütung. Das ist die Ausnahme.
+
+*Beispiel:* Amina lernt ab August 2027 Bäckerin. Im Vertrag stehen 700 € für das erste Jahr, und einen Tarifvertrag hat der Betrieb nicht. Das ist zu wenig. Sie fragt nach und bekommt einen neuen Vertrag.
+
+### Das muss der Betrieb tun, das müssen Sie tun {#ausbildung-pflichten}
+
+**Der Betrieb**
+
+- bringt Ihnen den Beruf bei. Putzen und Kaffee kochen dürfen nicht Ihre Hauptarbeit sein.
+- gibt Ihnen **Werkzeug und Material kostenlos**.
+- lässt Sie in die **Berufsschule** und zu den Prüfungen gehen und bezahlt diese Zeit. Sie dürfen für den Schulbesuch keinen Urlaub nehmen müssen.
+- darf für die Ausbildung **kein Geld von Ihnen** verlangen.
+
+**Sie**
+
+- lernen mit, passen auf Werkzeug und Maschinen auf und machen, was man Ihnen für die Ausbildung aufträgt.
+- gehen in die Berufsschule und führen das Berichtsheft.
+
+### Kündigen: nach der Probezeit fast nur noch Sie {#ausbildung-kuendigen}
+
+Nach der Probezeit darf der Betrieb nur aus einem **wichtigen Grund** kündigen, zum Beispiel wegen Diebstahl. **Sie** können mit **vier Wochen** Frist kündigen, wenn Sie die Ausbildung aufgeben oder einen anderen Beruf lernen möchten. Jede Kündigung braucht Papier und eine echte Unterschrift. Nach der Probezeit muss auch der Grund darin stehen.
+
+**Prüfung bestanden?** Dann endet der Vertrag sofort. Fragen Sie schon Monate vorher, ob der Betrieb Sie übernimmt. Arbeiten Sie danach einfach weiter und niemand hat etwas vereinbart, haben Sie einen **unbefristeten** Arbeitsvertrag. **Nicht bestanden?** Auf Ihren Wunsch geht die Ausbildung bis zur nächsten Prüfung weiter, höchstens ein Jahr.
+
+::: info
+**Diese Regeln gelten für die duale Ausbildung** in Betrieb und Berufsschule. Für andere Ausbildungen, zum Beispiel in der Pflege, gibt es eigene Gesetze. Dort kann die Probezeit länger sein.
+
+**Ärger in der Ausbildung?** Sprechen Sie mit der Ausbilderin, dem Betriebsrat oder der Berufsschule. Die **Kammer** berät Betriebe und Azubis. Fragen kann man kostenlos auch der Gewerkschaftsjugend stellen: [Dr. Azubi](https://jugend.dgb.de/ausbildung/beratung/dr-azubi). Bei Prüfungsangst oder Lernproblemen helfen Ehrenamtliche von [VerA](https://vera.ses-bonn.de/).
+:::
+
+Welche Ausbildungen es gibt und wer Geld dazugibt, lesen Sie in der Lektion [Ausbildung, Anerkennung und Förderung](/artikel/ausbildung-anerkennung-foerderung/).
+
+```uebung
+typ: zuordnen
+frage: "Neue Fälle: Darf der Ausbildungsbetrieb das?"
+gruppen:
+  "Ja, das ist erlaubt":
+    - "Die Probezeit dauert vier Monate."
+    - "Im zweiten Monat kündigt der Betrieb von heute auf morgen, auf Papier."
+    - "Der Vertrag kommt als PDF, zwei Wochen vor dem Beginn."
+    - "Am Tag nach der bestandenen Prüfung gibt es keine Arbeit mehr."
+  "Nein, das geht nicht":
+    - "Ein Azubi soll die Messer für die Kochausbildung selbst bezahlen."
+    - "Im zweiten Jahr kündigt der Betrieb, weil es weniger Aufträge gibt."
+    - "Für die Berufsschule soll Lea Urlaub nehmen."
+    - "Die Probezeit dauert sechs Monate, wie bei den Kollegen."
+erklaerung: "In der Ausbildung dauert die Probezeit höchstens vier Monate, und so lange können beide sofort kündigen. Danach braucht der Betrieb einen wichtigen Grund, weniger Aufträge reichen normalerweise nicht. Werkzeug und Zeit für die Berufsschule bezahlt der Betrieb."
+```
 
 ## Üben im Kurs {#ueben}
 
@@ -690,7 +790,7 @@ Die wichtigsten Wörter zuerst. Mehr Wörter finden Sie darunter.
 :   Die Zeit, in der Sie fehlenden Lohn verlangen müssen. Danach ist es zu spät. *Die Ausschlussfrist in meinem Vertrag ist drei Monate.*
 
 <details class="weitere-woerter">
-<summary>Weitere Wörter (17)</summary>
+<summary>Weitere Wörter (20)</summary>
 
 **die Zusage, die Zusagen** [**Zu**·sa·ge]{.aussprache}
 :   Die Antwort „Ja, Sie bekommen die Stelle“. *Am Freitag kam die Zusage.*
@@ -700,6 +800,15 @@ Die wichtigsten Wörter zuerst. Mehr Wörter finden Sie darunter.
 
 **der Beweis, die Beweise** [Be·**weis**]{.aussprache}
 :   Etwas, das zeigt: Das stimmt wirklich. *Mein Stundenzettel ist ein guter Beweis.*
+
+**der Ausbildungsvertrag, die Ausbildungsverträge** [**Aus**·bil·dungs·ver·trag]{.aussprache}
+:   Der Vertrag zwischen einem Betrieb und einer Person, die dort einen Beruf lernt. *Im Ausbildungsvertrag steht, welchen Beruf ich lerne.*
+
+**der Azubi, die Azubis** [A·**zu**·bi]{.aussprache}
+:   Kurz für: der oder die Auszubildende. Eine Person, die eine Ausbildung macht. *Die Azubis gehen am Montag in die Berufsschule.*
+
+**die Ausbildungsvergütung, die Ausbildungsvergütungen** [**Aus**·bil·dungs·ver·gü·tung]{.aussprache}
+:   Das Geld, das Azubis jeden Monat vom Betrieb bekommen. *Im zweiten Jahr steigt die Ausbildungsvergütung.*
 
 **die Kündigungsfrist, die Kündigungsfristen** [**Kün**·di·gungs·frist]{.aussprache}
 :   Die Zeit zwischen der Kündigung und dem letzten Arbeitstag. *In der Probezeit ist die Kündigungsfrist zwei Wochen.*
@@ -798,9 +907,16 @@ Fehlt Lohn, müssen Sie ihn **innerhalb dieser Zeit** verlangen, meistens in dre
 
 </details>
 
+<details>
+<summary>Wie lange darf die Probezeit in einer Ausbildung dauern?</summary>
+
+**Mindestens einen und höchstens vier Monate.** In dieser Zeit können beide sofort kündigen. Danach braucht der Betrieb einen wichtigen Grund.
+
+</details>
+
 ## Quellen {#quellen}
 
-Geprüft am 27. Dezember 2026.
+Geprüft am 27. und 28. Dezember 2026.
 
 - [§ 2 Nachweisgesetz – was die Firma bis wann schriftlich geben muss](https://www.gesetze-im-internet.de/nachwg/__2.html) und [§ 2a Schwarzarbeitsbekämpfungsgesetz – diese Branchen brauchen Papier](https://www.gesetze-im-internet.de/schwarzarbg_2004/__2a.html)
 - [§ 611a BGB – Arbeitsvertrag](https://www.gesetze-im-internet.de/bgb/__611a.html), [§ 622 BGB – Kündigungsfristen und Probezeit](https://www.gesetze-im-internet.de/bgb/__622.html), [§ 623 BGB – Kündigung nur auf Papier](https://www.gesetze-im-internet.de/bgb/__623.html)
@@ -816,3 +932,5 @@ Geprüft am 27. Dezember 2026.
 - [§ 12a Arbeitsgerichtsgesetz – Kosten für den Anwalt](https://www.gesetze-im-internet.de/arbgg/__12a.html)
 - Ratgeber des DGB: [Arbeiten in Deutschland](https://www.dgb.de/service/ratgeber/arbeiten-in-deutschland/), [Befristung](https://www.dgb.de/service/ratgeber/befristung/), [Urlaub](https://www.dgb.de/service/ratgeber/urlaub/), [Mindestlohn](https://www.dgb.de/service/ratgeber/mindestlohn/)
 - [Die Regeln der Mannschaft von Bartholomew Roberts, 1724 gedruckt](https://standardebooks.org/ebooks/captain-charles-johnson/a-general-history-of-the-pirates/text/chapter-11) (Standard Ebooks, Englisch)
+- Ausbildungsvertrag: Berufsbildungsgesetz, [§ 11 – was im Vertrag steht](https://www.gesetze-im-internet.de/bbig_2005/__11.html), [§ 14 – Pflichten vom Betrieb](https://www.gesetze-im-internet.de/bbig_2005/__14.html), [§ 17 – Vergütung](https://www.gesetze-im-internet.de/bbig_2005/__17.html), [§ 20 – Probezeit](https://www.gesetze-im-internet.de/bbig_2005/__20.html), [§ 22 – Kündigung](https://www.gesetze-im-internet.de/bbig_2005/__22.html)
+- [Mindestausbildungsvergütung 2027](https://www.bibb.de/de/pressemitteilung_229684.php) (Bundesinstitut für Berufsbildung)

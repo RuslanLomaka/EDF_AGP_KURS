@@ -466,6 +466,8 @@ woerter:
   "die Anerkennung": {uk: "визнання", ar: "التقدير", fa: "قدردانی", tr: "takdir", bg: "признание", ro: "apreciere, recunoaștere", pl: "uznanie", ku: "qedirgirtin", formen: ["Anerkennung"]}
   "das Missverständnis, die Missverständnisse": {uk: "непорозуміння", ar: "سوء الفهم", fa: "سوءتفاهم", tr: "yanlış anlama", bg: "недоразумение", ro: "neînțelegere", pl: "nieporozumienie", ku: "şaşfêmkirin", formen: ["Missverständnis", "Missverständnisse"]}
   "beleidigen": {uk: "ображати", ar: "يهين", fa: "توهین کردن", tr: "hakaret etmek", bg: "обиждам", ro: "a jigni", pl: "obrażać", ku: "heqaret kirin", formen: ["beleidigend", "beleidigt"]}
+  "der Ausbildungsvertrag, die Ausbildungsverträge": {uk: "договір про професійне навчання", ar: "عقد التدريب المهني", fa: "قرارداد آموزش حرفه‌ای", tr: "meslek eğitimi sözleşmesi", bg: "договор за професионално обучение", ro: "contract de formare profesională", pl: "umowa o naukę zawodu", ku: "peymana perwerdeya pîşeyî", formen: ["Ausbildungsvertrag", "Ausbildungsverträge"]}
+  "der Azubi, die Azubis": {uk: "учень на виробництві (Ausbildung)", ar: "المتدرّب المهني، المتدرّبة المهنية", fa: "کارآموز حرفه‌ای", tr: "meslek eğitimi gören kişi, çırak", bg: "обучаващ се в професия", ro: "ucenic, persoană în formare profesională", pl: "uczeń zawodu, uczennica zawodu", ku: "şagirtê pîşeyî", formen: ["Azubis", "Auszubildende", "Auszubildender"]}
 knoepfe:
   "zählt": {uk: "рахується", ar: "يُحسب", fa: "حساب می‌شود", tr: "sayılır", bg: "брои се", ro: "se pune", pl: "liczy się", ku: "tê hesibandin"}
   "zählt nicht": {uk: "не рахується", ar: "لا يُحسب", fa: "حساب نمی‌شود", tr: "sayılmaz", bg: "не се брои", ro: "nu se pune", pl: "nie liczy się", ku: "nayê hesibandin"}
