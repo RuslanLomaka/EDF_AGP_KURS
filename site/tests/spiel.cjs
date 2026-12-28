@@ -244,6 +244,17 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
       await feld.locator('.ab-naechste').click();
       await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
     },
+    /** One wrong answer (the first question), then the package that works. */
+    tarif: async s => {
+      await feld.locator('.ab-eroeffnen').click();
+      for (const [i, f] of s.fragen.entries()) {
+        await feld.locator('.ab-weg').filter({ hasText: f.wege[i ? 0 : 1] }).click();
+        await feld.locator('.ab-naechste').click();
+      }
+      for (const [i, n] of s.paket.entries()) await feld.locator('.ab-thema-' + i + '-' + n).click();
+      await feld.locator('.ab-anbieten').click();
+      await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
+    },
     verbinden: async s => {
       for (const [a, b] of s.paare) {
         await feld.locator('.ab-klemme.ab-l').filter({ hasText: a }).first().click();

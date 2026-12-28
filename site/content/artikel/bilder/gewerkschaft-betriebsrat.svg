@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" font-family="Arial, Helvetica, sans-serif">
+<rect width="400" height="400" fill="#ffffff"/>
+<text x="200" y="32" text-anchor="middle" font-size="21" font-weight="700" fill="#1f4e79">Wer ist wo?</text>
+<rect x="14" y="50" width="372" height="172" rx="14" fill="#e8f0f8" stroke="#1f4e79" stroke-width="2"/>
+<text x="200" y="76" text-anchor="middle" font-size="18" font-weight="700" fill="#1f4e79">Gewerkschaft: viele Firmen</text>
+<g fill="#9fb6cc" stroke="#1f4e79" stroke-width="1.5"><path d="M40 150v-34l18-12v12l18-12v12l18-12v46z"/><path d="M306 150v-34l18-12v12l18-12v12l18-12v46z"/></g>
+<g fill="#c2410c"><circle cx="170" cy="106" r="9"/><circle cx="200" cy="100" r="9"/><circle cx="230" cy="106" r="9"/><path d="M155 150v-20a15 13 0 0 1 30 0v20zM185 150v-26a15 13 0 0 1 30 0v26zM215 150v-20a15 13 0 0 1 30 0v20z"/></g>
+<text x="200" y="176" text-anchor="middle" font-size="16" fill="#1b1e2b">Man wird Mitglied und zahlt einen Beitrag.</text>
+<text x="200" y="198" text-anchor="middle" font-size="16" fill="#1b1e2b">Tarifvertrag und Streik</text>
+<rect x="14" y="236" width="372" height="150" rx="14" fill="#fdf0e6" stroke="#c2410c" stroke-width="2"/>
+<text x="200" y="262" text-anchor="middle" font-size="18" font-weight="700" fill="#c2410c">Betriebsrat: eine Firma</text>
+<path d="M130 334v-46l28-16v16l28-16v16l28-16v16l28-16h28v62z" fill="#f3c9a8" stroke="#c2410c" stroke-width="1.5"/>
+<g fill="#1f4e79"><circle cx="176" cy="302" r="8"/><circle cx="202" cy="298" r="8"/><circle cx="228" cy="302" r="8"/><path d="M163 334v-12a13 11 0 0 1 26 0v12zM189 334v-16a13 11 0 0 1 26 0v16zM215 334v-12a13 11 0 0 1 26 0v12z"/></g>
+<text x="200" y="354" text-anchor="middle" font-size="16" fill="#1b1e2b">Alle Beschäftigten wählen ihn.</text>
+<text x="200" y="375" text-anchor="middle" font-size="16" fill="#1b1e2b">Mitreden, aber kein Streik</text>
+</svg>

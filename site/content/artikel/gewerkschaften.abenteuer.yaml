@@ -1,0 +1,375 @@
+# The game "Streik am Nil" in the lesson gewerkschaften (```abenteuer block): a building firm for pyramids, long ago but with German labour law.
+# Main kind of play: "art: tarif" (assets/abenteuer-tarif.js): answer questions about the rules, then find a package that three of four
+# members accept and the chest can pay. The firm and all people are invented; the first known strike in history really happened in Egypt.
+# Translations of auftrag, merke and satz are in gewerkschaften.sprachen.yaml under the same scene ids.
+titel: "Streik am Nil"
+einleitung: "Ägypten, vor mehr als 3.000 Jahren. Die Firma „Pyramide & Töchter“ baut ein Dreieck für die Ewigkeit. Der Lohn ist Brot, und das Brot kommt immer zu spät. Aus einem Grund, den niemand kennt, gilt hier schon das deutsche Arbeitsrecht von heute. Ihre Aufgabe: Sie verhandeln für die Gewerkschaft „Stein und Sand“ einen Tarifvertrag. Dreimal. Und die Chefin ist eine Göttin. Sagt sie."
+ende:
+  titel: "Der Vertrag steht, in Stein"
+  ort: "am Nil"
+  alle: "Sie haben alle Geheimnisse gefunden. Die Sphinx zwinkert Ihnen zu. Danach macht sie 3.000 Jahre Pause."
+  spaeter: "Ein Jahr später …"
+  epilog:
+    - {szene: beitritt, gut: "Dragana ist jetzt Vertrauensfrau der Gewerkschaft. Ihr Hammer hat einen Aufkleber.", sonst: "Dragana überlegt noch. Sie liest das Grundgesetz jeden Abend. Es ist in Stein, also schwer."}
+    - {szene: erste, gut: "Das Sonnensegel ist so beliebt, dass die Kamele eine eigene Forderung geschrieben haben.", sonst: "Herr Sparmann zählt noch immer die Säcke. Er kommt jedes Mal auf eine andere Zahl."}
+    - {szene: zweite, gut: "Um fünf Uhr ist Feierabend. Björn spielt jetzt Flöte. Die Krokodile sind weggezogen.", sonst: "Über die Arbeitszeit wird wieder geredet. Die Sonnenuhr macht Überstunden."}
+    - {szene: dritte, gut: "Die Pyramide ist fertig. Oben steht klein: „Gebaut mit Tarifvertrag“. Man sieht es nur von einem Kamel aus.", sonst: "Die Pyramide ist fast fertig. Die Spitze fehlt. Sie steht im nächsten Tarifvertrag."}
+    - {aufgaben: 3, gut: "Und Sie, {vorname}? Im Tempel gibt es ein Bild von Ihnen an der Wand. Natürlich von der Seite."}
+stufen:
+  - {ab: 0, name: "Sandkorn", text: "Allein ist ein Sandkorn klein. Lesen Sie die Regeln zum Streik noch einmal."}
+  - {ab: 6, name: "Mitglied", text: "Sie kennen schon viele Regeln und rechnen mit."}
+  - {ab: 11, name: "Verhandlungsprofi", text: "Sie wissen, wer verhandelt, wer streikt und wer bezahlt."}
+  - {ab: 15, name: "Legende von Stein und Sand", text: "Über Sie erzählt man noch in 3.000 Jahren. Vor allem die Mumie."}
+helden:
+  - {name: "Mirela Popa", vorname: "Mirela", anrede: "Frau Popa", aussehen: {haut: "#eec39a", haar: "#3a2430", frisur: lang, hemd: "#d92d20", hose: "#f3efe6"}}
+  - {name: "Jonas Kellermann", vorname: "Jonas", anrede: "Herr Kellermann", aussehen: {haut: "#f3cdb4", haar: "#c2703d", frisur: kurz, brille: true, hemd: "#15803d", hose: "#f3efe6"}}
+  - {name: "Zainab Rahimi", vorname: "Zainab", anrede: "Frau Rahimi", aussehen: {haut: "#d9a67c", haar: "#2563eb", frisur: tuch, hemd: "#1d4ed8", hose: "#334155"}}
+  - {name: "Diego Morales", vorname: "Diego", anrede: "Herr Morales", aussehen: {haut: "#c98d5e", haar: "#1b1720", frisur: locken, bart: true, hemd: "#7c3aed", hose: "#f3efe6"}}
+team:
+  dragana: {name: "Dragana Petrović", rolle: "Steinmetzin", aussehen: {haut: "#f1c9a5", haar: "#7b4a2a", frisur: dutt, hemd: "#ea580c", hose: "#5a3d27"}}
+  bjoern: {name: "Björn Lindqvist", rolle: "zieht Steine", aussehen: {haut: "#f6d5bb", haar: "#d8a441", frisur: lang, bart: true, hemd: "#f3efe6", hose: "#8b5e3c"}}
+  linh: {name: "Linh Tran", rolle: "Licht und Lampen", aussehen: {haut: "#eec39a", haar: "#17131c", frisur: kurz, hemd: "#0ea5e9", hose: "#334155"}}
+  kofi: {name: "Kofi Mensah", rolle: "baut Rampen", aussehen: {haut: "#6b4327", haar: "#17131c", frisur: kurz, brille: true, hemd: "#facc15", hose: "#7b4a2a"}}
+  sparmann: {name: "Sethos Sparmann", rolle: "Schatzmeister", aussehen: {haut: "#e2b48c", haar: "#9ca3af", frisur: glatze, hemd: "#f3efe6", hose: "#d99a00"}}
+  neferknapp: {name: "Neferknapp die Fünfte", rolle: "Chefin und Göttin", aussehen: {haut: "#c98d5e", haar: "#17131c", frisur: lang, hemd: "#ffffff", hose: "#ffd34d", hut: pharao}}
+orte:
+  baustelle:
+    titel: "Die Baustelle"
+    wann: "Montag, 8:00 Uhr, schon 38 Grad"
+    jahreszeit: wueste
+    start: [9, 9]
+    karte:
+      - "6gggggΔΔΔΔΔΔΔΔgggggg"
+      - "ggggggΔΔΔΔΔΔΔΔggg§£g"
+      - "g¤ggggΔΔΔΔΔΔΔΔgggggg"
+      - "ggggggΔΔΔΔΔΔΔΔgggggg"
+      - "ggggggΔΔΔΔΔΔΔΔgg@ggg"
+      - "gg@gggggppgggggggggg"
+      - "ggggggggppgggg¤¤gggg"
+      - "gggttgggppgggggggg6g"
+      - "6gggggggppgggggggggg"
+      - "gggggggppppggg@ggggg"
+      - "gggggg$gppgg$ggggggg"
+    tiere:
+      - {art: kamel, von: [12, 8], bis: [17, 8]}
+  nil:
+    titel: "Das Zelt am Nil"
+    wann: "Mittwoch, 10:00 Uhr"
+    jahreszeit: wueste
+    start: [10, 8]
+    karte:
+      - "33333333333333333333"
+      - "33333333333333333333"
+      - "g6gg6gggggggg6gggg6g"
+      - "gggggggggggggggggggg"
+      - "gggg=ggggggggggggggg"
+      - "gggggggggppggggg=ggg"
+      - "g¤¤gggggggppgggggggg"
+      - "ggggggggggppgggg¤ggg"
+      - "gg6gggggggppgggggggg"
+      - "$ggggggggppgggggg6gg"
+    tiere:
+      - {art: ente, von: [6, 1], bis: [13, 1]}
+      - {art: kamel, von: [2, 7], bis: [6, 7]}
+  tempel:
+    titel: "Der Platz vor dem Tempel"
+    wann: "Drei Wochen später, 17:00 Uhr"
+    jahreszeit: wueste
+    licht: abend
+    start: [9, 9]
+    farben: {fassade: "#d9a860"}
+    karte:
+      - "6XXXXXXXXXXXXXXXXXX6"
+      - "gEfEEfEEEddEEEfEEfEg"
+      - "gggggggggppggggggggg"
+      - "gg¦gggg¦gppg¦gggg¦gg"
+      - "gggggggggppggggggggg"
+      - "gggggggggppggggggggg"
+      - "g§£ggggggppgggggg§£g"
+      - "gggggggggppggggggggg"
+      - "gg+ggggggppgggggLggg"
+      - "gggggggggppggggggggg"
+      - "6ggg$ggggppggg$ggg6g"
+  palast:
+    titel: "Der Saal der Chefin"
+    wann: "Freitag, 19:00 Uhr"
+    start: [9, 8]
+    farben: {mauer: "#5a2f55", wand: "#c79148", boden: "#e8c893"}
+    karte:
+      - "###################"
+      - "#IWWFWWIWWWIWWFWWI#"
+      - "#7,,,,,,,,,,,,,,,7#"
+      - "#,,¦,,,,,,,,,,,¦,,#"
+      - "#,,,,,,,,,,,,,,,,,#"
+      - "#,,,,,,,,,,,,,,,,,#"
+      - "#6,¦,,,,,,,,,,,¦,6#"
+      - "#,,,,,,,,,,,,,,,,,#"
+      - "#¤¤,,,,,,,,,,,,,,¤#"
+      - "#########D#########"
+    tiere:
+      - {art: katze, von: [5, 7], bis: [12, 7]}
+personen:
+  - {id: dragana, name: "Dragana Petrović", rolle: "Steinmetzin", ort: baustelle, steht: [5, 6], treff: [6, 6], blick: rechts, aussehen: {haut: "#f1c9a5", haar: "#7b4a2a", frisur: dutt, hemd: "#ea580c", hose: "#5a3d27"}, nebenbei: ["„Dieser Stein wiegt so viel wie zwei Kamele“, sagt Dragana. „Die Kamele wollten es nicht glauben.“"]}
+  - {id: amira, name: "Amira Haddad", rolle: "Schreiberin", ort: baustelle, steht: [13, 7], treff: [12, 7], blick: links, aussehen: {haut: "#d9a67c", haar: "#1b1720", frisur: lang, hemd: "#0f766e", hose: "#f3efe6"}, nebenbei: ["„Ich schreibe alles in Bildern“, sagt Amira. „Für „Überstunde“ zeichne ich ein Kamel, das weint.“"]}
+  - {id: wickel, name: "Herr Wickel", rolle: "Mumie, auf Probe", ort: baustelle, steht: [16, 9], treff: [15, 9], blick: links, aussehen: {haut: "#e8dfc8", haar: "#d5c9ab", frisur: glatze, hemd: "#e8dfc8", hose: "#d5c9ab"}, nebenbei: ["„Die Stelle ist unbefristet“, sagt Herr Wickel. „Sehr unbefristet.“"]}
+  - {id: sparmann, name: "Sethos Sparmann", rolle: "Schatzmeister", ort: nil, steht: [6, 5], treff: [7, 5], blick: rechts, aussehen: {haut: "#e2b48c", haar: "#9ca3af", frisur: glatze, hemd: "#f3efe6", hose: "#d99a00"}, nebenbei: ["„Ich habe heute an der Tinte gespart“, sagt Herr Sparmann stolz. Auf seinem Blatt steht nichts."]}
+  - {id: bjoern, name: "Björn Lindqvist", rolle: "zieht Steine", ort: nil, steht: [14, 6], treff: [13, 6], blick: links, aussehen: {haut: "#f6d5bb", haar: "#d8a441", frisur: lang, bart: true, hemd: "#f3efe6", hose: "#8b5e3c"}, nebenbei: ["„Zu Hause habe ich über die Kälte geschimpft“, sagt Björn. „Ich möchte mich entschuldigen.“"]}
+  - {id: rosa, name: "Rosa Bianchi", rolle: "verkauft Datteln", ort: nil, steht: [5, 8], treff: [6, 8], blick: rechts, aussehen: {haut: "#f1c9a5", haar: "#e5e7eb", frisur: dutt, hemd: "#be185d", hose: "#334155"}, nebenbei: ["„Datteln, frische Datteln!“, ruft Rosa. „Und eine alte. Die ist für den Schatzmeister.“"]}
+  - {id: linh, name: "Linh Tran", rolle: "Licht und Lampen", ort: tempel, steht: [5, 5], treff: [6, 5], blick: rechts, aussehen: {haut: "#eec39a", haar: "#17131c", frisur: kurz, hemd: "#0ea5e9", hose: "#334155"}, nebenbei: ["„Der Strom ist noch nicht erfunden“, sagt Linh. „Ich bin sehr früh dran.“"]}
+  - {id: osman, name: "Osman Kaya", rolle: "Wache am Tempel", ort: tempel, steht: [15, 8], treff: [14, 8], blick: links, aussehen: {haut: "#e2b48c", haar: "#3a2430", frisur: kurz, bart: true, hemd: "#a01c12", hose: "#5a3d27", hut: helm}, nebenbei: ["„Ich bewache die Tür“, sagt Osman. „Gestern war sie kurz weg. Es war die falsche Tür.“"]}
+  - {id: chefin, name: "Neferknapp die Fünfte", rolle: "Chefin und Göttin", ort: tempel, steht: [12, 5], treff: [11, 5], blick: links, aussehen: {haut: "#c98d5e", haar: "#17131c", frisur: lang, hemd: "#ffffff", hose: "#ffd34d", hut: pharao}, nebenbei: ["„Ich bin die Tochter der Sonne“, sagt Neferknapp. „Trotzdem brauche ich Sonnencreme.“"]}
+  - {id: osman2, name: "Osman Kaya", rolle: "Wache im Saal", ort: palast, steht: [5, 5], treff: [6, 5], blick: rechts, aussehen: {haut: "#e2b48c", haar: "#3a2430", frisur: kurz, bart: true, hemd: "#a01c12", hose: "#5a3d27", hut: helm}, nebenbei: ["„Heute bewache ich die Kissen“, sagt Osman. „Eins fehlt schon. Die Katze sagt nichts.“"]}
+  - {id: chefin2, name: "Neferknapp die Fünfte", rolle: "Chefin, etwas müde", ort: palast, steht: [9, 3], treff: [9, 4], blick: unten, aussehen: {haut: "#c98d5e", haar: "#17131c", frisur: lang, hemd: "#ffffff", hose: "#ffd34d", hut: pharao}, nebenbei: ["„Göttin ist kein leichter Beruf“, sagt Neferknapp leise. „Man hat nie frei.“"]}
+nebenaufgaben:
+  - id: faden
+    von: wickel
+    titel: "Den Faden verloren"
+    bitte: "„Ich habe den Faden verloren“, sagt Herr Wickel. „Wirklich. Heute Morgen war er noch an meinem Bein. Jetzt zieht es ein wenig.“"
+    wartet: "„Er ist lang und beige“, sagt Herr Wickel. „Vielleicht liegt er bei dem Tisch der Steinmetze.“"
+    ding: "Ein sehr langer Faden"
+    bild: seil
+    bei: [3, 8]
+    fund: "Der Faden liegt neben dem Tisch. Ein Käfer hat ihn schön aufgerollt. Bringen Sie ihn zu Herrn Wickel."
+    dank: "Herr Wickel wickelt sich wieder ein. „Jetzt bin ich wieder ganz der Alte“, sagt er."
+  - id: datteln
+    von: rosa
+    an: linh
+    titel: "Datteln für den Streik"
+    bitte: "„Linh arbeitet abends am Tempel und vergisst immer das Essen“, sagt Rosa. „Nehmen Sie bitte dieses Paket Datteln mit? Es sind 40. Ich habe gezählt. Das Kamel auch.“"
+    wartet: "„Linh finden Sie abends am Tempel. Datteln halten lange. Länger als mancher Pharao.“"
+    ding: "Ein Paket Datteln"
+    bild: paket
+    dank: "Linh teilt die Datteln mit allen. „Genau eine für jeden“, sagt Linh. „So geht gerecht.“ Es bleibt eine übrig. Die Sphinx schaut sehr interessiert."
+  - id: pfeife
+    von: osman
+    titel: "Die Trillerpfeife"
+    bitte: "„Beim Warnstreik war es heute sehr laut“, sagt Osman. „Jetzt ist meine Trillerpfeife weg. Ich bin die Wache! Ohne Pfeife bin ich nur ein Mann mit Hut.“"
+    wartet: "„Zuletzt habe ich sie an einer Sphinx gehört“, sagt Osman. „Sie hat gepfiffen. Die Pfeife. Hoffe ich.“"
+    ding: "Eine Trillerpfeife"
+    bild: pfeife
+    bei: [3, 7]
+    fund: "Die Pfeife liegt zwischen den Pfoten der Sphinx. Die Sphinx tut so, als wüsste sie nichts. Bringen Sie die Pfeife zu Osman."
+    dank: "Osman pfeift einmal. Drei Kamele bleiben sofort stehen. „Wunderbar“, sagt er. „Ordnung.“"
+entdeckungen:
+  - {ort: baustelle, bei: [17, 1], name: "Die Sphinx", text: "Die Sphinx fragt: „Was kommt immer zu spät und hat keine Beine?“ Alle auf der Baustelle rufen: „Unser Lohn!“"}
+  - {ort: baustelle, bei: [1, 2], name: "Die Säcke", text: "Hier liegt Getreide, der Lohn für den letzten Monat. Auf einem Zettel steht: „Kommt bald.“ Der Zettel ist sehr alt."}
+  - {ort: nil, bei: [18, 2], name: "Die Palme am Wasser", text: "In die Palme hat jemand geritzt: „Krokodil gesehen. Es war freundlich. Es wollte, dass ich näher komme.“"}
+  - {ort: nil, bei: [16, 7], name: "Ein Sack mit Papyrus", text: "Wussten Sie das? Der erste Streik, den wir kennen, war wirklich in Ägypten, vor mehr als 3.100 Jahren. Die Arbeiter bekamen ihr Getreide zu spät und setzten sich vor die Tempel."}
+  - {ort: tempel, bei: [2, 8], name: "Das Feuer", text: "Hier kochen die Streikenden Suppe. Auf dem Topf steht: „Tariflich geregelt: eine Kelle für alle.“"}
+  - {ort: tempel, bei: [17, 3], name: "Der Obelisk", text: "Auf dem Obelisken steht die Hausordnung in Bildern. Übersetzt heißt sie: „Bitte nicht auf den Obelisken schreiben.“"}
+  - {ort: palast, bei: [1, 2], name: "Die Schatztruhe", text: "Auf der Truhe steht: „Nur für Notfälle.“ Darin liegen Goldmünzen, eine Badeente und ein Rezept für Linsensuppe."}
+  - {ort: palast, bei: [17, 6], name: "Die Palme im Topf", text: "An der Palme hängt ein Schild: „Bitte gießen.“ Darunter steht: „Göttinnen gießen nicht.“ Darunter: „Doch.“"}
+szenen:
+  - id: beitritt
+    bei: dragana
+    uhr: "8:00"
+    auftrag: "Auf der Baustelle klopft Dragana auf einen Stein. Sie klopft heute lauter als sonst. Gehen Sie zu ihr."
+    text: "„Ich möchte in die Gewerkschaft, {vorname}“, sagt Dragana. „Aber der Aufseher hat gesagt: Wer Mitglied wird, der fliegt. Und er meint nicht: mit einem Vogel. Darf er das?“"
+    antworten:
+      - punkte: 2
+        text: "„Nein. Jeder Mensch darf in eine Gewerkschaft. Das steht im Grundgesetz.“"
+        wirkung: "Dragana unterschreibt sofort. Mit dem Hammer. Der Antrag hat jetzt ein Loch, aber er gilt."
+      - punkte: 1
+        text: "„Werde Mitglied, aber du musst es dem Chef am selben Tag melden.“"
+        wirkung: "Dragana schreibt schon einen Brief. Halt! Sie muss niemandem davon erzählen. Mitglied werden darf sie aber."
+      - punkte: 0
+        text: "„Ja. Die Firma darf die Mitgliedschaft verbieten.“"
+        wirkung: "Hinter Ihnen hustet die Sphinx. Sie ist sehr alt, aber sie kennt das Grundgesetz: Ein solches Verbot ist ungültig."
+    tipp: "Denken Sie an die Koalitionsfreiheit. In welchem Gesetz steht sie?"
+    merke: "Alle Beschäftigten dürfen in eine Gewerkschaft eintreten. Der Arbeitgeber darf es nicht verbieten und nicht bestrafen."
+    satz: "Ich möchte Mitglied werden."
+  - id: forderung
+    art: sammeln
+    bei: amira
+    uhr: "9:00"
+    auftrag: "Neben den Säcken sitzt Amira mit einem Papyrus. Alle Wünsche sind ihr weggeflogen. Gehen Sie zu ihr."
+    text: "„Ich schreibe unsere Forderungen für den Tarifvertrag“, sagt Amira. „Jeder durfte einen Wunsch abgeben. Jeder! Auch Björn. Hilf mir bitte: Was gehört wirklich in einen Tarifvertrag?“"
+    frage: "Was kann ein Tarifvertrag regeln? Gehen Sie zu den Wünschen auf der Baustelle."
+    wahl: "Kommt dieser Wunsch in die Forderungen?"
+    ja: "In die Forderungen"
+    nein: "Weglassen"
+    tasche: "Unsere Forderungen"
+    dinge:
+      - {bild: muenzen, name: "Mehr Lohn für alle", bei: [4, 4], gut: true, text: "Der Lohn ist das bekannteste Thema im Tarifvertrag. Hier heißt er Brot."}
+      - {bild: sonne, name: "Mehr Urlaubstage", bei: [18, 5], gut: true, text: "Ein Tarifvertrag kann mehr Urlaub geben als das Gesetz."}
+      - {bild: mond, name: "Extra-Geld für die Arbeit in der Nacht", bei: [1, 6], gut: true, text: "Zuschläge stehen in vielen Tarifverträgen. Nachts ist es kühler, aber man stolpert über Mumien."}
+      - {bild: hammer, name: "Kürzere Arbeitszeit pro Woche", bei: [5, 9], gut: true, text: "Auch die Arbeitszeit steht im Tarifvertrag. Dieser Hammer möchte früher nach Hause."}
+      - {bild: urkunde, name: "Björn soll König von Schweden werden", bei: [15, 7], text: "Ein Tarifvertrag gilt für viele. Und Schweden gibt es noch nicht."}
+      - {bild: brief, name: "Der Staat soll die Steuern senken", bei: [12, 5], text: "Das kann der Arbeitgeber nicht entscheiden. Steuern macht der Staat."}
+      - {bild: brokkoli, name: "Der Nil soll rückwärts fließen", bei: [2, 9], text: "Das kann nicht einmal eine Göttin. Wir haben gefragt."}
+      - {bild: ball, name: "Der Nachbar soll leiser schnarchen", bei: [18, 9], text: "Das ist ein privates Problem. Der Nachbar ist ein Nilpferd."}
+    wirkung:
+      - "Amira liest vor: „Wir fordern ein Nilpferd.“ Sie seufzt und nimmt einen neuen Papyrus."
+      - "„Fast!“, sagt Amira und streicht eine Zeile. „Der Rest ist wirklich gut.“"
+      - "Die Liste ist perfekt! Amira malt darunter vier Kamele, die lachen. Das heißt: Einigkeit."
+    tipp: "Ein Tarifvertrag regelt die Arbeit für viele: Lohn, Arbeitszeit, Urlaub und Zuschläge."
+    merke: "Im Tarifvertrag stehen Regeln zu Lohn, Arbeitszeit, Urlaub und Zuschlägen. Private und politische Wünsche gehören nicht hinein."
+    satz: "Wir fordern bessere Arbeitszeiten."
+  - id: erste
+    art: tarif
+    bei: sparmann
+    uhr: "10:00"
+    auftrag: "Am Nil steht ein Zelt. Davor wartet Herr Sparmann, der Schatzmeister. Er zählt Sandkörner. Gehen Sie zu ihm."
+    text: "„Ah, die Gewerkschaft!“, sagt Herr Sparmann. „Setzen Sie sich. Der Stuhl kostet nichts. Noch nicht. Meine Kasse ist klein, {anrede}, sehr klein. Und Ihre vier Freunde wollen sehr viel.“"
+    frage: "Die erste Verhandlung. Zuerst fragt Herr Sparmann nach den Regeln. Danach packen Sie ein Paket, das drei von vier Mitgliedern gefällt und das die Kasse bezahlen kann."
+    kulisse: zelt
+    gegner: sparmann
+    fragen:
+      - sagt: "„Warum so kompliziert? Ich mache den Tarifvertrag mit jedem einzeln. Mit Björn fange ich an. Der ist müde.“"
+        wege: ["„Einen Tarifvertrag schließen Sie mit der Gewerkschaft, nicht mit einer einzelnen Person.“", "„Gut. Aber Björn muss den Vertrag dann für alle unterschreiben.“", "„Einen Tarifvertrag schließt man nur mit dem Staat.“"]
+        darum: "Auf der einen Seite steht immer eine Gewerkschaft, auf der anderen ein Arbeitgeber oder ein Arbeitgeberverband."
+      - sagt: "„Dann schreiben wir hinein: ab jetzt nur noch zehn Tage Urlaub im Jahr. Wenn die Gewerkschaft unterschreibt, ist alles erlaubt!“"
+        wege: ["„Nein. Weniger Urlaub als im Gesetz ist auch mit Tarifvertrag nicht erlaubt.“", "„Stimmt. Ein Tarifvertrag darf den Urlaub kürzen, so weit er will.“", "„Ja, aber nur wenn alle Beschäftigten einverstanden sind.“"]
+        darum: "Das Gesetz gibt mindestens 24 Werktage Urlaub bei sechs Arbeitstagen pro Woche. Ein Tarifvertrag darf mehr geben, aber nicht weniger."
+    themen:
+      - {name: "Lohn", stufen: ["wie bisher", "1 Brot mehr am Tag", "2 Brote mehr am Tag"], kosten: [0, 3, 6]}
+      - {name: "Urlaub", stufen: ["24 Tage wie bisher", "26 Tage", "28 Tage"], kosten: [0, 2, 5]}
+      - {name: "Schatten", stufen: ["kein Sonnensegel", "ein Sonnensegel", "zwei Sonnensegel"], kosten: [0, 2, 3]}
+    mitglieder:
+      - {wer: bjoern, sagt: "„Ich ziehe Steine! Ich brauche 2 Brote mehr am Tag.“", will: [[0, 2]]}
+      - {wer: linh, sagt: "„Mir reicht 1 Brot mehr. Der Rest ist mir egal.“", will: [[0, 1]]}
+      - {wer: kofi, sagt: "„Ich möchte mindestens 26 Tage Urlaub und ein Sonnensegel.“", will: [[1, 1], [2, 1]]}
+      - {wer: dragana, sagt: "„Meine Mutter wohnt weit weg. Unter 28 Tagen Urlaub sage ich Nein.“", will: [[1, 2]]}
+    kasse: 10
+    zuteuer: "„Dafür müsste ich meinen goldenen Löffel verkaufen!“"
+    fertig: "Herr Sparmann unterschreibt mit sehr wenig Tinte. „Aber nur für diesen Monat“, sagt er. „Der große Vertrag ist Sache der Chefin.“ Nicht alle Wünsche sind erfüllt. So ist das bei Verhandlungen."
+    wirkung:
+      - "„Kommen Sie wieder, wenn Sie rechnen können“, sagt Herr Sparmann. Lesen Sie Abschnitt 3 noch einmal."
+      - "Es hat etwas gedauert. Herr Sparmann ist in der Zwischenzeit braun geworden."
+      - "Schon im ersten Versuch fast perfekt! Herr Sparmann weint ein wenig. Er fängt die Träne auf. Wasser ist teuer."
+    tipp: "Sie können nicht alle glücklich machen. Suchen Sie drei Wünsche, die zusammen in die Kasse passen."
+    merke: "Ein Tarifvertrag entsteht durch Verhandeln. Beide Seiten geben nach, und das Gesetz ist immer die unterste Grenze."
+    satz: "Darüber müssen wir verhandeln."
+  - id: wild
+    bei: bjoern
+    uhr: "11:00"
+    auftrag: "Unter den Palmen sitzt Björn und schaut böse auf das Wasser. Das Wasser schaut nicht zurück. Gehen Sie zu ihm."
+    text: "„Mir reicht es!“, ruft Björn. „Das Brot kommt wieder zu spät. Ich gehe jetzt durch die Baustelle und rufe: Wir streiken! Sofort! Die Gewerkschaft weiß nichts davon, aber die ist ja langsam. Kommst du mit, {vorname}?“"
+    antworten:
+      - punkte: 2
+        text: "„Warte. Ein Streik ist nur erlaubt, wenn die Gewerkschaft dazu aufruft und es um den Tarifvertrag geht.“"
+        wirkung: "Björn atmet tief ein. „Dann rufe ich zuerst die Gewerkschaft“, sagt er. Er ruft sehr laut. Am anderen Ufer winkt jemand."
+      - punkte: 1
+        text: "„Wir streiken nur eine Stunde. Das ist kurz, dann braucht man niemanden zu fragen.“"
+        wirkung: "Björn stellt schon die Sonnenuhr. Halt! Auch zu einem kurzen Warnstreik muss eine Gewerkschaft aufrufen."
+      - punkte: 0
+        text: "„Klar! Streiken darf jeder allein, wann er will.“"
+        wirkung: "Björn setzt sich auf seinen Stein und streikt. Allein. Nach zehn Minuten merkt er: Das kann eine Abmahnung geben. Er steht leise wieder auf."
+    tipp: "Wer darf zum Streik aufrufen? Und worum muss es gehen?"
+    merke: "Zum Streik ruft eine Gewerkschaft auf, und es geht um den Tarifvertrag. Wer allein streikt, riskiert Ärger."
+    satz: "Hat die Gewerkschaft zum Streik aufgerufen?"
+  - id: knoten
+    art: verbinden
+    bei: linh
+    uhr: "17:00"
+    auftrag: "Vor dem Tempel ist heute Warnstreik. Linh soll das Streikfest beleuchten, aber alles bleibt dunkel. Gehen Sie hin."
+    text: "„Ich habe die Lampen erfunden, aber noch nicht die Ordnung“, sagt Linh. „An jedem Kabel hängt ein Wort. Was passt zusammen? Wenn es falsch ist, geht das Licht aus. Es ist schon aus.“"
+    frage: "Was passt zusammen? Verbinden Sie die Kabel."
+    fertig: "Klick! Der ganze Platz leuchtet. Die Sphinx kneift die Augen zu."
+    paare:
+      - ["Gewerkschaft", "ruft zum Streik auf"]
+      - ["Betriebsrat", "in einer Firma gewählt"]
+      - ["Arbeitgeberverband", "Firmen schließen sich zusammen"]
+      - ["Streikgeld", "bekommen Mitglieder"]
+    wirkung:
+      - "Es knistert. Ein Kamel leuchtet kurz blau. „Das war nicht der Plan“, sagt Linh."
+      - "Fast alle Lampen brennen. „Romantisch“, sagt Linh. „Man sieht die Suppe nicht so genau.“"
+      - "Licht! Alle klatschen. Jemand ruft: „Das sieht ja aus wie Tag!“ Osman sucht sofort seine Sonnenbrille."
+    tipp: "Der Betriebsrat ist in der Firma, die Gewerkschaft ist draußen. Und Verbände gibt es auch für Firmen."
+    merke: "Die Gewerkschaft ruft zum Streik auf und zahlt ihren Mitgliedern Streikgeld. Der Betriebsrat darf nicht zum Streik aufrufen."
+    satz: "Wir bleiben hier, bis wir reden."
+  - id: zweite
+    art: tarif
+    bei: chefin
+    uhr: "18:00"
+    auftrag: "Der Lärm war so groß, dass die Chefin selbst kommt. Neferknapp die Fünfte steht vor dem Tempel. Gehen Sie zu ihr."
+    text: "„Meine Katze kann nicht schlafen!“, ruft Neferknapp. „Alle pfeifen, niemand baut. Gut, verhandeln wir. Aber ich warne Sie, {anrede}: Ich habe schon mit der Sonne verhandelt. Sie geht jetzt später unter.“"
+    frage: "Die zweite Verhandlung. Die Chefin prüft, ob Sie die Regeln für den Streik kennen. Danach packen Sie das Paket."
+    kulisse: tempel
+    gegner: neferknapp
+    fragen:
+      - sagt: "„Alle, die heute gestreikt haben, bekommen eine Abmahnung. In Stein!“"
+        wege: ["„Das dürfen Sie nicht. Für einen erlaubten Streik darf man niemanden bestrafen.“", "„Einverstanden, aber bitte nur eine kleine Abmahnung.“", "„Das dürfen Sie, aber nur bei Leuten in der Probezeit.“"]
+        darum: "Die Gewerkschaft hat aufgerufen, und es geht um den Tarifvertrag. Dann gibt es keine Abmahnung und keine Kündigung."
+      - sagt: "„Und wer bezahlt das Brot für die Stunden, in denen niemand gearbeitet hat? Doch nicht etwa ich?“"
+        wege: ["„Nein, Sie nicht. Mitglieder können von der Gewerkschaft Streikgeld bekommen.“", "„Doch, natürlich Sie. Streik ist wie bezahlter Urlaub.“", "„Nein, das bezahlt die Agentur für Arbeit.“"]
+        darum: "Während eines Streiks zahlt der Arbeitgeber keinen Lohn. Dafür gibt es Streikgeld von der Gewerkschaft."
+      - sagt: "„Der Mann mit der Trommel dort hinten ist gar kein Mitglied. Er hat trotzdem mitgestreikt. Verboten!“"
+        wege: ["„Erlaubt. Auch wer kein Mitglied ist, darf bei einem erlaubten Streik mitmachen.“", "„Stimmt. Ohne Mitgliedskarte darf niemand streiken.“", "„Erlaubt, aber nur, wenn er danach sofort Mitglied wird.“"]
+        darum: "Mitmachen dürfen alle Beschäftigten. Streikgeld bekommen aber nur Mitglieder."
+    themen:
+      - {name: "Lohn", stufen: ["wie bisher", "1 Brot mehr", "2 Brote mehr", "3 Brote mehr"], kosten: [0, 2, 4, 7]}
+      - {name: "Arbeitszeit pro Woche", stufen: ["42 Stunden", "40 Stunden", "38 Stunden"], kosten: [0, 3, 6]}
+      - {name: "Zuschlag für die Nacht", stufen: ["keiner", "kleiner Zuschlag", "großer Zuschlag"], kosten: [0, 2, 4]}
+    mitglieder:
+      - {wer: linh, sagt: "„Meine Kinder sehen mich kaum. Ich brauche 38 Stunden.“", will: [[1, 2]]}
+      - {wer: bjoern, sagt: "„Drei Brote mehr! Dann trage ich auch die Chefin.“", will: [[0, 3]]}
+      - {wer: kofi, sagt: "„Mindestens 1 Brot mehr und höchstens 40 Stunden. Dann bin ich dabei.“", will: [[0, 1], [1, 1]]}
+      - {wer: dragana, sagt: "„Ich arbeite nachts. Ohne großen Zuschlag und 2 Brote mehr sage ich Nein.“", will: [[0, 2], [2, 2]]}
+    kasse: 13
+    zuteuer: "„Soll ich etwa meine Badewanne aus Gold verkaufen?“"
+    fertig: "Neferknapp klatscht zweimal. Ein Diener bringt einen Stein, und alle unterschreiben. Das dauert. „Für ein Jahr!“, sagt sie. „Danach reden wir weiter. In meinem Saal. Mit Kissen.“"
+    wirkung:
+      - "Die Chefin geht wieder schlafen. „Üben Sie noch“, sagt die Katze. Oder war es Osman? Lesen Sie noch einmal, was beim Streik gilt."
+      - "Geschafft, mit etwas Schweiß! „Sie sind zäh“, sagt die Chefin. „Wie mein Frühstück.“"
+      - "Die Chefin ist beeindruckt. Sie schenkt Ihnen eine Feder von ihrem Fächer. Und dann möchte sie sie wiederhaben."
+    tipp: "Rechnen Sie jeden Wunsch einzeln aus. Ein Mitglied müssen Sie diesmal enttäuschen."
+    merke: "Bei einem erlaubten Streik gibt es keine Strafe, aber auch keinen Lohn. Mitglieder bekommen Streikgeld."
+    satz: "Dieses Angebot reicht uns nicht."
+  - id: beitrag
+    bei: osman2
+    uhr: "19:00"
+    auftrag: "Ein Jahr ist vorbei, der Vertrag läuft aus. Im Saal der Chefin wartet Osman. Er rechnet mit den Fingern. Gehen Sie zu ihm."
+    text: "„Ich will endlich Mitglied werden“, sagt Osman. „Alle sind es schon, sogar das Kamel. Mein Bruttolohn sind 2.600 Körner im Monat. Was kostet mich die Gewerkschaft ungefähr? Ich habe Angst vor der Antwort.“"
+    antworten:
+      - punkte: 2
+        text: "„Meistens 1 Prozent vom Bruttolohn. Das sind 26 Körner im Monat.“"
+        wirkung: "„Nur 26?“, ruft Osman. „So viele verliere ich jeden Tag aus der Tasche!“ Er unterschreibt und sammelt die Körner vom Boden auf."
+      - punkte: 1
+        text: "„50 Körner. Der Beitrag ist für alle gleich.“"
+        wirkung: "Osman wird blass. Zum Glück stimmt es nicht: Wer weniger verdient, zahlt auch weniger. Meistens ist es 1 Prozent."
+      - punkte: 0
+        text: "„10 Prozent, also 260 Körner. Dafür gibt es einen Kugelschreiber.“"
+        wirkung: "Osman setzt sich auf den Boden. „Dann esse ich den Kugelschreiber“, sagt er. Meistens ist es aber nur 1 Prozent!"
+    tipp: "Es ist ein kleiner Teil vom Bruttolohn. Ein Prozent heißt: eins von hundert."
+    merke: "Der Beitrag ist meistens 1 Prozent vom Bruttolohn. Wer weniger verdient, zahlt weniger."
+    satz: "Wie hoch ist der Mitgliedsbeitrag?"
+  - id: dritte
+    art: tarif
+    bei: chefin2
+    uhr: "20:00"
+    auftrag: "Jetzt kommt der große Vertrag. Neferknapp sitzt nicht, sie steht. Das ist kein gutes Zeichen. Gehen Sie zu ihr."
+    text: "„Vier Themen, vier Mitglieder und eine müde Göttin“, sagt Neferknapp. „Mein Rücken tut weh, meine Pyramide ist schief, und morgen kommt meine Mutter. Überzeugen Sie mich schnell, {anrede}. Aber gründlich.“"
+    frage: "Die letzte und schwerste Verhandlung. Fragen Sie sich bei jedem Satz der Chefin: Was gilt für wen, und wie lange?"
+    kulisse: palast
+    gegner: neferknapp
+    fragen:
+      - sagt: "„Wenn ich heute unterschreibe, streiken Sie dann nächste Woche wieder für mehr Lohn?“"
+        wege: ["„Nein. Solange der Vertrag gilt, gibt es zu diesen Themen keinen Streik.“", "„Ja, streiken darf man immer. Das Recht steht im Grundgesetz.“", "„Nein. Nach einem Tarifvertrag darf man nie wieder streiken.“"]
+        darum: "Das nennt man Friedenspflicht. Sie macht den Vertrag auch für Arbeitgeber wertvoll."
+      - sagt: "„Und wer hat nach dem Gesetz ein Recht auf das alles? Wirklich jeder, der hier herumsteht?“"
+        wege: ["„Die Mitglieder der Gewerkschaft. Sie dürfen den Vertrag aber für alle anwenden.“", "„Alle Menschen am Nil, sobald der Stein trocken ist.“", "„Nur die vier Personen, die heute am Tisch sitzen.“"]
+        darum: "Nach dem Gesetz gilt der Vertrag für Mitglieder. Viele Arbeitgeber wenden ihn für alle an. Dann steht es im Arbeitsvertrag."
+      - sagt: "„Im Arbeitsvertrag von Amira stehen schon 32 Tage Urlaub. Mit dem neuen Vertrag bekommt sie dann weniger. Haha!“"
+        wege: ["„Nein. Was im Arbeitsvertrag besser für sie ist, bleibt.“", "„Ja. Der Tarifvertrag gewinnt immer, auch wenn er schlechter ist.“", "„Ja, aber sie darf dafür später kommen.“"]
+        darum: "Es gilt das, was für die Beschäftigten günstiger ist. Amira malt ein sehr zufriedenes Kamel."
+    themen:
+      - {name: "Lohn", stufen: ["wie bisher", "1 Brot mehr", "2 Brote mehr", "3 Brote mehr"], kosten: [0, 3, 5, 8]}
+      - {name: "Urlaub", stufen: ["28 Tage", "29 Tage", "30 Tage"], kosten: [0, 2, 4]}
+      - {name: "Junge Leute", stufen: ["keine Ausbildung", "2 Plätze für eine Ausbildung", "4 Plätze für eine Ausbildung"], kosten: [0, 1, 3]}
+      - {name: "Zuschlag für die Nacht", stufen: ["wie bisher", "etwas mehr", "viel mehr"], kosten: [0, 2, 4]}
+    mitglieder:
+      - {wer: linh, sagt: "„Ich möchte 30 Tage Urlaub. Und meine Tochter sucht eine Ausbildung: mindestens 2 Plätze!“", will: [[1, 2], [2, 1]]}
+      - {wer: bjoern, sagt: "„Drei Brote mehr. Ich habe auch Hunger, wenn ich schlafe.“", will: [[0, 3]]}
+      - {wer: kofi, sagt: "„4 Plätze für die Ausbildung und 2 Brote mehr. Meine Rampe braucht junge Leute.“", will: [[0, 2], [2, 2]]}
+      - {wer: dragana, sagt: "„Von allem ein wenig: 1 Brot mehr, 29 Tage und etwas mehr Zuschlag.“", will: [[0, 1], [1, 1], [3, 1]]}
+    kasse: 14
+    zuteuer: "„Dann muss ich ja selbst Steine ziehen!“"
+    fertig: "Es ist still im Saal. Dann nimmt Neferknapp ihren schweren Kopfschmuck ab und lacht. „Endlich fair“, sagt sie. „Und jetzt brauche ich Urlaub. 30 Tage.“ Draußen feiern alle, sogar die Mumie."
+    wirkung:
+      - "Der Morgen kommt, der Vertrag nicht. Die Mutter der Göttin ist da und schüttelt den Kopf. Lesen Sie noch einmal, für wen ein Tarifvertrag gilt."
+      - "Der Vertrag steht! Er hat ein paar Kratzer, aber er hält. Wie die Pyramide."
+      - "Meisterhaft! Die Mutter der Göttin sagt: „Mein Kind, stell diese Person ein.“ Aber Sie haben schon einen Job."
+    tipp: "Schreiben Sie auf: Welche Stufen braucht jedes Mitglied? Welche drei passen zusammen in 14 Säcke?"
+    merke: "Solange ein Tarifvertrag gilt, gibt es zu seinen Themen keinen Streik. Er gilt nach dem Gesetz für Mitglieder, und Besseres im Arbeitsvertrag bleibt."
+    satz: "Dann sind wir uns einig."

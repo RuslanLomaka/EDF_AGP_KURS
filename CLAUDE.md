@@ -302,7 +302,8 @@ runs it, `abenteuer-bilder.js` draws, `abenteuer-spiele.js` holds the tasks betw
   floodlight, four talks, side quests, epilogue), `betriebsrat` (hard: a toy workshop in the snow in January; the staff elects a works council, the learner makes the list of
   voters and chairs three meetings, each harder, wires the sleigh, three talks, side quests, epilogue),
   `briefe-von-behoerden` (medium to hard: the learner is two centimetres tall in a meadow where a snail brings the post and the office is an ant hill; three letters, each harder, four
-  talks, two rounds of collecting, side quests, epilogue).
+  talks, two rounds of collecting, side quests, epilogue), `gewerkschaften` (hard: a pyramid building site in old Egypt with German labour law; three rounds of
+  collective bargaining, each harder, collect the demands, wire the strike lights, three talks, side quests, epilogue).
 
 How it is written: a ` ```abenteuer ` block holds one line,
 `datei: <slug>.abenteuer.yaml`; the file next to the article holds the content, `abenteuer_html` in `build.py` checks it.
@@ -378,6 +379,11 @@ How it is written: a ` ```abenteuer ` block holds one line,
   with `text`, `darum`, one `gut: true`). `stift` marks the line found: blau (who, what about), gelb (what to do), rot (until when), as in the lesson. `umschlag: true` makes it a yellow envelope;
   `kulisse`: wiese, huegel, stiefel; `fertig`: the last text. One mistake still gives two points, two or three give one. Rules are tested in `assets/brief.test.js`. Map tiles of the tall
   grass: `<` grass, `>` toadstool with a door, `{` daisy, `}` dewdrop, `;` clover, `-` twig; `farben.fels` colours `%`; `tiere` also has a `schmetterling`.
+- `art: tarif` (`abenteuer-tarif.js`): collective bargaining. First the other side (`gegner`, from `team`) says 2 to 4 things about the rules (`fragen`: `sagt`, three `wege`, the
+  right one first, `darum`); then the learner packs a package from 2 to 4 `themen` (`name`, 3 or 4 `stufen`, `kosten` rising from 0) that at least three of the four `mitglieder` accept
+  (`wer`, `sagt`, `will: [[topic, step], …]`, counted from 0) and the `kasse` (sacks) can pay. `zuteuer` and `fertig` are the texts of the other side; `kulisse`: zelt, tempel, palast. The
+  build checks that one to three packages work and none pleases all four. One mistake (wrong answer or refused package) still gives two points, two or three give one. Rules are tested
+  in `assets/tarif.test.js`. Map tiles of Egypt: `Δ` pyramid (a rectangle of them), `§` `£` sphinx, `¦` obelisk, `¤` sacks of grain; `tiere` also has a `kamel`; `hut: pharao`.
 - `ende.enden`: several endings (`titel`, `text`, `tipp`, `szene` + `punkte`, `geholfen` = side quests); the first that fits is shown,
   the last one has no condition.
 - `nebenaufgaben`: side quests (blue "?" over a person): somebody who is not the person of the scene asks for help, a thing is found or carried, thanks.
