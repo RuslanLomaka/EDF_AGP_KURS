@@ -1,5 +1,5 @@
 ---
-title: "Arbeitsvertrag und Lohnabrechnung: erst lesen, dann unterschreiben"
+title: "Vertrag und Lohn: Arbeitsvertrag, Ausbildungsvertrag und Lohnabrechnung"
 slug: arbeitsvertrag-und-lohnabrechnung
 datum: "2026-12-26"
 reihenfolge: 2
@@ -14,6 +14,9 @@ stichwoerter:
   - Ausbildung
   - Azubi
   - Ausbildungsvergütung
+  - Azubi Gehalt
+  - Berufsschule
+  - Rechte von Arbeitnehmern
   - Vertrag prüfen
   - Probezeit
   - befristet
@@ -46,7 +49,7 @@ dateien:
     online: "https://docs.google.com/document/d/1QK1f98cxzeRmNTSyMFUOokeMulSL1qBCZmjlYhU9-Do/copy"
     titel: "Formular: Mein Stundenzettel und Abrechnungs-Check"
     text: "Jeden Monat: Seite 1 für Ihre Arbeitszeiten, Seite 2 zum Prüfen der Lohnabrechnung in fünf Schritten."
-kurz: "Was in einem Arbeitsvertrag stehen muss, welche Sätze gefährlich sind und wie Sie Ihre Lohnabrechnung lesen und prüfen. Mit der Rechnung für den Stundenlohn, einer Muster-Abrechnung und Hilfe, wenn Lohn fehlt."
+kurz: "Was in einem Arbeitsvertrag und in einem Ausbildungsvertrag stehen muss, wie viel Azubis verdienen, welche Sätze gefährlich sind und wie Sie Ihre Lohnabrechnung prüfen. Mit der Rechnung für den Stundenlohn, einer Muster-Abrechnung und Hilfe, wenn Lohn fehlt."
 quelle: "Eigene Lektion auf Wunsch der Kursleitung, geprüft an Gesetzestexten und an Seiten von Ministerien, Zoll, Rentenversicherung und DGB"
 ---
 
@@ -76,8 +79,8 @@ quelle: "Eigene Lektion auf Wunsch der Kursleitung, geprüft an Gesetzestexten u
 | 0:10 | Bild „Vom Brutto zum Netto“ und die Muster-Abrechnung, Zeile für Zeile. |
 | 0:35 | Prüfen und nachfragen: die fünf Schritte, dann die E-Mail. |
 | 0:50 | **Aufgabe C** (Rollenspiel im Lohnbüro). |
-| 1:10 | „Der Ausbildungsvertrag“ (Abschnitt 9), wenn jemand eine Ausbildung plant. Sonst zum Selbstlesen. |
-| 1:20 | Quiz. Das Spiel ist Hausaufgabe oder Zusatz für Schnelle (25 Min.). |
+| 1:10 | „Lernen und verdienen“ (Abschnitt 9) und **Aufgabe D**, wenn jemand eine Ausbildung plant. Sonst zum Selbstlesen. |
+| 1:25 | Quiz. Das Spiel ist Hausaufgabe oder Zusatz für Schnelle (25 Min.). |
 
 - **Wenn die Zeit knapp ist:** „Was Sie aufheben“ zum Selbstlesen geben. **Nie streichen:** Stundenlohn ausrechnen und Aufgabe C.
 - **Mindestziel für alle:** Jede Person kann ihren Stundenlohn ausrechnen und kennt den Satz „Ich möchte den Vertrag zuerst in Ruhe lesen“.
@@ -148,6 +151,25 @@ Verträge sind oft lang und schwer. Suchen Sie nicht jedes Wort im Wörterbuch. 
 6. **Wie viel Lohn?** Brutto, pro Stunde oder pro Monat? Was gibt es für Überstunden?
 7. **Wie viel Urlaub?** Wie viele Tage im Jahr?
 8. **Wie kündigt man?** Mit welcher Frist?
+
+**Bei vier Punkten lohnt sich ein zweiter Blick:**
+
+| Im Vertrag | Darauf achten Sie |
+|------|------------|
+| **Aufgaben** | Verstehen Sie, was Sie jeden Tag machen? „Alle anfallenden Arbeiten“ ist sehr ungenau. |
+| **Ort** | Darf die Firma Sie an einen anderen Ort schicken? Das heißt **Versetzung**. |
+| **Arbeitszeit** | Steht dort nur die Zahl der Stunden oder auch, wann Sie arbeiten: früh, spät, am Wochenende? |
+| **Lohn** | Ist die Summe klar, und steht dort, an welchem Tag das Geld kommt? |
+
+### Ein Vertrag, zwei Seiten: Ihre Rechte {#rechte}
+
+Mit dem Vertrag versprechen beide etwas: **Sie** machen die vereinbarte Arbeit. **Die Firma** bezahlt Sie dafür. Einige Rechte haben Sie immer, auch wenn im Vertrag nichts davon steht:
+
+- **Lohn:** das Geld, das vereinbart ist, und fast immer mindestens den [Mindestlohn](#stundenlohn)
+- **Urlaub:** freie Tage, die [bezahlt sind](#urlaub)
+- **Pausen und Ruhe:** Mehr dazu in der Lektion [Arbeitszeit und Pausen](/artikel/arbeitszeit-und-pausen/).
+- **Schutz bei Krankheit:** Mehr dazu in der Lektion [Krank im Job](/artikel/krank-im-job/).
+- **Regeln bei einer Kündigung:** Mehr dazu in der Lektion [Kündigung im Briefkasten](/artikel/kuendigungsschutz/).
 
 ### Ein Beispiel {#beispiel}
 
@@ -387,7 +409,7 @@ Die **Lohnsteuerbescheinigung** [**Lohn**·steu·er·be·schei·ni·gung]{.aussp
 
 **Das lohnt sich:** Mit einer **Steuererklärung** [**Steu**·er·er·klä·rung]{.aussprache} bekommen viele Menschen Geld zurück, im Durchschnitt waren es zuletzt 1.240 €. Besonders gut sind die Chancen, wenn Sie nur einen Teil vom Jahr gearbeitet haben. Müssen Sie keine abgeben, haben Sie für eine freiwillige Erklärung **vier Jahre** Zeit.
 
-## Der Ausbildungsvertrag {#ausbildungsvertrag}
+## Lernen und verdienen: der Ausbildungsvertrag {#ausbildungsvertrag}
 
 <p class="bild"><img src="/artikel/bilder/ausbildungsvertrag-weg.svg" alt="Der Weg mit einem Ausbildungsvertrag, vier Stationen. 1: Vertrag, vor dem ersten Tag. 2: Probezeit, 1 bis 4 Monate, beide können sofort kündigen. 3: Ausbildung in Betrieb und Berufsschule, der Betrieb kann nur aus einem wichtigen Grund kündigen. 4: Prüfung bestanden, der Vertrag endet am selben Tag." width="400" height="400"></p>
 
@@ -403,10 +425,17 @@ Die **Lohnsteuerbescheinigung** [**Lohn**·steu·er·be·schei·ni·gung]{.aussp
 
 Sie möchten einen Beruf lernen, zum Beispiel Köchin oder Elektroniker? Dann bekommen Sie keinen normalen Arbeitsvertrag, sondern einen **Ausbildungsvertrag** [**Aus**·bil·dungs·ver·trag]{.aussprache}. Der Unterschied: Bei der Arbeit zählt, was Sie **tun**. In der Ausbildung zählt, was Sie **lernen**. Wer eine Ausbildung macht, heißt **Auszubildende** oder **Auszubildender**, kurz: **Azubi** [A·**zu**·bi]{.aussprache}.
 
+Die meisten Ausbildungen sind **dual** [du·**al**]{.aussprache}. Das heißt, Sie lernen an zwei Orten:
+
+- **im Betrieb** die Praxis: Sie arbeiten mit und üben den Beruf.
+- **in der Berufsschule** die Theorie: zum Beispiel Fachwissen, Rechnen und Deutsch.
+
 Viele Regeln sind gleich, zum Beispiel bei Urlaub und Krankheit. Diese sind anders:
 
 | | Arbeitsvertrag | Ausbildungsvertrag |
 |---------|---------|---------|
+| **Ziel** | arbeiten und Geld verdienen | einen **Beruf lernen** |
+| **Schule** | keine | **Berufsschule** |
 | **Schriftlich** | Teile erst nach 1 Monat | alles **vor dem Beginn** |
 | **Probezeit** | höchstens 6 Monate | 1 bis **4 Monate** |
 | **Geld** | Mindestlohn | **Ausbildungsvergütung**, jedes Jahr mehr |
@@ -420,29 +449,65 @@ Viele Regeln sind gleich, zum Beispiel bei Urlaub und Krankheit. Diese sind ande
 - Beginn und Dauer, Ausbildungsort und tägliche Ausbildungszeit
 - Probezeit, Vergütung, Urlaub und was es für Überstunden gibt
 - wann man kündigen kann
-- ob Sie das **Berichtsheft** auf Papier oder am Computer schreiben
+- ob Sie das **Berichtsheft** auf Papier oder am Computer schreiben. Dort notieren Sie regelmäßig, was Sie gelernt haben.
 
 Der Vertrag darf auch digital kommen, wenn Sie ihn speichern und drucken können. Sind Sie unter 18, müssen auch Ihre Eltern zustimmen. Der Betrieb meldet den Vertrag bei der **Kammer** an.
 
 ### Wie viel Geld gibt es? {#ausbildungsverguetung}
 
-Für die Ausbildung gilt der Mindestlohn nicht. Es gibt aber eine **Mindestvergütung**. Beginnt die Ausbildung 2027, sind das brutto im Monat:
+<p class="bild"><img src="/artikel/bilder/ausbildung-geld.svg" alt="Wie viel verdienen Azubis? Brutto im Monat, im 1. Jahr und im 3. Jahr. Pflege: 1.424 und 1.618 Euro. Bank: 1.333 und 1.455 Euro. Lager: 1.171 und 1.330 Euro. Küche: 1.120 und 1.346 Euro. Maurer: 1.079 und 1.533 Euro. Maler: 868 und 1.127 Euro. Friseur: 623 und 857 Euro. Durchschnitt 2025." width="400" height="400"></p>
+
+::: notiz
+**So erklären Sie das Bild**
+
+1. „Alle schauen auf die oberste Zeile, die Pflege. Der dunkle Balken ist das 1. Jahr: 1.424 Euro. Der helle Teil kommt bis zum 3. Jahr dazu: 1.618 Euro.“
+2. „Alle Balken werden länger. In der Ausbildung steigt das Geld jedes Jahr.“
+3. „Alle suchen die Maurer. Sie fangen in der Mitte an und haben im 3. Jahr fast so viel wie die Pflege.“
+4. „Das ist alles **brutto**. Auf dem Konto ist es weniger.“
+5. Frage: „Welcher Beruf bekommt im 1. Jahr am wenigsten?“ (Friseurin oder Friseur: 623 Euro.) Danach: „Würden Sie einen Beruf nur nach dem Geld wählen?“
+:::
+
+Das Geld in der Ausbildung heißt **Ausbildungsvergütung**. Sie steigt **jedes Jahr**. Wie hoch sie ist, hängt vom Beruf, von der Region und vom Betrieb ab. Fragen Sie vor der Unterschrift nach.
+
+**Beispiele: So viel Euro gab es 2025 im Durchschnitt**, brutto im Monat:
+
+| Beruf | 1. Jahr | 2. Jahr | 3. Jahr |
+|------------------------------------|--------------------|--------------------|--------------------|
+| Pflegefachfrau, Pflegefachmann | 1.424 | 1.510 | 1.618 |
+| Milchtechnologin, Milchtechnologe | 1.345 | 1.469 | 1.589 |
+| Bankkauffrau, Bankkaufmann | 1.333 | 1.387 | 1.455 |
+| Verwaltungs&shy;fachangestellte (Amt) | 1.286 | 1.337 | 1.383 |
+| Fachkraft für Lagerlogistik | 1.171 | 1.247 | 1.330 |
+| Köchin, Koch | 1.120 | 1.233 | 1.346 |
+| Verkäuferin, Verkäufer | 1.084 | 1.195 | – |
+| Maurerin, Maurer | 1.079 | 1.286 | 1.533 |
+| Medizinische Fachangestellte | 1.023 | 1.115 | 1.209 |
+| Malerin, Maler | 868 | 961 | 1.127 |
+| Friseurin, Friseur | 623 | 723 | 857 |
+
+Die Zahlen sind Durchschnittswerte aus Tarifverträgen, in der Pflege aus der Statistik aller Azubis. Betriebe ohne Tarifvertrag dürfen weniger zahlen. Die Ausbildung zur Verkäuferin dauert nur zwei Jahre. In Berufen mit dreieinhalb Jahren gibt es im 4. Jahr noch etwas mehr: Elektroniker im Handwerk bekamen am Anfang 979 € und zuletzt 1.201 €.
+
+**Und auf dem Konto?** Auch Azubis zahlen Beiträge für die Sozialversicherung. Von 1.120 € brutto bleiben ungefähr 880 bis 900 € **netto**. Lohnsteuer kommt bei so einem Betrag meistens nicht dazu. Mehr dazu in der Lektion [Brutto und Netto](/artikel/brutto-und-netto/).
+
+**Wie wenig ist erlaubt?** Für die Ausbildung gilt der Mindestlohn nicht. Es gibt aber eine **Mindestvergütung**. Beginnt die Ausbildung 2027, sind das brutto im Monat:
 
 | 1. Jahr | 2. Jahr | 3. Jahr | 4. Jahr |
 |---|---|---|---|
 | 764 € | 902 € | 1.031 € | 1.070 € |
 
-Viele Betriebe zahlen mehr. Gibt es in der Branche einen Tarifvertrag, muss auch ein Betrieb ohne Tarifvertrag mindestens **80 Prozent** davon zahlen. In einigen Tarifverträgen steht weniger als die Mindestvergütung. Das ist die Ausnahme.
+Gibt es in der Branche einen Tarifvertrag, muss auch ein Betrieb ohne Tarifvertrag mindestens **80 Prozent** davon zahlen. In einigen Tarifverträgen steht weniger als die Mindestvergütung, zum Beispiel bei Friseuren. Das ist die Ausnahme.
 
-*Beispiel:* Amina lernt ab August 2027 Bäckerin. Im Vertrag stehen 700 € für das erste Jahr, und einen Tarifvertrag hat der Betrieb nicht. Das ist zu wenig. Sie fragt nach und bekommt einen neuen Vertrag.
+*Beispiel 1:* Amina lernt ab August 2027 Bäckerin. Im Vertrag stehen 700 € für das erste Jahr, und einen Tarifvertrag hat der Betrieb nicht. Das ist zu wenig. Sie fragt nach und bekommt einen neuen Vertrag.
+
+*Beispiel 2:* Joel wird Koch. Im Tarifvertrag für seine Region stehen 1.120 € für das erste Jahr. Sein Betrieb hat keinen Tarifvertrag. Er muss trotzdem mindestens 896 € zahlen, denn das sind 80 Prozent.
 
 ### Das muss der Betrieb tun, das müssen Sie tun {#ausbildung-pflichten}
 
 **Der Betrieb**
 
-- bringt Ihnen den Beruf bei. Putzen und Kaffee kochen dürfen nicht Ihre Hauptarbeit sein.
+- bringt Ihnen den Beruf bei. Dafür gibt es eine **Ausbilderin** oder einen **Ausbilder**. Putzen und Kaffee kochen dürfen nicht Ihre Hauptarbeit sein.
 - gibt Ihnen **Werkzeug und Material kostenlos**.
-- lässt Sie in die **Berufsschule** und zu den Prüfungen gehen und bezahlt diese Zeit. Sie dürfen für den Schulbesuch keinen Urlaub nehmen müssen.
+- lässt Sie in die **Berufsschule** und zu den Prüfungen gehen und bezahlt diese Zeit, **auch wenn im Betrieb viel los ist**. Sie dürfen für den Schulbesuch keinen Urlaub nehmen müssen.
 - darf für die Ausbildung **kein Geld von Ihnen** verlangen.
 
 **Sie**
@@ -479,6 +544,24 @@ gruppen:
     - "Für die Berufsschule soll Lea Urlaub nehmen."
     - "Die Probezeit dauert sechs Monate, wie bei den Kollegen."
 erklaerung: "In der Ausbildung dauert die Probezeit höchstens vier Monate, und so lange können beide sofort kündigen. Danach braucht der Betrieb einen wichtigen Grund, weniger Aufträge reichen normalerweise nicht. Werkzeug und Zeit für die Berufsschule bezahlt der Betrieb."
+```
+
+```uebung
+typ: zuordnen
+frage: "Samira beginnt eine Ausbildung. Was sagen Sie zu diesen Sätzen vom Ausbilder?"
+gruppen:
+  "Das stimmt":
+    - "„Schreib jede Woche in dein Berichtsheft.“"
+    - "„In der Probezeit können wir beide ohne Frist aufhören.“"
+    - "„Im zweiten Jahr bekommst du mehr Geld.“"
+  "Das stimmt nicht":
+    - "„Heute ist viel los. Geh morgen nicht in die Berufsschule.“"
+    - "„Du putzt ab jetzt jeden Tag mein Auto.“"
+    - "„Den Bohrer für die Werkstatt musst du selbst kaufen.“"
+  "Das muss man genauer prüfen":
+    - "„Du bekommst 800 Euro im ersten Jahr. Mehr muss ich nicht zahlen.“"
+    - "„Diese Woche bleibst du zwei Stunden länger.“"
+erklaerung: "800 Euro sind mehr als die Mindestvergütung für 2027. Gibt es in der Branche aber einen Tarifvertrag, müssen es mindestens 80 Prozent davon sein. Bei Überstunden schaut man in den Vertrag: Dort steht, was es dafür gibt. Für Azubis unter 18 gelten außerdem strengere Regeln."
 ```
 
 ## Üben im Kurs {#ueben}
@@ -592,6 +675,35 @@ Vier Angebote, vier Rechnungen. Benutzen Sie den Taschenrechner im Handy:
 **Hilfreiche Sätze:** „Ich habe eine Frage zu meiner Abrechnung.“ · „Laut meinem Stundenzettel …“ · „Können Sie mir das bitte schriftlich geben?“ · „Bis wann kann ich mit dem Geld rechnen?“
 
 **Das lernen Sie:** über Geld sprechen, ohne laut zu werden und ohne klein beizugeben.
+
+### Aufgabe D: Arbeit oder Ausbildung? {#arbeit-oder-ausbildung}
+
+<p class="zeit">15 Minuten</p>
+
+::: notiz
+**Tipps zur Aufgabe D**
+
+- **Ziel:** die zwei Verträge vergleichen und eigene Fragen an die Firma stellen.
+- **So läuft es:** Zu zweit. Eine Person hat einen Arbeitsvertrag, die andere einen Ausbildungsvertrag. Zuerst ohne Text, dann mit der Tabelle in Abschnitt 9 prüfen. Am Ende liest jedes Paar seine beste Frage vor.
+- **Typisches Problem:** Alle fragen nur nach dem Geld. Sagen Sie: „Und was möchten Sie über die Stunden wissen? Über die Schule? Über den Urlaub?“
+- **Frage an die Gruppe:** „Wie lange darf die Probezeit dauern?“ (Arbeit: höchstens sechs Monate. Ausbildung: ein bis vier Monate.)
+:::
+
+1. Eine Person bekommt einen **Arbeitsvertrag**, die andere einen **Ausbildungsvertrag**. Erzählen Sie sich: Was ist das Ziel? Gibt es Berufsschule? Wie lange ist die Probezeit? Wie heißt das Geld?
+2. Welche **drei Punkte** im Vertrag prüfen Sie besonders genau? Sagen Sie auch, warum.
+3. Schreiben Sie **drei Fragen**, die Sie vor der Unterschrift stellen möchten.
+
+<details>
+<summary>Beispiele für gute Fragen</summary>
+
+- „An welchen Tagen und zu welchen Uhrzeiten arbeite ich?“
+- „Kann ich auch in einer anderen Filiale eingesetzt werden?“
+- „Was gibt es für Überstunden: Geld oder freie Zeit?“
+- „Wie viel bekomme ich im zweiten und im dritten Ausbildungsjahr?“
+- „Wer ist meine Ausbilderin oder mein Ausbilder?“
+- „Übernehmen Sie Azubis nach der Prüfung?“
+
+</details>
 
 ### Übungen {#uebungen}
 
@@ -790,7 +902,7 @@ Die wichtigsten Wörter zuerst. Mehr Wörter finden Sie darunter.
 :   Die Zeit, in der Sie fehlenden Lohn verlangen müssen. Danach ist es zu spät. *Die Ausschlussfrist in meinem Vertrag ist drei Monate.*
 
 <details class="weitere-woerter">
-<summary>Weitere Wörter (20)</summary>
+<summary>Weitere Wörter (24)</summary>
 
 **die Zusage, die Zusagen** [**Zu**·sa·ge]{.aussprache}
 :   Die Antwort „Ja, Sie bekommen die Stelle“. *Am Freitag kam die Zusage.*
@@ -809,6 +921,18 @@ Die wichtigsten Wörter zuerst. Mehr Wörter finden Sie darunter.
 
 **die Ausbildungsvergütung, die Ausbildungsvergütungen** [**Aus**·bil·dungs·ver·gü·tung]{.aussprache}
 :   Das Geld, das Azubis jeden Monat vom Betrieb bekommen. *Im zweiten Jahr steigt die Ausbildungsvergütung.*
+
+**die duale Ausbildung, die dualen Ausbildungen** [du·**a**·le **Aus**·bil·dung]{.aussprache}
+:   Eine Ausbildung an zwei Orten: im Betrieb und in der Berufsschule. *Er macht eine duale Ausbildung zum Koch.*
+
+**die Berufsschule, die Berufsschulen** [Be·**rufs**·schu·le]{.aussprache}
+:   Die Schule, in der Azubis die Theorie für ihren Beruf lernen. *Dienstags habe ich Berufsschule.*
+
+**die Kammer, die Kammern** [**Kam**·mer]{.aussprache}
+:   Eine Organisation für die Betriebe einer Region. Sie kontrolliert Ausbildungen und macht die Prüfungen. *Der Betrieb schickt den Vertrag an die Kammer.*
+
+**die Versetzung, die Versetzungen** [Ver·**set**·zung]{.aussprache}
+:   Die Firma gibt Ihnen einen anderen Arbeitsplatz oder einen anderen Ort. *Im Vertrag steht etwas über eine Versetzung.*
 
 **die Kündigungsfrist, die Kündigungsfristen** [**Kün**·di·gungs·frist]{.aussprache}
 :   Die Zeit zwischen der Kündigung und dem letzten Arbeitstag. *In der Probezeit ist die Kündigungsfrist zwei Wochen.*
@@ -934,3 +1058,4 @@ Geprüft am 27. und 28. Dezember 2026.
 - [Die Regeln der Mannschaft von Bartholomew Roberts, 1724 gedruckt](https://standardebooks.org/ebooks/captain-charles-johnson/a-general-history-of-the-pirates/text/chapter-11) (Standard Ebooks, Englisch)
 - Ausbildungsvertrag: Berufsbildungsgesetz, [§ 11 – was im Vertrag steht](https://www.gesetze-im-internet.de/bbig_2005/__11.html), [§ 14 – Pflichten vom Betrieb](https://www.gesetze-im-internet.de/bbig_2005/__14.html), [§ 17 – Vergütung](https://www.gesetze-im-internet.de/bbig_2005/__17.html), [§ 20 – Probezeit](https://www.gesetze-im-internet.de/bbig_2005/__20.html), [§ 22 – Kündigung](https://www.gesetze-im-internet.de/bbig_2005/__22.html)
 - [Mindestausbildungsvergütung 2027](https://www.bibb.de/de/pressemitteilung_229684.php) (Bundesinstitut für Berufsbildung)
+- Beispiele für das Geld in der Ausbildung: [Ausbildungsvergütungen nach Berufen 2025, PDF](https://www.bibb.de/dokumente/pdf/2025_Dav-Gesamt%c3%bcbersicht_Ausbildungsverg%c3%bctungen_Bundesgebiet.pdf) und [Was verdiene ich in der Pflegeausbildung?, PDF](https://www.bibb.de/dokumente/pdf/AB26_PFA-Factsheet_Ausbildungsverguetung.pdf) (Bundesinstitut für Berufsbildung)

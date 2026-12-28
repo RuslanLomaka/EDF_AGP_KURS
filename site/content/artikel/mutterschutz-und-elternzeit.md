@@ -95,7 +95,7 @@ Die Gesetze haben drei Ziele:
 Für wen gilt der Mutterschutz? Für alle Frauen, die angestellt sind: in Vollzeit, in Teilzeit, im **Minijob**, in der Ausbildung und auch in der Probezeit. Pass und Sprache spielen keine Rolle.
 
 ::: ergaenzung
-Ein **befristeter Vertrag** endet trotzdem am vereinbarten Tag, auch in der Schwangerschaft oder in der Elternzeit. Der Mutterschutz verlängert ihn nicht. Mehr über solche Verträge lesen Sie in der Lektion [Arbeitsvertrag und Lohnabrechnung](/artikel/arbeitsvertrag-und-lohnabrechnung/).
+Ein **befristeter Vertrag** endet trotzdem am vereinbarten Tag, auch in der Schwangerschaft oder in der Elternzeit. Der Mutterschutz verlängert ihn nicht. Mehr über solche Verträge lesen Sie in der Lektion [Vertrag und Lohn](/artikel/arbeitsvertrag-und-lohnabrechnung/).
 :::
 
 ## Schwanger bei der Arbeit: Bescheid sagen und sicher arbeiten {#sicher-arbeiten}

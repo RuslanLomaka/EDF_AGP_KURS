@@ -172,7 +172,7 @@ Sommer
 
 Der Satz mit der **Mitwirkungspflicht** [**Mit**·wir·kungs·pflicht]{.aussprache} klingt böse. Er steht aber in fast jedem solchen Brief. Er bedeutet nur: „Bitte helfen Sie mit und schicken Sie uns die Papiere. Sonst können wir kein Geld zahlen.“
 
-Lohnabrechnungen braucht man also nicht nur für die Rente. Was darauf steht, erklärt die Lektion [Arbeitsvertrag und Lohnabrechnung](/artikel/arbeitsvertrag-und-lohnabrechnung/#abrechnung).
+Lohnabrechnungen braucht man also nicht nur für die Rente. Was darauf steht, erklärt die Lektion [Vertrag und Lohn](/artikel/arbeitsvertrag-und-lohnabrechnung/#abrechnung).
 
 ## Fünf Fragen an jeden Brief {#fuenf-fragen}
 

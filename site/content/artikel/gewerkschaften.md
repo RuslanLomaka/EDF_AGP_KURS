@@ -131,7 +131,7 @@ Gewerkschaften verhandeln mit den Arbeitgebern über **Lohn, Arbeitszeit und Url
 - Nach dem Gesetz gilt ein Tarifvertrag für die **Mitglieder der Gewerkschaft** – und für Arbeitgeber, die selbst unterschrieben haben oder im Arbeitgeberverband sind.
 - Manchmal macht der Staat einen Tarifvertrag **für alle Firmen einer Branche** verbindlich. Dann gilt er auch ohne Mitgliedschaft.
 - Etwa **die Hälfte** der Beschäftigten in Deutschland (49 Prozent im Jahr 2025) arbeitet in einem Betrieb mit Tarifvertrag.
-- Steht in Ihrem **Arbeitsvertrag** etwas Besseres? Dann gilt das Bessere. Mehr dazu in der Lektion [Arbeitsvertrag und Lohnabrechnung](/artikel/arbeitsvertrag-und-lohnabrechnung/).
+- Steht in Ihrem **Arbeitsvertrag** etwas Besseres? Dann gilt das Bessere. Mehr dazu in der Lektion [Vertrag und Lohn](/artikel/arbeitsvertrag-und-lohnabrechnung/).
 - Viele Arbeitgeber wenden den Tarifvertrag aber **für alle Beschäftigten** an. Dann steht im Arbeitsvertrag zum Beispiel: „Es gilt der Tarifvertrag …“. Schauen Sie in Ihren Vertrag.
 :::
 

@@ -204,7 +204,7 @@ Wenn der **Arbeitgeber** kündigt, gilt: **Je länger Sie in der Firma sind, des
 2. **Klage:** Wenn Sie die Kündigung für falsch halten, müssen Sie **innerhalb von 3 Wochen** beim **Arbeitsgericht** klagen. Danach gilt die Kündigung meistens als gültig. Sie brauchen dafür beim Arbeitsgericht keine Anwältin: Die **Rechtsantragstelle** im Gericht hilft Ihnen, die Klage aufzuschreiben.
 3. **Und am ersten Tag ohne Arbeit?** Spätestens dann melden Sie sich zusätzlich **arbeitslos**. „Arbeitsuchend“ und „arbeitslos“ sind zwei verschiedene Meldungen.
 
-**Sie möchten selbst kündigen?** Wer selbst kündigt, ohne einen wichtigen Grund zu haben, bekommt oft für **bis zu 12 Wochen kein Arbeitslosengeld** (Sperrzeit). Lassen Sie sich vorher beraten. Am besten haben Sie zuerst den neuen Arbeitsvertrag in der Hand. Worauf Sie dort achten, steht in der Lektion [Arbeitsvertrag und Lohnabrechnung](/artikel/arbeitsvertrag-und-lohnabrechnung/).
+**Sie möchten selbst kündigen?** Wer selbst kündigt, ohne einen wichtigen Grund zu haben, bekommt oft für **bis zu 12 Wochen kein Arbeitslosengeld** (Sperrzeit). Lassen Sie sich vorher beraten. Am besten haben Sie zuerst den neuen Arbeitsvertrag in der Hand. Worauf Sie dort achten, steht in der Lektion [Vertrag und Lohn](/artikel/arbeitsvertrag-und-lohnabrechnung/).
 
 **Ändert sich bald etwas?** Die Regierung plant neue Regeln beim Kündigungsschutz, vor allem für Menschen mit sehr hohem Einkommen. Beschlossen ist das noch nicht (Stand: Dezember 2026).
 

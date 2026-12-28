@@ -1,4 +1,4 @@
-# Printouts: Arbeitsvertrag und Lohnabrechnung
+# Printouts: Vertrag und Lohn (`arbeitsvertrag-und-lohnabrechnung`)
 
 Two A4 forms for the lesson `site/content/artikel/arbeitsvertrag-und-lohnabrechnung.md`, offered in its "Vorlagen" box (front
 matter `dateien`). German, simple language (B1).

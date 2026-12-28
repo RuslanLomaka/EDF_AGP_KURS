@@ -1,5 +1,5 @@
 {
-  "title": "Arbeitsvertrag und Lohnabrechnung",
+  "title": "Vertrag und Lohn",
   "questions": [
     {
       "question": "Die neue Chefin legt Ihnen den Vertrag hin: „Bitte gleich unterschreiben.“ Was ist am besten?",
@@ -346,6 +346,30 @@
         {
           "title": "§ 20 BBiG",
           "url": "https://www.gesetze-im-internet.de/bbig_2005/__20.html"
+        }
+      ]
+    },
+    {
+      "question": "Joel wird Koch. Im Tarifvertrag stehen 1.120 € für das erste Jahr. Sein Betrieb hat keinen Tarifvertrag. Wie viel muss er mindestens zahlen?",
+      "answers": [
+        {
+          "text": "896 €, also 80 Prozent vom Tarifvertrag",
+          "correct": true
+        },
+        {
+          "text": "764 €, also die Mindestvergütung für 2027",
+          "correct": false
+        },
+        {
+          "text": "1.120 €, also genau so viel wie im Tarifvertrag",
+          "correct": false
+        }
+      ],
+      "explanation": "Die Mindestvergütung ist nur die unterste Grenze. Gibt es in der Branche einen Tarifvertrag, muss ein Betrieb ohne Tarifvertrag mindestens 80 Prozent davon zahlen.",
+      "sources": [
+        {
+          "title": "§ 17 BBiG",
+          "url": "https://www.gesetze-im-internet.de/bbig_2005/__17.html"
         }
       ]
     }
