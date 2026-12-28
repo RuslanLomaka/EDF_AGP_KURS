@@ -1,4 +1,4 @@
-// Builds the two printable forms for the lesson "Arbeitsvertrag und Lohnabrechnung" (A4, German, B1): the contract check and the
+// Builds the two printable forms for the lesson "Vertrag und Lohn" (A4, German, B1): the contract check and the
 // time sheet with the payslip check. Usage (from the repository root): node materials/arbeitsvertrag/generator/erstellen.cjs
 // Needs Playwright with Chromium (require('playwright')). The example lines are invented.
 const path = require('path');
@@ -112,7 +112,7 @@ ${zeile('Das fehlt:', '_')}${zeile('Betrag (brutto):', '-', '€ &nbsp; Gefragt 
     await page.pdf({
       path: path.join(ZIEL, `${name}.pdf`), format: 'A4', printBackground: true, displayHeaderFooter: true, preferCSSPageSize: true,
       headerTemplate: '<span></span>',
-      footerTemplate: `<div style="width:100%;font:8pt Arial;color:#5b6672;padding:0 13mm;display:flex;justify-content:space-between"><span>Lektion „Arbeitsvertrag und Lohnabrechnung“</span><span>${ADRESSE}</span></div>`,
+      footerTemplate: `<div style="width:100%;font:8pt Arial;color:#5b6672;padding:0 13mm;display:flex;justify-content:space-between"><span>Lektion „Vertrag und Lohn“</span><span>${ADRESSE}</span></div>`,
     });
   }
   await browser.close();
