@@ -763,6 +763,7 @@
     pfeife: ['............', '..yy........', '.y..y.......', '.y..y.......', '..yyhhhhhhhh', '...hhhhhhhhh', '..hhhhkkhhhh', '..hhhhkkhh..', '..hhhhhhhh..', '..dhhhhhhd..', '...dhhhhd...', '....dddd....'],
     wurst: ['............', '............', '.........oo.', '........oooo', '..ssss.oooRs', '.ssssooooRss', 'sssooooRsss.', 'ssooooRsss..', '.oooRssss...', '.ooRssss....', '..oo........', '............'],
     mond: ['....yyyy....', '..yyyyy.....', '.yyyyy......', '.yyyy.....w.', 'yyyyy.......', 'yyyyy..w....', 'yyyyy.......', 'yyyyyy....y.', '.yyyyyyyyyy.', '.yyyyyyyyy..', '..yyyyyyy...', '....yyyy....'],
+    stern: ['.....yy.....', '.....yy.....', '....yyyy....', '....yyyy....', 'yyyyyyyyyyyy', '.yyyywwyyyy.', '..yyywyyyy..', '...yyyyyy...', '...yyyyyy...', '..yyyYYyyy..', '..yyY..Yyy..', '.yY......Yy.'],
     sonne: ['.....yy.....', '.y...yy...y.', '..y......y..', '....yyyy....', '...yyyyyy...', 'yy.yyyyyy.yy', 'yy.yyyyyy.yy', '...yyyyyy...', '....yyyy....', '..y......y..', '.y...yy...y.', '.....yy.....'],
     muenzen: ['....yyyy....', '..yyYYYYyy..', '..yYyyyyYy..', '..yyYYYYyy..', '..YyyyyyyY..', '..yyYYYYyy..', '..YyyyyyyY..', '..yyYYYYyy..', '..YyyyyyyY..', '..yyYYYYyy..', '...YYYYYY...', '............'],
     urkunde: ['wwwwwwwwwwww', 'whhhhhhhhhhw', 'wwwwwwwwwwww', 'wwhhhhhhhhww', 'wwwwwwwwwwww', 'wwhhhhhhhhww', 'wwwwwwwwwwww', 'wwwwwwwwrrww', 'whhhhwwrrrrw', 'wwwwwwwwrrww', 'wwwwwwwrwwrw', '.......r..r.'],

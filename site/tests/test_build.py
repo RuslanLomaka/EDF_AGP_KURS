@@ -691,7 +691,7 @@ karten:
         szene = self.SPIEL["szenen"]
         for anders, fehler in ((dict(start=[0, 0]), "nobody can walk there"),
                                (dict(ende={"titel": "Geschafft!"}), "ende: 'ort'"),
-                               (dict(wetter="hagel"), "regen, schnee, laub or keins"),
+                               (dict(wetter="hagel"), "regen, schnee, laub, blasen or keins"),
                                (dict(karte=["WWWWWW", "W..W.W", "W..W.W", "WWWW.W", "WWWWWW"], personen=[{**self.SPIEL["personen"][0], "steht": [4, 2], "treff": [4, 3]}]), "the way is blocked"),
                                (dict(karte=["WWWWWW", "W....W", "W..ß.W", "W....W", "WWWWWW"]), "unknown letters"),
                                (dict(szenen=[szene[0], {**szene[1], "weiter": "eins"}]), "later scene"),

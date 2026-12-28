@@ -341,7 +341,7 @@ REGIE = {"blick": {"an", "boden", "weg", "starr"}, "gesicht": {"laecheln", "erns
          "stimme": {"ruhig", "laut", "leise"}}  # settings of an actor; words and drawings: abenteuer-regie.js, pose() in abenteuer-bilder.js
 KRAEFTE = ("mut", "geduld", "ordnung")
 FRISUREN = {"kurz", "lang", "locken", "dutt", "glatze", "tuch"}
-DINGE = set("handschuh stifte radierer schokolade seil ball kaffee hammer brokkoli brief buch schluessel ordner stempel mond sonne muenzen urkunde helm gruppe paket handy lupe klammer pfeife wurst glocke moehre".split())  # abenteuer-bilder.js
+DINGE = set("handschuh stifte radierer schokolade seil ball kaffee hammer brokkoli brief buch schluessel ordner stempel mond sonne stern muenzen urkunde helm gruppe paket handy lupe klammer pfeife wurst glocke moehre".split())  # abenteuer-bilder.js
 
 
 def aufgabe_pruefen(s, wo, txt, ort, fail, gemeinsam=None):

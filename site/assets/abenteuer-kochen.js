@@ -56,7 +56,7 @@
       g.imageSmoothingEnabled = false;
       const stelle = (wer, x, rechts, zorn) => {
         const a = wer.aussehen, wippt = !ruhig && zorn > 2 ? Math.floor(t / 90) % 2 * 2 : 0;
-        if (a.wesen) { const bild = w.bilder.figur(a, rechts ? 'rechts' : 'links', 0), k = h * 0.6 / bild.height; g.drawImage(bild, x - bild.width * k / 2 + wippt, h * 0.95 - bild.height * k, bild.width * k, bild.height * k); return; }
+        if (a.wesen) { const bild = w.bilder.figur(a, rechts ? 'rechts' : 'links', 0), k = Math.min(h * 0.6 / bild.height, b * 0.32 / bild.width); g.drawImage(bild, x - bild.width * k / 2 + wippt, h * 0.95 - bild.height * k, bild.width * k, bild.height * k); return; }
         const k = h * 0.8 / 50, bild = w.bilder.pose(a, { blick: 'an', gesicht: serviert && fehler < 4 ? 'laecheln' : zorn > 2 ? 'genervt' : 'ernst', haende: serviert ? 'offen' : zorn > 2 ? 'arme' : 'offen', haltung: 'aufrecht' });
         g.save(); g.translate(x + wippt, h * 0.97); if (!rechts) g.scale(-1, 1); g.drawImage(bild, -17 * k, -52 * k, bild.width * k, bild.height * k); g.restore();
       };

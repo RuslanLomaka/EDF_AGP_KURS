@@ -5,6 +5,8 @@ datum: "2026-12-17"
 reihenfolge: 2
 thema: "Kommunikation im Job"
 abschnittsnummern: true
+worttipps: true
+standard: "2026-12-22"
 stichwoerter:
   - Feedback
   - Rückmeldung
@@ -35,7 +37,7 @@ dateien:
     online: "https://docs.google.com/document/d/1nrDI4XjH2LnKtAq1-bd3fxE13IJdlkQ3gCDZelZFBKk/copy"
     titel: "Beobachtungsbogen: Feedback-Gespräch"
     text: "Für die beobachtende Person im Rollenspiel – Feedback geben und annehmen."
-kurz: "Wie Sie im Job Lob und Kritik so sagen, dass sie ankommen – und wie Sie Feedback annehmen, ohne sich angegriffen zu fühlen. Mit den Regeln für gutes Feedback, ein wenig Psychologie, Ihren Rechten im Mitarbeitergespräch und Übungen für den Kurs."
+kurz: "Wie Sie im Job Lob und Kritik so sagen, dass sie ankommen – und wie Sie Feedback annehmen, ohne sich angegriffen zu fühlen. Mit den Regeln für gutes Feedback, ein wenig Psychologie, Ihren Rechten im Mitarbeitergespräch, einem Spiel, fertigen KI-Prompts und Übungen für den Kurs."
 quelle: "Eigene Lektion auf Wunsch der Kursleitung, geprüft an Studien, Gesetzestexten und offiziellen Seiten"
 ---
 
@@ -51,7 +53,7 @@ quelle: "Eigene Lektion auf Wunsch der Kursleitung, geprüft an Studien, Gesetze
 :::
 
 ::: notiz
-**So gehen Sie vor** (ca. 90 Min.)
+**So gehen Sie vor** (Termin 1: ca. 90 Min., Termin 2: ca. 60 Min.)
 
 | Zeit | Was |
 |---|-----------------|
@@ -61,6 +63,8 @@ quelle: "Eigene Lektion auf Wunsch der Kursleitung, geprüft an Studien, Gesetze
 | 0:35 | Abschnitte 3 und 4: Regeln und das Modell in drei Schritten. **Aufgabe A** (Du-Botschaften umbauen) mit den Karten an der Tafel. |
 | 0:55 | Abschnitt 6: Feedback annehmen, dann **Aufgabe B** (Rollenspiel zu dritt) mit Arbeitsblatt und Beobachtungsbogen. |
 | 1:20 | Abschnitte 7 bis 9 kurz: Deutschland, Chefin oder Chef, Ihre Rechte. Zum Schluss **Aufgabe D** (Zwei Sterne und ein Wunsch) für den Kurstag. |
+
+**Termin 2:** drei Übungen in Abschnitt 10 (15 Minuten), das Spiel in Abschnitt 11 (25 Minuten), **Aufgabe C** mit der KI in Abschnitt 12 (15 Minuten), zum Schluss das Quiz als Hausaufgabe.
 
 - **An der Tafel:** Seite öffnen und unter dem Titel auf **Tafelansicht** tippen. Karten und Übungen bedienen Sie mit dem Finger.
 - **Wenn die Zeit knapp ist:** Abschnitte 8 und 9 zum Selbstlesen, Aufgabe C (KI) als Hausaufgabe. **Nie streichen:** das Modell in drei Schritten und das Rollenspiel.
@@ -82,7 +86,7 @@ quelle: "Eigene Lektion auf Wunsch der Kursleitung, geprüft an Studien, Gesetze
 4. Frage an die Gruppe: „Wie wird der blinde Fleck kleiner?“ – Antwort: **durch Feedback von anderen.**
 :::
 
-**Feedback** [**Fied**·bäck]{.aussprache} ist ein englisches Wort. Es heißt **Rückmeldung** [**Rück**·mel·dung]{.aussprache}: Eine Person sagt Ihnen, wie Ihr Verhalten oder Ihre Arbeit bei ihr ankommt. Feedback kann **Lob** sein („Das hast du sehr gut erklärt.“) oder **Kritik** („Der Bericht kam zwei Tage zu spät.“).
+**Feedback** [**Fied**·bäck]{.aussprache} ist [ein englisches Wort]{#t-mikrofon .plus art="wissen" text="Auch das Pfeifen, wenn ein Mikrofon zu nah am Lautsprecher steht, heißt auf Englisch „feedback“. Auf Deutsch sagt man dazu Rückkopplung."}. Es heißt **Rückmeldung** [**Rück**·mel·dung]{.aussprache}: Eine Person sagt Ihnen, wie Ihr Verhalten oder Ihre Arbeit bei ihr ankommt. Feedback kann **Lob** sein („Das hast du sehr gut erklärt.“) oder **Kritik** („Der Bericht kam zwei Tage zu spät.“).
 
 **Warum ist das wichtig?** Jeder Mensch hat einen **blinden Fleck**: Dinge, die andere an uns sehen, wir selbst aber nicht. Zwei Psychologen aus den USA, Joseph Luft und Harry Ingham, haben dafür 1955 das **Johari-Fenster** gezeichnet (Jo + Hari, aus ihren Vornamen). Es hat vier Felder:
 
@@ -150,7 +154,7 @@ Viele Missverständnisse entstehen, weil die eine Person auf der Sach-Seite spri
 
 Mit drei Schritten wird Feedback klar und fair. Viele Firmen nutzen solche Modelle – manchmal mit anderen Namen.
 
-1. **Beobachtung** [Be·**ob**·ach·tung]{.aussprache}: Was habe ich gesehen oder gehört? Nur beschreiben – so, wie eine Kamera es filmen würde.
+1. **Beobachtung** [Be·**ob**·ach·tung]{.aussprache}: Was habe ich gesehen oder gehört? Nur beschreiben – so, [wie eine Kamera es filmen würde]{#t-kamera .plus art="tipp" text="Der Kamera-Test: Kann man den Satz filmen? „Er kam um 8:20 Uhr“ kann man filmen. „Er war faul“ nicht."}.
 2. **Wirkung:** Was hat das bewirkt – bei mir, im Team, bei der Kundschaft?
 3. **Wunsch:** Was wünsche ich mir für die Zukunft?
 
@@ -174,7 +178,7 @@ Wie siehst du das?
 
 ## Loben – aber richtig {#loben}
 
-In Deutschland sagt man im Spaß: „**Nicht geschimpft ist genug gelobt.**“ Das heißt: Wenn niemand meckert, war die Arbeit gut. In vielen Betrieben wird darum **wenig gelobt** – und viele Beschäftigte wünschen sich mehr Anerkennung.
+In Deutschland sagt man [im Spaß]{#t-schwaben .plus art="spass" text="Der Spruch kommt aus dem Süden, zum Beispiel aus Schwaben. Sagt dort jemand „Man kann es essen“, war das Essen vermutlich sehr gut."}: „**Nicht geschimpft ist genug gelobt.**“ Das heißt: Wenn niemand meckert, war die Arbeit gut. In vielen Betrieben wird darum **wenig gelobt** – und viele Beschäftigte wünschen sich mehr Anerkennung.
 
 So kommt Lob gut an:
 
@@ -192,11 +196,13 @@ So kommt Lob gut an:
 Kritik zu hören ist schwer – für alle. Diese Schritte helfen:
 
 1. **Zuhören bis zum Ende.** Nicht unterbrechen.
-2. **Nicht sofort rechtfertigen.** Atmen Sie einmal durch. Sie müssen nicht sofort antworten.
+2. **Nicht sofort rechtfertigen.** Atmen Sie einmal durch. Sie müssen [nicht sofort antworten]{#t-nachdenken .plus art="tipp" text="Wenn Ihnen nichts einfällt, sagen Sie: „Danke. Darüber möchte ich in Ruhe nachdenken. Können wir morgen noch einmal sprechen?“"}.
 3. **Nachfragen:** „Können Sie mir ein Beispiel nennen?“ oder „Was genau soll ich anders machen?“
 4. **Zusammenfassen:** „Habe ich richtig verstanden, dass …?“
 5. **Danke sagen:** „Danke, dass Sie mir das sagen.“ Das heißt nicht, dass Sie in allem zustimmen.
 6. **In Ruhe prüfen und entscheiden:** Was davon stimmt? Was will ich ändern?
+
+**Ein Beispiel (erfunden):** Marta arbeitet in einer Bäckerei. Ihre Chefin sagt: „Die Regale waren gestern Abend noch voll Krümel.“ Marta fragt: „Welche Regale meinen Sie?“ Es sind die unteren. „Danke, dass Sie mir das sagen“, antwortet Marta. „Die unteren habe ich vergessen. Ich schreibe sie auf meine Liste.“ Das Gespräch dauert eine Minute, und niemand ist böse.
 
 **Und wenn die Kritik unfair ist?** Bleiben Sie ruhig und sachlich: „Ich sehe das anders. Darf ich kurz erklären, wie es aus meiner Sicht war?“ Sind die Worte **beleidigend** – zum Beispiel über Ihre Herkunft, Ihre Religion oder Ihr Aussehen –, ist das **kein Feedback** mehr. Sagen Sie klar: „So möchte ich nicht angesprochen werden.“ Sie können sich bei Ihrer Chefin oder Ihrem Chef oder beim Betriebsrat beschweren (siehe [Abschnitt 9](#rechte)).
 
@@ -208,6 +214,14 @@ Im deutschen Arbeitsleben spricht man meistens **sachlich** und **direkt**. Krit
 - **Umgekehrt** verstehen viele in Deutschland eine sehr vorsichtige Kritik **gar nicht** als Kritik. Wer nur sagt „Vielleicht könnte man eventuell …“, wird oft nicht gehört. Sagen Sie freundlich, aber klar, was Sie meinen.
 - **Lob und Kritik** gehören im Job dazu. Wer nachfragt („Wie war meine Arbeit?“), gilt als **engagiert** – nicht als unsicher.
 
+**Drei Sätze und was oft gemeint ist:**
+
+- „Das passt so.“ – Die Arbeit ist gut, Sie können weitermachen.
+- „Da müssen wir noch einmal ran.“ – Es ist noch nicht fertig. Fragen Sie: „Was genau soll ich ändern?“
+- „Nicht schlecht!“ – Das ist meistens ein **Lob**, auch wenn das Wort „schlecht“ darin steht.
+
+Wie Sie im Alltag leicht ins Gespräch kommen, lesen Sie in der Lektion [Small Talk und Pünktlichkeit](/artikel/small-talk-und-puenktlichkeit/).
+
 ## Feedback an die Chefin oder den Chef {#chef}
 
 Auch Vorgesetzte brauchen Feedback. Das ist im Job in Deutschland erlaubt und oft erwünscht – wenn es **sachlich** und **respektvoll** ist.
@@ -215,7 +229,7 @@ Auch Vorgesetzte brauchen Feedback. Das ist im Job in Deutschland erlaubt und of
 - **Einen Termin** erbitten: „Haben Sie diese Woche zehn Minuten Zeit? Ich möchte etwas zur Schichtplanung ansprechen.“
 - **Unter vier Augen**, nicht vor dem Team.
 - **Mit dem Modell in drei Schritten** – und mit einem **Vorschlag**, wie es besser gehen könnte.
-- **Auch Lob** ist an Vorgesetzte erlaubt: „Danke, dass Sie sich am Montag Zeit für meine Fragen genommen haben.“
+- **Auch Lob** an Vorgesetzte ist erlaubt: „Danke, dass Sie sich am Montag Zeit für meine Fragen genommen haben.“
 
 ## Das Mitarbeitergespräch und Ihre Rechte {#rechte}
 
@@ -326,35 +340,6 @@ karten:
 
 **Das lernen Sie:** Feedback geben und annehmen – mit einem klaren Ablauf und ohne Streit.
 
-### Aufgabe C: Mit der KI üben {#ki}
-
-<p class="zeit">15 Minuten</p>
-
-::: notiz
-**Tipps zur Aufgabe C**
-
-- **Ziel:** ohne Zuschauende üben – gut für Schüchterne.
-- **So läuft es:** Prompt kopieren, in eine KI einfügen (die Werkzeuge stehen in der Lektion KI-Spielplatz), dann schreiben oder diktieren. Die KI spielt den Kollegen und bewertet am Ende.
-- **Typisches Problem:** Die KI ist zu nett und sagt „Perfekt!“. Dann im Chat schreiben: „Sei bitte strenger und prüfe jede Regel einzeln.“
-- **Frage an die Gruppe:** „Wie hat der ‚Kollege‘ reagiert, als Sie eine Ich-Botschaft benutzt haben?“
-:::
-
-Die KI spielt einen Kollegen, Sie geben ihm Feedback. Am Ende bekommen Sie eine Rückmeldung zu Ihrem Feedback. Kopieren Sie den Kasten in eine KI (die Werkzeuge finden Sie in der Lektion [KI-Spielplatz](/edv-kurs/ki-spielplatz/#werkzeuge)).
-
-::: prompt
-Du bist Marko, ein Kollege von mir in einem Supermarkt. Du lässt oft leere Kartons im Gang stehen. Ich möchte dir jetzt Feedback geben. Spiel ein kurzes Gespräch mit mir, auf Deutsch, in einfacher Sprache (Niveau B1). Antworte immer nur kurz als Marko und warte auf meine Antwort. Reagiere realistisch: Wenn ich dich angreife, bist du beleidigt; wenn ich fair bin, bist du offen. Nach 5 Antworten hörst du auf und bewertest mein Feedback: Habe ich beschrieben statt bewertet? Habe ich Ich-Botschaften benutzt? Habe ich einen Wunsch genannt und dich gefragt, wie du das siehst? Gib mir einen besseren Beispielsatz.
-:::
-
-::: achtung
-Geben Sie **keine echten Namen** von Kolleginnen, Kollegen oder Firmen ein. Die Situation ist erfunden – so soll es bleiben.
-:::
-
-**Das lernen Sie:** wie unterschiedlich ein Gegenüber auf Angriff und auf faires Feedback reagiert.
-
-::: profi
-Tauschen Sie die Rollen: „Jetzt gibst du mir als Teamleiter Kritik. Ich übe, sie anzunehmen.“ Achten Sie darauf, dass Sie nicht sofort rechtfertigen.
-:::
-
 ### Aufgabe D: Zwei Sterne und ein Wunsch {#sterne}
 
 <p class="zeit">10 Minuten</p>
@@ -430,6 +415,100 @@ gruppen:
 erklaerung: "Ein Satz – vier Botschaften. Mit dem Beziehungs-Ohr fühlt man sich schnell angegriffen, obwohl die Kollegin vielleicht nur genervt ist (Selbstkundgabe) oder eine Bitte hat (Appell). Im Zweifel fragen Sie nach: „Soll ich Papier nachlegen?“"
 ```
 
+```uebung
+typ: luecken
+frage: "Neue Fälle: Machen Sie aus den Angriffen gutes Feedback. Setzen Sie die Wörter ein."
+text: "Eine Pflegerin sagt zu ihrem Kollegen: „[[Gestern]] war die Tür zum Medikamentenraum offen. Ich habe mir [[Sorgen]] gemacht. Schließ sie bitte [[ab]], wenn du gehst. Wie [[siehst]] du das?“ Ein Fahrer sagt zu seiner Chefin: „[[Zweimal]] fehlte diese Woche eine Adresse. Ich kam [[dadurch]] zu spät zu den Kunden. Könnten wir die Liste [[morgens]] zusammen prüfen?“"
+ablenker: ["Immer", "Ständig", "typisch", "faul"]
+erklaerung: "Zuerst die Beobachtung mit Tag oder Zahl, dann die Wirkung mit „ich“, dann ein machbarer Wunsch. „Immer“ und „ständig“ verallgemeinern, „typisch“ und „faul“ bewerten den Menschen."
+```
+
+## Das Spiel: Zur lauten Muschel {#spiel}
+
+<p class="zeit">25 Minuten</p>
+
+**Lesen Sie zuerst die Abschnitte 1 bis 8. Dieses Spiel ist nicht leicht!** Auf dem Meeresgrund steht ein Restaurant, in dem alle schreien. Die Chefin ist eine Krake mit acht Armen und sehr viel Kritik. Sie kochen aus wütenden Sätzen gutes Feedback: Nehmen Sie das Scharfe heraus, geben Sie Beobachtung, Wirkung und Wunsch in den Topf, und hören Sie mit dem richtigen Ohr. Das Restaurant und alle Personen sind erfunden.
+
+::: notiz
+**Tipps zum Spiel**
+
+- **Ziel:** Bewertungen erkennen und einen Angriff in die drei Schritte umbauen.
+- **So läuft es:** zu zweit an einem Gerät. Eine Person liest den wütenden Satz laut und übertrieben vor, die andere sagt, was zu scharf ist. Dann erst tippen.
+- **Typisches Problem:** Im dritten Gericht klingt alles höflich. Fragen Sie: „Kann man das filmen? Oder ist es schon ein Urteil?“
+- **Die Ohren:** Grzegorz hört mit dem Appell-Ohr, Luan mit dem Selbstkundgabe-Ohr, Oktavia mit dem Beziehungs-Ohr.
+- **Frage an die Gruppe:** „Welchen Satz aus dem Spiel könnten Sie morgen bei der Arbeit benutzen?“
+:::
+
+```abenteuer
+datei: feedback.abenteuer.yaml
+```
+
+## KI hilft: fünf fertige Prompts {#ki}
+
+Kopieren Sie einen Text in eine KI, zum Beispiel ChatGPT, Gemini, Copilot oder Le Chat. Füllen Sie vorher die Lücken aus. Wie das geht, üben Sie in der Lektion [KI-Spielplatz](/edv-kurs/ki-spielplatz/).
+
+::: achtung
+**Vorsicht mit echten Personen.** Schreiben Sie **keine echten Namen** von Kolleginnen, Kollegen oder Firmen in die KI, auch keine E-Mails aus der Firma und nichts über Krankheiten. Schreiben Sie „ein Kollege“ oder „meine Chefin“. Die KI kennt nur Ihre Seite der Geschichte. Ob ein Satz zu dieser Person passt, entscheiden **Sie**. Geht es um eine Abmahnung oder um Ihre Rechte, fragen Sie Menschen, die sich damit auskennen.
+:::
+
+### Aufgabe C: „Ich möchte zuerst allein üben.“ {#ki-ueben}
+
+<p class="zeit">15 Minuten</p>
+
+::: notiz
+**Tipps zur Aufgabe C**
+
+- **Ziel:** ohne Zuschauende üben – gut für Schüchterne.
+- **So läuft es:** Prompt kopieren, in eine KI einfügen (die Werkzeuge stehen in der Lektion KI-Spielplatz), dann schreiben oder diktieren. Die KI spielt den Kollegen und bewertet am Ende.
+- **Typisches Problem:** Die KI ist zu nett und sagt „Perfekt!“. Dann im Chat schreiben: „Sei bitte strenger und prüfe jede Regel einzeln.“
+- **Frage an die Gruppe:** „Wie hat der ‚Kollege‘ reagiert, als Sie eine Ich-Botschaft benutzt haben?“
+:::
+
+Die KI spielt einen Kollegen, Sie geben ihm Feedback. Am Ende bekommen Sie eine Rückmeldung zu Ihrem Feedback. Kopieren Sie den Kasten in eine KI (die Werkzeuge finden Sie in der Lektion [KI-Spielplatz](/edv-kurs/ki-spielplatz/#werkzeuge)).
+
+::: prompt
+Du bist Marko, ein Kollege von mir in einem Supermarkt. Du lässt oft leere Kartons im Gang stehen. Ich möchte dir jetzt Feedback geben. Spiel ein kurzes Gespräch mit mir, auf Deutsch, in einfacher Sprache (Niveau B1). Antworte immer nur kurz als Marko und warte auf meine Antwort. Reagiere realistisch: Wenn ich dich angreife, bist du beleidigt; wenn ich fair bin, bist du offen. Nach 5 Antworten hörst du auf und bewertest mein Feedback: Habe ich beschrieben statt bewertet? Habe ich Ich-Botschaften benutzt? Habe ich einen Wunsch genannt und dich gefragt, wie du das siehst? Gib mir einen besseren Beispielsatz.
+:::
+
+**Das lernen Sie:** wie unterschiedlich ein Gegenüber auf Angriff und auf faires Feedback reagiert.
+
+::: profi
+Tauschen Sie die Rollen: „Jetzt gibst du mir als Teamleiter Kritik. Ich übe, sie anzunehmen.“ Achten Sie darauf, dass Sie nicht sofort rechtfertigen.
+:::
+
+### „Ich bin wütend und will nichts Falsches sagen.“ {#ki-wuetend}
+
+::: prompt
+Ich bin wütend auf [eine Person ohne Namen, zum Beispiel ein Kollege]. Das ist passiert: [was, wann und wie oft]. Das würde ich am liebsten sagen: [Ihr wütender Satz]. Hilf mir, daraus ein faires Feedback zu machen. Markiere zuerst in meinem Satz alle Wörter, die bewerten oder verallgemeinern. Schreib dann drei kurze Sätze in einfachem Deutsch (Niveau B1): Beobachtung, Wirkung und Wunsch. Am Ende steht die Frage: „Wie siehst du das?“ Wenn dir eine Information fehlt, frag mich. Erfinde nichts.
+:::
+
+### „Ich habe Kritik bekommen und weiß nicht, wie sie gemeint war.“ {#ki-gemeint}
+
+::: prompt
+Bei der Arbeit hat jemand zu mir gesagt: [der Satz ohne Namen]. Die Situation war so: [kurz beschreiben]. Erkläre mir den Satz mit den vier Ohren von Schulz von Thun: Sache, Selbstkundgabe, Beziehung und Appell. Schreib zu jedem Ohr einen Satz in einfachem Deutsch (Niveau B1) und in [meine Sprache]. Sag nicht, was die Person sicher gedacht hat, denn das weißt du nicht. Schreib danach zwei höfliche Fragen auf, mit denen ich nachfragen kann.
+:::
+
+### „Morgen habe ich mein Mitarbeitergespräch.“ {#ki-gespraech}
+
+::: prompt
+Ich habe am [Datum] ein Mitarbeitergespräch. Ich arbeite als [Beruf] seit [Zeit]. Das ist mir gut gelungen: [zwei Beispiele]. Dabei brauche ich Hilfe: [ein Thema]. Das wünsche ich mir: [zum Beispiel ein Kurs]. Mach daraus einen Zettel für das Gespräch mit höchstens acht kurzen Sätzen, Niveau B1. Schreib dazu drei Fragen, die ich stellen kann, und drei Fragen, die meine Chefin vielleicht stellt. Übe danach mit mir: Stell mir diese Fragen einzeln und warte auf meine Antwort.
+:::
+
+### „Ich möchte danken, aber mir fällt nur ‚super‘ ein.“ {#ki-lob}
+
+::: prompt
+Ich möchte [eine Person ohne Namen] loben. Das hat die Person gemacht: [was genau]. Das hat mir geholfen, weil [Wirkung]. Schreib mir drei Vorschläge in einfachem Deutsch (Niveau B1): einen Satz zum Sagen, eine kurze Nachricht für das Handy und eine E-Mail mit höchstens fünf Sätzen. Das Lob soll konkret und ehrlich klingen, nicht übertrieben, und ohne das Wort „aber“. Erkläre mir danach in [meine Sprache], welcher Vorschlag höflicher und welcher lockerer klingt.
+:::
+
+::: info
+**Diese Menschen helfen ohne KI:**
+
+- **Der Betriebsrat**, wenn es in Ihrer Firma einen gibt: Er hört zu und kann mit ins Gespräch kommen. Mehr dazu in der Lektion [Der Betriebsrat](/artikel/betriebsrat/).
+- **Antidiskriminierungsstelle des Bundes:** kostenlose Beratung, wenn man Sie wegen Herkunft, Religion, Geschlecht, Alter, Behinderung oder sexueller Identität beleidigt oder schlechter behandelt. [antidiskriminierungsstelle.de](https://www.antidiskriminierungsstelle.de/DE/wir-beraten-sie/wir-beraten-sie-node.html)
+- **Faire Integration:** kostenlose Beratung zum Arbeitsrecht für Menschen aus Ländern außerhalb der EU, in vielen Sprachen. [faire-integration.de](https://www.faire-integration.de/)
+- **Telefonseelsorge:** Hier hört Ihnen immer jemand zu, auch nachts und ohne Ihren Namen, wenn Streit bei der Arbeit Sie sehr belastet. [telefonseelsorge.de](https://www.telefonseelsorge.de/)
+:::
+
 ## Wörter {#woerter}
 
 Die wichtigsten Wörter zuerst. Mehr Wörter finden Sie darunter.
@@ -471,7 +550,7 @@ Die wichtigsten Wörter zuerst. Mehr Wörter finden Sie darunter.
 :   Ein geplantes Gespräch mit der oder dem Vorgesetzten über die Arbeit, Ziele und Wünsche. *Im Mitarbeitergespräch wünsche ich mir eine Weiterbildung.*
 
 <details class="weitere-woerter">
-<summary>Weitere Wörter (10)</summary>
+<summary>Weitere Wörter (12)</summary>
 
 **die Du-Botschaft, die Du-Botschaften** [**Du**·bot·schaft]{.aussprache}
 :   Ein Satz, der den anderen Menschen bewertet oder angreift. *„Du bist unzuverlässig“ ist eine Du-Botschaft.*
@@ -493,6 +572,12 @@ Die wichtigsten Wörter zuerst. Mehr Wörter finden Sie darunter.
 
 **die Anerkennung** [**An**·er·ken·nung]{.aussprache}
 :   Wenn andere sagen oder zeigen, dass Ihre Arbeit gut ist. *Ein Lob ist eine Form von Anerkennung.*
+
+**das Missverständnis, die Missverständnisse** [**Miss**·ver·ständ·nis]{.aussprache}
+:   Man versteht etwas anders, als es gemeint war. *Das war ein Missverständnis: Er wollte nur helfen.*
+
+**beleidigen** [be·**lei**·di·gen]{.aussprache}
+:   Mit Worten die Würde eines Menschen verletzen. *Wer mich wegen meiner Herkunft beleidigt, gibt kein Feedback.*
 
 **die Personalakte, die Personalakten** [Per·so·**nal**·ak·te]{.aussprache}
 :   Die Sammlung von Unterlagen über eine Person im Betrieb. *Sie darf ihre Personalakte ansehen.*
