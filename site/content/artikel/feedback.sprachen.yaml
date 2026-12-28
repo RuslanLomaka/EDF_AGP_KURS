@@ -1,0 +1,186 @@
+# Translations of feedback.md, made by computer. The German text is the original.
+# kurz: one line per point of "Kurz gesagt". plus: the tips with a star. spiel: per scene of the game [task, rule, phrase].
+uk:
+  kurz:
+    - "Фідбек — це зворотний зв’язок: що було добре? Що може бути краще? Він показує те, що бачать інші, а ми самі ні."
+    - "Добрий фідбек описує поведінку, а не оцінює людину. Його дають скоро, віч-на-віч і з «я-повідомленнями»."
+    - "Проста модель: спостереження – наслідок – побажання. Потім запитати: «Як ти це бачиш?»"
+    - "Прийняти фідбек означає: вислухати, перепитати, подякувати, а потім спокійно вирішити, що Ви зміните."
+    - "У Німеччині критика на роботі часто пряма й по суті. Здебільшого вона не спрямована проти Вас особисто."
+    - "Ви маєте право говорити з роботодавцем про оцінку Вашої роботи."
+  plus:
+    t-mikrofon: "Коли мікрофон стоїть надто близько до колонки й пищить, це англійською теж називається «feedback». Німецькою кажуть Rückkopplung."
+    t-kamera: "Тест із камерою: чи можна це зняти на відео? «Він прийшов о 8:20» можна зняти. «Він був ледачий» — ні."
+    t-schwaben: "Цей вислів походить з півдня, наприклад зі Швабії. Якщо там хтось каже «це можна їсти», то їжа, мабуть, була дуже смачна."
+    t-nachdenken: "Якщо Вам нічого не спадає на думку, скажіть: «Дякую. Я хочу спокійно про це подумати. Можемо поговорити ще раз завтра?»"
+  spiel:
+    start: ["Глибоко на дні моря є ресторан, де всі кричать. Шефиня — восьминіг: вісім рук і в кожній руці критика. Сьогодні ввечері прийде найвідоміший ресторанний критик океану. Ваша нова робота: зварити зі злих фраз щось таке, що можна проковтнути."]
+    "moment": ["На кухні дуже гучно. Октавія, восьминіг, махає Вам п’ятьма руками. Підійдіть до неї.", "Критику кажуть скоро, але спокійно й віч-на-віч. Ніколи перед усією командою.", "Маєш хвилинку? Я хочу дати тобі зворотний зв’язок."]
+    "suppe": ["Ґжеґож стоїть біля каструлі. Він почув слово «суп» і тепер дуже тихий. Підійдіть до нього.", "Добрий фідбек має три кроки: спостереження, наслідок, побажання. «Завжди» і «ніколи» залишаються за дверима.", "Я помітив / помітила, що …"]
+    "zutaten": ["За кухнею лежить риф. Там Тове доглядає сад, у якому ростуть речення. Підійдіть до неї.", "До доброго фідбеку належать приклад, побажання і запитання. Беріть лише одну тему.", "Як ти це бачиш?"]
+    "kisten": ["Біля дороги стоїть Луан із мокрою запискою в руці. Він читає її вже вчетверте. Підійдіть до нього.", "Скажіть, що сталося з Вами, і попросіть про щось здійсненне. Вгадування й погрози не допомагають.", "Я хотів би / хотіла б, щоб …"]
+    "ohren": ["У залі ресторану блимає світло. Чіамака стоїть між лампами й зітхає. Підійдіть до неї.", "Одне речення має чотири сторони. Якщо Ви не впевнені, що мали на увазі, перепитайте.", "Що ти маєш на увазі?"]
+    "annehmen": ["Уле виходить із мийної кухні й несе перед собою тарілку. Він дивиться на Вас серйозно. Підійдіть до нього.", "Хто отримує фідбек, слухає до кінця, перепитує і дякує. Потім спокійно вирішує.", "Дякую, що ти мені це кажеш."]
+    "lob": ["Критик уже тут! Гайнріх Цан, акула, не сидить. Він стоїть біля столу й тремтить. Підійдіть до нього.", "Хваліть точно: що було добре і що це дало? Після «але» в голові залишається тільки критика.", "Це мені допомогло, бо …"]
+    "chefin": ["Вечір був довгий. У кабінеті в мушлі чекає Насрін. Вона хоче щось сказати шефині. Підійдіть до неї.", "Шефині теж потрібен фідбек: у домовлений час, віч-на-віч, зрозуміло і з пропозицією.", "У мене є пропозиція."]
+ar:
+  kurz:
+    - "الفيدباك هو ملاحظات من الآخرين: ما الذي كان جيدًا؟ وما الذي يمكن تحسينه؟ يُظهر لنا ما يراه الآخرون ولا نراه نحن."
+    - "الملاحظات الجيدة تصف سلوكًا ولا تحكم على الإنسان. تأتي سريعًا، وعلى انفراد، وبرسائل تبدأ بـ«أنا»."
+    - "نموذج بسيط: ملاحظة – أثر – رغبة. ثم اسأل: «كيف ترى أنت ذلك؟»"
+    - "تقبُّل الملاحظات يعني: الاستماع، والاستفسار، وقول شكرًا، ثم أن تقرر بهدوء ما ستغيّره."
+    - "في ألمانيا يكون النقد في العمل غالبًا مباشرًا وموضوعيًا. وفي معظم الأحيان لا يُقصد به شخصك."
+    - "لديك الحق في أن تتحدث مع صاحب العمل عن تقييم عملك."
+  plus:
+    t-mikrofon: "حتى الصفير الذي يصدر عندما يكون الميكروفون قريبًا جدًا من مكبر الصوت يسمى بالإنجليزية «feedback». وبالألمانية يقال له Rückkopplung."
+    t-kamera: "اختبار الكاميرا: هل يمكن تصوير الجملة؟ «جاء في الساعة 8:20» يمكن تصويرها. أما «كان كسولًا» فلا."
+    t-schwaben: "هذا القول من الجنوب، مثلًا من منطقة شفابن. إذا قال أحد هناك «يمكن أكله»، فالطعام كان على الأرجح لذيذًا جدًا."
+    t-nachdenken: "إذا لم يخطر ببالك شيء، فقل: «شكرًا. أريد أن أفكر في الأمر بهدوء. هل يمكننا أن نتحدث مرة أخرى غدًا؟»"
+  spiel:
+    start: ["في أعماق البحر مطعم يصرخ فيه الجميع. المديرة أخطبوط: لها ثماني أذرع وفي كل ذراع نقد. يأتي الليلة أشهر ناقد مطاعم في المحيط. عملك الجديد: أن تطبخ من الجمل الغاضبة شيئًا يمكن بلعه."]
+    "moment": ["المطبخ صاخب جدًا. أوكتافيا، الأخطبوط، تلوّح لك بخمس أذرع. اذهب إليها.", "يقال النقد سريعًا، لكن بهدوء وعلى انفراد. ولا يقال أبدًا أمام الفريق كله.", "هل لديك دقيقة؟ أريد أن أقول لك ملاحظة."]
+    "suppe": ["يقف غجيغوج عند قدره. سمع كلمة «حساء» وهو الآن هادئ جدًا. اذهب إليه.", "للملاحظات الجيدة ثلاث خطوات: ملاحظة، وأثر، ورغبة. أما «دائمًا» و«أبدًا» فتبقيان في الخارج.", "لاحظتُ أن …"]
+    "zutaten": ["خلف المطبخ توجد الشعاب. هناك تعتني توفه بحديقة تنمو فيها الجمل. اذهب إليها.", "الملاحظات الجيدة فيها مثال ورغبة وسؤال. خذ موضوعًا واحدًا فقط.", "كيف ترى أنت ذلك؟"]
+    "kisten": ["بجانب الطريق يقف لوان وفي يده ورقة مبللة. يقرؤها للمرة الرابعة. اذهب إليه.", "قل ما حدث لك أنت، واطلب شيئًا ممكنًا. التخمين والتهديد لا يساعدان.", "أتمنى أن …"]
+    "ohren": ["في صالة الطعام يومض الضوء. تقف تشيامكا بين المصابيح وتتنهد. اذهب إليها.", "للجملة الواحدة أربعة جوانب. إذا لم تكن متأكدًا من المقصود، فاسأل.", "ماذا تقصد بذلك؟"]
+    "annehmen": ["يخرج أوله من غرفة غسل الأطباق ويحمل طبقًا أمامه. ينظر إليك بجدية. اذهب إليه.", "من يتلقى ملاحظات يستمع حتى النهاية ويستفسر ويقول شكرًا. ثم يقرر بهدوء.", "شكرًا لأنك تقول لي ذلك."]
+    "lob": ["وصل الناقد! هاينريش تسان، وهو سمكة قرش، لا يجلس. إنه يقف عند الطاولة ويرتجف. اذهب إليه.", "امدح بدقة: ما الذي كان جيدًا، وماذا كان أثره؟ بعد كلمة «لكن» لا يبقى في الذهن إلا النقد.", "هذا ساعدني، لأن …"]
+    "chefin": ["كان المساء طويلًا. في المكتب داخل الصدفة تنتظر نسرين. تريد أن تقول شيئًا للمديرة. اذهب إليها.", "المديرة أيضًا تحتاج إلى ملاحظات: بموعد، وعلى انفراد، وبوضوح، ومع اقتراح.", "لديّ اقتراح."]
+fa:
+  kurz:
+    - "فیدبک یعنی بازخورد: چه چیزی خوب بود؟ چه چیزی می‌تواند بهتر شود؟ چیزی را نشان می‌دهد که دیگران می‌بینند، ولی خود ما نه."
+    - "بازخورد خوب یک رفتار را توصیف می‌کند و دربارهٔ خود انسان قضاوت نمی‌کند. زود، دو نفره و با جمله‌های «من» گفته می‌شود."
+    - "یک الگوی ساده: مشاهده – اثر – خواسته. بعد بپرسید: «تو این را چطور می‌بینی؟»"
+    - "پذیرفتن بازخورد یعنی: گوش دادن، پرسیدن، تشکر کردن و بعد با آرامش تصمیم گرفتن که چه چیزی را تغییر می‌دهید."
+    - "در آلمان انتقاد در کار اغلب مستقیم و دربارهٔ موضوع است. بیشتر وقت‌ها منظور، شخص شما نیست."
+    - "شما حق دارید با کارفرمای خود دربارهٔ ارزیابی کارتان صحبت کنید."
+  plus:
+    t-mikrofon: "وقتی میکروفون خیلی نزدیک بلندگو است و سوت می‌کشد، به آن هم در انگلیسی «feedback» می‌گویند. به آلمانی می‌گویند Rückkopplung."
+    t-kamera: "آزمایش دوربین: آیا می‌شود از آن فیلم گرفت؟ از «او ساعت ۸:۲۰ آمد» می‌شود فیلم گرفت. از «او تنبل بود» نه."
+    t-schwaben: "این جمله از جنوب می‌آید، مثلاً از شوابن. اگر آنجا کسی بگوید «می‌شود خوردش»، غذا احتمالاً خیلی خوشمزه بوده است."
+    t-nachdenken: "اگر چیزی به ذهنتان نمی‌رسد، بگویید: «ممنون. می‌خواهم با آرامش دربارهٔ آن فکر کنم. می‌توانیم فردا دوباره صحبت کنیم؟»"
+  spiel:
+    start: ["در ته دریا رستورانی هست که همه در آن داد می‌زنند. رئیس یک اختاپوس است: هشت بازو دارد و در هر بازو یک انتقاد. امشب مشهورترین منتقد رستوران اقیانوس می‌آید. کار تازهٔ شما: از جمله‌های عصبانی چیزی بپزید که بشود آن را قورت داد."]
+    "moment": ["آشپزخانه خیلی پرسروصداست. اوکتاویا، اختاپوس، با پنج بازو برای شما دست تکان می‌دهد. پیش او بروید.", "انتقاد را زود می‌گویند، ولی با آرامش و دو نفره. هرگز جلوی همهٔ تیم.", "یک لحظه وقت داری؟ می‌خواهم به تو بازخورد بدهم."]
+    "suppe": ["گژگوژ کنار قابلمه‌اش ایستاده است. کلمهٔ «سوپ» را شنیده و حالا خیلی ساکت است. پیش او بروید.", "بازخورد خوب سه قدم دارد: مشاهده، اثر، خواسته. «همیشه» و «هیچ‌وقت» بیرون می‌مانند.", "متوجه شدم که …"]
+    "zutaten": ["پشت آشپزخانه صخرهٔ مرجانی است. آنجا تووه از باغی مراقبت می‌کند که در آن جمله می‌روید. پیش او بروید.", "بازخورد خوب یک مثال، یک خواسته و یک پرسش دارد. فقط یک موضوع را بگویید.", "تو این را چطور می‌بینی؟"]
+    "kisten": ["کنار راه لوان با یک کاغذ خیس در دست ایستاده است. برای چهارمین بار آن را می‌خواند. پیش او بروید.", "بگویید برای خودتان چه پیش آمد و چیزی بخواهید که شدنی است. حدس زدن و تهدید کمک نمی‌کند.", "دلم می‌خواهد که …"]
+    "ohren": ["در سالن غذاخوری چراغ‌ها چشمک می‌زنند. چیاماکا میان چراغ‌ها ایستاده و آه می‌کشد. پیش او بروید.", "یک جمله چهار طرف دارد. اگر مطمئن نیستید منظور چیست، بپرسید.", "منظورت چیست؟"]
+    "annehmen": ["اوله از ظرف‌شویخانه می‌آید و بشقابی جلوی خود گرفته است. جدی به شما نگاه می‌کند. پیش او بروید.", "کسی که بازخورد می‌گیرد، تا آخر گوش می‌دهد، می‌پرسد و تشکر می‌کند. بعد با آرامش تصمیم می‌گیرد.", "ممنون که این را به من می‌گویی."]
+    "lob": ["منتقد آمده است! هاینریش تسان که یک کوسه است، ننشسته. کنار میز ایستاده و می‌لرزد. پیش او بروید.", "دقیق تعریف کنید: چه چیزی خوب بود و چه اثری داشت؟ بعد از «ولی» فقط انتقاد در ذهن می‌ماند.", "این به من کمک کرد، چون …"]
+    "chefin": ["شب طولانی بود. در دفترِ داخل صدف، نسرین منتظر است. می‌خواهد چیزی به رئیس بگوید. پیش او بروید.", "رئیس هم به بازخورد نیاز دارد: با قرار قبلی، دو نفره، روشن و همراه با یک پیشنهاد.", "یک پیشنهاد دارم."]
+tr:
+  kurz:
+    - "Feedback bir geri bildirimdir: Ne iyiydi? Ne daha iyi olabilir? Bize başkalarının gördüğü, ama bizim görmediğimiz şeyleri gösterir."
+    - "İyi geri bildirim bir davranışı anlatır, insanı yargılamaz. Kısa sürede, baş başa ve “ben” cümleleriyle verilir."
+    - "Basit bir model: gözlem – etki – istek. Sonra sorun: “Sen bunu nasıl görüyorsun?”"
+    - "Geri bildirimi kabul etmek şudur: dinlemek, sormak, teşekkür etmek ve sonra neyi değiştireceğinize sakince karar vermek."
+    - "Almanya’da iş yerinde eleştiri çoğu zaman doğrudandır ve konuyla ilgilidir. Genellikle kişiliğinize yönelik değildir."
+    - "İşvereninizle işinizin değerlendirilmesi hakkında konuşma hakkınız vardır."
+  plus:
+    t-mikrofon: "Mikrofon hoparlöre çok yakın olunca çıkan ıslık sesine de İngilizcede “feedback” denir. Almancada buna Rückkopplung denir."
+    t-kamera: "Kamera testi: Cümle filme çekilebilir mi? “Saat 8.20’de geldi” çekilebilir. “Tembeldi” çekilemez."
+    t-schwaben: "Bu söz güneyden gelir, örneğin Schwaben bölgesinden. Orada biri “Yenir” diyorsa, yemek büyük ihtimalle çok güzeldi."
+    t-nachdenken: "Aklınıza bir şey gelmezse şöyle deyin: “Teşekkürler. Bunu sakince düşünmek istiyorum. Yarın tekrar konuşabilir miyiz?”"
+  spiel:
+    start: ["Denizin dibinde herkesin bağırdığı bir restoran var. Patron bir ahtapot: sekiz kolu ve her kolunda bir eleştirisi var. Bu akşam okyanusun en ünlü restoran eleştirmeni geliyor. Yeni işiniz: öfkeli cümlelerden yutulabilir bir şey pişirmek."]
+    "moment": ["Mutfak çok gürültülü. Ahtapot Oktavia size beş koluyla el sallıyor. Yanına gidin.", "Eleştiri kısa sürede söylenir, ama sakince ve baş başa. Asla bütün ekibin önünde değil.", "Kısa bir vaktin var mı? Sana bir geri bildirim vermek istiyorum."]
+    "suppe": ["Grzegorz tenceresinin başında duruyor. “Çorba” kelimesini duydu ve şimdi çok sessiz. Yanına gidin.", "İyi geri bildirimin üç adımı vardır: gözlem, etki, istek. “Her zaman” ve “asla” dışarıda kalır.", "Fark ettim ki …"]
+    "zutaten": ["Mutfağın arkasında resif var. Orada Tove, cümlelerin büyüdüğü bir bahçeye bakıyor. Yanına gidin.", "İyi geri bildirimde bir örnek, bir istek ve bir soru vardır. Yalnızca bir konu seçin.", "Sen bunu nasıl görüyorsun?"]
+    "kisten": ["Yolun yanında Luan, elinde ıslak bir kâğıtla duruyor. Onu dördüncü kez okuyor. Yanına gidin.", "Size ne olduğunu söyleyin ve yapılabilir bir şey isteyin. Tahmin etmek ve tehdit etmek işe yaramaz.", "Senden dileğim şu: …"]
+    "ohren": ["Yemek salonunda ışıklar titriyor. Chiamaka lambaların arasında duruyor ve iç çekiyor. Yanına gidin.", "Bir cümlenin dört yanı vardır. Ne demek istendiğinden emin değilseniz sorun.", "Bununla ne demek istiyorsun?"]
+    "annehmen": ["Ole bulaşıkhaneden çıkıyor ve önünde bir tabak taşıyor. Size ciddi ciddi bakıyor. Yanına gidin.", "Geri bildirim alan kişi sonuna kadar dinler, soru sorar ve teşekkür eder. Sonra sakince karar verir.", "Bunu bana söylediğin için teşekkürler."]
+    "lob": ["Eleştirmen geldi! Köpek balığı Hainrich Zahn oturmuyor. Masanın yanında duruyor ve titriyor. Yanına gidin.", "Tam olarak övün: Ne iyiydi ve ne işe yaradı? “Ama”dan sonra akılda sadece eleştiri kalır.", "Bu bana yardımcı oldu, çünkü …"]
+    "chefin": ["Uzun bir akşamdı. Midyenin içindeki ofiste Nasrin bekliyor. Patrona bir şey söylemek istiyor. Yanına gidin.", "Patronun da geri bildirime ihtiyacı vardır: randevuyla, baş başa, açık ve bir öneriyle.", "Bir önerim var."]
+bg:
+  kurz:
+    - "Фийдбек означава обратна връзка: Какво беше добро? Какво може да стане по-добре? Показва ни това, което другите виждат, а ние самите не."
+    - "Добрата обратна връзка описва поведение, вместо да оценява човека. Дава се скоро, на четири очи и с „аз-послания“."
+    - "Прост модел: наблюдение – последица – желание. След това попитайте: „Ти как виждаш това?“"
+    - "Да приемете обратна връзка значи: да изслушате, да попитате, да благодарите и после спокойно да решите какво ще промените."
+    - "В Германия критиката на работа често е пряка и по същество. Обикновено не е насочена лично към Вас."
+    - "Имате право да говорите с работодателя си за оценката на Вашата работа."
+  plus:
+    t-mikrofon: "И пищенето, когато микрофонът е твърде близо до тонколоната, се нарича на английски „feedback“. На немски се казва Rückkopplung."
+    t-kamera: "Тест с камера: може ли това да се заснеме? „Той дойде в 8:20“ може да се заснеме. „Той беше мързелив“ не може."
+    t-schwaben: "Тази поговорка идва от юга, например от Швабия. Ако там някой каже „става за ядене“, храната сигурно е била много вкусна."
+    t-nachdenken: "Ако нищо не Ви хрумва, кажете: „Благодаря. Искам спокойно да помисля за това. Може ли утре да поговорим пак?“"
+  spiel:
+    start: ["Дълбоко на морското дъно има ресторант, в който всички крещят. Шефката е октопод: осем ръце и във всяка ръка по една критика. Тази вечер идва най-известният ресторантски критик на океана. Новата Ви работа: да сготвите от гневни изречения нещо, което може да се преглътне."]
+    "moment": ["В кухнята е много шумно. Октавия, октоподът, Ви маха с пет ръце. Отидете при нея.", "Критиката се казва скоро, но спокойно и на четири очи. Никога пред целия екип.", "Имаш ли малко време? Искам да ти дам обратна връзка."]
+    "suppe": ["Гжегож стои до тенджерата си. Чул е думата „супа“ и сега е много тих. Отидете при него.", "Добрата обратна връзка има три стъпки: наблюдение, последица, желание. „Винаги“ и „никога“ остават навън.", "Направи ми впечатление, че …"]
+    "zutaten": ["Зад кухнята е рифът. Там Тове се грижи за градина, в която растат изречения. Отидете при нея.", "В добрата обратна връзка има пример, желание и въпрос. Вземете само една тема.", "Ти как виждаш това?"]
+    "kisten": ["До пътя стои Луан с мокра бележка в ръка. Чете я вече за четвърти път. Отидете при него.", "Кажете какво се е случило с Вас и помолете за нещо изпълнимо. Гадаенето и заплахите не помагат.", "Бих искал / искала да …"]
+    "ohren": ["В залата за хранене светлината мига. Чиамака стои между лампите и въздиша. Отидете при нея.", "Едно изречение има четири страни. Ако не сте сигурни какво се има предвид, попитайте.", "Какво имаш предвид?"]
+    "annehmen": ["Оле излиза от миялното помещение и носи чиния пред себе си. Гледа Ви сериозно. Отидете при него.", "Който получава обратна връзка, слуша докрай, пита и благодари. След това решава спокойно.", "Благодаря, че ми го казваш."]
+    "lob": ["Критикът е тук! Хайнрих Цан, акула, не седи. Той стои до масата и трепери. Отидете при него.", "Хвалете точно: Какво беше добро и до какво доведе? След „но“ в главата остава само критиката.", "Това ми помогна, защото …"]
+    "chefin": ["Вечерта беше дълга. В офиса в мидата чака Насрин. Тя иска да каже нещо на шефката. Отидете при нея.", "И шефката има нужда от обратна връзка: с уговорен час, на четири очи, ясно и с предложение.", "Имам едно предложение."]
+ro:
+  kurz:
+    - "Feedbackul este un răspuns: Ce a fost bine? Ce poate fi mai bine? Ne arată ce văd ceilalți și noi înșine nu vedem."
+    - "Un feedback bun descrie un comportament, nu judecă omul. Vine repede, între patru ochi și cu mesaje la persoana „eu”."
+    - "Un model simplu: observație – efect – dorință. Apoi întrebați: „Tu cum vezi asta?”"
+    - "A accepta feedbackul înseamnă: a asculta, a întreba, a mulțumi și apoi a decide în liniște ce schimbați."
+    - "În Germania, critica la serviciu este adesea directă și la obiect. De cele mai multe ori nu este îndreptată împotriva dumneavoastră ca persoană."
+    - "Aveți dreptul să vorbiți cu angajatorul despre evaluarea muncii dumneavoastră."
+  plus:
+    t-mikrofon: "Și țiuitul unui microfon aflat prea aproape de difuzor se numește în engleză „feedback”. În germană se spune Rückkopplung."
+    t-kamera: "Testul camerei: se poate filma propoziția? „A venit la ora 8:20” se poate filma. „A fost leneș” nu."
+    t-schwaben: "Zicala vine din sud, de exemplu din Suabia. Dacă acolo cineva spune „se poate mânca”, mâncarea a fost probabil foarte bună."
+    t-nachdenken: "Dacă nu vă vine nimic în minte, spuneți: „Mulțumesc. Aș vrea să mă gândesc în liniște. Putem vorbi din nou mâine?”"
+  spiel:
+    start: ["În adâncul mării există un restaurant în care toți strigă. Șefa este o caracatiță: are opt brațe și în fiecare braț o critică. În seara aceasta vine cel mai cunoscut critic de restaurante din ocean. Noul dumneavoastră post: gătiți din propoziții furioase ceva ce se poate înghiți."]
+    "moment": ["În bucătărie este foarte multă gălăgie. Oktavia, caracatița, vă face semn cu cinci brațe. Mergeți la ea.", "Critica se spune repede, dar cu calm și între patru ochi. Niciodată în fața întregii echipe.", "Ai puțin timp? Aș vrea să-ți dau un feedback."]
+    "suppe": ["Grzegorz stă lângă oala lui. A auzit cuvântul „supă” și acum este foarte tăcut. Mergeți la el.", "Un feedback bun are trei pași: observație, efect, dorință. „Mereu” și „niciodată” rămân afară.", "Am observat că …"]
+    "zutaten": ["În spatele bucătăriei se află reciful. Acolo Tove îngrijește o grădină în care cresc propoziții. Mergeți la ea.", "Un feedback bun conține un exemplu, o dorință și o întrebare. Alegeți o singură temă.", "Tu cum vezi asta?"]
+    "kisten": ["Lângă drum stă Luan cu un bilet ud în mână. Îl citește deja a patra oară. Mergeți la el.", "Spuneți ce vi s-a întâmplat dumneavoastră și cereți ceva realizabil. Ghicitul și amenințările nu ajută.", "Îmi doresc ca …"]
+    "ohren": ["În sala de mese pâlpâie lumina. Chiamaka stă între lămpi și oftează. Mergeți la ea.", "O propoziție are patru laturi. Dacă nu sunteți sigur ce s-a vrut să se spună, întrebați.", "Ce vrei să spui cu asta?"]
+    "annehmen": ["Ole vine de la spălatul vaselor și ține o farfurie în fața lui. Vă privește serios. Mergeți la el.", "Cine primește feedback ascultă până la capăt, întreabă și mulțumește. Apoi decide în liniște.", "Mulțumesc că îmi spui asta."]
+    "lob": ["Criticul a sosit! Hainrich Zahn, un rechin, nu stă jos. Stă în picioare lângă masă și tremură. Mergeți la el.", "Lăudați exact: ce a fost bine și ce efect a avut? După un „dar” rămâne în minte doar critica.", "Asta m-a ajutat, pentru că …"]
+    "chefin": ["A fost o seară lungă. În biroul din scoică așteaptă Nasrin. Vrea să-i spună ceva șefei. Mergeți la ea.", "Și șefa are nevoie de feedback: cu programare, între patru ochi, clar și cu o propunere.", "Aș avea o propunere."]
+pl:
+  kurz:
+    - "Feedback to informacja zwrotna: Co było dobre? Co może być lepsze? Pokazuje nam to, co widzą inni, a my sami nie."
+    - "Dobry feedback opisuje zachowanie, zamiast oceniać człowieka. Dajemy go szybko, w cztery oczy i w komunikatach „ja”."
+    - "Prosty model: obserwacja – skutek – prośba. Potem pytamy: „Jak ty to widzisz?”"
+    - "Przyjmować feedback znaczy: słuchać, dopytać, podziękować, a potem spokojnie zdecydować, co Pan / Pani zmieni."
+    - "W Niemczech krytyka w pracy jest często bezpośrednia i rzeczowa. Zwykle nie jest skierowana przeciwko Panu / Pani osobiście."
+    - "Ma Pan / Pani prawo porozmawiać z pracodawcą o ocenie swojej pracy."
+  plus:
+    t-mikrofon: "Także pisk, gdy mikrofon jest za blisko głośnika, nazywa się po angielsku „feedback”. Po niemiecku mówi się na to Rückkopplung."
+    t-kamera: "Test kamery: czy to zdanie można sfilmować? „Przyszedł o 8:20” można sfilmować. „Był leniwy” nie."
+    t-schwaben: "To powiedzenie pochodzi z południa, na przykład ze Szwabii. Jeśli ktoś tam mówi „da się zjeść”, jedzenie było pewnie bardzo dobre."
+    t-nachdenken: "Jeśli nic nie przychodzi Panu / Pani do głowy, można powiedzieć: „Dziękuję. Chcę to spokojnie przemyśleć. Czy możemy jutro jeszcze raz porozmawiać?”"
+  spiel:
+    start: ["Głęboko na dnie morza jest restauracja, w której wszyscy krzyczą. Szefową jest ośmiornica: ma osiem ramion i w każdym ramieniu krytykę. Dziś wieczorem przyjdzie najbardziej znany krytyk restauracji w całym oceanie. Nowa praca: ugotować ze wściekłych zdań coś, co da się przełknąć."]
+    "moment": ["W kuchni jest bardzo głośno. Ośmiornica Oktavia macha do Pana / Pani pięcioma ramionami. Proszę do niej podejść.", "Krytykę mówi się szybko, ale spokojnie i w cztery oczy. Nigdy przed całym zespołem.", "Masz chwilę? Chcę dać ci informację zwrotną."]
+    "suppe": ["Grzegorz stoi przy swoim garnku. Usłyszał słowo „zupa” i teraz jest bardzo cichy. Proszę do niego podejść.", "Dobry feedback ma trzy kroki: obserwacja, skutek, prośba. „Zawsze” i „nigdy” zostają na zewnątrz.", "Zauważyłem / Zauważyłam, że …"]
+    "zutaten": ["Za kuchnią leży rafa. Tam Tove dba o ogród, w którym rosną zdania. Proszę do niej podejść.", "Do dobrego feedbacku należą przykład, prośba i pytanie. Proszę wybrać tylko jeden temat.", "Jak ty to widzisz?"]
+    "kisten": ["Przy drodze stoi Luan z mokrą kartką w ręce. Czyta ją już czwarty raz. Proszę do niego podejść.", "Proszę powiedzieć, co się Panu / Pani przydarzyło, i poprosić o coś wykonalnego. Zgadywanie i grożenie nie pomaga.", "Chciałbym / Chciałabym, żeby …"]
+    "ohren": ["W sali jadalnej migocze światło. Chiamaka stoi między lampami i wzdycha. Proszę do niej podejść.", "Jedno zdanie ma cztery strony. Jeśli nie wiadomo na pewno, co ktoś miał na myśli, trzeba dopytać.", "Co masz na myśli?"]
+    "annehmen": ["Ole wychodzi ze zmywalni i niesie przed sobą talerz. Patrzy na Pana / Panią poważnie. Proszę do niego podejść.", "Kto dostaje feedback, słucha do końca, dopytuje i dziękuje. Potem spokojnie decyduje.", "Dziękuję, że mi to mówisz."]
+    "lob": ["Krytyk już jest! Hainrich Zahn, rekin, nie siedzi. Stoi przy stole i drży. Proszę do niego podejść.", "Proszę chwalić dokładnie: co było dobre i jaki był skutek? Po „ale” w głowie zostaje tylko krytyka.", "To mi pomogło, bo …"]
+    "chefin": ["Wieczór był długi. W biurze w muszli czeka Nasrin. Chce coś powiedzieć szefowej. Proszę do niej podejść.", "Szefowa też potrzebuje feedbacku: w umówionym terminie, w cztery oczy, jasno i z propozycją.", "Mam pewną propozycję."]
+ku:
+  kurz:
+    - "Feedback tê wateya paşragihandinê: Çi baş bû? Çi dikare baştir bibe? Ew tiştên ku yên din dibînin û em bi xwe nabînin nîşanî me dide."
+    - "Feedbacka baş tevgerekê vedibêje, mirov dadbar nake. Ew zû, tenê di navbera du kesan de û bi hevokên “ez” tê gotin."
+    - "Modeleke hêsan: çavdêrî – bandor – xwestek. Paşê bipirsin: “Tu vê çawa dibînî?”"
+    - "Qebûlkirina feedbackê ev e: guhdarî kirin, pirsîn, spas kirin û paşê bi aramî biryar dan ku hûn ê çi biguherînin."
+    - "Li Almanyayê rexne li kar gelek caran rasterast û li ser mijarê ye. Bi piranî ew ne li dijî şexsê we ye."
+    - "Mafê we heye ku hûn bi kardêrê xwe re li ser nirxandina karê xwe biaxivin."
+  plus:
+    t-mikrofon: "Dema mîkrofon pir nêzî hoparlorê be û bike fîkîn, bi îngilîzî ji vê re jî “feedback” tê gotin. Bi almanî dibêjin Rückkopplung."
+    t-kamera: "Testa kamerayê: Gelo ev hevok dikare bê fîlmkirin? “Ew saet 8:20 hat” dikare bê fîlmkirin. “Ew tembel bû” na."
+    t-schwaben: "Ev gotin ji başûr tê, mînak ji Şvabyayê. Ger li wir kesek bibêje “tê xwarin”, dibe ku xwarin pir xweş bûye."
+    t-nachdenken: "Ger tiştek neyê bîra we, bibêjin: “Spas. Ez dixwazim bi aramî li ser bifikirim. Em dikarin sibê dîsa biaxivin?”"
+  spiel:
+    start: ["Li binê deryayê restoranek heye ku hemû kes lê diqîrin. Serokatiya wê heştpêyek dike: heşt milên wê hene û di her milî de rexneyek. Îşev rexnegirê herî navdar ê restoranên okyanûsê tê. Karê we yê nû: ji hevokên bi hêrs tiştekî ku mirov dikare daqurtîne bipijînin."]
+    "moment": ["Li metbexê pir deng heye. Oktavia, heştpê, bi pênc milan ji we re destan dihejîne. Biçin cem wê.", "Rexne zû tê gotin, lê bi aramî û tenê di navbera du kesan de. Qet ne li ber hemû ekîbê.", "Kêliyekê wextê te heye? Ez dixwazim paşragihandinekê bidim te."]
+    "suppe": ["Grzegorz li ber beroşa xwe radiweste. Wî peyva “şorbe” bihîst û niha pir bêdeng e. Biçin cem wî.", "Feedbacka baş sê gav hene: çavdêrî, bandor, xwestek. “Her tim” û “qet” li derve dimînin.", "Min ferq kir ku …"]
+    "zutaten": ["Li pişt metbexê zinarê mercanan heye. Li wir Tove li baxçeyekî dinêre ku hevok tê de şîn dibin. Biçin cem wê.", "Di feedbacka baş de mînakek, xwestekek û pirsek hene. Tenê mijarekê bigirin.", "Tu vê çawa dibînî?"]
+    "kisten": ["Li kêleka rê Luan bi kaxezeke şil di destê xwe de radiweste. Ew cara çaremîn e ku wê dixwîne. Biçin cem wî.", "Bibêjin çi bi serê we hat û tiştekî ku dikare bê kirin bixwazin. Texmîn û gef alîkariyê nakin.", "Ez dixwazim ku …"]
+    "ohren": ["Li salona xwarinê ronahî vedikuje û vêdikeve. Chiamaka di navbera lampeyan de radiweste û axînan dikişîne. Biçin cem wê.", "Hevokek çar aliyên xwe hene. Ger hûn ne ewle bin ka mebest çi ye, bipirsin.", "Mebesta te çi ye?"]
+    "annehmen": ["Ole ji cihê şuştina firaqan derdikeve û teyfikekê li ber xwe digire. Ew bi cidî li we dinêre. Biçin cem wî.", "Kesê ku feedbackê distîne heta dawiyê guhdarî dike, dipirse û spas dike. Paşê bi aramî biryar dide.", "Spas ku tu vê ji min re dibêjî."]
+    "lob": ["Rexnegir hat! Hainrich Zahn, kûsemasiyek, rûnane. Ew li ber maseyê radiweste û dilerize. Biçin cem wî.", "Bi awayekî rast pesnê bidin: Çi baş bû û bandora wê çi bû? Piştî “lê” tenê rexne di serî de dimîne.", "Vê alîkariya min kir, ji ber ku …"]
+    "chefin": ["Êvareke dirêj bû. Li ofîsa di nav sedefê de Nasrin li bendê ye. Ew dixwaze tiştekî ji serokê re bibêje. Biçin cem wê.", "Serok jî pêwîstî bi feedbackê heye: bi hevdîtineke plankirî, tenê di navbera du kesan de, zelal û bi pêşniyarekê.", "Pêşniyareke min heye."]

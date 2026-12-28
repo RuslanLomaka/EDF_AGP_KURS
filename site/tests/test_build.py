@@ -103,7 +103,7 @@ class SyntheticSite:
         # minimal assets the layout may reference
         for name in ("style.css", "kern.js", "hinweis.js", "animation.js", "quiz.js", "lektion.js",
                      "vorlesen.js", "stand.js", "suche.js", "uebung.js", "kopieren.js", "abschnitte.js", "karten.js",
-                     "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer-programm.js", "abenteuer-graben.js", "abenteuer-regie.js", "abenteuer-abrechnen.js", "abenteuer-kasse.js", "abenteuer-schicht.js", "abenteuer-pfiff.js", "abenteuer-sitzung.js", "abenteuer-tarif.js", "abenteuer-brief.js", "abenteuer.js", "uhr.js", "worttipps.js"):
+                     "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer-programm.js", "abenteuer-graben.js", "abenteuer-regie.js", "abenteuer-abrechnen.js", "abenteuer-kasse.js", "abenteuer-schicht.js", "abenteuer-pfiff.js", "abenteuer-sitzung.js", "abenteuer-tarif.js", "abenteuer-kochen.js", "abenteuer-brief.js", "abenteuer.js", "uhr.js", "worttipps.js"):
             write(self.site / "assets" / name, "/* test */\n")
         write(self.site / "themen.yaml", "- Arbeit & Geld\n- Arbeitsrecht\n- Selbstständigkeit\n")
         write(self.site / "betreiber.yaml",
@@ -691,7 +691,7 @@ karten:
         szene = self.SPIEL["szenen"]
         for anders, fehler in ((dict(start=[0, 0]), "nobody can walk there"),
                                (dict(ende={"titel": "Geschafft!"}), "ende: 'ort'"),
-                               (dict(wetter="hagel"), "regen, schnee, laub or keins"),
+                               (dict(wetter="hagel"), "regen, schnee, laub, blasen or keins"),
                                (dict(karte=["WWWWWW", "W..W.W", "W..W.W", "WWWW.W", "WWWWWW"], personen=[{**self.SPIEL["personen"][0], "steht": [4, 2], "treff": [4, 3]}]), "the way is blocked"),
                                (dict(karte=["WWWWWW", "W....W", "W..ß.W", "W....W", "WWWWWW"]), "unknown letters"),
                                (dict(szenen=[szene[0], {**szene[1], "weiter": "eins"}]), "later scene"),
@@ -918,6 +918,25 @@ karten:
         for anders, fehler in ((dict(kulisse="mond"), "'kulisse' must be"), (dict(gegner="niemand"), "'gegner' must be"), (dict(kasse=7), "0 packages work"), (dict(kasse=24), "none may please all"),
                                (dict(mitglieder=[tarif["mitglieder"][0]] * 4), "four different people")):
             self.spiel(szenen=[self.SPIEL["szenen"][0], {**tarif, **anders}], team=team)
+            r = self.site.build(False)
+            self.assertIn(fehler, r.stderr + r.stdout)
+            self.site.cleanup()
+
+    def test_64_game_with_cooking_feedback(self):
+        team = dict(boss=dict(name="Boss", rolle="Chefin", aussehen=dict(wesen="krake")), tom=dict(name="Tom", rolle="Koch", aussehen={**self.SPIEL["helden"][0]["aussehen"], "hut": "koch"}))
+        kochen = dict(id="kochen", art="kochen", bei="uwe", uhr="23:00", auftrag="Los.", text="Hm.", tipp="Tipp", merke="Merke", satz="Satz", frage="Bereit?", wirkung=["a", "b", "c"], kulisse="kueche", von="boss", an="tom",
+                      roh=[dict(text=t, grund=f"Grund {t}", scharf=n % 2 == 0) for n, t in enumerate(("Immer!", "Heute.", "Faul!", "Bitte."))], fertig="Lecker.",
+                      toepfe=[dict(wege=[f"Gut {n}.", "Falsch.", "Quatsch."], darum="Darum.") for n in (1, 2, 3)], ohr=dict(sagt="Ich mache es gleich.", was="appell", darum="Er tut etwas."))
+        self.spiel(szenen=[self.SPIEL["szenen"][0], kochen], team=team)
+        self.site.build(True)
+        html = self.seite("artikel/demo-artikel")
+        self.assertIn("abenteuer-kochen.js", html)
+        for t in ("Zu scharf: Immer! (Grund Immer!); Faul! (Grund Faul!)", "Wirkung: Gut 2. Darum.", "Gehört mit dem Appell-Ohr: Er tut etwas."):
+            self.assertIn(t, html[html.index("ab-textfassung"):])
+        self.site.cleanup()
+        for anders, fehler in ((dict(kulisse="mond"), "'kulisse' must be"), (dict(an="boss"), "two different people"), (dict(ohr=dict(sagt="Ja.", was="nase", darum="Weil.")), "'was' must be one of"),
+                               (dict(roh=[dict(text="a", grund="b", scharf=True)] * 4), "two without")):
+            self.spiel(szenen=[self.SPIEL["szenen"][0], {**kochen, **anders}], team=team)
             r = self.site.build(False)
             self.assertIn(fehler, r.stderr + r.stdout)
             self.site.cleanup()

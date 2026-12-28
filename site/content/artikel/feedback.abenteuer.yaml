@@ -1,0 +1,367 @@
+# The game "Zur lauten Muschel" in the lesson feedback (```abenteuer block): a restaurant on the sea floor where everybody shouts.
+# Main kind of play: "art: kochen" (assets/abenteuer-kochen.js): taste angry words, then cook observation, effect and wish, then name the ear.
+# The restaurant and all people are invented. Translations of auftrag, merke and satz are in feedback.sprachen.yaml under the same scene ids.
+titel: "Zur lauten Muschel"
+einleitung: "Tief unten im Meer steht ein Restaurant. Es heißt „Zur lauten Muschel“, denn hier schreien alle. Die Chefin ist eine Krake. Sie hat acht Arme und in jedem Arm eine Kritik. Heute Abend kommt der bekannteste Restaurant-Kritiker des Ozeans. Bis dahin sollen alle lernen, wie man gutes Feedback gibt. Ihre neue Stelle: Sie kochen aus wütenden Sätzen etwas, das man schlucken kann."
+ende:
+  titel: "Feierabend auf dem Meeresgrund"
+  ort: "im Restaurant"
+  alle: "Sie haben alle Geheimnisse gefunden. Eine Muschel klappt auf und sagt leise: „Gut beobachtet.“ Dann klappt sie wieder zu."
+  spaeter: "Drei Monate später …"
+  epilog:
+    - {szene: suppe, gut: "Grzegorz probiert jetzt jede Suppe zweimal. Er hat drei Kilo zugenommen und ist sehr glücklich.", sonst: "Die Suppe ist manchmal noch salzig. Im Meer fällt das zum Glück nicht so auf."}
+    - {szene: kisten, gut: "Luan stellt die Kisten an die Wand. Herr Scherenberg geht wieder vorwärts durch die Tür. Also seitwärts.", sonst: "Vor der Tür stehen noch Kisten. Herr Scherenberg trägt jetzt einen Helm."}
+    - {szene: lob, gut: "Hainrich Zahn hat fünf Sterne gegeben und einen Seestern dazu. Der Seestern wollte bleiben.", sonst: "Hainrich Zahn hat drei Sterne gegeben. Den Rest hat er vor Aufregung aufgegessen."}
+    - {szene: chefin, gut: "Das Restaurant heißt jetzt „Zur ruhigen Muschel“. Oktavia flüstert sogar beim Niesen.", sonst: "Oktavia schreit nur noch montags. Der Montag ist jetzt der Ruhetag."}
+    - {aufgaben: 3, gut: "Und Sie, {vorname}? Sie bekommen selbst Feedback: „Du hast allen geholfen. Dadurch war der Abend schön. Komm bitte morgen wieder.“"}
+stufen:
+  - {ab: 0, name: "Heißer Topf", text: "Noch kocht alles über. Lesen Sie die drei Schritte noch einmal."}
+  - {ab: 6, name: "Küchenhilfe", text: "Sie erkennen schon viele scharfe Sätze."}
+  - {ab: 11, name: "Feinschmecker", text: "Sie wissen, was in gutes Feedback gehört."}
+  - {ab: 15, name: "Sterneküche der klaren Worte", text: "Bei Ihnen brennt nichts an. Sogar die Krake fragt Sie um Rat."}
+helden:
+  - {name: "Elena Radu", vorname: "Elena", anrede: "Frau Radu", aussehen: {haut: "#f1c9a5", haar: "#7b4a2a", frisur: dutt, hemd: "#ffffff", hose: "#334155"}}
+  - {name: "Sven Bergmann", vorname: "Sven", anrede: "Herr Bergmann", aussehen: {haut: "#f6d5bb", haar: "#c2703d", frisur: kurz, bart: true, hemd: "#ffffff", hose: "#1f4e9e"}}
+  - {name: "Rania Khoury", vorname: "Rania", anrede: "Frau Khoury", aussehen: {haut: "#d9a67c", haar: "#0f766e", frisur: tuch, hemd: "#ffffff", hose: "#5a3d27"}}
+  - {name: "Minh Pham", vorname: "Minh", anrede: "Herr Pham", aussehen: {haut: "#eec39a", haar: "#17131c", frisur: kurz, brille: true, hemd: "#ffffff", hose: "#565c6e"}}
+team:
+  oktavia: {name: "Oktavia Achtmann", rolle: "Chefin, Krake", aussehen: {wesen: krake}}
+  grzegorz: {name: "Grzegorz Wrona", rolle: "kocht die Suppen", aussehen: {haut: "#f3cdb4", haar: "#8a5a36", frisur: kurz, bart: true, hemd: "#dbe6f0", hose: "#334155", hut: koch}}
+  scherenberg: {name: "Herr Scherenberg", rolle: "Kellner, Krabbe", aussehen: {wesen: krabbe}}
+  luan: {name: "Luan Berisha", rolle: "bringt die Ware", aussehen: {haut: "#e2b48c", haar: "#2b1d16", frisur: locken, hemd: "#ea580c", hose: "#1f4e9e"}}
+  nasrin: {name: "Nasrin Hosseini", rolle: "Köchin", aussehen: {haut: "#dfae86", haar: "#2b1d16", frisur: lang, hemd: "#dbe6f0", hose: "#334155", hut: koch}}
+orte:
+  kueche:
+    titel: "Die Küche"
+    wann: "Freitag, 9:00 Uhr, es ist schon laut"
+    start: [9, 8]
+    farben: {mauer: "#24506b", wand: "#bcd6e2"}
+    karte:
+      - "####################"
+      - "#°KK°µµW°µµ°WKK°Q°Q#"
+      - "#,,,,,,,,,,,,,,,,,,#"
+      - "#,,,,,,,,,,,,,,,,,,#"
+      - "#,,ttt,,,,,,,ttt,,,#"
+      - "#,,,,,,,,,,,,,,,,,,#"
+      - "#Q,,,,,,,,,,,,,,,,O#"
+      - "#Q,,,,,,,,,,,,,,,,,#"
+      - "#P,,,,,,,,,,,,,,,P,#"
+      - "#########D##########"
+  riff:
+    titel: "Das Riff hinter der Küche"
+    wann: "11:00 Uhr, unter der großen Luftblase"
+    jahreszeit: meer
+    wetter: blasen
+    start: [10, 9]
+    farben: {fassade: "#3f8a9c"}
+    karte:
+      - "33333333333333333333"
+      - "3ψEEfEddEfEE3333ƒ333"
+      - "gƒggggppggggggƒgggψg"
+      - "ggggggppgggggggggggg"
+      - "gψggggppppgggg¶ggggg"
+      - "ggggggggppgggggggggg"
+      - "ggOgggggppgggggggggƒ"
+      - "gggggggggppggggψgggg"
+      - "ƒggg¶ggggppggggggggg"
+      - "gggggggggppgggggg@gg"
+      - "ψgƒggggggppggƒgggggψ"
+    tiere:
+      - {art: fisch, von: [2, 3], bis: [14, 3]}
+      - {art: fisch, von: [11, 8], bis: [14, 8]}
+      - {art: fisch, von: [13, 0], bis: [18, 0]}
+  saal:
+    titel: "Der Speisesaal"
+    wann: "17:00 Uhr, gleich kommen die Gäste"
+    start: [9, 9]
+    farben: {mauer: "#1d3a5c", wand: "#2f6f8c"}
+    karte:
+      - "####################"
+      - "#°W°W°WW°N°WW°W°W°W#"
+      - "#::::::::::::::::::#"
+      - "#::ø:::ø::::ø:::ø::#"
+      - "#::::::::::::::::::#"
+      - "#::::::::::::::::::#"
+      - "#¶:ø::::::::::::ø:¶#"
+      - "#::::::::::::::::::#"
+      - "#P::::::::::::::::P#"
+      - "#::::::::::::::::::#"
+      - "#########D##########"
+  muschel:
+    titel: "Das Büro in der Muschel"
+    wann: "22:30 Uhr, alle Gäste sind weg"
+    start: [8, 8]
+    farben: {mauer: "#c98aa0", wand: "#f3d3dd", boden: "#e8c8b0"}
+    karte:
+      - "##################"
+      - "#W°WWUWW°WNW°WW°W#"
+      - "#7..............¶#"
+      - "#................#"
+      - "#......MM........#"
+      - "#..P.............#"
+      - "#.............ø..#"
+      - "#ƒ..............ƒ#"
+      - "#................#"
+      - "########D#########"
+    tiere:
+      - {art: fisch, von: [3, 7], bis: [13, 7]}
+personen:
+  - {id: oktavia, name: "Oktavia Achtmann", rolle: "Chefin, Krake", ort: kueche, steht: [8, 3], treff: [8, 5], blick: unten, aussehen: {wesen: krake}, nebenbei: ["„Ich rühre gerade sechs Suppen gleichzeitig“, sagt Oktavia. „Die anderen zwei Arme zeigen auf Fehler.“"]}
+  - {id: grzegorz, name: "Grzegorz Wrona", rolle: "kocht die Suppen", ort: kueche, steht: [14, 3], treff: [13, 3], blick: links, aussehen: {haut: "#f3cdb4", haar: "#8a5a36", frisur: kurz, bart: true, hemd: "#dbe6f0", hose: "#334155", hut: koch}, nebenbei: ["„Salz? Hier unten ist überall Salz“, sagt Grzegorz. „Ich habe nur das Fenster aufgemacht.“"]}
+  - {id: jada, name: "Jada Williams", rolle: "macht die Nachspeisen", ort: kueche, steht: [4, 6], treff: [5, 6], blick: rechts, aussehen: {haut: "#7a4a2e", haar: "#17131c", frisur: locken, hemd: "#ec6ba6", hose: "#334155", hut: koch}, nebenbei: ["„Mein Pudding wackelt“, sagt Jada. „Aber nur, wenn die Chefin schreit.“"]}
+  - {id: tove, name: "Tove Lund", rolle: "Gärtnerin im Riff", ort: riff, steht: [4, 6], treff: [5, 6], blick: rechts, aussehen: {haut: "#f6d5bb", haar: "#d8a441", frisur: lang, hemd: "#15803d", hose: "#5a3d27"}, nebenbei: ["„Ich gieße die Pflanzen“, sagt Tove. „Unter Wasser geht das sehr schnell.“"]}
+  - {id: luan, name: "Luan Berisha", rolle: "bringt die Ware", ort: riff, steht: [13, 5], treff: [12, 5], blick: links, aussehen: {haut: "#e2b48c", haar: "#2b1d16", frisur: locken, hemd: "#ea580c", hose: "#1f4e9e"}, nebenbei: ["„Mein Lieferwagen ist ein Rochen“, sagt Luan. „Er parkt nie, er liegt.“"]}
+  - {id: zlatko, name: "Zlatko Ivanov", rolle: "bewacht die Perlen", ort: riff, steht: [16, 8], treff: [15, 8], blick: links, aussehen: {haut: "#eec39a", haar: "#9ca3af", frisur: glatze, bart: true, hemd: "#1f4e9e", hose: "#334155", hut: kapitaen}, nebenbei: ["„Heute ist es ruhig“, sagt Zlatko. „Gestern hat eine Muschel gegähnt. Das war aufregend.“"]}
+  - {id: chiamaka, name: "Chiamaka Obi", rolle: "macht das Licht im Saal", ort: saal, steht: [5, 5], treff: [6, 5], blick: rechts, aussehen: {haut: "#6b4327", haar: "#17131c", frisur: dutt, hemd: "#7c3aed", hose: "#17131c"}, nebenbei: ["„Die Lampen sind Quallen“, sagt Chiamaka. „Man darf sie nicht anfassen, nur loben.“"]}
+  - {id: ole, name: "Ole Petersen", rolle: "spült das Geschirr", ort: saal, steht: [13, 6], treff: [12, 6], blick: links, aussehen: {haut: "#f3cdb4", haar: "#d8a441", frisur: kurz, brille: true, hemd: "#0ea5e9", hose: "#334155"}, nebenbei: ["„Ich spüle unter Wasser“, sagt Ole. „Niemand weiß, ob ich schon fertig bin.“"]}
+  - {id: hai, name: "Hainrich Zahn", rolle: "Kritiker, Hai", ort: saal, steht: [9, 5], treff: [10, 5], blick: rechts, aussehen: {wesen: hai}, nebenbei: ["„Bitte keine Angst“, sagt Herr Zahn. „Ich beiße nur in Brot. Und manchmal in den Teller.“"]}
+  - {id: scherenberg, name: "Herr Scherenberg", rolle: "Kellner, Krabbe", ort: saal, steht: [4, 8], treff: [6, 8], blick: rechts, aussehen: {wesen: krabbe}, nebenbei: ["„Ich komme sofort!“, ruft Herr Scherenberg und läuft seitwärts in die falsche Richtung."]}
+  - {id: nasrin, name: "Nasrin Hosseini", rolle: "Köchin", ort: muschel, steht: [4, 6], treff: [5, 6], blick: rechts, aussehen: {haut: "#dfae86", haar: "#2b1d16", frisur: lang, hemd: "#dbe6f0", hose: "#334155", hut: koch}, nebenbei: ["„Ich habe den Satz schon mit einem Seestern geübt“, sagt Nasrin. „Er hat gut zugehört.“"]}
+  - {id: oktavia2, name: "Oktavia Achtmann", rolle: "Chefin, Krake", ort: muschel, steht: [8, 3], treff: [10, 4], blick: unten, aussehen: {wesen: krake}, nebenbei: ["„Ich höre zu“, sagt Oktavia. Sie hält sich mit zwei Armen den Mund zu. Sicher ist sicher."]}
+nebenaufgaben:
+  - id: loeffel
+    von: jada
+    titel: "Ein kleiner Hammer"
+    bitte: "„Mein Karamell ist zu hart geworden“, sagt Jada. „Sehr hart. Gestern hat ein Gast damit einen Nagel in die Wand geschlagen. Suchst du bitte meinen kleinen Hammer?“"
+    wartet: "„Er liegt bestimmt bei einem Arbeitstisch“, sagt Jada. „Oder im Pudding. Ich schaue im Pudding.“"
+    ding: "Ein kleiner Hammer"
+    bild: hammer
+    bei: [15, 5]
+    fund: "Der Hammer liegt unter dem Tisch rechts. Daneben liegt ein Karamell. Der Boden hat an dieser Stelle ein Loch. Bringen Sie den Hammer zu Jada."
+    dank: "Es macht laut „Klonk“. „Danke!“, sagt Jada. „Du hast sofort geholfen. Dadurch gibt es heute Abend doch Nachtisch.“ Das war übrigens perfektes Feedback."
+  - id: post
+    von: zlatko
+    an: scherenberg
+    titel: "Ein Brief für die Krabbe"
+    bitte: "„Dieser Brief ist für Herrn Scherenberg“, sagt Zlatko. „Von seiner Mutter. Er ist seit Montag hier, aber ich darf die Perlen nicht allein lassen. Nehmen Sie ihn bitte mit in den Speisesaal?“"
+    wartet: "„Herr Scherenberg arbeitet im Speisesaal“, sagt Zlatko. „Sie erkennen ihn. Er kommt von der Seite.“"
+    ding: "Ein Brief von Mutter Scherenberg"
+    bild: brief
+    dank: "Herr Scherenberg liest: „Mein Junge, ich bin stolz auf dich. Du trägst immer 20 Teller und lächelst dabei.“ Er muss sich kurz an einem Tisch festhalten. „Nur gestern waren es weniger Teller“, flüstert er."
+  - id: brille
+    von: scherenberg
+    titel: "Etwas zum Sehen"
+    bitte: "„Ich kann die Bestellungen nicht mehr lesen“, sagt Herr Scherenberg. „Meine Lupe ist weg. Vorhin habe ich einem Gast statt Tomatensuppe ein Tischtuch gebracht. Er hat aufgegessen.“"
+    wartet: "„Vielleicht liegt sie bei einem Tisch“, sagt Herr Scherenberg. „Ich war heute an allen Tischen. Von links nach rechts und dann wieder von links.“"
+    ding: "Eine Lupe"
+    bild: lupe
+    bei: [16, 7]
+    fund: "Die Lupe liegt unter einem Tisch rechts. Eine kleine Schnecke liest damit die Speisekarte. Sie gibt die Lupe höflich zurück."
+    dank: "„Oh, da steht ja ‚Suppe‘!“, ruft Herr Scherenberg. „Ich danke Ihnen. Und der Gast mit dem Tischtuch vielleicht auch.“"
+entdeckungen:
+  - {ort: kueche, bei: [18, 6], name: "Pakete aus dem Norden", text: "Auf den Paketen steht: „Vorsicht, frische Luft! Erst zu Weihnachten öffnen.“"}
+  - {ort: kueche, bei: [1, 8], name: "Die Topfpflanze", text: "An der Pflanze hängt ein Zettel: „Bitte nicht anschreien. Ich habe schon drei Blätter verloren.“"}
+  - {ort: riff, bei: [4, 8], name: "Die große Muschel", text: "Sie halten das Ohr an die Muschel. Man hört kein Meer. Man hört Oktavia, wie sie „Wo ist der Deckel?“ ruft."}
+  - {ort: riff, bei: [15, 7], name: "Die Koralle", text: "Wussten Sie das? Auch Oktavias Verwandte sind besonders: Echte Kraken haben drei Herzen und blaues Blut."}
+  - {ort: saal, bei: [1, 6], name: "Das Kästchen für Lob", text: "In dieser Muschel sammelt das Restaurant Lob. Darin liegt ein Zettel. Auf dem Zettel steht: „Nicht schlecht.“ Er ist aus Bayern."}
+  - {ort: saal, bei: [18, 8], name: "Die Pflanze am Rand", text: "Hinter der Pflanze steht ein kleiner Fisch und übt: „Ich wünsche mir, dass … nein, noch einmal. Ich wünsche mir …“"}
+  - {ort: muschel, bei: [1, 2], name: "Die Schatzkiste", text: "In der Kiste liegt Oktavias Schatz: 412 Löffel. An jedem hängt ein Datum. Sie hat auch noch den ersten."}
+  - {ort: muschel, bei: [16, 7], name: "Der Seetang", text: "Im Seetang steckt ein altes Foto: Oktavia als junge Küchenhilfe. Dahinter steht ihr erster Chef. Er schreit."}
+szenen:
+  - id: moment
+    bei: oktavia
+    uhr: "9:00"
+    auftrag: "In der Küche ist es sehr laut. Oktavia, die Krake, winkt Ihnen mit fünf Armen. Gehen Sie zu ihr."
+    text: "„Gut, dass du da bist, {vorname}!“, ruft Oktavia. „Die Suppe von Grzegorz war gestern zu salzig. Ich sage ihm das jetzt! Hier! Laut! Vor allen! Dann lernen die anderen auch etwas. Gute Idee, oder?“"
+    antworten:
+      - punkte: 2
+        text: "„Sprechen Sie heute noch mit ihm, aber zu zweit und in einem ruhigen Moment.“"
+        wirkung: "Oktavia denkt nach. Dabei wird sie kurz grün. „Zu zweit“, sagt sie. „Also er und ich und meine acht Arme. Gut, das versuchen wir.“"
+      - punkte: 1
+        text: "„Warten Sie damit bis zum Jahresgespräch im Dezember.“"
+        wirkung: "Oktavia schreibt „Suppe“ in den Kalender für Dezember. Halt! Bis dahin kochen wir noch 300 salzige Suppen. Feedback soll bald kommen."
+      - punkte: 0
+        text: "„Ja! Und am besten rufen wir vorher auch die Gäste dazu.“"
+        wirkung: "Oktavia holt ein Mikrofon. Grzegorz versteckt sich im Kühlschrank. So lernt er nur eines: wie kalt es dort ist."
+    tipp: "Denken Sie an zwei Regeln: Wann ist der richtige Moment? Und wer soll zuhören?"
+    merke: "Kritik sagt man bald, aber in Ruhe und unter vier Augen. Nie vor dem ganzen Team."
+    satz: "Hast du kurz Zeit? Ich möchte dir eine Rückmeldung geben."
+  - id: suppe
+    art: kochen
+    bei: grzegorz
+    uhr: "9:30"
+    auftrag: "Grzegorz steht an seinem Topf. Er hat das Wort „Suppe“ gehört und ist jetzt sehr leise. Gehen Sie zu ihm."
+    text: "„Ich weiß, dass sie wütend ist“, sagt Grzegorz. „Ihre Farbe ist heute Dunkelrot. Kannst du bitte zuerst kochen, was sie sagen will, {vorname}? Roh vertrage ich das nicht.“"
+    frage: "Das erste Gericht: Oktavias Satz ist noch viel zu scharf. Probieren Sie, was herausmuss. Danach kommen drei Zutaten in den Topf: Beobachtung, Wirkung und Wunsch."
+    kulisse: kueche
+    von: oktavia
+    an: grzegorz
+    roh:
+      - {text: "Du versalzt immer alles!", scharf: true, grund: "„Immer“ und „alles“ verallgemeinern."}
+      - {text: "Gestern haben drei Gäste die Suppe zurückgegeben.", grund: "Das ist eine Beobachtung. Eine Kamera hätte es gefilmt."}
+      - {text: "Du hast einfach keinen Geschmack.", scharf: true, grund: "Das bewertet den Menschen, nicht die Suppe."}
+      - {text: "Ich musste schnell eine neue kochen.", grund: "Das ist die Wirkung, gesagt mit „ich“."}
+    toepfe:
+      - wege: ["„Drei Gäste haben gestern deine Suppe zurückgegeben. Sie war ihnen zu salzig.“", "„Du hast gestern beim Kochen wieder geträumt. Das habe ich genau gesehen.“", "„Deine Suppe war gestern wirklich eine Katastrophe für das Restaurant.“"]
+        darum: "Drei Gäste, gestern, zu salzig: Das kann jeder prüfen. „Geträumt“ und „Katastrophe“ sind Bewertungen."
+      - wege: ["„Ich musste eine neue kochen, und die Gäste haben lange gewartet.“", "„Jetzt denken alle Gäste, dass du gar nicht kochen kannst.“", "„Das zeigt mir wieder einmal sehr gut, wie du wirklich bist.“"]
+        darum: "Die Wirkung ist das, was danach wirklich passiert ist. Was andere denken, wissen wir nicht."
+      - wege: ["„Probier die Suppe bitte, bevor sie aus der Küche geht.“", "„Werde bitte bis morgen Abend ein besserer Koch.“", "„Pass bitte in Zukunft bei allem besser auf.“"]
+        darum: "Dieser Wunsch ist konkret und machbar. Grzegorz weiß genau, was er morgen tun soll."
+    ohr:
+      sagt: "„Gut. Ab heute probiere ich jede Suppe zweimal, und für das Salz nehme ich den kleinen Löffel.“"
+      was: appell
+      darum: "Grzegorz hört: Was soll ich tun? Und er weiß es sofort. Das ist das Appell-Ohr."
+    fertig: "Grzegorz atmet aus. Es blubbert. „Das war ja gar nicht schlimm“, sagt er. Oktavia ist wieder hellrosa. „Und jetzt probier!“, sagt sie. Fast leise."
+    wirkung:
+      - "Es zischt, und der Topf hat ein Loch. „Das passiert mir auch“, sagt Grzegorz. Lesen Sie Abschnitt 4 noch einmal."
+      - "Ein wenig angebrannt, aber man kann es essen. Oktavia nimmt sogar einen zweiten Löffel."
+      - "Perfekt gekocht! Oktavia klatscht mit allen acht Armen. Es klingt wie ein ganzes Publikum."
+    tipp: "Stellen Sie sich eine Kamera vor. Kann sie den Satz filmen? Dann ist es eine Beobachtung."
+    merke: "Gutes Feedback hat drei Schritte: Beobachtung, Wirkung, Wunsch. „Immer“ und „nie“ bleiben draußen."
+    satz: "Mir ist aufgefallen, dass …"
+  - id: zutaten
+    art: sammeln
+    bei: tove
+    uhr: "11:00"
+    auftrag: "Hinter der Küche liegt das Riff. Dort pflegt Tove einen Garten, in dem Sätze wachsen. Gehen Sie zu ihr."
+    text: "„Hier wächst alles, was man für Feedback braucht“, sagt Tove. „Leider wächst hier auch Unkraut. Es sieht hübsch aus, aber man bekommt Bauchschmerzen davon. Pflückst du mir bitte nur die guten Sachen?“"
+    frage: "Was gehört in gutes Feedback? Gehen Sie durch das Riff und sammeln Sie die richtigen Zutaten."
+    wahl: "Gehört das in gutes Feedback?"
+    ja: "In den Korb"
+    nein: "Stehen lassen"
+    tasche: "Zutaten für Feedback"
+    dinge:
+      - {bild: lupe, name: "Ein genaues Beispiel von heute", bei: [3, 4], gut: true, text: "Ein Beispiel macht Feedback klar. Es riecht ein wenig nach Seegras."}
+      - {bild: stern, name: "Ein klarer Wunsch für morgen", bei: [15, 3], gut: true, text: "Ohne Wunsch weiß niemand, was anders werden soll."}
+      - {bild: handy, name: "Die Frage: „Wie siehst du das?“", bei: [12, 9], gut: true, text: "Feedback ist ein Gespräch. Vielleicht gab es einen Grund."}
+      - {bild: sonne, name: "Ein ehrliches Lob", bei: [17, 5], gut: true, text: "Auch das Gute gehört dazu, wenn es wirklich stimmt."}
+      - {bild: glocke, name: "Das Wort „immer“", bei: [7, 5], text: "„Immer“ ist giftig. Es stimmt fast nie und macht wütend."}
+      - {bild: ordner, name: "Alle Fehler seit 2019", bei: [2, 9], text: "Zu viel auf einmal! Ein Thema reicht."}
+      - {bild: ball, name: "„Dein Bruder kann das besser.“", bei: [7, 9], text: "Vergleiche tun weh und helfen nicht. Der Bruder ist außerdem ein Tintenfisch."}
+      - {bild: mond, name: "Der Satz: „Alle sagen das.“", bei: [18, 9], text: "Sprechen Sie für sich. Wer „alle“ sind, weiß sonst niemand."}
+    wirkung:
+      - "Tove schaut in den Korb. Etwas knurrt darin. „Den Korb stellen wir lieber nach draußen“, sagt sie."
+      - "„Fast nur gute Sachen!“, sagt Tove und wirft ein kleines, giftiges Wort über das Riff."
+      - "Ein perfekter Korb! Tove macht daraus sofort einen Salat. Er schmeckt nach Verständnis und etwas Zitrone."
+    tipp: "Konkret, ehrlich und nur ein Thema: Das ist gesund. Verallgemeinern und vergleichen ist Unkraut."
+    merke: "In gutes Feedback gehören ein Beispiel, ein Wunsch und eine Frage. Nehmen Sie nur ein Thema."
+    satz: "Wie siehst du das?"
+  - id: kisten
+    art: kochen
+    bei: luan
+    uhr: "11:30"
+    auftrag: "Neben dem Weg steht Luan mit einem nassen Zettel in der Hand. Er liest ihn schon zum vierten Mal. Gehen Sie zu ihm."
+    text: "„Der Zettel ist von Herrn Scherenberg, dem Kellner“, sagt Luan. „Er hat mit beiden Scheren geschrieben, darum sind Löcher darin. Ich glaube, er mag mich nicht mehr. Oder geht es um die Kisten?“"
+    frage: "Das zweite Gericht: Herr Scherenberg ist über Kisten gefallen und hat einen sehr scharfen Zettel geschrieben. Kochen Sie daraus gutes Feedback für Luan."
+    kulisse: riff
+    von: scherenberg
+    an: luan
+    roh:
+      - {text: "Heute standen vier Kisten vor der Tür.", grund: "Das ist eine Beobachtung: vier Kisten, heute, vor der Tür."}
+      - {text: "Typisch Lieferdienst!", scharf: true, grund: "„Typisch“ macht aus einem Fall eine Regel für alle."}
+      - {text: "Ich bin darüber gefallen.", grund: "Das ist die Wirkung. Und es tut weh."}
+      - {text: "Dir ist völlig egal, ob sich jemand verletzt.", scharf: true, grund: "Das ist geraten. Niemand kann in Luans Kopf schauen."}
+      - {text: "Die Tür muss frei bleiben.", grund: "Das ist klar und sachlich."}
+      - {text: "Noch einmal, und du wirst es bereuen!", scharf: true, grund: "Das ist eine Drohung. Danach hört niemand mehr zu."}
+    toepfe:
+      - wege: ["„Heute um zehn Uhr standen vier Kisten vor der Küchentür.“", "„Heute hast du die Kisten einfach irgendwo hingeworfen.“", "„Heute hattest du wohl keine Lust auf deine Arbeit.“"]
+        darum: "Uhrzeit, Zahl und Ort: So klar ist eine Beobachtung. „Hingeworfen“ und „keine Lust“ sind schon ein Urteil."
+      - wege: ["„Ich habe sie nicht gesehen und bin mit 20 Tellern gefallen.“", "„Wegen dir ist jetzt mein ganzer Tag kaputt.“", "„Das ganze Team ärgert sich schon über dich.“"]
+        darum: "Herr Scherenberg sagt, was ihm passiert ist. Er spricht nicht für das ganze Team und gibt Luan nicht die Schuld am ganzen Tag."
+      - wege: ["„Stell die Kisten bitte links an die Wand.“", "„Denk bitte endlich auch einmal an andere.“", "„Ich will hier nie wieder eine Kiste sehen.“"]
+        darum: "Links an die Wand: Das kann Luan morgen tun. Ganz ohne Kisten gibt es im Restaurant bald nichts mehr zu essen."
+    ohr:
+      sagt: "„Du bist gefallen? Dann hast du dich sicher sehr erschreckt. Kein Wunder, dass du so wütend warst.“"
+      was: selbst
+      darum: "Luan hört, wie es Herrn Scherenberg geht: erschreckt und wütend. Das ist das Selbstkundgabe-Ohr."
+    fertig: "Luan geht in den Saal und hilft beim Aufsammeln der Scherben. Herr Scherenberg gibt ihm die Schere. Vorsichtig."
+    wirkung:
+      - "Der Topf kocht über. Drei Fische schwimmen erschrocken weg. Lesen Sie Abschnitt 3 noch einmal."
+      - "Es schmeckt noch etwas scharf, aber Luan versteht jetzt, worum es geht."
+      - "Sehr fein gekocht! Luan hebt den Zettel auf. „Mein erstes gutes Feedback“, sagt er. „Mit Löchern.“"
+    tipp: "Eine Drohung ist kein Wunsch. Fragen Sie sich: Was genau soll Luan morgen anders machen?"
+    merke: "Sagen Sie, was Ihnen passiert ist, und bitten Sie um etwas Machbares. Raten und Drohen hilft nicht."
+    satz: "Ich wünsche mir, dass …"
+  - id: ohren
+    art: verbinden
+    bei: chiamaka
+    uhr: "17:00"
+    auftrag: "Im Speisesaal flackert das Licht. Chiamaka steht zwischen den Lampen und seufzt. Gehen Sie zu ihr."
+    text: "„Der Koch hat gerufen: ‚Die Suppe ist grün!‘“, erzählt Chiamaka. „Seitdem streiten alle, was er sagen wollte. Meine Lampen auch. Es sind Quallen, sie sind sehr sensibel. Ordnest du bitte, wer was gehört hat?“"
+    frage: "„Die Suppe ist grün!“ Welches Ohr hört was? Verbinden Sie die Kabel."
+    fertig: "Alle Quallen leuchten. Eine summt sogar ein Lied. Es handelt von Suppe."
+    paare:
+      - ["Sach-Ohr", "Sie hat eine grüne Farbe."]
+      - ["Selbstkundgabe-Ohr", "Er ist überrascht."]
+      - ["Beziehungs-Ohr", "Er denkt, ich koche schlecht."]
+      - ["Appell-Ohr", "Ich soll sie prüfen."]
+    wirkung:
+      - "Eine Qualle ist beleidigt und schaltet sich aus. „Sie hört alles mit dem Beziehungs-Ohr“, flüstert Chiamaka."
+      - "Fast alle Lampen leuchten. Eine blinkt noch. „Sie denkt nach“, sagt Chiamaka."
+      - "Der Saal strahlt! Chiamaka verbeugt sich vor den Quallen. Die Quallen verbeugen sich zurück."
+    tipp: "Sache: Was stimmt? Selbstkundgabe: Wie geht es ihm? Beziehung: Was denkt er über mich? Appell: Was soll ich tun?"
+    merke: "Ein Satz hat vier Seiten. Wenn Sie nicht sicher sind, wie er gemeint ist, fragen Sie nach."
+    satz: "Wie meinst du das?"
+  - id: annehmen
+    bei: ole
+    uhr: "17:30"
+    auftrag: "Ole kommt aus der Spülküche und trägt einen Teller vor sich her. Er schaut Sie ernst an. Gehen Sie zu ihm."
+    text: "„Hast du kurz Zeit, {vorname}?“, fragt Ole. „Du hast heute die nassen Teller in den Schrank gestellt. Jetzt wohnt dort eine Schnecke. Kannst du sie bitte zuerst abtrocknen? Die Teller, meine ich.“ Oh. Diesmal sind Sie gemeint!"
+    antworten:
+      - punkte: 2
+        text: "„Danke, dass du es mir sagst. Wo finde ich denn die trockenen Tücher?“"
+        wirkung: "Ole lächelt. „Neben der Schnecke“, sagt er. Sie gehen zusammen hin. Die Schnecke zieht freiwillig in eine Schüssel um."
+      - punkte: 1
+        text: "„Entschuldigung, ich mache wirklich alles falsch. Es tut mir so leid!“"
+        wirkung: "Ole erschrickt. „Nein, nein, nur die Teller!“, sagt er. Es ging um eine Sache, nicht um Sie als Person."
+      - punkte: 0
+        text: "„Das war ich nicht! Und wer hat gestern die Gabeln vergessen?“"
+        wirkung: "Ole schaut die Schnecke an. Die Schnecke schaut Sie an. Es wird sehr still. Verteidigen und angreifen hilft hier niemandem."
+    tipp: "Erst zuhören, dann nachfragen und Danke sagen. Rechtfertigen Sie sich nicht sofort."
+    merke: "Wer Feedback bekommt, hört bis zum Ende zu, fragt nach und sagt Danke. Danach entscheidet man in Ruhe."
+    satz: "Danke, dass du mir das sagst."
+  - id: lob
+    bei: hai
+    uhr: "19:00"
+    auftrag: "Der Kritiker ist da! Hainrich Zahn, ein Hai, sitzt nicht. Er steht am Tisch und zittert. Gehen Sie zu ihm."
+    text: "„Ich schreibe seit 30 Jahren über Restaurants“, sagt Herr Zahn leise. „Alle fürchten meine Kritik. Aber über meine Texte hat noch nie jemand etwas Nettes gesagt. Haben Sie vielleicht den letzten gelesen, {anrede}? Den über die Algensuppe?“ Sie haben ihn gelesen, und er war gut."
+    antworten:
+      - punkte: 2
+        text: "„Ja. Sie haben den Geruch so genau beschrieben, dass ich sofort Hunger hatte.“"
+        wirkung: "Eine Träne rollt über die Zähne von Herrn Zahn. Das dauert, es sind viele Zähne. „Den Geruch“, flüstert er. „Das hat jemand bemerkt!“"
+      - punkte: 1
+        text: "„Ja, war super! Ihre Texte sind alle super!“"
+        wirkung: "Herr Zahn nickt höflich. „Super“ steht auch auf der Seife. Was genau war gut? Das möchte er gern wissen."
+      - punkte: 0
+        text: "„Ja, sehr schön, aber der Schluss war leider viel zu lang.“"
+        wirkung: "„Zu lang“, wiederholt Herr Zahn. Das Wort „schön“ hat er schon vergessen. Er isst vor Schreck die Speisekarte."
+    tipp: "Ein gutes Lob ist konkret, ehrlich und kommt ohne „aber“."
+    merke: "Loben Sie genau: Was war gut, und was hat es bewirkt? Nach einem „aber“ bleibt nur die Kritik im Kopf."
+    satz: "Das hat mir geholfen, weil …"
+  - id: chefin
+    art: kochen
+    bei: nasrin
+    uhr: "22:30"
+    auftrag: "Der Abend war lang. Im Büro in der Muschel wartet Nasrin. Sie möchte der Chefin etwas sagen. Gehen Sie zu ihr."
+    text: "„Ich habe einen Termin bei Oktavia“, flüstert Nasrin. „Zehn Minuten. Ich möchte ihr Feedback geben. Der Chefin! Mit acht Armen! Mein Satz klingt höflich, aber etwas daran ist noch scharf. Hilfst du mir, {vorname}?“"
+    frage: "Das dritte und schwerste Gericht: Feedback an die Chefin. Hier klingt manches höflich und ist trotzdem zu scharf. Oder so vorsichtig, dass es niemand versteht."
+    kulisse: muschel
+    von: nasrin
+    an: oktavia
+    roh:
+      - {text: "Sie haben gestern um 17:45 Uhr die Speisekarte geändert.", grund: "Das ist eine Beobachtung mit Uhrzeit."}
+      - {text: "Bei Ihnen weiß man ja nie, was kommt.", scharf: true, grund: "„Nie“ verallgemeinert, auch wenn es freundlich klingt."}
+      - {text: "Zwei Gerichte wurden nicht fertig.", grund: "Das ist die Wirkung, und jeder kann sie prüfen."}
+      - {text: "Eine gute Chefin plant so etwas besser.", scharf: true, grund: "Das heißt: Sie sind keine gute Chefin. Es bewertet die Person."}
+      - {text: "Ich war dadurch sehr im Stress.", grund: "Das ist eine Ich-Botschaft."}
+      - {text: "Und Ihr Büro ist auch immer so unordentlich.", scharf: true, grund: "Das bewertet, sagt „immer“ und ist ein zweites Thema."}
+    toepfe:
+      - wege: ["„Gestern haben Sie die Karte um 17:45 Uhr geändert, kurz vor den ersten Gästen.“", "„In letzter Zeit läuft in unserer Küche leider manches nicht so, wie es sollte.“", "„Sie ändern die Speisekarte ständig erst in der allerletzten Minute.“"]
+        darum: "Gestern, 17:45 Uhr: So weiß Oktavia genau, worum es geht. „Manches“ ist zu ungenau, „ständig“ verallgemeinert."
+      - wege: ["„Zwei Gerichte wurden nicht fertig, und ich war sehr im Stress.“", "„Das Team verliert dadurch langsam den Respekt vor Ihnen.“", "„Das war vielleicht für manche eventuell etwas ungünstig.“"]
+        darum: "Freundlich, aber klar. Mit „vielleicht“ und „eventuell“ merkt Oktavia gar nicht, dass es ein Problem gibt."
+      - wege: ["„Können wir Änderungen bis 15 Uhr besprechen? Dann schreibe ich die neue Liste.“", "„Können Sie sich bitte ändern? Dann haben wir hier alle weniger Probleme.“", "„Wenn das so weitergeht, muss ich mir leider eine andere Stelle suchen.“"]
+        darum: "Das ist ein Wunsch mit einem Vorschlag. Eine Uhrzeit kann man ändern, einen ganzen Menschen nicht."
+    ohr:
+      sagt: "„Moment“, sagt Oktavia und wird blass. „Finden Sie, dass ich eine schlechte Chefin bin?“"
+      was: beziehung
+      darum: "Oktavia hört: Was denkt sie über mich? Das passiert auch bei gutem Feedback. Nasrin sagt ruhig: „Nein, ich arbeite gern hier. Mir geht es nur um die Uhrzeit.“"
+    fertig: "Oktavia schweigt lange. Dann schreibt sie „15 Uhr“ auf alle acht Arme. „Das hat mir noch nie jemand gesagt“, sagt sie leise. „Danke. Möchten Sie einen Löffel aus meiner Sammlung?“"
+    wirkung:
+      - "Oktavia spritzt vor Schreck Tinte. Man sieht nichts mehr. Morgen ist ein neuer Termin. Lesen Sie Abschnitt 8 noch einmal."
+      - "Oktavia versteht nicht jedes Wort, aber sie hört zu. Das ist für alle neu, auch für Oktavia."
+      - "Meisterhaft! Nasrin lächelt, Oktavia lächelt, und irgendwo im Meer lächelt eine Muschel."
+    tipp: "Auch höfliche Sätze können verallgemeinern. Und zu vorsichtige Sätze versteht niemand."
+    merke: "Auch die Chefin braucht Feedback: mit Termin, unter vier Augen, klar und mit einem Vorschlag."
+    satz: "Ich hätte einen Vorschlag."

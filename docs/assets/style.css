@@ -1311,8 +1311,8 @@ button.ab-tag:disabled { color: #857c66; background: #e2dac5; text-decoration: l
 .muster td[style*="right"] { white-space: nowrap; font-variant-numeric: tabular-nums; }
 .muster table:has(td[style*="right"]) td:first-child { white-space: normal; }
 /* directing a silent film: one row of buttons per setting, a card like in an old film */
-.abenteuer:is([data-art="regie"], [data-art="kasse"], [data-art="schicht"], [data-art="pfiff"], [data-art="sitzung"], [data-art="brief"], [data-art="tarif"]) .ab-welt { cursor: default; touch-action: manipulation; }
-@media (max-width: 49.99rem) and (min-height: 40rem) { .abenteuer:is([data-art="regie"], [data-art="kasse"], [data-art="schicht"], [data-art="pfiff"], [data-art="sitzung"], [data-art="brief"], [data-art="tarif"]) .ab-buehne { position: sticky; top: 2.9rem; z-index: 1; } }  /* the actor stays in view while one chooses */
+.abenteuer:is([data-art="regie"], [data-art="kasse"], [data-art="schicht"], [data-art="pfiff"], [data-art="sitzung"], [data-art="brief"], [data-art="tarif"], [data-art="kochen"]) .ab-welt { cursor: default; touch-action: manipulation; }
+@media (max-width: 49.99rem) and (min-height: 40rem) { .abenteuer:is([data-art="regie"], [data-art="kasse"], [data-art="schicht"], [data-art="pfiff"], [data-art="sitzung"], [data-art="brief"], [data-art="tarif"], [data-art="kochen"]) .ab-buehne { position: sticky; top: 2.9rem; z-index: 1; } }  /* the actor stays in view while one chooses */
 .ab-regler { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.6rem), 1fr)); gap: 0.35rem 0.45rem; margin: 0 0 0.8rem; }
 .ab-spiel .ab-reglername { grid-column: 1 / -1; margin: 0; font-weight: 750; }
 .ab-stellung { min-height: 2.75rem; padding: 0.35rem 0.6rem; font: inherit; font-weight: 600; line-height: 1.25; color: var(--fg); background: var(--card); border: 2px solid var(--control); border-radius: 10px; cursor: pointer; }
@@ -1331,6 +1331,9 @@ button.ab-tag:disabled { color: #857c66; background: #e2dac5; text-decoration: l
 .ab-wuensche li.nein { border-left-color: #d92d20; }
 .ab-paket .ab-stellung small { display: block; font-weight: 500; opacity: 0.85; }
 .ab-spiel .ab-preis { margin: 0.2rem 0 0.8rem; font-weight: 750; }
+/* cooking feedback: the angry words, part by part */
+.ab-zutaten { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.4rem 0 0.9rem; }
+.ab-zutaten .ab-stellung { text-align: left; }
 /* pay day: the chest, the card of the person, what somebody wants */
 .ab-spiel .ab-kiste { display: flex; flex-wrap: wrap; gap: 0 0.35rem; margin: 0.2rem 0 0.7rem; }
 .ab-kistenbalken { flex: 1 0 100%; height: 0.6rem; margin-top: 0.25rem; border-radius: 9px; background: linear-gradient(90deg, #d99a00 calc(var(--voll) * 100%), var(--line) 0); }

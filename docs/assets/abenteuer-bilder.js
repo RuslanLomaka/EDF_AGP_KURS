@@ -27,7 +27,7 @@
     .toString(16).padStart(2, '0')).join('');
 
   const figurenLager = new Map();
-  // ---- creatures and hats of the fairy tale: aussehen may hold wesen (drache, geist, irrlicht, roboter, yeti, papagei, schnecke, ameise, grille, wespe, marienkaefer, muecke), hut (helm, spitz, zipfel, krone, kapitaen, cowboy, pharao), troll
+  // ---- creatures and hats of the fairy tale: aussehen may hold wesen (drache, geist, irrlicht, roboter, yeti, papagei, schnecke, ameise, grille, wespe, marienkaefer, muecke, krake, hai, krabbe), hut (helm, spitz, zipfel, krone, kapitaen, cowboy, pharao, koch), troll
   /** Filled ellipse with hard pixel edges. */
   const oval = (g, cx, cy, rx, ry, f) => { g.fillStyle = f; for (let y = Math.ceil(cy - ry); y <= cy + ry; y++) { const b = rx * Math.sqrt(Math.max(0, 1 - ((y - cy) / ry) ** 2)); g.fillRect(Math.round(cx - b), y, Math.max(1, Math.round(2 * b)), 1); } };
   const WESEN = {
@@ -117,6 +117,32 @@
       oval(g, 16.5, 16, 4.5, 6, '#dfe8f5'); oval(g, 10, 18, 4, 5.5, '#39406b'); p(8, 13, 3, 6, '#ffffff'); p(9, 14, 1, 5, '#d92d20'); p(7, 23, 1, 6, '#565c6e'); p(12, 23, 1, 6, '#565c6e'); p(5, 28, 3, 1, '#565c6e'); p(12, 28, 3, 1, '#565c6e'); p(4, 16, 3, 1, '#565c6e'); p(1, 17, 5, 5, '#7b4a2a'); p(2, 16, 3, 1, '#ffd34d');
     }],
   };
+  Object.assign(WESEN, {
+    // the boss of the restaurant on the sea floor: an octopus with a chef's hat and a spoon in every second arm, 34 × 38
+    krake: [34, 38, (g, p) => {
+      const [f, d, l] = ['#b0508f', '#873a6d', '#d77fb8'];
+      [[1, 26, 5], [6, 29, 4], [11, 30, 4], [16, 31, 4], [21, 30, 4], [26, 27, 5]].forEach(([x, y, b], i) => { p(x, y, b, 37 - y, i % 2 ? d : f); p(x + (i < 3 ? -1 : 2), 35, b, 2, i % 2 ? d : f); [y + 3, y + 6].forEach(q => p(x + 1, q, 2, 1, l)); });
+      oval(g, 16, 19, 11.5, 11, f); p(6, 26, 20, 5, f); [[8, 14], [22, 12], [25, 20]].forEach(([x, y]) => p(x, y, 2, 2, l));
+      p(9, 15, 7, 8, '#ffffff'); p(18, 15, 7, 8, '#ffffff'); p(10, 18, 3, 4, DUNKEL); p(19, 18, 3, 4, DUNKEL); p(10, 18, 1, 1, '#ffffff'); p(19, 18, 1, 1, '#ffffff'); p(8, 13, 7, 2, d); p(18, 13, 7, 2, d); p(13, 25, 8, 2, '#5a2447'); p(15, 27, 4, 1, '#ff9bc8');
+      p(8, 6, 16, 4, '#ffffff'); p(6, 0, 20, 7, '#ffffff'); p(9, 6, 1, 3, '#c9d5e0'); p(15, 6, 1, 3, '#c9d5e0'); p(21, 6, 1, 3, '#c9d5e0'); p(8, 9, 16, 1, '#c9d5e0');
+      p(1, 10, 2, 17, '#8791a8'); p(0, 7, 4, 4, '#c9d0da'); p(30, 13, 2, 15, '#b98550'); p(29, 9, 4, 5, '#d8a570');
+    }],
+    // a shy shark who writes about restaurants, with tie and notebook, 32 × 34
+    hai: [32, 34, (g, p) => {
+      const [f, d] = ['#6f8fa8', '#4f6d85'];
+      p(20, 0, 3, 3, d); p(18, 2, 6, 3, d); p(17, 4, 8, 3, d); p(26, 23, 5, 4, d); p(29, 18, 3, 6, d); p(29, 26, 3, 6, d);  // fins
+      oval(g, 16, 18, 11.5, 13, f); oval(g, 12, 21, 7.5, 9.5, '#eef3f7'); p(7, 9, 5, 5, '#ffffff'); p(15, 9, 5, 5, '#ffffff'); p(8, 11, 2, 3, DUNKEL); p(16, 11, 2, 3, DUNKEL); p(6, 8, 4, 1, d); p(17, 8, 4, 1, d);
+      p(6, 17, 13, 3, '#7a2e3a'); [6, 9, 12, 15].forEach(x => { p(x, 17, 2, 1, '#ffffff'); p(x + 1, 19, 2, 1, '#ffffff'); }); p(12, 22, 2, 3, '#d92d20'); p(11, 25, 4, 5, '#d92d20');
+      p(2, 21, 5, 4, f); p(0, 18, 6, 8, '#ffd34d'); p(1, 20, 4, 1, '#7a5600'); p(1, 22, 3, 1, '#7a5600'); p(24, 20, 3, 6, d); p(10, 31, 5, 3, d); p(18, 31, 5, 3, d); p(4, 14, 1, 3, '#8fd0ff');
+    }],
+    // a crab as a waiter: he can only walk sideways, bow tie and tray, 34 × 26
+    krabbe: [34, 26, (g, p) => {
+      const [f, d] = ['#e5583a', '#b03a22'];
+      [[4, 19], [8, 21], [22, 21], [26, 19]].forEach(([x, y]) => p(x, y, 3, 25 - y, d)); oval(g, 16, 16, 11, 6.5, f); p(8, 12, 5, 1, '#ff9a7f'); p(12, 5, 1, 6, d); p(20, 5, 1, 6, d);
+      p(10, 2, 5, 5, '#ffffff'); p(18, 2, 5, 5, '#ffffff'); p(11, 4, 2, 2, DUNKEL); p(19, 4, 2, 2, DUNKEL); p(13, 15, 8, 1, '#5a1a10'); p(13, 19, 3, 3, DUNKEL); p(18, 19, 3, 3, DUNKEL); p(16, 20, 2, 1, '#ffffff');
+      p(27, 11, 3, 5, d); p(27, 5, 6, 6, f); p(29, 5, 2, 3, '#7a2415'); p(3, 11, 3, 5, d); p(1, 8, 6, 4, f); p(0, 6, 10, 2, '#c9d0da'); p(2, 2, 5, 4, '#ffffff'); p(3, 0, 1, 2, '#c9d5e0'); p(5, 0, 1, 2, '#c9d5e0');
+    }],
+  });
   function wesen(name, rechts, farbe) {
     const [b, h, zeichne] = WESEN[name], c = flaeche(b, h), g = c.getContext('2d');
     zeichne(g, (x, y, bb, hh, f) => { g.fillStyle = f; g.fillRect(x, y, bb, hh); });
@@ -148,6 +174,9 @@
     } else if (a.hut === 'pharao') {  // striped cloth of a pharaoh, down to the shoulders, with a small golden snake
       if (gross) { p(10, 3, 28, 9, '#ffd34d'); p(7, 8, 6, 26, '#ffd34d'); p(35, 8, 6, 26, '#ffd34d'); [5, 9].forEach(y => p(10, y, 28, 2, '#2563a8')); [13, 18, 23, 28].forEach(y => { p(7, y, 6, 2, '#2563a8'); p(35, y, 6, 2, '#2563a8'); }); p(22, 1, 4, 8, '#d99a00'); p(23, 2, 2, 2, '#d92d20'); }
       else { p(2, 0, 12, 4, '#ffd34d'); p(1, 2, 2, 11, '#ffd34d'); p(13, 2, 2, 11, '#ffd34d'); p(2, 2, 12, 1, '#2563a8'); [5, 8, 11].forEach(y => { p(1, y, 2, 1, '#2563a8'); p(13, y, 2, 1, '#2563a8'); }); p(7, -2, 2, 4, '#d99a00'); }
+    } else if (a.hut === 'koch') {  // hat of a cook
+      if (gross) { p(12, 6, 24, 7, '#ffffff'); p(9, 0, 30, 7, '#ffffff'); [17, 24, 30].forEach(x => p(x, 3, 1, 7, '#c9d5e0')); p(12, 12, 24, 1, '#c9d5e0'); }
+      else { p(3, 0, 10, 3, '#ffffff'); p(2, -5, 12, 5, '#ffffff'); p(5, -3, 1, 4, '#c9d5e0'); p(10, -3, 1, 4, '#c9d5e0'); p(3, 2, 10, 1, '#c9d5e0'); }
     } else if (a.hut === 'krone') {
       if (gross) { p(14, 3, 20, 5, '#ffd34d'); [14, 20, 26, 32].forEach(x => p(x, 0, 3, 4, '#ffd34d')); p(14, 7, 20, 1, '#d99a00'); p(18, 4, 2, 2, '#d92d20'); p(27, 4, 2, 2, '#2563eb'); }
       else { p(4, -2, 8, 3, '#ffd34d'); p(4, -4, 1, 2, '#ffd34d'); p(7, -4, 2, 2, '#ffd34d'); p(11, -4, 1, 2, '#ffd34d'); p(6, -1, 1, 1, '#d92d20'); p(9, -1, 1, 1, '#2563eb'); }
@@ -325,13 +354,14 @@
   // ------------------------------------------------------------------ the world
   const zufall = (x, y) => { const n = Math.sin(x * 127.1 + y * 311.7) * 43758.5453; return n - Math.floor(n); };
 
-  const WAND = 'WFUwTNxldI!';  // tiles drawn as the front of a wall inside
+  const WAND = 'WFUwTNxldI!°';  // tiles drawn as the front of a wall inside
   const AUSSEN = 'gpshvao9()';   // floors outdoors
   const JAHR = {  // grass (floor, light, dark) and trees (dark, middle, light) in each season
     winter: { gras: ['#eef3f8', '#ffffff', '#c3d3e2'], baum: ['#3f7a34', '#4f9a42', '#6cc25c'] },
     fruehling: { gras: ['#93c973', '#b4e08f', '#73ad58'], baum: ['#e58fb4', '#f4b3cd', '#ffdce9'] },
     sommer: { gras: ['#79b45f', '#8fc873', '#5f9a4a'], baum: ['#3f7a34', '#4f9a42', '#6cc25c'] },
     herbst: { gras: ['#a9a653', '#c4bd69', '#8c873d'], baum: ['#b4481c', '#d9741f', '#f2a93b'] },
+    meer: { gras: ['#d9c79a', '#ecdfb8', '#bfa974'], baum: ['#c8407a', '#ec6ba6', '#ff9bc8'] },
     wueste: { gras: ['#e3b778', '#f0cd97', '#c99a58'], baum: ['#8a7a3a', '#a39247', '#c2b063'] },
   };
 
@@ -439,6 +469,9 @@
             p(0, 1, 16, 11, '#7a5a3c'); p(1, 2, 14, 9, '#c99a62'); p(2, 3, 4, 5, '#ffffff'); p(3, 4, 2, 1, '#8791a8'); p(3, 6, 2, 1, '#8791a8'); p(7, 3, 4, 3, '#ffd34d'); p(7, 7, 3, 3, '#8fd0ff'); p(12, 3, 2, 6, '#ff9bc8'); p(3, 3, 1, 1, '#d92d20'); p(8, 3, 1, 1, '#d92d20');
           } else if (z === 'x') {  // fuse box
             p(2, 0, 12, 12, '#565c6e'); p(3, 1, 10, 10, '#8791a8'); p(8, 2, 2, 3, '#ffd34d'); p(6, 4, 4, 2, '#ffd34d'); p(6, 6, 2, 3, '#ffd34d'); p(4, 10, 8, 1, '#3e4354'); p(4, 12, 2, 2, '#d92d20'); p(7, 12, 2, 3, '#2563eb'); p(10, 12, 2, 2, '#15803d');
+          } else if (z === '°') {  // porthole of a house on the sea floor
+            const f = ['#f2a93b', '#ff8f7f', '#ffd34d'][(x * 5 + y) % 3], q = (x * 3) % 4;
+            p(3, 0, 10, 12, '#7d8698'); p(2, 1, 12, 10, '#7d8698'); p(4, 1, 8, 10, '#1f6f9c'); p(3, 2, 10, 8, '#1f6f9c'); p(4, 2, 7, 2, '#3b92bf'); p(4 + q, 5, 4, 3, f); p(8 + q, 4, 1, 1, f); p(8 + q, 7, 1, 1, f); p(5 + q, 5, 1, 1, DUNKEL); p(5, 9, 1, 1, '#ffffff'); p(10, 3, 1, 1, '#ffffff');
           } else if (z === 'I') {  // torch
             p(7, 5, 3, 7, '#7b4a2a'); p(5, 0, 7, 6, '#e8762c'); p(7, -2, 3, 3, '#e8762c'); p(7, 2, 3, 4, '#ffd34d');
           } else if (z === 'l') {  // lockers
@@ -670,6 +703,17 @@
           if (an(x, y + 1) !== '~') p(0, 13, 16, 3, '#9aa1b0');
           if (an(x - 1, y) !== '~') p(0, 0, 3, 16, '#b9bfcb');
           if (an(x + 1, y) !== '~') p(13, 0, 3, 16, '#9aa1b0');
+        } else if (z === 'ψ') {  // coral
+          const f = ['#ec6ba6', '#e8762c', '#b56bd6'][(x * 2 + y) % 3], f2 = schatten(f, 0.78), f3 = schatten(f, 1.25);
+          p(2, 14, 12, 2, 'rgba(36,28,51,0.2)'); p(6, -8, 4, 23, f); p(1, -3, 3, 9, f); p(1, 5, 6, 3, f); p(12, -6, 3, 10, f); p(9, 3, 6, 3, f); p(9, -8, 1, 23, f2); p(3, -3, 1, 8, f2); p(14, -6, 1, 9, f2); p(6, -9, 3, 2, f3); p(1, -4, 2, 2, f3); p(12, -7, 2, 2, f3);
+        } else if (z === 'ƒ') {  // seaweed, taller than the people
+          [[2, 26, 0], [6, 34, 1], [10, 28, 0], [13, 20, 1]].forEach(([dx, hoch, f]) => { for (let i = 0; i < hoch; i += 2) p(dx + Math.round(Math.sin(i / 4 + dx) * 1.5), 14 - i, 3, 2, f ? '#3f9a6a' : '#2f7a55'); });
+        } else if (z === 'µ') {  // stove with a boiling pot
+          p(0, 3, 16, 13, '#565c6e'); p(0, 3, 16, 2, '#7d8698'); p(2, 8, 12, 6, '#2b2430'); p(4, 10, 8, 4, '#e8762c'); p(6, 11, 4, 3, '#ffd34d'); p(2, -5, 12, 8, '#8791a8'); p(2, -5, 12, 2, '#4f9a42'); p(3, -2, 2, 4, '#c9d0da'); p(0, -3, 2, 2, '#565c6e'); p(14, -3, 2, 2, '#565c6e'); p(5, -10, 2, 3, 'rgba(255,255,255,0.7)'); p(9, -13, 2, 4, 'rgba(255,255,255,0.7)');
+        } else if (z === 'ø') {  // round table for guests, a candle in the middle
+          p(7, 9, 2, 6, '#7b4a2a'); p(4, 14, 8, 1, '#5a3d27'); p(1, 1, 14, 9, '#ffffff'); p(0, 3, 16, 5, '#ffffff'); p(1, 9, 14, 2, '#c9d5e0'); p(2, 3, 4, 3, '#8fd0ff'); p(10, 4, 4, 3, '#8fd0ff'); p(7, 0, 2, 5, '#fff3c9'); p(7, -2, 2, 2, '#ffb03a');
+        } else if (z === '¶') {  // giant shell with a pearl
+          p(0, 9, 16, 6, '#e8b9c8'); p(1, -5, 14, 9, '#f3d3dd'); p(3, -8, 10, 4, '#f3d3dd'); [2, 5, 8, 11, 14].forEach(dx => p(dx, -5, 1, 9, '#c98aa0')); p(2, 4, 12, 6, '#8a4a62'); p(6, 4, 5, 5, '#ffffff'); p(9, 7, 2, 2, '#c9d0da'); p(0, 9, 16, 1, '#fff0f4'); p(1, 14, 14, 1, '#c98aa0');
         } else if (z === 'm') {  // snowman
           p(2, 6, 12, 10, '#ffffff'); p(1, 8, 14, 6, '#ffffff'); p(4, -2, 8, 9, '#ffffff'); p(2, 14, 12, 2, '#cfdbe8'); p(11, 0, 1, 6, '#dbe6f0');
           p(3, -4, 10, 2, DUNKEL); p(5, -9, 6, 5, DUNKEL); p(5, -6, 6, 1, '#d92d20'); p(5, 1, 1, 2, DUNKEL); p(9, 1, 1, 2, DUNKEL); p(7, 3, 4, 1, '#e8762c'); p(4, 6, 8, 2, '#d92d20'); p(10, 7, 2, 5, '#d92d20'); p(7, 10, 1, 1, DUNKEL); p(7, 13, 1, 1, DUNKEL); p(-2, 7, 4, 1, '#7b4a2a'); p(14, 6, 4, 1, '#7b4a2a');
@@ -719,6 +763,7 @@
     pfeife: ['............', '..yy........', '.y..y.......', '.y..y.......', '..yyhhhhhhhh', '...hhhhhhhhh', '..hhhhkkhhhh', '..hhhhkkhh..', '..hhhhhhhh..', '..dhhhhhhd..', '...dhhhhd...', '....dddd....'],
     wurst: ['............', '............', '.........oo.', '........oooo', '..ssss.oooRs', '.ssssooooRss', 'sssooooRsss.', 'ssooooRsss..', '.oooRssss...', '.ooRssss....', '..oo........', '............'],
     mond: ['....yyyy....', '..yyyyy.....', '.yyyyy......', '.yyyy.....w.', 'yyyyy.......', 'yyyyy..w....', 'yyyyy.......', 'yyyyyy....y.', '.yyyyyyyyyy.', '.yyyyyyyyy..', '..yyyyyyy...', '....yyyy....'],
+    stern: ['.....yy.....', '.....yy.....', '....yyyy....', '....yyyy....', 'yyyyyyyyyyyy', '.yyyywwyyyy.', '..yyywyyyy..', '...yyyyyy...', '...yyyyyy...', '..yyyYYyyy..', '..yyY..Yyy..', '.yY......Yy.'],
     sonne: ['.....yy.....', '.y...yy...y.', '..y......y..', '....yyyy....', '...yyyyyy...', 'yy.yyyyyy.yy', 'yy.yyyyyy.yy', '...yyyyyy...', '....yyyy....', '..y......y..', '.y...yy...y.', '.....yy.....'],
     muenzen: ['....yyyy....', '..yyYYYYyy..', '..yYyyyyYy..', '..yyYYYYyy..', '..YyyyyyyY..', '..yyYYYYyy..', '..YyyyyyyY..', '..yyYYYYyy..', '..YyyyyyyY..', '..yyYYYYyy..', '...YYYYYY...', '............'],
     urkunde: ['wwwwwwwwwwww', 'whhhhhhhhhhw', 'wwwwwwwwwwww', 'wwhhhhhhhhww', 'wwwwwwwwwwww', 'wwhhhhhhhhww', 'wwwwwwwwwwww', 'wwwwwwwwrrww', 'whhhhwwrrrrw', 'wwwwwwwwrrww', 'wwwwwwwrwwrw', '.......r..r.'],
@@ -772,7 +817,7 @@
     }
     return lager.get(key);
   }
-  /** hund, katze, ente, schmetterling, ren, kamel or mammut (bigger than a tile); phase 0 or 1 moves the legs. */
+  /** hund, katze, ente, schmetterling, ren, kamel, fisch or mammut (bigger than a tile); phase 0 or 1 moves the legs. */
   const tier = (art, rechts, phase) => art === 'mammut' ? gespiegelt(art, 32, 24, rechts, phase, p => {
     const f = '#8a5a36', f2 = '#6b4327', f3 = '#a87347';
     p(9, 4, 19, 12, f); p(13, 1, 12, 4, f); p(28, 7, 2, 7, f2); p(3, 3, 10, 10, f); p(5, 0, 7, 4, f3); p(9, 5, 4, 6, f2); p(5, 6, 1, 2, DUNKEL);
@@ -780,6 +825,7 @@
     for (let x = 9; x < 28; x += 3) p(x, 15, 2, 3 + x % 2, f2); p(14, 3, 8, 1, f3);
     p(10 + phase, 17, 4, 6, f); p(15 - phase, 17, 3, 6, f2); p(21 + phase, 17, 4, 6, f); p(26 - phase, 17, 3, 6, f2);
   }) : gespiegelt(art, 18, 14, rechts, phase, p => {
+    if (art === 'fisch') { const f = '#f2a93b', f2 = '#ffffff'; p(3, 3 + phase, 9, 6, f); p(1, 5 + phase, 3, 3, f); p(5, 2 + phase, 5, 1, '#d9741f'); p(6, 3 + phase, 2, 6, f2); p(10, 4 + phase, 1, 4, f2); p(12, 5 + phase, 2, 2, f); p(13, 2 + phase, 3, 3, '#d9741f'); p(13, 7 + phase, 3, 3, '#d9741f'); p(3, 5 + phase, 1, 1, DUNKEL); return; }
     if (art === 'kamel') { const f = '#c98f56', f2 = '#a8703f'; p(5, 5, 11, 4, f); p(8, 2, 5, 3, f); p(9, 1, 3, 1, f); p(3, 2, 2, 6, f); p(0, 1, 5, 3, f); p(0, 3, 1, 1, f2); p(2, 1, 1, 1, DUNKEL); p(7, 4, 7, 2, '#d92d20'); p(7, 5, 7, 1, '#ffd34d'); p(6 + phase, 9, 1, 4, f2); p(8 - phase, 9, 1, 4, f); p(12 + phase, 9, 1, 4, f2); p(15 - phase, 9, 1, 4, f); return; }
     if (art === 'ren') { const f = '#8a5a36', f2 = '#6b4327'; p(5, 5, 11, 4, f); p(14, 4, 3, 2, '#f3efe6'); p(4, 3, 4, 4, f); p(1, 3, 5, 3, f); p(0, 4, 2, 2, '#d92d20'); p(3, 3, 1, 1, DUNKEL); p(5, 0, 1, 3, '#d9b98a'); p(3, 0, 5, 1, '#d9b98a'); p(3, -1, 1, 1, '#d9b98a'); p(7, -1, 1, 1, '#d9b98a'); p(6 + phase, 9, 2, 4, f2); p(8 - phase, 9, 1, 4, f); p(12 - phase, 9, 2, 4, f2); p(15, 9, 1, 4 - phase, f); return; }
     if (art === 'schmetterling') { const h = phase ? 3 : 7; p(8, 5, 2, 7, DUNKEL); p(6, 3, 1, 2, DUNKEL); p(11, 3, 1, 2, DUNKEL); p(8 - h, 2, h, 5, '#f2a93b'); p(10, 2, h, 5, '#f2a93b'); p(9 - h, 7, h - 1, 4, '#d9612b'); p(10, 7, h - 1, 4, '#d9612b'); p(9 - h, 3, 2, 2, '#2563eb'); p(8 + h, 3, 2, 2, '#2563eb'); return; }
@@ -866,7 +912,7 @@
     posen.set(key, fertig);
     return fertig;
   }
-  function hutGross(a, q) { if (a.hut === 'zipfel') { const f = a.hutfarbe || '#d92d20'; q(8, 5, 16, 3, '#ffffff'); q(9, 1, 14, 4, f); q(6, 0, 11, 3, f); q(5, 2, 3, 6, schatten(f, 0.78)); q(4, 7, 4, 4, '#ffffff'); } if (a.hut === 'pharao') { q(8, 0, 16, 6, '#ffd34d'); q(8, 2, 16, 1, '#2563a8'); q(6, 3, 4, 17, '#ffd34d'); q(22, 3, 3, 17, '#ffd34d'); [7, 11, 15].forEach(y => { q(6, y, 4, 1, '#2563a8'); q(22, y, 3, 1, '#2563a8'); }); q(16, 0, 2, 4, '#d99a00'); } if (a.hut === 'krone') { q(10, 2, 12, 4, '#ffd34d'); [10, 15, 20].forEach(x => q(x, 0, 2, 3, '#ffd34d')); } }
+  function hutGross(a, q) { if (a.hut === 'koch') { q(9, 4, 14, 4, '#ffffff'); q(7, 0, 18, 5, '#ffffff'); q(12, 2, 1, 5, '#c9d5e0'); q(18, 2, 1, 5, '#c9d5e0'); q(9, 7, 14, 1, '#c9d5e0'); } if (a.hut === 'zipfel') { const f = a.hutfarbe || '#d92d20'; q(8, 5, 16, 3, '#ffffff'); q(9, 1, 14, 4, f); q(6, 0, 11, 3, f); q(5, 2, 3, 6, schatten(f, 0.78)); q(4, 7, 4, 4, '#ffffff'); } if (a.hut === 'pharao') { q(8, 0, 16, 6, '#ffd34d'); q(8, 2, 16, 1, '#2563a8'); q(6, 3, 4, 17, '#ffd34d'); q(22, 3, 3, 17, '#ffd34d'); [7, 11, 15].forEach(y => { q(6, y, 4, 1, '#2563a8'); q(22, y, 3, 1, '#2563a8'); }); q(16, 0, 2, 4, '#d99a00'); } if (a.hut === 'krone') { q(10, 2, 12, 4, '#ffd34d'); [10, 15, 20].forEach(x => q(x, 0, 2, 3, '#ffd34d')); } }
 
   window.abenteuerBilder = { T, flaeche, figur, pose, portrait, handyBild, schatten, maleWelt, draussen, ding, DINGE, tier, fahrzeug, AUSSEN };
 })();

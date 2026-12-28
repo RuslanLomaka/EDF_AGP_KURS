@@ -310,20 +310,21 @@
       g.fillStyle = v;
       g.fillRect(X - radius, Y - radius, radius * 2, radius * 2);
     }
-    /** Rain, snow or leaves, only outdoors. */
+    /** Rain, snow, leaves or bubbles (they rise), only outdoors. */
     function maleWetter(t, ox, oy) {
       const w = ort.wetter;
       if (ruhig.matches || w === 'keins') return;
-      const flaecheB = breite * T, flaecheH = hoehe * T, menge = Math.min(90, Math.round(breite * hoehe / (w === 'laub' ? 16 : 5)));
+      const flaecheB = breite * T, flaecheH = hoehe * T, menge = Math.min(90, Math.round(breite * hoehe / (w === 'laub' || w === 'blasen' ? 16 : 5)));
       while (tropfen.length < menge) tropfen.push({ x: Math.random() * flaecheB, y: Math.random() * flaecheH, v: Math.random() });
       tropfen.forEach((r, i) => {
-        r.y += w === 'regen' ? 2.6 + r.v : 0.28 + r.v * 0.3;
+        r.y += w === 'regen' ? 2.6 + r.v : (w === 'blasen' ? -1 : 1) * (0.28 + r.v * 0.3);
         r.x -= w === 'regen' ? 0.4 : Math.sin(t / 700 + r.v * 40) * (w === 'laub' ? 0.6 : 0.2);
+        if (r.y < -4) r.y = flaecheH;
         if (r.y > flaecheH || r.x < 0 || r.x >= flaecheB) { r.y = r.y > flaecheH ? -4 : r.y; r.x = Math.random() * flaecheB; }
         const reihe = aussen[Math.max(0, Math.floor(r.y / T))];
         if (!reihe || !reihe[Math.floor(r.x / T)]) return;
-        g.fillStyle = w === 'regen' ? 'rgba(214,235,255,0.75)' : w === 'schnee' ? 'rgba(255,255,255,0.95)' : ['#d9741f', '#b4481c', '#f2a93b'][i % 3];
-        g.fillRect(Math.round(r.x - ox), Math.round(r.y - oy), w === 'laub' ? 2 : 1, w === 'regen' ? 3 : 1);
+        g.fillStyle = w === 'regen' ? 'rgba(214,235,255,0.75)' : w === 'blasen' ? 'rgba(255,255,255,0.7)' : w === 'schnee' ? 'rgba(255,255,255,0.95)' : ['#d9741f', '#b4481c', '#f2a93b'][i % 3];
+        g.fillRect(Math.round(r.x - ox), Math.round(r.y - oy), w === 'laub' || w === 'blasen' ? 2 : 1, w === 'regen' ? 3 : w === 'blasen' ? 2 : 1);
       });
     }
     /** Animals walk to and fro between "von" and "bis". */

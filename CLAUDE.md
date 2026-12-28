@@ -303,12 +303,14 @@ runs it, `abenteuer-bilder.js` draws, `abenteuer-spiele.js` holds the tasks betw
   voters and chairs three meetings, each harder, wires the sleigh, three talks, side quests, epilogue),
   `briefe-von-behoerden` (medium to hard: the learner is two centimetres tall in a meadow where a snail brings the post and the office is an ant hill; three letters, each harder, four
   talks, two rounds of collecting, side quests, epilogue), `gewerkschaften` (hard: a pyramid building site in old Egypt with German labour law; three rounds of
-  collective bargaining, each harder, collect the demands, wire the strike lights, three talks, side quests, epilogue).
+  collective bargaining, each harder, collect the demands, wire the strike lights, three talks, side quests, epilogue),
+  `feedback` (medium to hard: a restaurant on the sea floor whose boss is a shouting octopus; three angry messages, each harder, are cooked into fair feedback, collect the
+  ingredients, wire the four ears, three talks, side quests, epilogue).
 
 How it is written: a ` ```abenteuer ` block holds one line,
 `datei: <slug>.abenteuer.yaml`; the file next to the article holds the content, `abenteuer_html` in `build.py` checks it.
 - `orte`: the places by name, each with `titel`, `wann` (small line on the chapter card), `karte`, `start` and optional
-  `jahreszeit` (winter, fruehling, sommer, herbst, wueste = sand), `licht` (tag, abend, nacht, dunkel = only a glow around the player),
+  `jahreszeit` (winter, fruehling, sommer, herbst, wueste = sand, meer = sea floor), `licht` (tag, abend, nacht, dunkel = only a glow around the player),
   `wetter`, `farben` (mauer, wand, boden, fassade; `dach` turns buildings into striped tents, `leinwand: true` the whiteboard `w` into a cinema screen), `tiere`, `verkehr` (bicycles or cars on a row; if one can walk there,
   `warnung` and `klingeln` say what happens). People, things to discover and scenes belong to a place (`ort`). A game with one
   place may keep `karte`, `start` and `wetter` at the top.
@@ -384,6 +386,11 @@ How it is written: a ` ```abenteuer ` block holds one line,
   (`wer`, `sagt`, `will: [[topic, step], …]`, counted from 0) and the `kasse` (sacks) can pay. `zuteuer` and `fertig` are the texts of the other side; `kulisse`: zelt, tempel, palast. The
   build checks that one to three packages work and none pleases all four. One mistake (wrong answer or refused package) still gives two points, two or three give one. Rules are tested
   in `assets/tarif.test.js`. Map tiles of Egypt: `Δ` pyramid (a rectangle of them), `§` `£` sphinx, `¦` obelisk, `¤` sacks of grain; `tiere` also has a `kamel`; `hut: pharao`.
+- `art: kochen` (`abenteuer-kochen.js`): angry words become feedback. `von` says them to `an` (both from `team`). `roh`: 4 to 8 parts (`text`, `grund`, `scharf: true` for what judges, generalises
+  or threatens; at least two of each kind), of which the learner marks the hot ones; `toepfe`: exactly three (observation, effect, wish), each with three `wege`, the right one first, and `darum`; `ohr`
+  (`sagt` = the answer, `was`: sach, selbst, beziehung or appell, `darum`): with which of the four ears it was heard; `fertig`: the last text. `kulisse`: kueche, riff, muschel. Fire and steam show how
+  hot it still is. Every part marked wrongly counts; one mistake still gives two points, two or three give one. Rules are tested in `assets/kochen.test.js`. Map tiles of the sea floor: `°` porthole,
+  `ψ` coral, `ƒ` seaweed, `µ` stove, `ø` round table, `¶` giant shell; `jahreszeit: meer` makes `g` sand, `wetter: blasen` lets bubbles rise; `tiere` also has a `fisch`; `hut: koch`.
 - `ende.enden`: several endings (`titel`, `text`, `tipp`, `szene` + `punkte`, `geholfen` = side quests); the first that fits is shown,
   the last one has no condition.
 - `nebenaufgaben`: side quests (blue "?" over a person): somebody who is not the person of the scene asks for help, a thing is found or carried, thanks.
@@ -393,7 +400,7 @@ How it is written: a ` ```abenteuer ` block holds one line,
   outside a scene), `stufen` (levels from `ab` points), `entdeckungen` (hidden jokes and facts to tap;
   they only sparkle briefly, on purpose: finding them is part of the fun, so no hints or markers).
 - `ende`: the texts of the last screen (`titel`, `ort`, `alle`). Rain, snow and leaves fall only outdoors. `klein: true` in
-  `aussehen` draws a child, `hut` a helmet, pointed hat, crown, captain's or cowboy hat (`cowboy`), `troll: true` a troll; `wesen` a dragon, ghost (`farbe: rosa` for a pink one), will-o'-the-wisp, meadow people (`schnecke`, `ameise`, `grille`, `wespe`, `marienkaefer`, `muecke`), robot, yeti or parrot (`papagei`).
+  `aussehen` draws a child, `hut` a helmet, pointed hat, crown, captain's or cowboy hat (`cowboy`), `troll: true` a troll; `wesen` a dragon, ghost (`farbe: rosa` for a pink one), will-o'-the-wisp, meadow people (`schnecke`, `ameise`, `grille`, `wespe`, `marienkaefer`, `muecke`), sea people (`krake`, `hai`, `krabbe`), robot, yeti or parrot (`papagei`).
 - `szenen`: one talk each, with `uhr`, `auftrag`, `text`, three `antworten` worth 2, 1 and 0 points, each with a
   `wirkung`; `tipp` after a weak answer, `merke` (the rule), `satz` (the phrase the learner collects), optional `weiter`,
   `plaetze`, `treff`, `knopf`, `laune`. `{name}`, `{vorname}`, `{anrede}` stand for the chosen figure.
