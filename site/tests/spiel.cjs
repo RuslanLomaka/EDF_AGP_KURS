@@ -244,6 +244,19 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
       await feld.locator('.ab-naechste').click();
       await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
     },
+    /** Gives every guest the right role, except the first one, then finds the good version. */
+    freigeben: async s => {
+      await feld.locator('.ab-aufklappen').click();
+      for (const [i, q] of s.gaeste.entries()) {
+        await feld.locator('.ab-rolle-' + (i ? q.rolle : q.rolle === 'lesen' ? 'bearbeiten' : 'lesen')).click();
+        await feld.locator('.ab-naechste').click();
+      }
+      if (s.zurueck) {
+        await feld.locator('.ab-version').nth(s.zurueck.versionen.findIndex(v => v.gut)).click();
+        await feld.locator('.ab-naechste').click();
+      }
+      await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
+    },
     /** Marks what is too hot, one wrong thing into the pot, the right ear. */
     kochen: async s => {
       await feld.locator('.ab-anheizen').click();
@@ -284,7 +297,7 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
     if (entdecke) await umsehen(s.ort, s.bei);
     const an = s.art ? feld.getByRole('button', { name: 'Los geht’s!' }) : p.locator('.ab-antwort').first();
     await feld.locator('.ab-knopf').first().click();
-    for (let i = 0; i < 80 && !(await an.isVisible()); i++) {  // on the way: cross the lanes, as often as it takes
+    for (let i = 0; i < 200 && !(await an.isVisible()); i++) {  // on the way: cross the lanes, as often as it takes
       const los = feld.getByRole('button', { name: 'Jetzt losgehen!' });
       if (await los.isVisible()) await los.click({ timeout: 1000 }).catch(() => {});
       await p.waitForTimeout(150);

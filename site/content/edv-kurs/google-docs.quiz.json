@@ -1,0 +1,252 @@
+{
+ "title": "Abschlusstest: Gemeinsam arbeiten mit Google Docs",
+ "mode": "test",
+ "areas": {
+  "Grundlagen": "Lesen Sie Abschnitt 1 und schauen Sie sich die Bilder zu Browser und Cloud an.",
+  "Teilen und Rollen": "Lernen Sie die Tabelle in Abschnitt 4 und spielen Sie das Spiel noch einmal.",
+  "Zusammen schreiben": "Probieren Sie Kommentar, Vorschlag und Versionsverlauf in einem eigenen Dokument aus (Abschnitt 5).",
+  "Sicherheit": "Lesen Sie die Warnungen in Abschnitt 2 und in Abschnitt 4."
+ },
+ "questions": [
+  {
+   "area": "Grundlagen",
+   "question": "Sie schreiben im Kurs an einem Google-Dokument. Zu Hause möchten Sie weiterschreiben. Was brauchen Sie dort?",
+   "answers": [
+    {
+     "text": "Das gleiche Programm, das im Kurs installiert ist",
+     "correct": false
+    },
+    {
+     "text": "Einen USB-Stick mit der Datei aus dem Kurs",
+     "correct": false
+    },
+    {
+     "text": "Einen Browser und Ihr Google-Konto",
+     "correct": true
+    }
+   ],
+   "explanation": "Das Dokument liegt in der Cloud. Sie melden sich an und schreiben weiter.",
+   "nachlesen": "#grundlagen"
+  },
+  {
+   "area": "Grundlagen",
+   "question": "Sie sind mit dem Schreiben fertig. Wie speichern Sie in Google Docs?",
+   "answers": [
+    {
+     "text": "Mit Strg + S, sonst ist der Text am nächsten Tag weg",
+     "correct": false
+    },
+    {
+     "text": "Mit Datei → Speichern, bevor Sie den Tab schließen",
+     "correct": false
+    },
+    {
+     "text": "Gar nicht selbst, das passiert automatisch",
+     "correct": true
+    }
+   ],
+   "explanation": "Google Docs speichert jede Änderung. Oben steht dann „In Drive gespeichert“.",
+   "nachlesen": "#erstellen"
+  },
+  {
+   "area": "Teilen und Rollen",
+   "question": "Eine Freundin soll Ihr Anschreiben prüfen und Änderungen vorschlagen. Den Text selbst soll sie nicht ändern. Welche Rolle passt?",
+   "answers": [
+    {
+     "text": "Mitbearbeiterin",
+     "correct": false
+    },
+    {
+     "text": "Kommentatorin",
+     "correct": true
+    },
+    {
+     "text": "Betrachterin",
+     "correct": false
+    }
+   ],
+   "explanation": "Kommentatoren dürfen Kommentare schreiben und Änderungen vorschlagen. Sie entscheiden dann, was Sie annehmen.",
+   "nachlesen": "#teilen"
+  },
+  {
+   "area": "Teilen und Rollen",
+   "question": "Was dürfen Mitbearbeiter normalerweise noch, außer den Text zu ändern?",
+   "answers": [
+    {
+     "text": "Das Passwort des Besitzers sehen",
+     "correct": false
+    },
+    {
+     "text": "Alle anderen Dateien im Konto öffnen",
+     "correct": false
+    },
+    {
+     "text": "Die Datei mit weiteren Personen teilen",
+     "correct": true
+    }
+   ],
+   "explanation": "Wer bearbeiten darf, kann die Datei normalerweise auch weiter teilen. Darum geben Sie diese Rolle nur, wenn sie nötig ist.",
+   "nachlesen": "#teilen"
+  },
+  {
+   "area": "Teilen und Rollen",
+   "question": "Sie teilen einen ganzen Ordner mit einer Kollegin, als Betrachterin. Was gilt für die Dateien darin?",
+   "answers": [
+    {
+     "text": "Sie kann keine lesen, bis Sie jede Datei einzeln teilen",
+     "correct": false
+    },
+    {
+     "text": "Sie kann nur die Dateien lesen, die heute schon im Ordner sind",
+     "correct": false
+    },
+    {
+     "text": "Sie kann alle lesen, auch solche, die später dazukommen",
+     "correct": true
+    }
+   ],
+   "explanation": "Die Rolle für den Ordner gilt für alle Dateien darin, auch für neue.",
+   "nachlesen": "#teilen"
+  },
+  {
+   "area": "Teilen und Rollen",
+   "question": "Der Chef verlangt „alle Rechte“ für den Dienstplan. Er möchte nur nachsehen, wer am Montag arbeitet. Was ist richtig?",
+   "answers": [
+    {
+     "text": "Betrachter reicht dafür",
+     "correct": true
+    },
+    {
+     "text": "Er muss Mitbearbeiter sein, weil er der Chef ist",
+     "correct": false
+    },
+    {
+     "text": "Kommentator, damit er die Namen sehen kann",
+     "correct": false
+    }
+   ],
+   "explanation": "Es zählt, was jemand mit der Datei tun will. Zum Nachsehen reicht die kleinste Rolle.",
+   "nachlesen": "#spiel"
+  },
+  {
+   "area": "Zusammen schreiben",
+   "question": "Im Text einer Kollegin ist ein Fehler. Sie möchten ihn verbessern, und sie soll selbst entscheiden. Was machen Sie?",
+   "answers": [
+    {
+     "text": "Sie verbessern den Satz direkt und sagen nichts",
+     "correct": false
+    },
+    {
+     "text": "Sie kopieren den Text in ein neues Dokument",
+     "correct": false
+    },
+    {
+     "text": "Sie wechseln zu „Vorschlagen“ und verbessern den Satz",
+     "correct": true
+    }
+   ],
+   "explanation": "Ein Vorschlag erscheint in Farbe. Die Kollegin nimmt ihn mit dem Häkchen an oder lehnt ihn ab.",
+   "nachlesen": "#zusammen"
+  },
+  {
+   "area": "Zusammen schreiben",
+   "question": "Um 14 Uhr war der Text gut. Um 14:10 Uhr hat jemand die Hälfte gelöscht. Welche Version stellen Sie wieder her?",
+   "answers": [
+    {
+     "text": "Die von 14 Uhr",
+     "correct": true
+    },
+    {
+     "text": "Die älteste, weil dort sicher noch nichts gelöscht war",
+     "correct": false
+    },
+    {
+     "text": "Die neueste, weil dort alle Änderungen drin sind",
+     "correct": false
+    }
+   ],
+   "explanation": "Nehmen Sie die letzte gute Fassung vor dem Fehler. In einer sehr alten Version fehlt neue Arbeit.",
+   "nachlesen": "#zusammen"
+  },
+  {
+   "area": "Zusammen schreiben",
+   "question": "Sie haben den Text aus Word in Google Drive hochgeladen und als Google-Dokument gespeichert. Was ist mit der Word-Datei?",
+   "answers": [
+    {
+     "text": "Sie ändert sich jetzt immer mit, wenn Sie im Google-Dokument schreiben",
+     "correct": false
+    },
+    {
+     "text": "Sie ist noch da, und das Google-Dokument ist eine Kopie",
+     "correct": true
+    },
+    {
+     "text": "Sie wurde in das Google-Dokument verwandelt und ist weg",
+     "correct": false
+    }
+   ],
+   "explanation": "„Als Google Docs speichern“ macht eine Kopie. Die Word-Datei bleibt, wie sie war.",
+   "nachlesen": "#umwandeln"
+  },
+  {
+   "area": "Sicherheit",
+   "question": "Sie haben am PC in der Bibliothek gearbeitet. Was tun Sie, bevor Sie gehen?",
+   "answers": [
+    {
+     "text": "Das Dokument in den Papierkorb legen",
+     "correct": false
+    },
+    {
+     "text": "Den Tab mit dem Dokument schließen",
+     "correct": false
+    },
+    {
+     "text": "Vom Google-Konto abmelden",
+     "correct": true
+    }
+   ],
+   "explanation": "Ist nur der Tab zu, kann die nächste Person Ihr Konto wieder öffnen.",
+   "nachlesen": "#drive"
+  },
+  {
+   "area": "Sicherheit",
+   "question": "Sie stellen eine Datei auf „Jeder, der über den Link verfügt“. Wer kann sie öffnen?",
+   "answers": [
+    {
+     "text": "Nur Personen mit einem Google-Konto",
+     "correct": false
+    },
+    {
+     "text": "Nur die Personen, denen Sie den Link geschickt haben",
+     "correct": false
+    },
+    {
+     "text": "Auch Fremde, wenn sie den Link bekommen",
+     "correct": true
+    }
+   ],
+   "explanation": "Ein Link kann weitergegeben werden. Darum nie für Dateien mit privaten Daten.",
+   "nachlesen": "#teilen"
+  },
+  {
+   "area": "Sicherheit",
+   "question": "Sie haben eine geteilte Datei gelöscht. Sie liegt im Papierkorb. Was stimmt?",
+   "answers": [
+    {
+     "text": "Die anderen können sie bis zum endgültigen Löschen noch öffnen",
+     "correct": true
+    },
+    {
+     "text": "Die anderen können sie ab sofort nicht mehr öffnen",
+     "correct": false
+    },
+    {
+     "text": "Sie bleibt für immer im Papierkorb, bis Sie ihn leeren",
+     "correct": false
+    }
+   ],
+   "explanation": "Im Papierkorb bleibt die Datei 30 Tage. Soll jemand sofort keinen Zugriff mehr haben, entfernen Sie ihn aus der Freigabe.",
+   "nachlesen": "#erstellen"
+  }
+ ]
+}

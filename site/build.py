@@ -335,7 +335,7 @@ def karten_html(path, d):
 # Workshop in winter: [ and ] back and front of a sleigh (side by side), ^ fir tree with candles.
 # Stone Age: % cliff, ? mouth of a cave, ! wall inside the cave with paintings, = tent of hides, + campfire with a pot, & skull of a mammoth, @ boulder.
 BEGEHBAR = ".,:_*pgDhvao9()"
-WESEN = ("drache", "geist", "irrlicht", "roboter", "yeti", "papagei", "schnecke", "ameise", "grille", "wespe", "marienkaefer", "muecke", "krake", "hai", "krabbe", "storch")
+WESEN = ("drache", "geist", "irrlicht", "roboter", "yeti", "papagei", "schnecke", "ameise", "grille", "wespe", "marienkaefer", "muecke", "krake", "hai", "krabbe", "storch", "eule", "besen")
 KACHELN = set(BEGEHBAR + "s#WFUwTcMStKQBRPCHbALkeGyEfdZXzjimr~NlxVquIJnYO0123456789%?!=+&@$/|[]^<>{};-Δ§£¦¤°ψƒµø¶Ω¥¢")
 REGIE = {"blick": {"an", "boden", "weg", "starr"}, "gesicht": {"laecheln", "ernst", "breit", "genervt"}, "haltung": {"aufrecht", "krumm", "hocke", "beugen"},
          "haende": {"offen", "geben", "tasche", "arme", "handy", "schulter", "zeigen"}, "abstand": {"arm", "nah", "weit"},
@@ -769,7 +769,31 @@ def aufgabe_pruefen(s, wo, txt, ort, fail, gemeinsam=None):
                     tag += timedelta(days=1)
                 teile.append(f"{f['was']} – {WOCHENTAGE[tag.weekday()]}, {tag.day}. {MONATE[tag.month - 1]} {tag.year}. {f['gut']}")
         return ["Der Brief: " + " / ".join(zeilen.values())] + teile + [s["fertig"]]
-    fail(f"{wo}: unknown 'art' (sammeln, fangen, verbinden, verteidigen, wuerfeln, akte, programm, graben, regie, abrechnen, kasse, schicht, pfiff, sitzung, brief, tarif, kochen)")
+    if s["art"] == "freigeben":  # sharing a book: everybody gets the role they need, then the right older version (abenteuer-freigeben.js)
+        team, rollen = gemeinsam or {}, dict(kein="Kein Zugriff", lesen="Betrachter", kommentieren="Kommentator", bearbeiten="Mitbearbeiter")
+        if s.get("kulisse") not in ("bibliothek", "kueche", "turm"):
+            fail(f"{wo}: 'kulisse' must be bibliothek, kueche or turm")
+        for key in ("buch", "fertig"):
+            txt(s.get(key), f"{wo}: '{key}'")
+        gaeste = paarliste("gaeste", 4, 9)
+        for q in gaeste:
+            for key in ("sagt", "darum"):
+                txt(q.get(key), f"{wo}: gaeste: '{key}'")
+            if q.get("wer") not in team or q.get("rolle") not in rollen:
+                fail(f"{wo}: gaeste: '{q['sagt']}' needs wer ({', '.join(team)}) and rolle ({', '.join(rollen)})")
+        if len({q["wer"] for q in gaeste}) < len(gaeste) or len({q["rolle"] for q in gaeste}) < 3:
+            fail(f"{wo}: 'gaeste' needs different people and at least three different roles")
+        zeilen = [f"{team[q['wer']]['name']}: {q['sagt']} – {rollen[q['rolle']]}. {q['darum']}" for q in gaeste]
+        v = s.get("zurueck")
+        if v is not None:
+            versionen = v.get("versionen") if isinstance(v, dict) else None
+            if not isinstance(versionen, list) or not 3 <= len(versionen) <= 5 or sum(x.get("gut") is True for x in versionen) != 1:
+                fail(f"{wo}: 'zurueck' needs 3 to 5 'versionen' (zeit, was), newest first, exactly one with gut: true")
+            for t in (v.get("frage"), v.get("darum"), *(x.get(key) for x in versionen for key in ("zeit", "was"))):
+                txt(t, f"{wo}: zurueck: 'frage', 'darum', 'zeit' and 'was'")
+            zeilen.append(f"{v['frage']} – {next(x['zeit'] for x in versionen if x.get('gut'))}. {v['darum']}")
+        return zeilen + [s["fertig"]]
+    fail(f"{wo}: unknown 'art' (sammeln, fangen, verbinden, verteidigen, wuerfeln, akte, programm, graben, regie, abrechnen, kasse, schicht, pfiff, sitzung, brief, tarif, kochen, freigeben)")
 
 
 def abenteuer_html(path, block, vorleser=None):
@@ -931,7 +955,7 @@ def abenteuer_html(path, block, vorleser=None):
                 fail(quelle, f"{wo}: 'partner' (and 'spielt', if somebody else than the learner acts) must be one of {', '.join(personen)}")
             if s["art"] == "abrechnen" and (s.get("kasse") not in personen or s.get("wer", s["kasse"]) not in personen):
                 fail(quelle, f"{wo}: 'kasse' (who pays) and 'wer' (whose money it is, if not the learner's) must be one of {', '.join(personen)}")
-            s["lesen"] = aufgabe_pruefen(s, wo, txt, lambda o, w, frei: ort(o, w, frei, hier), lambda t: fail(quelle, t), d.get({"wuerfeln": "wuerfel", "kasse": "kasse", "pfiff": "team", "sitzung": "team", "tarif": "team", "kochen": "team"}.get(s["art"], "verteidigung")))
+            s["lesen"] = aufgabe_pruefen(s, wo, txt, lambda o, w, frei: ort(o, w, frei, hier), lambda t: fail(quelle, t), d.get({"wuerfeln": "wuerfel", "kasse": "kasse", "pfiff": "team", "sitzung": "team", "tarif": "team", "kochen": "team", "freigeben": "team"}.get(s["art"], "verteidigung")))
             if not isinstance(s.get("wirkung"), list) or len(s["wirkung"]) != 3 or not all(isinstance(t, str) and t.strip() for t in s["wirkung"]):
                 fail(quelle, f"{wo}: 'wirkung' needs three reactions: for 0, 1 and 2 points")
         antworten = s.get("antworten") if "art" not in s else [{"punkte": 2 - n, "text": "–", "wirkung": s["wirkung"][2 - n]} for n in range(3)]
@@ -1584,6 +1608,7 @@ def layout(title, active, main, description="", scripts=(), noindex=False, farbe
                    *(["abenteuer-kasse.js"] if "&quot;art&quot;:&quot;kasse&quot;" in main else []),
                    *(["abenteuer-schicht.js"] if "&quot;art&quot;:&quot;schicht&quot;" in main else []),
                    *(["abenteuer-pfiff.js"] if "&quot;art&quot;:&quot;pfiff&quot;" in main else []),
+                   *(["abenteuer-freigeben.js"] if "&quot;art&quot;:&quot;freigeben&quot;" in main else []),
                    *(["abenteuer-kochen.js"] if "&quot;art&quot;:&quot;kochen&quot;" in main else []),
                    *(["abenteuer-tarif.js"] if "&quot;art&quot;:&quot;tarif&quot;" in main else []),
                    *(["abenteuer-sitzung.js"] if "&quot;art&quot;:&quot;sitzung&quot;" in main else []), "abenteuer.js")

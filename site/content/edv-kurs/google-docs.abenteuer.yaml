@@ -1,0 +1,344 @@
+# The game "Das Buch der tausend Federn" in the lesson google-docs: a school of magic, one day, four places.
+# Main kind of play: sharing a book (art: freigeben, assets/abenteuer-freigeben.js): exactly the right role for everybody, then the right older version.
+# All people are invented. Translations of auftrag, merke and satz: google-docs.sprachen.yaml.
+titel: "Das Buch der tausend Federn"
+einleitung: "An der Zauberschule Krähenfels schreiben alle an einem Buch, und das gleichzeitig. Heute Abend ist das Abschlussfest. Bis dahin muss das Buch fertig sein. Sie hüten es ab heute: Sie entscheiden, wer lesen, wer Hinweise geben und wer schreiben darf. Das ist mächtiger als jeder Zauberspruch."
+ende:
+  titel: "Das Buch ist fertig. Niemand ist ein Frosch!"
+  ort: "in der Zauberschule Krähenfels"
+  alle: "Sie haben alle Geheimnisse gefunden. Das Buch schreibt von allein eine neue Seite. Darauf steht Ihr Name."
+  spaeter: "Ein Jahr später …"
+  epilog:
+    - {szene: erste, gut: "Herr Schatten verkauft jetzt Regenschirme. Die funktionieren wenigstens.", sonst: "Herr Schatten kennt jetzt alle Adressen der Schule. Jeden Tag kommt Werbung für Zauberstäbe. Mit der Eule."}
+    - {szene: zweite, gut: "In der Trankküche gibt es jetzt einen Trank mit Erdbeeren. Jonte hat ihn vorgeschlagen, Hamid hat ihn angenommen.", sonst: "In einem Rezept steht noch immer das Wort „Keks“, wo „Kröte“ stehen soll. Der Trank schmeckt seitdem viel besser."}
+    - {szene: besen, gut: "Der Besen kehrt nur noch dort, wo Staub liegt. Dafür hat er jetzt einen Kalender. Geteilt mit allen.", sonst: "Der Besen hat gestern den Teich gekehrt. Er ist jetzt sehr sauber. Und leer."}
+    - {szene: dritte, gut: "Zum nächsten Fest kommen alle am richtigen Tag. Das gab es in 400 Jahren noch nie.", sonst: "Zum nächsten Fest kommen einige Gäste zu früh. Um genau ein Jahr."}
+    - {aufgaben: 3, gut: "Graf Gustav, der Geist, hat das ganze Buch gelesen. Er sagt: „Das Ende habe ich nicht kommen sehen.“ Er sieht sonst alles kommen.", sonst: "Graf Gustav liest noch. Ohne Lupe ist er erst auf Seite 3."}
+stufen:
+  - {ab: 0, name: "Zauberlehrling", text: "Das Buch hat noch Tintenflecken. Lesen Sie die Lektion in Ruhe und spielen Sie noch einmal."}
+  - {ab: 7, name: "Hüterin oder Hüter der Feder", text: "Sie geben schon oft die richtige Rolle. Beim Rest hilft der Versionsverlauf."}
+  - {ab: 12, name: "Meisterin oder Meister des Buches", text: "Alle arbeiten zusammen, und nichts geht verloren. Fast wie Magie."}
+  - {ab: 16, name: "Große Magierin oder Großer Magier der Freigabe", text: "Jede Rolle passt genau. Sogar die Eule nickt. Sie nickt sonst nie."}
+helden:
+  - {name: "Agnieszka Nowak", vorname: "Agnieszka", anrede: "Frau Nowak", aussehen: {haut: "#f3cdb4", haar: "#a8642c", frisur: lang, hemd: "#7c3aed", hose: "#2f3550"}}
+  - {name: "Rami Khalil", vorname: "Rami", anrede: "Herr Khalil", aussehen: {haut: "#cf9a6c", haar: "#2b2230", frisur: kurz, bart: true, hemd: "#0f766e", hose: "#39406b"}}
+  - {name: "Birgit Sommer", vorname: "Birgit", anrede: "Frau Sommer", aussehen: {haut: "#f6d5bb", haar: "#c9ccd4", frisur: kurz, brille: true, hemd: "#db2777", hose: "#3e4354"}}
+  - {name: "Daniel Osei", vorname: "Daniel", anrede: "Herr Osei", aussehen: {haut: "#7a4a2f", haar: "#1f1a24", frisur: kurz, hemd: "#d97706", hose: "#1e3a5f"}}
+team:
+  gustav: {name: "Graf Gustav", rolle: "Geist, wohnt hier seit 1612", aussehen: {wesen: geist}}
+  hamid: {name: "Hamid Karimi", rolle: "Lehrer für Zaubertränke", aussehen: {haut: "#d3a071", haar: "#2b2230", frisur: kurz, bart: true, brille: true, hemd: "#15803d", hose: "#2f3550", hut: spitz}}
+  lieselotte: {name: "Lieselotte Kruse", rolle: "Schülerin, 71 Jahre", aussehen: {haut: "#f3d0b0", haar: "#e5e7eb", frisur: dutt, brille: true, hemd: "#0ea5e9", hose: "#475569"}}
+  schatten: {name: "Herr Schatten", rolle: "verkauft Zauberstäbe an der Tür", aussehen: {haut: "#ead1b8", haar: "#1f1a24", frisur: glatze, bart: true, hemd: "#1f2937", hose: "#111827"}}
+  nia: {name: "Nia Winter", rolle: "Lehrerin für Fliegen", aussehen: {haut: "#8d5a3a", haar: "#1f1a24", frisur: locken, hemd: "#dc2626", hose: "#1f2937"}}
+  jonte: {name: "Jonte Friedrichs", rolle: "Schüler, 9 Jahre", aussehen: {klein: true, haut: "#f1c9a5", haar: "#d8a441", frisur: kurz, hemd: "#22c55e", hose: "#1f2937"}}
+  grom: {name: "Grom", rolle: "Troll und Koch", aussehen: {troll: true, hut: koch, haut: "#8fae6b", haar: "#4a3527", frisur: glatze, hemd: "#ffffff", hose: "#4a3527"}}
+  linh: {name: "Linh Pham", rolle: "Hausmeisterin", aussehen: {haut: "#efc79c", haar: "#1f1a24", frisur: dutt, hemd: "#ea580c", hose: "#1e3a5f"}}
+  vater: {name: "Ein Mann mit falschem Bart", rolle: "Der Bart hängt an einem Ohr", aussehen: {haut: "#ead1b8", haar: "#e6c35c", frisur: kurz, bart: true, hemd: "#1f2937", hose: "#111827"}}
+  emil: {name: "Emil Brandt", rolle: "vom Amt für Magie", aussehen: {haut: "#f1cbaa", haar: "#8a6a4a", frisur: kurz, brille: true, hemd: "#ffffff", hose: "#39406b", jacke: "#475569"}}
+  eulalia: {name: "Eulalia", rolle: "Bibliothekarin", aussehen: {wesen: eule}}
+  mateo: {name: "Mateo Ruiz", rolle: "heute zum ersten Mal hier", aussehen: {haut: "#dba77b", haar: "#3a2430", frisur: locken, hemd: "#f59e0b", hose: "#374151"}}
+orte:
+  hof:
+    titel: "Der Hof von Krähenfels"
+    wann: "8 Uhr, die Krähen schlafen noch"
+    jahreszeit: herbst
+    start: [9, 9]
+    farben: {fassade: "#6f6a86"}
+    tiere:
+      - {art: katze, von: [3, 8], bis: [7, 8], name: "Die Schulkatze", text: "Sie war einmal eine Lehrerin. Oder umgekehrt. Niemand hat es aufgeschrieben."}
+    karte:
+      - "AXXXXggXXXXXXggXXXXA"
+      - "gEfEdggEfEEfEggEfEdg"
+      - "gggghggEfEdEEgggghgg"
+      - "gnggghggggghgggghggA"
+      - "Agggggh~~~~hgghggggg"
+      - "gggLggh~~~~hhhgggLgg"
+      - "gggggghhhhhhggggggig"
+      - "gAgggggggghggggngggg"
+      - "ggggggggghggggggggAg"
+      - "jjjjjggghhhggjjjjjjj"
+  bibliothek:
+    titel: "Die Bibliothek"
+    wann: "9 Uhr, bitte leise sein"
+    start: [9, 9]
+    farben: {wand: "#6b5b7f", mauer: "#2f2740", boden: "#a9764a"}
+    karte:
+      - "####################"
+      - "#WIWFWWIWWWIWWFWWIW#"
+      - "#RRRR.RRRR..RRRR.RR#"
+      - "#..................#"
+      - "#..RRRR......RRRR..#"
+      - "#..................#"
+      - "#.....tt....tt.....#"
+      - "#.....SS....SS...G.#"
+      - "#.P................#"
+      - "#..................#"
+      - "#########D##########"
+  kueche:
+    titel: "Die Trankküche"
+    wann: "12 Uhr, es blubbert"
+    start: [3, 8]
+    farben: {wand: "#5f7d74", mauer: "#26332f", boden: "#8c8697"}
+    karte:
+      - "##################"
+      - "#WIWWWFWWWFWWWIWW#"
+      - "#RR__Y______RRRR_#"
+      - "#________________#"
+      - "#___+_____+______#"
+      - "#______________t_#"
+      - "#__tt__________S_#"
+      - "#__________OO____#"
+      - "#________________#"
+      - "###D##############"
+  turm:
+    titel: "Oben auf dem Sternenturm"
+    wann: "21 Uhr, noch eine Stunde bis zum Fest"
+    licht: nacht
+    start: [2, 7]
+    farben: {boden: "#8c8697", fassade: "#5f5a78"}
+    karte:
+      - "88888888888888888888"
+      - "88888888888888888888"
+      - "zzzzzzzzzzzzzzzzzzzz"
+      - "ooL_____tttt_____Loo"
+      - "oo________________oo"
+      - "oo___Y________G___oo"
+      - "oo________________oo"
+      - "oo____________b___oo"
+      - "oo_L____________L_oo"
+      - "zzzzzzzzzzzzzzzzzzzz"
+personen:
+  - {id: wanda, name: "Dr. Wanda Rabenau", rolle: "Direktorin", ort: hof, steht: [9, 7], treff: [10, 7], blick: rechts, aussehen: {haut: "#f1c9a5", haar: "#4a2a4f", frisur: lang, hemd: "#4c1d95", hose: "#1f2937", hut: spitz}, nebenbei: ["„Früher hatten wir für jedes Buch einen Drachen als Wache“, sagt Dr. Rabenau. „Er konnte nur nicht lesen.“", "„Ein Passwort ist wie eine Zahnbürste“, sagt Dr. Rabenau. „Man teilt es mit niemandem.“"]}
+  - {id: besen, name: "Besen Nummer 7", rolle: "macht genau, was man sagt", ort: hof, steht: [14, 7], treff: [13, 7], blick: links, aussehen: {wesen: besen}, nebenbei: ["Der Besen kehrt einen Kreis. Dann kehrt er den Kreis noch einmal. Niemand hat „Stopp“ gesagt.", "„ICH KEHRE“, sagt der Besen. „ICH KEHRE IMMER. AUCH IM SCHLAF.“"]}
+  - {id: eulalia, name: "Eulalia", rolle: "Bibliothekarin", ort: bibliothek, steht: [10, 5], treff: [11, 5], blick: rechts, aussehen: {wesen: eule}, nebenbei: ["„Psst!“, ruft Eulalia. Es ist das lauteste „Psst“, das Sie je gehört haben.", "„Ich habe alle Bücher gelesen“, sagt Eulalia. „Bei dem über Mäuse habe ich Hunger bekommen.“"]}
+  - {id: gustav, name: "Graf Gustav", rolle: "Geist, wohnt hier seit 1612", ort: bibliothek, steht: [4, 8], treff: [5, 8], blick: rechts, aussehen: {wesen: geist}, nebenbei: ["„Zu meiner Zeit gab es nur ein Buch“, sagt Graf Gustav. „Man musste 90 Jahre warten, bis man an der Reihe war.“", "„Ich gehe durch jede Wand“, sagt Graf Gustav. „Nur nicht durch jedes Passwort.“"]}
+  - {id: hamid, name: "Hamid Karimi", rolle: "Lehrer für Zaubertränke", ort: kueche, steht: [8, 5], treff: [9, 5], blick: rechts, aussehen: {haut: "#d3a071", haar: "#2b2230", frisur: kurz, bart: true, brille: true, hemd: "#15803d", hose: "#2f3550", hut: spitz}, nebenbei: ["„Dieser Trank macht unsichtbar“, sagt Hamid. „Leider nur den Trank. Ich finde ihn nicht mehr.“", "„Nie zwei Tränke mischen!“, sagt Hamid. „Seitdem ist mein Bruder ein sehr netter Stuhl.“"]}
+  - {id: jonte, name: "Jonte Friedrichs", rolle: "Schüler, 9 Jahre", ort: kueche, steht: [13, 6], treff: [12, 6], blick: links, aussehen: {klein: true, haut: "#f1c9a5", haar: "#d8a441", frisur: kurz, hemd: "#22c55e", hose: "#1f2937"}, nebenbei: ["„Ich kann schon einen Löffel verschwinden lassen“, sagt Jonte. „Er liegt jetzt in meiner Tasche.“", "„Wenn ich groß bin, werde ich ein Drache“, sagt Jonte. „Oder Steuerberater.“"]}
+  - {id: nia, name: "Nia Winter", rolle: "Lehrerin für Fliegen", ort: turm, steht: [13, 6], treff: [12, 6], blick: links, aussehen: {haut: "#8d5a3a", haar: "#1f1a24", frisur: locken, hemd: "#dc2626", hose: "#1f2937"}, nebenbei: ["„Fliegen ist einfach“, sagt Nia. „Landen ist ein anderer Kurs.“", "„Bei Rot muss man auch in der Luft stehen bleiben“, sagt Nia. „Man fällt dann nur ein bisschen.“"]}
+  - {id: linh, name: "Linh Pham", rolle: "Hausmeisterin", ort: turm, steht: [7, 5], treff: [8, 5], blick: rechts, aussehen: {haut: "#efc79c", haar: "#1f1a24", frisur: dutt, hemd: "#ea580c", hose: "#1e3a5f"}, nebenbei: ["„Die Treppe bewegt sich gern“, sagt Linh. „Ich habe sie jetzt festgeschraubt. Sie ist beleidigt.“", "„Zaubern kann hier jeder“, sagt Linh. „Aber wer putzt danach?“"]}
+nebenaufgaben:
+  - id: lampe
+    von: gustav
+    titel: "Licht für einen Geist"
+    bitte: "„Ich sehe so schlecht“, seufzt Graf Gustav. „Ich bin 400 Jahre alt, das ist normal. Aber ohne meine Lupe lese ich nur jedes dritte Wort. Das Buch klingt sehr seltsam.“"
+    wartet: "„Ich habe die Lupe beim Globus benutzt“, sagt Graf Gustav. „Ich wollte sehen, ob ich noch auf der Karte bin.“"
+    ding: "Eine alte Lupe"
+    bild: lupe
+    bei: [16, 8]
+    fund: "Neben dem Globus liegt eine Lupe. Darauf steht: „G. v. K., 1612“. Bringen Sie sie Graf Gustav."
+    dank: "„Ah! Da steht ja ‚nicht füttern‘!“, ruft Graf Gustav. „Das erklärt den dicken Drachen im Keller.“"
+  - id: moehre
+    von: jonte
+    titel: "Die geheime Zutat"
+    bitte: "„Pssst“, sagt Jonte. „Mein Trank braucht eine Möhre. Ich hatte eine. Dann hat sie Beine bekommen. Das war mein erster Zauber, der funktioniert hat.“"
+    wartet: "„Sie ist nach rechts gelaufen, ganz schnell“, sagt Jonte."
+    ding: "Eine Möhre mit Beinen"
+    bild: moehre
+    bei: [15, 8]
+    fund: "In der Ecke steht eine Möhre mit zwei kleinen Beinen. Sie ist müde. Bringen Sie sie zu Jonte."
+    dank: "„Danke!“, sagt Jonte. Er sieht die Möhre lange an. „Jetzt kann ich sie nicht mehr kochen. Sie heißt Karl.“"
+  - id: stern
+    von: linh
+    an: nia
+    titel: "Ein Stern ist locker"
+    bitte: "„Ein Stern ist heruntergefallen, schon der dritte in dieser Woche“, sagt Linh. „Ich habe keine Leiter, die so lang ist. Bringen Sie ihn zu Nia? Sie fliegt später dort vorbei.“"
+    wartet: "„Nia steht rechts, bei ihrem Fahrrad“, sagt Linh. „Ja, sie kommt mit dem Rad zur Arbeit. Der Besen macht ihr Angst.“"
+    ding: "Ein lockerer Stern"
+    bild: stern
+    dank: "„Ach, der kleine Bär verliert immer seine Nase“, sagt Nia und steckt den Stern ein. „Ich klebe ihn heute Abend wieder an.“"
+entdeckungen:
+  - {ort: hof, bei: [8, 4], name: "Der Teich", text: "Im Teich sitzen elf Frösche. Einer trägt eine Krone und liest Zeitung. Er möchte nicht geküsst werden."}
+  - {ort: hof, bei: [18, 6], name: "Die Bank", text: "Auf der Bank steht: „Frisch gezaubert.“ Sie ist noch ein bisschen warm."}
+  - {ort: bibliothek, bei: [17, 7], name: "Der Globus", text: "Auf dem Globus fehlt ein Land. Darauf klebt ein Zettel: „Ausgeliehen bis Freitag.“"}
+  - {ort: bibliothek, bei: [2, 8], name: "Die Pflanze", text: "Die Pflanze heißt Horst. Sie wächst nur, wenn man ihr vorliest. Krimis mag sie am liebsten."}
+  - {ort: kueche, bei: [5, 2], name: "Der Papierberg", text: "Hier liegen die alten Rezepte: Trank, Trank_neu, Trank_final, Trank_final_2 und Trank_wirklich_final. In allen fehlt das Salz."}
+  - {ort: kueche, bei: [11, 7], name: "Die Pakete", text: "Auf dem Paket steht: „Vorsicht, Schwerkraft!“ Es schwebt trotzdem ein wenig."}
+  - {ort: turm, bei: [14, 7], name: "Nias Fahrrad", text: "Am Fahrrad hängt ein Schild: „Dieses Rad fliegt nicht. Ich habe es probiert.“"}
+  - {ort: turm, bei: [5, 5], name: "Der Zettelberg", text: "Lauter Wünsche an die Sterne. Der oberste: „Bitte ein Wort für alle Passwörter.“ Darunter hat ein Stern geschrieben: „Nein.“"}
+szenen:
+  - id: wolke
+    bei: wanda
+    uhr: "8:00"
+    auftrag: "Im Hof wartet Dr. Rabenau. Sie hält drei dicke Bücher und sieht müde aus. Gehen Sie zu ihr."
+    text: "„Hamid hat ‚Buch_neu‘. Nia hat ‚Buch_final‘. Und ich habe ‚Buch_final_2‘“, sagt Dr. Rabenau. „In jedem steht etwas anderes. Heute Abend brauchen wir **eins**. Was machen wir?“"
+    antworten:
+      - {punkte: 2, text: "Wir schreiben alle in einem einzigen Buch, zur gleichen Zeit.", wirkung: "Dr. Rabenau klatscht in die Hände. Die drei Bücher werden zu einem. Es niest einmal und schlägt sich auf. „Und Sie hüten es!“, sagt sie."}
+      - {punkte: 1, text: "Eine Person schreibt alles aus den drei Büchern ab.", wirkung: "„Das haben wir 1874 versucht“, sagt Dr. Rabenau. „Die Person ist noch nicht fertig.“ Sie nimmt dann doch lieber ein Buch für alle."}
+      - {punkte: 0, text: "Jeder schickt sein Buch an alle anderen, mit der Eule.", wirkung: "Drei Eulen fliegen los. Zwölf kommen zurück. Jetzt gibt es auch noch „Buch_final_2_Kopie“. Eine Eule hat es gelesen und weint."}
+    tipp: "Was ist das Problem mit vielen Versionen? Schauen Sie in Abschnitt 1 das Bild mit den drei Personen an."
+    merke: "Ein gemeinsames Dokument ist besser als viele Kopien: Alle sehen immer den neuesten Text."
+    satz: "Wollen wir zusammen in einem Dokument schreiben?"
+  - id: erste
+    bei: eulalia
+    uhr: "9:00"
+    auftrag: "Das Buch liegt jetzt in der Bibliothek. Vor der Tür stehen schon die ersten Gäste. Sprechen Sie mit Eulalia."
+    text: "„Uhuuu“, sagt Eulalia. „Alle wollen an das Buch. Die Regel ist alt und gut: **Jeder bekommt genau so viel, wie er braucht. Nicht mehr.** Ich passe auf. Mit beiden Augen und einer Brille.“"
+    art: freigeben
+    kulisse: bibliothek
+    buch: "Das Große Zauberbuch"
+    frage: "Fünf Gäste kommen nacheinander. Hören Sie gut zu: Was will die Person tun? Geben Sie ihr genau die richtige Rolle."
+    gaeste:
+      - {wer: gustav, rolle: lesen, sagt: "„Ich möchte jeden Abend ein Kapitel lesen. Schreiben kann ich nicht: Die Feder fällt immer durch meine Hand.“", darum: "Er will nur lesen. Dafür reicht Betrachter."}
+      - {wer: hamid, rolle: bearbeiten, sagt: "„Ich schreibe das Kapitel über Zaubertränke. 40 Seiten. Vielleicht 41, wenn nichts explodiert.“", darum: "Er schreibt selbst am Text. Das können nur Mitbearbeiter."}
+      - {wer: lieselotte, rolle: kommentieren, sagt: "„Ich finde jeden Fehler, mein Kind. Aber ändern will ich nichts. Ich schreibe nur kleine Zettel an den Rand.“", darum: "Zettel am Rand sind Kommentare. Der Text bleibt, wie er ist."}
+      - {wer: schatten, rolle: kein, sagt: "„Guten Tag! Ich brauche nur kurz die Seite mit den Namen und Adressen. Für ein tolles Angebot. Heute 90 Prozent!“", darum: "Er gehört nicht dazu, und Adressen gehen ihn nichts an. Auch „nur lesen“ ist hier zu viel."}
+      - {wer: nia, rolle: bearbeiten, sagt: "„Ich schreibe das Kapitel über das Fliegen. Hamid und ich arbeiten gleichzeitig, dann sind wir vor dem Mittagessen fertig.“", darum: "Sie schreibt mit. Mehrere Mitbearbeiter können gleichzeitig arbeiten."}
+    fertig: "Zwei Federn schreiben gleichzeitig, eine rote und eine blaue. Eulalia rückt ihre Brille gerade. „Sehr ordentlich. Uhuuu.“"
+    wirkung:
+      - "Im Buch sind große Tintenflecken. Eulalia legt ein Taschentuch darauf. Es ist auch schon blau."
+      - "Ein paar Flecken gibt es, aber das Buch lebt noch. „Für den ersten Tag gut“, sagt Eulalia."
+      - "Keine einzige falsche Feder! Eulalia dreht vor Freude den Kopf einmal ganz herum."
+    tipp: "Wer darf was? Schauen Sie sich das Bild mit den drei Rollen in Abschnitt 4 an."
+    merke: "Lesen: Betrachter. Zettel am Rand: Kommentator. Selbst schreiben: Mitbearbeiter. Fremde: kein Zugriff."
+    satz: "Welche Rolle brauchen Sie?"
+  - id: kabel
+    bei: gustav
+    uhr: "10:30"
+    auftrag: "Graf Gustav sieht das neue Buch und versteht die Wörter nicht. Helfen Sie ihm."
+    text: "„Cloud? Tab? Browser?“, fragt Graf Gustav. „Zu meiner Zeit gab es nur: Buch, Kerze, Pest. Können Sie mir das erklären? Ich habe viel Zeit.“"
+    art: verbinden
+    frage: "Welches Wort gehört zu welcher Erklärung? Verbinden Sie die Paare, dann wird es hell in seinem Kopf."
+    paare:
+      - ["Browser", "Programm für Internetseiten"]
+      - ["Tab", "eine offene Seite im Browser"]
+      - ["Cloud", "Dateien auf Computern im Internet"]
+      - ["Vorschlag", "farbige Änderung zum Annehmen"]
+      - ["Versionsverlauf", "Liste mit allen früheren Fassungen"]
+    fertig: "Es wird hell. Graf Gustav leuchtet jetzt von innen. „Die Wolke ist also nur ein Schrank, der woanders steht!“, ruft er."
+    wirkung:
+      - "Es hat viel gefunkt. Graf Gustav hat jetzt Locken. Er war 400 Jahre lang glatt."
+      - "Ein paar Funken, aber er hat es verstanden. „Und wo ist die Kerze?“, fragt er."
+      - "„Endlich erklärt es mir jemand richtig“, sagt Graf Gustav. Er verbeugt sich und fällt durch den Tisch."
+    tipp: "Lesen Sie die Wörter noch einmal in Abschnitt 1 und Abschnitt 5."
+    merke: "„In der Cloud“ heißt: Die Datei liegt auf Computern im Internet. Sie öffnen sie von jedem Gerät."
+    satz: "Können Sie mir dieses Wort bitte erklären?"
+  - id: zweite
+    bei: hamid
+    uhr: "12:00"
+    auftrag: "In der Trankküche liegt das Rezeptbuch. Hier geht es wilder zu. Hamid braucht Ihre Hilfe."
+    text: "„Heute wollen sechs Leute an die Rezepte“, sagt Hamid. „Achtung: Manche verlangen mehr, als sie brauchen. Und einer riecht nach Kleber. Hören Sie genau hin!“"
+    art: freigeben
+    kulisse: kueche
+    buch: "Rezepte der Trankküche"
+    frage: "Es zählt nicht, was die Leute fordern. Es zählt, was sie wirklich tun wollen. Welche Rolle reicht?"
+    gaeste:
+      - {wer: jonte, rolle: kommentieren, sagt: "„Ich will Erdbeere vorschlagen statt Kröte! Herr Karimi soll das dann annehmen oder ablehnen. Bitte annehmen!“", darum: "Kommentatoren dürfen auch Vorschläge machen. Hamid entscheidet dann mit dem Häkchen oder dem X."}
+      - {wer: grom, rolle: lesen, sagt: "„Grom kocht nach Buch. Grom muss wissen, was reinkommt. Grom schreibt nicht. Grom hat Teig an den Fingern.“", darum: "Er liest nur die Rezepte. Betrachter reicht."}
+      - {wer: vater, rolle: kein, sagt: "„Ich bin der Vater von, äh, allen Schülern. Es ist sehr dringend! Schicken Sie mir schnell den Link. Zum Schreiben, bitte.“", darum: "Eilig, geheimnisvoll und fremd: Das ist Herr Schatten mit Bart. Fragen Sie immer erst nach, bevor Sie etwas teilen."}
+      - {wer: linh, rolle: bearbeiten, sagt: "„Hinten im Buch ist die Liste der Vorräte. Ich trage jeden Tag ein, was fehlt. Heute: Kröten. Gott sei Dank.“", darum: "Sie trägt selbst etwas ein. Dafür braucht sie Mitbearbeiter."}
+      - {wer: gustav, rolle: lesen, sagt: "„Ich war 1650 hier Koch. Geben Sie mir also alle Rechte! Ich will nur sehen, ob mein Keksrezept noch drinsteht.“", darum: "Er fordert viel, will aber nur nachsehen. Betrachter reicht."}
+      - {wer: lieselotte, rolle: kommentieren, sagt: "„Als Mitbearbeiterin wäre ich sehr wichtig! Aber eigentlich möchte ich Hamid nur Fragen an den Rand schreiben.“", darum: "Fragen am Rand sind Kommentare. Wichtig ist sie trotzdem."}
+    zurueck:
+      frage: "Oje! Eine Katze ist über die Feder gelaufen. Jetzt steht im ganzen Buch nur noch „Keks“. Welche Version stellen Sie wieder her?"
+      versionen:
+        - {zeit: "13:20", was: "Jonte lacht und schreibt „Keks!“ dazu."}
+        - {zeit: "13:15", was: "Die Katze: Alle Wörter heißen jetzt „Keks“."}
+        - {zeit: "13:05", was: "Linh trägt „12 Eier“ ein. Alle Rezepte sind da.", gut: true}
+        - {zeit: "9:40", was: "Hamid schreibt die ersten drei Rezepte."}
+      darum: "13:05 Uhr ist die letzte gute Fassung. Bei 9:40 Uhr fehlen viele Rezepte. Um 13:15 Uhr war schon alles „Keks“."
+    fertig: "Die Rezepte sind wieder da. Die Katze sitzt daneben und tut so, als könnte sie nicht schreiben."
+    wirkung:
+      - "Der Trank im Kessel wird grün, dann lila. Dann sagt er „Guten Tag“. Hamid macht den Deckel zu."
+      - "Der Trank ist fast richtig. Er schmeckt nur montags nach Fisch."
+      - "Der Trank glänzt golden. „Perfekt!“, ruft Hamid. „Und niemand ist ein Stuhl geworden!“"
+    tipp: "Wer darf vorschlagen? Und wo findet man alte Fassungen? Lesen Sie Abschnitt 4 und Abschnitt 5."
+    merke: "Geben Sie die kleinste Rolle, die reicht. Geht etwas schief, stellen Sie die letzte gute Version wieder her."
+    satz: "Im Versionsverlauf ist die alte Fassung noch da."
+  - id: fehler
+    bei: jonte
+    uhr: "14:00"
+    auftrag: "Jonte schaut in das Buch und kichert. Er hat etwas gefunden. Gehen Sie zu ihm."
+    text: "„In Nias Text steht: ‚Beim Fliegen muss man immer die Augen schließen‘“, sagt Jonte. „Da muss doch ‚öffnen‘ stehen! Nia ist gerade in der Luft. Was machen wir mit ihrem Satz?“"
+    antworten:
+      - {punkte: 2, text: "Wir machen einen Vorschlag. Nia nimmt ihn an oder lehnt ihn ab.", wirkung: "Das neue Wort erscheint in Grün. Nach fünf Minuten kommt Nias Häkchen. Dazu schreibt sie: „Danke! Das erklärt den Baum.“"}
+      - {punkte: 1, text: "Wir schreiben einen Kommentar: „Der Satz ist komisch.“", wirkung: "Nia liest: „Der Satz ist komisch.“ Sie findet ihn lustig und lässt ihn so. Ein genauer Vorschlag hätte mehr geholfen."}
+      - {punkte: 0, text: "Wir löschen den ganzen Satz. Dann ist der Fehler weg.", wirkung: "Der Satz ist weg. Jetzt steht im Buch gar nichts mehr über Augen. Am Nachmittag fliegen drei Schüler in den Teich. Die Frösche sind empört."}
+    tipp: "Kommentar oder Vorschlag? Der Unterschied steht in Abschnitt 5."
+    merke: "Einen Fehler im Text einer anderen Person verbessern Sie am besten als Vorschlag. Sie entscheidet dann selbst."
+    satz: "Ich habe dir einen Vorschlag gemacht. Passt das so?"
+  - id: besen
+    bei: besen
+    uhr: "16:00"
+    auftrag: "Das Programm für das Fest muss gedruckt werden. Im Hof wartet der Besen. Er macht alles, was man sagt. Wirklich alles."
+    text: "„ICH HELFE“, sagt der Besen. „HIER IST DAS PROGRAMM ALS WORD-DATEI. DREI LEUTE SOLLEN ES NOCH GEMEINSAM VERBESSERN. DIE DRUCKEREI WILL EIN PDF. WAS IST EIN PDF? EGAL. BITTE BEFEHLE.“"
+    art: programm
+    fuehrt: "der Besen"
+    frage: "Aus der Word-Datei soll ein gemeinsames Google-Dokument werden und am Ende ein PDF. Legen Sie die Befehle in die richtige Reihenfolge."
+    schritte:
+      - {text: "Word-Datei in Google Drive hochladen", tut: "Der Besen wirft die Datei in die Wolke. Sie bleibt oben."}
+      - {text: "Die Datei mit Doppelklick öffnen", tut: "Neben dem Namen steht noch „.DOCX“.", zufrueh: "Welche Datei? In Google Drive ist noch nichts. Der Besen öffnet das Fenster. Es zieht."}
+      - {text: "Datei → Als Google Docs speichern", tut: "Jetzt gibt es eine Kopie als Google-Dokument.", zufrueh: "Die Datei ist noch nicht offen. Der Besen speichert eine Tür."}
+      - {text: "Mit den drei Leuten teilen", tut: "Drei Federn schreiben gleichzeitig.", zufrueh: "Das Google-Dokument gibt es noch nicht. Der Besen teilt sein Butterbrot in drei Teile."}
+      - {text: "Alle Vorschläge annehmen oder ablehnen", tut: "Der Text ist sauber und fertig.", zufrueh: "Es gibt noch keine Vorschläge. Der Besen lehnt vorsichtshalber den Teich ab."}
+      - {text: "Datei → Herunterladen → PDF-Dokument", tut: "Das PDF ist da. Es sieht überall gleich aus.", zufrueh: "Der Text ist noch nicht fertig. Die Druckerei druckt 200 Programme mit der Überschrift „Hier fehlt was“."}
+    fallen:
+      - {text: "Auf „Speichern“ klicken, zur Sicherheit", panne: "Den Knopf gibt es nicht. Google Docs speichert allein. Der Besen sucht den Knopf seit einer Stunde, auch im Teich."}
+      - {text: "Das Dokument allen im Internet zum Bearbeiten freigeben", panne: "Der Besen gibt es allen frei. Wirklich allen. Jemand aus Brasilien schreibt „Oi!“ dazu, und Herr Schatten macht Werbung auf Seite 1."}
+    fertig: "Das Programm ist gedruckt. „ICH WEISS JETZT, WAS EIN PDF IST“, sagt der Besen. „EIN BLATT, DAS SICH NICHT MEHR BEWEGT.“"
+    wirkung:
+      - "Der Besen dreht sich im Kreis und kehrt die Programme in den Teich. Die Frösche wissen jetzt, wann das Fest beginnt."
+      - "Es hat ein paar Versuche gebraucht. „DAS MACHT NICHTS“, sagt der Besen. „ICH WERDE NIE MÜDE.“ Das klingt fast wie eine Drohung."
+      - "Perfekte Befehle! Der Besen macht vor Glück einen Handstand. Bei ihm sieht das fast genauso aus."
+    tipp: "Wie wird aus Word ein Google-Dokument und dann ein PDF? Lesen Sie Abschnitt 6."
+    merke: "Hochladen, öffnen, als Google Docs speichern, teilen, Vorschläge prüfen, als PDF herunterladen."
+    satz: "Ich schicke Ihnen den Text als PDF."
+  - id: link
+    bei: linh
+    uhr: "20:00"
+    auftrag: "Auf dem Sternenturm steckt Linh in einer schwierigen Frage. Es geht um einen Link."
+    text: "„Die Gästeliste soll jeder von uns ergänzen“, sagt Linh. „Darin stehen Namen und Telefonnummern. Jemand hat gesagt: Stell den Link auf **Jeder, der über den Link verfügt**, und häng ihn ans Schwarze Brett. Das geht schnell. Soll ich?“"
+    antworten:
+      - {punkte: 2, text: "Lieber nicht. Teilen Sie die Liste nur mit den E-Mail-Adressen unserer Kollegen.", wirkung: "„Fünf Adressen, das schaffe ich“, sagt Linh. Unten am Tor steht Herr Schatten mit einem Fernglas. Er packt es enttäuscht wieder ein."}
+      - {punkte: 1, text: "Ja, aber nehmen Sie den Link heute Abend wieder weg.", wirkung: "Linh hängt den Link für eine Stunde auf. In dieser Stunde bekommt Dr. Rabenau 14 Anrufe wegen Zauberstäben."}
+      - {punkte: 0, text: "Ja, nur unsere Leute schauen auf das Schwarze Brett.", wirkung: "Das dachte Linh auch. Um 20:15 Uhr hat die Gästeliste 3.000 Namen. Einer davon ist „Prinz von Überweisung“."}
+    tipp: "Wer kann eine Datei mit so einem Link öffnen? Lesen Sie Abschnitt 4."
+    merke: "Mit „Jeder, der über den Link verfügt“ kommt wirklich jeder hinein. Listen mit Telefonnummern teilen Sie nur mit einzelnen Personen."
+    satz: "Ich gebe die Liste nur für bestimmte Personen frei."
+  - id: dritte
+    bei: nia
+    uhr: "21:00"
+    auftrag: "Noch eine Stunde! Jetzt geht es um den ganzen Ordner für das Fest. Nia hat ihn dabei. Das wird die schwerste Runde."
+    text: "„In diesem Ordner liegt alles: Programm, Einladung, Kuchenliste, Gästeliste“, sagt Nia. „Was Sie für den Ordner geben, gilt für **jede Datei darin**. Und alle haben gute Gründe. Zumindest sagen sie das.“"
+    art: freigeben
+    kulisse: turm
+    buch: "Ordner: Abschlussfest"
+    frage: "Sieben Gäste, ein Ordner. Welche Rolle bekommt jede Person für den ganzen Ordner?"
+    gaeste:
+      - {wer: emil, rolle: kommentieren, sagt: "„Brandt, Amt für Magie. Ich ändere nichts, das ist verboten. Meine Fragen stehen dann neben dem Text, mit Paragraf.“", darum: "Er schreibt Fragen an den Rand und ändert nichts: Kommentator."}
+      - {wer: hamid, rolle: bearbeiten, sagt: "„Ich lege noch drei Dateien in den Ordner: Getränke, Musik und den Plan für den Notfall. Den brauchen wir immer.“", darum: "Nur Mitbearbeiter können neue Dateien in den Ordner legen."}
+      - {wer: mateo, rolle: kein, sagt: "„Ich bin heute das erste Mal hier und kenne noch niemanden. In der Gästeliste stehen doch Telefonnummern? Ich lese sie nur!“", darum: "Er ist nett, aber die Nummern gehören anderen Leuten. Auch wer nur liest, kennt sie danach. Er kann die Gäste beim Fest selbst fragen."}
+      - {wer: grom, rolle: lesen, sagt: "„Grom liest Programm und Plan. Nur Kuchenliste, da schreibt Grom rein. Die ist eine einzelne Datei.“", darum: "Für den Ordner reicht Betrachter. Die Kuchenliste teilen Sie extra mit ihm, als Mitbearbeiter. Für eine Datei darf man mehr geben als für den Ordner."}
+      - {wer: eulalia, rolle: kommentieren, sagt: "„Ich lese alles vor dem Druck, uhuuu. Falsche Wörter ändere ich nicht selbst. Ich schlage die richtigen vor.“", darum: "Vorschlagen kann man auch als Kommentator. Mitbearbeiter wäre zu viel."}
+      - {wer: jonte, rolle: bearbeiten, sagt: "„Ich schreibe die Einladung! Gestern konnte ich im Rezeptbuch nur vorschlagen. Aber das hier ist mein eigener Text.“", darum: "Er schreibt den Text selbst. Die Rolle hängt von der Aufgabe ab, nicht vom Alter."}
+      - {wer: lieselotte, rolle: lesen, sagt: "„Geben Sie mir ruhig das Größte, das Sie haben! Ich möchte nur wissen, wann es Kuchen gibt.“", darum: "Sie will nur nachsehen. Betrachter reicht. Kuchen gibt es um 22:30 Uhr."}
+    zurueck:
+      frage: "Die Einladung muss sofort in den Druck. In der neuesten Fassung fehlt plötzlich das Datum! Welche Version hat alles?"
+      versionen:
+        - {zeit: "21:10", was: "Jonte malt einen Drachen. Dabei verschwindet das Datum."}
+        - {zeit: "20:40", was: "Datum und Uhrzeit stimmen. „Turm“ ist noch mit zwei m geschrieben.", gut: true}
+        - {zeit: "20:30", was: "Das Datum stimmt jetzt. Die Uhrzeit fehlt noch."}
+        - {zeit: "20:15", was: "Uhrzeit und Datum sind da. Das Datum ist vom letzten Jahr."}
+      darum: "Bei 20:40 Uhr ist alles Wichtige da. Den kleinen Tippfehler verbessern Sie in einer Minute. Die anderen Fassungen haben ein falsches Datum, kein Datum oder keine Uhrzeit."
+    fertig: "Die Einladung fliegt aus der Druckerei. 200 kleine Papiervögel verlassen den Turm. Unten geht das Licht an: Das Fest beginnt!"
+    wirkung:
+      - "Der Ordner macht „puff“. Die Kuchenliste ist jetzt eine Gästeliste. 30 Torten sitzen auf Stühlen und warten."
+      - "Fast alles klappt. Nur Emil Brandt sucht noch seinen Paragrafen."
+      - "Alles stimmt! Über dem Turm schreiben die Sterne: „Danke“. Einer fehlt noch, man liest „Dan e“."
+    tipp: "Was gilt für einen Ordner? Lesen Sie Abschnitt 4 und Abschnitt 5 noch einmal."
+    merke: "Die Rolle für einen Ordner gilt für alle Dateien darin. Teilen Sie lieber nur die eine Datei, die jemand braucht."
+    satz: "Sie brauchen nur diese eine Datei, richtig?"
+  - id: abmelden
+    bei: wanda
+    ort: turm
+    uhr: "22:00"
+    auftrag: "Dr. Rabenau kommt auf den Turm. In der Hand hat sie eine Glaskugel. Es ist noch eine Sache zu tun."
+    plaetze: {wanda: [10, 5]}
+    treff: [11, 5]
+    text: "„Das hier ist die Glaskugel aus der Bibliothek, die benutzen alle“, sagt Dr. Rabenau. „Sie waren heute damit in Ihrem Konto. Ihre Schicht ist jetzt vorbei. Was machen Sie noch?“"
+    antworten:
+      - {punkte: 2, text: "Ich melde mich ab. Erst danach gebe ich die Kugel zurück.", wirkung: "Die Kugel wird dunkel. „So muss es sein“, sagt Dr. Rabenau. „Und jetzt: Kuchen!“ Unten jubelt Lieselotte."}
+      - {punkte: 1, text: "Ich schließe den Tab. Dann sieht man nichts mehr.", wirkung: "„Fast“, sagt Dr. Rabenau. Sie tippt auf die Kugel, und Ihre Dateien sind sofort wieder da. Sogar das Gedicht über den Troll."}
+      - {punkte: 0, text: "Nichts. Morgen brauche ich das Konto ja wieder.", wirkung: "Am nächsten Morgen kennt die ganze Schule Ihre Einkaufsliste. Drei Leute fragen, warum Sie neun Kürbisse brauchen."}
+    tipp: "Was tun Sie am Ende an einem fremden Gerät? Lesen Sie die Warnung in Abschnitt 2."
+    merke: "An einem fremden Gerät melden Sie sich am Ende ab. Den Tab zu schließen, reicht nicht."
+    satz: "Einen Moment, ich melde mich noch ab."

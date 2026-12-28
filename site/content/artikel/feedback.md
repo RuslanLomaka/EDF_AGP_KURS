@@ -139,6 +139,8 @@ Viele Missverständnisse entstehen, weil die eine Person auf der Sach-Seite spri
 - **Auch das Gute sagen:** echt, konkret und nicht nur als „Verpackung“ für Kritik.
 - **Ruhig bleiben, auch mit dem Körper:** freundlich schauen, ruhig sprechen, Abstand halten. Mehr dazu in der Lektion [Körpersprache im Job](/artikel/koerpersprache/#signale).
 
+Schreiben Sie Feedback in ein gemeinsames Dokument? Dann passt ein freundlicher Kommentar oder ein Vorschlag am Rand. Wie das geht, steht in der Lektion [Gemeinsam arbeiten mit Google Docs](/edv-kurs/google-docs/#zusammen).
+
 ## Feedback in drei Schritten {#drei-schritte}
 
 <p class="bild"><img src="/artikel/bilder/feedback-drei-schritte.svg" alt="Feedback in drei Schritten. 1, Beobachtung – Was habe ich gesehen? „Du warst heute 20 Minuten zu spät.“ 2, Wirkung – Was hat das bewirkt? „Ich war allein an der Kasse.“ 3, Wunsch – Was wünsche ich mir? „Sag mir bitte vorher Bescheid.“ Dann fragen: „Wie siehst du das?“" width="400" height="400"></p>

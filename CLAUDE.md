@@ -306,7 +306,9 @@ runs it, `abenteuer-bilder.js` draws, `abenteuer-spiele.js` holds the tasks betw
   collective bargaining, each harder, collect the demands, wire the strike lights, three talks, side quests, epilogue),
   `feedback` (medium to hard: a restaurant on the sea floor whose boss is a shouting octopus; three angry messages, each harder, are cooked into fair feedback, collect the
   ingredients, wire the four ears, three talks, side quests, epilogue), `mutterschutz-und-elternzeit` (medium to hard: an airport where storks are the pilots and
-  carry papers, not babies; three flight plans with deadlines in the right order, each harder, catch what is forbidden in pregnancy, wire who pays, three talks, side quests, epilogue).
+  carry papers, not babies; three flight plans with deadlines in the right order, each harder, catch what is forbidden in pregnancy, wire who pays, three talks, side quests, epilogue),
+  `google-docs` (medium to hard: a school of magic where everybody writes in one enchanted book; the learner is its keeper and shares it in three rounds, each harder, turns back broken versions,
+  commands a literal broom, wires the words, four talks, side quests, epilogue).
 
 How it is written: a ` ```abenteuer ` block holds one line,
 `datei: <slug>.abenteuer.yaml`; the file next to the article holds the content, `abenteuer_html` in `build.py` checks it.
@@ -393,6 +395,10 @@ How it is written: a ` ```abenteuer ` block holds one line,
   (`sagt` = the answer, `was`: sach, selbst, beziehung or appell, `darum`): with which of the four ears it was heard; `fertig`: the last text. `kulisse`: kueche, riff, muschel. Fire and steam show how
   hot it still is. Every part marked wrongly counts; one mistake still gives two points, two or three give one. Rules are tested in `assets/kochen.test.js`. Map tiles of the sea floor: `°` porthole,
   `ψ` coral, `ƒ` seaweed, `µ` stove, `ø` round table, `¶` giant shell; `jahreszeit: meer` makes `g` sand, `wetter: blasen` lets bubbles rise; `tiere` also has a `fisch`; `hut: koch`.
+- `art: freigeben` (`abenteuer-freigeben.js`): sharing a book (or any file). 4 to 9 `gaeste` (`wer` from `team`, all different, `sagt`, `rolle`, `darum`) come one after the other; the learner gives each the
+  smallest role that is enough: kein, lesen, kommentieren or bearbeiten (at least three of them must occur). `buch` is the title on the book. Optional `zurueck` (`frage`, 3 to 5 `versionen` with `zeit` and `was`,
+  newest first, one `gut: true`, `darum`): which older version to restore. `fertig`: the last text; `kulisse`: bibliothek, kueche, turm. One mistake still gives two points, two or three give one. Rules are
+  tested in `assets/freigeben.test.js`.
 - `ende.enden`: several endings (`titel`, `text`, `tipp`, `szene` + `punkte`, `geholfen` = side quests); the first that fits is shown,
   the last one has no condition.
 - `nebenaufgaben`: side quests (blue "?" over a person): somebody who is not the person of the scene asks for help, a thing is found or carried, thanks.
@@ -402,7 +408,7 @@ How it is written: a ` ```abenteuer ` block holds one line,
   outside a scene), `stufen` (levels from `ab` points), `entdeckungen` (hidden jokes and facts to tap;
   they only sparkle briefly, on purpose: finding them is part of the fun, so no hints or markers).
 - `ende`: the texts of the last screen (`titel`, `ort`, `alle`). Rain, snow and leaves fall only outdoors. `klein: true` in
-  `aussehen` draws a child, `hut` a helmet, pointed hat, crown, captain's or cowboy hat (`cowboy`), `troll: true` a troll; `wesen` a dragon, ghost (`farbe: rosa` for a pink one), will-o'-the-wisp, meadow people (`schnecke`, `ameise`, `grille`, `wespe`, `marienkaefer`, `muecke`), sea people (`krake`, `hai`, `krabbe`), robot, yeti, stork (`storch`) or parrot (`papagei`).
+  `aussehen` draws a child, `hut` a helmet, pointed hat, crown, captain's or cowboy hat (`cowboy`), `troll: true` a troll; `wesen` a dragon, ghost (`farbe: rosa` for a pink one), will-o'-the-wisp, meadow people (`schnecke`, `ameise`, `grille`, `wespe`, `marienkaefer`, `muecke`), sea people (`krake`, `hai`, `krabbe`), robot, yeti, stork (`storch`), owl (`eule`), broom (`besen`) or parrot (`papagei`).
 - `szenen`: one talk each, with `uhr`, `auftrag`, `text`, three `antworten` worth 2, 1 and 0 points, each with a
   `wirkung`; `tipp` after a weak answer, `merke` (the rule), `satz` (the phrase the learner collects), optional `weiter`,
   `plaetze`, `treff`, `knopf`, `laune`. `{name}`, `{vorname}`, `{anrede}` stand for the chosen figure.

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Zwei Wege zum Teilen. Links: mit einzelnen Personen. Zwei Personen stehen auf der Liste und kommen durch die Tür, eine fremde Person nicht. Rechts: Jeder, der über den Link verfügt. Die Tür ist offen, auch die fremde Person kommt hinein. Unten steht: Private Daten nie mit offenem Link.</title>
+<defs>
+<g id="p"><circle cx="0" cy="-20" r="9"/><path d="M-13 14 V0 a13 11 0 0 1 26 0 V14 Z"/></g>
+</defs>
+<rect width="400" height="400" fill="#ffffff"/>
+<text x="200" y="32" font-size="22" fill="#1f4e79" text-anchor="middle" font-weight="700">Wer kommt hinein?</text>
+<rect x="8" y="48" width="188" height="282" rx="12" fill="#eef7f0" stroke="#1c7a3d" stroke-width="2"/>
+<rect x="204" y="48" width="188" height="282" rx="12" fill="#fdf0ee" stroke="#b3261e" stroke-width="2"/>
+<g font-size="16" font-weight="700" text-anchor="middle" fill="#1d232b">
+<text x="102" y="74">Einzelne Personen</text>
+<text x="298" y="74">Jeder mit dem Link</text>
+</g>
+<rect x="24" y="90" width="74" height="96" rx="4" fill="#fff" stroke="#1d232b" stroke-width="2"/>
+<text x="61" y="110" font-size="15" text-anchor="middle" font-weight="700">Liste</text>
+<g font-size="15"><text x="32" y="138">✓ Ana</text><text x="32" y="162">✓ Tom</text></g>
+<g stroke="#1d232b" stroke-width="2.5">
+<rect x="116" y="90" width="58" height="96" fill="#fff"/>
+<rect x="116" y="90" width="58" height="96" fill="#a8703f"/>
+<circle cx="164" cy="140" r="3.5" fill="#ffd34d"/>
+<rect x="268" y="90" width="58" height="96" fill="#fff8dc"/>
+<path d="M268 90 L238 102 V198 L268 186 Z" fill="#a8703f"/>
+</g>
+<g stroke="#1d232b" stroke-width="2">
+<use href="#p" x="42" y="252" fill="#2f7fd6"/><use href="#p" x="84" y="252" fill="#2e9e5b"/><use href="#p" x="162" y="252" fill="#a3a9ba"/>
+<use href="#p" x="238" y="252" fill="#2f7fd6"/><use href="#p" x="284" y="252" fill="#2e9e5b"/><use href="#p" x="358" y="252" fill="#a3a9ba"/>
+</g>
+<g font-size="15" text-anchor="middle" fill="#1d232b">
+<text x="42" y="286">Ana</text><text x="84" y="286">Tom</text><text x="158" y="286">fremd</text>
+<text x="238" y="286">Ana</text><text x="284" y="286">Tom</text><text x="354" y="286">fremd</text>
+</g>
+<g stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g stroke="#1c7a3d"><path d="M34 304 l6 7 12 -13"/><path d="M76 304 l6 7 12 -13"/><path d="M230 304 l6 7 12 -13"/><path d="M276 304 l6 7 12 -13"/></g>
+<path stroke="#b3261e" d="M152 298 l13 13 M165 298 l-13 13"/><path stroke="#b3261e" d="M346 304 l6 7 12 -13"/>
+</g>
+<rect x="8" y="342" width="384" height="48" rx="10" fill="#fff4cf" stroke="#d99a00" stroke-width="2"/>
+<text x="200" y="372" font-size="17" font-weight="700" text-anchor="middle" fill="#1d232b">Private Daten nie mit offenem Link!</text>
+</svg>

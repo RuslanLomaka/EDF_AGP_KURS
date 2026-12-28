@@ -260,6 +260,8 @@ Viele Firmen lassen Bewerbungen zuerst von einem **Computerprogramm** [Com·**pu
 - **Einfache Form:** eine ruhige Schrift wie Arial, keine bunten Hintergründe, keine kleinen Bilder.
 - **Name und Telefon normal in den Text,** nicht in die [Kopfzeile]{#t-kopfzeile .plus art="wissen" text="Die Kopfzeile ist in Word der graue Bereich ganz oben auf der Seite. Manche Programme lesen ihn nicht. Dann hat die Firma einen tollen Lebenslauf und keine Telefonnummer."} von Word.
 
+Soll jemand Ihren Lebenslauf prüfen? In der Lektion [Gemeinsam arbeiten mit Google Docs](/edv-kurs/google-docs/#teilen) sehen Sie, wie die Person Vorschläge macht und nichts direkt ändert.
+
 Am Ende speichern Sie den Lebenslauf als **PDF**. Wie das geht und wie Sie ihn verschicken, lernen Sie in der Lektion [Bewerbung per E-Mail](/edv-kurs/bewerbung-per-e-mail/#pdf). Das Anschreiben dazu üben Sie in [Bewerbung auf Knopfdruck](/edv-kurs/bewerbung-auf-knopfdruck/#eigener-text).
 
 ## Für jede Stelle ein bisschen anders {#anpassen}

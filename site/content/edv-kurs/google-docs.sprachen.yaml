@@ -1,0 +1,186 @@
+# Translations of google-docs.md, made by computer. The German text is the original.
+# kurz: one line per point of "Kurz gesagt". plus: the tips with a star. spiel: per scene of the game [task, rule, phrase].
+uk:
+  kurz:
+    - "Word — це здебільшого програма на вашому комп'ютері. Google Docs працює в браузері, а файл лежить в інтернеті. Ви відкриваєте його на комп'ютері й на телефоні."
+    - "Кілька людей пишуть одночасно в одному документі. Нікому не треба пересилати файли туди й назад."
+    - "Коли ви даєте доступ, кожна людина отримує саме ту роль, яка їй потрібна: читач, коментатор або редактор."
+    - "Щось пішло не так? В історії версій ви повернете попередній варіант."
+    - "Приватним даним не місце у спільних файлах. На чужому пристрої наприкінці вийдіть з облікового запису."
+  plus:
+    t-cloud: "Хмара зовсім не на небі. Вона стоїть на землі, у великих залах, повних комп'ютерів. Ці зали треба сильно охолоджувати, інакше комп'ютерам стане занадто жарко."
+    t-speichern: "Угорі біля назви коротко видно «Wird gespeichert …» (зберігається), а потім «In Drive gespeichert» (збережено). Дочекайтеся цього напису, перш ніж закрити вкладку, особливо при повільному інтернеті."
+    t-tier: "Хто заходить за посиланням без входу в обліковий запис, той у Google зветься, наприклад, «Анонімний єнот». Якщо на курсі якийсь єнот пише гарні коментарі, хай сміливо зізнається."
+    t-pdf: "Відкрийте PDF ще раз, перш ніж надсилати. Чи правильні ім'я, дата і кількість сторінок? Добра назва файлу теж допомагає: Lebenslauf_Max_Mustermann.pdf замість Dokument 7.pdf."
+  spiel:
+    start: ["У школі чарів Krähenfels усі пишуть одну книгу, і то одночасно. Сьогодні ввечері випускне свято. До того часу книга має бути готова. Відсьогодні ви її охороняєте: ви вирішуєте, хто може читати, хто давати поради, а хто писати. Це сильніше за будь-яке закляття."]
+    "wolke": ["У дворі чекає докторка Rabenau. Вона тримає три товсті книги й виглядає втомленою. Підійдіть до неї.", "Один спільний документ кращий за багато копій: усі завжди бачать найновіший текст.", "Може, писатимемо разом в одному документі?"]
+    "erste": ["Книга тепер лежить у бібліотеці. Перед дверима вже стоять перші гості. Поговоріть з Eulalia.", "Читати: читач. Нотатки на полях: коментатор. Писати самому: редактор. Чужі: без доступу.", "Яка роль вам потрібна?"]
+    "kabel": ["Граф Gustav бачить нову книгу і не розуміє слів. Допоможіть йому.", "«У хмарі» означає: файл лежить на комп'ютерах в інтернеті. Ви відкриваєте його з будь-якого пристрою.", "Поясніть мені, будь ласка, це слово."]
+    "zweite": ["На кухні зілля лежить книга рецептів. Тут неспокійно. Hamid потребує вашої допомоги.", "Давайте найменшу роль, якої вистачає. Якщо щось піде не так, відновіть останню добру версію.", "В історії версій старий варіант ще є."]
+    "fehler": ["Jonte дивиться в книгу й хихоче. Він щось знайшов. Підійдіть до нього.", "Помилку в чужому тексті найкраще виправляти як пропозицію. Тоді людина вирішує сама.", "Я зробив(-ла) тобі пропозицію. Так підходить?"]
+    "besen": ["Програму свята треба надрукувати. У дворі чекає мітла. Вона робить усе, що їй кажуть. Справді все.", "Вивантажити, відкрити, зберегти як Google Docs, поділитися, перевірити пропозиції, завантажити як PDF.", "Я надішлю вам текст у форматі PDF."]
+    "link": ["На зоряній вежі Linh має складне питання. Ідеться про посилання.", "З «Jeder, der über den Link verfügt» (кожен, хто має посилання) зайти може справді кожен. Списки з номерами телефонів відкривайте лише окремим людям.", "Я відкриваю список лише для певних людей."]
+    "dritte": ["Залишилася година! Тепер ідеться про всю папку для свята. Вона в Nia. Це буде найважчий раунд.", "Роль для папки діє для всіх файлів у ній. Краще поділіться лише тим одним файлом, який людині потрібен.", "Вам потрібен лише цей один файл, правильно?"]
+    "abmelden": ["Докторка Rabenau піднімається на вежу. У руці вона має скляну кулю. Залишилася ще одна справа.", "На чужому пристрої наприкінці вийдіть з облікового запису. Закрити вкладку недостатньо.", "Хвилинку, я ще вийду з облікового запису."]
+ar:
+  kurz:
+    - "Word غالبًا برنامج على حاسوبك. أما Google Docs فيعمل في المتصفّح، والملف موجود على الإنترنت. تفتحه على الحاسوب وعلى الهاتف."
+    - "يكتب عدة أشخاص في الوقت نفسه في مستند واحد. ولا يحتاج أحد إلى إرسال الملفات ذهابًا وإيابًا."
+    - "عند المشاركة تعطي كل شخص الدور الذي يحتاجه بالضبط: مُشاهد أو مُعلّق أو مُحرّر."
+    - "حدث خطأ؟ من سجلّ الإصدارات تستعيد نسخة سابقة."
+    - "البيانات الخاصة لا مكان لها في الملفات المشتركة. وعلى جهاز ليس لك سجّل الخروج في النهاية."
+  plus:
+    t-cloud: "السحابة ليست في السماء أبدًا. إنها على الأرض، في قاعات كبيرة مليئة بالحواسيب. وتحتاج هذه القاعات إلى تبريد كثير، وإلا سخنت الحواسيب أكثر من اللازم."
+    t-speichern: "في الأعلى بجانب الاسم يظهر لوقت قصير «Wird gespeichert …» (جارٍ الحفظ) ثم «In Drive gespeichert» (تم الحفظ). انتظر هذه الرسالة قبل أن تغلق علامة التبويب، خصوصًا عندما يكون الإنترنت بطيئًا."
+    t-tier: "من يدخل عبر رابط دون تسجيل الدخول يسمّيه Google مثلًا «راكون مجهول». وإذا كتب راكون في الدورة تعليقات جيدة، فليعرّفنا بنفسه."
+    t-pdf: "افتح ملف PDF مرة أخرى قبل أن ترسله. هل الاسم والتاريخ وعدد الصفحات صحيحة؟ واسم الملف الجيد يساعد أيضًا: Lebenslauf_Max_Mustermann.pdf بدلًا من Dokument 7.pdf."
+  spiel:
+    start: ["في مدرسة السحر Krähenfels يكتب الجميع في كتاب واحد، وفي الوقت نفسه. الليلة حفل التخرّج، ويجب أن يكون الكتاب جاهزًا حتى ذلك الحين. أنت حارس الكتاب من اليوم: أنت تقرر من يقرأ، ومن يعطي ملاحظات، ومن يكتب. وهذا أقوى من أي تعويذة."]
+    "wolke": ["في الساحة تنتظر الدكتورة Rabenau. تحمل ثلاثة كتب سميكة وتبدو متعبة. اذهب إليها.", "مستند مشترك واحد أفضل من نسخ كثيرة: الجميع يرون دائمًا أحدث نص.", "هل نكتب معًا في مستند واحد؟"]
+    "erste": ["الكتاب الآن في المكتبة. وأمام الباب يقف أول الضيوف. تحدّث مع Eulalia.", "القراءة: مُشاهد. ملاحظات على الهامش: مُعلّق. الكتابة بنفسك: مُحرّر. الغرباء: لا وصول.", "أي دور تحتاج إليه؟"]
+    "kabel": ["الكونت Gustav يرى الكتاب الجديد ولا يفهم الكلمات. ساعده.", "«في السحابة» تعني: الملف موجود على حواسيب في الإنترنت. وتفتحه من أي جهاز.", "هل يمكنك أن تشرح لي هذه الكلمة من فضلك؟"]
+    "zweite": ["في مطبخ الجرعات يوجد كتاب الوصفات. الأمور هنا أكثر فوضى. Hamid يحتاج إلى مساعدتك.", "أعطِ أصغر دور يكفي. وإذا حدث خطأ، فاستعد آخر نسخة جيدة.", "النسخة القديمة ما زالت موجودة في سجلّ الإصدارات."]
+    "fehler": ["Jonte ينظر في الكتاب ويضحك بصوت خافت. لقد وجد شيئًا. اذهب إليه.", "أفضل طريقة لتصحيح خطأ في نص شخص آخر هي الاقتراح. وهو يقرر بنفسه بعد ذلك.", "كتبت لك اقتراحًا. هل هذا مناسب؟"]
+    "besen": ["يجب طباعة برنامج الحفل. في الساحة تنتظر المكنسة. إنها تفعل كل ما يُقال لها. كل شيء حقًا.", "ارفع الملف، افتحه، احفظه بصيغة Google Docs، شاركه، راجع الاقتراحات، نزّله بصيغة PDF.", "سأرسل لك النص بصيغة PDF."]
+    "link": ["على برج النجوم تواجه Linh سؤالًا صعبًا. الموضوع هو رابط.", "مع «Jeder, der über den Link verfügt» (كل من لديه الرابط) يستطيع أي شخص الدخول فعلًا. قوائم أرقام الهواتف لا تشاركها إلا مع أشخاص محددين.", "أشارك القائمة مع أشخاص محددين فقط."]
+    "dritte": ["بقيت ساعة واحدة! الآن يتعلق الأمر بمجلد الحفل كله. وهو مع Nia. ستكون هذه أصعب جولة.", "الدور الذي تعطيه للمجلد يسري على كل الملفات فيه. الأفضل أن تشارك فقط الملف الواحد الذي يحتاجه الشخص.", "أنت تحتاج إلى هذا الملف فقط، صحيح؟"]
+    "abmelden": ["تصعد الدكتورة Rabenau إلى البرج. في يدها كرة زجاجية. بقي أمر واحد.", "على جهاز ليس لك سجّل الخروج في النهاية. إغلاق علامة التبويب لا يكفي.", "لحظة من فضلك، سأسجّل الخروج أولًا."]
+fa:
+  kurz:
+    - "Word بیشتر وقت‌ها برنامه‌ای روی رایانهٔ شماست. Google Docs در مرورگر کار می‌کند و فایل در اینترنت است. آن را روی رایانه و گوشی باز می‌کنید."
+    - "چند نفر هم‌زمان در یک سند می‌نویسند. لازم نیست کسی فایل‌ها را رفت و برگشت بفرستد."
+    - "هنگام اشتراک‌گذاری، به هر نفر دقیقاً همان نقشی را می‌دهید که لازم دارد: بیننده، نظردهنده یا ویرایشگر."
+    - "مشکلی پیش آمده؟ در تاریخچهٔ نسخه‌ها یک نسخهٔ قبلی را برمی‌گردانید."
+    - "اطلاعات خصوصی جایی در فایل‌های مشترک ندارد. روی دستگاه دیگران در پایان از حساب خارج شوید."
+  plus:
+    t-cloud: "این ابر اصلاً در آسمان نیست. روی زمین است، در سالن‌های بزرگ پر از رایانه. این سالن‌ها باید خیلی خنک شوند، وگرنه رایانه‌ها زیادی داغ می‌شوند."
+    t-speichern: "بالا کنار نام، کوتاه نوشته می‌شود «Wird gespeichert …» (در حال ذخیره) و بعد «In Drive gespeichert» (ذخیره شد). پیش از بستن زبانه منتظر این پیام بمانید، مخصوصاً وقتی اینترنت کند است."
+    t-tier: "کسی که بدون ورود به حساب با پیوند می‌آید، در Google مثلاً «راکون ناشناس» نام دارد. اگر در کلاس راکونی نظرهای خوبی نوشت، می‌تواند با خیال راحت خودش را معرفی کند."
+    t-pdf: "پیش از فرستادن، فایل PDF را یک بار دیگر باز کنید. نام، تاریخ و تعداد صفحه‌ها درست است؟ نام خوب برای فایل هم کمک می‌کند: Lebenslauf_Max_Mustermann.pdf به‌جای Dokument 7.pdf."
+  spiel:
+    start: ["در مدرسهٔ جادوی Krähenfels همه در یک کتاب می‌نویسند، آن هم هم‌زمان. امشب جشن پایان دوره است و کتاب باید تا آن وقت آماده باشد. از امروز شما نگهبان آن هستید: شما تصمیم می‌گیرید چه کسی بخواند، چه کسی یادداشت بگذارد و چه کسی بنویسد. این از هر وردی قوی‌تر است."]
+    "wolke": ["دکتر Rabenau در حیاط منتظر است. سه کتاب کلفت در دست دارد و خسته به نظر می‌رسد. پیش او بروید.", "یک سند مشترک از نسخه‌های زیاد بهتر است: همه همیشه تازه‌ترین متن را می‌بینند.", "می‌خواهید با هم در یک سند بنویسیم؟"]
+    "erste": ["کتاب حالا در کتابخانه است. اولین مهمان‌ها پشت در ایستاده‌اند. با Eulalia صحبت کنید.", "خواندن: بیننده. یادداشت در حاشیه: نظردهنده. خود نوشتن: ویرایشگر. غریبه‌ها: بدون دسترسی.", "شما چه نقشی لازم دارید؟"]
+    "kabel": ["کنت Gustav کتاب تازه را می‌بیند و واژه‌ها را نمی‌فهمد. به او کمک کنید.", "«در فضای ابری» یعنی: فایل روی رایانه‌هایی در اینترنت است. از هر دستگاهی بازش می‌کنید.", "می‌شود لطفاً این واژه را برایم توضیح دهید؟"]
+    "zweite": ["کتاب دستورها در آشپزخانهٔ معجون است. اینجا شلوغ‌تر است. Hamid به کمک شما نیاز دارد.", "کوچک‌ترین نقشی را بدهید که کافی است. اگر چیزی خراب شد، آخرین نسخهٔ خوب را برگردانید.", "نسخهٔ قدیمی هنوز در تاریخچهٔ نسخه‌ها هست."]
+    "fehler": ["Jonte به کتاب نگاه می‌کند و ریزریز می‌خندد. چیزی پیدا کرده است. پیش او بروید.", "اشتباه در متن دیگران را بهتر است به شکل پیشنهاد اصلاح کنید. بعد خود او تصمیم می‌گیرد.", "برایت یک پیشنهاد نوشته‌ام. این‌طور خوب است؟"]
+    "besen": ["برنامهٔ جشن باید چاپ شود. جارو در حیاط منتظر است. هر چه بگویند انجام می‌دهد. واقعاً هر چه.", "بارگذاری، باز کردن، ذخیره به شکل Google Docs، اشتراک‌گذاری، بررسی پیشنهادها، دانلود به شکل PDF.", "متن را به شکل PDF برایتان می‌فرستم."]
+    "link": ["روی برج ستاره‌ها، Linh با یک پرسش سخت روبه‌روست. موضوع یک پیوند است.", "با «Jeder, der über den Link verfügt» (هر کس پیوند را دارد) واقعاً هر کسی وارد می‌شود. فهرست‌های شماره تلفن را فقط با افراد مشخص به اشتراک بگذارید.", "من فهرست را فقط برای افراد مشخصی باز می‌کنم."]
+    "dritte": ["فقط یک ساعت مانده! حالا موضوع کل پوشهٔ جشن است. پوشه پیش Nia است. این سخت‌ترین دور است.", "نقشی که برای پوشه می‌دهید برای همهٔ فایل‌های آن است. بهتر است فقط همان یک فایلی را به اشتراک بگذارید که فرد لازم دارد.", "شما فقط همین یک فایل را لازم دارید، درست است؟"]
+    "abmelden": ["دکتر Rabenau به بالای برج می‌آید. یک گوی شیشه‌ای در دست دارد. هنوز یک کار مانده است.", "روی دستگاه دیگران در پایان از حساب خارج شوید. بستن زبانه کافی نیست.", "یک لحظه، هنوز باید از حسابم خارج شوم."]
+tr:
+  kurz:
+    - "Word çoğunlukla bilgisayarınızdaki bir programdır. Google Docs tarayıcıda çalışır, dosya internettedir. Onu bilgisayarda ve telefonda açarsınız."
+    - "Birkaç kişi aynı anda tek bir belgede yazar. Kimsenin dosyaları karşılıklı göndermesi gerekmez."
+    - "Paylaşırken herkese tam ihtiyacı olan rolü verirsiniz: görüntüleyen, yorumcu ya da düzenleyen."
+    - "Bir şey ters mi gitti? Sürüm geçmişinden önceki bir hâli geri alırsınız."
+    - "Özel bilgilerin paylaşılan dosyalarda yeri yoktur. Başkasının cihazında işiniz bitince oturumu kapatın."
+  plus:
+    t-cloud: "Bulut aslında gökyüzünde değil. Yerde, bilgisayar dolu büyük salonlarda duruyor. Bu salonların çok soğutulması gerekir, yoksa bilgisayarlar fazla ısınır."
+    t-speichern: "Yukarıda adın yanında kısa süre «Wird gespeichert …» (kaydediliyor), sonra «In Drive gespeichert» (kaydedildi) yazar. Sekmeyi kapatmadan önce bu yazıyı bekleyin, özellikle internet yavaşsa."
+    t-tier: "Oturum açmadan bağlantıyla gelen kişinin adı Google'da örneğin «Anonim Rakun» olur. Kursta bir rakun iyi yorumlarla dikkat çekerse çekinmeden kendini tanıtabilir."
+    t-pdf: "PDF'yi göndermeden önce bir kez daha açın. Ad, tarih ve sayfa sayısı doğru mu? İyi bir dosya adı da yardımcı olur: Dokument 7.pdf yerine Lebenslauf_Max_Mustermann.pdf."
+  spiel:
+    start: ["Krähenfels Büyü Okulu'nda herkes tek bir kitaba yazıyor, hem de aynı anda. Bu akşam mezuniyet şenliği var. O zamana kadar kitap hazır olmalı. Bugünden itibaren kitabın bekçisi sizsiniz: Kim okuyabilir, kim not bırakabilir, kim yazabilir, siz karar veriyorsunuz. Bu her büyüden daha güçlü."]
+    "wolke": ["Avluda Dr. Rabenau bekliyor. Elinde üç kalın kitap var ve yorgun görünüyor. Yanına gidin.", "Ortak tek bir belge birçok kopyadan iyidir: Herkes her zaman en yeni metni görür.", "Birlikte tek bir belgede yazalım mı?"]
+    "erste": ["Kitap artık kütüphanede. Kapının önünde ilk ziyaretçiler bekliyor. Eulalia ile konuşun.", "Okumak: görüntüleyen. Kenara not: yorumcu. Kendisi yazmak: düzenleyen. Yabancılar: erişim yok.", "Hangi role ihtiyacınız var?"]
+    "kabel": ["Kont Gustav yeni kitabı görüyor ama kelimeleri anlamıyor. Ona yardım edin.", "«Bulutta» demek: Dosya internetteki bilgisayarlarda duruyor. Onu her cihazdan açarsınız.", "Bu kelimeyi bana açıklar mısınız lütfen?"]
+    "zweite": ["Tarif kitabı iksir mutfağında duruyor. Burası daha hareketli. Hamid'in yardımınıza ihtiyacı var.", "Yeterli olan en küçük rolü verin. Bir şey ters giderse son iyi sürümü geri yükleyin.", "Eski hâli sürüm geçmişinde hâlâ duruyor."]
+    "fehler": ["Jonte kitaba bakıp kıkırdıyor. Bir şey bulmuş. Yanına gidin.", "Başkasının metnindeki bir hatayı en iyisi öneri olarak düzeltin. O zaman kararı kendisi verir.", "Sana bir öneri yazdım. Böyle uygun mu?"]
+    "besen": ["Şenlik programının basılması gerekiyor. Süpürge avluda bekliyor. Ne denirse onu yapıyor. Gerçekten her şeyi.", "Yükle, aç, Google Docs olarak kaydet, paylaş, önerileri kontrol et, PDF olarak indir.", "Size metni PDF olarak gönderiyorum."]
+    "link": ["Yıldız kulesinde Linh zor bir soruyla karşı karşıya. Konu bir bağlantı.", "«Jeder, der über den Link verfügt» (bağlantıya sahip olan herkes) seçilirse gerçekten herkes girebilir. Telefon numarası olan listeleri yalnızca belirli kişilerle paylaşın.", "Listeyi yalnızca belirli kişilere açıyorum."]
+    "dritte": ["Bir saat kaldı! Şimdi konu şenlik klasörünün tamamı. Klasör Nia'da. Bu en zor tur olacak.", "Klasöre verilen rol, içindeki bütün dosyalar için geçerlidir. Kişinin ihtiyacı olan tek dosyayı paylaşmak daha iyidir.", "Yalnızca bu tek dosyaya ihtiyacınız var, değil mi?"]
+    "abmelden": ["Dr. Rabenau kuleye çıkıyor. Elinde bir kristal küre var. Yapılacak bir iş daha kaldı.", "Başkasının cihazında işiniz bitince oturumu kapatın. Sekmeyi kapatmak yetmez.", "Bir dakika, önce oturumumu kapatayım."]
+bg:
+  kurz:
+    - "Word най-често е програма на вашия компютър. Google Docs работи в браузъра, а файлът е в интернет. Отваряте го на компютъра и на телефона."
+    - "Няколко души пишат едновременно в един документ. Никой не трябва да праща файлове напред-назад."
+    - "При споделяне давате на всеки точно ролята, която му трябва: зрител, коментиращ или редактор."
+    - "Нещо се е объркало? От историята на версиите връщате по-ранна версия."
+    - "Личните данни нямат място в споделени файлове. На чуждо устройство накрая излезте от акаунта си."
+  plus:
+    t-cloud: "Облакът изобщо не е на небето. Той е на земята, в големи зали, пълни с компютри. Залите трябва силно да се охлаждат, иначе на компютрите им става твърде горещо."
+    t-speichern: "Горе до името за кратко пише „Wird gespeichert …“ (запазва се), а после „In Drive gespeichert“ (запазено). Изчакайте този надпис, преди да затворите раздела, особено при бавен интернет."
+    t-tier: "Който влезе през връзка без акаунт, при Google се казва например „Анонимен енот“. Ако в курса някой енот пише добри коментари, нека спокойно се обади."
+    t-pdf: "Отворете PDF файла още веднъж, преди да го изпратите. Верни ли са името, датата и броят на страниците? Доброто име на файла също помага: Lebenslauf_Max_Mustermann.pdf вместо Dokument 7.pdf."
+  spiel:
+    start: ["В училището по магия Krähenfels всички пишат в една книга, и то едновременно. Довечера е завършващото тържество. Дотогава книгата трябва да е готова. От днес вие я пазите: вие решавате кой може да чете, кой да оставя бележки и кой да пише. Това е по-силно от всяко заклинание."]
+    "wolke": ["В двора чака д-р Rabenau. Държи три дебели книги и изглежда уморена. Отидете при нея.", "Един общ документ е по-добър от много копия: всички винаги виждат най-новия текст.", "Искате ли да пишем заедно в един документ?"]
+    "erste": ["Книгата вече е в библиотеката. Пред вратата стоят първите гости. Говорете с Eulalia.", "Четене: зрител. Бележки отстрани: коментиращ. Сам да пише: редактор. Непознати: без достъп.", "Каква роля ви трябва?"]
+    "kabel": ["Граф Gustav гледа новата книга и не разбира думите. Помогнете му.", "„В облака“ означава: файлът е на компютри в интернет. Отваряте го от всяко устройство.", "Можете ли да ми обясните тази дума, моля?"]
+    "zweite": ["Книгата с рецепти е в кухнята за отвари. Тук е по-бурно. Hamid има нужда от вашата помощ.", "Давайте най-малката роля, която стига. Ако нещо се обърка, възстановете последната добра версия.", "Старата версия още е в историята на версиите."]
+    "fehler": ["Jonte гледа в книгата и се подсмихва. Открил е нещо. Отидете при него.", "Грешка в чужд текст най-добре се поправя като предложение. Тогава човекът решава сам.", "Направих ти предложение. Така добре ли е?"]
+    "besen": ["Програмата за тържеството трябва да се отпечата. В двора чака метлата. Тя прави всичко, което ѝ кажат. Наистина всичко.", "Качване, отваряне, запазване като Google Docs, споделяне, преглед на предложенията, изтегляне като PDF.", "Ще ви изпратя текста като PDF."]
+    "link": ["На звездната кула Linh има труден въпрос. Става дума за една връзка.", "С „Jeder, der über den Link verfügt“ (всеки, който има връзката) наистина може да влезе всеки. Списъци с телефонни номера споделяйте само с отделни хора.", "Споделям списъка само с определени хора."]
+    "dritte": ["Остава един час! Сега става дума за цялата папка за тържеството. Тя е у Nia. Това ще е най-трудният рунд.", "Ролята за папката важи за всички файлове в нея. По-добре споделете само онзи файл, който е нужен на човека.", "Трябва ви само този файл, нали?"]
+    "abmelden": ["Д-р Rabenau се качва на кулата. В ръката си държи стъклено кълбо. Остава още едно нещо.", "На чуждо устройство накрая излезте от акаунта си. Да затворите раздела не е достатъчно.", "Един момент, само да изляза от акаунта си."]
+ro:
+  kurz:
+    - "Word este de obicei un program pe calculatorul dumneavoastră. Google Docs funcționează în browser, iar fișierul este pe internet. Îl deschideți pe calculator și pe telefon."
+    - "Mai multe persoane scriu în același timp într-un singur document. Nimeni nu trebuie să trimită fișiere înainte și înapoi."
+    - "Când partajați, dați fiecărei persoane exact rolul de care are nevoie: cititor, comentator sau editor."
+    - "Ceva a mers prost? Din istoricul versiunilor aduceți înapoi o versiune mai veche."
+    - "Datele private nu au ce căuta în fișiere partajate. Pe un aparat străin, la final, deconectați-vă."
+  plus:
+    t-cloud: "Norul nu este deloc pe cer. Stă pe pământ, în hale mari, pline de calculatoare. Halele trebuie răcite mult, altfel calculatoarelor li se face prea cald."
+    t-speichern: "Sus, lângă nume, apare pentru scurt timp „Wird gespeichert …” (se salvează), apoi „In Drive gespeichert” (salvat). Așteptați acest mesaj înainte să închideți fila, mai ales când internetul este lent."
+    t-tier: "Cine intră printr-un link fără să se conecteze se numește la Google, de exemplu, „Raton anonim”. Dacă la curs un raton scrie comentarii bune, e binevenit să ne spună cine este."
+    t-pdf: "Deschideți PDF-ul încă o dată înainte să îl trimiteți. Sunt corecte numele, data și numărul de pagini? Ajută și un nume bun de fișier: Lebenslauf_Max_Mustermann.pdf în loc de Dokument 7.pdf."
+  spiel:
+    start: ["La școala de magie Krähenfels toți scriu într-o singură carte, și asta în același timp. Diseară este serbarea de absolvire. Până atunci cartea trebuie să fie gata. De azi o păziți dumneavoastră: hotărâți cine poate citi, cine poate lăsa observații și cine poate scrie. Asta e mai puternic decât orice vrajă."]
+    "wolke": ["În curte așteaptă dr. Rabenau. Ține trei cărți groase și pare obosită. Mergeți la ea.", "Un singur document comun este mai bun decât multe copii: toți văd mereu textul cel mai nou.", "Scriem împreună într-un singur document?"]
+    "erste": ["Cartea este acum în bibliotecă. La ușă stau deja primii oaspeți. Vorbiți cu Eulalia.", "Citire: cititor. Notițe pe margine: comentator. Scrie singur: editor. Străini: fără acces.", "De ce rol aveți nevoie?"]
+    "kabel": ["Contele Gustav vede cartea nouă și nu înțelege cuvintele. Ajutați-l.", "„În cloud” înseamnă: fișierul se află pe calculatoare din internet. Îl deschideți de pe orice aparat.", "Îmi puteți explica, vă rog, acest cuvânt?"]
+    "zweite": ["Cartea de rețete se află în bucătăria de poțiuni. Aici e mai multă agitație. Hamid are nevoie de ajutorul dumneavoastră.", "Dați cel mai mic rol care ajunge. Dacă ceva merge prost, restabiliți ultima versiune bună.", "Versiunea veche este încă în istoricul versiunilor."]
+    "fehler": ["Jonte se uită în carte și chicotește. A găsit ceva. Mergeți la el.", "O greșeală din textul altcuiva se corectează cel mai bine ca sugestie. Persoana decide apoi singură.", "Ți-am făcut o sugestie. E bine așa?"]
+    "besen": ["Programul serbării trebuie tipărit. În curte așteaptă mătura. Face tot ce i se spune. Chiar tot.", "Încărcați, deschideți, salvați ca Google Docs, partajați, verificați sugestiile, descărcați ca PDF.", "Vă trimit textul ca PDF."]
+    "link": ["Pe turnul cu stele, Linh are o întrebare grea. Este vorba despre un link.", "Cu „Jeder, der über den Link verfügt” (oricine are linkul) intră într-adevăr oricine. Listele cu numere de telefon le partajați doar cu anumite persoane.", "Dau acces la listă doar anumitor persoane."]
+    "dritte": ["Mai este o oră! Acum este vorba despre tot dosarul pentru serbare. Este la Nia. Va fi runda cea mai grea.", "Rolul pentru dosar este valabil pentru toate fișierele din el. Mai bine partajați doar fișierul de care persoana are nevoie.", "Aveți nevoie doar de acest fișier, corect?"]
+    "abmelden": ["Dr. Rabenau urcă pe turn. În mână are un glob de sticlă. Mai este un lucru de făcut.", "Pe un aparat străin, la final, deconectați-vă. Nu ajunge să închideți fila.", "Un moment, trebuie să mă deconectez."]
+pl:
+  kurz:
+    - "Word to najczęściej program na Państwa komputerze. Google Docs działa w przeglądarce, a plik leży w internecie. Otwierają go Państwo na komputerze i w telefonie."
+    - "Kilka osób pisze jednocześnie w jednym dokumencie. Nikt nie musi wysyłać plików tam i z powrotem."
+    - "Przy udostępnianiu każda osoba dostaje dokładnie tę rolę, której potrzebuje: przeglądający, komentujący albo edytujący."
+    - "Coś poszło nie tak? W historii wersji można przywrócić wcześniejszą wersję."
+    - "Prywatne dane nie powinny trafiać do udostępnianych plików. Na cudzym urządzeniu trzeba się na końcu wylogować."
+  plus:
+    t-cloud: "Chmura wcale nie jest na niebie. Stoi na ziemi, w dużych halach pełnych komputerów. Hale trzeba mocno chłodzić, bo inaczej komputerom robi się za gorąco."
+    t-speichern: "U góry obok nazwy widać przez chwilę „Wird gespeichert …” (zapisywanie), a potem „In Drive gespeichert” (zapisano). Proszę poczekać na ten napis, zanim zamkną Państwo kartę, zwłaszcza przy wolnym internecie."
+    t-tier: "Kto wchodzi przez link bez logowania, nazywa się w Google na przykład „Anonimowy szop”. Jeśli na kursie jakiś szop pisze dobre komentarze, niech się śmiało ujawni."
+    t-pdf: "Proszę otworzyć PDF jeszcze raz przed wysłaniem. Czy imię, data i liczba stron się zgadzają? Pomaga też dobra nazwa pliku: Lebenslauf_Max_Mustermann.pdf zamiast Dokument 7.pdf."
+  spiel:
+    start: ["W szkole magii Krähenfels wszyscy piszą w jednej księdze, i to jednocześnie. Dziś wieczorem jest uroczystość na zakończenie. Do tego czasu księga musi być gotowa. Od dziś Państwo jej strzegą i decydują, kto może czytać, kto może zostawiać uwagi, a kto pisać. To potężniejsze niż każde zaklęcie."]
+    "wolke": ["Na dziedzińcu czeka dr Rabenau. Trzyma trzy grube księgi i wygląda na zmęczoną. Proszę do niej podejść.", "Jeden wspólny dokument jest lepszy niż wiele kopii: wszyscy zawsze widzą najnowszy tekst.", "Może będziemy pisać razem w jednym dokumencie?"]
+    "erste": ["Księga leży teraz w bibliotece. Przed drzwiami stoją już pierwsi goście. Proszę porozmawiać z Eulalią.", "Czytanie: przeglądający. Notatki na marginesie: komentujący. Samodzielne pisanie: edytujący. Obcy: brak dostępu.", "Jakiej roli Pan/Pani potrzebuje?"]
+    "kabel": ["Hrabia Gustav widzi nową księgę i nie rozumie słów. Proszę mu pomóc.", "„W chmurze” znaczy: plik leży na komputerach w internecie. Można go otworzyć z każdego urządzenia.", "Czy może mi Pan/Pani wyjaśnić to słowo?"]
+    "zweite": ["W kuchni eliksirów leży księga przepisów. Tu jest bardziej burzliwie. Hamid potrzebuje Państwa pomocy.", "Proszę dawać najmniejszą rolę, która wystarcza. Jeśli coś pójdzie nie tak, proszę przywrócić ostatnią dobrą wersję.", "Stara wersja jest jeszcze w historii wersji."]
+    "fehler": ["Jonte patrzy w księgę i chichocze. Coś znalazł. Proszę do niego podejść.", "Błąd w cudzym tekście najlepiej poprawić jako sugestię. Wtedy ta osoba decyduje sama.", "Dodałem/Dodałam ci sugestię. Czy tak pasuje?"]
+    "besen": ["Program uroczystości trzeba wydrukować. Na dziedzińcu czeka miotła. Robi wszystko, co jej się powie. Naprawdę wszystko.", "Przesłać, otworzyć, zapisać jako Google Docs, udostępnić, sprawdzić sugestie, pobrać jako PDF.", "Wyślę Panu/Pani tekst jako PDF."]
+    "link": ["Na wieży gwiazd Linh ma trudne pytanie. Chodzi o link.", "Przy ustawieniu „Jeder, der über den Link verfügt” (każdy, kto ma link) wejdzie naprawdę każdy. Listy z numerami telefonów proszę udostępniać tylko konkretnym osobom.", "Udostępniam listę tylko określonym osobom."]
+    "dritte": ["Jeszcze godzina! Teraz chodzi o cały folder na uroczystość. Ma go Nia. To będzie najtrudniejsza runda.", "Rola dla folderu obowiązuje dla wszystkich plików w środku. Lepiej udostępnić tylko ten jeden plik, którego ktoś potrzebuje.", "Potrzebuje Pan/Pani tylko tego jednego pliku, prawda?"]
+    "abmelden": ["Dr Rabenau wchodzi na wieżę. W ręce ma szklaną kulę. Została jeszcze jedna rzecz do zrobienia.", "Na cudzym urządzeniu trzeba się na końcu wylogować. Zamknięcie karty nie wystarczy.", "Chwileczkę, jeszcze się wyloguję."]
+ku:
+  kurz:
+    - "Word bi piranî bernameyek li ser komputera we ye. Google Docs di gerokê de dixebite û pel li ser înternetê ye. Hûn wê li ser komputer û telefonê vedikin."
+    - "Çend kes di heman demê de di yek belgeyê de dinivîsin. Ne hewce ye ku kes pelan bişîne û paş ve werbigire."
+    - "Dema hûn parve dikin, hûn rola ku her kesî pê hewce ye didin wî: temaşevan, şîrovekar an edîtor."
+    - "Tiştek xelet çû? Di dîroka guhertoyan de hûn guhertoyek berê vedigerînin."
+    - "Daneyên taybet nakevin pelên parvekirî. Li ser amûreke biyanî di dawiyê de ji hesabê derkevin."
+  plus:
+    t-cloud: "Ewr qet ne li ezmên e. Ew li erdê ye, di salonên mezin ên tijî komputer de. Divê ev salon pir bên sarkirin, wekî din komputer zêde germ dibin."
+    t-speichern: "Li jorê li cem navî demek kurt «Wird gespeichert …» (tê tomarkirin) û paşê «In Drive gespeichert» (hat tomarkirin) tê nivîsîn. Berî ku hûn hilpekînê bigirin li benda vê peyamê bimînin, bi taybetî heke înternet hêdî be."
+    t-tier: "Yê ku bêyî têketinê bi girêdanekê tê, li cem Google mînak «Rakûna nenas» e. Heke di kursê de rakûnek şîroveyên baş dinivîse, bila bi dilê rehet xwe bide naskirin."
+    t-pdf: "Berî şandinê PDF-ê careke din vekin. Nav, dîrok û hejmara rûpelan rast in? Navekî baş ê pelê jî alîkar e: li şûna Dokument 7.pdf, Lebenslauf_Max_Mustermann.pdf."
+  spiel:
+    start: ["Li dibistana sêrbaziyê Krähenfels her kes di yek pirtûkê de dinivîse, û ew jî di heman demê de. Îşev şahiya dawiyê ye. Heta wê demê divê pirtûk amade be. Ji îro ve hûn wê diparêzin: hûn biryar didin ka kî dikare bixwîne, kî dikare têbîniyan binivîse û kî dikare nivîsê biguherîne. Ev ji her sêrê bihêztir e."]
+    "wolke": ["Li hewşê Dr. Rabenau li bendê ye. Sê pirtûkên stûr di destên wê de ne û westiyayî xuya dike. Herin cem wê.", "Belgeyeke hevpar ji gelek kopiyan çêtir e: her kes her tim nivîsa herî nû dibîne.", "Em bi hev re di yek belgeyê de binivîsin?"]
+    "erste": ["Pirtûk niha li pirtûkxaneyê ye. Li ber derî mêvanên pêşîn li bendê ne. Bi Eulalia re biaxivin.", "Xwendin: temaşevan. Têbînî li kêlekê: şîrovekar. Bi xwe nivîsîn: edîtor. Biyanî: bê gihîştin.", "Kîjan rol ji we re pêwîst e?"]
+    "kabel": ["Kont Gustav pirtûka nû dibîne û peyvan fêm nake. Alîkariya wî bikin.", "«Di ewr de» tê wateya: pel li ser komputerên înternetê ye. Hûn wê ji her amûrê vedikin.", "Ji kerema xwe hûn dikarin vê peyvê ji min re rave bikin?"]
+    "zweite": ["Pirtûka reçeteyan li metbexa îksîran e. Li vir rewş tevlihevtir e. Alîkariya we ji Hamid re pêwîst e.", "Rola herî biçûk a ku têr dike bidin. Heke tiştek xelet biçe, guhertoya baş a dawî vegerînin.", "Guhertoya kevn hîn di dîroka guhertoyan de ye."]
+    "fehler": ["Jonte li pirtûkê dinêre û dikene. Wî tiştek dîtiye. Herin cem wî.", "Xeletiya di nivîsa kesekî din de baştirîn wek pêşniyar rast bikin. Paşê ew bi xwe biryar dide.", "Min ji te re pêşniyarek kir. Bi vî awayî baş e?"]
+    "besen": ["Divê bernameya şahiyê bê çapkirin. Li hewşê gêzî li bendê ye. Çi jê re bê gotin, wê dike. Bi rastî her tiştî.", "Barkirin, vekirin, wek Google Docs tomarkirin, parvekirin, kontrola pêşniyaran, wek PDF daxistin.", "Ez nivîsê wek PDF ji we re dişînim."]
+    "link": ["Li ser birca stêrkan pirseke dijwar a Linh heye. Mijar girêdanek e.", "Bi «Jeder, der über den Link verfügt» (her kesê ku girêdan li cem e) bi rastî her kes dikare bikeve. Lîsteyên bi hejmarên telefonê tenê bi kesên diyarkirî re parve bikin.", "Ez lîsteyê tenê ji kesên diyarkirî re vedikim."]
+    "dritte": ["Saetek maye! Niha mijar hemû peldanka şahiyê ye. Ew li cem Nia ye. Ev dê gera herî dijwar be.", "Rola peldankê ji bo hemû pelên tê de derbas dibe. Çêtir e hûn tenê wê pelê parve bikin ku ji kesî re pêwîst e.", "Tenê ev pel ji we re pêwîst e, rast e?"]
+    "abmelden": ["Dr. Rabenau tê ser bircê. Di destê wê de goka camî heye. Hîn karek maye.", "Li ser amûreke biyanî di dawiyê de ji hesabê derkevin. Girtina hilpekînê têr nake.", "Bisekinin, ez hîn ji hesabê xwe derkevim."]

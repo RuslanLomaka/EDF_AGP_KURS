@@ -177,8 +177,8 @@ async function verteilt(liste, n, tu) {  // n pages at the same time
     };
     return [() => spielen(PC, { entdecke: true }), () => spielen(PHONE, { reihe: [0, 2] }), () => spielen({ ...PC, reducedMotion: 'no-preference' }, {}, true)];
   });
-  // twelve at a time: with all of them at once the figures walk so slowly that a step runs into its time limit
-  await Promise.all(Array.from({ length: 12 }, async () => { while (partien.length) await partien.shift()(); }));
+  // eight at a time: with all of them at once the figures walk so slowly that a step runs into its time limit
+  await Promise.all(Array.from({ length: 8 }, async () => { while (partien.length) await partien.shift()(); }));
   console.log(spiele.length + ' game(s) played');
 
   await b.close();

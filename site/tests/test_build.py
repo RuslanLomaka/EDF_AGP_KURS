@@ -103,7 +103,7 @@ class SyntheticSite:
         # minimal assets the layout may reference
         for name in ("style.css", "kern.js", "hinweis.js", "animation.js", "quiz.js", "lektion.js",
                      "vorlesen.js", "stand.js", "suche.js", "uebung.js", "kopieren.js", "abschnitte.js", "karten.js",
-                     "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer-programm.js", "abenteuer-graben.js", "abenteuer-regie.js", "abenteuer-abrechnen.js", "abenteuer-kasse.js", "abenteuer-schicht.js", "abenteuer-pfiff.js", "abenteuer-sitzung.js", "abenteuer-tarif.js", "abenteuer-kochen.js", "abenteuer-brief.js", "abenteuer.js", "uhr.js", "worttipps.js"):
+                     "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer-programm.js", "abenteuer-graben.js", "abenteuer-regie.js", "abenteuer-abrechnen.js", "abenteuer-kasse.js", "abenteuer-schicht.js", "abenteuer-pfiff.js", "abenteuer-sitzung.js", "abenteuer-tarif.js", "abenteuer-kochen.js", "abenteuer-freigeben.js", "abenteuer-brief.js", "abenteuer.js", "uhr.js", "worttipps.js"):
             write(self.site / "assets" / name, "/* test */\n")
         write(self.site / "themen.yaml", "- Arbeit & Geld\n- Arbeitsrecht\n- Selbstständigkeit\n")
         write(self.site / "betreiber.yaml",
@@ -1036,6 +1036,28 @@ karten:
                 self.assertIn("uhr.js", html)
             else:
                 self.assertIn("five-minute steps", r.stderr + r.stdout)
+            self.site.cleanup()
+
+    def test_65_game_with_sharing_a_book(self):
+        gast = lambda wer, rolle: dict(wer=wer, rolle=rolle, sagt=f"Ich bin {wer}.", darum="Darum.")
+        zurueck = dict(frage="Welche?", versionen=[dict(zeit="10:20", was="Alles weg."), dict(zeit="10:10", was="Alles da.", gut=True), dict(zeit="9:00", was="Leer.")], darum="Die letzte gute.")
+        runde = dict(id="runde", art="freigeben", bei="uwe", uhr="23:00", auftrag="Los.", text="Hm.", tipp="Tipp", merke="Merke", satz="Satz", frage="Welche Rolle?", wirkung=["a", "b", "c"], kulisse="turm",
+                     buch="Das Buch", gaeste=[gast("ida", "lesen"), gast("tom", "kommentieren"), gast("eva", "bearbeiten"), gast("jan", "kein")], zurueck=zurueck, fertig="Aus.")
+        aussehen = self.SPIEL["helden"][0]["aussehen"]
+        team = {w: dict(name=w.title(), rolle="Schule", aussehen=aussehen) for w in ("ida", "tom", "eva")} | {"jan": dict(name="Jan", rolle="Eule", aussehen={"wesen": "eule"})}
+        self.spiel(szenen=[self.SPIEL["szenen"][0], runde], team=team)
+        self.site.build(True)
+        html = self.seite("artikel/demo-artikel")
+        self.assertIn("abenteuer-freigeben.js", html)
+        for t in ("Ich bin tom.", "Welche? – 10:10"):
+            self.assertIn(t, html[html.index("ab-textfassung"):])
+        self.site.cleanup()
+        for anders in (dict(kulisse="mond"), dict(gaeste=[gast("ida", "chef"), *runde["gaeste"][1:]]), dict(gaeste=[gast("ida", "lesen")] * 4), dict(gaeste=[gast(w, "lesen") for w in team]),
+                       dict(zurueck={**zurueck, "versionen": [dict(v, gut=True) for v in zurueck["versionen"]]})):
+            self.spiel(szenen=[self.SPIEL["szenen"][0], {**runde, **anders}], team=team)
+            r = self.site.build(False)
+            self.assertNotEqual(r.returncode, 0, anders)
+            self.assertIn("runde", r.stderr + r.stdout)
             self.site.cleanup()
 
     def tipps(self, woerter=None, sprachen=None):
