@@ -71,9 +71,9 @@ orte:
     karte:
       - "AgggggggggAggggggggggA"
       - "gggggggggggggggggggggg"
-      - "gggg=ggggggggghhhhhhhh"
+      - "gggggggggggggghhhhhhhh"
       - "gggggggggggghhh3333333"
-      - "gggggggggghhh333333333"
+      - "gggg=ggggghhh333333333"
       - "gg@gggggghh33333333333"
       - "ggggggggghh33333333333"
       - "gAgggggggghhh333333333"

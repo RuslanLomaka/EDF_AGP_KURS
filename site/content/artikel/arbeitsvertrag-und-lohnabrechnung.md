@@ -261,7 +261,17 @@ Vorsicht bei diesem Satz: „Alle Überstunden sind mit dem Gehalt bezahlt.“ O
 
 ### Die Ausschlussfrist {#ausschlussfrist}
 
-Die **Ausschlussfrist** [**Aus**·schluss·frist]{.aussprache} steht oft ganz am Ende und klingt langweilig. Sie kann aber viel Geld kosten. Sie bedeutet: Fehlt Lohn, müssen Sie ihn **innerhalb dieser Zeit** verlangen, meistens in **drei Monaten**. Danach verlieren Sie das Geld. Eine E-Mail reicht. Nur der Mindestlohn ist geschützt: Für ihn gilt eine solche Frist nicht.
+Die **Ausschlussfrist** [**Aus**·schluss·frist]{.aussprache} steht oft ganz am Ende und klingt langweilig. Sie kann aber viel Geld kosten. Sie bedeutet: Fehlt Lohn, müssen Sie ihn **innerhalb dieser Zeit** verlangen, meistens in **drei Monaten**. Danach verlieren Sie das Geld. In manchen Verträgen heißt sie auch **Verfallfrist**.
+
+- **Ab wann?** Die Zeit läuft normalerweise ab dem Tag, an dem das Geld da sein sollte.
+- **Wie?** Meistens reicht eine E-Mail. In einem Tarifvertrag kann auch ein Brief mit Unterschrift verlangt sein.
+- **Und dann?** Sagt die Firma Nein oder antwortet sie nicht, müssen Sie manchmal in einer zweiten Frist **klagen**. Lesen Sie den Satz bis zum Ende.
+- **Wie kurz darf sie sein?** Im Arbeitsvertrag sind weniger als drei Monate normalerweise nicht erlaubt, im Tarifvertrag schon.
+- **Mindestlohn:** Für ihn gilt eine solche Frist nicht. Das muss auch im Vertrag stehen. Fehlt dieser Satz, ist die ganze Ausschlussfrist oft ungültig. Fragen Sie dann eine Beratungsstelle.
+
+*Beispiel:* Der Lohn für März sollte am 31. März kommen, aber vier Überstunden fehlen. Olena schreibt spätestens **bis zum 30. Juni** eine E-Mail an die Firma.
+
+**Steht nirgends eine Ausschlussfrist?** Dann haben Sie viel länger Zeit: **drei Jahre**, gerechnet ab dem Ende des Jahres. Das heißt **Verjährung**. Warten Sie trotzdem nicht so lange.
 
 Gilt in Ihrer Firma ein **Tarifvertrag** [Ta·**rif**·ver·trag]{.aussprache}? Dann stehen dort oft noch bessere Regeln, manchmal aber auch kürzere Fristen. Was das ist, lesen Sie in der Lektion [Gewerkschaften](/artikel/gewerkschaften/#verhandeln). Gibt es in Ihrer Firma einen Betriebsrat? Dann können Sie dort nachfragen, zum Beispiel in der Sprechstunde. Mehr dazu in der Lektion [Was ist ein Betriebsrat?](/artikel/betriebsrat/#hilfe)
 
@@ -899,7 +909,7 @@ Die wichtigsten Wörter zuerst. Mehr Wörter finden Sie darunter.
 :   Geld, das vom Lohn weggeht, zum Beispiel für die Rente. *Welche Abzüge stehen auf der Abrechnung?*
 
 **die Ausschlussfrist, die Ausschlussfristen** [**Aus**·schluss·frist]{.aussprache}
-:   Die Zeit, in der Sie fehlenden Lohn verlangen müssen. Danach ist es zu spät. *Die Ausschlussfrist in meinem Vertrag ist drei Monate.*
+:   Die Zeit, in der Sie fehlenden Lohn verlangen müssen. Danach ist das Geld weg. *Die Ausschlussfrist in meinem Vertrag beträgt drei Monate.*
 
 <details class="weitere-woerter">
 <summary>Weitere Wörter (24)</summary>
@@ -1013,7 +1023,7 @@ Tippen Sie auf eine Frage, um die Antwort zu sehen.
 <details>
 <summary>Warum ist die Ausschlussfrist so wichtig?</summary>
 
-Fehlt Lohn, müssen Sie ihn **innerhalb dieser Zeit** verlangen, meistens in drei Monaten. Danach verlieren Sie das Geld. Nur für den Mindestlohn gilt das nicht.
+Fehlt Lohn, müssen Sie ihn **innerhalb dieser Zeit** verlangen, meistens in drei Monaten. Danach verlieren Sie das Geld. Für den Mindestlohn gilt das nicht.
 
 </details>
 
@@ -1047,6 +1057,7 @@ Geprüft am 27. und 28. Dezember 2026.
 - [§ 14 Teilzeit- und Befristungsgesetz – befristete Verträge](https://www.gesetze-im-internet.de/tzbfg/__14.html) und [§ 17 – Klage innerhalb von drei Wochen](https://www.gesetze-im-internet.de/tzbfg/__17.html)
 - [§ 3 Bundesurlaubsgesetz – Mindesturlaub](https://www.gesetze-im-internet.de/burlg/__3.html)
 - [§ 2 Mindestlohngesetz – wann der Lohn da sein muss](https://www.gesetze-im-internet.de/milog/__2.html) und [§ 3 – niemand kann verzichten](https://www.gesetze-im-internet.de/milog/__3.html)
+- Ausschlussfrist: [Urteil des Bundesarbeitsgerichts, 9 AZR 162/18 – ohne Ausnahme für den Mindestlohn](https://www.bundesarbeitsgericht.de/entscheidung/9-azr-162-18/), [§ 309 BGB, Nummer 13 – eine E-Mail muss reichen](https://www.gesetze-im-internet.de/bgb/__309.html), [§ 195 BGB – Verjährung](https://www.gesetze-im-internet.de/bgb/__195.html) und [Ausschlussfristen in der Praxis](https://www.haufe.de/personal/arbeitsrecht/ausschlussfrist-im-arbeitsvertrag_76_455198.html) (Haufe)
 - [Das ändert sich 2027 – Mindestlohn 14,60 €](https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/das-aendert-sich-im-neuen-jahr.html) (Bundesministerium für Arbeit und Soziales)
 - [§ 108 Gewerbeordnung – Abrechnung des Lohns](https://www.gesetze-im-internet.de/gewo/__108.html), [§ 39c Einkommensteuergesetz – Steuerklasse VI ohne Steuer-ID](https://www.gesetze-im-internet.de/estg/__39c.html) und [§ 41b – Lohnsteuerbescheinigung](https://www.gesetze-im-internet.de/estg/__41b.html)
 - [Steuer-ID neu anfragen](https://www.bzst.de/DE/Privatpersonen/SteuerlicheIdentifikationsnummer/steuerlicheidentifikationsnummer_node.html) (Bundeszentralamt für Steuern)
