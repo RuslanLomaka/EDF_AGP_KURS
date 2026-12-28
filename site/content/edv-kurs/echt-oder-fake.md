@@ -172,7 +172,7 @@ erklaerung: "Echte Firmen nennen ihren Namen und ihre Adresse, zahlen normalen L
 4. Frage: „Woran erkennen Sie Betrug, wenn die Sprache perfekt ist?“ (Am Inhalt: Geld, Ausweis, Messenger, Druck.)
 :::
 
-Früher hatten Betrugs-Nachrichten viele Fehler. Heute schreiben Betrüger mit **KI** – [fehlerfrei und freundlich]{#t-fehler .plus art="spass" text="Umgekehrt gilt es auch: Ein kleiner Fehler macht noch keinen Betrüger. Sonst wäre auch mancher Brief vom Amt verdächtig."}. Achten Sie darum auf den **Inhalt**, nicht auf die Sprache.
+Früher hatten Betrugs-Nachrichten viele Fehler. Heute schreiben Betrüger mit **KI** – [fehlerfrei und freundlich]{#t-fehler .plus art="spass" text="Umgekehrt gilt es auch: Ein kleiner Fehler macht noch keinen Betrüger. Sonst wäre auch mancher Brief vom Amt verdächtig."}. Achten Sie darum auf den **Inhalt**, nicht auf die Sprache. Woran Sie falsche **Briefe** vom Amt erkennen, steht in der Lektion [Briefe von Behörden](/artikel/briefe-von-behoerden/#falsch).
 
 Die folgende Nachricht ist **erfunden**. Kopieren Sie den Kasten in eine KI (siehe Lektion [KI-Spielplatz](/edv-kurs/ki-spielplatz/#werkzeuge)).
 

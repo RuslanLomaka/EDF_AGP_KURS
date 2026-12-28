@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">So rechnen Sie die Frist aus</title>
+<rect width="400" height="400" fill="#ffffff"/>
+<text x="200" y="27" font-size="20.5" fill="#161a2e" font-weight="700" text-anchor="middle">So rechnen Sie die Frist aus</text>
+<rect x="10" y="40" width="380" height="114" rx="10" fill="#eaf1fd"/>
+<circle cx="30" cy="60" r="14" fill="#1f4e9e"/><text x="30" y="66" font-size="17" fill="#ffffff" font-weight="700" text-anchor="middle">1</text>
+<text x="52" y="66" font-size="16" fill="#1f4e9e" font-weight="700" text-anchor="start">Ein Monat: gleiche Zahl</text>
+<rect x="52" y="70" width="76" height="82" rx="8" fill="#ffffff" stroke="#1f4e9e" stroke-width="2.5"/>
+<path d="M52 94 V78 a8 8 0 0 1 8 -8 h60 a8 8 0 0 1 8 8 V94 Z" fill="#1f4e9e"/>
+<text x="90" y="88" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">MAI</text>
+<text x="90" y="127" font-size="32" fill="#161a2e" font-weight="700" text-anchor="middle">10</text>
+<text x="90" y="145" font-size="15" fill="#5b6672" font-weight="400" text-anchor="middle">Mo</text>
+<path d="M142 110 H250" stroke="#1f4e9e" stroke-width="4" stroke-linecap="round"/>
+<path d="M246 102 L258 110 L246 118 Z" fill="#1f4e9e"/>
+<text x="200" y="100" font-size="15.5" fill="#161a2e" font-weight="700" text-anchor="middle">+ 1 Monat</text>
+<text x="200" y="132" font-size="15" fill="#161a2e" font-weight="400" text-anchor="middle">Datum im Brief</text>
+<rect x="272" y="70" width="76" height="82" rx="8" fill="#ffffff" stroke="#1f4e9e" stroke-width="2.5"/>
+<path d="M272 94 V78 a8 8 0 0 1 8 -8 h60 a8 8 0 0 1 8 8 V94 Z" fill="#1f4e9e"/>
+<text x="310" y="88" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">JUNI</text>
+<text x="310" y="127" font-size="32" fill="#161a2e" font-weight="700" text-anchor="middle">10</text>
+<text x="310" y="145" font-size="15" fill="#5b6672" font-weight="400" text-anchor="middle">Do</text>
+<rect x="10" y="160" width="380" height="114" rx="10" fill="#eaf7ef"/>
+<circle cx="30" cy="180" r="14" fill="#15803d"/><text x="30" y="186" font-size="17" fill="#ffffff" font-weight="700" text-anchor="middle">2</text>
+<text x="52" y="186" font-size="16" fill="#15803d" font-weight="700" text-anchor="start">Samstag, Sonntag, Feiertag?</text>
+<rect x="52" y="190" width="76" height="82" rx="8" fill="#ffffff" stroke="#15803d" stroke-width="2.5"/>
+<path d="M52 214 V198 a8 8 0 0 1 8 -8 h60 a8 8 0 0 1 8 8 V214 Z" fill="#15803d"/>
+<text x="90" y="208" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">JULI</text>
+<text x="90" y="247" font-size="32" fill="#161a2e" font-weight="700" text-anchor="middle">17</text>
+<text x="90" y="265" font-size="15" fill="#5b6672" font-weight="400" text-anchor="middle">Sa</text>
+<path d="M142 230 H250" stroke="#15803d" stroke-width="4" stroke-linecap="round"/>
+<path d="M246 222 L258 230 L246 238 Z" fill="#15803d"/>
+<text x="200" y="220" font-size="15.5" fill="#161a2e" font-weight="700" text-anchor="middle">weiter bis</text>
+<text x="200" y="252" font-size="15" fill="#161a2e" font-weight="400" text-anchor="middle">zum Arbeitstag</text>
+<rect x="272" y="190" width="76" height="82" rx="8" fill="#ffffff" stroke="#15803d" stroke-width="2.5"/>
+<path d="M272 214 V198 a8 8 0 0 1 8 -8 h60 a8 8 0 0 1 8 8 V214 Z" fill="#15803d"/>
+<text x="310" y="208" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">JULI</text>
+<text x="310" y="247" font-size="32" fill="#161a2e" font-weight="700" text-anchor="middle">19</text>
+<text x="310" y="265" font-size="15" fill="#5b6672" font-weight="400" text-anchor="middle">Mo</text>
+<rect x="10" y="280" width="380" height="114" rx="10" fill="#fff6d6"/>
+<circle cx="30" cy="300" r="14" fill="#a16207"/><text x="30" y="306" font-size="17" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+<text x="52" y="306" font-size="16" fill="#a16207" font-weight="700" text-anchor="start">Gelber Umschlag: Datum außen</text>
+<rect x="52" y="310" width="76" height="82" rx="8" fill="#ffffff" stroke="#a16207" stroke-width="2.5"/>
+<path d="M52 334 V318 a8 8 0 0 1 8 -8 h60 a8 8 0 0 1 8 8 V334 Z" fill="#a16207"/>
+<text x="90" y="328" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">JUNI</text>
+<text x="90" y="367" font-size="32" fill="#161a2e" font-weight="700" text-anchor="middle">23</text>
+<text x="90" y="385" font-size="15" fill="#5b6672" font-weight="400" text-anchor="middle">Mi</text>
+<path d="M142 350 H250" stroke="#a16207" stroke-width="4" stroke-linecap="round"/>
+<path d="M246 342 L258 350 L246 358 Z" fill="#a16207"/>
+<text x="200" y="340" font-size="15.5" fill="#161a2e" font-weight="700" text-anchor="middle">+ 2 Wochen</text>
+<text x="200" y="372" font-size="15" fill="#161a2e" font-weight="400" text-anchor="middle">= 14 Tage</text>
+<rect x="272" y="310" width="76" height="82" rx="8" fill="#ffffff" stroke="#a16207" stroke-width="2.5"/>
+<path d="M272 334 V318 a8 8 0 0 1 8 -8 h60 a8 8 0 0 1 8 8 V334 Z" fill="#a16207"/>
+<text x="310" y="328" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">JULI</text>
+<text x="310" y="367" font-size="32" fill="#161a2e" font-weight="700" text-anchor="middle">7</text>
+<text x="310" y="385" font-size="15" fill="#5b6672" font-weight="400" text-anchor="middle">Mi</text>
+</svg>

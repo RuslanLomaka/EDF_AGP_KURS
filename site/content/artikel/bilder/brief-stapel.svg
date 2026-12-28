@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Drei Stapel für Ihre Post</title>
+<rect width="400" height="400" fill="#ffffff"/>
+<text x="200" y="28" font-size="20.5" fill="#161a2e" font-weight="700" text-anchor="middle">Drei Stapel für Ihre Post</text>
+<rect x="10" y="44" width="380" height="98" rx="10" fill="#fdeceA" stroke="#b42318" stroke-width="2"/>
+<rect x="26" y="88" width="92" height="46" rx="4" fill="#ffd34d" stroke="#b42318" stroke-width="2"/>
+<path d="M26 91 L72.0 114.68 L118 91" fill="none" stroke="#b42318" stroke-width="2" stroke-linejoin="round"/>
+<rect x="30" y="75" width="92" height="46" rx="4" fill="#ffd34d" stroke="#b42318" stroke-width="2"/>
+<path d="M30 78 L76.0 101.68 L122 78" fill="none" stroke="#b42318" stroke-width="2" stroke-linejoin="round"/>
+<text x="146" y="71" font-size="17.5" fill="#b42318" font-weight="700" text-anchor="start">Heute noch</text>
+<text x="146" y="98" font-size="15.5" fill="#161a2e" font-weight="400" text-anchor="start">gelber Umschlag, Bußgeld,</text>
+<text x="146" y="122" font-size="15.5" fill="#161a2e" font-weight="400" text-anchor="start">Mahnbescheid (oft 2 Wochen)</text>
+<rect x="10" y="150" width="380" height="98" rx="10" fill="#fff6d6" stroke="#a16207" stroke-width="2"/>
+<rect x="26" y="194" width="92" height="46" rx="4" fill="#ffffff" stroke="#a16207" stroke-width="2"/>
+<path d="M26 197 L72.0 220.68 L118 197" fill="none" stroke="#a16207" stroke-width="2" stroke-linejoin="round"/>
+<rect x="30" y="181" width="92" height="46" rx="4" fill="#ffffff" stroke="#a16207" stroke-width="2"/>
+<path d="M30 184 L76.0 207.68 L122 184" fill="none" stroke="#a16207" stroke-width="2" stroke-linejoin="round"/>
+<rect x="34" y="168" width="92" height="46" rx="4" fill="#ffffff" stroke="#a16207" stroke-width="2"/>
+<path d="M34 171 L80.0 194.68 L126 171" fill="none" stroke="#a16207" stroke-width="2" stroke-linejoin="round"/>
+<text x="146" y="177" font-size="17.5" fill="#a16207" font-weight="700" text-anchor="start">Diese Woche</text>
+<text x="146" y="204" font-size="15.5" fill="#161a2e" font-weight="400" text-anchor="start">Einladung, Anhörung, Bescheid,</text>
+<text x="146" y="228" font-size="15.5" fill="#161a2e" font-weight="400" text-anchor="start">fehlende Unterlagen</text>
+<rect x="10" y="256" width="380" height="98" rx="10" fill="#eaf7ef" stroke="#15803d" stroke-width="2"/>
+<rect x="26" y="300" width="92" height="46" rx="4" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+<path d="M26 303 L72.0 326.68 L118 303" fill="none" stroke="#15803d" stroke-width="2" stroke-linejoin="round"/>
+<rect x="30" y="287" width="92" height="46" rx="4" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+<path d="M30 290 L76.0 313.68 L122 290" fill="none" stroke="#15803d" stroke-width="2" stroke-linejoin="round"/>
+<text x="146" y="283" font-size="17.5" fill="#15803d" font-weight="700" text-anchor="start">Lesen und abheften</text>
+<text x="146" y="310" font-size="15.5" fill="#161a2e" font-weight="400" text-anchor="start">Informationen,</text>
+<text x="146" y="334" font-size="15.5" fill="#161a2e" font-weight="400" text-anchor="start">gute Bescheide</text>
+<rect x="10" y="362" width="380" height="30" rx="8" fill="#eef1f5"/>
+<text x="200" y="383" font-size="16" fill="#161a2e" font-weight="700" text-anchor="middle">Immer: zuerst alle öffnen, dann sortieren!</text>
+</svg>

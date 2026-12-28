@@ -1,0 +1,242 @@
+# Translations of briefe-von-behoerden.md, made by computer. The German text is the original.
+# kurz: one line per point of "Kurz gesagt". plus: the tips with a star. spiel: per scene of the game [task, rule, phrase].
+uk:
+  kurz:
+    - "Відкривайте кожен лист того самого дня й напишіть на ньому дату."
+    - "Спершу знайдіть три речі: хто пише? що я маю зробити? до якого дня?"
+    - "Не встигаєте вчасно? Попросіть більше часу ще до кінця строку."
+    - "Не згодні з рішенням (Bescheid)? Здебільшого у Вас є один місяць на заперечення."
+    - "Жовтий конверт? Прочитайте негайно. Часто у Вас лише два тижні."
+  plus:
+    t-geld: "Допомога на житло, гроші на дітей, повернення податків: усе це теж приходить із рішенням. Хто не відкриває лист, може так і не дізнатися, що установі ще потрібен номер рахунку."
+    t-zeichen: "Пишіть цей номер угорі на кожній відповіді й тримайте його напоготові перед дзвінком. Тоді установа знайде Вашу справу за секунди, і Вам не доведеться п’ять разів диктувати своє прізвище."
+    t-marker: "Немає маркера? Підійде й олівець: лінія під «хто», хвилька під завданням і коло навколо дати. Найкраще позначати на копії."
+    t-amtsdeutsch: "У правилах допуску транспорту поворотник справді називається «покажчик напрямку руху», а гудок – «пристрій для звукових сигналів». Спробуйте в авто: «Любий, увімкни, будь ласка, пристрій для звукових сигналів!»"
+    t-mahn: "Фірма заповнює заяву, а суд пересилає її далі. Чи Ви справді щось купили, суд не знає. Тому за законом саме це має стояти в наказі: суд не перевіряв, чи фірма має рацію."
+    t-elster: "ELSTER означає «електронна податкова декларація». Але Elster – це ще й чорно-білий птах, сорока. Кажуть, вона любить красти блискучі речі. Смілива назва для податкової!"
+    t-frist: "Завжди називайте причину й нову дату. «Мені потрібно більше часу» – слабко. «Орендодавець надішле довідку до 12 травня, прошу дати мені час до 18 травня» – сильно."
+    t-beistand: "Те, що Ваш супровідник скаже в розмові, вважається Вашими словами. Щось не так – скажіть одразу. Багатьом допомагає вже те, що хтось поруч і занотовує."
+    t-widerspruch: "Це майже кожне третє заперечення. Часто установа й не помилялася: приблизно в половині цих випадків бракувало документів, і вони надійшли лише із запереченням. Тож надсилайте все одразу."
+  spiel:
+    start: ["Сьогодні вранці Ваше ліжко раптом стало дуже великим. Потім кімната. Потім ложка. Тепер Ви два сантиметри заввишки й живете в грибі на краю луки. Узагалі тут гарно. Лише одне на луці так само, як скрізь: приходить пошта з установи. І кожен лист більший за Вас. Читайте уважно – тоді знову виростете."]
+    aufmachen: ["Пошта! На піщаній стежці стоїть листоноша. Він зовсім захекався або просто відпочиває. У нього це виглядає однаково.", "Відкривайте кожен лист того самого дня й пишіть на ньому сьогоднішню дату. Вистачить п’яти хвилин.", "Я відкрию лист одразу сьогодні."]
+    einladung: ["Перший лист лежить розкритий у траві. Він більший за Ваш дім. Усе одно прочитайте його.", "П’ять запитань до кожного листа: хто пише? про що йдеться? що мені робити? до якого дня? кого можна запитати?", "На жаль, мені потрібен інший час зустрічі."]
+    mitbringen: ["У понеділок зустріч. Ви не хочете нічого забути. Біля квітів сидить Марі Пункт, вона тут усіх консультує.", "На зустріч беріть: лист, посвідчення, документи, названі в листі, ручку й папір. Ніколи – гроші чи подарунки.", "Які документи мені принести?"]
+    schalter: ["У мурашнику 200 коридорів і жодного вікна. Ви прийшли вчасно. Ідіть до віконця 1.", "Не зрозуміли слово? Одразу перепитайте. Установа мусить Вам допомагати й пояснювати.", "Чи можете Ви пояснити мені це простіше?"]
+    amtsdeutsch: ["У зоні очікування висить плакат із дуже довгими словами. Перед ним сидить Марі Пункт і всміхається.", "Довгі слова читають із кінця: Wohnungsgeber-Bestätigung – це підтвердження (Bestätigung), а саме від орендодавця.", "Що означає це слово у звичайному житті?"]
+    bescheid: ["Тиждень по тому. Пан Шляйх махає Вам іще з учора. У нього новий лист, і він ще більший за перший.", "Місяць означає: те саме число, наступний місяць. Якщо це субота, неділя чи свято, діє наступний робочий день. Тоді відповідь уже має бути в установі.", "До якого дня моє заперечення має бути у Вас?"]
+    widerspruch: ["Дві ноги, а не вісім. Це Ви хочете сказати установі. Але як? Марі Пункт точно знає.", "Заперечення подають письмово, з підписом, датою й номером справи. Досить одного речення, причину можна надіслати пізніше. Збережіть доказ.", "Цим я подаю заперечення проти Вашого рішення."]
+    faelscher: ["За конюшиною хтось дзижчить. Він у капелюсі, з портфелем, і махає листом.", "Терміново, QR-код, дивний рахунок? Не платіть і не скануйте. Самі знайдіть номер установи й перепитайте.", "Спершу я сам / сама запитаю в установі."]
+    stiefel: ["Іде дощ, і кожна крапля завбільшки з бочку. Ви забігаєте в старий гумовий чобіт. Там хтось дуже сумно грає на скрипці.", "Багато хто боїться листів. Удвох легше: спершу лише відкрити, потім розкласти на три стоси.", "Можемо прочитати лист разом?"]
+    gelb: ["У чобіт стукають. Надворі стоїть оса з жовтим конвертом. Фрідолін ховається за Вами.", "На жовтому конверті важлива дата зовні. На судовий наказ про сплату маєте два тижні. Рахунок неправильний? Позначте «Widerspruch» і надішліть до суду.", "Я заперечую проти судового наказу про сплату."]
+    stapel: ["Найважчий лист готовий. Тепер решта. Ще раз підійдіть до Фрідоліна.", "Спершу відкрийте всі листи, потім розкладіть: сьогодні, цього тижня, у теку. Термінових мало. А в деяких навіть гроші.", "Який лист сьогодні терміновий?"]
+ar:
+  kurz:
+    - "افتح كل رسالة في اليوم نفسه، واكتب عليها التاريخ."
+    - "ابحث أولًا عن ثلاثة أشياء: من يكتب؟ ماذا عليّ أن أفعل؟ حتى متى؟"
+    - "لن تلحق الموعد؟ اطلب وقتًا إضافيًا قبل انتهاء المهلة."
+    - "لا توافق على القرار (Bescheid)؟ لديك في الغالب شهر واحد للاعتراض."
+    - "ظرف أصفر؟ اقرأه فورًا. غالبًا لديك أسبوعان فقط."
+  plus:
+    t-geld: "إعانة السكن، إعانة الأطفال، استرداد الضرائب: هذا أيضًا يصل مع قرار رسمي. من لا يفتح الرسالة قد لا يعرف أبدًا أن الدائرة ما زالت تحتاج إلى رقم الحساب."
+    t-zeichen: "اكتب هذا الرقم في أعلى كل رد، وجهّزه قبل أن تتصل. عندها تجد الدائرة ملفك في ثوانٍ، ولن تضطر إلى تهجئة اسمك خمس مرات."
+    t-marker: "لا يوجد قلم تظليل؟ قلم الرصاص يكفي: خط تحت «من»، وخط متموّج تحت المهمة، ودائرة حول التاريخ. الأفضل أن تضع العلامات على نسخة."
+    t-amtsdeutsch: "في لائحة ترخيص المركبات اسم إشارة الانعطاف فعلًا «مبيّن اتجاه السير»، واسم البوق «تجهيزة للإشارات الصوتية». جرّبها في السيارة: «عزيزي، شغّل من فضلك تجهيزة الإشارات الصوتية!»"
+    t-mahn: "تملأ الشركة طلبًا، والمحكمة ترسله فقط. هل اشتريت شيئًا فعلًا؟ المحكمة لا تعرف. لذلك يقول القانون إن هذه الجملة يجب أن تكون في أمر الدفع: المحكمة لم تفحص هل الشركة على حق."
+    t-elster: "ELSTER تعني «الإقرار الضريبي الإلكتروني». لكن Elster هي أيضًا طائر أبيض وأسود اسمه العقعق. يقال إنه يحب سرقة الأشياء اللامعة. اسم جريء لمصلحة الضرائب!"
+    t-frist: "اذكر دائمًا سببًا وتاريخًا جديدًا. «أحتاج وقتًا أكثر» جملة ضعيفة. «يرسل لي المؤجّر الإثبات حتى 12 مايو، أرجو مهلة حتى 18 مايو» جملة قوية."
+    t-beistand: "ما يقوله مرافقك في الحديث يُحسب كأنك أنت قلته. إن كان شيء غير صحيح فقل ذلك فورًا. كثيرون يساعدهم مجرد وجود شخص معهم يكتب الملاحظات."
+    t-widerspruch: "هذا تقريبًا كل اعتراض ثالث. وغالبًا لم تخطئ الدائرة في الحساب: في نحو نصف هذه الحالات كانت هناك وثائق ناقصة ووصلت مع الاعتراض فقط. لذلك أرسل كل شيء من البداية."
+  spiel:
+    start: ["هذا الصباح أصبح سريرك فجأة كبيرًا جدًا. ثم الغرفة. ثم الملعقة. طولك الآن سنتيمتران، وتسكن في فطر على طرف المرج. المكان جميل في الحقيقة. شيء واحد فقط هنا كما في كل مكان: يصل بريد من الدائرة. وكل رسالة أكبر منك. اقرأ بدقة، وعندها تكبر من جديد."]
+    aufmachen: ["وصل البريد! على الطريق الرملي يقف ساعي البريد. إنه يلهث، أو يأخذ استراحة. عنده يبدو الأمران متشابهين.", "افتح كل رسالة في اليوم نفسه واكتب عليها تاريخ اليوم. خمس دقائق تكفي.", "سأفتح الرسالة اليوم فورًا."]
+    einladung: ["الرسالة الأولى مفتوحة على العشب. إنها أكبر من بيتك. اقرأها مع ذلك.", "خمسة أسئلة لكل رسالة: من يكتب؟ ما الموضوع؟ ماذا عليّ أن أفعل؟ حتى متى؟ من يمكنني أن أسأل؟", "أحتاج للأسف إلى موعد جديد."]
+    mitbringen: ["الموعد يوم الاثنين، ولا تريد أن تنسى شيئًا. عند الزهور تجلس ماري بونكت، وهي تقدّم المشورة للجميع هنا.", "إلى الموعد تأخذ: الرسالة، والهوية، والأوراق المذكورة في الرسالة، وقلمًا وورقة. لا مال ولا هدايا أبدًا.", "ما الوثائق التي يجب أن أحضرها؟"]
+    schalter: ["في بيت النمل 200 ممر ولا نافذة واحدة. وصلتَ في الموعد. اذهب إلى الشباك رقم 1.", "لم تفهم الكلمة؟ اسأل فورًا. يجب على الدائرة أن تساعدك وتشرح لك.", "هل يمكنك من فضلك أن تشرح لي ذلك بطريقة أبسط؟"]
+    amtsdeutsch: ["في قاعة الانتظار ملصق فيه كلمات طويلة جدًا. أمامه تجلس ماري بونكت وتبتسم.", "تُقرأ الكلمات الطويلة من آخرها: Wohnungsgeber-Bestätigung هي تأكيد (Bestätigung)، وهو من المؤجّر.", "ماذا تعني هذه الكلمة في الحياة العادية؟"]
+    bescheid: ["بعد أسبوع. السيد شلايش يلوّح لك منذ أمس. معه رسالة جديدة، وهي أكبر من الأولى.", "شهر واحد يعني: الرقم نفسه في الشهر التالي. إن كان يوم سبت أو أحد أو عطلة، يُحسب يوم العمل التالي. عندها يجب أن يكون الرد قد وصل إلى الدائرة.", "حتى متى يجب أن يصل اعتراضي إليكم؟"]
+    widerspruch: ["ساقان، لا ثماني سيقان. هذا ما تريد أن تقوله للدائرة. لكن كيف؟ ماري بونكت تعرف بالتأكيد.", "الاعتراض مكتوب وموقّع، مع التاريخ ورقم الملف. جملة واحدة تكفي، والسبب يمكن أن يأتي لاحقًا. احتفظ بإثبات.", "أعترض بهذا على قراركم."]
+    faelscher: ["خلف البرسيم أحد يطنّ. يلبس قبعة ويحمل حقيبة ويلوّح برسالة.", "مستعجل، رمز QR، حساب غريب؟ لا تدفع ولا تمسح الرمز. ابحث بنفسك عن رقم الدائرة واسأل.", "سأسأل الدائرة بنفسي أولًا."]
+    stiefel: ["تمطر، وكل قطرة بحجم برميل. تركض إلى حذاء مطاطي قديم. هناك من يعزف على الكمان بحزن شديد.", "كثيرون يخافون من الرسائل. مع شخص آخر يكون الأمر أسهل: افتحوا أولًا فقط، ثم رتّبوا في ثلاث أكوام.", "هل يمكننا أن نقرأ الرسالة معًا؟"]
+    gelb: ["أحد يطرق الحذاء. في الخارج دبّور معه ظرف أصفر. فريدولين يختبئ خلفك.", "في الظرف الأصفر يُحسب التاريخ المكتوب من الخارج. في أمر الدفع من المحكمة لديك أسبوعان. الفاتورة غير صحيحة؟ ضع علامة عند «Widerspruch» وأرسله إلى المحكمة.", "أعترض على أمر الدفع."]
+    stapel: ["انتهت أصعب رسالة. الآن يأتي الباقي. اذهب إلى فريدولين مرة أخرى.", "افتح أولًا كل الرسائل، ثم رتّبها: اليوم، هذا الأسبوع، للحفظ. القليل منها فقط مستعجل. وفي بعضها مال أيضًا.", "أي رسالة مستعجلة اليوم؟"]
+fa:
+  kurz:
+    - "هر نامه را همان روز باز کنید و تاریخ را روی آن بنویسید."
+    - "اول سه چیز را پیدا کنید: چه کسی می‌نویسد؟ من چه باید بکنم؟ تا کی؟"
+    - "به‌موقع نمی‌رسید؟ پیش از پایان مهلت، وقت بیشتری بخواهید."
+    - "با حکم (Bescheid) موافق نیستید؟ معمولاً یک ماه برای اعتراض وقت دارید."
+    - "پاکت زرد؟ فوراً بخوانید. اغلب فقط دو هفته وقت دارید."
+  plus:
+    t-geld: "کمک‌هزینهٔ مسکن، پول فرزند، برگشت مالیات: این‌ها هم با یک حکم اداری می‌آیند. کسی که نامه را باز نمی‌کند، شاید هرگز نفهمد که اداره هنوز شمارهٔ حساب را لازم دارد."
+    t-zeichen: "این شماره را بالای هر پاسخ بنویسید و پیش از تماس تلفنی آماده بگذارید. آن‌وقت اداره پروندهٔ شما را در چند ثانیه پیدا می‌کند و لازم نیست نامتان را پنج بار هجی کنید."
+    t-marker: "ماژیک ندارید؟ مداد هم خوب است: یک خط زیر «چه کسی»، یک خط موج‌دار زیر کار، و یک دایره دور تاریخ. بهتر است روی کپی علامت بزنید."
+    t-amtsdeutsch: "در آیین‌نامهٔ وسایل نقلیه، راهنمای ماشین واقعاً «نشان‌دهندهٔ جهت حرکت» نام دارد و بوق «تجهیزات علامت صوتی». در ماشین امتحان کنید: «عزیزم، لطفاً تجهیزات علامت صوتی را فعال کن!»"
+    t-mahn: "شرکت یک فرم پر می‌کند و دادگاه آن را فقط می‌فرستد. دادگاه نمی‌داند که شما واقعاً چیزی خریده‌اید یا نه. برای همین قانون می‌گوید باید در اخطار نوشته شود: دادگاه بررسی نکرده که حق با شرکت است یا نه."
+    t-elster: "ELSTER یعنی «اظهارنامهٔ مالیاتی الکترونیکی». ولی Elster یک پرندهٔ سیاه و سفید هم هست: زاغی. می‌گویند دوست دارد چیزهای براق بدزدد. برای ادارهٔ مالیات اسم شجاعانه‌ای است!"
+    t-frist: "همیشه یک دلیل و یک تاریخ تازه بگویید. «وقت بیشتری لازم دارم» ضعیف است. «صاحب‌خانه تأییدیه را تا ۱۲ مه می‌فرستد، لطفاً تا ۱۸ مه به من وقت بدهید» قوی است."
+    t-beistand: "حرفی که همراه شما در گفت‌وگو می‌زند، مثل حرف خودتان حساب می‌شود. اگر چیزی درست نیست، فوراً بگویید. برای خیلی‌ها همین که کسی کنارشان باشد و یادداشت بردارد، کمک است."
+    t-widerspruch: "این تقریباً یک‌سوم اعتراض‌هاست. اغلب اداره اصلاً اشتباه حساب نکرده بود: در حدود نیمی از این موارد مدارکی کم بود و تازه با اعتراض رسید. پس همه چیز را از اول بفرستید."
+  spiel:
+    start: ["امروز صبح تختتان ناگهان خیلی بزرگ شد. بعد اتاق. بعد قاشق. حالا قد شما دو سانتی‌متر است و در یک قارچ کنار چمنزار زندگی می‌کنید. راستش این‌جا خیلی قشنگ است. فقط یک چیز مثل همه‌جاست: از اداره نامه می‌آید. و هر نامه از شما بزرگ‌تر است. دقیق بخوانید، آن‌وقت دوباره بزرگ می‌شوید."]
+    aufmachen: ["پست آمد! نامه‌رسان روی راه شنی ایستاده است. یا نفسش بند آمده، یا دارد استراحت می‌کند. در او هر دو یک شکل است.", "هر نامه را همان روز باز کنید و تاریخ امروز را روی آن بنویسید. پنج دقیقه کافی است.", "نامه را همین امروز باز می‌کنم."]
+    einladung: ["نامهٔ اول باز روی چمن افتاده است. از خانهٔ شما بزرگ‌تر است. با این حال آن را بخوانید.", "پنج سؤال برای هر نامه: چه کسی می‌نویسد؟ موضوع چیست؟ چه باید بکنم؟ تا کی؟ از چه کسی می‌توانم بپرسم؟", "متأسفانه به یک وقت دیگر نیاز دارم."]
+    mitbringen: ["دوشنبه قرار دارید و نمی‌خواهید چیزی را فراموش کنید. کنار گل‌ها ماری پونکت نشسته است، او این‌جا به همه مشاوره می‌دهد.", "برای قرار این‌ها لازم است: نامه، کارت شناسایی، مدارکی که در نامه آمده، خودکار و کاغذ. هرگز پول یا هدیه نبرید.", "چه مدارکی باید بیاورم؟"]
+    schalter: ["لانهٔ مورچه‌ها ۲۰۰ راهرو دارد و هیچ پنجره‌ای ندارد. به‌موقع رسیده‌اید. به باجهٔ ۱ بروید.", "کلمه را نفهمیدید؟ فوراً بپرسید. اداره باید به شما کمک کند و توضیح بدهد.", "می‌شود لطفاً ساده‌تر برایم توضیح بدهید؟"]
+    amtsdeutsch: ["در سالن انتظار پوستری با کلمه‌های خیلی بلند آویزان است. جلویش ماری پونکت نشسته و لبخند می‌زند.", "کلمه‌های بلند را از آخر می‌خوانند: Wohnungsgeber-Bestätigung یک تأییدیه (Bestätigung) است، از طرف صاحب‌خانه.", "این کلمه در زندگی عادی یعنی چه؟"]
+    bescheid: ["یک هفته بعد. آقای شلایش از دیروز دست تکان می‌دهد. نامهٔ تازه‌ای دارد که از اولی هم بزرگ‌تر است.", "یک ماه یعنی: همان عدد در ماه بعد. اگر شنبه، یکشنبه یا تعطیل باشد، روز کاری بعدی حساب است. آن روز پاسخ باید در اداره باشد.", "اعتراض من تا کی باید به دست شما برسد؟"]
+    widerspruch: ["دو پا، نه هشت پا. این را می‌خواهید به اداره بگویید. ولی چطور؟ ماری پونکت حتماً می‌داند.", "اعتراض باید کتبی و با امضا باشد، با تاریخ و شمارهٔ پرونده. یک جمله کافی است، دلیل می‌تواند بعداً بیاید. یک مدرک نگه دارید.", "بدین‌وسیله به حکم شما اعتراض می‌کنم."]
+    faelscher: ["پشت شبدر کسی وزوز می‌کند. کلاه و کیف دارد و نامه‌ای را تکان می‌دهد.", "عجله، کد QR، حساب عجیب؟ پول ندهید و اسکن نکنید. خودتان شمارهٔ اداره را پیدا کنید و بپرسید.", "اول خودم از اداره می‌پرسم."]
+    stiefel: ["باران می‌بارد و هر قطره به بزرگی یک بشکه است. به داخل یک چکمهٔ لاستیکی کهنه می‌دوید. آنجا کسی خیلی غمگین ویولن می‌زند.", "خیلی‌ها از نامه‌ها می‌ترسند. دونفری آسان‌تر است: اول فقط باز کنید، بعد در سه دسته بگذارید.", "می‌توانیم نامه را با هم بخوانیم؟"]
+    gelb: ["کسی به چکمه می‌کوبد. بیرون یک زنبور با پاکت زرد ایستاده است. فریدولین پشت شما پنهان می‌شود.", "در پاکت زرد، تاریخ روی پاکت مهم است. برای اخطار پرداخت دادگاه دو هفته وقت دارید. صورت‌حساب درست نیست؟ «Widerspruch» را علامت بزنید و به دادگاه بفرستید.", "به اخطار پرداخت اعتراض می‌کنم."]
+    stapel: ["سخت‌ترین نامه تمام شد. حالا نوبت بقیه است. یک بار دیگر پیش فریدولین بروید.", "اول همهٔ نامه‌ها را باز کنید، بعد مرتب کنید: همین امروز، این هفته، بایگانی. فقط چند تا فوری است. در بعضی‌ها حتی پول هست.", "کدام نامه امروز فوری است؟"]
+tr:
+  kurz:
+    - "Her mektubu aynı gün açın ve üzerine tarihi yazın."
+    - "Önce üç şeyi arayın: Kim yazıyor? Ne yapmam gerekiyor? Ne zamana kadar?"
+    - "Zamanında yetiştiremiyor musunuz? Süre bitmeden önce ek süre isteyin."
+    - "Kararı (Bescheid) doğru bulmuyor musunuz? İtiraz için çoğunlukla bir ayınız var."
+    - "Sarı zarf mı? Hemen okuyun. Çoğu zaman yalnızca iki haftanız var."
+  plus:
+    t-geld: "Kira yardımı, çocuk parası, vergi iadesi: Bunlar da resmî karar yazısıyla gelir. Mektubu açmayan kişi, dairenin hâlâ hesap numarasını beklediğini belki hiç öğrenmez."
+    t-zeichen: "Bu numarayı her yanıtın üst kısmına yazın ve telefon etmeden önce hazır tutun. O zaman daire dosyanızı saniyeler içinde bulur, siz de adınızı beş kez hecelemek zorunda kalmazsınız."
+    t-marker: "Fosforlu kalem yok mu? Kurşun kalem de olur: “Kim”in altına düz çizgi, görevin altına dalgalı çizgi, tarihin çevresine daire. En iyisi bir kopya üzerinde işaretlemek."
+    t-amtsdeutsch: "Araç yönetmeliğinde sinyal lambasının adı gerçekten “hareket yönü göstergesi”, kornanın adı ise “sesli işaret düzeneği”. Arabada deneyin: “Canım, sesli işaret düzeneğini çalıştırır mısın?”"
+    t-mahn: "Firma bir form doldurur, mahkeme bunu yalnızca iletir. Gerçekten bir şey satın alıp almadığınızı mahkeme bilmez. Bu yüzden yasaya göre ödeme emrinde tam da bu yazmalıdır: Mahkeme, firmanın haklı olup olmadığını incelemedi."
+    t-elster: "ELSTER “elektronik vergi beyannamesi” demektir. Ama Elster aynı zamanda siyah beyaz bir kuştur: saksağan. Parlak şeyleri çalmayı sevdiği söylenir. Vergi dairesi için cesur bir isim!"
+    t-frist: "Her zaman bir neden ve yeni bir tarih söyleyin. “Daha fazla zamana ihtiyacım var” zayıftır. “Ev sahibi belgeyi 12 Mayıs’a kadar gönderiyor, lütfen bana 18 Mayıs’a kadar süre verin” güçlüdür."
+    t-beistand: "Yanınızdaki kişinin görüşmede söyledikleri sizin sözünüz sayılır. Bir şey doğru değilse hemen söyleyin. Birçok kişiye, birinin yanında olup not alması bile yeter."
+    t-widerspruch: "Bu, neredeyse her üç itirazdan biri. Çoğu zaman daire yanlış hesaplamamıştı: Bu durumların yaklaşık yarısında belgeler eksikti ve ancak itirazla birlikte geldi. Yani her şeyi baştan gönderin."
+  spiel:
+    start: ["Bu sabah yatağınız birden çok büyüktü. Sonra oda. Sonra kaşık. Artık boyunuz iki santimetre ve çayırın kenarında bir mantarda oturuyorsunuz. Aslında burası oldukça güzel. Yalnız bir şey çayırda da her yerdeki gibi: Daireden mektup geliyor. Ve her mektup sizden büyük. Dikkatle okuyun, o zaman yeniden büyürsünüz."]
+    aufmachen: ["Posta geldi! Kumlu yolda postacı duruyor. Nefes nefese kalmış ya da mola veriyor. Onda ikisi de aynı görünüyor.", "Her mektubu aynı gün açın ve üzerine bugünün tarihini yazın. Beş dakika yeter.", "Mektubu hemen bugün açıyorum."]
+    einladung: ["İlk mektup çimenlerin üzerinde açık duruyor. Evinizden büyük. Yine de okuyun.", "Her mektuba beş soru: Kim yazıyor? Konu ne? Ne yapmalıyım? Ne zamana kadar? Kime sorabilirim?", "Ne yazık ki yeni bir randevuya ihtiyacım var."]
+    mitbringen: ["Pazartesi randevunuz var ve hiçbir şeyi unutmak istemiyorsunuz. Çiçeklerin yanında Marie Punkt oturuyor, burada herkese danışmanlık yapıyor.", "Randevuya şunlar götürülür: mektup, kimlik, mektupta yazan belgeler, kalem ve kâğıt. Asla para ya da hediye değil.", "Hangi belgeleri getirmem gerekiyor?"]
+    schalter: ["Karınca yuvasında 200 koridor var, pencere yok. Tam zamanında geldiniz. 1 numaralı gişeye gidin.", "Kelimeyi anlamadınız mı? Hemen sorun. Daire size yardım etmek ve bilgi vermek zorunda.", "Bunu bana daha basit anlatabilir misiniz, lütfen?"]
+    amtsdeutsch: ["Bekleme alanında çok uzun kelimelerle dolu bir afiş asılı. Önünde Marie Punkt oturmuş gülümsüyor.", "Uzun kelimeler sondan okunur: Wohnungsgeber-Bestätigung bir onay yazısıdır (Bestätigung), yani ev sahibinden.", "Bu kelime günlük hayatta ne demek?"]
+    bescheid: ["Bir hafta sonra. Bay Schleich dünden beri el sallıyor. Yeni bir mektubu var ve bu, ilkinden de büyük.", "Bir ay şu demek: aynı sayı, sonraki ay. O gün cumartesi, pazar ya da tatilse sonraki iş günü geçerlidir. O gün yanıt dairede olmalıdır.", "İtirazım en geç ne zaman elinizde olmalı?"]
+    widerspruch: ["İki bacak, sekiz değil. Daireye bunu söylemek istiyorsunuz. Ama nasıl? Marie Punkt mutlaka bilir.", "İtiraz yazılı ve imzalı olur, tarih ve dosya numarasıyla. Bir cümle yeter, gerekçe sonra gelebilir. Bir kanıt saklayın.", "Kararınıza itiraz ediyorum."]
+    faelscher: ["Yoncanın arkasında biri vızıldıyor. Şapkalı ve çantalı, elinde bir mektup sallıyor.", "Acele, QR kod, tuhaf bir hesap mı? Ödemeyin, okutmayın. Dairenin numarasını kendiniz bulun ve sorun.", "Önce kendim daireye sorarım."]
+    stiefel: ["Yağmur yağıyor, her damla bir fıçı kadar büyük. Eski bir lastik çizmenin içine koşuyorsunuz. Orada biri çok hüzünlü keman çalıyor.", "Mektuplardan korkan çok kişi var. İki kişiyle daha kolay: önce sadece açın, sonra üç yığına ayırın.", "Mektubu birlikte okuyabilir miyiz?"]
+    gelb: ["Çizmenin kapısı çalınıyor. Dışarıda sarı zarflı bir yaban arısı duruyor. Fridolin arkanıza saklanıyor.", "Sarı zarfta dıştaki tarih geçerlidir. Mahkemenin ödeme emrinde iki haftanız var. Fatura yanlış mı? “Widerspruch” kutusunu işaretleyin ve mahkemeye gönderin.", "Ödeme emrine itiraz ediyorum."]
+    stapel: ["En zor mektup bitti. Şimdi sıra gerisinde. Bir kez daha Fridolin’e gidin.", "Önce bütün mektupları açın, sonra ayırın: bugün, bu hafta, dosyaya. Yalnızca birkaçı acildir. Bazılarının içinde para bile var.", "Bugün hangi mektup acil?"]
+bg:
+  kurz:
+    - "Отваряйте всяко писмо още същия ден и напишете датата върху него."
+    - "Първо потърсете три неща: Кой пише? Какво трябва да направя? До кога?"
+    - "Не успявате навреме? Помолете за още време, преди срокът да изтече."
+    - "Не сте съгласни с решението (Bescheid)? Най-често имате един месец за възражение."
+    - "Жълт плик? Прочетете го веднага. Често имате само две седмици."
+  plus:
+    t-geld: "Помощ за жилище, детски надбавки, върнати данъци: и това идва с официално решение. Който не отвори писмото, може никога да не разбере, че службата още чака номера на сметката."
+    t-zeichen: "Пишете този номер най-горе на всеки отговор и го дръжте под ръка, преди да се обадите. Тогава службата намира преписката Ви за секунди и не се налага да диктувате името си пет пъти."
+    t-marker: "Нямате маркер? И молив върши работа: линия под „кой“, вълничка под задачата и кръгче около датата. Най-добре отбелязвайте върху копие."
+    t-amtsdeutsch: "В наредбата за превозните средства мигачът наистина се казва „указател за посоката на движение“, а клаксонът – „устройство за звукови сигнали“. Опитайте в колата: „Скъпи, задействай, моля, устройството за звукови сигнали!“"
+    t-mahn: "Фирмата попълва заявление, а съдът само го препраща. Дали наистина сте купили нещо, съдът не знае. Затова според закона точно това трябва да пише в заповедта: съдът не е проверявал дали фирмата е права."
+    t-elster: "ELSTER означава „електронна данъчна декларация“. Но Elster е и черно-бяла птица: сврака. Казват, че обича да краде лъскави неща. Смело име за данъчната служба!"
+    t-frist: "Винаги казвайте причина и нова дата. „Трябва ми още време“ е слабо. „Наемодателят ще ми изпрати документа до 12 май, моля, дайте ми време до 18 май“ е силно."
+    t-beistand: "Каквото каже придружителят Ви в разговора, се смята за казано от Вас. Ако нещо не е вярно, кажете го веднага. На мнозина помага дори само това, че някой е до тях и си води бележки."
+    t-widerspruch: "Това е почти всяко трето възражение. Често службата изобщо не е сгрешила: в около половината от тези случаи са липсвали документи и са дошли едва с възражението. Затова изпращайте всичко наведнъж."
+  spiel:
+    start: ["Тази сутрин леглото Ви изведнъж беше много голямо. После стаята. После лъжицата. Сега сте високи два сантиметра и живеете в гъба в края на поляната. Всъщност тук е доста хубаво. Само едно нещо е както навсякъде: идва поща от службите. И всяко писмо е по-голямо от Вас. Четете внимателно и ще пораснете отново."]
+    aufmachen: ["Пощата дойде! На пясъчната пътека стои пощальонът. Или е останал без дъх, или си почива. При него двете изглеждат еднакво.", "Отваряйте всяко писмо още същия ден и пишете върху него днешната дата. Пет минути стигат.", "Ще отворя писмото още днес."]
+    einladung: ["Първото писмо лежи отворено в тревата. По-голямо е от къщата Ви. Въпреки това го прочетете.", "Пет въпроса към всяко писмо: Кой пише? За какво става дума? Какво да направя? До кога? Кого мога да попитам?", "За съжаление ми трябва друг час."]
+    mitbringen: ["В понеделник имате час и не искате да забравите нищо. При цветята седи Мари Пункт, тя съветва всички тук.", "За срещата носете: писмото, личната карта, документите от писмото, химикалка и лист. Никога пари или подаръци.", "Какви документи да донеса?"]
+    schalter: ["В мравуняка има 200 коридора и нито един прозорец. Дошли сте навреме. Отидете на гише 1.", "Не разбрахте думата? Попитайте веднага. Службата е длъжна да Ви помогне и да Ви обясни.", "Бихте ли ми го обяснили по-просто?"]
+    amtsdeutsch: ["В чакалнята виси плакат с много дълги думи. Пред него седи Мари Пункт и се усмихва.", "Дългите думи се четат отзад напред: Wohnungsgeber-Bestätigung е потвърждение (Bestätigung), и то от наемодателя.", "Какво означава тази дума в нормалния живот?"]
+    bescheid: ["Една седмица по-късно. Господин Шлайх маха още от вчера. Има ново писмо и то е още по-голямо от първото.", "Един месец означава: същото число, следващия месец. Ако е събота, неделя или празник, важи следващият работен ден. Тогава отговорът вече трябва да е в службата.", "До кога трябва да получите възражението ми?"]
+    widerspruch: ["Два крака, не осем. Това искате да кажете на службата. Но как? Мари Пункт със сигурност знае.", "Възражението е писмено и подписано, с дата и номер на преписката. Едно изречение стига, причината може да дойде по-късно. Пазете доказателство.", "С настоящото подавам възражение срещу Вашето решение."]
+    faelscher: ["Зад детелината някой бръмчи. Носи шапка и чанта и маха с писмо.", "Спешно, QR код, странна сметка? Не плащайте и не сканирайте. Намерете сами номера на службата и попитайте.", "Първо ще попитам сам / сама в службата."]
+    stiefel: ["Вали и всяка капка е голяма колкото бъчва. Изтичвате в стар гумен ботуш. Там някой свири много тъжно на цигулка.", "Мнозина се страхуват от писма. По двама е по-лесно: първо само отворете, после разделете на три купчини.", "Може ли да прочетем писмото заедно?"]
+    gelb: ["На ботуша се чука. Отвън стои оса с жълт плик. Фридолин се крие зад Вас.", "При жълтия плик важи датата отвън. При съдебна заповед за плащане имате две седмици. Сметката не е вярна? Отбележете „Widerspruch“ и изпратете до съда.", "Възразявам срещу заповедта за плащане."]
+    stapel: ["Най-трудното писмо е готово. Сега идва останалото. Отидете още веднъж при Фридолин.", "Първо отворете всички писма, после ги подредете: още днес, тази седмица, в папката. Спешни са само няколко. В някои има дори пари.", "Кое писмо е спешно днес?"]
+ro:
+  kurz:
+    - "Deschideți fiecare scrisoare în aceeași zi și scrieți data pe ea."
+    - "Căutați mai întâi trei lucruri: Cine scrie? Ce trebuie să fac? Până când?"
+    - "Nu reușiți la timp? Cereți mai mult timp înainte de sfârșitul termenului."
+    - "Nu sunteți de acord cu decizia (Bescheid)? De obicei aveți o lună pentru contestație."
+    - "Plic galben? Citiți imediat. Adesea aveți doar două săptămâni."
+  plus:
+    t-geld: "Ajutor pentru chirie, alocație pentru copii, impozit restituit: și acestea vin printr-o decizie oficială. Cine nu deschide scrisoarea poate nu află niciodată că autoritatea mai are nevoie de numărul contului."
+    t-zeichen: "Scrieți acest număr sus pe fiecare răspuns și țineți-l la îndemână înainte să sunați. Atunci autoritatea vă găsește dosarul în câteva secunde și nu trebuie să vă spuneți numele pe litere de cinci ori."
+    t-marker: "Nu aveți marker? Merge și un creion: o linie sub „cine”, o linie ondulată sub sarcină și un cerc în jurul datei. Cel mai bine marcați pe o copie."
+    t-amtsdeutsch: "În regulamentul pentru vehicule, semnalizatorul se numește într-adevăr „indicator al direcției de mers”, iar claxonul „dispozitiv pentru semnale sonore”. Încercați în mașină: „Dragă, acționează te rog dispozitivul pentru semnale sonore!”"
+    t-mahn: "O firmă completează o cerere, iar instanța doar o trimite mai departe. Dacă ați cumpărat cu adevărat ceva, instanța nu știe. De aceea legea spune că exact asta trebuie scris în ordin: instanța nu a verificat dacă firma are dreptate."
+    t-elster: "ELSTER înseamnă „declarație fiscală electronică”. Dar Elster este și o pasăre alb-negru: coțofana. Se spune că îi place să fure lucruri strălucitoare. Un nume curajos pentru fisc!"
+    t-frist: "Spuneți mereu un motiv și o dată nouă. „Am nevoie de mai mult timp” este slab. „Proprietarul îmi trimite confirmarea până pe 12 mai, vă rog să-mi dați timp până pe 18 mai” este puternic."
+    t-beistand: "Ce spune însoțitorul dumneavoastră în discuție contează ca și cum ați fi spus dumneavoastră. Dacă ceva nu este corect, spuneți imediat. Pe mulți îi ajută deja faptul că cineva este alături și notează."
+    t-widerspruch: "Este aproape una din trei contestații. Adesea autoritatea nici nu a calculat greșit: în aproximativ jumătate din aceste cazuri lipseau documente, care au venit abia cu contestația. Trimiteți deci totul de la început."
+  spiel:
+    start: ["Azi-dimineață patul dumneavoastră era deodată foarte mare. Apoi camera. Apoi lingura. Acum aveți doi centimetri și locuiți într-o ciupercă la marginea pajiștii. De fapt e chiar frumos aici. Un singur lucru e ca peste tot: vine poștă de la autorități. Și fiecare scrisoare este mai mare decât dumneavoastră. Citiți cu atenție și veți crește din nou."]
+    aufmachen: ["A venit poșta! Pe cărarea de nisip stă poștașul. Ori abia mai respiră, ori face o pauză. La el arată la fel.", "Deschideți fiecare scrisoare în aceeași zi și scrieți pe ea data de azi. Cinci minute ajung.", "Deschid scrisoarea chiar azi."]
+    einladung: ["Prima scrisoare stă deschisă în iarbă. Este mai mare decât casa dumneavoastră. Citiți-o totuși.", "Cinci întrebări pentru fiecare scrisoare: Cine scrie? Despre ce este vorba? Ce trebuie să fac? Până când? Pe cine pot întreba?", "Din păcate am nevoie de o altă programare."]
+    mitbringen: ["Luni aveți programarea și nu vreți să uitați nimic. Lângă flori stă Marie Punkt, ea îi sfătuiește pe toți de aici.", "La programare luați: scrisoarea, actul de identitate, documentele din scrisoare, pix și hârtie. Niciodată bani sau cadouri.", "Ce documente trebuie să aduc?"]
+    schalter: ["Mușuroiul are 200 de coridoare și nicio fereastră. Ați ajuns la timp. Mergeți la ghișeul 1.", "Nu ați înțeles cuvântul? Întrebați imediat. Autoritatea trebuie să vă ajute și să vă explice.", "Îmi puteți explica, vă rog, mai simplu?"]
+    amtsdeutsch: ["În zona de așteptare atârnă un afiș cu cuvinte foarte lungi. În fața lui stă Marie Punkt și zâmbește.", "Cuvintele lungi se citesc de la sfârșit: Wohnungsgeber-Bestätigung este o confirmare (Bestätigung), și anume de la proprietar.", "Ce înseamnă acest cuvânt în viața de zi cu zi?"]
+    bescheid: ["O săptămână mai târziu. Domnul Schleich face cu mâna încă de ieri. Are o scrisoare nouă, și mai mare decât prima.", "O lună înseamnă: același număr, luna următoare. Dacă este sâmbătă, duminică sau sărbătoare, contează următoarea zi lucrătoare. Atunci răspunsul trebuie să fie deja la autoritate.", "Până când trebuie să ajungă contestația mea la dumneavoastră?"]
+    widerspruch: ["Două picioare, nu opt. Asta vreți să-i spuneți autorității. Dar cum? Marie Punkt știe cu siguranță.", "Contestația este scrisă și semnată, cu dată și număr de dosar. O propoziție ajunge, motivul poate veni mai târziu. Păstrați o dovadă.", "Prin prezenta contest decizia dumneavoastră."]
+    faelscher: ["În spatele trifoiului bâzâie cineva. Poartă pălărie și servietă și flutură o scrisoare.", "Urgent, cod QR, cont ciudat? Nu plătiți și nu scanați. Căutați singuri numărul autorității și întrebați.", "Mai întâi întreb eu la autoritate."]
+    stiefel: ["Plouă, și fiecare picătură este mare cât un butoi. Fugiți într-o cizmă veche de cauciuc. Acolo cineva cântă foarte trist la vioară.", "Mulți se tem de scrisori. În doi este mai ușor: mai întâi doar deschideți, apoi puneți în trei teancuri.", "Putem citi scrisoarea împreună?"]
+    gelb: ["Cineva bate la cizmă. Afară stă o viespe cu un plic galben. Fridolin se ascunde în spatele dumneavoastră.", "La plicul galben contează data de pe exterior. La ordinul de plată aveți două săptămâni. Factura nu este corectă? Bifați „Widerspruch” și trimiteți la instanță.", "Contest ordinul de plată."]
+    stapel: ["Cea mai grea scrisoare este gata. Acum vine restul. Mergeți încă o dată la Fridolin.", "Mai întâi deschideți toate scrisorile, apoi sortați: chiar azi, săptămâna aceasta, la dosar. Doar câteva sunt urgente. În unele sunt chiar bani.", "Ce scrisoare este urgentă azi?"]
+pl:
+  kurz:
+    - "Każdy list proszę otworzyć tego samego dnia i napisać na nim datę."
+    - "Najpierw proszę znaleźć trzy rzeczy: Kto pisze? Co mam zrobić? Do kiedy?"
+    - "Nie zdąży Pan/Pani na czas? Proszę poprosić o więcej czasu przed końcem terminu."
+    - "Nie zgadza się Pan/Pani z decyzją (Bescheid)? Na sprzeciw jest najczęściej jeden miesiąc."
+    - "Żółta koperta? Proszę przeczytać od razu. Często są tylko dwa tygodnie."
+  plus:
+    t-geld: "Dodatek mieszkaniowy, zasiłek na dzieci, zwrot podatku: to też przychodzi z decyzją urzędową. Kto nie otwiera listu, może nigdy się nie dowie, że urząd czeka jeszcze na numer konta."
+    t-zeichen: "Ten numer proszę pisać u góry każdej odpowiedzi i mieć pod ręką przed telefonem. Wtedy urząd znajdzie akta w kilka sekund i nie trzeba pięć razy literować nazwiska."
+    t-marker: "Nie ma zakreślacza? Ołówek też wystarczy: linia pod „kto”, falista linia pod zadaniem i kółko wokół daty. Najlepiej zaznaczać na kopii."
+    t-amtsdeutsch: "W przepisach o pojazdach kierunkowskaz naprawdę nazywa się „wskaźnik kierunku jazdy”, a klakson – „urządzenie do sygnałów dźwiękowych”. Proszę spróbować w samochodzie: „Kochanie, uruchom proszę urządzenie do sygnałów dźwiękowych!”"
+    t-mahn: "Firma wypełnia wniosek, a sąd tylko go przesyła. Czy naprawdę coś Pan/Pani kupił(a), sąd nie wie. Dlatego zgodnie z ustawą właśnie to musi stać w nakazie: sąd nie sprawdził, czy firma ma rację."
+    t-elster: "ELSTER to „elektroniczna deklaracja podatkowa”. Ale Elster to też czarno-biały ptak: sroka. Mówi się, że lubi kraść błyszczące rzeczy. Odważna nazwa jak na urząd skarbowy!"
+    t-frist: "Zawsze proszę podać powód i nową datę. „Potrzebuję więcej czasu” jest słabe. „Właściciel mieszkania prześle mi potwierdzenie do 12 maja, proszę dać mi czas do 18 maja” jest mocne."
+    t-beistand: "To, co powie osoba towarzysząca, liczy się tak, jakby powiedział(a) to Pan/Pani. Coś się nie zgadza? Proszę powiedzieć od razu. Wielu osobom pomaga już to, że ktoś jest obok i notuje."
+    t-widerspruch: "To prawie co trzeci sprzeciw. Często urząd wcale się nie pomylił: w mniej więcej połowie tych spraw brakowało dokumentów i przyszły one dopiero ze sprzeciwem. Proszę więc wysłać wszystko od razu."
+  spiel:
+    start: ["Dziś rano łóżko było nagle bardzo duże. Potem pokój. Potem łyżka. Ma Pan/Pani teraz dwa centymetry i mieszka w grzybie na skraju łąki. Właściwie jest tu całkiem ładnie. Tylko jedno jest na łące tak jak wszędzie: przychodzi poczta z urzędu. A każdy list jest większy od Pana/Pani. Proszę czytać uważnie, wtedy znowu Pan/Pani urośnie."]
+    aufmachen: ["Jest poczta! Na piaszczystej drodze stoi listonosz. Albo brakuje mu tchu, albo robi przerwę. U niego wygląda to tak samo.", "Każdy list proszę otworzyć tego samego dnia i napisać na nim dzisiejszą datę. Wystarczy pięć minut.", "Otworzę ten list jeszcze dzisiaj."]
+    einladung: ["Pierwszy list leży otwarty w trawie. Jest większy niż Pana/Pani dom. Mimo to proszę go przeczytać.", "Pięć pytań do każdego listu: Kto pisze? O co chodzi? Co mam zrobić? Do kiedy? Kogo mogę zapytać?", "Niestety potrzebuję innego terminu."]
+    mitbringen: ["W poniedziałek jest termin i nie chce Pan/Pani niczego zapomnieć. Przy kwiatach siedzi Marie Punkt, ona doradza tu wszystkim.", "Na termin zabieramy: list, dowód, dokumenty z listu, długopis i kartkę. Nigdy pieniędzy ani prezentów.", "Jakie dokumenty mam przynieść?"]
+    schalter: ["Mrowisko ma 200 korytarzy i ani jednego okna. Jest Pan/Pani punktualnie. Proszę iść do okienka 1.", "Nie zna Pan/Pani tego słowa? Proszę od razu zapytać. Urząd musi pomóc i doradzić.", "Czy może mi to Pan/Pani wyjaśnić prościej?"]
+    amtsdeutsch: ["W poczekalni wisi plakat z bardzo długimi słowami. Przed nim siedzi Marie Punkt i się uśmiecha.", "Długie słowa czyta się od końca: Wohnungsgeber-Bestätigung to potwierdzenie (Bestätigung), i to od właściciela mieszkania.", "Co to słowo znaczy w zwykłym życiu?"]
+    bescheid: ["Tydzień później. Pan Schleich macha już od wczoraj. Ma nowy list, jeszcze większy niż pierwszy.", "Jeden miesiąc znaczy: ta sama liczba, następny miesiąc. Jeśli to sobota, niedziela lub święto, liczy się następny dzień roboczy. Wtedy odpowiedź musi już być w urzędzie.", "Do kiedy mój sprzeciw musi być u Państwa?"]
+    widerspruch: ["Dwie nogi, nie osiem. To chce Pan/Pani powiedzieć urzędowi. Ale jak? Marie Punkt na pewno wie.", "Sprzeciw jest na piśmie i podpisany, z datą i numerem sprawy. Wystarczy jedno zdanie, uzasadnienie może przyjść później. Proszę zachować dowód.", "Niniejszym wnoszę sprzeciw od Państwa decyzji."]
+    faelscher: ["Za koniczyną ktoś bzyczy. Ma kapelusz i teczkę i macha listem.", "Pilne, kod QR, dziwne konto? Nie płacić i nie skanować. Proszę samemu znaleźć numer urzędu i zapytać.", "Najpierw sam / sama zapytam w urzędzie."]
+    stiefel: ["Pada, a każda kropla jest wielka jak beczka. Biegnie Pan/Pani do starego kalosza. Ktoś gra tam bardzo smutno na skrzypcach.", "Wielu ludzi boi się listów. We dwoje jest łatwiej: najpierw tylko otworzyć, potem ułożyć na trzy stosy.", "Czy możemy przeczytać ten list razem?"]
+    gelb: ["Ktoś puka do kalosza. Na zewnątrz stoi osa z żółtą kopertą. Fridolin chowa się za Panem/Panią.", "Przy żółtej kopercie liczy się data na zewnątrz. Przy sądowym nakazie zapłaty są dwa tygodnie. Rachunek się nie zgadza? Zaznaczyć „Widerspruch” i wysłać do sądu.", "Wnoszę sprzeciw od nakazu zapłaty."]
+    stapel: ["Najtrudniejszy list jest gotowy. Teraz reszta. Proszę jeszcze raz iść do Fridolina.", "Najpierw otworzyć wszystkie listy, potem posortować: jeszcze dziś, w tym tygodniu, do segregatora. Pilnych jest tylko kilka. W niektórych są nawet pieniądze.", "Który list jest dziś pilny?"]
+ku:
+  kurz:
+    - "Her nameyê di heman rojê de vekin û tarîxê li ser binivîsin."
+    - "Pêşî li sê tiştan bigerin: Kî dinivîse? Divê ez çi bikim? Heta kengî?"
+    - "Hûn di wextê xwe de nagihînin? Berî dawiya mohletê bêtir wext bixwazin."
+    - "Hûn bi biryarê (Bescheid) re ne razî ne? Bi piranî mehek ji bo îtirazê heye."
+    - "Zerfê zer? Tavilê bixwînin. Gelek caran tenê du hefteyên we hene."
+  plus:
+    t-geld: "Alîkariya kirêyê, pereyê zarokan, baca ku vedigere: Ev jî bi biryareke fermî tên. Kesê ku nameyê venake, dibe ku qet nizanibe ku daîre hîn li hejmara hesabê disekine."
+    t-zeichen: "Vê hejmarê li jor li ser her bersivê binivîsin û berî telefonê amade bikin. Wê demê daîre dosyaya we di çend saniyeyan de dibîne û ne hewce ye ku hûn navê xwe pênc caran herf bi herf bibêjin."
+    t-marker: "Pênûsa rengîn tune? Qelema risasê jî dibe: xetek li bin “kî”, xeteke pêlpêlî li bin erkê û çembereke li dora tarîxê. Ya herî baş, li ser kopiyekê nîşan bikin."
+    t-amtsdeutsch: "Di rêziknameya wesayîtan de navê sînyalê bi rastî “nîşandera aliyê ajotinê” ye, û navê kornayê “amûra ji bo îşaretên dengî” ye. Di erebeyê de biceribînin: “Delalê min, ji kerema xwe amûra îşaretên dengî bixebitîne!”"
+    t-mahn: "Şirketek daxwaznameyekê tije dike û dadgeh wê tenê dişîne. Dadgeh nizane ka we bi rastî tiştek kiriye an na. Ji ber vê yekê li gorî qanûnê divê tam ev di fermanê de binivîse: Dadgehê kontrol nekiriye ka şirket mafdar e."
+    t-elster: "ELSTER tê wateya “beyannameya bacê ya elektronîk”. Lê Elster çûkekî reş û spî ye jî: qijik. Dibêjin ew ji dizîna tiştên biriqok hez dike. Ji bo daîreya bacê navekî wêrek e!"
+    t-frist: "Her tim sedemekê û tarîxeke nû bibêjin. “Ji min re bêtir wext lazim e” qels e. “Xwediyê malê heta 12ê gulanê belgeyê dişîne, ji kerema xwe heta 18ê gulanê wext bidin min” xurt e."
+    t-beistand: "Tiştê ku piştevanê we di axaftinê de dibêje, wek gotina we tê hesibandin. Heke tiştek ne rast be, tavilê bibêjin. Ji gelek kesan re bes e ku kesek li cem wan be û binivîse."
+    t-widerspruch: "Ev hema hema ji her sê îtirazan yek e. Gelek caran daîreyê qet şaş hesab nekiribû: Di nêzîkî nîvê van rewşan de belge kêm bûn û tenê bi îtirazê re hatin. Lewma her tiştî ji destpêkê ve bişînin."
+  spiel:
+    start: ["Îro sibehê nivîna we ji nişka ve pir mezin bû. Paşê ode. Paşê kevçî. Niha hûn du santîmetre ne û di kivarkekê de li kêleka mêrgê dijîn. Bi rastî li vir xweş e. Tenê tiştek li mêrgê jî wek her derê ye: Ji daîreyê name tê. Û her name ji we mezintir e. Bi baldarî bixwînin, wê demê hûn dîsa mezin dibin."]
+    aufmachen: ["Poste hat! Li ser rêya qûmê postevan radiweste. Ew bêhnçikyayî ye, an jî bêhna xwe vedide. Li cem wî herdu wek hev in.", "Her nameyê di heman rojê de vekin û tarîxa îro li ser binivîsin. Pênc deqe bes in.", "Ez nameyê hema îro vedikim."]
+    einladung: ["Nameya yekem vekirî di nav giyayê de ye. Ew ji mala we mezintir e. Dîsa jî wê bixwînin.", "Ji bo her nameyê pênc pirs: Kî dinivîse? Mijar çi ye? Divê ez çi bikim? Heta kengî? Ez dikarim ji kê bipirsim?", "Mixabin ji min re randevûyeke din lazim e."]
+    mitbringen: ["Duşemê randevûya we heye û hûn naxwazin tiştekî ji bîr bikin. Li cem kulîlkan Marie Punkt rûniştiye, ew li vir şîretan li herkesî dike.", "Ji bo randevûyê: name, nasname, belgeyên ku di nameyê de ne, pênûs û kaxez. Tu carî ne pere û ne diyarî.", "Divê ez kîjan belgeyan bînim?"]
+    schalter: ["Di kuna mêrûyan de 200 korîdor hene û pencere tune. Hûn di wextê xwe de hatine. Biçin gîşeya 1.", "We peyv fêm nekir? Tavilê bipirsin. Divê daîre alîkariya we bike û ji we re rave bike.", "Hûn dikarin vê ji min re hêsantir rave bikin?"]
+    amtsdeutsch: ["Li cihê bendewariyê afîşek bi peyvên pir dirêj heye. Li ber wê Marie Punkt rûniştiye û dikene.", "Peyvên dirêj ji dawiyê ve tên xwendin: Wohnungsgeber-Bestätigung erêkirinek (Bestätigung) e, ji aliyê xwediyê malê ve.", "Ev peyv di jiyana rojane de çi ye?"]
+    bescheid: ["Hefteyek şûnda. Birêz Schleich ji duh ve destê xwe dihejîne. Nameyeke nû li cem wî ye, ji ya yekem jî mezintir.", "Mehek tê wateya: heman hejmar, meha din. Heke şemî, yekşem an cejn be, roja xebatê ya din derbas dibe. Wê rojê divê bersiv li daîreyê be.", "Divê îtiraza min heta kengî bigihîje we?"]
+    widerspruch: ["Du ling, ne heşt. Hûn dixwazin vê ji daîreyê re bibêjin. Lê çawa? Marie Punkt teqez dizane.", "Îtiraz bi nivîskî û bi îmze ye, bi tarîx û hejmara dosyayê. Hevokek bes e, sedem dikare paşê were. Delîlekê biparêzin.", "Ez bi vê nameyê li dijî biryara we îtiraz dikim."]
+    faelscher: ["Li pişt nefelê yek vizviz dike. Kum û çanteyê wî hene û ew nameyekê dihejîne.", "Bilez, koda QR, hesabekî xerîb? Pere nedin û skan nekin. Hejmara daîreyê bi xwe bibînin û bipirsin.", "Pêşî ez bi xwe ji daîreyê dipirsim."]
+    stiefel: ["Baran dibare û her dilop bi qasî bermîlekê mezin e. Hûn direvin nav pêlaveke lastîk a kevn. Li wir yek pir xemgîn kemanê lê dide.", "Gelek kes ji nameyan ditirsin. Bi du kesan hêsantir e: pêşî tenê vekin, paşê bikin sê kom.", "Em dikarin nameyê bi hev re bixwînin?"]
+    gelb: ["Li pêlavê dixin. Li derve moza zer bi zerfekî zer radiweste. Fridolin xwe li pişt we vedişêre.", "Li ser zerfê zer tarîxa li derve derbas dibe. Ji bo fermana dayînê du hefteyên we hene. Fatûre ne rast e? “Widerspruch” nîşan bikin û ji dadgehê re bişînin.", "Ez li dijî fermana dayînê îtiraz dikim."]
+    stapel: ["Nameya herî giran qediya. Niha dora yên din e. Careke din biçin cem Fridolin.", "Pêşî hemû nameyan vekin, paşê rêz bikin: hema îro, vê hefteyê, dosya. Tenê çend heb bilez in. Di hinekan de pere jî hene.", "Îro kîjan name bilez e?"]

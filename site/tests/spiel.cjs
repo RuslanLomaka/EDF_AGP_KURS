@@ -169,6 +169,27 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
       await feld.locator('.ab-antwort').filter({ hasText: s.wege.find(x => x.gut).text }).click();
       await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
     },
+    /** Taps one wrong line first (one mistake is allowed), then finds every line, the last day and the right way. */
+    brief: async s => {
+      const { letzterTag, gezaehlt } = require('../assets/abenteuer-brief.js');
+      let falsch = false;
+      for (const f of s.fragen) {
+        await feld.locator('.ab-auftrag').filter({ hasText: fuell(f.was) }).waitFor();
+        if (f.zeile) {
+          if (!falsch) {
+            falsch = true;
+            await feld.locator(`.ab-briefzeile[data-zeile="${s.zeilen.find(q => q.id !== f.zeile).id}"]`).click();
+            await feld.locator('.ab-drin').filter({ hasText: 'Nicht diese Zeile' }).waitFor();
+          }
+          await feld.locator(`.ab-briefzeile[data-zeile="${f.zeile}"]`).click();
+        } else if (f.tag) {
+          const tag = letzterTag(f.tag.ab, f.tag.plus, f.tag.frei);
+          if (await feld.locator(`.ab-tag[data-tag="${gezaehlt(f.tag.ab, f.tag.plus)}"]`).count() !== 1) throw new Error('letter: the counted day is not in the calendar');
+          await feld.locator(`.ab-tag[data-tag="${tag}"]`).click();
+        } else await feld.locator('.ab-antwort').filter({ hasText: fuell(f.wege.find(x => x.gut).text) }).click();
+        await feld.locator('.ab-steuer .ab-knopf').first().click();
+      }
+    },
     /** Checks a wrong plan once, then sets the wheels to one that follows the law (the first of all possible ones). */
     schicht: async s => {
       const { fehler, min } = require('../assets/abenteuer-schicht.js');

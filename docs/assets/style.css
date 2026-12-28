@@ -1147,6 +1147,30 @@ button[data-u]::after { content: attr(data-u); display: block; width: 100%; font
 .ab-kasse { font-weight: 650; }
 .ab-wiegen:disabled { opacity: 0.45; cursor: default; }
 @media (min-width: 40rem) { .ab-ja-nein { grid-column: 3; grid-template-columns: 6rem 8rem; } .ab-spiel .ab-posten:not(.ab-klar) { grid-template-columns: 1fr 4rem auto; } .ab-betrag { text-align: right; } }
+/* a letter bigger than the learner: lines to tap, marked by the pens of the lesson, and a calendar for the last day */
+.ab-spiel .ab-brief { display: grid; gap: 0.2rem; margin: 0.6rem 0 1rem; padding: 0.7rem 0.6rem; list-style: none; border: 1px solid #cfc7ad; border-radius: 4px; background: #fffdf2; color: #241c33; box-shadow: 0 2px 8px rgb(0 0 0 / 0.18); }
+.ab-spiel .ab-brief-gelb { border: 6px solid #ffd34d; }
+.ab-spiel .ab-brief li { margin: 0; }
+.ab-briefzeile { display: block; width: 100%; padding: 0.35rem 0.6rem; font: inherit; line-height: 1.4; text-align: left; color: #241c33; background: transparent; border: 1px solid transparent; border-radius: 6px; }
+button.ab-briefzeile { min-height: 2.75rem; border-color: #ddd5bb; background: #ffffff; cursor: pointer; }
+button.ab-briefzeile:hover { background: #f3ecd2; }
+button.ab-briefzeile:disabled { color: #6b6257; background: #efe9da; cursor: default; text-decoration: line-through; }
+.ab-brief .stift-blau .ab-briefzeile { background: #cfe0fb; }
+.ab-brief .stift-gelb .ab-briefzeile { background: #ffeb99; }
+.ab-brief .stift-rot .ab-briefzeile { background: #ffd0ca; }
+.ab-fragenummer { display: inline-block; margin-right: 0.3rem; padding: 0.05rem 0.5rem; border-radius: 999px; font-size: 0.85em; color: #241c33; background: #ffd34d; }
+.ab-kalender { display: flex; flex-wrap: wrap; gap: 1rem; margin: 0.4rem 0 1rem; }
+.ab-spiel .ab-monat { width: 100%; max-width: 21rem; margin: 0; border-collapse: collapse; table-layout: fixed; background: #fffdf2; color: #241c33; border-radius: 6px; }
+.ab-monat caption { padding: 0.3rem; font-weight: 750; color: #ffffff; background: #1f4e9e; border-radius: 6px 6px 0 0; }
+.ab-spiel .ab-monat :is(th, td) { padding: 1px; text-align: center; border: 0; background: transparent; color: #241c33; font-size: 0.95rem; }
+.ab-spiel .ab-monat tr > :nth-child(n + 6) { background: #efe9da; }
+.ab-tag { display: grid; place-items: center; width: 100%; min-height: 2.75rem; padding: 0; font: inherit; font-variant-numeric: tabular-nums; color: #241c33; background: transparent; border: 1px solid transparent; border-radius: 6px; }
+span.ab-tag { color: #6b6257; }
+.ab-tag.start { font-weight: 800; color: #241c33; border: 2px solid #1f4e9e; }
+button.ab-tag { border-color: #d9cfae; background: #ffffff; cursor: pointer; }
+button.ab-tag.frei { color: #a3271b; background: #f7efe2; }
+button.ab-tag:hover { background: #ffe9a3; }
+button.ab-tag:disabled { color: #857c66; background: #e2dac5; text-decoration: line-through; cursor: default; }
 /* the case file: paper with lines to tap, findings, stamp */
 .ab-akte { position: relative; display: grid; gap: 0.35rem; margin: 0.8rem 0; padding: 0.8rem; border: 1px solid #cfc7ad; border-radius: 4px; background: #fffdf2; color: #241c33; box-shadow: 0 2px 8px rgb(0 0 0 / 0.18); }
 .ab-spiel .ab-akte-kopf { margin: 0 0 0.3rem; padding-bottom: 0.4rem; border-bottom: 2px solid #241c33; font-weight: 750; }
@@ -1287,8 +1311,8 @@ button[data-u]::after { content: attr(data-u); display: block; width: 100%; font
 .muster td[style*="right"] { white-space: nowrap; font-variant-numeric: tabular-nums; }
 .muster table:has(td[style*="right"]) td:first-child { white-space: normal; }
 /* directing a silent film: one row of buttons per setting, a card like in an old film */
-.abenteuer:is([data-art="regie"], [data-art="kasse"], [data-art="schicht"], [data-art="pfiff"], [data-art="sitzung"]) .ab-welt { cursor: default; touch-action: manipulation; }
-@media (max-width: 49.99rem) and (min-height: 40rem) { .abenteuer:is([data-art="regie"], [data-art="kasse"], [data-art="schicht"], [data-art="pfiff"], [data-art="sitzung"]) .ab-buehne { position: sticky; top: 2.9rem; z-index: 1; } }  /* the actor stays in view while one chooses */
+.abenteuer:is([data-art="regie"], [data-art="kasse"], [data-art="schicht"], [data-art="pfiff"], [data-art="sitzung"], [data-art="brief"]) .ab-welt { cursor: default; touch-action: manipulation; }
+@media (max-width: 49.99rem) and (min-height: 40rem) { .abenteuer:is([data-art="regie"], [data-art="kasse"], [data-art="schicht"], [data-art="pfiff"], [data-art="sitzung"], [data-art="brief"]) .ab-buehne { position: sticky; top: 2.9rem; z-index: 1; } }  /* the actor stays in view while one chooses */
 .ab-regler { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.6rem), 1fr)); gap: 0.35rem 0.45rem; margin: 0 0 0.8rem; }
 .ab-spiel .ab-reglername { grid-column: 1 / -1; margin: 0; font-weight: 750; }
 .ab-stellung { min-height: 2.75rem; padding: 0.35rem 0.6rem; font: inherit; font-weight: 600; line-height: 1.25; color: var(--fg); background: var(--card); border: 2px solid var(--control); border-radius: 10px; cursor: pointer; }

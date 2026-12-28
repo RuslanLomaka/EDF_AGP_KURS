@@ -1,0 +1,293 @@
+{
+  "title": "Briefe von Behörden: verstehen und richtig antworten",
+  "questions": [
+    {
+      "question": "Wann öffnen Sie einen Brief vom Amt?",
+      "answers": [
+        {
+          "text": "Am selben Tag",
+          "correct": true
+        },
+        {
+          "text": "Am Wochenende, wenn ich Ruhe habe",
+          "correct": false
+        },
+        {
+          "text": "Kurz vor dem Datum, das im Brief steht",
+          "correct": false
+        }
+      ],
+      "explanation": "Die Frist läuft schon. Am ersten Tag reichen zehn Minuten: öffnen, Datum notieren, Aufgabe und Frist suchen.",
+      "sources": [
+        {
+          "title": "§ 31 Verwaltungsverfahrensgesetz",
+          "url": "https://www.gesetze-im-internet.de/vwvfg/__31.html"
+        }
+      ]
+    },
+    {
+      "question": "Wofür ist das Aktenzeichen da?",
+      "answers": [
+        {
+          "text": "Es zeigt, wie viel Sie bezahlen müssen.",
+          "correct": false
+        },
+        {
+          "text": "Damit findet das Amt Ihren Fall.",
+          "correct": true
+        },
+        {
+          "text": "Es ist die Telefonnummer von Ihrer Sachbearbeiterin.",
+          "correct": false
+        }
+      ],
+      "explanation": "Schreiben Sie das Aktenzeichen auf jede Antwort, und legen Sie es bereit, wenn Sie anrufen.",
+      "sources": [
+        {
+          "title": "Behördennummer 115",
+          "url": "https://www.115.de/"
+        }
+      ]
+    },
+    {
+      "question": "Das Amt schreibt: „Kommen Sie Ihrer Mitwirkungspflicht nach.“ Was sollen Sie tun?",
+      "answers": [
+        {
+          "text": "Eine Strafe bezahlen",
+          "correct": false
+        },
+        {
+          "text": "Einen Anwalt suchen",
+          "correct": false
+        },
+        {
+          "text": "Die fehlenden Papiere schicken",
+          "correct": true
+        }
+      ],
+      "explanation": "Der Satz klingt böse, ist aber normal. Das Amt braucht Ihre Papiere, sonst kann es nicht entscheiden.",
+      "sources": [
+        {
+          "title": "§ 66 Sozialgesetzbuch I",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__66.html"
+        }
+      ]
+    },
+    {
+      "question": "Was ist eine Anhörung?",
+      "answers": [
+        {
+          "text": "Das Amt fragt nach Ihrer Meinung, bevor es entscheidet.",
+          "correct": true
+        },
+        {
+          "text": "Das Amt hat gegen Sie entschieden.",
+          "correct": false
+        },
+        {
+          "text": "Sie müssen vor Gericht aussagen.",
+          "correct": false
+        }
+      ],
+      "explanation": "Antworten Sie. Jetzt können Sie die Entscheidung noch ändern.",
+      "sources": [
+        {
+          "title": "§ 28 Verwaltungsverfahrensgesetz",
+          "url": "https://www.gesetze-im-internet.de/vwvfg/__28.html"
+        }
+      ]
+    },
+    {
+      "question": "Ein Bescheid ist vom 17. Mai. Sie haben einen Monat Zeit. An welchem Tag muss Ihr Widerspruch spätestens beim Amt sein, wenn Sie sicher rechnen?",
+      "answers": [
+        {
+          "text": "Am 14. Juni, nach genau vier Wochen",
+          "correct": false
+        },
+        {
+          "text": "Am 17. Juni",
+          "correct": true
+        },
+        {
+          "text": "Am 30. Juni, am Ende vom nächsten Monat",
+          "correct": false
+        }
+      ],
+      "explanation": "Ein Monat heißt: gleiche Zahl, nächster Monat. Vier Wochen sind meistens etwas weniger als ein Monat.",
+      "sources": [
+        {
+          "title": "§ 31 Verwaltungsverfahrensgesetz",
+          "url": "https://www.gesetze-im-internet.de/vwvfg/__31.html"
+        }
+      ]
+    },
+    {
+      "question": "Der letzte Tag einer Frist ist ein Sonntag. Was gilt?",
+      "answers": [
+        {
+          "text": "Der Freitag davor ist der letzte Tag.",
+          "correct": false
+        },
+        {
+          "text": "Der Sonntag gilt, der Briefkasten ist ja offen.",
+          "correct": false
+        },
+        {
+          "text": "Sie haben bis zum nächsten Arbeitstag Zeit.",
+          "correct": true
+        }
+      ],
+      "explanation": "Endet eine Frist an einem Samstag, Sonntag oder Feiertag, gilt der nächste Arbeitstag. Ein Termin, den das Amt festgelegt hat, gilt aber auch an so einem Tag.",
+      "sources": [
+        {
+          "title": "§ 31 Verwaltungsverfahrensgesetz",
+          "url": "https://www.gesetze-im-internet.de/vwvfg/__31.html"
+        }
+      ]
+    },
+    {
+      "question": "Ein gelber Umschlag liegt seit Tagen im Briefkasten. Ab wann läuft die Frist?",
+      "answers": [
+        {
+          "text": "Ab dem Datum, das außen auf dem Umschlag steht",
+          "correct": true
+        },
+        {
+          "text": "Ab dem Tag, an dem Sie ihn öffnen",
+          "correct": false
+        },
+        {
+          "text": "Ab dem Datum, das innen oben im Brief steht",
+          "correct": false
+        }
+      ],
+      "explanation": "Wer den Brief bringt, schreibt das Datum auf den Umschlag. Darum: Umschlag aufheben!",
+      "sources": [
+        {
+          "title": "Verbraucherzentrale: Mahnbescheid",
+          "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/gerichtliches-mahnverfahren-was-tun-bei-einem-mahnbescheid-10851"
+        }
+      ]
+    },
+    {
+      "question": "Sie bekommen einen Mahnbescheid vom Gericht. Sie haben aber nie etwas gekauft. Was tun Sie?",
+      "answers": [
+        {
+          "text": "Nichts, denn das Gericht prüft die Rechnung ja noch.",
+          "correct": false
+        },
+        {
+          "text": "Auf dem Formular Widerspruch ankreuzen und es in zwei Wochen zurückschicken",
+          "correct": true
+        },
+        {
+          "text": "Bezahlen und das Geld später zurückverlangen",
+          "correct": false
+        }
+      ],
+      "explanation": "Das Gericht hat nicht geprüft, ob die Firma recht hat. Ohne Ihren Widerspruch kommt der Vollstreckungsbescheid.",
+      "sources": [
+        {
+          "title": "§ 692 Zivilprozessordnung",
+          "url": "https://www.gesetze-im-internet.de/zpo/__692.html"
+        }
+      ]
+    },
+    {
+      "question": "Das Amt möchte Ihre Geburtsurkunde. Was schicken Sie mit der Post?",
+      "answers": [
+        {
+          "text": "Das Original, denn nur das ist gültig",
+          "correct": false
+        },
+        {
+          "text": "Ein Foto in einer Nachricht auf dem Handy",
+          "correct": false
+        },
+        {
+          "text": "Eine Kopie",
+          "correct": true
+        }
+      ],
+      "explanation": "Originale können verloren gehen. Will das Amt das Original sehen, zeigen Sie es dort und nehmen es wieder mit.",
+      "sources": [
+        {
+          "title": "§ 60 Sozialgesetzbuch I",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__60.html"
+        }
+      ]
+    },
+    {
+      "question": "Der Vermieter ist im Urlaub, ein Papier fehlt noch. Was machen Sie?",
+      "answers": [
+        {
+          "text": "Vor dem Ende der Frist um mehr Zeit bitten",
+          "correct": true
+        },
+        {
+          "text": "Warten und nach dem Urlaub alles zusammen schicken",
+          "correct": false
+        },
+        {
+          "text": "Den Antrag noch einmal ganz neu stellen",
+          "correct": false
+        }
+      ],
+      "explanation": "Mit einem Grund und einem neuen Datum klappt eine Fristverlängerung meistens. Schicken Sie mit, was Sie schon haben.",
+      "sources": [
+        {
+          "title": "§ 31 Verwaltungsverfahrensgesetz",
+          "url": "https://www.gesetze-im-internet.de/vwvfg/__31.html"
+        }
+      ]
+    },
+    {
+      "question": "Es ist der letzte Tag für den Widerspruch, aber Sie haben noch keine Begründung. Was geht?",
+      "answers": [
+        {
+          "text": "Beim Amt anrufen und mündlich widersprechen",
+          "correct": false
+        },
+        {
+          "text": "Widerspruch einlegen und die Begründung später schicken",
+          "correct": true
+        },
+        {
+          "text": "Um eine Verlängerung für den Widerspruch bitten",
+          "correct": false
+        }
+      ],
+      "explanation": "Pünktlich sein ist wichtiger als die Begründung. Die Frist für den Widerspruch steht im Gesetz, niemand kann sie verlängern.",
+      "sources": [
+        {
+          "title": "§ 70 Verwaltungsgerichtsordnung",
+          "url": "https://www.gesetze-im-internet.de/vwgo/__70.html"
+        }
+      ]
+    },
+    {
+      "question": "Ein Brief mit Wappen verlangt 95 Euro in 24 Stunden, bezahlt wird per QR-Code. Was ist richtig?",
+      "answers": [
+        {
+          "text": "Die Nummer im Brief anrufen und fragen, ob er echt ist",
+          "correct": false
+        },
+        {
+          "text": "Schnell bezahlen, denn Strafen vom Amt werden immer teurer",
+          "correct": false
+        },
+        {
+          "text": "Die Nummer vom Amt selbst suchen und dort nachfragen",
+          "correct": true
+        }
+      ],
+      "explanation": "Die Nummer im Brief gehört vielleicht den Betrügern. Echte Behörden geben Ihnen Zeit.",
+      "sources": [
+        {
+          "title": "Verbraucherzentrale: falsche Briefe mit QR-Code",
+          "url": "https://www.verbraucherzentrale.de/warnungen/quishing-gefaelschte-briefe-mit-logos-von-apobank-volks-und-raiffeisenbank-kommen-als-einschreiben-127561"
+        }
+      ]
+    }
+  ]
+}

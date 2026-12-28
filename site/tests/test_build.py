@@ -103,7 +103,7 @@ class SyntheticSite:
         # minimal assets the layout may reference
         for name in ("style.css", "kern.js", "hinweis.js", "animation.js", "quiz.js", "lektion.js",
                      "vorlesen.js", "stand.js", "suche.js", "uebung.js", "kopieren.js", "abschnitte.js", "karten.js",
-                     "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer-programm.js", "abenteuer-graben.js", "abenteuer-regie.js", "abenteuer-abrechnen.js", "abenteuer-kasse.js", "abenteuer-schicht.js", "abenteuer-pfiff.js", "abenteuer-sitzung.js", "abenteuer.js", "uhr.js", "worttipps.js"):
+                     "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer-programm.js", "abenteuer-graben.js", "abenteuer-regie.js", "abenteuer-abrechnen.js", "abenteuer-kasse.js", "abenteuer-schicht.js", "abenteuer-pfiff.js", "abenteuer-sitzung.js", "abenteuer-brief.js", "abenteuer.js", "uhr.js", "worttipps.js"):
             write(self.site / "assets" / name, "/* test */\n")
         write(self.site / "themen.yaml", "- Arbeit & Geld\n- Arbeitsrecht\n- Selbstständigkeit\n")
         write(self.site / "betreiber.yaml",
@@ -776,7 +776,7 @@ karten:
                                (dict(szenen=[gut["szenen"][0], {**kampf, "runden": [{**runde, "hilft": ["schwert"]}] * 3}]), "not in the backpack: schwert"),
                                (dict(helden=[held, {**held, "kraft": {"mut": 9, "geduld": 0, "ordnung": 0}}]), "together 6 points"),
                                (dict(ende={**gut["ende"], "enden": enden[:1]}), "the last ending must fit"),
-                               (dict(personen=[{**gut["personen"][0], "aussehen": {"wesen": "einhorn"}}]), "'wesen' can be")):
+                               (dict(personen=[{**gut["personen"][0], "aussehen": {"wesen": "einhorn"}}]), "'wesen' must be one of")):
             self.spiel(**{**gut, **anders})
             r = self.site.build(False)
             self.assertIn(fehler, r.stderr + r.stdout)
@@ -897,6 +897,27 @@ karten:
         for anders, fehler in ((dict(kulisse="mond"), "'kulisse' must be"), (dict(stufe=4), "'stufe' must be"), (dict(runde=[runde[0]] * 4), "four different people"),
                                (dict(beschluss=["Ja.", "Ja.", "Nein."]), "three different sentences"), (dict(fertig="Aus."), "two texts")):
             self.spiel(szenen=[self.SPIEL["szenen"][0], {**sitzung, **anders}], team=team)
+            r = self.site.build(False)
+            self.assertIn(fehler, r.stderr + r.stdout)
+            self.site.cleanup()
+
+    def test_70_game_with_a_letter(self):
+        zeilen = [dict(id=i, text=t, sonst="Etwas anderes.") for i, t in (("wer", "Amt für Beine"), ("tag", "17. Juni 2027"), ("nr", "Az. 8"), ("was", "Bitte kommen Sie."), ("nein", "Innerhalb eines Monats"))]
+        fragen = [dict(was="Wer schreibt?", zeile="wer", gut="Oben."), dict(was="Letzter Tag?", tag=dict(ab="2027-06-17", plus="1 monat"), gut="Montag."),
+                  dict(was="Nach Ostern?", tag=dict(ab="2027-03-12", plus="2 wochen", frei={"2027-03-26": "Karfreitag", "2027-03-29": "Ostermontag"}), gut="Dienstag."), dict(was="Kein Tag 31?", tag=dict(ab="2027-08-31", plus="1 monat"), gut="Kürzer."),
+                  dict(was="Und jetzt?", wege=[dict(text="Warten", darum="Nein."), dict(text="Antworten", gut=True, darum="Ja."), dict(text="Weinen", darum="Hilft nicht.")])]
+        brief = dict(id="brief", art="brief", bei="uwe", uhr="9:00", auftrag="Los.", text="Hm.", tipp="Tipp", merke="Merke", satz="Satz", frage="Lesen Sie.", wirkung=["a", "b", "c"], kulisse="wiese", zeilen=zeilen, fragen=fragen, fertig="Klein.")
+        self.spiel(szenen=[self.SPIEL["szenen"][0], brief])
+        self.site.build(True)
+        html = self.seite("artikel/demo-artikel")
+        self.assertIn("abenteuer-brief.js", html)
+        for t in ("Wer schreibt? – „Amt für Beine“ Oben.", "Montag, 19. Juli 2027. Montag.", "Dienstag, 30. März 2027.", "Donnerstag, 30. September 2027.", "Und jetzt? – Antworten Ja."):
+            self.assertIn(t, html[html.index("ab-textfassung"):])
+        self.site.cleanup()
+        for anders, fehler in ((dict(kulisse="mond"), "'kulisse' must be"), (dict(zeilen=[*zeilen[:4], zeilen[0]]), "needs its own id"), (dict(fragen=[{**fragen[0], "zeile": "weg"}, *fragen[1:]]), "there is no line 'weg'"),
+                               (dict(fragen=[{**fragen[1], "tag": dict(ab="17.6.", plus="1 monat")}, *fragen[2:]]), "'tag' needs ab"), (dict(fragen=[*fragen[:4], {**fragen[4], "wege": fragen[4]["wege"][:2]}]), "needs three wege"),
+                               (dict(fragen=[{**fragen[0], "stift": "lila"}, *fragen[1:]]), "'stift' can be")):
+            self.spiel(szenen=[self.SPIEL["szenen"][0], {**brief, **anders}])
             r = self.site.build(False)
             self.assertIn(fehler, r.stderr + r.stdout)
             self.site.cleanup()

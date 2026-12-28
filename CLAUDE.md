@@ -54,6 +54,7 @@ materials/small-talk/         cards of the article on small talk; generator/erst
 materials/bildungssystem/     form of the lesson on the education system; generator/erstellen.cjs rebuilds it
 materials/lebenslauf/         worksheet and template of the lesson on the CV; generator/erstellen.cjs rebuilds them
 materials/arbeitsvertrag/     forms of the lesson on contract and payslip; generator/erstellen.cjs rebuilds them
+materials/behoerdenbriefe/    forms of the lesson on official letters; generator/erstellen.cjs rebuilds them
 entwuerfe/                    own-words notes on handouts not yet turned into articles (not published)
 deploy/                       compose.yaml + nginx.conf for the web server on the Pi
 .github/workflows/deploy.yml  build on every push, deploy from main
@@ -299,7 +300,9 @@ runs it, `abenteuer-bilder.js` draws, `abenteuer-spiele.js` holds the tasks betw
   whose boss dismisses the player; catch the lawful reasons, collect the papers, then a dice duel at noon at the labour court, side quests, four endings),
   `abmahnung` (hard: a football club on the day of its final; the learner is the referee for the staff in three rounds, each harder: no card, yellow or red, wire the
   floodlight, four talks, side quests, epilogue), `betriebsrat` (hard: a toy workshop in the snow in January; the staff elects a works council, the learner makes the list of
-  voters and chairs three meetings, each harder, wires the sleigh, three talks, side quests, epilogue).
+  voters and chairs three meetings, each harder, wires the sleigh, three talks, side quests, epilogue),
+  `briefe-von-behoerden` (medium to hard: the learner is two centimetres tall in a meadow where a snail brings the post and the office is an ant hill; three letters, each harder, four
+  talks, two rounds of collecting, side quests, epilogue).
 
 How it is written: a ` ```abenteuer ` block holds one line,
 `datei: <slug>.abenteuer.yaml`; the file next to the article holds the content, `abenteuer_html` in `build.py` checks it.
@@ -369,6 +372,12 @@ How it is written: a ` ```abenteuer ` block holds one line,
   hand), chooses the wording (`beschluss`: three sentences, the lawful one first; `beschlussdarum`) and lets them vote. `fertig`: two texts, with a majority (3 of 5) and without. `kulisse`:
   werkstatt, stube, stall. One mistake still gives two points, more with a majority one, no majority none. Rules are tested in `assets/sitzung.test.js`. Map tiles: `[` `]` back and
   front of a sleigh, `^` fir tree with candles; `tiere` also has a `ren` (reindeer); `hut: zipfel` with `hutfarbe` is a knitted cap.
+- `art: brief` (`abenteuer-brief.js`): reading an official letter that is much bigger than the learner, who grows with every right answer. 5 to 10 `zeilen` (`id`, `text`,
+  `sonst` = what a wrongly tapped line is) and 3 to 7 `fragen` (`was`), each with one of: `zeile` (id of the line with the answer; `gut` = why), `tag` (`ab: "2027-06-17"`, `plus: "1 monat"` or
+  `"2 wochen"`, optional `frei` = holidays by date; the learner taps the last day in a calendar; page and build work it out themselves, Saturday, Sunday and holidays move on), or `wege` (three
+  with `text`, `darum`, one `gut: true`). `stift` marks the line found: blau (who, what about), gelb (what to do), rot (until when), as in the lesson. `umschlag: true` makes it a yellow envelope;
+  `kulisse`: wiese, huegel, stiefel; `fertig`: the last text. One mistake still gives two points, two or three give one. Rules are tested in `assets/brief.test.js`. Map tiles of the tall
+  grass: `<` grass, `>` toadstool with a door, `{` daisy, `}` dewdrop, `;` clover, `-` twig; `farben.fels` colours `%`; `tiere` also has a `schmetterling`.
 - `ende.enden`: several endings (`titel`, `text`, `tipp`, `szene` + `punkte`, `geholfen` = side quests); the first that fits is shown,
   the last one has no condition.
 - `nebenaufgaben`: side quests (blue "?" over a person): somebody who is not the person of the scene asks for help, a thing is found or carried, thanks.
@@ -378,7 +387,7 @@ How it is written: a ` ```abenteuer ` block holds one line,
   outside a scene), `stufen` (levels from `ab` points), `entdeckungen` (hidden jokes and facts to tap;
   they only sparkle briefly, on purpose: finding them is part of the fun, so no hints or markers).
 - `ende`: the texts of the last screen (`titel`, `ort`, `alle`). Rain, snow and leaves fall only outdoors. `klein: true` in
-  `aussehen` draws a child, `hut` a helmet, pointed hat, crown, captain's or cowboy hat (`cowboy`), `troll: true` a troll; `wesen` a dragon, ghost (`farbe: rosa` for a pink one), will-o'-the-wisp, robot, yeti or parrot (`papagei`).
+  `aussehen` draws a child, `hut` a helmet, pointed hat, crown, captain's or cowboy hat (`cowboy`), `troll: true` a troll; `wesen` a dragon, ghost (`farbe: rosa` for a pink one), will-o'-the-wisp, meadow people (`schnecke`, `ameise`, `grille`, `wespe`, `marienkaefer`, `muecke`), robot, yeti or parrot (`papagei`).
 - `szenen`: one talk each, with `uhr`, `auftrag`, `text`, three `antworten` worth 2, 1 and 0 points, each with a
   `wirkung`; `tipp` after a weak answer, `merke` (the rule), `satz` (the phrase the learner collects), optional `weiter`,
   `plaetze`, `treff`, `knopf`, `laune`. `{name}`, `{vorname}`, `{anrede}` stand for the chosen figure.
@@ -489,7 +498,8 @@ front matter.
   "Am Handy oder PC" (own copy in Google Drive, Google account needed), followed by step-by-step instructions.
   Printouts only for reading or cutting out stay PDF only, under "Nur zum Ausdrucken". The masters live in the owner's
   Drive folder "Compi Dompi GmbH", one subfolder per topic ("Vorstellungsgespräch – Vorlagen",
-  "Kommunikation im Job – Vorlagen", "Bildungssystem – Vorlagen", "Lebenslauf – Vorlagen", "Arbeitsvertrag – Vorlagen"): inherited sharing is off (course members are editors of the parent folder),
+  "Kommunikation im Job – Vorlagen", "Bildungssystem – Vorlagen", "Lebenslauf – Vorlagen", "Arbeitsvertrag – Vorlagen",
+  "Briefe von Behörden – Vorlagen"): inherited sharing is off (course members are editors of the parent folder),
   anyone with the link can view, only the owner edits. Change a master there, not
   by re-creating it, so the links stay the same; keep the PDF in `materials/` in step with it.
 

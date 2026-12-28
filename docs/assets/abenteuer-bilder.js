@@ -27,7 +27,7 @@
     .toString(16).padStart(2, '0')).join('');
 
   const figurenLager = new Map();
-  // ---- creatures and hats of the fairy tale: aussehen may hold wesen (drache, geist, irrlicht, roboter, yeti, papagei), hut (helm, spitz, zipfel, krone, kapitaen, cowboy), troll
+  // ---- creatures and hats of the fairy tale: aussehen may hold wesen (drache, geist, irrlicht, roboter, yeti, papagei, schnecke, ameise, grille, wespe, marienkaefer, muecke), hut (helm, spitz, zipfel, krone, kapitaen, cowboy), troll
   /** Filled ellipse with hard pixel edges. */
   const oval = (g, cx, cy, rx, ry, f) => { g.fillStyle = f; for (let y = Math.ceil(cy - ry); y <= cy + ry; y++) { const b = rx * Math.sqrt(Math.max(0, 1 - ((y - cy) / ry) ** 2)); g.fillRect(Math.round(cx - b), y, Math.max(1, Math.round(2 * b)), 1); } };
   const WESEN = {
@@ -77,6 +77,44 @@
       p(12, 17, 3, 9, '#2563eb'); p(14, 18, 2, 6, '#d92d20'); oval(g, 10, 13, 5, 7, '#d92d20'); oval(g, 12.5, 13, 3, 5, '#1c9a57'); p(12, 15, 4, 2, '#ffd34d'); p(12, 17, 3, 1, '#2563eb');  // tail, body, wing
       oval(g, 8, 5, 5, 4.5, '#d92d20'); p(8, 0, 2, 2, '#d92d20'); p(11, 1, 2, 2, '#a01c12'); p(4, 3, 5, 4, '#ffffff'); p(5, 4, 2, 2, DUNKEL); p(1, 4, 3, 3, '#f0c04a'); p(1, 7, 2, 2, '#d99a00');  // head, beak
       g.strokeStyle = '#39406b'; g.lineWidth = 1; g.strokeRect(3.5, 2.5, 5, 5); p(9, 4, 3, 1, '#39406b'); p(7, 19, 2, 2, '#d99a00'); p(11, 19, 2, 2, '#d99a00');
+    }],
+    // the small people of the meadow. A snail as postman: cap, post horn and saddle bag, facing left, 36 × 26
+    schnecke: [36, 26, (g, p) => {
+      p(3, 21, 30, 4, '#e8c79a'); p(31, 22, 4, 2, '#e8c79a'); p(3, 24, 31, 1, '#b98f5f'); oval(g, 7, 15, 5, 7, '#e8c79a'); p(4, 4, 2, 6, '#e8c79a'); p(9, 3, 2, 7, '#e8c79a');  // body, neck, stalks
+      oval(g, 4.5, 4, 2, 2, '#ffffff'); oval(g, 9.5, 3, 2, 2, '#ffffff'); p(3, 4, 2, 2, DUNKEL); p(8, 3, 2, 2, DUNKEL); p(2, 15, 4, 1, '#8a5a3a'); p(4, 9, 9, 2, '#1f4e9e'); p(6, 7, 7, 3, '#2563eb'); p(9, 8, 2, 1, '#ffd34d');
+      oval(g, 22, 13, 9.5, 9.5, '#a8623a'); oval(g, 22, 13, 7, 7, '#c98350'); oval(g, 22.5, 13.5, 4.5, 4.5, '#a8623a'); oval(g, 22.5, 13.5, 2, 2, '#e6ab78');  // shell
+      p(13, 17, 9, 6, '#ffd34d'); p(13, 17, 9, 2, '#d99a00'); p(16, 20, 3, 1, '#7a5600'); p(12, 14, 4, 4, '#ffffff'); p(13, 15, 2, 1, '#8791a8');
+    }],
+    // an ant who works at the counter: glasses, tie and four hands, 22 × 28
+    ameise: [22, 28, (g, p) => {
+      p(5, 0, 1, 5, '#6b2f1e'); p(15, 0, 1, 5, '#6b2f1e'); p(3, 0, 3, 1, '#6b2f1e'); p(15, 0, 3, 1, '#6b2f1e'); oval(g, 10.5, 8, 6.5, 5.5, '#a24a2c'); p(7, 3, 6, 1, '#c96a45');
+      p(5, 6, 5, 5, '#ffffff'); p(11, 6, 5, 5, '#ffffff'); p(6, 8, 2, 2, DUNKEL); p(12, 8, 2, 2, DUNKEL); g.strokeStyle = '#39406b'; g.lineWidth = 1; g.strokeRect(4.5, 5.5, 5, 5); g.strokeRect(11.5, 5.5, 5, 5); p(8, 12, 5, 1, '#5a2416');
+      oval(g, 10.5, 16, 3.5, 3, '#a24a2c'); oval(g, 10.5, 22, 5, 5, '#8a3c23'); p(8, 20, 5, 1, '#b85c3a'); p(8, 24, 5, 1, '#6b2f1e'); p(10, 14, 2, 6, '#2563eb');
+      p(4, 15, 4, 1, '#6b2f1e'); p(2, 16, 3, 1, '#6b2f1e'); p(14, 15, 4, 1, '#6b2f1e'); p(17, 13, 2, 3, '#6b2f1e'); p(3, 19, 4, 1, '#6b2f1e'); p(15, 19, 4, 1, '#6b2f1e'); p(6, 26, 2, 2, '#6b2f1e'); p(14, 26, 2, 2, '#6b2f1e');
+      p(0, 14, 4, 5, '#ffffff'); p(1, 15, 2, 1, '#8791a8'); p(1, 17, 2, 1, '#8791a8');
+    }],
+    // a cricket with a violin, 24 × 30
+    grille: [24, 30, (g, p) => {
+      p(5, 0, 1, 6, '#3f7a34'); p(3, 0, 2, 1, '#3f7a34'); p(13, 0, 1, 6, '#3f7a34'); p(14, 0, 3, 1, '#3f7a34'); oval(g, 9, 9, 6, 5, '#7cbf4f'); p(5, 7, 3, 4, '#ffffff'); p(10, 7, 3, 4, '#ffffff'); p(5, 8, 2, 2, DUNKEL); p(10, 8, 2, 2, DUNKEL); p(6, 12, 5, 1, '#3f6b2a');
+      p(5, 3, 9, 2, '#5b3a86'); p(7, 1, 5, 3, '#6d47a0');  // beret
+      oval(g, 10, 19, 5, 6, '#5fa33a'); p(13, 14, 4, 10, '#4c8a2e'); p(15, 16, 1, 7, '#8fd06a'); p(16, 13, 2, 9, '#5fa33a'); p(18, 12, 2, 8, '#7cbf4f'); p(19, 19, 2, 9, '#4c8a2e'); p(18, 27, 4, 1, '#3f6b2a'); p(6, 24, 2, 5, '#4c8a2e'); p(11, 24, 2, 5, '#4c8a2e'); p(4, 28, 4, 1, '#3f6b2a'); p(10, 28, 4, 1, '#3f6b2a');
+      p(1, 15, 8, 4, '#b0622d'); p(0, 14, 4, 6, '#b0622d'); p(6, 14, 3, 6, '#b0622d'); p(8, 16, 7, 1, '#3a2418'); p(3, 16, 4, 1, '#3a2418'); p(5, 10, 1, 13, '#f4ecd6');
+    }],
+    // a wasp who brings yellow envelopes, 28 × 26
+    wespe: [28, 26, (g, p) => {
+      oval(g, 17, 5, 8, 4, '#cfe8f5'); oval(g, 13, 7, 5, 4, '#e6f4fb'); p(5, 0, 1, 5, DUNKEL); p(9, 0, 1, 5, DUNKEL); oval(g, 7, 9, 5.5, 5, '#ffd34d'); p(3, 7, 3, 4, '#ffffff'); p(8, 7, 3, 4, '#ffffff'); p(3, 8, 2, 2, DUNKEL); p(8, 8, 2, 2, DUNKEL); p(5, 12, 4, 1, '#7a5600');
+      oval(g, 18, 15, 8, 6.5, '#ffd34d'); [13, 17, 21].forEach(x => p(x, 9 + (x === 17 ? 0 : 1), 2, x === 17 ? 13 : 11, '#2b2333')); p(25, 15, 3, 1, '#2b2333'); [12, 16, 20].forEach(x => p(x, 21, 1, 4, DUNKEL));
+      p(1, 15, 11, 8, '#ffb800'); p(1, 15, 11, 1, '#ffe08a'); p(3, 17, 2, 1, '#7a5600'); p(5, 18, 3, 1, '#7a5600'); p(8, 17, 2, 1, '#7a5600'); p(6, 20, 4, 1, '#ffffff');
+    }],
+    // a ladybird who gives advice, 24 × 26
+    marienkaefer: [24, 26, (g, p) => {
+      p(6, 0, 1, 4, DUNKEL); p(16, 0, 1, 4, DUNKEL); oval(g, 11.5, 7, 6, 5, '#2b2333'); p(7, 5, 4, 4, '#ffffff'); p(13, 5, 4, 4, '#ffffff'); p(8, 6, 2, 2, DUNKEL); p(14, 6, 2, 2, DUNKEL); p(9, 10, 6, 1, '#ff8f7f');
+      oval(g, 11.5, 17, 9.5, 7.5, '#d92d20'); p(11, 10, 1, 15, '#7a1a12'); [[5, 13], [16, 13], [3, 18], [18, 18], [7, 21], [14, 21], [10, 11]].forEach(([x, y]) => p(x, y, 3, 3, '#2b2333')); p(5, 11, 4, 1, '#ff8f7f'); p(6, 24, 3, 2, DUNKEL); p(14, 24, 3, 2, DUNKEL);
+    }],
+    // a mosquito in a good suit, 22 × 30
+    muecke: [22, 30, (g, p) => {
+      p(7, 0, 8, 4, '#2b2333'); p(5, 4, 12, 1, '#2b2333'); p(7, 3, 8, 1, '#d92d20'); oval(g, 10.5, 9, 4.5, 4, '#8f95a8'); p(7, 7, 3, 3, '#ffffff'); p(12, 7, 3, 3, '#ffffff'); p(7, 8, 2, 2, '#d92d20'); p(12, 8, 2, 2, '#d92d20'); p(1, 11, 7, 1, '#565c6e'); p(0, 12, 2, 1, '#565c6e');
+      oval(g, 16.5, 16, 4.5, 6, '#dfe8f5'); oval(g, 10, 18, 4, 5.5, '#39406b'); p(8, 13, 3, 6, '#ffffff'); p(9, 14, 1, 5, '#d92d20'); p(7, 23, 1, 6, '#565c6e'); p(12, 23, 1, 6, '#565c6e'); p(5, 28, 3, 1, '#565c6e'); p(12, 28, 3, 1, '#565c6e'); p(4, 16, 3, 1, '#565c6e'); p(1, 17, 5, 5, '#7b4a2a'); p(2, 16, 3, 1, '#ffd34d');
     }],
   };
   function wesen(name, rechts, farbe) {
@@ -221,7 +259,7 @@
     const c = flaeche(48, 48), g = c.getContext('2d');
     const p = (x, y, b, h, f) => { g.fillStyle = f; g.fillRect(x, y, b, h); };
     if (a.wesen) {  // the head of a creature, enlarged
-      const bild = wesen(a.wesen, false, a.farbe), k = a.wesen === 'drache' ? 1.6 : 1.7;
+      const bild = wesen(a.wesen, false, a.farbe), k = a.wesen === 'drache' ? 1.6 : Math.min(1.7, 47 / bild.width);
       g.imageSmoothingEnabled = false;
       g.drawImage(bild, a.wesen === 'drache' ? 0 : 24 - bild.width * k / 2, a.wesen === 'drache' ? 0 : 2 + (miene === 'froh' ? 0 : 1), bild.width * k, bild.height * k);
       return c;
@@ -559,6 +597,20 @@
           const l = z === '['; p(0, 13, 16, 2, '#d99a00'); if (!l) { p(14, 5, 2, 9, '#d99a00'); p(11, 3, 4, 2, '#d99a00'); }
           p(l ? 1 : 0, 3, l ? 15 : 12, 8, '#d92d20'); p(l ? 1 : 0, 9, l ? 15 : 12, 2, '#a01c12'); p(l ? 1 : 0, 3, l ? 15 : 12, 1, '#ffd34d'); p(4, 11, 2, 2, '#7d5230'); p(10, 11, 2, 2, '#7d5230');
           if (l) { p(1, -4, 4, 8, '#d92d20'); p(6, -7, 9, 10, '#a8703f'); p(8, -9, 5, 3, '#8b5e3c'); p(7, -5, 2, 6, '#c08a55'); p(3, 5, 5, 3, '#ffd34d'); } else { p(3, 0, 7, 4, '#7b4a2a'); p(3, 0, 7, 1, '#a8703f'); }
+        } else if (z === '<') {  // tall grass, much higher than the people
+          [[1, 34, 0], [5, 46, 1], [9, 38, 2], [13, 42, 0]].forEach(([dx, hoch, f], i) => { const biegt = Math.floor(zufall(x + i, y) * 5) - 2, l = hoch - Math.floor(zufall(y, x + i) * 12); for (let k = 0; k < l; k += 2) p(dx + Math.round(biegt * (k / l) ** 2 * 2), 14 - k, k > l * 0.7 ? 1 : k > l * 0.35 ? 2 : 3, 2, ['#4f9a42', '#6cc25c', '#3f7a34'][f]); });
+          p(0, 14, 16, 2, '#4c8a3c');
+        } else if (z === '>') {  // toadstool with a door
+          p(2, -4, 12, 19, '#f4ecd6'); p(2, -4, 2, 19, '#ddd0ae'); p(6, 5, 5, 10, '#7b4a2a'); p(9, 10, 1, 1, '#ffd34d'); p(4, 0, 3, 3, '#8fd0ff'); p(10, 0, 3, 3, '#8fd0ff');
+          p(-7, -9, 30, 6, '#d92d20'); p(-5, -14, 26, 5, '#d92d20'); p(-1, -18, 18, 4, '#d92d20'); p(-7, -4, 30, 1, '#a01c12'); [[-3, -12, 4, 3], [5, -16, 5, 3], [15, -13, 4, 3], [9, -8, 4, 3], [0, -7, 3, 2], [19, -7, 3, 2]].forEach(([a, c2, bb, hh]) => p(a, c2, bb, hh, '#fffdf2'));
+        } else if (z === '{') {  // daisy as high as a street lamp
+          p(7, -20, 2, 35, '#4f9a42'); p(3, 2, 5, 2, '#4f9a42'); p(9, -4, 5, 2, '#4f9a42'); p(6, -34, 4, 16, '#ffffff'); p(0, -28, 16, 4, '#ffffff'); p(1, -33, 4, 4, '#ffffff'); p(11, -33, 4, 4, '#ffffff'); p(1, -23, 4, 4, '#ffffff'); p(11, -23, 4, 4, '#ffffff'); p(5, -29, 6, 6, '#ffd34d'); p(5, -24, 6, 1, '#d99a00');
+        } else if (z === '}') {  // dewdrop
+          p(3, 5, 10, 9, '#7cc0ea'); p(5, 3, 6, 12, '#7cc0ea'); p(6, 1, 4, 3, '#a9d8f3'); p(5, 6, 3, 3, '#ffffff'); p(5, 13, 7, 1, '#3b82b5'); p(12, 7, 1, 5, '#4a9acb'); p(2, 15, 12, 1, 'rgba(36,28,51,0.18)');
+        } else if (z === ';') {  // clover
+          p(7, 2, 2, 13, '#3f7a34'); p(1, -5, 6, 6, '#4f9a42'); p(9, -5, 6, 6, '#4f9a42'); p(5, -10, 6, 6, '#5fb050'); p(4, 0, 3, 2, '#4f9a42'); p(9, 0, 3, 2, '#4f9a42'); p(3, -3, 2, 1, '#a8e08f'); p(11, -3, 2, 1, '#a8e08f'); p(7, -8, 2, 1, '#a8e08f'); p(11, 8, 4, 4, '#4f9a42'); p(12, 11, 1, 4, '#3f7a34');
+        } else if (z === '-') {  // a twig like a fallen tree
+          p(0, 7, 16, 6, '#7d5a3a'); p(0, 7, 16, 1, '#a98256'); p(0, 12, 16, 1, '#56391f'); if (an(x - 1, y) !== '-') { p(0, 6, 3, 8, '#d9b88a'); p(1, 9, 1, 2, '#8b5e3c'); } if ((x + y) % 3 === 0) { p(8, 1, 2, 7, '#7d5a3a'); p(9, -2, 5, 4, '#6cc25c'); } else p(5, 10, 4, 1, '#56391f');
         } else if (z === '^') {  // fir tree with candles
           p(7, 11, 3, 4, '#7b4a2a'); p(2, 6, 13, 6, '#2f6b3a'); p(3, 1, 11, 6, '#3f7a34'); p(5, -4, 7, 6, '#4f9a42'); p(7, -8, 3, 5, '#4f9a42'); p(7, -11, 3, 3, '#ffd34d'); [[4, 9, '#d92d20'], [11, 8, '#ffd34d'], [7, 5, '#2563eb'], [5, 3, '#ffd34d'], [11, 3, '#d92d20'], [8, 0, '#ffffff'], [8, 10, '#ffffff']].forEach(([a, c2, f]) => p(a, c2, 2, 2, f));
         } else if (z === '1') {  // film camera on three legs
@@ -702,7 +754,7 @@
     }
     return lager.get(key);
   }
-  /** hund, katze, ente, ren or mammut (bigger than a tile); phase 0 or 1 moves the legs. */
+  /** hund, katze, ente, schmetterling, ren or mammut (bigger than a tile); phase 0 or 1 moves the legs. */
   const tier = (art, rechts, phase) => art === 'mammut' ? gespiegelt(art, 32, 24, rechts, phase, p => {
     const f = '#8a5a36', f2 = '#6b4327', f3 = '#a87347';
     p(9, 4, 19, 12, f); p(13, 1, 12, 4, f); p(28, 7, 2, 7, f2); p(3, 3, 10, 10, f); p(5, 0, 7, 4, f3); p(9, 5, 4, 6, f2); p(5, 6, 1, 2, DUNKEL);
@@ -711,6 +763,7 @@
     p(10 + phase, 17, 4, 6, f); p(15 - phase, 17, 3, 6, f2); p(21 + phase, 17, 4, 6, f); p(26 - phase, 17, 3, 6, f2);
   }) : gespiegelt(art, 18, 14, rechts, phase, p => {
     if (art === 'ren') { const f = '#8a5a36', f2 = '#6b4327'; p(5, 5, 11, 4, f); p(14, 4, 3, 2, '#f3efe6'); p(4, 3, 4, 4, f); p(1, 3, 5, 3, f); p(0, 4, 2, 2, '#d92d20'); p(3, 3, 1, 1, DUNKEL); p(5, 0, 1, 3, '#d9b98a'); p(3, 0, 5, 1, '#d9b98a'); p(3, -1, 1, 1, '#d9b98a'); p(7, -1, 1, 1, '#d9b98a'); p(6 + phase, 9, 2, 4, f2); p(8 - phase, 9, 1, 4, f); p(12 - phase, 9, 2, 4, f2); p(15, 9, 1, 4 - phase, f); return; }
+    if (art === 'schmetterling') { const h = phase ? 3 : 7; p(8, 5, 2, 7, DUNKEL); p(6, 3, 1, 2, DUNKEL); p(11, 3, 1, 2, DUNKEL); p(8 - h, 2, h, 5, '#f2a93b'); p(10, 2, h, 5, '#f2a93b'); p(9 - h, 7, h - 1, 4, '#d9612b'); p(10, 7, h - 1, 4, '#d9612b'); p(9 - h, 3, 2, 2, '#2563eb'); p(8 + h, 3, 2, 2, '#2563eb'); return; }
     if (art === 'ente') { p(5, 6, 9, 4, '#f3efe6'); p(13, 5, 2, 2, '#f3efe6'); p(4, 2, 4, 5, '#2f7a4f'); p(2, 4, 2, 1, '#e8762c'); p(5, 3, 1, 1, DUNKEL); p(7, 10, 1, 2, '#e8762c'); p(10, 10, 1, 2 - phase, '#e8762c'); return; }
     const [f, f2] = art === 'hund' ? ['#b9783f', '#8b5529'] : ['#6b7080', '#4b5060'];
     p(4, 5, 10, 4, f); p(1, 2, 5, 5, f); p(1, art === 'hund' ? 2 : 1, 1, 2, f2); p(5, art === 'hund' ? 2 : 1, 1, art === 'hund' ? 3 : 2, f2); p(2, 4, 1, 1, DUNKEL); p(0, 5, 1, 1, DUNKEL);

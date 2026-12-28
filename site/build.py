@@ -10,6 +10,7 @@ Content:
 The build stops with "ERROR in <file>: <reason>" on any content mistake and checks every link and anchor
 in the finished site. Needs: pandoc, PyYAML.
 """
+import calendar
 import hashlib
 import html
 import json
@@ -23,7 +24,7 @@ import threading
 import wave
 import zipfile
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import date
+from datetime import date, timedelta
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import quote, unquote, urlsplit
@@ -41,6 +42,7 @@ HOSTING = os.environ.get("KURS_HOSTING", "pi")
 ADRESSE = os.environ.get("KURS_ADRESSE", "edv.ruslanlomaka.org")
 BRAND = "Kursmaterial"
 NAV = [("start", "/", "Start"), ("lektionen", "/programm/", "Alle Lektionen")]
+WOCHENTAGE = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"]
 MONATE = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober",
           "November", "Dezember"]
 TYP = {".xlsx": "Excel", ".docx": "Word", ".pdf": "PDF", ".zip": "ZIP"}
@@ -331,7 +333,8 @@ def karten_html(path, d):
 # Workshop in winter: [ and ] back and front of a sleigh (side by side), ^ fir tree with candles.
 # Stone Age: % cliff, ? mouth of a cave, ! wall inside the cave with paintings, = tent of hides, + campfire with a pot, & skull of a mammoth, @ boulder.
 BEGEHBAR = ".,:_*pgDhvao9()"
-KACHELN = set(BEGEHBAR + "s#WFUwTcMStKQBRPCHbALkeGyEfdZXzjimr~NlxVquIJnYO0123456789%?!=+&@$/|[]^")
+WESEN = ("drache", "geist", "irrlicht", "roboter", "yeti", "papagei", "schnecke", "ameise", "grille", "wespe", "marienkaefer", "muecke")
+KACHELN = set(BEGEHBAR + "s#WFUwTcMStKQBRPCHbALkeGyEfdZXzjimr~NlxVquIJnYO0123456789%?!=+&@$/|[]^<>{};-")
 REGIE = {"blick": {"an", "boden", "weg", "starr"}, "gesicht": {"laecheln", "ernst", "breit", "genervt"}, "haltung": {"aufrecht", "krumm", "hocke", "beugen"},
          "haende": {"offen", "geben", "tasche", "arme", "handy", "schulter", "zeigen"}, "abstand": {"arm", "nah", "weit"},
          "stimme": {"ruhig", "laut", "leise"}}  # settings of an actor; words and drawings: abenteuer-regie.js, pose() in abenteuer-bilder.js
@@ -655,7 +658,53 @@ def aufgabe_pruefen(s, wo, txt, ort, fail, gemeinsam=None):
         ende = loesung[0] + arbeit * 60 + sum(x[1] for x in loesung[1])
         return s["wuensche"] + [f"Ein Plan, der passt: {uhr(loesung[0])} bis {uhr(ende)} Uhr, Pause "
                                 + " und ".join(f"ab {uhr(a)} Uhr ({l} Minuten)" for a, l in loesung[1] if l) + ". " + s["fertig"]]
-    fail(f"{wo}: unknown 'art' (sammeln, fangen, verbinden, verteidigen, wuerfeln, akte, programm, graben, regie, abrechnen, kasse, schicht, pfiff, sitzung)")
+    if s["art"] == "brief":  # reading a letter: which line, which last day, what to do? The deadline follows letzterTag() in abenteuer-brief.js
+        if s.get("kulisse") not in ("wiese", "huegel", "stiefel"):
+            fail(f"{wo}: 'kulisse' must be wiese, huegel or stiefel")
+        txt(s.get("fertig"), f"{wo}: 'fertig'")
+        if type(s.get("umschlag", False)) is not bool:
+            fail(f"{wo}: 'umschlag' is true for a letter in a yellow envelope, or missing")
+        zeilen, teile = {}, []
+        for q in paarliste("zeilen", 5, 10):
+            for key in ("text", "sonst"):
+                txt(q.get(key), f"{wo}: zeilen: '{key}'")
+            if not q.get("id") or q["id"] in zeilen:
+                fail(f"{wo}: zeilen: '{q['text']}' needs its own id")
+            zeilen[q["id"]] = q["text"]
+        for f in paarliste("fragen", 3, 7):
+            txt(f.get("was"), f"{wo}: fragen: 'was'")
+            if sum(key in f for key in ("zeile", "tag", "wege")) != 1 or f.get("stift", "blau") not in ("blau", "gelb", "rot"):
+                fail(f"{wo}: fragen: '{f['was']}' needs one of zeile, tag or wege; 'stift' can be blau, gelb or rot")
+            if "wege" in f:
+                if not isinstance(f["wege"], list) or len(f["wege"]) != 3 or [bool(x.get("gut")) for x in f["wege"]].count(True) != 1:
+                    fail(f"{wo}: fragen: '{f['was']}' needs three wege, one of them 'gut: true'")
+                for x in f["wege"]:
+                    for key in ("text", "darum"):
+                        txt(x.get(key), f"{wo}: fragen: wege: '{key}'")
+                gut = next(x for x in f["wege"] if x.get("gut"))
+                teile.append(f"{f['was']} – {gut['text']} {gut['darum']}")
+                continue
+            txt(f.get("gut"), f"{wo}: fragen: 'gut'")
+            if "zeile" in f:
+                if f["zeile"] not in zeilen:
+                    fail(f"{wo}: fragen: '{f['was']}': there is no line '{f['zeile']}'")
+                teile.append(f"{f['was']} – „{zeilen[f['zeile']]}“ {f['gut']}")
+            else:
+                t = f["tag"] if isinstance(f["tag"], dict) else {}
+                m = re.fullmatch(r"([1-3]) (monate?|wochen?)", str(t.get("plus")))
+                if not m or not all(re.fullmatch(r"\d{4}-\d\d-\d\d", str(x)) for x in (t.get("ab"), *(t.get("frei") or {}))):
+                    fail(f"{wo}: fragen: 'tag' needs ab (\"2027-06-17\"), plus (\"1 monat\", \"2 wochen\") and optional frei (holidays by date)")
+                ab, n = date.fromisoformat(t["ab"]), int(m[1])
+                if m[2].startswith("woche"):
+                    tag = ab + timedelta(weeks=n)
+                else:
+                    jahr, monat = ab.year + (ab.month - 1 + n) // 12, (ab.month - 1 + n) % 12 + 1
+                    tag = date(jahr, monat, min(ab.day, calendar.monthrange(jahr, monat)[1]))
+                while tag.weekday() > 4 or tag.isoformat() in (t.get("frei") or {}):
+                    tag += timedelta(days=1)
+                teile.append(f"{f['was']} – {WOCHENTAGE[tag.weekday()]}, {tag.day}. {MONATE[tag.month - 1]} {tag.year}. {f['gut']}")
+        return ["Der Brief: " + " / ".join(zeilen.values())] + teile + [s["fertig"]]
+    fail(f"{wo}: unknown 'art' (sammeln, fangen, verbinden, verteidigen, wuerfeln, akte, programm, graben, regie, abrechnen, kasse, schicht, pfiff, sitzung, brief)")
 
 
 def abenteuer_html(path, block, vorleser=None):
@@ -723,8 +772,8 @@ def abenteuer_html(path, block, vorleser=None):
             if o[key] not in erlaubt:
                 fail(quelle, f"{oid}: '{key}' must be {', '.join(erlaubt[:-1])} or {erlaubt[-1]}")
         for t in o.setdefault("tiere", []):
-            if t.get("art") not in ("hund", "katze", "ente", "mammut", "ren"):
-                fail(quelle, f"{oid}: 'tiere' can be hund, katze, ente, ren (reindeer) or mammut")
+            if t.get("art") not in ("hund", "katze", "ente", "schmetterling", "mammut", "ren"):
+                fail(quelle, f"{oid}: 'tiere' can be hund, katze, ente, schmetterling, ren (reindeer) or mammut")
             ort(t.get("von"), f"{oid}: tiere 'von'", in_ort=oid)
             ort(t.get("bis"), f"{oid}: tiere 'bis'", in_ort=oid)
         for v in o.setdefault("verkehr", []):
@@ -748,8 +797,8 @@ def abenteuer_html(path, block, vorleser=None):
 
     def aussehen(a, wo):
         if isinstance(a, dict) and "wesen" in a:
-            if a["wesen"] not in ("drache", "geist", "irrlicht", "roboter", "yeti", "papagei"):
-                fail(quelle, f"{wo}: 'wesen' can be drache, geist, irrlicht, roboter, yeti or papagei")
+            if a["wesen"] not in WESEN:
+                fail(quelle, f"{wo}: 'wesen' must be one of {', '.join(WESEN)}")
             if a.get("farbe", "weiss") not in ("weiss", "rosa"):
                 fail(quelle, f"{wo}: 'farbe' of a ghost can be weiss or rosa")
             return
@@ -1465,6 +1514,7 @@ def layout(title, active, main, description="", scripts=(), noindex=False, farbe
                    *(["abenteuer-programm.js"] if "&quot;art&quot;:&quot;programm&quot;" in main else []),
                    *(["abenteuer-graben.js"] if "&quot;art&quot;:&quot;graben&quot;" in main else []),
                    *(["abenteuer-regie.js"] if "&quot;art&quot;:&quot;regie&quot;" in main else []),
+                   *(["abenteuer-brief.js"] if "&quot;art&quot;:&quot;brief&quot;" in main else []),
                    *(["abenteuer-abrechnen.js"] if "&quot;art&quot;:&quot;abrechnen&quot;" in main else []),
                    *(["abenteuer-kasse.js"] if "&quot;art&quot;:&quot;kasse&quot;" in main else []),
                    *(["abenteuer-schicht.js"] if "&quot;art&quot;:&quot;schicht&quot;" in main else []),

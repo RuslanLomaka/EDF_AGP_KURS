@@ -1,0 +1,401 @@
+# The game "Die Schneckenpost" in the lesson briefe-von-behoerden (```abenteuer block): the learner is two centimetres tall and lives in the tall grass.
+# Main kind of play: "art: brief" (assets/abenteuer-brief.js): find the right line in a letter that is bigger than oneself, tap the last day in a
+# calendar, choose what to do. Three letters, each harder. All people, offices and firms are invented; the rules stand in the lesson.
+# Translations of auftrag, merke and satz are in briefe-von-behoerden.sprachen.yaml under the same scene ids.
+titel: "Die Schneckenpost"
+einleitung: "Heute Morgen war Ihr Bett plötzlich sehr groß. Dann das Zimmer. Dann der Löffel. Sie sind jetzt zwei Zentimeter groß und wohnen in einem Pilz am Rand der Wiese. Es ist eigentlich ganz schön hier. Nur eine Sache ist auch in der Wiese wie überall: Es kommt Post vom Amt. Und jeder Brief ist größer als Sie. Lesen Sie genau, dann wachsen Sie wieder."
+ende:
+  titel: "Alle Briefe sind offen. Und Sie sind wieder groß."
+  ort: "in einem sehr alten Gummistiefel"
+  alle: "Sie haben alle Geheimnisse gefunden. Die Ameisen haben Ihnen ein eigenes Aktenzeichen gegeben: {vorname}-1. Das ist eine große Ehre."
+  spaeter: "Drei Monate später …"
+  epilog:
+    - {szene: bescheid, gut: "Das Gehwegamt hat Ihre Beine noch einmal gezählt. Zweimal, zur Sicherheit. Sie bezahlen jetzt drei Taler statt zwölf.", sonst: "Das Gehwegamt hat lange gerechnet. Dann hat Frau Krabbel Ihre Beine selbst gezählt. Es waren zwei. Alle waren erleichtert."}
+    - {szene: gelb, gut: "Die Firma Tausendschuh hat nie wieder geschrieben. Ihre Kunden haben inzwischen alle widersprochen, mit sehr vielen Unterschriften und noch mehr Füßen.", sonst: "Fridolin hat auch bei der Firma Tausendschuh gewonnen, aber knapp. Er stellt sich jetzt für jede Frist einen Wecker. Der Wecker ist er selbst."}
+    - {szene: stiefel, gut: "Fridolin öffnet seine Post jetzt jeden Mittwoch mit einer Freundin. Danach gibt es ein Konzert. Es heißt „Bescheid in A-Dur“.", sonst: "Fridolin hat jetzt einen Briefkasten ohne Loch im Boden. Früher ist die Post einfach unten wieder herausgefallen. Er fand das praktisch."}
+    - {szene: stapel, gut: "Und Sie, {vorname}? Sie sind wieder so groß wie früher. Nur Ihre Angst vor Briefen ist klein geblieben. Ungefähr zwei Zentimeter.", sonst: "Und Sie, {vorname}? Sie sind wieder groß, fast. Beim linken kleinen Zeh dauert es noch ein bisschen. Das Amt prüft."}
+    - {aufgaben: 3, gut: "Ameise 4812 bekam sechs Wochen Urlaub. Nach zwei Tagen stand sie wieder im Amt. Am Strand war es ihr zu leise."}
+stufen:
+  - {ab: 0, name: "Moos", text: "Klein, aber zäh. Lesen Sie die Abschnitte 3 und 5 noch einmal. Dann wachsen Sie weiter."}
+  - {ab: 9, name: "Gänseblümchen", text: "Sie schauen schon über das Gras. Ein paar Fristen waren noch schneller als Sie."}
+  - {ab: 15, name: "Sonnenblume", text: "Sie finden in jedem Brief, was wichtig ist. Fast jede Frist sitzt."}
+  - {ab: 20, name: "Eiche", text: "Kein Brief ist größer als Sie. Schnecken, Ameisen und Wespen grüßen Sie zuerst."}
+helden:
+  - {name: "Finja Lorenz", vorname: "Finja", anrede: "Frau Lorenz", aussehen: {haut: "#f3cdb4", haar: "#d8a441", frisur: dutt, hemd: "#db2777", hose: "#2f3550"}}
+  - {name: "Emil Nowak", vorname: "Emil", anrede: "Herr Nowak", aussehen: {haut: "#eec3a0", haar: "#6b4a2f", frisur: kurz, brille: true, hemd: "#2563eb", hose: "#3e4354"}}
+  - {name: "Grace Mensah", vorname: "Grace", anrede: "Frau Mensah", aussehen: {haut: "#7d4e32", haar: "#1f1a24", frisur: locken, hemd: "#d99a00", hose: "#39406b"}}
+  - {name: "Theo Papadakis", vorname: "Theo", anrede: "Herr Papadakis", aussehen: {haut: "#dfae84", haar: "#2b2230", frisur: kurz, bart: true, hemd: "#b45309", hose: "#2f3550"}}
+orte:
+  wiese:
+    titel: "Im hohen Gras"
+    wann: "Dienstag, 8. Juni 2027"
+    jahreszeit: sommer
+    start: [12, 9]
+    tiere:
+      - {art: schmetterling, von: [14, 3], bis: [18, 2], name: "Ein Schmetterling", text: "Er ist so groß wie ein Segelflugzeug. Er hat keine Post. Sie sind ein bisschen neidisch."}
+    karte: &wiese
+      - "<<<<<<<<<<<<<<<<<<<<<<"
+      - "<g<gggg<<ggggg{gggg<g<"
+      - "ggg>gggggggggggggg>ggg"
+      - "ggghggggg;gggggggghggg"
+      - "g;ghhhgggggggg}ggghggg"
+      - "gggggghhhhhhhhhhhhhggg"
+      - "{ggggggggghhhggggggggg"
+      - "gg}gg---ggghhggg;ggggg"
+      - "gggggggggggghhgggggg{g"
+      - "gggg;ggggggghhgggggggg"
+      - "<<<g<<<<<<gghhgg<<<<<<"
+  amt:
+    titel: "Das Amt im Ameisenhügel"
+    wann: "Montag, 14. Juni, kurz vor 10 Uhr"
+    start: [10, 8]
+    farben: {mauer: "#3f2a1c", fels: "#8d6545", stein: "#b8916a"}
+    karte:
+      - "######################"
+      - "#%%%%%%%%%%%%%%%%%%%%#"
+      - "#RRRR__N__________lll#"
+      - "#____________________#"
+      - "#__cccccc____________#"
+      - "#____________Y_______#"
+      - "#____________YY______#"
+      - "#Y___________________#"
+      - "#Y________________P__#"
+      - "##########__##########"
+  post:
+    titel: "Wieder in der Wiese"
+    wann: "Eine Woche später, Montag, 21. Juni"
+    jahreszeit: sommer
+    start: [12, 9]
+    karte: *wiese
+  stiefel:
+    titel: "Im alten Gummistiefel"
+    wann: "Mittwoch, 23. Juni. Draußen regnet es."
+    licht: abend
+    start: [6, 8]
+    farben: {mauer: "#173527", fels: "#2f6b4a", stein: "#8f7f62"}
+    karte: &stiefel
+      - "######################"
+      - "#%%%%%%%%#############"
+      - "#Y______P#############"
+      - "#YY______#############"
+      - "#Y_______%%%%%%%%%%%%#"
+      - "#___________________Y#"
+      - "#__________________YY#"
+      - "#____________________#"
+      - "#____________________#"
+      - "#####__###############"
+  klopfen:
+    titel: "Es klopft!"
+    wann: "Eine Stunde später. Es regnet immer noch."
+    licht: abend
+    start: [9, 7]
+    farben: {mauer: "#173527", fels: "#2f6b4a", stein: "#8f7f62"}
+    karte: *stiefel
+personen:
+  - {id: schleich, name: "Herr Schleich", rolle: "Briefträger, die schnellste Schnecke der Wiese", ort: wiese, steht: [8, 5], treff: [10, 5], blick: rechts, aussehen: {wesen: schnecke}, nebenbei: ["„Express kostet extra“, sagt Herr Schleich. „Dann schlafe ich unterwegs nicht.“", "„Letztes Jahr hat mich ein Pilz überholt“, sagt Herr Schleich. „Er ist gewachsen. Das zählt nicht.“", "„Ich wohne gleich hier“, sagt Herr Schleich und zeigt auf seinen Rücken. „Mein Arbeitsweg ist sehr kurz.“"]}
+  - {id: marie, name: "Marie Punkt", rolle: "berät alle in der Wiese, kostenlos", ort: wiese, steht: [16, 4], treff: [16, 5], blick: unten, aussehen: {wesen: marienkaefer}, nebenbei: ["„Nein, die Punkte sind nicht mein Alter“, sagt Marie Punkt. „Jeder Siebenpunkt hat sieben. Ein Leben lang. Bei mir ist jeder Punkt ein guter Tipp.“", "„Tipp Nummer eins: öffnen“, sagt Marie Punkt. „Tipp Nummer zwei bis sieben: auch.“"]}
+  - {id: swantje, name: "Swantje Kröger", rolle: "Nachbarin aus Pilz Nummer 6", ort: wiese, steht: [5, 3], treff: [6, 3], blick: rechts, aussehen: {haut: "#f1cbaa", haar: "#d9dde6", frisur: dutt, brille: true, hemd: "#0f766e", hose: "#4a3527"}, nebenbei: ["„Ich wohne seit dreißig Jahren im Pilz“, sagt Swantje. „Im Herbst muss man schnell umziehen.“", "„Früher war das Gras noch höher“, sagt Swantje. „Oder ich war kleiner.“"]}
+  - {id: piet, name: "Piet", rolle: "Swantjes Enkel, 7 Jahre und acht Millimeter", ort: wiese, steht: [4, 8], treff: [5, 8], blick: rechts, aussehen: {haut: "#f1cbaa", haar: "#c2571f", frisur: kurz, hemd: "#e5484d", hose: "#2f3550", klein: true}, nebenbei: ["„Ich bin schon acht Millimeter!“, sagt Piet. „Gestern waren es noch siebeneinhalb.“", "„Wenn ich groß bin, werde ich Riese“, sagt Piet. „Also so ein Meter siebzig.“"]}
+  - {id: krabbel, name: "Frau Krabbel", rolle: "Schalter 1, spricht fließend Amtsdeutsch", ort: amt, steht: [5, 3], treff: [5, 5], blick: unten, aussehen: {wesen: ameise}, nebenbei: ["„Wir arbeiten hier alle gern“, sagt Frau Krabbel. „Wir sind Ameisen. Uns hat niemand gefragt.“", "„Bitte eine Nummer ziehen“, sagt Frau Krabbel. Auf Ihrem Zettel steht 48.211. „Sie sind gleich dran.“", "„Mit vier Händen kann ich gleichzeitig stempeln, tippen, telefonieren und Kaffee trinken“, sagt Frau Krabbel. „Einmal habe ich den Kaffee gestempelt.“"]}
+  - {id: ameise, name: "Ameise 4812", rolle: "arbeitet hier seit dem Frühling, ohne Pause", ort: amt, steht: [16, 3], treff: [15, 3], blick: links, aussehen: {wesen: ameise}, nebenbei: ["„Wir sind 80.000 Kollegen“, sagt Ameise 4812. „Die Weihnachtsfeier ist sehr laut.“", "„Ich hole die Briefe von links“, sagt Ameise 4812. „Dann bringe ich sie nach rechts. Nummer 4813 bringt sie zurück.“"]}
+  - {id: saugmann, name: "Herr Saugmann", rolle: "sagt, er kommt vom Amt", ort: post, steht: [17, 7], treff: [15, 7], blick: links, aussehen: {wesen: muecke}, nebenbei: ["„Vertrauen Sie mir“, sagt Herr Saugmann. „Ich bin sehr anhänglich.“", "„Schöne Wiese“, sagt Herr Saugmann. „So viele nette Leute. So viel frisches … Geld.“"]}
+  - {id: fridolin, name: "Fridolin Zirp", rolle: "Musiker, spielt jede Nacht Geige", ort: stiefel, steht: [6, 5], treff: [5, 5], blick: links, aussehen: {wesen: grille}, nebenbei: ["„Meine Ohren sitzen an den Vorderbeinen“, sagt Fridolin. „Das ist bei allen Grillen so. Lange Hosen sind für mich wie Ohrstöpsel.“", "„Der Stiefel hat Größe 44“, sagt Fridolin. „Vier Zimmer, alle feucht. Aber der Klang!“"]}
+  - {id: stich, name: "Frau Stich", rolle: "bringt die gelben Umschläge", ort: klopfen, steht: [5, 8], treff: [7, 8], blick: rechts, aussehen: {wesen: wespe}, nebenbei: ["„Ich steche nicht“, sagt Frau Stich. „Ich stelle zu.“", "„Alle bekommen Angst, wenn sie mich sehen“, sagt Frau Stich. „Dabei bin ich nur gelb.“"]}
+nebenaufgaben:
+  - id: lupe
+    von: swantje
+    titel: "Swantjes Lupe"
+    bitte: "„Guten Morgen, {anrede}! Haben Sie meine Lupe gesehen?“, fragt Swantje. „Ohne Lupe sehe ich in einem Brief nur graue Linien. Ich habe zuletzt bei der großen Blume gelesen, ganz rechts unten.“"
+    wartet: "„Die Blume rechts unten“, sagt Swantje. „Oder war es links oben? Nein, rechts unten. Links oben ist die Meise. Gehen Sie da nicht hin.“"
+    ding: "Eine Lupe"
+    bild: lupe
+    bei: [19, 9]
+    fund: "Da liegt die Lupe im Gras. Die Sonne scheint durch, und es riecht schon ein bisschen nach Lagerfeuer. Schnell, bringen Sie sie Swantje!"
+    dank: "„Wunderbar!“, sagt Swantje und liest sofort einen Brief. „Ach, eine Einladung zum Klassentreffen! Vor zwei Jahren.“"
+  - id: glocke
+    von: piet
+    titel: "Das Glöckchen von Flocke"
+    bitte: "„Flocke ist meine Blattlaus!“, sagt Piet. „Sie hat ihr Glöckchen verloren. Jetzt höre ich nicht, wo sie Blätter frisst. Hilfst du mir? Sie war ganz oben rechts, hinter dem anderen Pilz.“"
+    wartet: "„Hinter dem Pilz rechts!“, ruft Piet. „Und wenn du eine Blattlaus siehst, das ist Flocke. Oder ihre 200 Schwestern.“"
+    ding: "Ein kleines Glöckchen"
+    bild: glocke
+    bei: [20, 2]
+    fund: "Hier hängt das Glöckchen an einem Halm. Daneben hat jemand ein Herz in ein Blatt gefressen. Bringen Sie es Piet."
+    dank: "„Danke!“, ruft Piet. „Flocke freut sich auch. Sie sagt nichts, aber ich sehe es an ihren Fühlern.“"
+  - id: urlaub
+    von: ameise
+    an: krabbel
+    titel: "Der Dienstweg"
+    bitte: "„Psst! Können Sie diesen Brief mitnehmen?“, flüstert Ameise 4812. „Das ist mein Antrag auf Urlaub. Er muss zu Frau Krabbel. Sie sitzt dort drüben, das sind elf Schritte. Aber der Dienstweg dauert sechs Wochen.“"
+    wartet: "„Frau Krabbel sitzt am Schalter“, flüstert Ameise 4812. „Tun Sie so, als wären Sie eine Büroklammer.“"
+    ding: "Der Urlaubsantrag von Ameise 4812"
+    bild: brief
+    dank: "Frau Krabbel liest den Antrag dreimal. „Urlaub“, sagt sie langsam. „Das Wort ist neu. Es klingt schön.“ Dann stempelt sie: genehmigt."
+entdeckungen:
+  - {ort: wiese, bei: [3, 2], name: "Ihr Briefkasten", text: "Auf dem Pilz steht Ihr Name, ordentlich und gut lesbar. Das ist wichtig: Ohne Namen am Briefkasten nimmt die Post den Brief wieder mit. Auch eine Schnecke dreht dann um. Es dauert nur länger."}
+  - {ort: wiese, bei: [14, 4], name: "Der Tautropfen", text: "Sie sehen Ihr Gesicht darin, auf dem Kopf. Jemand hat einen Zettel danebengestellt: „Trinkwasser. Bitte nicht darin baden, Piet!“"}
+  - {ort: wiese, bei: [0, 6], name: "Das Gänseblümchen", text: "Ein Blatt fehlt, dann noch eins, dann noch eins. Auf dem Boden steht im Sand: „Sie genehmigen es. Sie genehmigen es nicht. Sie genehmigen es …“"}
+  - {ort: amt, bei: [7, 2], name: "Das Schwarze Brett", text: "„Gesucht: Kollegin für Raum 7. Sie müssen das Fünfzigfache wiegen können. Entschuldigung, tragen.“ Darunter: „Bitte keine Krümel in den Kopierer! Gemeint ist Nummer 311.“"}
+  - {ort: amt, bei: [13, 5], name: "Ein Stapel Formulare", text: "Ganz oben liegt das Formular „Antrag auf ein neues Antragsformular“. Es gibt nur noch eins. Man darf es nicht mitnehmen, man muss es beantragen."}
+  - {ort: stiefel, bei: [2, 3], name: "Ungeöffnete Briefe", text: "Fridolin hat aus alten Briefen ein Bett gebaut. Es ist sehr weich. Er schläft sehr schlecht darin."}
+  - {ort: stiefel, bei: [20, 5], name: "Eine Postkarte von Mama", text: "„Lieber Fridolin, du rufst nie an. Ich höre dich nur jede Nacht. Die ganze Wiese hört dich. Kuss, Mama.“"}
+szenen:
+  - id: aufmachen
+    bei: schleich
+    uhr: "9:00"
+    auftrag: "Post ist da! Auf dem Sandweg steht der Briefträger. Er ist ganz außer Atem, oder er macht eine Pause. Bei ihm sieht das gleich aus."
+    text: "„Guten Morgen, {anrede}! Ein Brief vom Amt“, sagt Herr Schleich. „Ich war heute schnell: nur vier Tage!“ Der Brief ist so groß wie eine Garage. Es ist ein bisschen Schleim daran. „Das ist mein Stempel“, sagt er stolz."
+    antworten:
+      - {punkte: 2, text: "Danke! Ich öffne ihn gleich und schreibe das Datum von heute darauf.", wirkung: "Sie brauchen dafür einen Anlauf und beide Füße, aber der Umschlag geht auf. Sie schreiben „8. Juni“ in die Ecke. „So etwas sehe ich selten“, sagt Herr Schleich gerührt. „Die meisten bauen ein Zelt daraus.“"}
+      - {punkte: 1, text: "Danke! Ich öffne ihn am Wochenende, wenn ich Zeit habe.", wirkung: "„Bis zum Wochenende?“, fragt Herr Schleich. „Da kenne ich mich aus: Langsam ist mein Beruf. Aber das Datum im Brief ist schneller als wir beide.“ Sie öffnen ihn doch lieber gleich."}
+      - {punkte: 0, text: "Vom Amt? Den lege ich zu den anderen. Vielleicht erledigt es sich von selbst.", wirkung: "Sie schieben den Brief hinter den Pilz. Der Brief fällt um. Der Pilz auch. „Es erledigt sich nie von selbst“, sagt Herr Schleich. „Aber jetzt haben Sie eine Terrasse.“ Sie öffnen den Brief."}
+    tipp: "Im Brief kann eine Frist stehen. Wann wissen Sie das: heute oder am Wochenende?"
+    merke: "Öffnen Sie jeden Brief am selben Tag und schreiben Sie das Datum von heute darauf. Fünf Minuten reichen."
+    satz: "Ich öffne den Brief gleich heute."
+  - id: einladung
+    bei: schleich
+    uhr: "9:15"
+    art: brief
+    kulisse: wiese
+    auftrag: "Der erste Brief liegt offen im Gras. Er ist größer als Ihr Haus. Lesen Sie ihn trotzdem."
+    text: "„Soll ich warten?“, fragt Herr Schleich. „Ich habe Zeit. Der nächste Brief ist erst am Donnerstag dran.“ Sie klettern auf einen Kieselstein und lesen. Fünf Fragen an jeden Brief, dann kann nichts passieren."
+    frage: "Suchen Sie die Antworten im Brief. Mit jeder richtigen Antwort wachsen Sie ein Stück."
+    zeilen:
+      - {id: absender, text: "Meldeamt im Ameisenhügel, Schalter 1, Frau Krabbel", sonst: "Hier steht, wer schreibt."}
+      - {id: datum, text: "Ameisenhügel, 4. Juni 2027", sonst: "Das ist nur der Tag, an dem der Brief geschrieben wurde."}
+      - {id: zeichen, text: "Aktenzeichen: GRAS-0815", sonst: "Das ist die Nummer von Ihrem Fall."}
+      - {id: betreff, text: "Ihre Anmeldung: Pilz Nummer 7", sonst: "Das ist der Betreff. Er sagt, worum es geht."}
+      - {id: aufgabe, text: "Bitte kommen Sie zu uns und bringen Sie Ihren Ausweis und die Bestätigung vom Vermieter mit.", sonst: "Hier steht, was Sie tun sollen."}
+      - {id: termin, text: "Ihr Termin: Montag, 14. Juni 2027, 10 Uhr", sonst: "Das ist der Termin. Er sagt, wann."}
+      - {id: kontakt, text: "Fragen? Rufen Sie laut in das dritte Loch von links.", sonst: "Hier steht, wen Sie fragen können."}
+      - {id: papier, text: "Dieser Brief besteht zu 100 Prozent aus alten Blättern.", sonst: "Das ist schön, aber hier nicht wichtig."}
+    fragen:
+      - {was: "Wer schreibt Ihnen?", zeile: absender, stift: blau, gut: "Der Absender steht oben. Frau Krabbel vom Meldeamt möchte etwas von Ihnen."}
+      - {was: "Worum geht es?", zeile: betreff, stift: blau, gut: "Das ist der Betreff. Meistens ist er fett gedruckt. Es geht nur um Ihre neue Adresse."}
+      - {was: "Was sollen Sie tun?", zeile: aufgabe, stift: gelb, gut: "Hinter „Bitte“ steht fast immer die Aufgabe. Sie sollen kommen und zwei Papiere mitbringen."}
+      - {was: "Bis wann, oder wann genau?", zeile: termin, stift: rot, gut: "Ein Termin mit Tag und Uhrzeit. Der kommt sofort in den Kalender."}
+      - was: "Am Montag um 10 Uhr haben Sie leider keine Zeit. Was tun Sie?"
+        wege:
+          - {text: "Ich sage vorher Bescheid und bitte um einen neuen Termin.", gut: true, darum: "Vorher absagen ist kein Problem. Das Amt gibt Ihnen einen anderen Termin. Zum Glück bekommen Sie doch noch frei."}
+          - {text: "Ich gehe einfach am Dienstag hin.", darum: "Am Dienstag weiß niemand von Ihnen. Vielleicht warten Sie den ganzen Tag. Ameisen haben sehr lange Schlangen."}
+          - {text: "Ich gehe nicht hin und warte auf den nächsten Brief.", darum: "Wer ohne ein Wort wegbleibt, bekommt oft Ärger. Der nächste Brief ist dann nicht mehr so freundlich."}
+    fertig: "Der Brief passt jetzt in Ihre Hand. Es war gar kein böser Brief. Es war nur eine Einladung."
+    wirkung:
+      - "Der Brief hat gewonnen, und Sie sind wieder zwei Zentimeter groß. „Noch einmal?“, fragt Herr Schleich. „Ich habe wirklich Zeit.“"
+      - "Sie sind so groß wie ein Klee. „Nicht schlecht“, sagt Herr Schleich. „Manche brauchen für diesen Brief länger als ich. Und ich bin eine Schnecke.“"
+      - "Sie sind so groß, dass Sie Herrn Schleich von oben sehen. „Von hier hat mich noch nie jemand gesehen“, sagt er. „Habe ich eine Glatze?“ Dann schrumpfen Sie leider wieder. Es war erst der erste Brief."
+    tipp: "Stellen Sie an jeden Brief dieselben fünf Fragen: Wer? Worum geht es? Was soll ich tun? Bis wann? Wen kann ich fragen?"
+    merke: "Fünf Fragen an jeden Brief: Wer schreibt? Worum geht es? Was soll ich tun? Bis wann? Wen kann ich fragen?"
+    satz: "Ich brauche leider einen neuen Termin."
+  - id: mitbringen
+    bei: marie
+    uhr: "18:00"
+    art: sammeln
+    auftrag: "Am Montag ist der Termin. Sie wollen nichts vergessen. Bei den Blumen sitzt Marie Punkt, sie berät hier alle."
+    text: "„Ein Termin beim Meldeamt? Da war ich schon siebenmal“, sagt Marie Punkt. „Ich bin die mit den Punkten. Der Wind hat Ihre Sachen über die Wiese verteilt. Schauen Sie, was Sie wirklich brauchen. Ameisen mögen keine großen Taschen.“"
+    frage: "Was nehmen Sie zum Termin mit? Gehen Sie zu den Dingen in der Wiese."
+    wahl: "Kommt das in Ihre Tasche?"
+    ja: "Einpacken"
+    nein: "Hierlassen"
+    tasche: "In der Tasche"
+    dinge:
+      - {bild: brief, name: "Der Brief vom Amt", bei: [11, 3], gut: true, text: "Darauf stehen das Aktenzeichen, der Schalter und die Uhrzeit. Ohne ihn sucht Frau Krabbel unter 80.000 Fällen."}
+      - {bild: urkunde, name: "Ihr Ausweis", bei: [7, 6], gut: true, text: "Auf dem Foto sind Sie noch 1,70 Meter groß. Frau Krabbel wird fragen."}
+      - {bild: ordner, name: "Die Bestätigung vom Vermieter", bei: [18, 8], gut: true, text: "Bei der Anmeldung braucht man sie immer. Ihr Vermieter ist ein Igel. Er hat unterschrieben und dabei leider den Zettel durchstochen."}
+      - {bild: stifte, name: "Stift und Zettel", bei: [2, 9], gut: true, text: "Für Notizen: Mit wem haben Sie gesprochen? Was müssen Sie noch schicken? Nach dem Termin weiß man das nie mehr genau."}
+      - {bild: muenzen, name: "Zehn Taler „Kaffeegeld“ für Frau Krabbel", bei: [20, 4], text: "Bitte nicht! Geld oder Geschenke für Leute im Amt sind verboten. Das kann eine Straftat sein. Ein „Danke“ ist erlaubt und kostet nichts."}
+      - {bild: paket, name: "Alle Ihre Briefe seit 2019", bei: [15, 9], text: "Das Paket wiegt mehr als Sie. Nehmen Sie nur mit, was im Brief steht."}
+      - {bild: wurst, name: "Eine kleine Wurst für unterwegs", bei: [1, 3], text: "Sie gehen zu 80.000 Ameisen. Mit einer Wurst. Sie hätten sie ungefähr vier Sekunden lang."}
+    wirkung:
+      - "Marie Punkt schaut in Ihre Tasche und wird ganz blass, also rosa. „Wir packen noch einmal“, sagt sie. „Und die Wurst esse ich.“"
+      - "„Fast perfekt“, sagt Marie Punkt. „Eine Sache noch. Wer den Brief liest, weiß genau, was in die Tasche kommt.“"
+      - "„Genau richtig!“, sagt Marie Punkt. „Sie bekommen von mir einen Punkt. Also keinen echten. Die brauche ich noch.“"
+    tipp: "Schauen Sie in den Brief: Was sollen Sie mitbringen? Und was braucht man bei jedem Termin?"
+    merke: "Zum Termin gehören: der Brief, der Ausweis, die Papiere aus dem Brief, Stift und Zettel. Niemals Geld oder Geschenke."
+    satz: "Welche Unterlagen soll ich mitbringen?"
+  - id: schalter
+    bei: krabbel
+    uhr: "10:00"
+    plaetze: {marie: [18, 6]}
+    auftrag: "Der Ameisenhügel hat 200 Gänge und kein Fenster. Sie sind pünktlich. Gehen Sie zu Schalter 1."
+    text: "„Guten Tag. Nächster!“, sagt Frau Krabbel. Sie atmet ein. „Zwecks Vervollständigung des Vorgangs ersuche ich Sie um umgehende Vorlage des Nachweises über den Einzug in die pilzliche Unterkunft in zweifacher Ausfertigung.“ Sie atmet wieder aus. Sie haben „guten Tag“ verstanden."
+    antworten:
+      - {punkte: 2, text: "Entschuldigung, können Sie mir das bitte einfacher erklären?", wirkung: "Frau Krabbel denkt nach. Hinter ihr denken noch drei Kolleginnen nach. „Ich brauche den Zettel vom Vermieter“, sagt sie dann. „Zweimal. Oh. Das war ja ganz kurz!“ Sie schreibt sich den Satz auf."}
+      - {punkte: 1, text: "Entschuldigung, können Sie das bitte noch einmal sagen?", wirkung: "„Gern!“, sagt Frau Krabbel. Sie sagt es noch einmal, genau gleich, aber lauter. Dann noch einmal, mit Bewegungen. Bei „pilzliche Unterkunft“ macht sie einen Hut. Jetzt fragen Sie nach einfachen Wörtern."}
+      - {punkte: 0, text: "Ja, ja. Natürlich. Alles klar.", wirkung: "„Sehr gut“, sagt Frau Krabbel und gibt Ihnen ein Blatt zum Tragen. Nach zehn Minuten merken Sie: Sie arbeiten jetzt hier. Sie sind Ameise 80.001. Marie Punkt holt Sie zum Glück wieder heraus."}
+    tipp: "Nicken hilft nicht, wenn man nichts verstanden hat. Was können Sie sagen?"
+    merke: "Sie haben das Wort nicht verstanden? Fragen Sie sofort nach. Das Amt muss Ihnen helfen und Sie beraten."
+    satz: "Können Sie mir das bitte einfacher erklären?"
+  - id: amtsdeutsch
+    bei: marie
+    uhr: "10:20"
+    ort: amt
+    plaetze: {marie: [18, 6]}
+    treff: [17, 6]
+    art: verbinden
+    auftrag: "Im Wartebereich hängt ein Plakat mit sehr langen Wörtern. Davor sitzt Marie Punkt und grinst."
+    text: "„Das ist mein Lieblingsplakat“, sagt Marie Punkt. „Die Wörter sehen gefährlich aus, aber sie beißen nicht. Der Trick: Lesen Sie lange Wörter von hinten. Das letzte Stück sagt, was es ist.“"
+    frage: "Was heißt das im normalen Leben? Verbinden Sie."
+    fertig: "Das Plakat leuchtet. Eine Ameise bleibt stehen und sagt: „Ach, DAS heißt das.“ Sie arbeitet hier seit elf Jahren."
+    paare:
+      - ["Lichtbild", "ein Foto für den Ausweis"]
+      - ["Fahrtrichtungsanzeiger", "der Blinker am Auto"]
+      - ["Niederschrift", "Sie erzählen, das Amt schreibt es auf"]
+      - ["umgehend", "sofort"]
+      - ["gegenstandslos", "das können Sie vergessen"]
+    wirkung:
+      - "Sie haben „umgehend“ mit dem Blinker verbunden. „Im Auto kann das stimmen“, sagt Marie Punkt freundlich. „Auf dem Amt nicht.“"
+      - "„Gut!“, sagt Marie Punkt. „Bei einem Wort war das Licht erst rot. Das geht mir bei Ampeln auch so.“"
+      - "„Alles richtig!“, ruft Marie Punkt. „Sie könnten hier am Schalter sitzen. Aber bitte tun Sie das nicht. Sie haben nur zwei Hände.“"
+    tipp: "Suchen Sie ein kleines Wort im großen: Licht-Bild, Fahrt-Richtungs-Anzeiger, Nieder-Schrift."
+    merke: "Lange Wörter liest man von hinten: Wohnungsgeber-Bestätigung ist eine Bestätigung, und zwar vom Vermieter."
+    satz: "Was heißt dieses Wort im normalen Leben?"
+  - id: bescheid
+    bei: schleich
+    uhr: "9:30"
+    ort: post
+    plaetze: {schleich: [8, 5], marie: [16, 4], swantje: [5, 3], piet: [4, 8]}
+    treff: [10, 5]
+    art: brief
+    kulisse: wiese
+    auftrag: "Eine Woche später. Herr Schleich winkt schon seit gestern. Er hat einen neuen Brief, und der ist noch größer als der erste."
+    text: "„Bescheid steht drauf“, sagt Herr Schleich. „Ich lese die Post nicht, ich rutsche nur darüber.“ Der Brief kommt vom Gehwegamt. Es geht um Geld, und irgendetwas stimmt nicht. Schauen Sie kurz an sich herunter."
+    frage: "Ein Bescheid! Finden Sie den Fehler, und rechnen Sie den letzten Tag aus."
+    zeilen:
+      - {id: absender, text: "Gehwegamt im Ameisenhügel, Abteilung Beine", sonst: "Hier steht nur, wer schreibt."}
+      - {id: datum, text: "Ameisenhügel, 17. Juni 2027", sonst: "Das ist das Datum vom Brief. Das brauchen Sie später."}
+      - {id: zeichen, text: "Aktenzeichen: BEIN-2027-08", sonst: "Das ist die Nummer von Ihrem Fall."}
+      - {id: betreff, text: "Bescheid über Ihre Gehweg-Gebühr 2027", sonst: "Das ist nur der Betreff."}
+      - {id: rechnung, text: "Sie haben 8 Beine. Pro Bein kostet der Gehweg 1,50 Taler im Jahr. Zusammen: 12 Taler.", sonst: "Hier rechnet das Amt."}
+      - {id: zahlen, text: "Bitte bezahlen Sie bis zum 30. Juli 2027.", sonst: "Das ist der letzte Tag zum Bezahlen, nicht für ein Nein."}
+      - {id: recht, text: "Sie können gegen diesen Bescheid innerhalb eines Monats schriftlich Widerspruch einlegen.", sonst: "Dieser Satz sagt, wie Sie Nein sagen können."}
+      - {id: kontakt, text: "Fragen? Schalter 9, Montag bis Donnerstag. Bitte die Schuhe ausziehen, alle.", sonst: "Hier steht, wen Sie fragen können."}
+    fragen:
+      - {was: "Wo ist der Fehler?", zeile: rechnung, stift: gelb, gut: "Sie haben zwei Beine, nicht acht. Zwei Beine kosten drei Taler. Das Amt hat Sie mit einer Spinne verwechselt."}
+      - {was: "Welche Zeile sagt, wie Sie Nein sagen können?", zeile: recht, stift: rot, gut: "Dieser Satz steht oft ganz unten. Dort steht, was Sie tun können und wie viel Zeit Sie haben."}
+      - {was: "Welche Zeile muss auch in Ihrem Widerspruch stehen, damit das Amt Sie findet?", zeile: zeichen, stift: blau, gut: "Mit dem Aktenzeichen landet Ihr Brief beim richtigen Fall."}
+      - {was: "Der Bescheid ist vom Donnerstag, 17. Juni. Sie rechnen sicher ab diesem Datum. Welcher Tag ist der letzte für den Widerspruch?", tag: {ab: "2027-06-17", plus: "1 monat"}, gut: "Einen Monat später ist der 17. Juli, ein Samstag. Darum haben Sie bis zum Montag Zeit. An diesem Tag muss der Widerspruch beim Amt sein."}
+      - was: "Wann schicken Sie den Widerspruch ab?"
+        wege:
+          - {text: "In den nächsten Tagen. Dann ist er sicher rechtzeitig da.", gut: true, darum: "Herr Schleich braucht vier Tage. Bei Gegenwind fünf. Wer früh schickt, schläft gut."}
+          - {text: "Am 19. Juli. Das ist ja der letzte Tag.", darum: "Am letzten Tag muss der Brief schon beim Amt sein. Abschicken reicht nicht."}
+          - {text: "Ende Juli, zusammen mit dem Geld.", darum: "Der 30. Juli gilt nur für das Bezahlen. Für den Widerspruch ist es dann zu spät."}
+    fertig: "Der große Bescheid ist jetzt ein kleiner Zettel. Und Sie wissen drei Dinge: Er ist falsch, Sie dürfen Nein sagen, und Sie haben genug Zeit."
+    wirkung:
+      - "Sie sind so klein, dass Herr Schleich Sie sucht. „Lesen Sie den Abschnitt über Fristen“, sagt er zu einem Grashalm. Er meint Sie."
+      - "Sie reichen Herrn Schleich bis zu den Augen. Das ist bei ihm sehr hoch, denn sie sitzen auf Stielen. „Einmal verrechnet, das ist normal“, sagt er. „Ich verrechne mich um Tage.“"
+      - "Sie wachsen über das Gras. Zum ersten Mal sehen Sie das Ende der Wiese. Dort steht ein Schild: „Parkplatz“. Dann sind Sie wieder klein, aber sehr zufrieden."
+    tipp: "Ein Monat heißt: gleiche Zahl, nächster Monat. Und wenn das ein Samstag ist?"
+    merke: "Ein Monat heißt: gleiche Zahl, nächster Monat. Ist das ein Samstag, Sonntag oder Feiertag, gilt der nächste Arbeitstag. Dann muss die Antwort beim Amt sein."
+    satz: "Bis wann muss mein Widerspruch bei Ihnen sein?"
+  - id: widerspruch
+    bei: marie
+    uhr: "11:00"
+    ort: post
+    plaetze: {schleich: [8, 5], marie: [16, 4], swantje: [5, 3], piet: [4, 8]}
+    treff: [16, 5]
+    auftrag: "Zwei Beine, nicht acht. Das wollen Sie dem Amt sagen. Aber wie? Marie Punkt weiß es bestimmt."
+    text: "„Acht Beine? Frechheit!“, sagt Marie Punkt. „Ich habe sechs und finde das schon viel. Sie dürfen Nein sagen, das ist Ihr Recht. Aber richtig, damit es zählt. Wie machen Sie das?“"
+    antworten:
+      - {punkte: 2, text: "Ich schreibe: „Hiermit lege ich Widerspruch ein.“ Mit Datum, Aktenzeichen und Unterschrift. Und ich lasse mir eine Kopie stempeln.", wirkung: "„Perfekt!“, sagt Marie Punkt. „Ein Satz reicht, den Grund dürfen Sie auch später schicken.“ Sie legen ein Foto von Ihren Beinen dazu. Beide sind gut getroffen."}
+      - {punkte: 1, text: "Ich rufe dort an und erkläre es freundlich. Dann ist es erledigt.", wirkung: "„Anrufen ist nett“, sagt Marie Punkt. „Aber am Telefon zählt ein Widerspruch nicht. Er muss auf Papier, mit Unterschrift.“ Sie rufen trotzdem ins dritte Loch. Dort sagt jemand: „Hallo? Hallo? Hallo?“ Es ist das Echo."}
+      - {punkte: 0, text: "Ich schreibe: „Zählen Sie Ihre eigenen Beine!“ Mehr brauchen die nicht.", wirkung: "Marie Punkt liest den Brief und lacht sehr lange. Dann zerreißt sie ihn. „Kein Name, kein Aktenzeichen, kein Widerspruch“, sagt sie. „Und Ameisen zählen ihre Beine gern. Sie hören dann nicht mehr auf.“"}
+    tipp: "Was braucht das Amt, damit Ihr Nein zählt? Und wie beweisen Sie, dass es angekommen ist?"
+    merke: "Ein Widerspruch ist schriftlich und unterschrieben, mit Datum und Aktenzeichen. Ein Satz reicht, der Grund kann später kommen. Behalten Sie einen Beweis."
+    satz: "Hiermit lege ich Widerspruch gegen Ihren Bescheid ein."
+  - id: faelscher
+    bei: saugmann
+    uhr: "15:00"
+    plaetze: {schleich: [8, 5], marie: [16, 4], swantje: [5, 3], piet: [4, 8]}
+    auftrag: "Hinter dem Klee summt jemand. Er trägt Hut und Aktentasche und winkt mit einem Brief."
+    text: "„Summ, guten Tag! Luftamt, Saugmann mein Name“, sagt er. „Sie haben letztes Jahr geatmet. Das macht 49 Taler. Scannen Sie einfach diesen Code, aber heute noch! Morgen kostet es das Doppelte.“ Auf dem Brief ist ein großer Adler. Er sieht aus wie eine Ente."
+    antworten:
+      - {punkte: 2, text: "Ich bezahle jetzt nichts. Ich suche die Nummer vom Amt selbst und frage dort nach.", wirkung: "„Selbst suchen? Das ist aber … unhöflich“, summt Herr Saugmann. Sie rufen in das dritte Loch von links. „Ein Luftamt gibt es nicht!“, ruft Frau Krabbel zurück, dreifach. Herr Saugmann hat plötzlich einen Termin, sehr weit weg."}
+      - {punkte: 1, text: "Das ist bestimmt Betrug. Gehen Sie weg!", wirkung: "Herr Saugmann fliegt weg, aber nur bis zu Swantje. Richtig, es war Betrug! Noch besser: beim echten Amt nachfragen und die Nachbarn warnen. Swantje hat ihm zum Glück nur die Lupe gezeigt. Er hatte Angst vor sich selbst."}
+      - {punkte: 0, text: "Oh, ich habe wirklich geatmet. Wo ist der Code?", wirkung: "Marie Punkt springt auf den Code und bleibt darauf sitzen. „Atmen ist gratis!“, ruft sie. „Ein echtes Amt macht nie so einen Druck!“ Herr Saugmann schreibt ihr dafür eine Rechnung. Sie isst sie auf."}
+    tipp: "Großer Druck, ein QR-Code, noch heute bezahlen: Woher bekommen Sie eine Telefonnummer, die sicher echt ist?"
+    merke: "Eilig, QR-Code, seltsames Konto? Nicht bezahlen und nicht scannen. Suchen Sie die Nummer vom Amt selbst und fragen Sie nach."
+    satz: "Ich frage zuerst selbst beim Amt nach."
+  - id: stiefel
+    bei: fridolin
+    uhr: "17:00"
+    auftrag: "Es regnet, und jeder Tropfen ist so groß wie ein Fass. Sie laufen in einen alten Gummistiefel. Dort spielt jemand sehr traurig Geige."
+    text: "„Kommen Sie herein, ich bin Fridolin Zirp“, sagt die Grille. „Vorsicht, die Briefe.“ Es sind 23. Alle sind zu. „Ich öffne sie nicht“, sagt er leise. „Wenn ich sie sehe, bekomme ich Bauchschmerzen. Und je länger ich warte, desto größer werden sie.“"
+    antworten:
+      - {punkte: 2, text: "Das kennen viele. Wollen wir sie zusammen öffnen? Heute nur öffnen und auf drei Stapel legen.", wirkung: "Fridolin legt die Geige weg. Beim ersten Brief zittern alle sechs Beine. Beim fünften nur noch drei. Beim achten sagt er: „Ach, das ist ja nur Werbung für Gummistiefel. Ich habe schon einen.“"}
+      - {punkte: 1, text: "Geben Sie mir die Briefe. Ich nehme sie mit und mache das für Sie.", wirkung: "„Das ist sehr nett“, sagt Fridolin. Aber es sind seine Briefe, und er muss antworten. Und nächsten Monat ist er wieder allein damit. Sie setzen sich neben ihn: Er öffnet, Sie lesen mit."}
+      - {punkte: 0, text: "Dann lassen Sie sie doch zu. Briefe sind geduldig.", wirkung: "„Meinen Sie?“, fragt Fridolin. In diesem Moment rutscht der Stapel um und begräbt Sie beide. Sie brauchen eine Stunde bis zum Ausgang. „Briefe sind geduldig“, sagen Sie. „Aber Fristen nicht.“"}
+    tipp: "Er schafft es nicht allein. Was macht die Aufgabe kleiner?"
+    merke: "Angst vor Briefen haben viele. Zu zweit ist es leichter: zuerst nur öffnen, dann auf drei Stapel legen."
+    satz: "Können wir den Brief zusammen lesen?"
+  - id: gelb
+    bei: stich
+    uhr: "18:00"
+    plaetze: {fridolin: [11, 5]}
+    art: brief
+    kulisse: stiefel
+    umschlag: true
+    auftrag: "Es klopft am Stiefel. Draußen steht eine Wespe mit einem gelben Umschlag. Fridolin versteckt sich hinter Ihnen."
+    text: "„Zustellung für Herrn Zirp“, sagt Frau Stich. Sie schreibt das Datum außen auf den Umschlag. „Keine Angst. Aber heute noch lesen, ja?“ Fridolin schaut in den Brief und wird hellgrün. „Ein Gericht!“, flüstert er. „Wegen Schuhen! Ich habe nie Schuhe bestellt!“"
+    frage: "Der schwerste Brief: ein Mahnbescheid mit drei verschiedenen Daten. Lesen Sie jede Zeile."
+    zeilen:
+      - {id: umschlag, text: "Außen auf dem Umschlag: „Zugestellt am 23. Juni 2027“", sonst: "Das ist der Tag, an dem Frau Stich den Brief gebracht hat."}
+      - {id: absender, text: "Amtsgericht Moosbach, Mahngericht", sonst: "Das Gericht schickt den Brief nur. Es will kein Geld für sich."}
+      - {id: datum, text: "Mahnbescheid vom 15. Juni 2027", sonst: "An diesem Tag hat das Gericht den Brief geschrieben."}
+      - {id: firma, text: "Antragsteller: Firma Tausendschuh, Rechnung vom 3. Mai 2027", sonst: "Hier stehen die Firma und das Datum von der Rechnung."}
+      - {id: betrag, text: "250 Taler für ein Schuh-Abo für Tausendfüßler, 500 Paar", sonst: "Das ist nur der Betrag."}
+      - {id: hinweis, text: "Das Gericht hat nicht geprüft, ob der Firma das Geld zusteht.", sonst: "Das ist ein Hinweis vom Gericht."}
+      - {id: frist, text: "Bezahlen Sie innerhalb von zwei Wochen seit der Zustellung, oder widersprechen Sie.", sonst: "Hier steht, wie lange Fridolin Zeit hat, aber nicht, ab wann genau."}
+      - {id: formular, text: "Anlage: Formular für den Widerspruch", sonst: "Das ist das Blatt für die Antwort."}
+    fragen:
+      - {was: "Wer möchte das Geld haben?", zeile: firma, stift: blau, gut: "Die Firma, nicht das Gericht. „Antragsteller“ heißt: Diese Firma hat den Mahnbescheid beantragt."}
+      - {was: "„Muss ich dann bezahlen? Das Gericht sagt es doch!“, ruft Fridolin. Welche Zeile beruhigt ihn?", zeile: hinweis, stift: gelb, gut: "Jeder kann einen Mahnbescheid beantragen. Das Gericht prüft nicht, ob die Rechnung stimmt. Darum muss Fridolin selbst Nein sagen."}
+      - {was: "Drei Daten stehen im Brief. Welche Zeile zählt für die Frist?", zeile: umschlag, stift: rot, gut: "Beim gelben Umschlag zählt der Tag der Zustellung. Er steht außen. Werfen Sie den Umschlag nie weg!"}
+      - {was: "Zugestellt am Mittwoch, 23. Juni, zwei Wochen Zeit. Welcher Tag ist der letzte?", tag: {ab: "2027-06-23", plus: "2 wochen"}, gut: "Zwei Wochen sind 14 Tage: wieder ein Mittwoch. Bis dahin muss die Antwort beim Gericht sein."}
+      - was: "Fridolin hat nichts bestellt. Was macht er jetzt?"
+        wege:
+          - {text: "Er kreuzt auf dem Formular „Widerspruch“ an, unterschreibt und schickt es an das Gericht.", gut: true, darum: "Genau. Das kostet nichts, und er braucht keinen Grund. Jetzt muss die Firma beweisen, dass er Schuhe bestellt hat."}
+          - {text: "Er schreibt der Firma eine lange, wütende E-Mail.", darum: "Die Firma liest vielleicht mit. Aber die Frist läuft beim Gericht weiter."}
+          - {text: "Er macht nichts. Er hat ja nichts bestellt.", darum: "Vorsicht! Ohne Antwort kommt der Vollstreckungsbescheid. Dann kann die Firma das Geld holen lassen, auch wenn die Rechnung falsch ist."}
+      - was: "„Und wenn ich die zwei Wochen verpasse?“, fragt Fridolin."
+        wege:
+          - {text: "Sofort trotzdem widersprechen und Hilfe holen. Das geht, bis der Vollstreckungsbescheid da ist.", gut: true, darum: "Richtig. Und auch gegen den Vollstreckungsbescheid gibt es noch einmal zwei Wochen für einen Einspruch. Aber dann ist es viel mehr Stress."}
+          - {text: "Dann ist alles verloren. Er muss bezahlen.", darum: "Nein! Ein paar Tage zu spät ist nicht das Ende. Aber jeder Tag zählt."}
+          - {text: "Er wartet ein Jahr. Dann ist die Rechnung zu alt.", darum: "Wer wartet, macht es nur schlimmer. Bald darf die Firma dann Geld vom Konto holen lassen."}
+    fertig: "Der gelbe Umschlag passt jetzt in Fridolins Geigenkasten. „So klein war der?“, fragt er und unterschreibt mit einem sehr schönen F."
+    wirkung:
+      - "Der gelbe Umschlag war stärker. Frau Stich legt Ihnen ein Bein auf die Schulter, dann noch eins. „Lesen Sie die Abschnitte 5 und 8 noch einmal“, sagt sie. „Und bitte nicht weinen, ich bekomme nasse Flügel.“"
+      - "Sie sind ziemlich groß geworden, und Fridolin hat kreuzweise unterschrieben. „Einmal bin ich fast weggeflogen“, sagt Frau Stich. „Aber am Ende war alles richtig.“"
+      - "Sie stoßen mit dem Kopf oben an den Stiefel. „Respekt“, sagt Frau Stich. „Die meisten sehen mich und rennen. Sie lesen.“ Fridolin spielt dazu ein Lied. Es ist sehr schnell und sehr gelb."
+    tipp: "Drei Daten: Rechnung, Brief, Umschlag. Nur eins sagt, wann der Brief angekommen ist."
+    merke: "Beim gelben Umschlag zählt das Datum außen. Bei einem Mahnbescheid haben Sie zwei Wochen. Stimmt die Rechnung nicht: „Widerspruch“ ankreuzen und an das Gericht schicken."
+    satz: "Ich widerspreche dem Mahnbescheid."
+  - id: stapel
+    bei: fridolin
+    uhr: "20:00"
+    ort: klopfen
+    plaetze: {fridolin: [11, 5]}
+    treff: [10, 5]
+    art: sammeln
+    auftrag: "Der schwerste Brief ist fertig. Jetzt kommt der Rest. Gehen Sie noch einmal zu Fridolin."
+    text: "„Jetzt habe ich keine Angst mehr“, sagt Fridolin. „Na gut, noch ein bisschen, im dritten Bein.“ Alle Briefe sind offen. Es ist Mittwoch, der 23. Juni, acht Uhr abends. „Sagen Sie mir nur: Was müssen wir heute noch machen? Und was kann ich einfach abheften?“"
+    frage: "Was kommt auf den roten Stapel „Heute noch“? Gehen Sie zu den Briefen im Stiefel."
+    wahl: "Muss Fridolin sich heute noch darum kümmern?"
+    ja: "Roter Stapel"
+    nein: "Hat Zeit"
+    tasche: "Heute noch"
+    dinge:
+      - {bild: pfeife, name: "Bußgeld: Geige nach 22 Uhr", bei: [3, 4], gut: true, text: "Der gelbe Umschlag ist vom 11. Juni. Für den Einspruch hat er zwei Wochen, also nur noch bis übermorgen. Heute noch!"}
+      - {bild: glocke, name: "Einladung: morgen, 9 Uhr, Meldeamt", bei: [7, 3], gut: true, text: "Morgen früh! Fridolin steht normalerweise um 21 Uhr auf. Er stellt sich drei Wecker und sagt seiner Mama Bescheid."}
+      - {bild: ordner, name: "„Bitte schicken Sie uns Ihre Papiere bis zum 25. Juni“", bei: [14, 5], gut: true, text: "In zwei Tagen! Herr Schleich schafft das nicht mehr. Also heute noch schreiben, morgen selbst hinbringen und stempeln lassen."}
+      - {bild: muenzen, name: "Bescheid: Sie bekommen 84 Taler zurück", bei: [17, 7], text: "Geld! In manchen Briefen steckt eine gute Nachricht. Dieser liegt hier seit Februar. Lesen, freuen, abheften. Tanzen ist erlaubt."}
+      - {bild: urkunde, name: "Werbung: „Herzlichen Glückwunsch! Sie haben gewonnen!“", bei: [2, 8], text: "Einen Regenschirm, vielleicht. Dafür soll er 30 Taler schicken. Das ist kein Gewinn, das ist Altpapier."}
+      - {bild: buch, name: "Information: neue Öffnungszeiten vom Ameisenhügel", bei: [18, 5], text: "Neu ab Juli: immer offen. Alt bis Juni: immer offen. Abheften."}
+      - {bild: lupe, name: "Bescheid vom Mai: „Dem Antrag wird stattgegeben.“", bei: [9, 7], text: "Das heißt: Ja! Fridolin darf im Stiefel wohnen. Er wohnt dort seit drei Jahren. Abheften, und zwar gut."}
+    wirkung:
+      - "Der rote Stapel ist jetzt höher als Fridolin. „Alles heute?“, fragt er und greift zur Geige. Sortieren Sie noch einmal: Wo steht ein Datum in den nächsten Tagen?"
+      - "„Einer lag falsch“, sagt Fridolin, „aber ich habe ihn gefunden. Ich! Einen Brief! Selbst!“ Er ist so stolz, dass er den Regenschirm fast bestellt."
+      - "Drei Briefe, eine halbe Stunde, fertig. „23 Briefe, und nur drei waren eilig“, sagt Fridolin. Dann spielt er. Die ganze Wiese hört zu. Und Sie wachsen und wachsen, bis der Stiefel wieder ein Stiefel ist."
+    tipp: "Suchen Sie nur nach einem: einem Datum in den nächsten Tagen."
+    merke: "Zuerst alle Briefe öffnen, dann sortieren: heute noch, diese Woche, abheften. Eilig sind nur wenige. In manchen steckt sogar Geld."
+    satz: "Welcher Brief ist heute dringend?"
