@@ -331,11 +331,12 @@ def karten_html(path, d):
 # Fairy tale: _ stone floor, o wooden bridge, I wall with a torch, J forge, n toadstool, Y heap of forms. Circus: * sawdust ring. Detective story: O pile of parcels.
 # Film studio: 1 film camera, 2 spotlight. Sailing ship and island: 3 open sea, 4 rail, 5 mast with sail (draws far up), 6 palm tree, 7 chest of coins. Weather factory: 8 open sky, 9 floor of cloud.
 # Football ground: ( mown pitch, ) white line on it (joins its neighbours), / stand with fans, | goal (several side by side).
+# Airport of the storks: Ω nest with eggs on a roof, ¥ windsock, ¢ trolley with suitcases.
 # Workshop in winter: [ and ] back and front of a sleigh (side by side), ^ fir tree with candles.
 # Stone Age: % cliff, ? mouth of a cave, ! wall inside the cave with paintings, = tent of hides, + campfire with a pot, & skull of a mammoth, @ boulder.
 BEGEHBAR = ".,:_*pgDhvao9()"
-WESEN = ("drache", "geist", "irrlicht", "roboter", "yeti", "papagei", "schnecke", "ameise", "grille", "wespe", "marienkaefer", "muecke", "krake", "hai", "krabbe")
-KACHELN = set(BEGEHBAR + "s#WFUwTcMStKQBRPCHbALkeGyEfdZXzjimr~NlxVquIJnYO0123456789%?!=+&@$/|[]^<>{};-Δ§£¦¤°ψƒµø¶")
+WESEN = ("drache", "geist", "irrlicht", "roboter", "yeti", "papagei", "schnecke", "ameise", "grille", "wespe", "marienkaefer", "muecke", "krake", "hai", "krabbe", "storch")
+KACHELN = set(BEGEHBAR + "s#WFUwTcMStKQBRPCHbALkeGyEfdZXzjimr~NlxVquIJnYO0123456789%?!=+&@$/|[]^<>{};-Δ§£¦¤°ψƒµø¶Ω¥¢")
 REGIE = {"blick": {"an", "boden", "weg", "starr"}, "gesicht": {"laecheln", "ernst", "breit", "genervt"}, "haltung": {"aufrecht", "krumm", "hocke", "beugen"},
          "haende": {"offen", "geben", "tasche", "arme", "handy", "schulter", "zeigen"}, "abstand": {"arm", "nah", "weit"},
          "stimme": {"ruhig", "laut", "leise"}}  # settings of an actor; words and drawings: abenteuer-regie.js, pose() in abenteuer-bilder.js
@@ -453,6 +454,9 @@ def aufgabe_pruefen(s, wo, txt, ort, fail, gemeinsam=None):
                 + [f"{q['name']}: {q['fund']}" for q in s["wege"]] + [f"Stempel: {gut if s['echt'] else schlecht}. {s['loesung']}"])
     if s["art"] == "programm":  # put commands into the right order; a robot carries them out literally
         txt(s.get("fertig"), f"{wo}: 'fertig'")
+        for key in ("fuehrt", "plan"):  # optional: who carries the plan out (der Roboter) and what it is called (Programm)
+            if key in s:
+                txt(s[key], f"{wo}: '{key}'")
         for i, x in enumerate(paarliste("schritte", 4, 7)):
             for key in ("text", "tut", "zufrueh")[:3 if i else 2]:  # the first step can never come too early
                 txt(x.get(key), f"{wo}: schritte: '{key}'")

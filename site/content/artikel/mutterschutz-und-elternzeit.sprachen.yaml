@@ -1,0 +1,178 @@
+# Translations of mutterschutz-und-elternzeit.md, made by computer. The German text is the original.
+# kurz: one line per point of "Kurz gesagt". plus: the tips with a star. spiel: per scene of the game [task, rule, phrase].
+uk:
+  kurz:
+    - "Захист матері (Mutterschutz): від 6 тижнів до очікуваної дати пологів і до 8 тижнів після народження. У цей час мати далі отримує повну суму «нетто»."
+    - "Захист від звільнення: від початку вагітності щонайменше до 4 місяців після пологів. Роботодавець має про це знати. Після звільнення у Вас є ще 2 тижні, щоб йому повідомити."
+    - "Батьківська відпустка (Elternzeit): кожен із батьків може бути вдома до 3 років на кожну дитину, поки дитині не виповниться 8 років. Роботодавець тоді не платить зарплату. Повідомте про відпустку щонайпізніше за 7 тижнів, наприклад електронною поштою."
+    - "Elterngeld у цей час платить держава: зазвичай 65–67 відсотків попереднього «нетто». Подайте заяву в перші 3 місяці після народження."
+    - "Після батьківської відпустки Ви маєте право повернутися на роботу, на рівноцінне місце."
+  plus:
+    t-storch: "У Німеччині кажуть: «Лелека приносить дітей». Коли народжується дитина, перед будинком іноді ставлять дерев’яного лелеку. Сам лелека нічого про це не знає."
+    t-hebamme: "Акушерка допомагає до, під час і після пологів і приходить також до Вас додому. Це оплачує лікарняна каса. Із 2020 року чоловіки в цій професії теж називаються «Hebamme»."
+    t-email: "Надішліть цей лист і на свою приватну адресу. Тоді Ви зможете пізніше показати, що і коли Ви написали."
+    t-seit2007: "Elterngeld існує з 2007 року. Щонайменше 300 євро, щонайбільше 1.800 євро: ці два числа відтоді не змінилися."
+  spiel:
+    start: ["В аеропорту «Лелече гніздо» в кабінах пілотів сидять лелеки. Дітей вони не приносять, це стара чутка. Вони возять папери: довідки, повідомлення, заяви. Але лелека виконує кожен план точно так, як написано на аркуші. Слово в слово. Ви сьогодні новенька або новенький у вежі й пишете плани польотів."]
+    "bescheid": ["Надя стоїть біля багажної стрічки і хоче щось запитати, дуже тихо. Підійдіть до неї.", "Рано скажіть роботодавцю, що Ви вагітні. Лише тоді він може й мусить зробити Вашу роботу безпечною.", "Я хочу Вам сказати, що я вагітна."]
+    "gepaeck": ["Пан Обермозер пише новий список завдань для Наді. Йому потрібна допомога біля стійки.", "Піднімати важке, працювати вночі, небезпечні речовини, конвеєр із поспіхом, понад 8,5 години на день: під час вагітності це заборонено.", "Мені зараз не можна піднімати важке."]
+    "plan1": ["В ангарі капітан Адебар чекає на свій перший аркуш. Сьогодні він летить для Наді.", "Рано повідомити, отримати довідку про дату пологів, подати заяву на Mutterschaftsgeld. Потім захисний період: 6 тижнів до і 8 тижнів після пологів.", "Очікувана дата пологів — 14 серпня."]
+    "kuendigung": ["Філіппа сидить між інструментами й тримає в руці лист. Поговоріть із нею.", "Вас звільнили, а Ви вагітні? Скажіть роботодавцю протягом 2 тижнів. Тоді діє захист від звільнення. Для позову у Вас є 3 тижні.", "Коли прийшло звільнення, я вже була вагітна."]
+    "plan2": ["Бенгт улітку стане батьком. Він хоче побути вдома два місяці, відразу від народження. Напишіть його план польоту.", "Батьки-чоловіки мають таке саме право на Elternzeit. Повідомити письмово (досить Textform) щонайпізніше за 7 тижнів, після народження подати заяву на Elterngeld.", "Я хочу взяти два місяці батьківської відпустки від дня народження."]
+    "geld": ["На летовищі пані Чжао з відділу Elterngeld поставила свій розкладний стіл. Вітер усе переплутав!", "Під час Mutterschutz лікарняна каса й роботодавець разом платять повне «нетто». Під час Elternzeit гроші (Elterngeld) дає держава, лише за заявою.", "Де я можу подати заяву на Elterngeld?"]
+    "rueckkehr": ["Інес повертається після двох років батьківської відпустки. На доріжці вона говорить із паном Обермозером. Послухайте.", "Після Elternzeit Ви отримуєте своє старе місце або рівноцінне. Платити менше за нього не можна.", "Я хочу повернутися на рівноцінне місце."]
+    "plan3": ["Час пролетів! Еміліо в липні виповниться шість, а у вересні він іде до школи. Інес потрібен Ваш найважчий план польоту.", "До 24 місяців Elternzeit можна взяти і між 3-м та 8-м днем народження. Тоді повідомте щонайпізніше за 13 тижнів.", "У мене залишилося ще дванадцять місяців батьківської відпустки."]
+ar:
+  kurz:
+    - "حماية الأمومة (Mutterschutz): من 6 أسابيع قبل موعد الولادة المتوقع حتى 8 أسابيع بعد الولادة. في هذه الفترة تستمر الأم في الحصول على كامل أجرها الصافي."
+    - "الحماية من الفصل: من بداية الحمل حتى 4 أشهر على الأقل بعد الولادة. يجب أن يعرف صاحب العمل بالحمل. بعد استلام الفصل لديكِ أسبوعان لإخباره."
+    - "إجازة الوالدين (Elternzeit): يستطيع كل من الوالدين البقاء في البيت حتى 3 سنوات لكل طفل، إلى أن يبلغ الطفل 8 سنوات. لا يدفع صاحب العمل أجرًا في هذا الوقت. أبلغوا عن الإجازة قبل 7 أسابيع على الأقل، مثلًا بالبريد الإلكتروني."
+    - "تدفع الدولة في هذه الفترة Elterngeld: غالبًا من 65 إلى 67 بالمئة من الأجر الصافي السابق. قدّموا الطلب في أول 3 أشهر بعد الولادة."
+    - "بعد إجازة الوالدين يحق لكم العودة إلى العمل، إلى وظيفة مساوية في القيمة."
+  plus:
+    t-storch: "يقول الناس في ألمانيا: «اللقلق يجلب الأطفال». ومن يُرزق بطفل يضع أحيانًا لقلقًا من الخشب أمام البيت. أما اللقلق نفسه فلا يعرف شيئًا عن ذلك."
+    t-hebamme: "تساعد القابلة قبل الولادة وأثناءها وبعدها، وتأتي أيضًا إلى بيتكم. ويدفع التأمين الصحي تكاليف ذلك. منذ عام 2020 يُسمّى الرجال في هذه المهنة أيضًا „Hebamme“."
+    t-email: "أرسلوا الرسالة أيضًا إلى عنوانكم الخاص. هكذا تستطيعون لاحقًا أن تُثبتوا ماذا كتبتم ومتى."
+    t-seit2007: "يوجد Elterngeld منذ عام 2007. على الأقل 300 يورو، وعلى الأكثر 1.800 يورو: لم يتغيّر هذان الرقمان منذ ذلك الوقت."
+  spiel:
+    start: ["في مطار «عش اللقلق» تجلس طيور اللقلق في مقصورة القيادة. هي لا تجلب الأطفال، فهذه إشاعة قديمة. إنها تنقل الأوراق: شهادات وإبلاغات وطلبات. لكن اللقلق ينفّذ كل خطة تمامًا كما هي مكتوبة على الورقة، كلمة بكلمة. اليوم هو يومكم الأول في البرج، وأنتم تكتبون خطط الطيران."]
+    "bescheid": ["تقف ناديا عند سير الأمتعة وتريد أن تسأل شيئًا بصوت منخفض جدًا. اذهبوا إليها.", "أخبري صاحب العمل مبكرًا بأنكِ حامل. عندها فقط يستطيع ويجب عليه أن يجعل عملكِ آمنًا.", "أريد أن أخبركم بأنني حامل."]
+    "gepaeck": ["يكتب السيد أوبرموزر قائمة مهام جديدة لناديا. هو يحتاج إلى مساعدة عند المكتب.", "رفع الأشياء الثقيلة، العمل ليلًا، المواد الخطرة، خط الإنتاج تحت ضغط الوقت، أكثر من 8,5 ساعات في اليوم: كل هذا ممنوع أثناء الحمل.", "لا يُسمح لي حاليًا برفع أشياء ثقيلة."]
+    "plan1": ["في الحظيرة ينتظر الكابتن أديبار ورقته الأولى. هو يطير اليوم من أجل ناديا.", "الإخبار مبكرًا، الحصول على شهادة بموعد الولادة، طلب Mutterschaftsgeld. ثم فترة الحماية: 6 أسابيع قبل الولادة و8 أسابيع بعدها.", "موعد الولادة المتوقع هو 14 أغسطس."]
+    "kuendigung": ["تجلس فيليبا بين الأدوات وفي يدها رسالة. تحدّثوا معها.", "فُصلتِ وأنتِ حامل؟ أخبري صاحب العمل خلال أسبوعين. عندها تسري الحماية من الفصل. ولديكِ 3 أسابيع لرفع دعوى.", "عندما وصل الفصل كنت حاملًا بالفعل."]
+    "plan2": ["سيصبح بنغت أبًا في الصيف. يريد البقاء في البيت شهرين، ابتداءً من الولادة مباشرة. اكتبوا له خطة الطيران.", "للآباء الحق نفسه في Elternzeit. الإبلاغ كتابيًا (Textform) قبل 7 أسابيع على الأقل، ثم طلب Elterngeld بعد الولادة.", "أريد أن آخذ إجازة والدية لمدة شهرين ابتداءً من الولادة."]
+    "geld": ["في ساحة المطار وضعت السيدة تشاو من مكتب Elterngeld طاولتها القابلة للطي. وقد خلطت الريح كل شيء!", "في فترة حماية الأمومة يدفع التأمين الصحي وصاحب العمل معًا كامل الأجر الصافي. وفي إجازة الوالدين تأتي Elterngeld من الدولة، فقط بعد تقديم طلب.", "أين يمكنني أن أقدّم طلب Elterngeld؟"]
+    "rueckkehr": ["تعود إينِس بعد سنتين من إجازة الوالدين. تتحدث على الطريق مع السيد أوبرموزر. استمعوا.", "بعد إجازة الوالدين تحصلون على وظيفتكم القديمة أو على وظيفة مساوية في القيمة. لا يجوز أن يكون أجرها أقل.", "أريد العودة إلى وظيفة مساوية في القيمة."]
+    "plan3": ["لقد طار الوقت! يبلغ إيميليو السادسة في يوليو ويدخل المدرسة في سبتمبر. تحتاج إينِس إلى أصعب خطة طيران منكم.", "يمكن أخذ حتى 24 شهرًا من Elternzeit أيضًا بين عيد الميلاد الثالث والثامن. عندها أبلغوا قبل 13 أسبوعًا على الأقل.", "ما زال لدي اثنا عشر شهرًا من إجازة الوالدين."]
+fa:
+  kurz:
+    - "حمایت از مادران (Mutterschutz): از ۶ هفته پیش از تاریخ احتمالی زایمان تا ۸ هفته پس از تولد. در این مدت مادر همچنان حقوق خالص کامل خود را می‌گیرد."
+    - "حمایت در برابر اخراج: از آغاز بارداری تا دست‌کم ۴ ماه پس از زایمان. کارفرما باید از آن باخبر باشد. پس از دریافت نامهٔ اخراج هنوز ۲ هفته وقت دارید به او بگویید."
+    - "مرخصی والدین (Elternzeit): هر یک از والدین می‌تواند برای هر فرزند تا ۳ سال در خانه بماند، تا وقتی کودک ۸ ساله شود. کارفرما در این مدت حقوق نمی‌دهد. مرخصی را حداکثر تا ۷ هفته پیش از شروع اعلام کنید، مثلاً با ایمیل."
+    - "در این مدت Elterngeld را دولت می‌دهد: بیشتر وقت‌ها ۶۵ تا ۶۷ درصد حقوق خالص قبلی. درخواست را در ۳ ماه اول پس از تولد بدهید."
+    - "پس از مرخصی والدین حق دارید به کار برگردید، به شغلی هم‌ارزش."
+  plus:
+    t-storch: "در آلمان می‌گویند: «لک‌لک بچه‌ها را می‌آورد.» کسی که بچه‌دار می‌شود، گاهی یک لک‌لک چوبی جلوی خانه می‌گذارد. خود لک‌لک از این موضوع خبر ندارد."
+    t-hebamme: "ماما پیش از زایمان، هنگام آن و پس از آن کمک می‌کند و به خانهٔ شما هم می‌آید. هزینهٔ آن را بیمهٔ درمانی می‌پردازد. از سال ۲۰۲۰ مردان این شغل هم „Hebamme“ نامیده می‌شوند."
+    t-email: "ایمیل را به نشانی شخصی خودتان هم بفرستید. این‌طور بعداً می‌توانید نشان دهید چه چیزی را کی نوشته‌اید."
+    t-seit2007: "Elterngeld از سال ۲۰۰۷ وجود دارد. دست‌کم ۳۰۰ یورو و حداکثر ۱۸۰۰ یورو: این دو عدد از آن زمان تغییر نکرده‌اند."
+  spiel:
+    start: ["در فرودگاه «لانهٔ لک‌لک»، لک‌لک‌ها در کابین خلبان می‌نشینند. آن‌ها بچه نمی‌آورند، این یک شایعهٔ قدیمی است. آن‌ها کاغذ می‌برند: گواهی، اعلامیه، درخواست. ولی لک‌لک هر برنامه را دقیقاً همان‌طور که روی برگه نوشته شده انجام می‌دهد. کلمه به کلمه. شما امروز در برج تازه‌وارد هستید و برنامه‌های پرواز را می‌نویسید."]
+    "bescheid": ["نادیا کنار نوار بار ایستاده و می‌خواهد خیلی آهسته چیزی بپرسد. پیش او بروید.", "زود به کارفرما بگویید که باردار هستید. فقط آن وقت می‌تواند و باید کار شما را ایمن کند.", "می‌خواهم به شما بگویم که باردار هستم."]
+    "gepaeck": ["آقای اوبرموزر فهرست کار تازه‌ای برای نادیا می‌نویسد. او کنار پیشخوان کمک لازم دارد.", "بلند کردن بار سنگین، کار شبانه، مواد خطرناک، خط تولید با فشار زمان، بیش از ۸٫۵ ساعت در روز: این‌ها در بارداری ممنوع است.", "من فعلاً اجازه ندارم چیز سنگین بلند کنم."]
+    "plan1": ["در آشیانهٔ هواپیما کاپیتان آدبار منتظر اولین برگهٔ خود است. او امروز برای نادیا پرواز می‌کند.", "زود خبر دادن، گرفتن گواهی تاریخ زایمان، درخواست Mutterschaftsgeld. سپس دورهٔ حمایت: ۶ هفته پیش از زایمان و ۸ هفته پس از آن.", "تاریخ احتمالی زایمان ۱۴ اوت است."]
+    "kuendigung": ["فیلیپا میان ابزارها نشسته و نامه‌ای در دست دارد. با او صحبت کنید.", "اخراج شده‌اید و باردارید؟ ظرف ۲ هفته به کارفرما بگویید. آن وقت حمایت در برابر اخراج برقرار است. برای شکایت ۳ هفته وقت دارید.", "وقتی نامهٔ اخراج آمد، من از قبل باردار بودم."]
+    "plan2": ["بنگت تابستان پدر می‌شود. می‌خواهد دو ماه در خانه بماند، درست از روز تولد. برنامهٔ پرواز او را بنویسید.", "پدران همان حق را برای Elternzeit دارند. حداکثر تا ۷ هفته پیش از شروع به‌صورت نوشتاری (Textform) اعلام کنید و پس از تولد Elterngeld درخواست کنید.", "می‌خواهم از روز تولد دو ماه مرخصی والدین بگیرم."]
+    "geld": ["خانم ژائو از ادارهٔ Elterngeld میز تاشوی خود را در محوطهٔ فرودگاه گذاشته است. باد همه چیز را به هم ریخته است!", "در دورهٔ Mutterschutz بیمهٔ درمانی و کارفرما با هم حقوق خالص کامل را می‌دهند. در Elternzeit پول (Elterngeld) از دولت می‌آید، فقط با درخواست.", "کجا می‌توانم Elterngeld درخواست کنم؟"]
+    "rueckkehr": ["اینس پس از دو سال مرخصی والدین برمی‌گردد. در راه با آقای اوبرموزر حرف می‌زند. گوش کنید.", "پس از Elternzeit شغل قبلی خود یا شغلی هم‌ارزش را می‌گیرید. حقوق آن نباید کمتر باشد.", "می‌خواهم به شغلی هم‌ارزش برگردم."]
+    "plan3": ["زمان پرواز کرده است! امیلیو در ژوئیه شش ساله می‌شود و در سپتامبر به مدرسه می‌رود. اینس سخت‌ترین برنامهٔ پرواز شما را لازم دارد.", "تا ۲۴ ماه Elternzeit را می‌توان میان سومین و هشتمین سالگرد تولد هم گرفت. در این حالت حداکثر تا ۱۳ هفته پیش از شروع اعلام کنید.", "هنوز دوازده ماه مرخصی والدین برایم مانده است."]
+tr:
+  kurz:
+    - "Annelik koruması (Mutterschutz): hesaplanan doğum tarihinden 6 hafta öncesinden doğumdan 8 hafta sonrasına kadar. Bu sürede anne net maaşının tamamını almaya devam eder."
+    - "İşten çıkarmaya karşı koruma: hamileliğin başından doğumdan en az 4 ay sonrasına kadar. İşverenin bunu bilmesi gerekir. İşten çıkarıldıktan sonra ona söylemek için 2 haftanız daha vardır."
+    - "Ebeveyn izni (Elternzeit): Her ebeveyn, çocuk 8 yaşına gelene kadar çocuk başına 3 yıla kadar evde kalabilir. İşveren bu sürede maaş ödemez. İzni en geç 7 hafta önceden bildirin, örneğin e-postayla."
+    - "Bu sürede Elterngeld devletten gelir: çoğunlukla önceki net maaşın yüzde 65 ila 67’si. Başvuruyu doğumdan sonraki ilk 3 ay içinde yapın."
+    - "Ebeveyn izninden sonra işe, eşdeğer bir işyerine dönme hakkınız vardır."
+  plus:
+    t-storch: "Almanya’da “Bebekleri leylek getirir” denir. Bebeği olanlar bazen evin önüne tahtadan bir leylek koyar. Leyleğin kendisinin bundan haberi yoktur."
+    t-hebamme: "Ebe doğumdan önce, doğum sırasında ve sonrasında yardım eder, evinize de gelir. Bunu sağlık sigortası öder. 2020’den beri bu meslekteki erkeklere de “Hebamme” denir."
+    t-email: "E-postayı kendi özel adresinize de gönderin. Böylece neyi ne zaman yazdığınızı sonra gösterebilirsiniz."
+    t-seit2007: "Elterngeld 2007’den beri vardır. En az 300 avro, en fazla 1.800 avro: Bu iki sayı o zamandan beri aynı kaldı."
+  spiel:
+    start: ["Leylek Yuvası Havalimanı’nda kokpitte leylekler oturur. Bebek getirmezler, bu eski bir söylentidir. Kâğıt taşırlar: belgeler, bildirimler, başvurular. Ama bir leylek her planı kâğıtta nasıl yazıyorsa aynen öyle uçar. Kelimesi kelimesine. Siz bugün kulede yenisiniz ve uçuş planlarını yazıyorsunuz."]
+    "bescheid": ["Nadja bagaj bandının yanında duruyor ve çok sessizce bir şey sormak istiyor. Yanına gidin.", "Hamile olduğunuzu işvereninize erken söyleyin. Ancak o zaman işinizi güvenli hâle getirebilir ve getirmek zorundadır.", "Size hamile olduğumu söylemek istiyorum."]
+    "gepaeck": ["Bay Obermoser Nadja için yeni bir görev listesi yazıyor. Bankoda yardıma ihtiyacı var.", "Ağır kaldırmak, gece çalışmak, tehlikeli maddeler, zaman baskılı bant, günde 8,5 saatten fazla çalışmak: Hamilelikte bunlar yasaktır.", "Şu anda ağır bir şey kaldırmam yasak."]
+    "plan1": ["Hangarda Kaptan Adebar ilk kâğıdını bekliyor. Bugün Nadja için uçuyor.", "Erken haber vermek, doğum tarihi için belge almak, Mutterschaftsgeld için başvurmak. Sonra doğumdan 6 hafta önce ve 8 hafta sonra koruma süresi.", "Hesaplanan doğum tarihi 14 Ağustos."]
+    "kuendigung": ["Philippa aletlerin arasında oturuyor ve elinde bir mektup tutuyor. Onunla konuşun.", "İşten çıkarıldınız ve hamile misiniz? İşverene 2 hafta içinde söyleyin. O zaman işten çıkarmaya karşı koruma geçerlidir. Dava için 3 haftanız vardır.", "İşten çıkarma geldiğinde zaten hamileydim."]
+    "plan2": ["Bengt yazın baba oluyor. Doğumdan itibaren iki ay evde kalmak istiyor. Onun uçuş planını yazın.", "Babaların da ebeveyn izni için aynı hakkı vardır. En geç 7 hafta önceden yazılı olarak (Textform) bildirmek, doğumdan sonra Elterngeld için başvurmak.", "Doğumdan itibaren iki ay ebeveyn izni almak istiyorum."]
+    "geld": ["Uçuş alanında Elterngeld dairesinden Bayan Zhao katlanır masasını kurdu. Rüzgâr her şeyi karıştırdı!", "Annelik korumasında sağlık sigortası ve işveren birlikte net maaşın tamamını öder. Ebeveyn izninde Elterngeld devletten gelir, sadece başvuruyla.", "Elterngeld için nereye başvurabilirim?"]
+    "rueckkehr": ["Ines iki yıllık ebeveyn izninden dönüyor. Yolda Bay Obermoser ile konuşuyor. Dinleyin.", "Ebeveyn izninden sonra eski işinizi veya eşdeğer bir işi alırsınız. Maaşı daha düşük olamaz.", "Eşdeğer bir işe dönmek istiyorum."]
+    "plan3": ["Zaman uçup gitti! Emilio temmuzda altı yaşına giriyor ve eylülde okula başlıyor. Ines’in en zor uçuş planınıza ihtiyacı var.", "Ebeveyn izninin 24 aya kadarı 3. ve 8. doğum günü arasında da kullanılabilir. O zaman en geç 13 hafta önceden bildirin.", "Daha on iki ay ebeveyn iznim var."]
+bg:
+  kurz:
+    - "Закрила на майчинството (Mutterschutz): от 6 седмици преди изчисления термин до 8 седмици след раждането. През това време майката продължава да получава пълната си нетна заплата."
+    - "Закрила срещу уволнение: от началото на бременността до най-малко 4 месеца след раждането. Работодателят трябва да знае за нея. След уволнение имате още 2 седмици, за да му кажете."
+    - "Родителски отпуск (Elternzeit): всеки родител може да остане вкъщи до 3 години за всяко дете, докато детето навърши 8 години. Тогава работодателят не плаща заплата. Заявете отпуска най-късно 7 седмици предварително, например по имейл."
+    - "Elterngeld през това време идва от държавата: най-често 65 до 67 процента от предишното нето. Подайте заявлението през първите 3 месеца след раждането."
+    - "След родителския отпуск имате право да се върнете на работа, на равностойно място."
+  plus:
+    t-storch: "В Германия казват: „Щъркелът носи бебетата.“ Който има бебе, понякога слага дървен щъркел пред къщата. Самият щъркел не знае нищо за това."
+    t-hebamme: "Акушерката помага преди, по време на и след раждането и идва и у Вас вкъщи. Плаща го здравната каса. От 2020 г. и мъжете в тази професия се наричат „Hebamme“."
+    t-email: "Изпратете имейла и на личния си адрес. Така по-късно можете да покажете какво и кога сте написали."
+    t-seit2007: "Elterngeld съществува от 2007 г. Най-малко 300 евро, най-много 1.800 евро: тези две числа оттогава са същите."
+  spiel:
+    start: ["На летище „Щъркелово гнездо“ в кабината седят щъркели. Те не носят бебета, това е стар слух. Те носят документи: удостоверения, съобщения, заявления. Но щъркелът изпълнява всеки план точно както е написан на листа. Дума по дума. Днес сте нови в кулата и пишете полетните планове."]
+    "bescheid": ["Надя стои до лентата за багаж и иска да попита нещо, съвсем тихо. Отидете при нея.", "Кажете рано на работодателя си, че сте бременна. Едва тогава той може и трябва да направи работата Ви безопасна.", "Искам да Ви кажа, че съм бременна."]
+    "gepaeck": ["Господин Обермозер пише нов списък със задачи за Надя. Нуждае се от помощ на гишето.", "Вдигане на тежко, нощна работа, опасни вещества, работа на лента под натиск за време, повече от 8,5 часа на ден: по време на бременност това е забранено.", "В момента не бива да вдигам тежко."]
+    "plan1": ["В хангара капитан Адебар чака първия си лист. Днес той лети за Надя.", "Да съобщите рано, да вземете удостоверение за термина, да поискате Mutterschaftsgeld. После защитен срок: 6 седмици преди и 8 седмици след раждането.", "Изчисленият термин е 14 август."]
+    "kuendigung": ["Филипа седи между инструментите и държи писмо в ръка. Говорете с нея.", "Уволнена и бременна? Кажете на работодателя до 2 седмици. Тогава важи закрилата срещу уволнение. За иск имате 3 седмици.", "Когато дойде уволнението, вече бях бременна."]
+    "plan2": ["Бенгт става баща през лятото. Иска да остане вкъщи два месеца, веднага от раждането. Напишете полетния му план.", "Бащите имат същото право на Elternzeit. Заявете го писмено (стига Textform) най-късно 7 седмици предварително, а след раждането поискайте Elterngeld.", "Искам да взема два месеца родителски отпуск от раждането."]
+    "geld": ["На пистата госпожа Джао от службата за Elterngeld е разгънала масичката си. Вятърът е объркал всичко!", "По време на Mutterschutz здравната каса и работодателят плащат заедно пълното нето. По време на Elternzeit идва Elterngeld от държавата, само със заявление.", "Къде мога да подам заявление за Elterngeld?"]
+    "rueckkehr": ["Инеш се връща след две години родителски отпуск. На алеята говори с господин Обермозер. Слушайте.", "След Elternzeit получавате старото си място или равностойно. То не бива да е с по-ниска заплата.", "Искам да се върна на равностойно място."]
+    "plan3": ["Времето отлетя! Емилио става на шест през юли и през септември тръгва на училище. Инеш има нужда от най-трудния Ви полетен план.", "До 24 месеца Elternzeit може да се вземат и между 3-тия и 8-ия рожден ден. Тогава ги заявете най-късно 13 седмици предварително.", "Остават ми още дванадесет месеца родителски отпуск."]
+ro:
+  kurz:
+    - "Protecția maternității (Mutterschutz): de la 6 săptămâni înainte de data calculată a nașterii până la 8 săptămâni după naștere. În acest timp, mama primește în continuare salariul net complet."
+    - "Protecția împotriva concedierii: de la începutul sarcinii până la cel puțin 4 luni după naștere. Angajatorul trebuie să știe de sarcină. După o concediere mai aveți 2 săptămâni ca să îi spuneți."
+    - "Concediul parental (Elternzeit): fiecare părinte poate rămâne acasă până la 3 ani pentru fiecare copil, până când copilul împlinește 8 ani. Angajatorul nu plătește salariu în acest timp. Anunțați concediul cu cel puțin 7 săptămâni înainte, de exemplu prin e-mail."
+    - "Elterngeld vine în acest timp de la stat: de obicei 65 până la 67 la sută din netul de dinainte. Depuneți cererea în primele 3 luni după naștere."
+    - "După concediul parental aveți dreptul să vă întoarceți la serviciu, pe un post echivalent."
+  plus:
+    t-storch: "În Germania se spune: „Barza aduce copiii.” Cine are un bebeluș pune uneori o barză de lemn în fața casei. Barza însăși nu știe nimic despre asta."
+    t-hebamme: "Moașa ajută înainte de naștere, în timpul ei și după, și vine și la dumneavoastră acasă. Plătește casa de sănătate. Din 2020 și bărbații din această meserie se numesc „Hebamme”."
+    t-email: "Trimiteți e-mailul și la adresa dumneavoastră privată. Așa puteți arăta mai târziu ce ați scris și când."
+    t-seit2007: "Elterngeld există din 2007. Cel puțin 300 de euro, cel mult 1.800 de euro: aceste două sume au rămas de atunci la fel."
+  spiel:
+    start: ["La aeroportul „Cuibul berzei”, în cabina de pilotaj stau berze. Nu aduc copii, acesta e un zvon vechi. Ele transportă hârtii: adeverințe, anunțuri, cereri. Dar o barză zboară fiecare plan exact cum scrie pe foaie. Cuvânt cu cuvânt. Astăzi sunteți în prima zi în turn și scrieți planurile de zbor."]
+    "bescheid": ["Nadja stă lângă banda de bagaje și vrea să întrebe ceva, foarte încet. Mergeți la ea.", "Spuneți-i devreme angajatorului că sunteți însărcinată. Abia atunci poate și trebuie să vă facă munca sigură.", "Vreau să vă spun că sunt însărcinată."]
+    "gepaeck": ["Domnul Obermoser scrie o listă nouă de sarcini pentru Nadja. Are nevoie de ajutor la ghișeu.", "Ridicatul greutăților, munca de noapte, substanțele periculoase, banda rulantă cu presiunea timpului, mai mult de 8,5 ore pe zi: în sarcină sunt interzise.", "Momentan nu am voie să ridic greutăți."]
+    "plan1": ["În hangar, căpitanul Adebar își așteaptă prima foaie. Astăzi zboară pentru Nadja.", "Să anunțați devreme, să luați o adeverință cu data nașterii, să cereți Mutterschaftsgeld. Apoi perioada de protecție: 6 săptămâni înainte și 8 săptămâni după naștere.", "Data calculată a nașterii este 14 august."]
+    "kuendigung": ["Philippa stă între unelte și ține o scrisoare în mână. Vorbiți cu ea.", "Concediată și însărcinată? Spuneți-i angajatorului în 2 săptămâni. Atunci sunteți protejată împotriva concedierii. Pentru o acțiune în instanță aveți 3 săptămâni.", "Când a venit concedierea, eram deja însărcinată."]
+    "plan2": ["Bengt devine tată la vară. Vrea să stea acasă două luni, chiar de la naștere. Scrieți-i planul de zbor.", "Tații au același drept la Elternzeit. Anunțați în scris (ajunge Textform) cu cel puțin 7 săptămâni înainte, iar după naștere cereți Elterngeld.", "Vreau să iau două luni de concediu parental de la naștere."]
+    "geld": ["Pe pistă, doamna Zhao de la biroul pentru Elterngeld și-a așezat masa pliantă. Vântul a amestecat totul!", "În perioada Mutterschutz, casa de sănătate și angajatorul plătesc împreună netul complet. În Elternzeit, Elterngeld vine de la stat, numai la cerere.", "Unde pot cere Elterngeld?"]
+    "rueckkehr": ["Ines se întoarce după doi ani de concediu parental. Pe alee vorbește cu domnul Obermoser. Ascultați.", "După Elternzeit primiți postul vechi sau unul echivalent. Nu are voie să fie plătit mai prost.", "Vreau să mă întorc pe un post echivalent."]
+    "plan3": ["Timpul a zburat! Emilio împlinește șase ani în iulie și în septembrie merge la școală. Ines are nevoie de cel mai greu plan de zbor.", "Până la 24 de luni de Elternzeit se pot lua și între ziua de naștere de 3 ani și cea de 8 ani. Atunci anunțați cu cel puțin 13 săptămâni înainte.", "Mai am douăsprezece luni de concediu parental."]
+pl:
+  kurz:
+    - "Ochrona macierzyństwa (Mutterschutz): od 6 tygodni przed wyliczonym terminem porodu do 8 tygodni po porodzie. W tym czasie matka nadal dostaje pełną pensję netto."
+    - "Ochrona przed zwolnieniem: od początku ciąży do co najmniej 4 miesięcy po porodzie. Pracodawca musi o ciąży wiedzieć. Po wypowiedzeniu ma Pani jeszcze 2 tygodnie, żeby mu to powiedzieć."
+    - "Urlop rodzicielski (Elternzeit): każdy rodzic może zostać w domu do 3 lat na każde dziecko, dopóki dziecko nie skończy 8 lat. Pracodawca nie płaci wtedy pensji. Urlop trzeba zgłosić najpóźniej 7 tygodni wcześniej, na przykład e-mailem."
+    - "Elterngeld wypłaca w tym czasie państwo: najczęściej 65 do 67 procent wcześniejszego netto. Wniosek trzeba złożyć w pierwszych 3 miesiącach po porodzie."
+    - "Po urlopie rodzicielskim mają Państwo prawo wrócić do pracy, na równorzędne stanowisko."
+  plus:
+    t-storch: "W Niemczech mówi się: „Dzieci przynosi bocian”. Kto ma dziecko, stawia czasem przed domem drewnianego bociana. Sam bocian nic o tym nie wie."
+    t-hebamme: "Położna pomaga przed porodem, w jego trakcie i po nim, przychodzi też do domu. Płaci za to kasa chorych. Od 2020 roku także mężczyźni w tym zawodzie nazywają się „Hebamme”."
+    t-email: "Proszę wysłać e-mail także na swój prywatny adres. Wtedy można później pokazać, co i kiedy zostało napisane."
+    t-seit2007: "Elterngeld istnieje od 2007 roku. Co najmniej 300 euro, najwyżej 1.800 euro: te dwie liczby od tego czasu się nie zmieniły."
+  spiel:
+    start: ["Na lotnisku „Bocianie Gniazdo” w kokpicie siedzą bociany. Dzieci nie przynoszą, to stara plotka. Wożą papiery: zaświadczenia, zgłoszenia, wnioski. Ale bocian leci według planu dokładnie tak, jak jest na kartce. Słowo w słowo. To Państwa pierwszy dzień w wieży, Państwo piszą plany lotów."]
+    "bescheid": ["Nadja stoi przy taśmie bagażowej i chce o coś zapytać, bardzo cicho. Proszę do niej podejść.", "Proszę wcześnie powiedzieć pracodawcy o ciąży. Dopiero wtedy może i musi zapewnić bezpieczną pracę.", "Chcę Panu powiedzieć, że jestem w ciąży."]
+    "gepaeck": ["Pan Obermoser pisze dla Nadji nową listę zadań. Potrzebuje pomocy przy okienku.", "Dźwiganie, praca w nocy, niebezpieczne substancje, taśma pod presją czasu, ponad 8,5 godziny dziennie: w ciąży to zakazane.", "Teraz nie wolno mi dźwigać."]
+    "plan1": ["W hangarze kapitan Adebar czeka na pierwszą kartkę. Dziś leci dla Nadji.", "Wcześnie powiedzieć, wziąć zaświadczenie o terminie porodu, złożyć wniosek o Mutterschaftsgeld. Potem okres ochronny: 6 tygodni przed porodem i 8 tygodni po nim.", "Wyliczony termin porodu to 14 sierpnia."]
+    "kuendigung": ["Philippa siedzi między narzędziami i trzyma w ręku list. Proszę z nią porozmawiać.", "Wypowiedzenie i ciąża? Proszę powiedzieć o tym pracodawcy w ciągu 2 tygodni. Wtedy działa ochrona przed zwolnieniem. Na pozew są 3 tygodnie.", "Kiedy przyszło wypowiedzenie, byłam już w ciąży."]
+    "plan2": ["Bengt zostanie latem ojcem. Chce zostać w domu dwa miesiące, od razu od porodu. Proszę napisać jego plan lotu.", "Ojcowie mają takie samo prawo do Elternzeit. Zgłosić pisemnie (wystarczy Textform) najpóźniej 7 tygodni wcześniej, po porodzie złożyć wniosek o Elterngeld.", "Chcę wziąć dwa miesiące urlopu rodzicielskiego od dnia porodu."]
+    "geld": ["Na płycie lotniska pani Zhao z urzędu do spraw Elterngeld rozłożyła swój stolik. Wiatr wszystko pomieszał!", "W czasie Mutterschutz kasa chorych i pracodawca płacą razem pełne netto. W czasie Elternzeit pieniądze (Elterngeld) daje państwo, tylko na wniosek.", "Gdzie mogę złożyć wniosek o Elterngeld?"]
+    "rueckkehr": ["Ines wraca po dwóch latach urlopu rodzicielskiego. Na ścieżce rozmawia z panem Obermoserem. Proszę posłuchać.", "Po Elternzeit wraca się na dawne stanowisko albo na równorzędne. Nie może być gorzej płatne.", "Chcę wrócić na równorzędne stanowisko."]
+    "plan3": ["Czas przeleciał! Emilio kończy w lipcu sześć lat, a we wrześniu idzie do szkoły. Ines potrzebuje najtrudniejszego planu lotu.", "Do 24 miesięcy Elternzeit można wziąć także między 3. a 8. urodzinami. Wtedy trzeba to zgłosić najpóźniej 13 tygodni wcześniej.", "Mam jeszcze dwanaście miesięcy urlopu rodzicielskiego."]
+ku:
+  kurz:
+    - "Parastina dayikê (Mutterschutz): ji 6 hefteyan berî roja texmînkirî ya zayînê heta 8 hefteyan piştî zayînê. Di vê demê de dayik mûçeyê xwe yê net bi tevahî distîne."
+    - "Parastina li dijî derxistina ji kar: ji destpêka ducaniyê heta herî kêm 4 mehan piştî zayînê. Divê kardêr pê zanibe. Piştî derxistina ji kar hîn 2 hefteyên we hene ku hûn jê re bibêjin."
+    - "Betlaneya dê û bavan (Elternzeit): her yek ji dê û bavê dikare ji bo her zarokekî heta 3 salan li malê bimîne, heta ku zarok bibe 8 salî. Kardêr di vê demê de mûçe nade. Betlaneyê herî dereng 7 hefte berê ragihînin, mînak bi e-nameyê."
+    - "Elterngeld di vê demê de ji dewletê tê: bi piranî ji sedî 65 heta 67 ji netê berê. Daxwaznameyê di 3 mehên pêşî yên piştî zayînê de bidin."
+    - "Piştî betlaneya dê û bavan mafê we heye ku hûn vegerin ser kar, li cihekî hevnirx."
+  plus:
+    t-storch: "Li Almanyayê dibêjin: „Leglek pitikan tîne.“ Kesê ku pitika wî çêdibe, carinan leglekeke ji dar datîne ber malê. Leglek bi xwe haya wê jê tune."
+    t-hebamme: "Pîrik berî zayînê, di dema wê de û piştî wê alîkariyê dike û tê mala we jî. Sîgorteya nexweşiyê pereyê wê dide. Ji 2020an ve ji mêrên di vî karî de re jî „Hebamme“ tê gotin."
+    t-email: "E-nameyê bişînin navnîşana xwe ya taybet jî. Wisa hûn dikarin paşê nîşan bidin ku we çi û kengî nivîsiye."
+    t-seit2007: "Elterngeld ji 2007an ve heye. Herî kêm 300 euro, herî zêde 1.800 euro: ev her du hejmar ji wê demê ve wek xwe mane."
+  spiel:
+    start: ["Li balafirgeha „Hêlîna Leglekê“ di kabîna balafirê de leglek rûniştî ne. Ew pitikan naynin, ev gotineke kevn e. Ew kaxezan dibin: belge, ragihandin, daxwazname. Lê leglek her planê tam wisa difire, wek ku li ser kaxezê hatiye nivîsîn. Peyv bi peyv. Îro hûn li bircê nû ne û planên firînê dinivîsin."]
+    "bescheid": ["Nadja li ber banda bagajan rawestiyaye û dixwaze bi dengekî pir nizm tiştekî bipirse. Herin cem wê.", "Zû ji kardêrê xwe re bibêjin ku hûn ducanî ne. Tenê wê demê ew dikare û divê karê we ewle bike.", "Ez dixwazim ji we re bibêjim ku ez ducanî me."]
+    "gepaeck": ["Birêz Obermoser ji bo Nadjayê lîsteyeke nû ya karan dinivîse. Li ber maseyê alîkarî jê re lazim e.", "Rakirina tiştên giran, karê şevê, madeyên xeternak, banda bi zexta demê, rojê ji 8,5 saetan zêdetir: di ducaniyê de ev qedexe ne.", "Niha destûra min tune ku ez tiştên giran rakim."]
+    "plan1": ["Di hangarê de kaptan Adebar li benda kaxeza xwe ya pêşî ye. Îro ew ji bo Nadjayê difire.", "Zû ragihandin, wergirtina belgeya roja zayînê, daxwaza Mutterschaftsgeld. Paşê dema parastinê: 6 hefte berî û 8 hefte piştî zayînê.", "Roja texmînkirî ya zayînê 14ê Tebaxê ye."]
+    "kuendigung": ["Philippa di navbera amûran de rûniştiye û nameyek di destê wê de ye. Pê re biaxivin.", "Ji kar hatine derxistin û hûn ducanî ne? Di nav 2 hefteyan de ji kardêr re bibêjin. Wê demê parastina li dijî derxistinê derbas dibe. Ji bo dozê 3 hefteyên we hene.", "Dema nameya derxistinê hat, ez jixwe ducanî bûm."]
+    "plan2": ["Bengt havînê dibe bav. Ew dixwaze du mehan li malê bimîne, rasterast ji zayînê ve. Plana wî ya firînê binivîsin.", "Heman mafê bavan jî ji bo Elternzeit heye. Herî dereng 7 hefte berê bi nivîskî (Textform) ragihînin, piştî zayînê Elterngeld bixwazin.", "Ez dixwazim ji zayînê ve du mehan betlaneya bavan bigirim."]
+    "geld": ["Li qada firînê xanim Zhao ji daîreya Elterngeld maseya xwe ya pêçandî daniye. Bayê her tişt tevlihev kiriye!", "Di Mutterschutz de sîgorteya nexweşiyê û kardêr bi hev re netê tevahî didin. Di Elternzeit de Elterngeld ji dewletê tê, tenê bi daxwaznameyê.", "Ez dikarim li ku Elterngeld bixwazim?"]
+    "rueckkehr": ["Ines piştî du salan betlaneya dê û bavan vedigere. Li ser rê ew bi birêz Obermoser re diaxive. Guhdarî bikin.", "Piştî Elternzeit hûn cihê xwe yê berê yan cihekî hevnirx distînin. Nabe ku mûçeyê wî kêmtir be.", "Ez dixwazim vegerim cihekî hevnirx."]
+    "plan3": ["Dem firiya! Emilio di Tîrmehê de dibe şeş salî û di Îlonê de diçe dibistanê. Ji Inesê re plana we ya herî dijwar lazim e.", "Heta 24 mehên Elternzeit di navbera rojbûna 3yemîn û 8emîn de jî dibin. Wê demê herî dereng 13 hefte berê ragihînin.", "Hîn diwanzdeh mehên min ên betlaneya dê û bavan mane."]

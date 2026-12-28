@@ -14,6 +14,7 @@
     const z = w.stand(), n = s.schritte.length, karten = [...s.schritte, ...s.fallen];
     const vorrat = (w.kern.mische || (x => x))(karten.map((_, i) => i));
     let plan = [], stopps = 0, uhr = 0;
+    const wer = s.fuehrt || 'der Roboter', heisst = s.plan || 'Programm';  // who carries it out, what the plan is called
     w.modus('reden');
     z.ende = () => clearTimeout(uhr);
     const liste = w.el('ol', 'ab-programm'), wahl = w.el('div', 'ab-befehle'), meldung = w.el('p', 'ab-drin'), steuer = w.el('p', 'ab-steuer');
@@ -55,18 +56,18 @@
         }
         stopps += 1;
         w.ton('funke');
-        const k = plan[i], falsch = k === undefined ? 'Der Roboter wartet. In Ihrem Programm fehlt noch etwas.' : k < n ? s.schritte[k].zufrueh : karten[k].panne;
+        const k = plan[i], falsch = k === undefined ? wer[0].toUpperCase() + wer.slice(1) + ' wartet. In Ihrem ' + heisst + ' fehlt noch etwas.' : k < n ? s.schritte[k].zufrueh : karten[k].panne;
         meldung.textContent = '⚠ Halt bei Befehl ' + (i + 1) + '! ' + falsch;
         if (zeilen[i] && k !== undefined) zeilen[i].classList.add('falsch');
-        const nochmal = w.knopf('ab-knopf ab-reparieren', 'Programm reparieren', () => { plan = plan.slice(0, i); steuer.replaceChildren(start, w.ueberspringen(s)); zeige(wahl); });
+        const nochmal = w.knopf('ab-knopf ab-reparieren', heisst + ' reparieren', () => { plan = plan.slice(0, i); steuer.replaceChildren(start, w.ueberspringen(s)); zeige(wahl); });
         steuer.replaceChildren(nochmal, w.ueberspringen(s));
         nochmal.focus({ preventScroll: true });
       };
       schritt(0);
     };
-    const start = w.knopf('ab-knopf ab-start', 'Programm starten', laufe);
+    const start = w.knopf('ab-knopf ab-start', heisst + ' starten', laufe);
     steuer.append(start, w.ueberspringen(s));
-    w.setze(w.el('p', 'ab-auftrag', w.ersetze(s.frage)), w.el('p', 'ab-frage', 'Ihr Programm:'), liste, meldung, w.el('p', 'ab-frage', 'Diese Befehle kennt der Roboter (nicht alle sind gut):'), wahl, steuer);
+    w.setze(w.el('p', 'ab-auftrag', w.ersetze(s.frage)), w.el('p', 'ab-frage', 'Ihr ' + heisst + ':'), liste, meldung, w.el('p', 'ab-frage', 'Diese Befehle kennt ' + wer + ' (nicht alle sind gut):'), wahl, steuer);
     zeige();
     w.zeigeAlles();
   };

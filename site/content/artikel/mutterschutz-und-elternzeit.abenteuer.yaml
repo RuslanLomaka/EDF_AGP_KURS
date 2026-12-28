@@ -1,0 +1,330 @@
+# The game "Flughafen Storchennest" in the lesson mutterschutz-und-elternzeit: an airport whose pilots are storks, from January to a spring evening almost four years later.
+# Main kind of play: art: programm (assets/abenteuer-programm.js) with a stork as pilot: put the steps of a flight plan into the right order.
+# All people are invented. Translations of auftrag, merke and satz: mutterschutz-und-elternzeit.sprachen.yaml.
+titel: "Flughafen Storchennest"
+einleitung: "Am Flughafen Storchennest sitzen Störche im Cockpit. Babys bringen sie nicht, das ist ein altes Gerücht. Sie fliegen Papiere: Bescheinigungen, Anmeldungen, Anträge. Aber ein Storch fliegt jeden Plan genau so, wie er auf dem Zettel steht. Wort für Wort. Sie sind heute neu im Tower und schreiben die Flugpläne."
+ende:
+  titel: "Alle Papiere sind gelandet!"
+  ort: "am Flughafen Storchennest"
+  alle: "Sie haben alles entdeckt. Kapitän Adebar klappert dreimal mit dem Schnabel. Das ist der höchste Orden, den Störche haben."
+  spaeter: "Und was wurde aus allen?"
+  epilog:
+    - {szene: plan1, gut: "Nadjas Tochter heißt Lina. Als Baby ist sie nur eingeschlafen, wenn draußen ein Storch geklappert hat.", sonst: "Nadjas Tochter heißt Lina. Das Mutterschaftsgeld kam etwas spät, der Zettel war zuerst in Portugal."}
+    - {szene: kuendigung, gut: "Philippa verkauft weiter die besten Käsebrote im Terminal. Ihre Kündigung hängt am Kiosk, als Einwickelpapier.", sonst: "Philippa hat ihren Platz am Kiosk erst nach vielen Briefen zurückbekommen. Die Käsebrote waren so lange sehr trocken."}
+    - {szene: plan2, gut: "Bengt war zwei Monate zu Hause. Er kann jetzt mit einer Hand wickeln und mit der anderen eine Turbine reparieren.", sonst: "Bengt hat sich zu spät angemeldet. Er war erst später zu Hause. Seine Turbinen haben ihn vermisst, sein Sohn auch."}
+    - {szene: plan3, gut: "Emilio geht in die Schule. Seine Mutter war die ersten Wochen dabei. Berufswunsch: Storch.", sonst: "Emilio geht in die Schule. Seine Mutter hat dafür ihren Urlaub genommen. Berufswunsch: Storch."}
+    - {aufgaben: 3, gut: "Opa Heinrich ist endlich geflogen. Einmal um den Tower herum. „Schöner als Mallorca“, sagt er."}
+stufen:
+  - {ab: 0, name: "Papierflieger", text: "Ihre Flugpläne landen noch im Gebüsch. Lesen Sie die Lektion noch einmal, dann starten Sie neu."}
+  - {ab: 6, name: "Neu im Tower", text: "Die meisten Papiere kommen an. Bei den Fristen hilft ein Blick in die Lektion."}
+  - {ab: 11, name: "Fluglotsin oder Fluglotse", text: "Sie kennen die Fristen. Fast alles landet pünktlich."}
+  - {ab: 15, name: "Chefin oder Chef im Tower", text: "Kein Termin ist Ihnen entgangen. Die Störche salutieren mit dem linken Bein."}
+helden:
+  - {name: "Frieda Baumann", vorname: "Frieda", anrede: "Frau Baumann", aussehen: {haut: "#f6d5bb", haar: "#d8a441", frisur: kurz, hemd: "#0ea5e9", hose: "#1f2937"}}
+  - {name: "Emeka Nwosu", vorname: "Emeka", anrede: "Herr Nwosu", aussehen: {haut: "#6b4327", haar: "#1b1720", frisur: kurz, brille: true, hemd: "#d97706", hose: "#39406b"}}
+  - {name: "Lale Demir", vorname: "Lale", anrede: "Frau Demir", aussehen: {haut: "#e2b48c", haar: "#3a2430", frisur: lang, hemd: "#be185d", hose: "#334155"}}
+  - {name: "Jaroslav Beneš", vorname: "Jaroslav", anrede: "Herr Beneš", aussehen: {haut: "#f1c9a5", haar: "#7b4a2a", frisur: kurz, bart: true, hemd: "#15803d", hose: "#4a3527"}}
+orte:
+  halle:
+    titel: "Die Abflughalle"
+    wann: "Im Januar, draußen schneit es"
+    start: [9, 9]
+    farben: {mauer: "#24405f", wand: "#d5e3ee", boden: "#c9ced8"}
+    karte:
+      - "####################"
+      - "#WFWWFWwwWUWwwWFWWF#"
+      - "#cc....KKK....VV..P#"
+      - "#..................#"
+      - "#.....tt.....¢.....#"
+      - "#.SSS........¢..SSS#"
+      - "#..................#"
+      - "#.SSS...........SSS#"
+      - "#..................#"
+      - "#P................P#"
+      - "#########D##########"
+  hangar:
+    titel: "Der Hangar"
+    wann: "Im März, es riecht nach Öl und Fisch"
+    start: [2, 9]
+    farben: {mauer: "#3a3f4b", wand: "#8796a5", boden: "#a7a9b0"}
+    karte:
+      - "##################"
+      - "#WxWWNWWFFWWlllWW#"
+      - "#ee.R........RR..#"
+      - "#................#"
+      - "#....q...........#"
+      - "#...........OO...#"
+      - "#.u..............#"
+      - "#................#"
+      - "#............MM..#"
+      - "#................#"
+      - "##D###############"
+  rollfeld:
+    titel: "Das Rollfeld"
+    wann: "Im August, 31 Grad"
+    jahreszeit: sommer
+    start: [2, 9]
+    farben: {fassade: "#5b7f9c"}
+    karte:
+      - "gAgggggXXXXXXXXXgggAgg"
+      - "gggggggEfEfdfEfEgggggg"
+      - "g¥ggggppppppppppppg¥gg"
+      - "ggggppppppppppppppgggg"
+      - "gLggppppppppppppppggLg"
+      - "ggggppppppppppppppgggg"
+      - "ssssssaassssssssssssss"
+      - "ssssssaassssssssssssss"
+      - "gggggppppggggggggggggg"
+      - "hhhhhhhhhhhhhhhhhhhhhh"
+      - "ggAgg~~~~gggAggiiggAgg"
+      - "ggggg~~~~ggggggggggggg"
+    tiere:
+      - {art: ente, von: [9, 11], bis: [12, 11]}
+      - {art: hund, von: [16, 8], bis: [20, 8]}
+  dach:
+    titel: "Auf dem Dach, beim alten Nest"
+    wann: "Fast vier Jahre später, ein Abend im Mai"
+    jahreszeit: fruehling
+    licht: abend
+    start: [2, 8]
+    farben: {fassade: "#5b7f9c"}
+    karte:
+      - "AggAgggggAggggggggAg"
+      - "XXXXXXXXXXXXXXXXXXXX"
+      - "EfEEfEEdEEfEEfEEfEEf"
+      - "pppppppppppppppppppp"
+      - "p¥pppppppppppppppΩpp"
+      - "pppppppppppppppppppp"
+      - "pppppLpppppppLpppppp"
+      - "ppΩppppppppppppppppp"
+      - "pppppppppppppppp¥ppp"
+      - "zzzzzzzzzzzzzzzzzzzz"
+      - "gAgggggAgggggggAgggg"
+personen:
+  - {id: nadja, name: "Nadja Petkova", rolle: "arbeitet am Gepäckband", ort: halle, steht: [14, 5], treff: [15, 6], blick: links, aussehen: {haut: "#eebd98", haar: "#7b2d1a", frisur: dutt, hemd: "#f59e0b", hose: "#1e3a5f"}, nebenbei: ["„Der schwerste Koffer war voll mit Steinen“, sagt Nadja. „Urlaub in Norwegen.“", "„Ich esse gerade Gurken mit Marmelade“, sagt Nadja. „Fragen Sie nicht.“"]}
+  - {id: obermoser, name: "Alois Obermoser", rolle: "Chef vom Flughafen", ort: halle, steht: [4, 3], treff: [5, 3], blick: rechts, aussehen: {haut: "#f3cdb4", haar: "#9ca3af", frisur: glatze, bart: true, hemd: "#1e3a8a", hose: "#1f2937"}, nebenbei: ["„Bei uns geht alles sehr schnell“, sagt Herr Obermoser. „Außer das, was langsam geht.“", "„Ich habe Flugangst“, flüstert Herr Obermoser. „Sagen Sie das bitte nicht den Störchen.“"]}
+  - {id: heinrich, name: "Opa Heinrich", rolle: "wartet seit 1998 auf seinen Flug", ort: halle, steht: [3, 6], treff: [4, 6], blick: rechts, aussehen: {haut: "#f3d0b0", haar: "#e5e7eb", frisur: kurz, brille: true, hemd: "#84cc16", hose: "#78716c"}, nebenbei: ["„Mein Flug hat etwas Verspätung“, sagt Opa Heinrich. „Seit 1998.“", "„Ich kenne hier jeden Kaugummi mit Namen“, sagt Opa Heinrich."]}
+  - {id: leni, name: "Leni Moosbach", rolle: "Hebamme, macht Hausbesuche mit dem Roller", ort: halle, steht: [10, 7], treff: [9, 7], blick: links, aussehen: {haut: "#e2b48c", haar: "#4a2a1f", frisur: locken, hemd: "#14b8a6", hose: "#475569"}, nebenbei: ["„Babys halten sich nie an Termine“, sagt Leni. „Behörden immer.“", "„In 20 Jahren habe ich 900 Babys gesehen“, sagt Leni. „Kein einziges kam mit dem Storch.“"]}
+  - {id: adebar, name: "Kapitän Adebar", rolle: "Pilot, fliegt jeden Plan wörtlich", ort: hangar, steht: [9, 4], treff: [10, 4], blick: rechts, aussehen: {wesen: storch}, nebenbei: ["„Babys?“, fragt Adebar. „Das ist ein Gerücht. Wir bringen Papiere. Papiere schreien nicht.“", "„Auf meinem Zettel stand einmal: links abbiegen“, sagt Adebar. „Ich bin drei Tage im Kreis geflogen.“"]}
+  - {id: philippa, name: "Philippa Wolter", rolle: "verkauft Käsebrote am Kiosk", ort: hangar, steht: [3, 5], treff: [4, 5], blick: rechts, aussehen: {haut: "#8d5a3a", haar: "#1b1720", frisur: locken, hemd: "#ef4444", hose: "#374151"}, nebenbei: ["„Störche mögen keinen Käse“, sagt Philippa. „Sie fragen immer nach Frosch. Haben wir nicht.“", "„Mein Kiosk ist klein“, sagt Philippa. „Aber mein Käsebrot ist berühmt. In zwei Hallen.“"]}
+  - {id: bengt, name: "Bengt Sörensen", rolle: "Mechaniker, wird bald Vater", ort: hangar, steht: [11, 7], treff: [10, 7], blick: links, aussehen: {haut: "#f6d5bb", haar: "#c98a3c", frisur: kurz, bart: true, hemd: "#475569", hose: "#1e3a5f"}, nebenbei: ["„Ich übe schon“, sagt Bengt. Er hat eine Windel um eine Schraube gewickelt.", "„Turbinen sind leicht“, sagt Bengt. „Kinderwagen sind schwer. Dieser hier hat 14 Hebel!“"]}
+  - {id: kieran, name: "Kieran Doyle", rolle: "Kollege, weiß alles vom Hörensagen", ort: hangar, steht: [14, 3], treff: [13, 3], blick: links, aussehen: {haut: "#f1c9a5", haar: "#d9562b", frisur: kurz, hemd: "#a855f7", hose: "#334155"}, nebenbei: ["„Elternzeit ist nur für Mütter“, sagt Kieran. „Das hat mir der Freund von meinem Frisör erzählt.“", "„Ich habe das irgendwo gelesen“, sagt Kieran. „Oder geträumt.“"]}
+  - {id: mei, name: "Mei Zhao", rolle: "Elterngeldstelle, heute mit Klapptisch da", ort: rollfeld, steht: [8, 4], treff: [9, 4], blick: rechts, aussehen: {haut: "#efc79c", haar: "#1f1a24", frisur: kurz, brille: true, hemd: "#ffffff", hose: "#0f766e"}, nebenbei: ["„Bei uns gibt es 1.000 Formulare“, sagt Frau Zhao. „Nein, das war ein Witz. Es sind nur drei.“", "„Ich stemple gern im Freien“, sagt Frau Zhao. „Der Wind sortiert dann die Anträge.“"]}
+  - {id: klapper, name: "Klara Klapper", rolle: "junge Störchin, zweiter Flugtag", ort: rollfeld, steht: [14, 3], treff: [13, 3], blick: links, aussehen: {wesen: storch}, nebenbei: ["„Gestern bin ich in Bulgarien gelandet“, sagt Klara. „Ich wollte nach Bielefeld.“", "„Kapitän Adebar schläft auf einem Bein“, flüstert Klara. „Manchmal auch im Flug.“"]}
+  - {id: ines, name: "Ines Carvalho", rolle: "Fluglotsin, zurück aus der Elternzeit", ort: rollfeld, steht: [6, 9], treff: [7, 9], blick: rechts, aussehen: {haut: "#cf9a6c", haar: "#2b2230", frisur: lang, hemd: "#2563eb", hose: "#1f2937"}, nebenbei: ["„Nach zwei Jahren mit kleinem Kind ist es im Tower sehr ruhig“, sagt Ines. „Es stürzen nur Flugzeuge fast ab.“", "„Emilio ist zwei und sitzt gern am Funkgerät“, sagt Ines. „Er sagt nur ein Wort: Nein. Zwei Piloten sind wieder umgedreht.“"]}
+  - {id: emilio, name: "Emilio", rolle: "Sohn von Ines, 5 Jahre", ort: dach, steht: [7, 5], treff: [8, 5], blick: rechts, aussehen: {klein: true, haut: "#cf9a6c", haar: "#2b2230", frisur: locken, hemd: "#facc15", hose: "#1e3a8a"}, nebenbei: ["„Wenn ich groß bin, werde ich Storch“, sagt Emilio. „Die Beine übe ich schon.“", "„Ich kann bis hundert zählen“, sagt Emilio. „Aber ich mache bei zwölf immer eine Pause.“"]}
+nebenaufgaben:
+  - id: ticket
+    von: heinrich
+    titel: "Das Ticket von 1998"
+    bitte: "„Meine Bordkarte ist weg!“, sagt Opa Heinrich. „Ohne sie darf ich nicht mit. Ich habe doch nur achtundzwanzig Jahre lang kurz nicht aufgepasst.“"
+    wartet: "„Sie ist blau, und der Kaffeefleck darauf sieht aus wie Mallorca“, sagt Opa Heinrich."
+    ding: "Die alte Bordkarte"
+    bild: brief
+    bei: [16, 8]
+    fund: "Die Bordkarte klebt unter einem Sitz. Der Kaffeefleck sieht wirklich aus wie Mallorca. Bringen Sie sie Opa Heinrich."
+    dank: "„Da ist sie!“, ruft Opa Heinrich. „Gate 7, Abflug 14:20 Uhr. Es ist doch erst kurz nach zwei.“"
+  - id: helm
+    von: bengt
+    titel: "Der kleinste Helm der Welt"
+    bitte: "„Ich habe für das Baby einen Helm gebaut“, sagt Bengt. „Für später. Jetzt ist er weg. Er ist so klein wie eine Orange.“"
+    wartet: "„Kapitän Adebar hat ihn hoffentlich nicht gegessen“, sagt Bengt."
+    ding: "Ein sehr kleiner Helm"
+    bild: helm
+    bei: [2, 7]
+    fund: "Der Helm liegt neben der Kabeltrommel. Eine Maus hat schon Gardinen aufgehängt. Bringen Sie Bengt den Helm."
+    dank: "„Danke!“, sagt Bengt. „Die Maus bekommt einen eigenen. Mit Fenster.“"
+  - id: glocke
+    von: klapper
+    an: ines
+    titel: "Post für den Tower"
+    bitte: "„Diese Glocke gehört Ines“, sagt Klara Klapper. „Wer aus der Elternzeit zurückkommt, darf einmal läuten. Bringen Sie sie zu ihr? Wenn ich sie trage, läute ich aus Versehen.“"
+    wartet: "„Ines steht hinter der Straße, am Kiesweg“, sagt Klara."
+    ding: "Eine Glocke"
+    bild: glocke
+    dank: "Ines läutet einmal. Auf dem ganzen Rollfeld klappern die Störche. „Jetzt bin ich wirklich wieder da“, sagt sie."
+entdeckungen:
+  - {ort: halle, bei: [15, 2], name: "Der Automat", text: "Es gibt Wasser, Kekse und Frösche aus Fruchtgummi. Die Frösche sind immer ausverkauft."}
+  - {ort: halle, bei: [12, 1], name: "Die Anzeigetafel", text: "„Mallorca: etwas später.“ Darunter klebt ein Zettel: „Bitte nicht Herrn Heinrich zeigen.“"}
+  - {ort: hangar, bei: [5, 4], name: "Die große Maschine", text: "Eine Turbine. Bengt sagt, sie kann in zwei Minuten 400 Babyflaschen trocknen. Er hat es ausprobiert."}
+  - {ort: hangar, bei: [5, 1], name: "Die Pinnwand", text: "„Suche Kinderwagen, biete Propeller.“ Darunter: „Suche Propeller, biete Kinderwagen.“ Die zwei müssen sich nur noch treffen."}
+  - {ort: rollfeld, bei: [7, 10], name: "Der Teich", text: "Ein Schild: „Kantine für Personal mit Schnabel.“ Die Frösche haben „Ruhetag“ daruntergeschrieben."}
+  - {ort: rollfeld, bei: [19, 2], name: "Der Windsack", text: "Er zeigt, woher der Wind kommt. Heute kommt er vom Kiosk. Man riecht es: Käsebrot."}
+  - {ort: dach, bei: [2, 7], name: "Das alte Nest", text: "Störche kommen oft jedes Jahr zum selben Nest zurück. Sie nennen es „das Recht auf Rückkehr“."}
+  - {ort: dach, bei: [16, 8], name: "Der zweite Windsack", text: "Von innen gestrickt, von Opa Heinrich. Er hatte Zeit."}
+szenen:
+  - id: bescheid
+    bei: nadja
+    uhr: "8:30"
+    auftrag: "Nadja steht am Gepäckband und möchte etwas fragen, ganz leise. Gehen Sie zu ihr."
+    text: "„Ich bin in der zehnten Woche schwanger“, flüstert Nadja. „Hier hebe ich jeden Tag Koffer mit 23 Kilo. Muss ich es dem Chef schon sagen? Oder warte ich lieber?“"
+    antworten:
+      - {punkte: 2, text: "Sagen Sie es ihm bald. Erst wenn er es weiß, muss er Ihre Arbeit sicher machen.", wirkung: "Nadja geht zu Herrn Obermoser. Er wird blass, dann freut er sich. „Keine Koffer mehr!“, ruft er. „Ab morgen nur noch Handtaschen! Leere!“"}
+      - {punkte: 1, text: "Sagen Sie es sechs Wochen vor dem Termin. Dann beginnt ja der Mutterschutz.", wirkung: "„Dann hebe ich noch fast sechs Monate lang Koffer?“, fragt Nadja. Der nächste ist aus Norwegen. Er klingt nach Steinen."}
+      - {punkte: 0, text: "Sagen Sie nichts. Das ist privat, und der Chef darf es nie wissen.", wirkung: "Leni, die Hebamme, lässt fast ihren Roller fallen. „Und wer schützt dann den Rücken und das Baby?“, ruft sie. „Der Koffer?“"}
+    tipp: "Warum ist es gut, wenn der Arbeitgeber früh Bescheid weiß? Lesen Sie Abschnitt 2."
+    merke: "Sagen Sie Ihrem Arbeitgeber früh, dass Sie schwanger sind. Erst dann kann und muss er Ihre Arbeit sicher machen."
+    satz: "Ich möchte Ihnen sagen, dass ich schwanger bin."
+  - id: gepaeck
+    bei: obermoser
+    uhr: "9:10"
+    art: fangen
+    auftrag: "Herr Obermoser schreibt eine neue Aufgabenliste für Nadja. Er braucht Hilfe am Schalter."
+    text: "„Das Gepäckband spuckt alle Aufgaben aus“, ruft Herr Obermoser. „Fangen Sie bitte die, die eine schwangere Frau hier nicht mehr machen darf! Den Rest darf sie behalten.“"
+    frage: "Was ist für Nadja jetzt verboten? Fangen Sie nur diese Aufgaben."
+    faellt:
+      - {text: "23-Kilo-Koffer", gut: true}
+      - {text: "Nachtschicht", gut: true}
+      - {text: "Giftige Dämpfe", gut: true}
+      - {text: "Fließband-Tempo", gut: true}
+      - {text: "10-Stunden-Tag", gut: true}
+      - {text: "Fragen am Tresen"}
+      - {text: "E-Mails"}
+      - {text: "Listen prüfen"}
+      - {text: "Telefon"}
+      - {text: "Bordkarten"}
+      - {text: "Durchsagen"}
+    wirkung:
+      - "Nadja darf jetzt nicht mehr telefonieren, aber noch Koffer tragen. „Ich glaube, das ist falsch herum“, sagt sie."
+      - "Fast alles richtig. Eine Nachtschicht fährt noch einmal auf dem Band vorbei und winkt."
+      - "Nadja sitzt jetzt am Infoschalter und macht die Durchsagen. Alle Passagiere warten freiwillig länger, so schön klingt das."
+    tipp: "Was ist in der Schwangerschaft bei der Arbeit nicht erlaubt? Lesen Sie Abschnitt 2."
+    merke: "Schwer heben, nachts arbeiten, gefährliche Stoffe, Fließband mit Zeitdruck, mehr als 8,5 Stunden am Tag: Das ist in der Schwangerschaft tabu."
+    satz: "Ich darf im Moment nichts Schweres heben."
+  - id: plan1
+    ort: hangar
+    bei: adebar
+    uhr: "10:00"
+    art: programm
+    fuehrt: "der Storch"
+    plan: "Flugplan"
+    auftrag: "Im Hangar wartet Kapitän Adebar auf seinen ersten Zettel. Er fliegt heute für Nadja."
+    text: "„Guten Morgen, Tower“, sagt Adebar und rückt die Mütze gerade. „Ich bringe Nadjas Papiere durch das Jahr. Ich fliege nur, was auf dem Zettel steht. Also bitte keine Fehler. Letztes Mal war ich in Portugal.“"
+    frage: "Von der Schwangerschaft bis zum Ende vom Mutterschutz: Legen Sie den Flugplan in die richtige Reihenfolge."
+    schritte:
+      - {text: "Nadja sagt dem Chef: Ich bin schwanger", tut: "Ab jetzt muss er ihre Arbeit sicher machen."}
+      - {text: "Die Ärztin bescheinigt den Geburtstermin", tut: "Ein Blatt, ein Datum. Damit kann man rechnen.", zufrueh: "Zuerst soll der Chef Bescheid wissen. Sonst trägt Nadja noch Monate lang Koffer."}
+      - {text: "Mutterschaftsgeld bei der Krankenkasse beantragen", tut: "Adebar wirft den Antrag durch das Fenster. Es war sogar offen.", zufrueh: "Die Krankenkasse fragt: „Wann ist der Geburtstermin?“ Das Blatt von der Ärztin fehlt noch."}
+      - {text: "6 Wochen vor dem Termin: Schutzfrist beginnt", tut: "Nadja legt die Füße hoch. Das volle Netto kommt weiter.", zufrueh: "Halt, da fehlt noch ein Papier davor. Sonst kommt in den sechs Wochen kein Geld von der Krankenkasse."}
+      - {text: "Die Geburt", tut: "Es ist ein Mädchen! Sie heißt Lina.", zufrueh: "Adebar klappert erschrocken. Da kommt vorher noch etwas!"}
+      - {text: "8 Wochen nach der Geburt: Schutzfrist endet", tut: "Lina lächelt zum ersten Mal. Oder es war ein Pups.", zufrueh: "Nach welcher Geburt? Adebar schaut unter seinen Flügel. Kein Baby."}
+    fallen:
+      - {text: "2 Wochen nach der Geburt wieder arbeiten, weil Nadja will", panne: "Nach der Geburt gilt 8 Wochen lang ein Beschäftigungsverbot. Auch wenn Nadja selbst arbeiten möchte."}
+      - {text: "Mutterschaftsgeld beim Jobcenter beantragen", panne: "Beim Jobcenter schüttelt jemand den Kopf. Nadja ist angestellt und gesetzlich versichert: Ihre Krankenkasse ist zuständig."}
+    fertig: "Adebar landet auf einem Bein. „Kein einziges Mal Portugal“, sagt er stolz."
+    wirkung:
+      - "Adebar ist gerade in Portugal. Er schickt eine Karte. Es ist sehr schön dort."
+      - "Ein paar Umwege, aber alle Papiere sind da. Nur ein Zettel riecht ein bisschen nach Meer."
+      - "„Das war der schönste Flugplan seit dem Frühling 2011“, sagt Adebar. Er meint es genau so."
+    tipp: "Was kommt im Mutterschutz wann? Lesen Sie die Abschnitte 2 und 3."
+    merke: "Früh Bescheid sagen, Geburtstermin bescheinigen lassen, Mutterschaftsgeld beantragen. Dann 6 Wochen vor und 8 Wochen nach der Geburt Schutzfrist."
+    satz: "Der errechnete Geburtstermin ist der 14. August."
+  - id: kuendigung
+    ort: hangar
+    bei: philippa
+    uhr: "11:20"
+    plaetze: {philippa: [3, 5]}
+    auftrag: "Philippa sitzt zwischen den Werkzeugen und hält einen Brief in der Hand. Sprechen Sie mit ihr."
+    text: "„Am Montag kam die Kündigung“, sagt Philippa. „Herr Obermoser will den Kiosk kleiner machen. Und heute, am Donnerstag, sagt mir die Ärztin: Ich bin schon in der siebten Woche schwanger! Er wusste das nicht. Ich ja auch nicht. Was mache ich jetzt?“"
+    antworten:
+      - {punkte: 2, text: "Schreiben Sie es ihm noch diese Woche. Sie haben zwei Wochen Zeit, und dann gilt der Schutz.", wirkung: "Herr Obermoser liest die Nachricht. Er wird rot wie ein Storchenschnabel. „Das wusste ich nicht“, sagt er. „Ich nehme die Kündigung zurück. Und bitte ein Käsebrot.“"}
+      - {punkte: 1, text: "Gehen Sie in drei Wochen zum Arbeitsgericht, die Schwangerschaft besprechen Sie dort.", wirkung: "„Drei Wochen für die Klage stimmt“, sagt Leni am Telefon. „Aber für die Nachricht an den Chef sind es nur zwei! Schreiben Sie ihm sofort.“"}
+      - {punkte: 0, text: "Pech gehabt. Er wusste nichts davon, also gilt die Kündigung.", wirkung: "Philippa nickt traurig. Da klappert Adebar so laut, dass eine Turbine angeht. Das heißt auf Storch: „Falsch!“"}
+    tipp: "Der Chef wusste nichts von der Schwangerschaft: Was gilt dann? Lesen Sie den Teil „Kündigungsschutz“ in Abschnitt 3."
+    merke: "Gekündigt und schwanger? Sagen Sie es dem Arbeitgeber innerhalb von 2 Wochen. Dann gilt der Kündigungsschutz. Für eine Klage haben Sie 3 Wochen."
+    satz: "Als die Kündigung kam, war ich schon schwanger."
+  - id: plan2
+    ort: hangar
+    bei: bengt
+    uhr: "13:00"
+    art: programm
+    fuehrt: "der Storch"
+    plan: "Flugplan"
+    auftrag: "Bengt wird im Sommer Vater. Er will zwei Monate zu Hause bleiben, direkt ab der Geburt. Schreiben Sie seinen Flugplan."
+    text: "„Kieran sagt, Elternzeit ist nur für Mütter“, erzählt Bengt.\n„Kieran hat auch gesagt, dass die Erde innen aus Käse ist“, sagt Adebar. „Der Plan, bitte!“"
+    frage: "Bengt möchte Elternzeit ab der Geburt und Elterngeld. Was kommt zuerst, was danach?"
+    schritte:
+      - {text: "Mit der Partnerin planen: Wer bleibt wann zu Hause?", tut: "Ein Kalender, zwei Stifte, drei Stück Kuchen."}
+      - {text: "Spätestens 7 Wochen vor dem Termin: E-Mail an den Chef", tut: "Textform reicht. Jetzt ist Bengt auch vor einer Kündigung geschützt.", zufrueh: "Welche Monate soll Bengt anmelden? Das haben die zwei noch gar nicht besprochen."}
+      - {text: "Die Bestätigung vom Chef aufheben", tut: "Bengt klebt sie an die Turbine. Dann doch lieber in den Ordner.", zufrueh: "Herr Obermoser kann nichts bestätigen. Er weiß noch von nichts."}
+      - {text: "Die Geburt: Bengts Elternzeit beginnt", tut: "Ein Junge! Bengt weint. Adebar hat nur etwas im Auge.", zufrueh: "Halt! Vor der Geburt muss bei der Arbeit alles geklärt sein."}
+      - {text: "Die Geburtsurkunde beim Standesamt holen", tut: "Der Name steht darauf: Nils. Nicht Turbo.", zufrueh: "Das Standesamt fragt: „Wie heißt denn das Kind?“ Es ist noch gar nicht geboren."}
+      - {text: "Den Antrag an die Elterngeldstelle schicken", tut: "In den ersten 3 Monaten, also ist nichts verloren.", zufrueh: "Die Elterngeldstelle schickt alles zurück. Es fehlt ein wichtiges Papier über das Kind."}
+    fallen:
+      - {text: "Am Tag der Geburt beim Chef anmelden", panne: "Zu spät! Bengt muss sich spätestens 7 Wochen vorher anmelden. Herr Obermoser sucht jetzt schnell einen Mechaniker und findet nur Kieran."}
+      - {text: "Elterngeld beim Chef beantragen", panne: "„Bei mir?“, fragt Herr Obermoser. „Das ist Geld vom Staat!“ Zuständig ist die Elterngeldstelle."}
+      - {text: "Warten, bis Mamas Elternzeit vorbei ist", panne: "Das muss Bengt nicht. Jeder Elternteil hat eigene Elternzeit, und beide dürfen auch gleichzeitig zu Hause sein."}
+    fertig: "„Perfekt gelandet“, sagt Adebar. Kieran schreibt mit. Er wird auch bald Onkel."
+    wirkung:
+      - "Bengt arbeitet noch, der Antrag liegt in Portugal, und Kieran sagt: „Habe ich doch gesagt.“ Er hat trotzdem nicht recht."
+      - "Mit kleinen Turbulenzen am Ziel. Bengt packt schon die Windeln ein."
+      - "Bengt umarmt Adebar. Man hört ein leises Knacken. „Das war mein Zettel“, sagt der Storch."
+    tipp: "Wann meldet man Elternzeit an, und wer zahlt Elterngeld? Lesen Sie die Abschnitte 4 und 5."
+    merke: "Väter haben das gleiche Recht auf Elternzeit. Spätestens 7 Wochen vorher in Textform anmelden, nach der Geburt Elterngeld beantragen."
+    satz: "Ich möchte ab der Geburt zwei Monate Elternzeit nehmen."
+  - id: geld
+    ort: rollfeld
+    bei: mei
+    uhr: "14:10"
+    art: verbinden
+    auftrag: "Auf dem Rollfeld hat Frau Zhao von der Elterngeldstelle ihren Klapptisch aufgestellt. Der Wind hat alles durcheinandergebracht!"
+    text: "„Wer zahlt was, und wer entscheidet was?“, ruft Frau Zhao und hält ihren Hut fest. „Die Kabel zu den fünf Stellen sind herausgezogen. Stecken Sie sie bitte wieder richtig ein, sonst bekommt der Falsche die Post.“"
+    frage: "Was gehört zu wem? Verbinden Sie die Kabel."
+    paare:
+      - ["Mutterschaftsgeld, bis 13 Euro am Tag", "die Krankenkasse"]
+      - ["Zuschuss bis zum vollen Netto", "der Arbeitgeber"]
+      - ["Elterngeld", "die Elterngeldstelle"]
+      - ["Geburtstermin bescheinigen", "Ärztin oder Hebamme"]
+      - ["Kündigung ausnahmsweise erlauben", "die Behörde für Arbeitsschutz"]
+    fertig: "Alle Lampen auf dem Klapptisch leuchten. Eine Ente klatscht. So klingt es jedenfalls."
+    wirkung:
+      - "Die Krankenkasse bekommt jetzt die Post für die Ente. Frau Zhao seufzt und holt neue Sicherungen."
+      - "Es hat ein paarmal gefunkt, aber nun kommt das Geld an der richtigen Stelle an."
+      - "„So ordentlich war es nicht einmal im Büro“, sagt Frau Zhao und stempelt vor Freude den Tisch."
+    tipp: "Woher kommt welches Geld? Lesen Sie die Abschnitte 3 und 5."
+    merke: "Im Mutterschutz zahlen Krankenkasse und Arbeitgeber zusammen das volle Netto. In der Elternzeit kommt Elterngeld vom Staat, nur auf Antrag."
+    satz: "Wo kann ich das Elterngeld beantragen?"
+  - id: rueckkehr
+    ort: rollfeld
+    bei: ines
+    uhr: "15:00"
+    plaetze: {obermoser: [4, 9]}
+    auftrag: "Ines kommt nach zwei Jahren Elternzeit zurück. Auf dem Kiesweg redet sie mit Herrn Obermoser. Hören Sie zu."
+    text: "„Im Tower sitzt jetzt jemand anderes“, sagt Herr Obermoser. „Ines kann beim Rasenmähen helfen. Dafür gibt es 400 Euro weniger im Monat.“\nInes schaut Sie an. „Muss ich das annehmen?“"
+    antworten:
+      - {punkte: 2, text: "Nein. Eine andere Stelle ist möglich, aber sie muss gleichwertig sein und darf nicht schlechter bezahlt sein.", wirkung: "Herr Obermoser denkt nach. „Der Tower Nord braucht jemanden“, sagt er. „Gleiche Arbeit, gleiches Geld, bessere Aussicht.“ Den Rasen mäht jetzt er."}
+      - {punkte: 1, text: "Nein. Sie müssen genau Ihren alten Stuhl im selben Tower bekommen.", wirkung: "„Meinen alten Stuhl?“, sagt Ines. „Der hat gequietscht.“ Ein gleichwertiger Platz ist erlaubt. Aber 400 Euro weniger, das geht nicht."}
+      - {punkte: 0, text: "Ja. Nach zwei Jahren beginnt man in jeder Firma wieder von vorne.", wirkung: "Ines setzt sich auf den Rasenmäher. Er fährt rückwärts. Klara Klapper hält sich beide Flügel vor die Augen."}
+    tipp: "Welche Stelle bekommt man nach der Elternzeit? Lesen Sie Abschnitt 6."
+    merke: "Nach der Elternzeit bekommen Sie Ihre alte Stelle oder eine gleichwertige. Schlechter bezahlt darf sie nicht sein."
+    satz: "Ich möchte auf eine gleichwertige Stelle zurückkommen."
+  - id: plan3
+    ort: dach
+    bei: ines
+    uhr: "18:30"
+    plaetze: {ines: [9, 5], adebar: [12, 5], klapper: [14, 4]}
+    treff: [10, 5]
+    art: programm
+    fuehrt: "der Storch"
+    plan: "Flugplan"
+    auftrag: "Die Zeit ist geflogen! Emilio wird im Juli sechs und kommt im September in die Schule. Ines braucht Ihren schwersten Flugplan."
+    text: "„Ich hatte damals nur zwei Jahre Elternzeit“, sagt Ines. „Ich möchte im September und Oktober noch einmal zu Hause sein, wenn Emilio in die Schule kommt. Geht das überhaupt? Er ist doch schon so groß!“\n„Ich bin riesig“, sagt Emilio."
+    frage: "Zwei Monate Elternzeit für ein Kind, das bald sechs wird: Wie sieht der Flugplan aus?"
+    schritte:
+      - {text: "Nachrechnen: Wie viele Monate sind noch übrig?", tut: "3 Jahre minus 2 Jahre: Ines hat noch 12 Monate."}
+      - {text: "Spätestens 13 Wochen vorher: E-Mail an den Chef", tut: "Mit Anfang und Ende. Am besten noch heute, denn bald ist es zu spät.", zufrueh: "Wie viele Monate darf Ines noch nehmen? Das steht noch nicht fest."}
+      - {text: "Die Bestätigung vom Chef aufheben", tut: "Darauf steht, wann sie sich angemeldet hat. Sehr nützlich.", zufrueh: "Es gibt noch nichts zu bestätigen. Herr Obermoser schaut in ein leeres Postfach."}
+      - {text: "September und Oktober: Ines ist zu Hause", tut: "Emilio lernt das E. Das ist sein wichtigster Buchstabe.", zufrueh: "Einfach wegbleiben? Vorher muss Ines noch etwas erledigen."}
+      - {text: "November: zurück in den Tower, mit so vielen Stunden wie vorher", tut: "Ines landet drei Flugzeuge und eine Brotdose.", zufrueh: "Zurück? Ines war doch noch gar nicht weg."}
+    fallen:
+      - {text: "7 Wochen vorher: E-Mail an den Chef", panne: "Die 7 Wochen gelten nur bis zum dritten Geburtstag. Danach sind es 13 Wochen. Emilio ist schon fünf."}
+      - {text: "Kündigen und sich im November neu bewerben", panne: "Bloß nicht! In der Elternzeit bleibt der Arbeitsvertrag. Ines muss nichts kündigen."}
+      - {text: "Warten bis nach dem achten Geburtstag", panne: "Dann ist es vorbei. Elternzeit gibt es nur, bis das Kind acht Jahre alt ist."}
+    fertig: "Adebar und Klara fliegen zusammen eine Acht in den Abendhimmel. „Acht wie achter Geburtstag“, sagt Emilio."
+    wirkung:
+      - "Der Plan ist noch in der Luft. Emilio übt das Warten. Er kann es zwölf Sekunden lang."
+      - "Ein paar Schleifen, dann stimmt es. „Das war Kunstflug“, sagt Adebar höflich."
+      - "Emilio salutiert mit dem linken Bein. Die Störche auch. Ines macht ein Foto, und niemand fällt vom Dach."
+    tipp: "Was gilt nach dem dritten Geburtstag? Lesen Sie den Kasten in Abschnitt 4."
+    merke: "Bis zu 24 Monate Elternzeit gehen auch zwischen dem 3. und dem 8. Geburtstag. Dann melden Sie sich spätestens 13 Wochen vorher an."
+    satz: "Ich habe noch zwölf Monate Elternzeit übrig."

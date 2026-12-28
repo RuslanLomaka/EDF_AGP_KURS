@@ -98,6 +98,30 @@
       ]
     },
     {
+      "question": "Eine Frau bekommt eine Kündigung. Eine Woche später erfährt sie, dass sie schon schwanger war. Was gilt?",
+      "answers": [
+        {
+          "text": "Sie muss es dem Arbeitgeber innerhalb von 2 Wochen nach der Kündigung sagen",
+          "correct": true
+        },
+        {
+          "text": "Der Schutz gilt nicht, weil der Arbeitgeber beim Kündigen nichts davon wusste",
+          "correct": false
+        },
+        {
+          "text": "Der Schutz gilt automatisch, sie braucht dem Arbeitgeber nichts zu sagen",
+          "correct": false
+        }
+      ],
+      "explanation": "Der Kündigungsschutz gilt auch, wenn der Arbeitgeber innerhalb von 2 Wochen von der Schwangerschaft erfährt.",
+      "sources": [
+        {
+          "title": "§ 17 MuSchG",
+          "url": "https://www.gesetze-im-internet.de/muschg_2018/__17.html"
+        }
+      ]
+    },
+    {
       "question": "Wer hat das Recht auf Elternzeit?",
       "answers": [
         {
@@ -194,6 +218,30 @@
         {
           "title": "Elterngeld (Familienportal)",
           "url": "https://familienportal.de/familienportal/familienleistungen/elterngeld"
+        }
+      ]
+    },
+    {
+      "question": "Ihr Sohn ist 5 Jahre alt. Sie möchten noch einmal Elternzeit nehmen. Wann melden Sie sich an?",
+      "answers": [
+        {
+          "text": "Spätestens 13 Wochen vor dem Beginn",
+          "correct": true
+        },
+        {
+          "text": "Spätestens 7 Wochen vor dem Beginn",
+          "correct": false
+        },
+        {
+          "text": "Gar nicht mehr, Elternzeit gibt es bis zum 3. Geburtstag",
+          "correct": false
+        }
+      ],
+      "explanation": "Bis zu 24 Monate sind zwischen dem 3. und dem 8. Geburtstag möglich. Dann gilt die längere Frist.",
+      "sources": [
+        {
+          "title": "Elternzeit (Familienportal)",
+          "url": "https://familienportal.de/familienportal/familienleistungen/elternzeit"
         }
       ]
     },

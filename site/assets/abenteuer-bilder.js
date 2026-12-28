@@ -27,7 +27,7 @@
     .toString(16).padStart(2, '0')).join('');
 
   const figurenLager = new Map();
-  // ---- creatures and hats of the fairy tale: aussehen may hold wesen (drache, geist, irrlicht, roboter, yeti, papagei, schnecke, ameise, grille, wespe, marienkaefer, muecke, krake, hai, krabbe), hut (helm, spitz, zipfel, krone, kapitaen, cowboy, pharao, koch), troll
+  // ---- creatures and hats of the fairy tale: aussehen may hold wesen (drache, geist, irrlicht, roboter, yeti, papagei, schnecke, ameise, grille, wespe, marienkaefer, muecke, krake, hai, krabbe, storch), hut (helm, spitz, zipfel, krone, kapitaen, cowboy, pharao, koch), troll
   /** Filled ellipse with hard pixel edges. */
   const oval = (g, cx, cy, rx, ry, f) => { g.fillStyle = f; for (let y = Math.ceil(cy - ry); y <= cy + ry; y++) { const b = rx * Math.sqrt(Math.max(0, 1 - ((y - cy) / ry) ** 2)); g.fillRect(Math.round(cx - b), y, Math.max(1, Math.round(2 * b)), 1); } };
   const WESEN = {
@@ -141,6 +141,15 @@
       [[4, 19], [8, 21], [22, 21], [26, 19]].forEach(([x, y]) => p(x, y, 3, 25 - y, d)); oval(g, 16, 16, 11, 6.5, f); p(8, 12, 5, 1, '#ff9a7f'); p(12, 5, 1, 6, d); p(20, 5, 1, 6, d);
       p(10, 2, 5, 5, '#ffffff'); p(18, 2, 5, 5, '#ffffff'); p(11, 4, 2, 2, DUNKEL); p(19, 4, 2, 2, DUNKEL); p(13, 15, 8, 1, '#5a1a10'); p(13, 19, 3, 3, DUNKEL); p(18, 19, 3, 3, DUNKEL); p(16, 20, 2, 1, '#ffffff');
       p(27, 11, 3, 5, d); p(27, 5, 6, 6, f); p(29, 5, 2, 3, '#7a2415'); p(3, 11, 3, 5, d); p(1, 8, 6, 4, f); p(0, 6, 10, 2, '#c9d0da'); p(2, 2, 5, 4, '#ffffff'); p(3, 0, 1, 2, '#c9d5e0'); p(5, 0, 1, 2, '#c9d5e0');
+    }],
+    // a stork as a pilot: cap, goggles and a mail bag with papers, facing left, 28 × 38
+    storch: [28, 38, (g, p) => {
+      p(14, 27, 2, 9, '#e5484d'); p(19, 27, 2, 9, '#e5484d'); p(11, 35, 5, 2, '#c4302f'); p(17, 35, 5, 2, '#c4302f');  // legs
+      oval(g, 17, 21, 7.5, 6.5, '#ffffff'); p(20, 16, 6, 4, '#ffffff'); p(20, 19, 7, 6, '#2b2333'); p(23, 24, 4, 3, '#2b2333'); p(18, 18, 5, 4, '#e6eaf0'); p(21, 21, 5, 1, '#5a5066');  // body and black wing tip
+      p(11, 10, 5, 11, '#ffffff'); p(15, 12, 1, 8, '#d6dde6'); oval(g, 12.5, 8, 4.5, 4, '#ffffff');  // neck, head
+      p(0, 9, 9, 2, '#e5484d'); p(2, 11, 7, 1, '#c4302f'); p(9, 6, 4, 4, '#ffd34d'); p(10, 7, 2, 2, DUNKEL); p(13, 7, 4, 1, '#7a5a3c');  // beak, goggles
+      p(8, 2, 9, 3, '#1f4e9e'); p(10, 0, 7, 3, '#2563eb'); p(6, 4, 6, 1, '#1b2a52'); p(12, 2, 2, 2, '#ffd34d');  // cap
+      p(9, 18, 8, 7, '#b0622d'); p(9, 18, 8, 2, '#8b4a20'); p(11, 15, 5, 4, '#ffffff'); p(12, 16, 3, 1, '#8791a8'); p(12, 21, 2, 2, '#ffd34d');  // bag
     }],
   });
   function wesen(name, rechts, farbe) {
@@ -714,6 +723,12 @@
           p(7, 9, 2, 6, '#7b4a2a'); p(4, 14, 8, 1, '#5a3d27'); p(1, 1, 14, 9, '#ffffff'); p(0, 3, 16, 5, '#ffffff'); p(1, 9, 14, 2, '#c9d5e0'); p(2, 3, 4, 3, '#8fd0ff'); p(10, 4, 4, 3, '#8fd0ff'); p(7, 0, 2, 5, '#fff3c9'); p(7, -2, 2, 2, '#ffb03a');
         } else if (z === '¶') {  // giant shell with a pearl
           p(0, 9, 16, 6, '#e8b9c8'); p(1, -5, 14, 9, '#f3d3dd'); p(3, -8, 10, 4, '#f3d3dd'); [2, 5, 8, 11, 14].forEach(dx => p(dx, -5, 1, 9, '#c98aa0')); p(2, 4, 12, 6, '#8a4a62'); p(6, 4, 5, 5, '#ffffff'); p(9, 7, 2, 2, '#c9d0da'); p(0, 9, 16, 1, '#fff0f4'); p(1, 14, 14, 1, '#c98aa0');
+        } else if (z === 'Ω') {  // a stork's nest with two eggs
+          p(1, 7, 14, 7, '#8b5e3c'); p(0, 9, 16, 3, '#a9764a'); p(3, 14, 10, 1, '#6b4327'); [[1, 6, 5], [8, 5, 6], [2, 12, 6], [9, 13, 6], [5, 10, 7]].forEach(([a, c2, br], i) => p(a, c2, br, 1, i % 2 ? '#d8b07c' : '#6b4327')); p(4, 3, 4, 5, '#ffffff'); p(8, 4, 4, 4, '#f4ecd6'); p(5, 3, 1, 2, '#dbe6f0');
+        } else if (z === '¥') {  // windsock
+          p(3, -14, 2, 29, '#8791a8'); p(1, 14, 6, 2, '#565c6e'); [[5, -13, 4, 7, '#e8762c'], [9, -12, 4, 6, '#ffffff'], [13, -11, 3, 5, '#e8762c']].forEach(q => p(...q));
+        } else if (z === '¢') {  // trolley with suitcases
+          p(1, 11, 14, 2, '#8791a8'); p(14, 0, 1, 12, '#8791a8'); p(2, 13, 3, 3, DUNKEL); p(10, 13, 3, 3, DUNKEL); p(1, 5, 12, 6, '#0f766e'); p(1, 7, 12, 1, '#0b5a54'); p(3, 0, 9, 5, '#d92d20'); p(6, -1, 3, 1, '#7a1a12'); p(3, 2, 9, 1, '#a01c12'); p(5, 8, 3, 2, '#ffd34d');
         } else if (z === 'm') {  // snowman
           p(2, 6, 12, 10, '#ffffff'); p(1, 8, 14, 6, '#ffffff'); p(4, -2, 8, 9, '#ffffff'); p(2, 14, 12, 2, '#cfdbe8'); p(11, 0, 1, 6, '#dbe6f0');
           p(3, -4, 10, 2, DUNKEL); p(5, -9, 6, 5, DUNKEL); p(5, -6, 6, 1, '#d92d20'); p(5, 1, 1, 2, DUNKEL); p(9, 1, 1, 2, DUNKEL); p(7, 3, 4, 1, '#e8762c'); p(4, 6, 8, 2, '#d92d20'); p(10, 7, 2, 5, '#d92d20'); p(7, 10, 1, 1, DUNKEL); p(7, 13, 1, 1, DUNKEL); p(-2, 7, 4, 1, '#7b4a2a'); p(14, 6, 4, 1, '#7b4a2a');

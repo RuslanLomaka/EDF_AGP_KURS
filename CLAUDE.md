@@ -305,7 +305,8 @@ runs it, `abenteuer-bilder.js` draws, `abenteuer-spiele.js` holds the tasks betw
   talks, two rounds of collecting, side quests, epilogue), `gewerkschaften` (hard: a pyramid building site in old Egypt with German labour law; three rounds of
   collective bargaining, each harder, collect the demands, wire the strike lights, three talks, side quests, epilogue),
   `feedback` (medium to hard: a restaurant on the sea floor whose boss is a shouting octopus; three angry messages, each harder, are cooked into fair feedback, collect the
-  ingredients, wire the four ears, three talks, side quests, epilogue).
+  ingredients, wire the four ears, three talks, side quests, epilogue), `mutterschutz-und-elternzeit` (medium to hard: an airport where storks are the pilots and
+  carry papers, not babies; three flight plans with deadlines in the right order, each harder, catch what is forbidden in pregnancy, wire who pays, three talks, side quests, epilogue).
 
 How it is written: a ` ```abenteuer ` block holds one line,
 `datei: <slug>.abenteuer.yaml`; the file next to the article holds the content, `abenteuer_html` in `build.py` checks it.
@@ -337,7 +338,8 @@ How it is written: a ` ```abenteuer ` block holds one line,
 - `art: programm` (`abenteuer-programm.js`): put commands into the right order; a robot carries them out literally and stops at the first
   mistake. 4 to 7 `schritte` in the right order (`text`, `tut` = what happens, `zufrueh` = what goes wrong when it comes too early, not for the
   first one), 1 to 3 `fallen` (`text`, `panne`) and `fertig`. After a stop the good beginning stays. One stop still gives two points, two or
-  three give one. Rules are tested in `assets/programm.test.js`.
+  three give one. Optional `fuehrt` (who carries it out, "der Storch") and `plan` (what the list is called, "Flugplan"; the buttons need a translation under
+  `knoepfe`). Rules are tested in `assets/programm.test.js`. Map tiles of the airport: `Ω` stork's nest, `¥` windsock, `¢` trolley with suitcases.
 - `art: graben` (`abenteuer-graben.js`): an excavation, for everything that goes by date. 4 to 7 `funde` (`zeit: "03/2021 – 02/2025"` or
   `"… – heute"`, `text`, `bild`), written with the newest start first, are laid into layers (newest on top); 2 to 4 things in `keller`
   (`text`, `grund`) do not belong there. With `luecke` (`zeit`, `frage`, three `wege` with `text`, `darum`, one `gut: true`) the player
@@ -400,7 +402,7 @@ How it is written: a ` ```abenteuer ` block holds one line,
   outside a scene), `stufen` (levels from `ab` points), `entdeckungen` (hidden jokes and facts to tap;
   they only sparkle briefly, on purpose: finding them is part of the fun, so no hints or markers).
 - `ende`: the texts of the last screen (`titel`, `ort`, `alle`). Rain, snow and leaves fall only outdoors. `klein: true` in
-  `aussehen` draws a child, `hut` a helmet, pointed hat, crown, captain's or cowboy hat (`cowboy`), `troll: true` a troll; `wesen` a dragon, ghost (`farbe: rosa` for a pink one), will-o'-the-wisp, meadow people (`schnecke`, `ameise`, `grille`, `wespe`, `marienkaefer`, `muecke`), sea people (`krake`, `hai`, `krabbe`), robot, yeti or parrot (`papagei`).
+  `aussehen` draws a child, `hut` a helmet, pointed hat, crown, captain's or cowboy hat (`cowboy`), `troll: true` a troll; `wesen` a dragon, ghost (`farbe: rosa` for a pink one), will-o'-the-wisp, meadow people (`schnecke`, `ameise`, `grille`, `wespe`, `marienkaefer`, `muecke`), sea people (`krake`, `hai`, `krabbe`), robot, yeti, stork (`storch`) or parrot (`papagei`).
 - `szenen`: one talk each, with `uhr`, `auftrag`, `text`, three `antworten` worth 2, 1 and 0 points, each with a
   `wirkung`; `tipp` after a weak answer, `merke` (the rule), `satz` (the phrase the learner collects), optional `weiter`,
   `plaetze`, `treff`, `knopf`, `laune`. `{name}`, `{vorname}`, `{anrede}` stand for the chosen figure.
