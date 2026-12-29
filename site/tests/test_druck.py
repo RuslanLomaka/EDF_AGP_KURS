@@ -48,7 +48,10 @@ class Mischen(unittest.TestCase):
                     self.assertFalse(gut & {c for z, c in b["code"].items() if z not in richtig})
                 for v, fragen in enumerate(druck.tests(d)):
                     antworten = {f["richtig"].lower() for f in fragen}
-                    self.assertFalse(antworten & {w.lower() for _, w in druck.raetsel(d, v, fragen)["worte"]})
+                    rae = druck.raetsel(d, v, fragen)
+                    self.assertFalse(antworten & {w.lower() for _, w in rae["worte"]})
+                    loesung = re.sub(r"<[^>]+>", "", druck.loesung_html(d, blaetter[v], fragen, rae, v + 1, "Thema"))
+                    self.assertIsNone(re.search(r"(?<!\.)[.!?]“?\.(?!\.)", loesung), "two full stops")
 
     def test_always_the_same(self):
         for datei in DATEIEN:
