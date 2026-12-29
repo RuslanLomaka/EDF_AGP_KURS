@@ -567,6 +567,24 @@ woerter:
   "das Beileid": {uk: "співчуття", ar: "تعزية، مواساة", fa: "تسلیت", tr: "başsağlığı", bg: "съболезнования", ro: "condoleanțe", pl: "kondolencje, wyrazy współczucia", ku: "serxweşî"}
   "fasten": {formen: [Fastet, fastet], uk: "постити", ar: "يصوم", fa: "روزه گرفتن", tr: "oruç tutmak", bg: "постя", ro: "a posti", pl: "pościć", ku: "rojî girtin"}
   "der Gastgeber, die Gastgeber, die Gastgeberin, die Gastgeberinnen": {uk: "господар, господиня (хто приймає гостей)", ar: "المضيف، المضيفة", fa: "میزبان", tr: "ev sahibi (misafir ağırlayan)", bg: "домакин, домакиня", ro: "gazdă", pl: "gospodarz, gospodyni", ku: "mazûvan"}
+  "der Erfolg, die Erfolge": {uk: "успіх, досягнення", ar: "نجاح، إنجاز", fa: "موفقیت، دستاورد", tr: "başarı", bg: "успех, постижение", ro: "reușită, realizare", pl: "sukces, osiągnięcie", ku: "serkeftin", formen: [Erfolgen]}
+  "das Ergebnis, die Ergebnisse": {uk: "результат", ar: "نتيجة", fa: "نتیجه", tr: "sonuç", bg: "резултат", ro: "rezultat", pl: "wynik, rezultat", ku: "encam", formen: [Ergebnissen]}
+  "die Aufgabe, die Aufgaben": {uk: "завдання, обов’язок", ar: "مهمة، واجب", fa: "وظیفه، کار", tr: "görev", bg: "задача, задължение", ro: "sarcină, atribuție", pl: "zadanie, obowiązek", ku: "erk, kar"}
+  "die Anforderung, die Anforderungen": {uk: "вимога", ar: "متطلّب", fa: "شرط، خواسته", tr: "gereklilik, beklenti", bg: "изискване", ro: "cerință", pl: "wymaganie", ku: "daxwaz, pêdivî"}
+  "die Voraussetzung, die Voraussetzungen": {uk: "необхідна умова", ar: "شرط أساسي", fa: "پیش‌شرط", tr: "ön koşul", bg: "предпоставка, задължително условие", ro: "condiție obligatorie", pl: "warunek konieczny", ku: "mercê pêşîn"}
+  "erforderlich": {uk: "обов’язково потрібний", ar: "مطلوب، ضروري", fa: "لازم، ضروری", tr: "gerekli, şart", bg: "необходим, задължителен", ro: "necesar, obligatoriu", pl: "wymagany, konieczny", ku: "pêwîst", formen: [Erforderlich]}
+  "idealerweise": {uk: "в ідеалі, бажано", ar: "من المفضّل", fa: "ترجیحاً، در بهترین حالت", tr: "tercihen, ideal olarak", bg: "в идеалния случай, желателно", ro: "ideal, de preferat", pl: "najlepiej, w idealnym przypadku", ku: "bi awayê herî baş, bijartî", formen: [Idealerweise]}
+  "das Schlüsselwort, die Schlüsselwörter": {uk: "ключове слово", ar: "كلمة مفتاحية", fa: "کلیدواژه", tr: "anahtar kelime", bg: "ключова дума", ro: "cuvânt-cheie", pl: "słowo kluczowe", ku: "peyva sereke", formen: [Schlüsselwörtern]}
+  "das Karriereprofil, die Karriereprofile": {uk: "кар’єрний профіль", ar: "ملف مهني شخصي", fa: "پروفایل شغلی", tr: "kariyer profili", bg: "кариерен профил", ro: "profil profesional", pl: "profil zawodowy", ku: "profîla karîyerê"}
+  "anpassen": {uk: "пристосовувати, підганяти", ar: "يكيّف، يلائم", fa: "تطبیق دادن", tr: "uyarlamak", bg: "приспособявам, нагаждам", ro: "a adapta", pl: "dopasowywać", ku: "li gor guncandin", formen: [passe, angepasst]}
+  "einarbeiten": {uk: "вводити в роботу, навчати нового колегу", ar: "يدرّب زميلًا جديدًا على العمل", fa: "همکار تازه را آموزش دادن", tr: "işe alıştırmak, yeni birine işi öğretmek", bg: "въвеждам в работата", ro: "a instrui un coleg nou", pl: "wdrażać do pracy", ku: "xebatkarê nû fêrî kar kirin", formen: [eingearbeitet]}
+  "kommissionieren": {uk: "комплектувати замовлення на складі", ar: "تجهيز الطلبات في المستودع", fa: "آماده‌کردن سفارش در انبار", tr: "depoda sipariş toplamak", bg: "комплектовам поръчки в склад", ro: "a pregăti comenzi în depozit", pl: "kompletować zamówienia w magazynie", ku: "li embarê sîparîşan amade kirin", formen: [kommissioniert, Kommissionieren, kommissioniere]}
+  "das Arbeitszeugnis, die Arbeitszeugnisse": {uk: "письмова характеристика з роботи", ar: "شهادة عمل تقييمية", fa: "گواهی کار با ارزیابی", tr: "iş belgesi (bonservis)", bg: "препоръка от работодателя", ro: "certificat de muncă cu apreciere", pl: "świadectwo pracy z oceną", ku: "belgeya kar bi nirxandin"}
+  "übertreiben": {uk: "перебільшувати", ar: "يبالغ", fa: "اغراق کردن", tr: "abartmak", bg: "преувеличавам", ro: "a exagera", pl: "przesadzać", ku: "zêde mezin kirin", formen: [übertrieben]}
+  "auffallen": {uk: "виділятися, впадати в око", ar: "يلفت النظر", fa: "به چشم آمدن", tr: "dikkat çekmek", bg: "правя впечатление, изпъквам", ro: "a ieși în evidență", pl: "rzucać się w oczy, wyróżniać się", ku: "balê kişandin", formen: [Auffallen]}
+  "der Umsatz, die Umsätze": {uk: "оборот, виручка", ar: "رقم المبيعات", fa: "میزان فروش", tr: "ciro", bg: "оборот", ro: "cifră de afaceri", pl: "obrót (ze sprzedaży)", ku: "dahata firotanê"}
+  "die Reklamation, die Reklamationen": {uk: "рекламація, скарга на товар", ar: "شكوى على سلعة", fa: "شکایت از کالا", tr: "ürün şikâyeti", bg: "рекламация", ro: "reclamație", pl: "reklamacja", ku: "giliya li ser malê"}
+  "der Tippfehler, die Tippfehler": {uk: "друкарська помилка", ar: "خطأ مطبعي", fa: "اشتباه تایپی", tr: "yazım hatası", bg: "печатна грешка", ro: "greșeală de tastare", pl: "literówka", ku: "şaşiya nivîsandinê", formen: [Tippfehlern]}
 
 knoepfe:
   "zählt": {uk: "рахується", ar: "يُحسب", fa: "حساب می‌شود", tr: "sayılır", bg: "брои се", ro: "se pune", pl: "liczy się", ku: "tê hesibandin"}
@@ -668,3 +686,11 @@ knoepfe:
   "Wunsch verbessern": {uk: "Покращити бажання", ar: "حسّن الأمنية", fa: "آرزو را بهتر کنید", tr: "Dileği iyileştir", bg: "Подобри желанието", ro: "Îmbunătățește dorința", pl: "Popraw życzenie", ku: "Daxwazê baştir bike"}
   "Weiter zu den Brettern": {uk: "Далі до дощок", ar: "إلى الألواح", fa: "ادامه به تخته‌ها", tr: "Tahtalara geç", bg: "Към дъските", ro: "Mai departe la scânduri", pl: "Dalej do desek", ku: "Ber bi depan ve"}
   "Über die Brücke gehen": {uk: "Перейти мостом", ar: "اعبر الجسر", fa: "از پل رد شو", tr: "Köprüden geç", bg: "Мини по моста", ro: "Treci podul", pl: "Przejdź przez most", ku: "Ji pirê derbas bibe"}
+  "Maßband nehmen": {uk: "Взяти сантиметр", ar: "خذ شريط القياس", fa: "متر را بردارید", tr: "Mezurayı al", bg: "Вземи метъра", ro: "Ia centimetrul", pl: "Weź centymetr", ku: "Metreyê bigire"}
+  "Muss": {uk: "Обов’язково", ar: "ضروري", fa: "الزامی", tr: "Şart", bg: "Задължително", ro: "Obligatoriu", pl: "Konieczne", ku: "Pêwîst"}
+  "Kann": {uk: "Бажано", ar: "مستحسن", fa: "ترجیحی", tr: "İsteğe bağlı", bg: "По желание", ro: "De dorit", pl: "Mile widziane", ku: "Bijarte"}
+  "Angebot": {uk: "Пропозиція фірми", ar: "عرض الشركة", fa: "پیشنهاد شرکت", tr: "Firmanın sunduğu", bg: "Оферта на фирмата", ro: "Oferta firmei", pl: "Oferta firmy", ku: "Pêşniyara şirketê"}
+  "Anzeige prüfen": {uk: "Перевірити оголошення", ar: "افحص الإعلان", fa: "آگهی را بررسی کنید", tr: "İlanı kontrol et", bg: "Провери обявата", ro: "Verifică anunțul", pl: "Sprawdź ogłoszenie", ku: "Îlanê kontrol bike"}
+  "Maß nehmen": {uk: "Зняти мірку", ar: "خذ القياس", fa: "اندازه بگیرید", tr: "Ölçü al", bg: "Вземи мярка", ro: "Ia măsura", pl: "Zdejmij miarę", ku: "Pîvanê bigire"}
+  "Nächste Naht": {uk: "Наступний шов", ar: "الدرزة التالية", fa: "دوخت بعدی", tr: "Sonraki dikiş", bg: "Следващ шев", ro: "Următoarea cusătură", pl: "Następny szew", ku: "Dirûna din"}
+  "In den Spiegel schauen": {uk: "Подивитися в дзеркало", ar: "انظر في المرآة", fa: "در آینه نگاه کنید", tr: "Aynaya bak", bg: "Погледни в огледалото", ro: "Uită-te în oglindă", pl: "Spójrz w lustro", ku: "Li neynikê binêre"}

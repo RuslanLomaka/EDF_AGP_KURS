@@ -1330,8 +1330,8 @@ button.ab-tag:disabled { color: #857c66; background: #e2dac5; text-decoration: l
 .muster td[style*="right"] { white-space: nowrap; font-variant-numeric: tabular-nums; }
 .muster table:has(td[style*="right"]) td:first-child { white-space: normal; }
 /* directing a silent film: one row of buttons per setting, a card like in an old film */
-.abenteuer:is([data-art="regie"], [data-art="kasse"], [data-art="schicht"], [data-art="pfiff"], [data-art="sitzung"], [data-art="brief"], [data-art="tarif"], [data-art="kochen"], [data-art="freigeben"], [data-art="wunsch"], [data-art="schwaerzen"], [data-art="bruecke"]) .ab-welt { cursor: default; touch-action: manipulation; }
-@media (max-width: 49.99rem) and (min-height: 40rem) { .abenteuer:is([data-art="regie"], [data-art="kasse"], [data-art="schicht"], [data-art="pfiff"], [data-art="sitzung"], [data-art="brief"], [data-art="tarif"], [data-art="kochen"], [data-art="freigeben"], [data-art="wunsch"], [data-art="schwaerzen"], [data-art="bruecke"]) .ab-buehne { position: sticky; top: 2.9rem; z-index: 1; } }  /* the actor stays in view while one chooses */
+.abenteuer:is([data-art="regie"], [data-art="kasse"], [data-art="schicht"], [data-art="pfiff"], [data-art="sitzung"], [data-art="brief"], [data-art="tarif"], [data-art="kochen"], [data-art="freigeben"], [data-art="wunsch"], [data-art="schwaerzen"], [data-art="schneidern"], [data-art="bruecke"]) .ab-welt { cursor: default; touch-action: manipulation; }
+@media (max-width: 49.99rem) and (min-height: 40rem) { .abenteuer:is([data-art="regie"], [data-art="kasse"], [data-art="schicht"], [data-art="pfiff"], [data-art="sitzung"], [data-art="brief"], [data-art="tarif"], [data-art="kochen"], [data-art="freigeben"], [data-art="wunsch"], [data-art="schwaerzen"], [data-art="schneidern"], [data-art="bruecke"]) .ab-buehne { position: sticky; top: 2.9rem; z-index: 1; } }  /* the actor stays in view while one chooses */
 .ab-regler { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.6rem), 1fr)); gap: 0.35rem 0.45rem; margin: 0 0 0.8rem; }
 .ab-spiel .ab-reglername { grid-column: 1 / -1; margin: 0; font-weight: 750; }
 .ab-stellung { min-height: 2.75rem; padding: 0.35rem 0.6rem; font: inherit; font-weight: 600; line-height: 1.25; color: var(--fg); background: var(--card); border: 2px solid var(--control); border-radius: 10px; cursor: pointer; }
@@ -1357,6 +1357,16 @@ button.ab-tag:disabled { color: #857c66; background: #e2dac5; text-decoration: l
 .ab-schriftstueck .ab-stellung[aria-pressed="true"] { color: #d5d2df; background: #14111f; border-color: #14111f; text-decoration: line-through; }
 .ab-original { line-height: 1.6; }
 .ab-balken { color: #14111f; background: #14111f; border-radius: 2px; }
+/* the tailor's shop: every line of the advert gets a colour */
+.ab-anzeigenzeile { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.3rem 0.8rem; padding: 0.45rem 0; border-top: 1px solid #ddd6c4; }
+.ab-spiel .ab-anzeigenzeile p { flex: 1 1 12rem; margin: 0; }
+.ab-farben { display: flex; flex: 0 1 auto; gap: 0.3rem; }
+.ab-schriftstueck .ab-farben .ab-stellung { min-width: 4.2rem; text-align: center; text-decoration: none; }
+.ab-schriftstueck .ab-farben .ab-stellung[aria-pressed="true"] { text-decoration: none; }
+.ab-schriftstueck .ab-art-muss[aria-pressed="true"] { color: #ffffff; background: #b3261e; border-color: #7a1712; }
+.ab-schriftstueck .ab-art-kann[aria-pressed="true"] { color: #1b1e2b; background: #ffd34d; border-color: #a87500; }
+.ab-schriftstueck .ab-art-angebot[aria-pressed="true"] { color: #ffffff; background: #1c7a45; border-color: #0f5a30; }
+.ab-schriftstueck ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
 .ab-zutaten { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.4rem 0 0.9rem; }
 .ab-zutaten .ab-stellung { text-align: left; }
 /* pay day: the chest, the card of the person, what somebody wants */

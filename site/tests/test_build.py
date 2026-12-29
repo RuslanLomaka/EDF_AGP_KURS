@@ -104,7 +104,7 @@ class SyntheticSite:
         # minimal assets the layout may reference
         for name in ("style.css", "kern.js", "hinweis.js", "animation.js", "quiz.js", "lektion.js",
                      "vorlesen.js", "stand.js", "suche.js", "uebung.js", "kopieren.js", "abschnitte.js", "karten.js",
-                     "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer-programm.js", "abenteuer-graben.js", "abenteuer-regie.js", "abenteuer-abrechnen.js", "abenteuer-kasse.js", "abenteuer-schicht.js", "abenteuer-pfiff.js", "abenteuer-sitzung.js", "abenteuer-tarif.js", "abenteuer-kochen.js", "abenteuer-freigeben.js", "abenteuer-wunsch.js", "abenteuer-schwaerzen.js", "abenteuer-brief.js", "abenteuer-bruecke.js", "abenteuer.js", "uhr.js", "worttipps.js"):
+                     "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer-programm.js", "abenteuer-graben.js", "abenteuer-regie.js", "abenteuer-abrechnen.js", "abenteuer-kasse.js", "abenteuer-schicht.js", "abenteuer-pfiff.js", "abenteuer-sitzung.js", "abenteuer-tarif.js", "abenteuer-kochen.js", "abenteuer-freigeben.js", "abenteuer-wunsch.js", "abenteuer-schwaerzen.js", "abenteuer-schneidern.js", "abenteuer-brief.js", "abenteuer-bruecke.js", "abenteuer.js", "uhr.js", "worttipps.js"):
             write(self.site / "assets" / name, "/* test */\n")
         write(self.site / "themen.yaml", "- Arbeit & Geld\n- Arbeitsrecht\n- Selbstständigkeit\n")
         write(self.site / "betreiber.yaml",
@@ -1141,6 +1141,28 @@ karten:
             self.assertIn(t, html[html.index("ab-textfassung"):])
         self.site.cleanup()
         for anders in (dict(kulisse="mond"), dict(rechner="tom"), dict(teile=[dict(q, weg=True) for q in runde["teile"]]), dict(antwort=[dict(text="Ja.", grund="Ja.")] * 3), dict(dann=dict(frage="?", wege=["Eins."], darum="."))):
+            self.spiel(szenen=[self.SPIEL["szenen"][0], {**runde, **anders}], team=team)
+            r = self.site.build(False)
+            self.assertNotEqual(r.returncode, 0, anders)
+            self.assertIn("runde", r.stderr + r.stdout)
+            self.site.cleanup()
+
+    def test_74_game_with_a_tailors_shop(self):
+        zeile = lambda text, art: dict(text=text, art=art, grund="Darum.")
+        runde = dict(id="runde", art="schneidern", bei="uwe", uhr="23:00", auftrag="Los.", text="Hm.", tipp="Tipp", merke="Merke", satz="Satz", frage="Fertig.", wirkung=["a", "b", "c"], kulisse="atelier",
+                     wer="ida", auftakt="Auf.", bitte="Bitte.", stelle="Fahrerin bei Rasch", fertig="Aus.",
+                     zeilen=[zeile("Führerschein erforderlich", "muss"), zeile("Deutsch mindestens B1", "muss"), zeile("Englisch von Vorteil", "kann"), zeile("30 Tage Urlaub", "angebot"), zeile("Kaffee", "angebot")],
+                     teile=[dict(wunsch="Fahren", wege=["5 Jahre unfallfrei.", "Gefahren.", "Beste der Welt."], darum="Zahl."), dict(wunsch="Deutsch", wege=["Deutsch B1.", "Gut.", "Perfekt."], darum="Niveau.")])
+        aus = {**self.SPIEL["helden"][0]["aussehen"], "umhang": "#d92d20", "maske": "#2563eb"}
+        team = {"ida": dict(name="Ida", rolle="Heldin", aussehen=aus), "tier": dict(name="Tier", rolle="Eule", aussehen={"wesen": "eule"})}
+        self.spiel(szenen=[self.SPIEL["szenen"][0], runde], team=team)
+        self.site.build(True)
+        html = self.seite("artikel/demo-artikel")
+        self.assertIn("abenteuer-schneidern.js", html)
+        for t in ("Fahrerin bei Rasch: Führerschein erforderlich (Muss)", "Fahren – „5 Jahre unfallfrei“ Zahl."):
+            self.assertIn(t, html[html.index("ab-textfassung"):])
+        self.site.cleanup()
+        for anders in (dict(kulisse="mond"), dict(wer="tier"), dict(zeilen=[zeile("Alles", "muss")] * 5), dict(teile=[dict(wunsch="Fahren", wege=["Eins."], darum=".")] * 2)):
             self.spiel(szenen=[self.SPIEL["szenen"][0], {**runde, **anders}], team=team)
             r = self.site.build(False)
             self.assertNotEqual(r.returncode, 0, anders)

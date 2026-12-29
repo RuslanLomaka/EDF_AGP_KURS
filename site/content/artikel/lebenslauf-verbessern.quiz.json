@@ -1,0 +1,245 @@
+{
+  "title": "Den Lebenslauf verbessern",
+  "questions": [
+    {
+      "question": "Welche Zeile zeigt einen Erfolg und nicht nur eine Aufgabe?",
+      "answers": [
+        {
+          "text": "14 Zimmer pro Schicht gereinigt, in allen Kontrollen gut",
+          "correct": true
+        },
+        {
+          "text": "Zuständig für die Reinigung aller Zimmer auf zwei Etagen",
+          "correct": false
+        },
+        {
+          "text": "Verantwortungsvolle Tätigkeit in der Zimmerreinigung",
+          "correct": false
+        }
+      ],
+      "explanation": "Menge und Ergebnis machen aus der Aufgabe einen Beweis. „Zuständig für“ sagt nur, was man tun sollte.",
+      "sources": [
+        {
+          "title": "Bundesagentur für Arbeit: Bewerbungskompass",
+          "url": "https://www.arbeitsagentur.de/vor-ort/datei/bewerbungskompass_arbeit_ba273273.pdf"
+        }
+      ]
+    },
+    {
+      "question": "Sie wissen nicht mehr genau, wie viele Pakete es pro Tag waren. Was schreiben Sie?",
+      "answers": [
+        {
+          "text": "Eine ehrliche Schätzung mit „rund“ oder „etwa“",
+          "correct": true
+        },
+        {
+          "text": "Lieber gar nichts, denn Zahlen müssen genau stimmen",
+          "correct": false
+        },
+        {
+          "text": "Die Zahl vom besten Tag, denn die stimmt ja auch",
+          "correct": false
+        }
+      ],
+      "explanation": "Schätzen ist erlaubt, wenn es ein normaler Tag war und Sie „rund“ dazuschreiben. Der beste Tag wäre übertrieben.",
+      "sources": [
+        {
+          "title": "Bundesagentur für Arbeit: Bewerbungskompass",
+          "url": "https://www.arbeitsagentur.de/vor-ort/datei/bewerbungskompass_arbeit_ba273273.pdf"
+        }
+      ]
+    },
+    {
+      "question": "Wie erklären Sie eine Lücke am besten?",
+      "answers": [
+        {
+          "text": "Kurz benennen, was war und was Sie heute können",
+          "correct": true
+        },
+        {
+          "text": "Nur Jahre schreiben, damit die Lücke nicht auffällt",
+          "correct": false
+        },
+        {
+          "text": "Den Grund ausführlich erzählen und sich dafür entschuldigen",
+          "correct": false
+        }
+      ],
+      "explanation": "Eine ruhige, ehrliche Zeile reicht. Wer die Monate weglässt, macht die Leserin erst neugierig.",
+      "sources": [
+        {
+          "title": "Bundesagentur für Arbeit: Lebenslauf",
+          "url": "https://www.arbeitsagentur.de/bildung/bewerbung/lebenslauf"
+        }
+      ]
+    },
+    {
+      "question": "In der Anzeige steht: „Staplerschein von Vorteil“. Was heißt das?",
+      "answers": [
+        {
+          "text": "Es ist ein Plus, aber kein Muss.",
+          "correct": true
+        },
+        {
+          "text": "Ohne Staplerschein hat die Bewerbung keinen Sinn.",
+          "correct": false
+        },
+        {
+          "text": "Die Firma bezahlt Ihnen den Staplerschein.",
+          "correct": false
+        }
+      ],
+      "explanation": "„Von Vorteil“ ist ein Kann. Ein Muss erkennt man an Wörtern wie „erforderlich“ oder „zwingend“.",
+      "sources": [
+        {
+          "title": "Bundesagentur für Arbeit: Bewerbungskompass",
+          "url": "https://www.arbeitsagentur.de/vor-ort/datei/bewerbungskompass_arbeit_ba273273.pdf"
+        }
+      ]
+    },
+    {
+      "question": "Sie erfüllen nicht jeden Punkt einer Anzeige. Was ist richtig?",
+      "answers": [
+        {
+          "text": "Viele Personalverantwortliche sagen selbst, dass Anzeigen zu viel verlangen.",
+          "correct": true
+        },
+        {
+          "text": "Eine Bewerbung lohnt sich nur, wenn man wirklich alle Anforderungen erfüllt.",
+          "correct": false
+        },
+        {
+          "text": "Fehlende Punkte erwähnt man erst nach der Probezeit.",
+          "correct": false
+        }
+      ],
+      "explanation": "In einer Umfrage von 2026 sagten das 71 von 100. Fehlt aber etwas, das das Gesetz verlangt, geht es noch nicht.",
+      "sources": [
+        {
+          "title": "Stepstone und HTW Berlin, Oktober 2026",
+          "url": "https://www.onvista.de/news/2026/10-28-anforderungsfalle-bei-der-jobsuche-stellenanzeigen-verlangen-oft-mehr-als-noetig-und-bremsen-bewerbende-aus-0-37-26569283"
+        }
+      ]
+    },
+    {
+      "question": "Wie benutzen Sie Schlüsselwörter richtig?",
+      "answers": [
+        {
+          "text": "Wörter aus der Anzeige nehmen, wenn sie stimmen, und daneben den Beweis",
+          "correct": true
+        },
+        {
+          "text": "Möglichst viele Wörter aus der Anzeige in eine lange Liste kopieren",
+          "correct": false
+        },
+        {
+          "text": "Alle Wörter weiß auf weiß schreiben, damit nur der Computer sie liest",
+          "correct": false
+        }
+      ],
+      "explanation": "Ein Wort ohne Beispiel beweist nichts. Versteckte Wörter findet man, und dann ist das Vertrauen weg.",
+      "sources": [
+        {
+          "title": "IT Brief: Umfrage zu Bewerbungsprogrammen (englisch)",
+          "url": "https://itbrief.co.uk/story/study-reveals-ats-rarely-auto-rejects-cvs-debunks-75-myth"
+        }
+      ]
+    },
+    {
+      "question": "Was haben Studien über Tippfehler im Lebenslauf gezeigt?",
+      "answers": [
+        {
+          "text": "Schon zwei Fehler machen eine Einladung etwas weniger wahrscheinlich.",
+          "correct": true
+        },
+        {
+          "text": "Fehler schaden nur bei Büroberufen, in denen man viel schreibt.",
+          "correct": false
+        },
+        {
+          "text": "Erst ab etwa zehn Fehlern achten Personalfachleute darauf.",
+          "correct": false
+        }
+      ],
+      "explanation": "Zwei Fehler kosteten in der Studie rund 7 Prozentpunkte, fünf Fehler rund 18. Auch bei Arbeit, bei der man wenig schreibt.",
+      "sources": [
+        {
+          "title": "PLOS ONE: Schreibfehler im Lebenslauf (englisch)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10075394/"
+        }
+      ]
+    },
+    {
+      "question": "Viele Bewerbungen kommen heute von einer KI. Womit fallen Sie auf?",
+      "answers": [
+        {
+          "text": "Mit eigenen Zahlen, einer kleinen Geschichte und einem echten Grund",
+          "correct": true
+        },
+        {
+          "text": "Mit besonders glatten Sätzen und möglichst vielen modernen Fachwörtern",
+          "correct": false
+        },
+        {
+          "text": "Mit hundert Bewerbungen auf einmal, denn die Menge macht es",
+          "correct": false
+        }
+      ],
+      "explanation": "In einer Umfrage von 2026 sortieren 41 von 100 Personalverantwortlichen offensichtliche KI-Texte aus. Echte Beispiele kann die KI nicht erfinden.",
+      "sources": [
+        {
+          "title": "kununu: Umfrage unter Personalverantwortlichen 2026",
+          "url": "https://news.kununu.com/ki-bewerbung-41-prozent-der-personaler-sortieren-direkt-aus/"
+        }
+      ]
+    },
+    {
+      "question": "Was gehört in Ihr Karriereprofil für den KI-Assistenten?",
+      "answers": [
+        {
+          "text": "Erfolge, kurze Geschichten, Ihr Schreibstil und Ihre Grenzen",
+          "correct": true
+        },
+        {
+          "text": "Name, Adresse, Telefon und Geburtsdatum, damit der Brief fertig ist",
+          "correct": false
+        },
+        {
+          "text": "Ein fertiges Anschreiben, das für jede Firma passt",
+          "correct": false
+        }
+      ],
+      "explanation": "Kontaktdaten braucht der Assistent nicht. Sie tragen sie am Ende selbst im eigenen Dokument ein.",
+      "sources": [
+        {
+          "title": "Google: Skills in Gemini",
+          "url": "https://support.google.com/gemini/answer/17094296?hl=de"
+        }
+      ]
+    },
+    {
+      "question": "Ihr Assistent hat ein Anschreiben entworfen. Was machen Sie als Nächstes?",
+      "answers": [
+        {
+          "text": "Jeden Satz prüfen, einen Teil selbst ändern und es selbst senden",
+          "correct": true
+        },
+        {
+          "text": "Es sofort abschicken lassen, denn die KI kennt mein Profil ja sehr genau",
+          "correct": false
+        },
+        {
+          "text": "Die KI bitten, noch ein paar gute Erfolge dazuzuschreiben",
+          "correct": false
+        }
+      ],
+      "explanation": "Die KI macht Fehler und war nicht dabei. Unter dem Brief steht Ihr Name, also entscheiden Sie.",
+      "sources": [
+        {
+          "title": "Bundesagentur für Arbeit: Bewerbungskompass",
+          "url": "https://www.arbeitsagentur.de/vor-ort/datei/bewerbungskompass_arbeit_ba273273.pdf"
+        }
+      ]
+    }
+  ]
+}

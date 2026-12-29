@@ -37,12 +37,15 @@ stichwoerter:
   - Spiel
 dateien:
   - datei: materials/lebenslauf/mein-karriereprofil.pdf
+    online: "https://docs.google.com/document/d/1a1QqbMA8d5vZNbzuhcApGo3NtFq7EBOK0VFeE4HPcWE/copy"
     titel: "Vorlage: Mein Karriereprofil"
     text: "Das Dokument für Ihren KI-Assistenten (Abschnitt 10): acht Teile, ohne Namen und Adresse. Am besten gleich online ausfüllen."
   - datei: materials/lebenslauf/meine-erfolge.pdf
+    online: "https://docs.google.com/document/d/1XgldYmOWnXoAx0iGCbkCIDdVAnfnu_rpE8dRKo__PPs/copy"
     titel: "Arbeitsblatt: Meine Erfolge"
     text: "Aus jeder Aufgabe wird ein Beweis: Was habe ich gemacht, wie viel, und was war danach besser?"
   - datei: materials/lebenslauf/anzeigen-check.pdf
+    online: "https://docs.google.com/document/d/1-phHuk6KiwP7hS8an1f5KaJnRlaxVl-uoQOUipFj6go/copy"
     titel: "Arbeitsblatt: Anzeigen-Check"
     text: "Für jede Stelle ein Blatt: Muss, Kann, Ihre Beweise und die wichtigsten Wörter aus der Anzeige."
 kurz: "Aus einem richtigen Lebenslauf wird ein starker: Erfolge statt Aufgaben, Lücken ohne Scham, Stellenanzeigen lesen wie ein Profi und die passenden Schlüsselwörter. Mit 23 fertigen Prompts und einem eigenen KI-Assistenten, der Ihr Karriereprofil kennt."
@@ -467,7 +470,7 @@ Das ist eine gute Nachricht. Fehler kann man finden, auch wenn man noch Deutsch 
 4. **Die „Na und?“-Probe:** Lesen Sie jede Zeile und fragen Sie: „Na und?“ Gibt die Zeile keine Antwort, verbessern oder streichen Sie sie.
 5. **Die Gesprächsprobe:** Können Sie zu jeder Zeile **zwei Sätze erzählen**? Wenn nicht, ist sie zu groß.
 
-Erst dann geht der Lebenslauf los. Wie Sie ihn gut verschicken, steht in der Lektion [Bewerbung per E-Mail](/artikel/bewerbung-per-e-mail/).
+Erst dann geht der Lebenslauf los. Wie Sie ihn gut verschicken, steht in der Lektion [Bewerbung per E-Mail](/edv-kurs/bewerbung-per-e-mail/).
 
 ### Zwei Prompts für die Prüfung {#prompts-pruefung}
 
@@ -651,7 +654,7 @@ im Dezember 2024 standen in unserem Lager 40 Pakete ohne Adresse. Ich habe sie m
 
 Sehen Sie den Unterschied zu „Mit großer Begeisterung“? Die Geschichte stand im Karriereprofil. Der Assistent hat sie gefunden, **erlebt** hat sie Yusuf.
 
-Schreiben Sie ein Anschreiben nur, wenn die Firma es möchte. Sonst reicht oft die kurze E-Mail. Mehr dazu in der Lektion [Bewerbung per E-Mail](/artikel/bewerbung-per-e-mail/).
+Schreiben Sie ein Anschreiben nur, wenn die Firma es möchte. Sonst reicht oft die kurze E-Mail. Mehr dazu in der Lektion [Bewerbung per E-Mail](/edv-kurs/bewerbung-per-e-mail/).
 
 ### Schritt 5: Prüfen, ergänzen, selbst senden {#selbst-senden}
 

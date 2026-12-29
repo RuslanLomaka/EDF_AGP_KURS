@@ -288,6 +288,18 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
       await feld.locator('.ab-weg').filter({ hasText: s.dann.wege[0] }).click();
       await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
     },
+    /** Sorts the first line of the advert wrongly, then chooses the best proof for every demand. */
+    schneidern: async s => {
+      await feld.locator('.ab-aufklappen').click();
+      for (const [i, q] of s.zeilen.entries()) await feld.locator('.ab-anzeigenzeile').nth(i).locator('.ab-art-' + (i ? q.art : q.art === 'muss' ? 'kann' : 'muss')).click();
+      await feld.locator('.ab-sortiert').click();
+      await feld.locator('.ab-naechste').click();
+      for (const q of s.teile) {
+        await feld.locator('.ab-weg').filter({ hasText: q.wege[0] }).click();
+        await feld.locator('.ab-naechste').click();
+      }
+      await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
+    },
     /** One wish without its first good sentence, then the right wish; finds everything the genie made up. */
     wunsch: async s => {
       await feld.locator('.ab-aufklappen').click();
