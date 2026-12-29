@@ -1,0 +1,355 @@
+# The game "Der Olymp macht zu" in the lesson selbststaendig-werden: the Greek gods lose their jobs and start small firms; the learner advises them.
+# Main kind of play: the slip with six stations (art: laufzettel, assets/abenteuer-laufzettel.js): which offices does each founder really need?
+# All firms and offices are invented. Translations of auftrag, merke and satz: selbststaendig-werden.sprachen.yaml.
+titel: "Der Olymp macht zu"
+einleitung: "Der Olymp schließt. Es gibt zu wenig Gewitter-Aufträge und zu viele Stufen. Jetzt müssen die Götter arbeiten, und sie wollen alle ihr eigener Chef sein. Das waren sie schließlich schon immer. Sie arbeiten im Gründerzentrum „Wolke 7“ und haben heute Ihren ersten Tag. Zeigen Sie jedem den richtigen Weg durch die Ämter."
+ende:
+  titel: "Alle Götter haben jetzt eine Steuernummer."
+  ort: "auf dem Olymp und in der Stadt"
+  alle: "Sie haben alles entdeckt. Athene sagt: Sie dürfen den Kurs jetzt selbst geben."
+  spaeter: "Ein Jahr später …"
+  epilog:
+    - {szene: wolke, gut: "Hermes liefert jetzt in der ganzen Stadt. Auf jedem Paket steht: „Nicht werfen, fliegt von allein.“", sonst: "Hermes hat seine Firma aus Versehen bei der Handwerkskammer angemeldet. Dort bekommt er jetzt jeden Monat eine Zeitung über Dachziegel."}
+    - {szene: blitz, gut: "Zeus und Frau Krüger haben 40 Häuser mit Strom versorgt. Er macht den Donner, sie macht den Rest.", sonst: "Zeus hat ein Haus angeschlossen, bevor er eingetragen war. Das Haus leuchtet jetzt. Das ganze Haus, auch von außen."}
+    - {szene: sisyphos, gut: "Sisyphos ist jetzt fest angestellt, mit 30 Tagen Urlaub. Der Stein liegt im Urlaub einfach unten.", sonst: "Sisyphos schiebt noch immer auf Rechnung. Die Rechnung rollt auch jedes Mal zurück."}
+    - {szene: fest, gut: "Bei Medusa muss man für einen Termin drei Monate warten. Das liegt am Haarschnitt und an den Schlangen vor der Tür. An beiden Arten.", sonst: "Medusa hat zuerst aufgemacht und danach nach Fördergeld gefragt. Der Brief vom Amt war kurz. Sie hat ihn lange angesehen. Er ist jetzt aus Stein."}
+    - {aufgaben: 3, gut: "Der Minotaurus hat aus dem Labyrinth ein Hotel gemacht. Alle Gäste bleiben sehr lange.", sonst: "Auf dem Olymp steht jetzt ein Schild: „Zu vermieten. Viel Himmel, kein Parkplatz.“"}
+stufen:
+  - {ab: 0, name: "Wolken-Praktikum", text: "Drei Götter stehen noch vor dem falschen Amt. Lesen Sie die Abschnitte 2 bis 5 noch einmal und spielen Sie noch eine Runde."}
+  - {ab: 8, name: "Beraterin oder Berater auf Probe", text: "Der Weg stimmt oft schon. Achten Sie auf Handwerk mit Meisterpflicht und auf freie Berufe."}
+  - {ab: 13, name: "Beraterin oder Berater von Wolke 7", text: "Zu Ihnen kommen sogar Götter mit Fragen. Und sie hören zu. Das ist neu."}
+  - {ab: 17, name: "Orakel der Ämter", text: "Sie wissen, wer wohin muss, bevor jemand fragt. In Griechenland bekommt man dafür einen Tempel."}
+helden:
+  - {name: "Nadia Haddad", vorname: "Nadia", anrede: "Frau Haddad", aussehen: {haut: "#d9a47c", haar: "#2b1f1a", frisur: tuch, hemd: "#0f766e", hose: "#334155"}}
+  - {name: "Bogdan Ionescu", vorname: "Bogdan", anrede: "Herr Ionescu", aussehen: {haut: "#efc6a4", haar: "#4a3424", frisur: kurz, brille: true, hemd: "#c2410c", hose: "#374151"}}
+  - {name: "Ingrid Petersen", vorname: "Ingrid", anrede: "Frau Petersen", aussehen: {haut: "#f6d9c4", haar: "#d8dbe2", frisur: kurz, hemd: "#7c3aed", hose: "#475569"}}
+  - {name: "Kofi Mensah", vorname: "Kofi", anrede: "Herr Mensah", aussehen: {haut: "#6f452d", haar: "#1b1720", frisur: kurz, bart: true, hemd: "#2563eb", hose: "#39406b"}}
+team:
+  hermes: {name: "Hermes", rolle: "Bote der Götter, aus Griechenland", aussehen: {haut: "#eec09a", haar: "#a8642c", frisur: locken, hut: helm, hutfarbe: "#ffd34d", hemd: "#f3efe6", hose: "#c98a12"}}
+  athene: {name: "Athene", rolle: "Göttin der Weisheit, aus Griechenland", aussehen: {haut: "#e8bc96", haar: "#3a2a20", frisur: dutt, brille: true, hemd: "#8fa7d8", hose: "#5a6078"}}
+  zeus: {name: "Zeus", rolle: "Chef vom Olymp, bis gestern", aussehen: {haut: "#efc6a4", haar: "#e5e7eb", frisur: lang, bart: true, hut: krone, hemd: "#ffffff", hose: "#d4a72c"}}
+  herkules: {name: "Herkules", rolle: "Halbgott, sehr stark", aussehen: {haut: "#d9a07a", haar: "#5a3420", frisur: locken, bart: true, hemd: "#a8642c", hose: "#7b4a2a"}}
+  hades: {name: "Hades", rolle: "Chef der Unterwelt", aussehen: {haut: "#d5d0dc", haar: "#241c33", frisur: lang, bart: true, hemd: "#3f3357", hose: "#241c33"}}
+  medusa: {name: "Medusa", rolle: "Friseurmeisterin mit Schlangen", aussehen: {haut: "#cfe0b0", haar: "#3f8a3a", frisur: locken, brille: true, hemd: "#be185d", hose: "#4b2142"}}
+  seschat: {name: "Seschat", rolle: "Göttin der Schrift, aus Ägypten", aussehen: {haut: "#b97f55", haar: "#1b1720", frisur: lang, hut: pharao, hemd: "#e0b040", hose: "#1f6f8b"}}
+  dionysos: {name: "Dionysos", rolle: "Gott des Weins, aus Griechenland", aussehen: {haut: "#f0b9a0", haar: "#6d2a4a", frisur: locken, bart: true, hemd: "#7c3aed", hose: "#4f7a34"}}
+orte:
+  olymp:
+    titel: "Der Olymp"
+    wann: "Montag, 8 Uhr, letzter Arbeitstag"
+    start: [3, 8]
+    farben: {mauer: "#d8d0c0", fassade: "#e6dfcf"}
+    karte:
+      - "8888888888888888888888"
+      - "8888XXXXXXXXXX88888888"
+      - "8888XXXXXXXXXX88888888"
+      - "8888ZZZZddZZZZ99888888"
+      - "8899999999999999998888"
+      - "8Ю9999999999999999Ю988"
+      - "8999999999999999999988"
+      - "8999Д99999999999999988"
+      - "8999999999999999O99988"
+      - "8899999999999999OO9888"
+      - "8888899999999999988888"
+      - "8888888888888888888888"
+  zentrum:
+    titel: "Gründerzentrum „Wolke 7“"
+    wann: "10 Uhr, siebter Stock, kein Aufzug"
+    start: [9, 9]
+    farben: {wand: "#f0d9a8", mauer: "#6b4f3a", boden: "#c9b79a"}
+    karte:
+      - "####################"
+      - "#WFWWNWUWWWWWxWWFWW#"
+      - "#RR...........C...P#"
+      - "#..................#"
+      - "#...........MM.....#"
+      - "#..tt..............#"
+      - "#..SS..............#"
+      - "#..................#"
+      - "#P.............O.Д.#"
+      - "#..................#"
+      - "#########DD#########"
+  strasse:
+    titel: "Die Gründerstraße"
+    wann: "14 Uhr, sechs Ämter in einer Reihe"
+    jahreszeit: fruehling
+    start: [1, 6]
+    farben: {mauer: "#c98a6a", fassade: "#e3c39a", dach: "#a5533c"}
+    tiere:
+      - {art: katze, von: [3, 8], bis: [10, 8], name: "Eine Katze", text: "Sie arbeitet auch selbstständig. Ihr Angebot: nichts. Ihre Kunden sind sehr zufrieden."}
+    karte:
+      - "XXXXXXXXXXXXXXXXXXXXXX"
+      - "XXXXXXXXXXXXXXXXXXXXXX"
+      - "EfEdfEEfEdfEEfEdfEEfEE"
+      - "pppppppppppppppppppppp"
+      - "pLppppppppppppppppppLp"
+      - "pppppppppppppppppppppp"
+      - "pppppppppppppppppppppp"
+      - "ggAggggggggAgggggggAgg"
+      - "ggggggggggggggiggggggg"
+      - "gggЮggggggggggggg@gggg"
+      - "jjjjjjjjgggjjjjjjjjjjj"
+  fest:
+    titel: "Das Eröffnungsfest"
+    wann: "19 Uhr, alle Läden machen heute auf"
+    licht: abend
+    wetter: konfetti
+    start: [2, 8]
+    farben: {mauer: "#8a5a78", fassade: "#b98aa8", dach: "#6d3a5a"}
+    karte:
+      - "XXXXXXXXXXXXXXXXXXXXXX"
+      - "XXXXXXXXXXXXXXXXXXXXXX"
+      - "EfdfEEfdfEEfdfEEfdfEEE"
+      - "pppppppppppppppppppppp"
+      - "pLppppΣpppppppΣppppppL"
+      - "pppppppppppppppppppppp"
+      - "ppДДpppttppppppppppДpp"
+      - "pppppppSSppppppppppppp"
+      - "pppppppppppppppppppppp"
+      - "gggAggggggggggggggAggg"
+      - "jjjjjjjjjjjjjjjjjjjjjj"
+personen:
+  - {id: hera, name: "Hera", rolle: "Personalchefin vom Olymp", ort: olymp, steht: [9, 4], treff: [9, 5], blick: links, aussehen: {haut: "#f0c4a2", haar: "#6b3a22", frisur: dutt, hut: krone, hemd: "#7c3aed", hose: "#4c1d95"}, nebenbei: ["„3000 Jahre ohne Krankheitstag“, sagt Hera. „Unsterblich sein hilft.“", "„Ich räume mein Büro auf“, sagt Hera. „Es ist ein Tempel. Das dauert.“"]}
+  - {id: hermes, name: "Hermes", rolle: "Bote der Götter", ort: olymp, steht: [14, 7], treff: [13, 7], blick: links, aussehen: {haut: "#eec09a", haar: "#a8642c", frisur: locken, hut: helm, hutfarbe: "#ffd34d", hemd: "#f3efe6", hose: "#c98a12"}, nebenbei: ["„Meine Schuhe haben Flügel“, sagt Hermes. „Beim Schuhmacher kostet das extra.“", "„Ich bin schon da“, sagt Hermes. „Eigentlich bin ich schon wieder weg.“"]}
+  - {id: ikarus, name: "Ikarus", rolle: "will Rundflüge anbieten", ort: olymp, steht: [6, 9], treff: [7, 9], blick: rechts, aussehen: {haut: "#e8bc96", haar: "#d9a441", frisur: kurz, hemd: "#f97316", hose: "#8a5a2b"}, nebenbei: ["„Letztes Mal war es ein Problem mit dem Material“, sagt Ikarus. „Wachs. Nie wieder Wachs.“", "„Mein Vater sagt: nicht zu hoch, nicht zu tief“, sagt Ikarus. „Mein Vater hat keine Träume.“"]}
+  - {id: hephaistos, name: "Hephaistos", rolle: "Hausmeister, früher Gott der Schmiede", ort: zentrum, steht: [12, 3], treff: [13, 3], blick: rechts, aussehen: {haut: "#c98f6a", haar: "#3a2a20", frisur: glatze, bart: true, hemd: "#57534e", hose: "#292524"}, nebenbei: ["„Früher habe ich Blitze gebaut“, sagt Hephaistos. „Heute baue ich Regale. Regale beschweren sich weniger.“", "„Der Kopierer hat eine Seele“, sagt Hephaistos. „Eine schlechte.“"]}
+  - {id: apollon, name: "Apollon", rolle: "Gott der Musik", ort: zentrum, steht: [5, 7], treff: [6, 7], blick: rechts, aussehen: {haut: "#f3cdb4", haar: "#e0b040", frisur: lang, hemd: "#fde68a", hose: "#b45309"}, nebenbei: ["„Ich habe die Musik erfunden“, sagt Apollon. „Die Warteschleife am Telefon war ich nicht.“", "„Ich brauche ein Klavier, eine Bühne und einen Ventilator für die Haare“, sagt Apollon."]}
+  - {id: zeus, name: "Zeus", rolle: "Chef vom Olymp, bis gestern", ort: strasse, steht: [7, 5], treff: [6, 5], blick: links, aussehen: {haut: "#efc6a4", haar: "#e5e7eb", frisur: lang, bart: true, hut: krone, hemd: "#ffffff", hose: "#d4a72c"}, nebenbei: ["„Man hat mich gebeten, eine Nummer zu ziehen“, sagt Zeus. „MICH. Es war die 412.“", "„Ich kann auch leise“, sagt Zeus. Drei Fenster gehen kaputt."]}
+  - {id: sisyphos, name: "Sisyphos", rolle: "schiebt einen Stein", ort: strasse, steht: [16, 9], treff: [16, 8], blick: rechts, aussehen: {haut: "#d9a07a", haar: "#6b5a4a", frisur: kurz, bart: true, hemd: "#9ca3af", hose: "#57534e"}, nebenbei: ["„Heute läuft es gut“, sagt Sisyphos. Der Stein rollt an Ihnen vorbei.", "„Ich habe einen sicheren Arbeitsplatz“, sagt Sisyphos. „Die Arbeit geht wirklich nie aus.“"]}
+  - {id: persephone, name: "Persephone", rolle: "sechs Monate Frühling, sechs Monate Unterwelt", ort: strasse, steht: [18, 5], treff: [17, 5], blick: links, aussehen: {haut: "#f6d9c4", haar: "#c0562f", frisur: lang, hemd: "#ec6ba6", hose: "#4f9a42"}, nebenbei: ["„Im Winter wohne ich bei Hades“, sagt Persephone. „Ruhige Lage, schlechtes Internet.“", "„Meine Mutter ruft jeden Tag an“, sagt Persephone. „Sie ist die Göttin der Ernte. Sie fragt immer, ob ich genug esse.“"]}
+  - {id: medusa, name: "Medusa", rolle: "Friseurmeisterin mit Schlangen", ort: fest, steht: [12, 5], treff: [11, 5], blick: links, aussehen: {haut: "#cfe0b0", haar: "#3f8a3a", frisur: locken, brille: true, hemd: "#be185d", hose: "#4b2142"}, nebenbei: ["„Schauen Sie bitte nur in den Spiegel“, sagt Medusa. „Das ist besser für uns beide.“", "„Waschen, schneiden, füttern“, sagt Medusa. „Bei mir sind das drei Preise.“"]}
+  - {id: minotaurus, name: "Der Minotaurus", rolle: "wohnt in einem Labyrinth", ort: fest, steht: [17, 7], treff: [16, 7], blick: links, aussehen: {haut: "#8a5a3a", haar: "#3a2418", frisur: locken, bart: true, hut: helm, hutfarbe: "#e8dcc0", hemd: "#6b4327", hose: "#3a2a20"}, nebenbei: ["„Ich bin wegen der Musik hier“, sagt der Minotaurus. „Eigentlich wollte ich zum Bäcker. Vor drei Jahren.“", "„Links, rechts, links, links“, murmelt der Minotaurus. „Oder war das die Telefonnummer?“"]}
+nebenaufgaben:
+  - id: schluessel
+    von: hera
+    titel: "Der Schlüssel zum Olymp"
+    bitte: "„Ich kann nicht abschließen“, sagt Hera. „Zeus hatte den Schlüssel. Er sagt, er hat ihn sicher weggelegt. Das sagt er seit dem Trojanischen Krieg.“"
+    wartet: "„Zeus legt immer alles rechts auf die Wolke“, sagt Hera. „Ganz an den Rand. Unten beschweren sie sich schon.“"
+    ding: "Ein goldener Schlüssel"
+    bild: schluessel
+    bei: [18, 7]
+    fund: "Am Rand der Wolke liegt ein goldener Schlüssel. Daran hängt ein Zettel: „Himmel, Vordertür“. Bringen Sie ihn Hera."
+    dank: "„Danke“, sagt Hera und schließt den Himmel ab. Dann schließt sie noch einmal auf. Jemand hatte seine Harfe vergessen."
+  - id: glocke
+    von: apollon
+    titel: "Der fehlende Ton"
+    bitte: "„In meinem Lied fehlt ein Ton“, sagt Apollon. „Es ist ein Pling. Ich hatte hier eine Glocke. Ohne Pling ist es nur ein halbes Meisterwerk.“"
+    wartet: "„Ich habe die Glocke beim Kopierer zuletzt gehört“, sagt Apollon. „Er hat ein sehr trauriges Pling gemacht.“"
+    ding: "Eine kleine Glocke"
+    bild: glocke
+    bei: [16, 3]
+    fund: "Neben dem Kopierer liegt eine kleine Glocke. Sie macht: Pling. Bringen Sie sie Apollon."
+    dank: "Apollon läutet und weint. „Genau dieses Pling“, sagt er. Der Kopierer macht auch Pling. Es ist sehr schön."
+  - id: laterne
+    von: persephone
+    an: minotaurus
+    titel: "Licht für das Labyrinth"
+    bitte: "„Diese Laterne ist für den Minotaurus“, sagt Persephone. „Er sucht seit drei Jahren den Ausgang. Er kommt heute Abend zum Fest, wenn er ihn findet. Geben Sie sie ihm?“"
+    wartet: "„Der Minotaurus ist auf dem Eröffnungsfest“, sagt Persephone. „Sie erkennen ihn sofort. Er steht vor einer Wand.“"
+    ding: "Eine Laterne aus der Unterwelt"
+    bild: laterne
+    dank: "Der Minotaurus macht die Laterne an. „Oh“, sagt er. „Da ist ja eine Tür.“ Er ist kurz sehr still."
+entdeckungen:
+  - {ort: olymp, bei: [1, 5], name: "Die linke Statue", text: "Es ist Zeus. Auf dem Schild steht: „Größe nicht original. Er wollte es so.“"}
+  - {ort: olymp, bei: [4, 7], name: "Eine alte Vase", text: "Darauf ist ein Mann mit einem Paket. Darunter steht: „Sie waren nicht zu Hause.“ Das war vor 2500 Jahren."}
+  - {ort: olymp, bei: [16, 8], name: "Umzugskartons", text: "Auf einem Karton steht: „Donner, zerbrechlich“. Es klappert."}
+  - {ort: zentrum, bei: [5, 1], name: "Das Brett", text: "„Suche Nachfolger für Himmel tragen. Vollzeit. Gute Schultern nötig. Atlas.“"}
+  - {ort: zentrum, bei: [14, 2], name: "Der Kopierer", text: "Papierstau. Jemand wollte eine Steintafel kopieren. Beidseitig."}
+  - {ort: strasse, bei: [3, 9], name: "Die Statue im Park", text: "Eine Taube sitzt darauf. Sie sitzt dort seit elf Jahren und zahlt keine Miete."}
+  - {ort: strasse, bei: [14, 8], name: "Die Bank", text: "Auf der Bank liegt ein Formular. Jemand hat bei Beruf „Gott“ geschrieben und bei Berufserfahrung „ja“."}
+  - {ort: fest, bei: [2, 6], name: "Zwei Weinkrüge", text: "Auf dem ersten steht „Probe“. Auf dem zweiten steht „Probe von der Probe“."}
+  - {ort: fest, bei: [7, 6], name: "Das Buffet", text: "Es gibt Oliven, Käse und ein Schild: „Goldene Äpfel nur für die Schönste.“ Niemand traut sich."}
+szenen:
+  - id: abschied
+    bei: hera
+    uhr: "8:00"
+    auftrag: "Vor dem Tempel steht Hera mit einer Liste. Alle Götter bekommen heute ihre Papiere. Gehen Sie zu ihr."
+    text: "„Der Olymp macht zu“, sagt Hera. „Ab morgen wollen alle selbstständig sein. Mein Mann glaubt: Dann bekommt er jeden Monat Lohn, nur ohne Chef. Sagen Sie ihm bitte, was selbstständig wirklich heißt.“"
+    antworten:
+      - {punkte: 1, text: "Selbstständig heißt: Man hat keinen Chef und immer frei.", wirkung: "„Keinen Chef, das stimmt“, sagt Hera. „Aber frei? Der Nächste, der das glaubt, ist Dionysos.“ Hinter dem Tempel klirrt ein Glas."}
+      - {punkte: 2, text: "Man arbeitet auf eigene Rechnung und trägt das Risiko selbst.", wirkung: "„Kein Kunde, kein Geld“, sagt Hera langsam. Hinter ihr wird es dunkel. Zeus hat zugehört."}
+      - {punkte: 0, text: "Der Staat zahlt den Lohn, bis genug Kunden da sind.", wirkung: "Hera schreibt es auf. Drei Götter kündigen sofort noch einmal, zur Sicherheit."}
+    tipp: "Selbstständige bekommen keinen festen Lohn. Lesen Sie Abschnitt 1."
+    merke: "Selbstständige arbeiten auf eigene Rechnung. Sie tragen das Risiko und kümmern sich selbst um Steuern und Versicherungen."
+    satz: "Ich arbeite auf eigene Rechnung."
+  - id: wolke
+    bei: hermes
+    uhr: "8:30"
+    auftrag: "Hermes läuft auf der Stelle. Er kann nicht anders. Gehen Sie zu ihm, er ist der erste Kunde."
+    text: "„Schnell, ich will heute noch gründen!“, ruft Hermes. „Unten in der Stadt gibt es sechs Stationen. Muss ich wirklich zu allen sechs? Dann bin ich ja erst in vier Minuten fertig!“"
+    art: laufzettel
+    frage: "Welche Stationen sind nötig? Tippen Sie alle an, aber keine zu viel."
+    kulisse: wolken
+    auftakt: "Jeder Gründer bekommt von Ihnen einen Laufzettel. Darauf steht: Welche Stationen sind für diese Person nötig? Zu viel ist genauso falsch wie zu wenig. Zum Üben kommen zuerst zwei leichte Fälle."
+    gruender:
+      - wer: hermes
+        sagt: "„Ich liefere Pakete mit dem Fahrrad“, sagt Hermes. „Meine Schuhe fliegen zwar, aber dafür gibt es noch keinen Radweg. Ich komme aus Griechenland, und Fördergeld brauche ich nicht.“"
+        braucht: [gewerbeamt, finanzamt]
+        warum: {gewerbeamt: "Ein Lieferdienst ist ein Gewerbe.", finanzamt: "Es schickt ihm eine Steuernummer.", auslaenderbehoerde: "Griechenland ist in der EU. EU-Bürger dürfen ohne besondere Erlaubnis selbstständig arbeiten.", erlaubnis: "Für Pakete auf dem Fahrrad braucht man keine besondere Erlaubnis.", handwerksrolle: "Pakete bringen ist kein Handwerk."}
+        danach: "Hermes ist schon wieder da. Er hat den Weg zweimal gemacht, weil es so schön war."
+      - wer: athene
+        sagt: "„Ich gebe Unterricht: Deutsch, Mathematik und kluge Entscheidungen“, sagt Athene. „Als freie Lehrerin, in verschiedenen Schulen. Kunden habe ich schon, Geld auch.“"
+        braucht: [finanzamt]
+        warum: {finanzamt: "Bei freien Berufen ist es die erste Station.", gewerbeamt: "Unterrichten ist ein freier Beruf. Eine Anmeldung beim Gewerbeamt braucht sie nicht.", erlaubnis: "Für ihre Kurse braucht sie hier keine Erlaubnis für ein Gewerbe."}
+        danach: "Athene geht direkt zum Finanzamt. Sie korrigiert dort zuerst das Formular."
+    fertig: "Hermes hat seine erste Sendung: Er bringt Athene ihre Steuernummer. Sie wohnt drei Wolken weiter."
+    wirkung:
+      - "Hermes war überall, auch beim Zahnarzt. „Der war sehr nett“, sagt er."
+      - "Fast alles richtig. Nur eine Station hat sich gewundert, wer da so schnell vorbeigelaufen ist."
+      - "„Zwei Stationen, zehn Sekunden“, sagt Hermes. „Sie sind gut. Haben Sie auch Flügel?“"
+    tipp: "Handel, Verkehr und Gastronomie sind Gewerbe. Unterricht ist ein freier Beruf. Lesen Sie Abschnitt 2."
+    merke: "Ein Gewerbe geht zum Gewerbeamt und zum Finanzamt. Ein freier Beruf geht nur zum Finanzamt."
+    satz: "Ich möchte ein Gewerbe anmelden."
+  - id: plan
+    bei: ikarus
+    uhr: "9:30"
+    auftrag: "Am Rand der Wolke steht Ikarus mit neuen Flügeln und sehr viel Papier. Der Wind wartet schon. Helfen Sie ihm."
+    text: "„Ich mache Rundflüge!“, sagt Ikarus. „Die IHK sagt, ich brauche zuerst einen Businessplan. Ich habe alles aufgeschrieben, was mir eingefallen ist. Dann kam der Wind.“ Ein Blatt fliegt vorbei. Darauf ist eine Sonne mit einem bösen Gesicht."
+    art: fangen
+    frage: "Fangen Sie nur, was in einen Businessplan gehört."
+    bild: brief
+    faellt:
+      - {text: "mein Angebot", gut: true}
+      - {text: "meine Kunden", gut: true}
+      - {text: "die Kosten", gut: true}
+      - {text: "die Einnahmen", gut: true}
+      - {text: "die Konkurrenz", gut: true}
+      - {text: "die Werbung", gut: true}
+      - {text: "das Startgeld", gut: true}
+      - {text: "die Risiken", gut: true}
+      - {text: "mein Horoskop"}
+      - {text: "Lieblingsfarbe"}
+      - {text: "Fotos vom Hund"}
+      - {text: "Papas Meinung"}
+      - {text: "Urlaubsfotos"}
+      - {text: "mein Traum"}
+    wirkung:
+      - "Der Plan ist sehr persönlich geworden. Die Bank kennt jetzt den Hund. Geld gibt es keines, aber Grüße an den Hund."
+      - "Ein guter Plan. Nur auf Seite 3 steht das Horoskop. Es sagt: Vorsicht mit der Sonne."
+      - "Bei „Risiken“ schreibt Ikarus sehr lange. Dann bestellt er Sonnencreme und einen Fallschirm."
+    tipp: "Der Businessplan zeigt: Was biete ich an? Wer kauft es? Was kostet es, was bringt es? Lesen Sie Abschnitt 6."
+    merke: "In den Businessplan gehören Angebot, Kunden, Konkurrenz, Kosten, Einnahmen und auch die Risiken."
+    satz: "Könnten Sie bitte meinen Businessplan prüfen?"
+  - id: sicherung
+    bei: hephaistos
+    uhr: "10:30"
+    auftrag: "Im Gründerzentrum ist es dunkel. Hephaistos, der Hausmeister, steht vor dem Sicherungskasten. Gehen Sie zu ihm."
+    text: "„Zeus wollte nur sein Handy laden“, sagt Hephaistos. „Jetzt ist der ganze siebte Stock ohne Strom. Und die Kabel haben Schilder mit Amtsdeutsch. Schmieden kann ich. Aber wer schreibt denn solche Wörter auf ein Kabel?“"
+    art: verbinden
+    frage: "Was gehört zusammen? Verbinden Sie die Paare."
+    paare:
+      - ["Gewerbeamt", "hier meldet man einen Imbiss an"]
+      - ["Handwerksrolle", "Liste der Betriebe, die einen Meister brauchen"]
+      - ["Gründungszuschuss", "Geld von der Agentur für Arbeit"]
+      - ["Einstiegsgeld", "Geld vom Jobcenter"]
+      - ["Hausbank", "hier beantragt man den KfW-Kredit"]
+    fertig: "Es wird hell. Im Zimmer stehen elf Götter und ein Pferd mit Flügeln. Sie waren die ganze Zeit sehr leise."
+    wirkung:
+      - "Das Licht ist an, aber nur in der Unterwelt. Hades ruft an und bittet um einen Vorhang."
+      - "Fast alle Lampen leuchten. Eine blinkt. Der Kopierer blinkt zurück. Es ist der Anfang von etwas."
+      - "Alles leuchtet. „Saubere Arbeit“, sagt Hephaistos. Das hat er zuletzt zu einem Vulkan gesagt."
+    tipp: "Von wem kommt welches Geld, und wer führt welche Liste? Lesen Sie die Abschnitte 5 und 7."
+    merke: "Gründungszuschuss: Agentur für Arbeit. Einstiegsgeld: Jobcenter. KfW-Kredit: über die Hausbank."
+    satz: "Welche Förderung passt zu meiner Situation?"
+  - id: musik
+    bei: apollon
+    uhr: "11:30"
+    auftrag: "Zwischen zwei Regalen übt Apollon ein Lied über sich selbst. Warten Sie auf eine Pause. Oder gehen Sie einfach hin."
+    text: "„Ich singe auf Hochzeiten, und ich verkaufe T-Shirts mit meinem Gesicht“, sagt Apollon. „Singen ist Kunst, also ein freier Beruf. Dann schreibe ich einfach überall ‚Künstler‘ hin, auch für die T-Shirts. Richtig?“"
+    antworten:
+      - {punkte: 0, text: "Ja. Wer sich Künstler nennt, ist einer.", wirkung: "Am nächsten Tag nennen sich alle Künstler. Sogar der Kopierer. Das Finanzamt hat viele Fragen."}
+      - {punkte: 2, text: "Vorsicht, T-Shirts sind Handel. Fragen Sie vorher beim Finanzamt.", wirkung: "„Dann bin ich ja zwei!“, ruft Apollon. „Ein Künstler und ein Laden!“ Er schreibt sofort ein Duett."}
+      - {punkte: 1, text: "Nein, als Sänger brauchen Sie immer ein Gewerbe.", wirkung: "„Kunst ein Gewerbe?“ Apollon muss sich setzen. Beim Gesang hatte er recht. Bei den T-Shirts nicht."}
+    tipp: "Kunst kann ein freier Beruf sein, Verkaufen ist ein Gewerbe. Und nicht Sie entscheiden das. Lesen Sie Abschnitt 2."
+    merke: "Ob freier Beruf oder Gewerbe: Das entscheiden die Ämter. Man kann auch beides haben. Fragen Sie vor dem Start."
+    satz: "Ist meine Tätigkeit ein freier Beruf oder ein Gewerbe?"
+  - id: blitz
+    bei: zeus
+    uhr: "14:00"
+    auftrag: "In der Gründerstraße steht Zeus und hält eine Wartenummer in der Hand. Sie raucht ein bisschen. Gehen Sie vorsichtig zu ihm."
+    text: "„Ich habe die Menschen gerettet, und jetzt soll ich einen Antrag ausfüllen?“, donnert Zeus. Es beginnt zu regnen. Es hört wieder auf. „Verzeihung. Das passiert, wenn ich Formulare sehe. Meine Familie ist auch da. Alle haben Ideen. Leider.“"
+    art: laufzettel
+    frage: "Welche Stationen sind nötig? Tippen Sie alle an, aber keine zu viel."
+    kulisse: strasse
+    auftakt: "Jetzt wird es schwerer. Drei Ideen, und jede klingt nach Handwerk oder nach Gefahr. Überlegen Sie genau: Gilt die Meisterpflicht? Braucht man eine Erlaubnis?"
+    gruender:
+      - wer: zeus
+        sagt: "„Blitze sind meine Welt!“, sagt Zeus. „Ich mache einen Elektrobetrieb auf und lege Leitungen in Häusern. Einen Meisterbrief habe ich nicht. Aber ich habe Frau Krüger eingestellt. Sie ist Elektromeisterin und leitet die Arbeit.“"
+        braucht: [handwerksrolle, gewerbeamt, finanzamt]
+        warum: {handwerksrolle: "Für Elektrotechnik gilt die Meisterpflicht. Der Betrieb muss eingetragen sein. Mit Frau Krüger als Leiterin geht das auch ohne eigenen Meisterbrief.", gewerbeamt: "Auch Handwerk ist ein Gewerbe.", erlaubnis: "Hier ist die Handwerksrolle der richtige Weg, keine extra Erlaubnis.", auslaenderbehoerde: "Zeus kommt aus Griechenland, also aus der EU."}
+        danach: "Zeus hält die Tür auf. Für Frau Krüger. Sie ist nur 1,58 Meter groß, aber sie weiß, wo die Sicherung ist."
+      - wer: herkules
+        sagt: "„Ich putze Büros“, sagt Herkules. „Früher habe ich einen Stall mit 3000 Rindern geputzt, an einem Tag. Seitdem finde ich Teeküchen schön. Ich habe keinen Meisterbrief, nur Arme.“"
+        braucht: [gewerbeamt, finanzamt]
+        warum: {gewerbeamt: "Ein Reinigungsservice ist ein Gewerbe.", handwerksrolle: "Gebäudereiniger ist ein Handwerk ohne Meisterpflicht. Er meldet sich bei der Handwerkskammer, aber die Handwerksrolle ist nicht nötig.", erlaubnis: "Zum Putzen braucht er keine Erlaubnis."}
+        danach: "Herkules trägt den Laufzettel zum Gewerbeamt. Und das Gewerbeamt ein Stück nach links, da war es staubig."
+      - wer: hades
+        sagt: "„Ich bewache seit 3000 Jahren eine Tür“, sagt Hades. „Raus ist fast niemand gekommen. Jetzt gründe ich eine Sicherheitsfirma. Mein Hund macht mit. Er hat drei Köpfe, das spart Personal.“"
+        braucht: [erlaubnis, gewerbeamt, finanzamt]
+        warum: {erlaubnis: "Für einen Bewachungsdienst braucht man eine Erlaubnis, eine Prüfung bei der IHK und eine Haftpflichtversicherung.", gewerbeamt: "Bewachung ist ein Gewerbe.", handwerksrolle: "Bewachen ist kein Handwerk."}
+        danach: "Hades lernt für die Prüfung. Der Hund lernt mit. Ein Kopf liest, zwei schlafen."
+    fertig: "Vor dem Gewerbeamt gibt es jetzt eine Schlange: Zeus, Herkules, Hades, ein Hund. Alle haben eine Nummer. Es ist sehr friedlich."
+    wirkung:
+      - "Zeus hat Steckdosen angemeldet, Hades eine Putzfirma und Herkules den Hund. Morgen fangen alle noch einmal an."
+      - "Fast alle sind richtig angekommen. Nur der Hund hat jetzt drei Steuernummern."
+      - "„Sie haben mehr Ordnung in diese Familie gebracht als ich in 3000 Jahren“, sagt Zeus. Er sagt es ganz leise."
+    tipp: "Elektro: Meisterpflicht. Reinigung: keine Meisterpflicht. Bewachung: Erlaubnis. Lesen Sie die Abschnitte 4 und 5."
+    merke: "Für 53 Handwerke gilt die Meisterpflicht. Manche Gewerbe brauchen vorher eine Erlaubnis, zum Beispiel die Bewachung."
+    satz: "Brauche ich für meine Idee einen Meisterbrief oder eine Erlaubnis?"
+  - id: sisyphos
+    bei: sisyphos
+    uhr: "15:00"
+    auftrag: "Im Park steht Sisyphos neben einem großen Stein. Er macht gerade Pause. Der Stein nicht. Sprechen Sie mit ihm."
+    text: "„Ich bin schon lange selbstständig“, sagt Sisyphos stolz. „Ich habe einen einzigen Kunden. Er sagt mir, wann ich komme, welchen Stein ich nehme und welchen Berg. Urlaub gibt es nicht. Ich schreibe jeden Monat eine Rechnung. Ist doch toll, oder?“"
+    antworten:
+      - {punkte: 2, text: "Das klingt wie angestellt. Lassen Sie das prüfen.", wirkung: "„Dann hätte ich ja Urlaub gehabt“, sagt Sisyphos. „Dreitausend Jahre Urlaub.“ Er setzt sich. Der Stein setzt sich auch."}
+      - {punkte: 1, text: "Suchen Sie sich einfach noch einen zweiten Berg.", wirkung: "„Mehr Kunden sind gut“, sagt Sisyphos. „Aber der erste Chef bleibt ja ein Chef.“ Er schaut den Berg an. Der Berg schaut weg."}
+      - {punkte: 0, text: "Perfekt. Wer Rechnungen schreibt, ist selbstständig.", wirkung: "„Sehen Sie!“, ruft Sisyphos dem Stein zu. Der Stein rollt weg. Er hat einen anderen Verdacht."}
+    tipp: "Es zählt, wie jemand wirklich arbeitet. Lesen Sie am Ende von Abschnitt 1."
+    merke: "Nur ein Kunde, feste Zeiten und Anweisungen wie vom Chef: Das kann Scheinselbstständigkeit sein. Eine Rechnung allein macht niemanden selbstständig."
+    satz: "Bin ich wirklich selbstständig oder doch angestellt?"
+  - id: morgen
+    bei: persephone
+    uhr: "16:00"
+    auftrag: "Vor dem letzten Haus streicht Persephone ein Ladenschild: „Blumen und Granatäpfel“. Die Farbe ist noch nass. Gehen Sie zu ihr."
+    text: "„Ich bekomme Arbeitslosengeld, noch 200 Tage“, sagt Persephone. „Morgen mache ich meinen Blumenladen auf! Und wenn er gut läuft, beantrage ich nächste Woche den Gründungszuschuss. So kann ich zuerst testen. Schlau, oder?“"
+    antworten:
+      - {punkte: 0, text: "Sehr schlau. Das Geld kommt dann rückwirkend.", wirkung: "Persephone macht auf. Nächste Woche macht das Amt zu. Also nicht das Amt, aber der Ordner mit ihrem Namen."}
+      - {punkte: 1, text: "Besser gar nicht beantragen. Das bekommt sowieso niemand.", wirkung: "„Schade“, sagt Persephone. „Fragen kostet doch nichts.“ Sie hat recht. Sogar in der Unterwelt gibt es eine Beratung."}
+      - {punkte: 2, text: "Noch nicht öffnen! Zuerst mit der Agentur für Arbeit sprechen.", wirkung: "Persephone hängt ein Schild auf: „Frühling kommt später.“ Dann holt sie sich einen Termin. Sie nimmt einen Granatapfel mit."}
+    tipp: "Fördergeld gibt es nur, wenn man vor dem Start fragt. Lesen Sie Abschnitt 7."
+    merke: "Den Gründungszuschuss beantragen Sie vor dem Start. Ein Recht darauf gibt es nicht, die Agentur für Arbeit entscheidet."
+    satz: "Ich möchte mich selbstständig machen. Was muss ich vorher beantragen?"
+  - id: fest
+    bei: medusa
+    uhr: "19:00"
+    auftrag: "Auf dem Eröffnungsfest leuchten die Laternen. Medusa trägt eine Sonnenbrille, und das ist gut so. Gehen Sie zu ihr. Schauen Sie auf die Schuhe."
+    text: "„Meine Haare sind nervös“, sagt Medusa. Es zischt. „Wir sind die letzten drei. Alle sagen, unsere Fälle sind kompliziert. Der letzte Berater hat mich angesehen und dann nichts mehr gesagt. Er steht noch im Büro.“"
+    art: laufzettel
+    frage: "Welche Stationen sind nötig? Tippen Sie alle an, aber keine zu viel."
+    kulisse: abend
+    auftakt: "Das sind die schwersten Fälle. Achten Sie auf jedes Wort: Woher kommt die Person? Bekommt sie Geld vom Amt? Was macht sie genau?"
+    gruender:
+      - wer: medusa
+        sagt: "„Ich bin Friseurmeisterin und öffne einen eigenen Salon“, sagt Medusa. „Im Moment bin ich arbeitslos und bekomme Arbeitslosengeld, noch 240 Tage. Etwas Geld für den Anfang wäre schön. Spiegel sind teuer, und ich brauche viele.“"
+        braucht: [foerderung, handwerksrolle, gewerbeamt, finanzamt]
+        warum: {foerderung: "Sie hat noch mehr als 150 Tage Arbeitslosengeld. Sie kann den Gründungszuschuss beantragen, und zwar zuerst.", handwerksrolle: "Friseur ist ein Handwerk mit Meisterpflicht. Der Meisterbrief allein reicht nicht, sie muss sich eintragen.", gewerbeamt: "Auch ein Friseursalon ist ein Gewerbe.", erlaubnis: "Für einen Salon ist die Handwerksrolle der richtige Weg.", auslaenderbehoerde: "Medusa kommt aus Griechenland."}
+        danach: "Medusa nimmt die Brille kurz ab, aus Freude. Drei Luftballons fallen laut auf den Boden. Sie sind jetzt aus Stein."
+      - wer: seschat
+        sagt: "„Ich komme aus Ägypten und übersetze alte und neue Texte“, sagt Seschat. „In meinem Aufenthaltstitel steht: Beschäftigung erlaubt. Bis jetzt war ich in einem Büro angestellt. Jetzt möchte ich frei arbeiten. Geld habe ich gespart.“"
+        braucht: [auslaenderbehoerde, finanzamt]
+        warum: {auslaenderbehoerde: "„Beschäftigung“ meint die Arbeit als Angestellte. Für die Selbstständigkeit fragt sie zuerst hier.", finanzamt: "Übersetzen ist ein freier Beruf. Nach dem Ja der Ausländerbehörde geht sie nur zum Finanzamt.", gewerbeamt: "Übersetzen steht im Gesetz als freier Beruf. Das Gewerbeamt braucht sie nicht."}
+        danach: "Seschat schreibt sich beide Stationen auf. In Stein. „Papier hält nicht“, sagt sie."
+      - wer: dionysos
+        sagt: "„Ich öffne ein Weinlokal!“, ruft Dionysos. „Mit Wein, Käse und noch mehr Wein. Ich bekomme Grundsicherungsgeld vom Jobcenter und brauche Hilfe am Anfang. In dieser Stadt braucht man für Alkohol eine Gaststättenerlaubnis, sagt der Wirt von nebenan.“"
+        braucht: [foerderung, erlaubnis, gewerbeamt, finanzamt]
+        warum: {foerderung: "Das Jobcenter kann ihm Einstiegsgeld geben. Er muss vor dem Start fragen.", erlaubnis: "Für ein Lokal mit Alkohol braucht man in vielen Bundesländern eine Erlaubnis, auch hier.", gewerbeamt: "Gastronomie ist ein Gewerbe.", handwerksrolle: "Ein Weinlokal ist kein Handwerk. Käse schneiden auch nicht.", auslaenderbehoerde: "Er kommt aus Griechenland, also aus der EU."}
+        danach: "Dionysos will sofort darauf trinken. Sie geben ihm ein Glas Wasser. Er schaut es sehr lange an."
+    fertig: "Alle Läden haben Licht. Hermes bringt Pakete, Athene korrigiert die Schilder, und Zeus macht ein kleines Feuerwerk. Frau Krüger hat es genehmigt."
+    wirkung:
+      - "Dionysos schneidet jetzt Haare, Medusa schenkt Wein aus. Die Gäste sitzen sehr, sehr still."
+      - "Fast alles stimmt. Eine Station hat noch eine Frage. Medusa geht selbst hin. Die Frage hat sich dann erledigt."
+      - "„Sie haben mir in die Augen gesehen und trotzdem richtig geantwortet“, sagt Medusa. Dann merkt sie: Sie hatten Ihre eigene Sonnenbrille auf. Klug."
+    tipp: "Aufenthaltstitel, Geld vom Amt, Handwerk, Alkohol: Jedes Detail ist eine Station. Lesen Sie die Abschnitte 3 bis 7."
+    merke: "Zuerst kommt, was vor dem Start sein muss: Aufenthaltstitel, Fördergeld, Handwerksrolle und Erlaubnis. Dann melden Sie sich an."
+    satz: "In meinem Aufenthaltstitel steht „Beschäftigung erlaubt“. Darf ich selbstständig arbeiten?"

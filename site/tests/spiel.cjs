@@ -307,6 +307,17 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
       }
       await feld.getByRole('button', { name: W('Zum Ergebnis') }).click();
     },
+    /** Forgets the tax office of the first founder, then ticks exactly the right stations. */
+    laufzettel: async s => {
+      await feld.locator('.ab-aufklappen').click();
+      for (const [i, q] of s.gruender.entries()) {
+        const wahl = i || q.braucht.length < 2 ? q.braucht : q.braucht.filter(x => x !== 'finanzamt');
+        for (const id of wahl) await feld.locator('.ab-station-' + id).click();
+        await feld.locator('.ab-losgehen').click();
+        await feld.locator('.ab-naechste').click();
+      }
+      await feld.getByRole('button', { name: W('Zum Ergebnis') }).click();
+    },
     /** One wish without its first good sentence, then the right wish; finds everything the genie made up. */
     wunsch: async s => {
       await feld.locator('.ab-aufklappen').click();

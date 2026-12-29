@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Gewerbe oder freier Beruf? Ein Gewerbe ist zum Beispiel Handel, Gastronomie oder Handwerk. Es wird beim Gewerbeamt und beim Finanzamt angemeldet. Ein freier Beruf ist zum Beispiel Übersetzer, Lehrerin oder Ärztin. Er wird nur beim Finanzamt angemeldet. Im Zweifel entscheidet das Finanzamt.</title>
+<title id="t">Gewerbe oder freier Beruf? Ein Gewerbe ist zum Beispiel Handel, Gastronomie oder Handwerk. Es wird beim Gewerbeamt und beim Finanzamt angemeldet. Ein freier Beruf ist zum Beispiel Übersetzer, Lehrerin oder Ärztin. Er wird nur beim Finanzamt angemeldet. Wer unsicher ist, fragt vorher beim Finanzamt.</title>
 <defs><marker id="pfeil1" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.6" markerHeight="3.6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#5b6672"/></marker></defs>
 <rect width="400" height="400" fill="#ffffff"/>
 <text x="200" y="34.0" font-size="22" fill="#1f4e79" text-anchor="middle" font-weight="700">Was machen Sie?</text>
@@ -39,5 +39,5 @@
 <rect x="314.28" y="254.48" width="4.800000000000001" height="20.240000000000002" rx="0" fill="#1f4e79"/>
 <text x="297" y="302.0" font-size="15" fill="#1d232b" text-anchor="middle" font-weight="700">nur Finanzamt</text>
 <rect x="14" y="338" width="372" height="46" rx="10" fill="#f1f3f5"/>
-<text x="200" y="367.0" font-size="16" fill="#1d232b" text-anchor="middle">Unsicher? Das <tspan font-weight="700">Finanzamt</tspan> entscheidet.</text>
+<text x="200" y="367.0" font-size="16" fill="#1d232b" text-anchor="middle">Unsicher? Vorher beim <tspan font-weight="700">Finanzamt</tspan> fragen.</text>
 </svg>
