@@ -719,7 +719,7 @@ Mach mit mir ein Spiel zu langen Wörtern aus deutschen Behördenbriefen. Ich le
 **Diese Menschen helfen ohne KI**
 
 - **Behördennummer 115:** Montag bis Freitag von 8 bis 18 Uhr. Dort erfahren Sie, welches Amt zuständig ist und was Sie mitbringen müssen. [115.de](https://www.115.de/)
-- **Migrationsberatung für Erwachsene:** kostenlos, vertraulich, in vielen Sprachen, vor Ort oder online. [migrationsberatung.org](https://www.migrationsberatung.org/) und [mbeon.de](https://www.mbeon.de/)
+- **Migrationsberatung für Erwachsene:** kostenlos, vertraulich, in vielen Sprachen, vor Ort oder online. [migrationsberatung.org](https://www.migrationsberatung.org/), online auch bei der [Caritas](https://www.caritas.de/hilfeundberatung/onlineberatung/migration/start)
 - **Jugendmigrationsdienst:** das Gleiche für junge Menschen von 12 bis 27 Jahren. [jugendmigrationsdienste.de](https://www.jugendmigrationsdienste.de/)
 - **Beratungshilfe:** Haben Sie wenig Geld und brauchen Sie einen Anwalt, fragen Sie beim **Amtsgericht** nach einem Beratungshilfeschein. Die Beratung kostet dann höchstens 15 €.
 - **Verbraucherzentrale:** bei Rechnungen und Mahnungen, die nicht stimmen. [verbraucherzentrale.de](https://www.verbraucherzentrale.de/)
