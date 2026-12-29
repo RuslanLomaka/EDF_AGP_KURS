@@ -275,6 +275,19 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
       }
       await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
     },
+    /** Forgets to black out the first private part, then finds every mistake of the computer and takes the right way. */
+    schwaerzen: async s => {
+      await feld.locator('.ab-aufklappen').click();
+      const weg = s.teile.flatMap((q, i) => (q.weg ? [i] : []));
+      for (const i of weg.slice(1)) await feld.locator('.ab-stueck-' + i).click();
+      await feld.locator('.ab-einlegen').click();
+      await feld.locator('.ab-naechste').click();
+      for (const [i, q] of s.antwort.entries()) if (q.falsch) await feld.locator('.ab-behauptung-' + i).click();
+      await feld.locator('.ab-vergleichen').click();
+      await feld.locator('.ab-naechste').click();
+      await feld.locator('.ab-weg').filter({ hasText: s.dann.wege[0] }).click();
+      await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
+    },
     /** One wish without its first good sentence, then the right wish; finds everything the genie made up. */
     wunsch: async s => {
       await feld.locator('.ab-aufklappen').click();

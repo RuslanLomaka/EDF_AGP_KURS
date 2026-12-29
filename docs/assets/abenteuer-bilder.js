@@ -27,7 +27,7 @@
     .toString(16).padStart(2, '0')).join('');
 
   const figurenLager = new Map();
-  // ---- creatures and hats of the fairy tale: aussehen may hold wesen (drache, geist, irrlicht, roboter, yeti, papagei, schnecke, ameise, grille, wespe, marienkaefer, muecke, krake, hai, krabbe, storch, eule, besen, kannengeist, zwerg, maulwurf, hase, gans), hut (narr = jester's cap with bells, helm, spitz, zipfel, krone, kapitaen, cowboy, pharao, koch), troll
+  // ---- creatures and hats of the fairy tale: aussehen may hold wesen (drache, geist, irrlicht, roboter, yeti, papagei, schnecke, ameise, grille, wespe, marienkaefer, muecke, krake, hai, krabbe, storch, eule, besen, kannengeist, zwerg, maulwurf, hase, gans, rechner), hut (narr = jester's cap with bells, helm, spitz, zipfel, krone, kapitaen, cowboy, pharao, koch), troll
   /** Filled ellipse with hard pixel edges. */
   const oval = (g, cx, cy, rx, ry, f) => { g.fillStyle = f; for (let y = Math.ceil(cy - ry); y <= cy + ry; y++) { const b = rx * Math.sqrt(Math.max(0, 1 - ((y - cy) / ry) ** 2)); g.fillRect(Math.round(cx - b), y, Math.max(1, Math.round(2 * b)), 1); } };
   const WESEN = {
@@ -39,6 +39,14 @@
       p(1, 14, 5, 5, a); p(0, 11, 4, 4, a); p(20, 14, 5, 5, a); p(22, 11, 4, 4, a); p(9, 14, 3, 6, l); p(6, 20, 14, 1, d);
       p(6, 1, 15, 4, '#ffffff'); p(8, 0, 11, 2, '#ffffff'); [8, 12, 16].forEach(x => p(x, 0, 2, 5, '#d92d20')); p(6, 3, 15, 1, '#d92d20'); p(20, 4, 3, 5, '#ffffff'); p(20, 6, 3, 1, '#d92d20');
       p(8, 7, 3, 4, '#ffffff'); p(15, 7, 3, 4, '#ffffff'); p(8, 8, 2, 2, DUNKEL); p(15, 8, 2, 2, DUNKEL); p(8, 6, 4, 1, d); p(15, 6, 4, 1, d); p(9, 12, 8, 2, '#2c5a5e'); p(10, 12, 6, 1, '#ffffff');
+    }],
+    // a computer from 1962, as big as a wardrobe: two reels of tape, a green face, a doily and a flower pot on top, 36 × 44
+    rechner: [36, 44, (g, p, schritt) => {
+      p(14, 0, 6, 4, '#4f9a42'); p(12, 2, 3, 3, '#6cc25c'); p(19, 1, 3, 3, '#6cc25c'); p(16, 0, 2, 2, '#ec6ba6'); p(14, 4, 6, 4, '#c4622d'); p(5, 7, 26, 2, '#ffffff'); for (let x = 5; x < 31; x += 4) p(x, 9, 2, 2, '#ffffff');  // flower, doily
+      p(1, 9, 34, 33, '#8fa3b8'); p(5, 8, 26, 2, '#ffffff'); for (let x = 5; x < 31; x += 4) p(x, 10, 2, 1, '#ffffff'); p(1, 9, 1, 33, '#b9c8d8'); p(34, 9, 1, 33, '#647689'); p(1, 41, 34, 1, '#647689'); p(3, 42, 5, 2, '#3a4152'); p(28, 42, 5, 2, '#3a4152');
+      [9, 26].forEach(x => { oval(g, x, 17, 5, 5, '#2b3346'); oval(g, x, 17, 3.5, 3.5, '#c9713a'); p(x - 1, 16, 2, 2, '#f3f5f8'); p(x - (schritt ? 3 : 0), 17 - (schritt ? 0 : 3), 1, 1, '#f3f5f8'); }); p(13, 13, 9, 1, '#2b3346');  // reels and tape
+      p(5, 24, 18, 11, '#2b3346'); p(6, 25, 16, 9, '#0f3b33'); p(9, 27, 2, 3, '#7cf0c0'); p(16, 27, 2, 3, '#7cf0c0'); p(10, 31, 7, 1, '#7cf0c0'); p(9, 30, 1, 1, '#7cf0c0'); p(17, 30, 1, 1, '#7cf0c0');  // face
+      ['#d92d20', '#ffd34d', '#22c55e', '#ffd34d', '#d92d20', '#22c55e'].forEach((f, i) => p(25 + (i % 3) * 3, 25 + Math.floor(i / 3) * 3, 2, 2, f)); p(25, 32, 8, 1, '#2b3346'); p(5, 37, 18, 2, '#2b3346'); p(7, 38, 13, 5, '#fffdf2'); p(8, 40, 9, 1, '#a9b0bf'); p(25, 35, 8, 5, '#d8c49a'); p(26, 36, 6, 1, '#8b7a55'); p(26, 38, 6, 1, '#8b7a55');
     }],
     // a garden gnome with a fishing rod, 20 × 28
     zwerg: [20, 28, (g, p) => {
@@ -787,6 +795,11 @@
           if (an(x, y + 1) !== '~') p(0, 13, 16, 3, '#9aa1b0');
           if (an(x - 1, y) !== '~') p(0, 0, 3, 16, '#b9bfcb');
           if (an(x + 1, y) !== '~') p(13, 0, 3, 16, '#9aa1b0');
+        } else if (z === 'Θ') {  // washing machine; the laundry goes round in the window
+          p(1, -3, 14, 18, '#ffffff'); p(1, -3, 14, 4, '#dfe5ee'); p(3, -2, 2, 2, '#d92d20'); p(6, -2, 2, 2, '#2563eb'); p(10, -2, 4, 2, '#2f3550'); p(4, 3, 8, 9, '#6b7890'); p(3, 4, 10, 7, '#6b7890'); p(5, 4, 6, 7, '#8fd0ff'); p(4, 5, 8, 5, '#8fd0ff');
+          const f = ['#ec6ba6', '#ffd34d', '#22c55e', '#7c3aed'][(x * 3 + y) % 4]; p(5, 7, 4, 3, f); p(8, 8, 3, 2, schatten(f, 0.8)); p(5, 5, 2, 1, '#ffffff'); p(1, 14, 14, 1, '#a3a9ba'); p(14, 1, 1, 13, '#c4ccd8');
+        } else if (z === 'Ж') {  // dish antenna on the roof
+          p(7, 2, 2, 12, '#a3a9ba'); p(3, 13, 10, 2, '#6b7180'); p(1, -9, 4, 10, '#dfe4ea'); p(3, -11, 5, 13, '#dfe4ea'); p(7, -9, 3, 12, '#b9c1cd'); p(9, -6, 2, 8, '#8791a8'); p(4, -7, 1, 6, '#ffffff'); p(-3, -6, 6, 1, '#6b7180'); p(-4, -7, 3, 3, '#d92d20');
         } else if (z === 'Γ') {  // garden gnome
           p(4, 14, 9, 2, 'rgba(36,28,51,0.2)'); p(7, -5, 3, 3, '#d92d20'); p(5, -2, 7, 3, '#d92d20'); p(4, 1, 9, 2, '#d92d20'); p(5, 3, 7, 3, '#f3c6a0'); p(6, 4, 1, 1, DUNKEL); p(10, 4, 1, 1, DUNKEL); p(5, 6, 7, 4, '#ffffff'); p(4, 8, 2, 5, '#2563eb'); p(11, 8, 2, 5, '#2563eb'); p(6, 10, 5, 3, '#2563eb'); p(5, 13, 3, 2, '#5a3d27'); p(9, 13, 3, 2, '#5a3d27');
         } else if (z === 'Φ') {  // sunflower, taller than the people

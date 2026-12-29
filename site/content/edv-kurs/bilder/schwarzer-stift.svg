@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Der schwarze Stift: In einem erfundenen Brief sind Name, Adresse, Kundennummer und Sachbearbeiterin geschwärzt. Thema, Termin, Betrag und Frist bleiben lesbar.</title>
+<rect width="400" height="400" fill="#ffffff"/>
+<text x="200" y="32" font-size="21" fill="#1f4e79" text-anchor="middle" font-weight="700">Der schwarze Stift</text>
+<path d="M44 48 H330 L356 74 V284 H44 Z" fill="#fffdf6" stroke="#5b6672" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M330 48 V74 H356" fill="none" stroke="#5b6672" stroke-width="2.5" stroke-linejoin="round"/>
+<g fill="#14111f"><rect x="62" y="64" width="150" height="18" rx="2"/><rect x="62" y="87" width="118" height="18" rx="2"/><rect x="190" y="115" width="104" height="18" rx="2"/><rect x="182" y="253" width="112" height="18" rx="2"/></g>
+<g font-size="16" fill="#1d232b"><text x="62" y="130">Kundennummer:</text><text x="62" y="164">Wir tauschen Ihren Zähler am</text><text x="62" y="186"><tspan font-weight="700">12. Mai</tspan>. Das kostet <tspan font-weight="700">0 Euro</tspan>.</text><text x="62" y="214">Bitte sagen Sie uns <tspan font-weight="700">bis zum</tspan></text><text x="62" y="236"><tspan font-weight="700">5. Mai</tspan>, ob der Termin passt.</text><text x="62" y="268">Es hilft Ihnen:</text></g>
+<g font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle"><g fill="#c0392b"><circle cx="230" cy="84" r="12"/><circle cx="314" cy="124" r="12"/><circle cx="314" cy="262" r="12"/></g><g fill="#2e7d32"><circle cx="320" cy="172" r="12"/><circle cx="320" cy="224" r="12"/></g>
+<text x="230" y="89">1</text><text x="314" y="129">2</text><text x="314" y="267">3</text><text x="320" y="177">4</text><text x="320" y="229">5</text></g>
+<rect x="16" y="298" width="368" height="40" rx="10" fill="#fdeceb"/><text x="30" y="323" font-size="16" fill="#1d232b"><tspan font-weight="700" fill="#b02a1e">Weg:</tspan> Namen, Adressen, Nummern</text>
+<rect x="16" y="346" width="368" height="40" rx="10" fill="#e7f3e8"/><text x="30" y="371" font-size="16" fill="#1d232b"><tspan font-weight="700" fill="#2e7d32">Bleibt:</tspan> Thema, Termin, Frist, Betrag</text>
+</svg>

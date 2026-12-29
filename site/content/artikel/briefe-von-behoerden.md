@@ -664,7 +664,7 @@ datei: briefe-von-behoerden.abenteuer.yaml
 
 ## KI hilft: fünf fertige Prompts {#ki}
 
-Schwere Briefe einfach erklären: Das kann eine KI besonders gut. Ob ein Bescheid **richtig** ist, weiß sie aber nicht sicher. Füllen Sie die Felder aus und kopieren Sie den Text in eine KI. Welche es gibt, steht in der Lektion [KI-Spielplatz](/edv-kurs/ki-spielplatz/#werkzeuge).
+Schwere Briefe einfach erklären: Das kann eine KI besonders gut. Ob ein Bescheid **richtig** ist, weiß sie aber nicht sicher. Füllen Sie die Felder aus und kopieren Sie den Text in eine KI. Welche es gibt, steht in der Lektion [KI-Spielplatz](/edv-kurs/ki-spielplatz/#werkzeuge). Wie Sie einen Brief vorher schwärzen und die Antwort prüfen, üben Sie in der Lektion [KI im Alltag](/edv-kurs/ki-im-alltag/).
 
 ::: notiz
 **Tipps zu den Prompts**

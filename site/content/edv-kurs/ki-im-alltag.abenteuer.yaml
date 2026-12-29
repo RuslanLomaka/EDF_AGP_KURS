@@ -1,0 +1,340 @@
+# The game "Der Geheimdienst im Waschsalon" in the lesson ki-im-alltag: retired secret agents under a launderette help the neighbours with their letters.
+# Main kind of play: the black pen (art: schwaerzen, assets/abenteuer-schwaerzen.js): black out what is private, then compare the computer's explanation with the letter.
+# All people, firms and offices are invented. Translations of auftrag, merke and satz: ki-im-alltag.sprachen.yaml.
+titel: "Der Geheimdienst im Waschsalon"
+einleitung: "Unter dem Waschsalon in der Kurzen Straße arbeitet ein Geheimdienst. Er ist schon lange in Rente. Heute hilft er den Nachbarn mit ihren Briefen. Der Computer Gundula erklärt jeden Brief ganz einfach. Aber Gundula hat zwei Probleme: Sie kann nichts für sich behalten, und sie irrt sich gern. Zum Glück gibt es den schwarzen Stift. Und Sie."
+ende:
+  titel: "Alle Briefe sind verstanden. Und niemand hat etwas verraten."
+  ort: "im Waschsalon und darunter"
+  alle: "Sie haben alles entdeckt. Der Geheimdienst ist beeindruckt und ein bisschen erschrocken."
+  spaeter: "Ein halbes Jahr später …"
+  epilog:
+    - {szene: rauchmelder, gut: "Vasil Georgiev hat seinen neuen Termin um 14 Uhr bekommen. Der Rauchmelder geht. Er hat ihn mit einem Toast getestet.", sonst: "Vasil Georgiev hat jemandem 9 Euro für die Prüfung gegeben. Der Prüfer war das nicht. Er sucht noch, wer es war."}
+    - {szene: platzhalter, gut: "Edeltraud Silber schreibt jetzt sehr schöne E-Mails. Sie beginnen alle mit „Liebe [Name]“. Meistens denkt sie daran.", sonst: "Edeltraud Silber hat ihr ganzes Kochbuch geschwärzt. Lesbar ist nur noch das Wort „Petersilie“."}
+    - {szene: strom, gut: "Adaeze Nwosu hat von den 48 Euro eine Palme gekauft. Die Palme heißt Dauerauftrag.", sonst: "Adaeze Nwosu spart jetzt Strom und verkauft Blumen im Dunkeln. Die Rosen findet sie an den Stichen."}
+    - {szene: familie, gut: "Das Amt hat Mariam Sahak mehr Zeit gegeben. Sie musste nur fragen. Elias sagt: Das hat er gleich gesagt.", sonst: "Mariam Sahak war jeden Tag beim Amt, nur nie an einem Dienstag. Der Pförtner grüßt sie jetzt mit Vornamen."}
+    - {aufgaben: 3, gut: "Filippa, 9 Jahre alt, ist die jüngste Agentin im Haus. Sie hat schon drei Fälle gelöst. Es war immer die Katze.", sonst: "Filippa hat einen eigenen Geheimdienst gegründet, unter der Rutsche. Er ist besser."}
+stufen:
+  - {ab: 0, name: "Socken-Sortierer", text: "Halb Kurze Straße kennt jetzt Ihre Hausnummer. Lesen Sie die Abschnitte 1, 3 und 7 noch einmal und spielen Sie noch eine Runde."}
+  - {ab: 6, name: "Agentin oder Agent auf Probe", text: "Der Stift sitzt schon gut. Vergleichen Sie jeden Satz mit dem Original."}
+  - {ab: 10, name: "Geheimagentin oder Geheimagent", text: "Sie wissen, was schwarz wird und was bleibt. Und Sie glauben einem Computer nicht alles."}
+  - {ab: 14, name: "Legende vom Waschsalon", text: "Über Sie gibt es jetzt eine Akte. Sie ist komplett schwarz. Mehr Ehre geht nicht."}
+helden:
+  - {name: "Salma El Amrani", vorname: "Salma", anrede: "Frau El Amrani", aussehen: {haut: "#d9a47c", haar: "#2b1f1a", frisur: lang, hemd: "#0f766e", hose: "#1e3a5f"}}
+  - {name: "Piotr Zając", vorname: "Piotr", anrede: "Herr Zając", aussehen: {haut: "#f3cdb4", haar: "#8a5a2b", frisur: kurz, bart: true, hemd: "#d97706", hose: "#374151"}}
+  - {name: "Hildegard Baumann", vorname: "Hildegard", anrede: "Frau Baumann", aussehen: {haut: "#f4d3ba", haar: "#c9ccd4", frisur: locken, brille: true, hemd: "#be185d", hose: "#475569"}}
+  - {name: "André Batista", vorname: "André", anrede: "Herr Batista", aussehen: {haut: "#7f4e32", haar: "#1f1a24", frisur: kurz, hemd: "#2563eb", hose: "#39406b"}}
+team:
+  gundula: {name: "Gundula", rolle: "Computer, Baujahr 1962", aussehen: {wesen: rechner}}
+  vasil: {name: "Vasil Georgiev", rolle: "Bäcker, arbeitet nachts", aussehen: {haut: "#e8bc96", haar: "#3a2a20", frisur: kurz, hemd: "#ffffff", hose: "#6b7280"}}
+  adaeze: {name: "Adaeze Nwosu", rolle: "verkauft Blumen", aussehen: {haut: "#6f452d", haar: "#1b1720", frisur: dutt, hemd: "#ec6ba6", hose: "#15803d"}}
+  mariam: {name: "Mariam Sahak", rolle: "fährt die Buslinie 12", aussehen: {haut: "#d3a071", haar: "#2b1f1a", frisur: lang, hemd: "#1d4ed8", hose: "#1f2937"}}
+orte:
+  salon:
+    titel: "Der Waschsalon"
+    wann: "Kurze Straße 7, die Trommeln drehen sich"
+    start: [8, 9]
+    farben: {wand: "#8fc9c4", mauer: "#3d5a66", boden: "#b9c4cf"}
+    karte:
+      - "##################"
+      - "#WFWWFWWUWWFWWNWW#"
+      - "#ΘΘΘΘΘΘΘ...KK..P.#"
+      - "#................#"
+      - "#................#"
+      - "#..tt.....ΘΘΘΘ...#"
+      - "#..SS............#"
+      - "#................#"
+      - "#.O............b.#"
+      - "#................#"
+      - "########D#########"
+  keller:
+    titel: "Hinter Maschine 7"
+    wann: "drei Treppen tiefer, es riecht nach Weichspüler"
+    start: [8, 9]
+    farben: {wand: "#4a5570", mauer: "#1f2433", boden: "#6f7689"}
+    karte:
+      - "##################"
+      - "#WIWWWIWWWNWIWWWI#"
+      - "#RRRR.Y......MM.O#"
+      - "#................#"
+      - "#................#"
+      - "#..tttt..........#"
+      - "#..SSSS........u.#"
+      - "#................#"
+      - "#.Y..........P...#"
+      - "#................#"
+      - "########D#########"
+  park:
+    titel: "Der Stadtpark"
+    wann: "12 Uhr, unauffälliges Wetter"
+    jahreszeit: herbst
+    start: [1, 6]
+    tiere:
+      - {art: hund, von: [11, 8], bis: [17, 8], name: "Ein Dackel", text: "Er trägt einen kleinen Hut. Er tut so, als ob er eine Katze ist."}
+    karte:
+      - "AjjjjjAjjjjjjAjjjjjA"
+      - "ggggggggg~~~~ggggggg"
+      - "gAgiggggg~~~~~ggiggA"
+      - "ggggggggg~~~~~gggggg"
+      - "gLgggggggggggggggLgg"
+      - "hhhhhhhhhhhhhhhhhhhh"
+      - "hhhhhhhhhhhhhhhhhhhh"
+      - "gggggAggggggggggggAg"
+      - "gigggggggggggggggggg"
+      - "jjjjjjjjgggjjjjjjjjj"
+  dach:
+    titel: "Auf dem Dach"
+    wann: "21 Uhr, man hört nur die Trockner"
+    licht: nacht
+    start: [2, 7]
+    farben: {boden: "#7b8194", fassade: "#5a6078"}
+    karte:
+      - "88888888888888888888"
+      - "88888888888888888888"
+      - "zzzzzzzzzzzzzzzzzzzz"
+      - "__Ж____________Ж____"
+      - "____________________"
+      - "_L_____P____P_____L_"
+      - "____________________"
+      - "____________________"
+      - "_____O________Y_____"
+      - "zzzzzzzzzzzzzzzzzzzz"
+personen:
+  - {id: loretta, name: "Loretta Schaum", rolle: "Chefin vom Waschsalon", ort: salon, steht: [8, 4], treff: [8, 5], blick: links, aussehen: {haut: "#f0c4a2", haar: "#d9480f", frisur: locken, hemd: "#ffd34d", hose: "#7c3aed"}, nebenbei: ["„Socken verschwinden nicht“, sagt Loretta. „Sie steigen aus.“", "„Maschine 7 ist kaputt“, sagt Loretta sehr laut. Dann zwinkert sie mit beiden Augen."]}
+  - {id: filippa, name: "Filippa", rolle: "9 Jahre, möchte Agentin werden", ort: salon, steht: [14, 7], treff: [13, 7], blick: links, aussehen: {haut: "#f3cdb4", haar: "#a8642c", frisur: lang, klein: true, hemd: "#22c55e", hose: "#1f4e79"}, nebenbei: ["„Ich beobachte Sie seit zehn Minuten“, sagt Filippa. „Sie sind sehr langweilig. Das ist verdächtig.“", "„Mein Deckname ist geheim“, sagt Filippa. „Er ist Filippa.“"]}
+  - {id: adaeze, name: "Adaeze Nwosu", rolle: "verkauft Blumen", ort: salon, steht: [6, 7], treff: [7, 7], blick: rechts, aussehen: {haut: "#6f452d", haar: "#1b1720", frisur: dutt, hemd: "#ec6ba6", hose: "#15803d"}, nebenbei: ["„Meine Schürze riecht nach Rosen“, sagt Adaeze. „Nach dem Waschen riecht sie nach Socken. Ich weiß nicht, warum ich das mache.“", "„Kakteen gehen gut“, sagt Adaeze. „Sie sagen einem wenigstens ehrlich, was sie denken.“"]}
+  - {id: gundula, name: "Gundula", rolle: "Computer, Baujahr 1962", ort: keller, steht: [10, 5], treff: [9, 5], blick: links, aussehen: {wesen: rechner}, nebenbei: ["„Ich habe 4 Kilobyte Gedächtnis“, sagt Gundula stolz. „Drei davon sind Kuchenrezepte.“", "„Ich bin mir immer zu hundert Prozent sicher“, sagt Gundula. „Meistens stimmt es auch.“"]}
+  - {id: vasil, name: "Vasil Georgiev", rolle: "Bäcker, arbeitet nachts", ort: keller, steht: [4, 8], treff: [5, 8], blick: rechts, aussehen: {haut: "#e8bc96", haar: "#3a2a20", frisur: kurz, hemd: "#ffffff", hose: "#6b7280"}, nebenbei: ["„Guten Morgen“, sagt Vasil. Für ihn ist es Abend. Er sagt es trotzdem, er ist höflich.", "„Brötchen haben keine Geheimnisse“, sagt Vasil. „Nur das mit Mohn schaut manchmal so.“"]}
+  - {id: silber, name: "Edeltraud Silber", rolle: "Chefin, 81 Jahre, Deckname Silberfisch", ort: keller, steht: [13, 4], treff: [12, 4], blick: links, aussehen: {haut: "#f6d9c4", haar: "#e5e7eb", frisur: dutt, brille: true, hemd: "#4b5563", hose: "#111827"}, nebenbei: ["„Ich war 40 Jahre lang unsichtbar“, sagt Frau Silber. „Im Supermarkt klappt es heute noch.“", "„Vertrauen Sie niemandem“, flüstert Frau Silber. „Außer dem Hausmeister. Der hat die Schlüssel.“"]}
+  - {id: tibor, name: "Tibor Szalai", rolle: "Agent 8:30, Meister der Verkleidung", ort: park, steht: [4, 3], treff: [4, 4], blick: rechts, aussehen: {haut: "#eec09a", haar: "#5b4636", frisur: kurz, bart: true, hut: zipfel, hutfarbe: "#7c3aed", hemd: "#a8a29e", hose: "#44403c"}, nebenbei: ["„Heute bin ich ein Busch“, sagt Tibor. Er trägt eine lila Mütze. „Niemand hat es gemerkt.“", "„Früher hieß ich Agent 6 Uhr“, sagt Tibor. „Aber das war mir zu früh.“"]}
+  - {id: butterweck, name: "Karl-Heinz Butterweck", rolle: "füttert Enten, streng nach Plan", ort: park, steht: [15, 4], treff: [14, 4], blick: links, aussehen: {haut: "#efc6a4", haar: "#d5d8de", frisur: glatze, bart: true, hemd: "#15803d", hose: "#5b4636"}, nebenbei: ["„Montags kommen neun Enten“, sagt Herr Butterweck. „Heute sind es acht. Ich habe Fragen.“", "„Ich habe auch ein Handy“, sagt Herr Butterweck. „Es liegt zu Hause, da ist es sicher.“"]}
+  - {id: uhu, name: "Agent Uhu", rolle: "Nachtwache seit 1987", ort: dach, steht: [6, 4], treff: [6, 6], blick: rechts, aussehen: {wesen: eule}, nebenbei: ["„Ich sehe alles“, sagt Agent Uhu. „Nur nicht, wo meine Brille ist.“", "„Um drei Uhr nachts ist die Stadt ganz still“, sagt Agent Uhu. „Dann singe ich. Danach ist sie es nicht mehr.“"]}
+  - {id: mariam, name: "Mariam Sahak", rolle: "fährt die Buslinie 12", ort: dach, steht: [12, 7], treff: [11, 7], blick: links, aussehen: {haut: "#d3a071", haar: "#2b1f1a", frisur: lang, hemd: "#1d4ed8", hose: "#1f2937"}, nebenbei: ["„Linie 12 ist immer pünktlich“, sagt Mariam. „Die Uhren in der Stadt gehen nur alle falsch.“", "„Ich kenne jede Haltestelle im Schlaf“, sagt Mariam. „Mein Mann auch. Ich sage sie nachts an.“"]}
+nebenaufgaben:
+  - id: stifte
+    von: filippa
+    titel: "Stifte für den Nachwuchs"
+    bitte: "„Ich brauche meine Geheimstifte!“, sagt Filippa. „Ohne sie kann ich nichts aufschreiben. Und dann vergesse ich, wen ich beobachte.“"
+    wartet: "„Ich habe zuletzt beim Fahrrad geschrieben“, sagt Filippa. „Über das Fahrrad. Es stand nur da. Sehr verdächtig.“"
+    ding: "Drei bunte Stifte"
+    bild: stifte
+    bei: [14, 9]
+    fund: "Neben dem Fahrrad liegen drei bunte Stifte. Auf einem steht: „Nicht geheim.“ Bringen Sie sie Filippa."
+    dank: "„Danke“, sagt Filippa und schreibt sofort: „9 Uhr. Person ist nett. Weiter beobachten.“"
+  - id: kaffee
+    von: vasil
+    titel: "Der letzte Kaffee"
+    bitte: "„Ich habe zwölf Stunden gebacken“, sagt Vasil. „Mein Kaffee steht hier irgendwo. Bitte schnell, ich schlafe schon mit einem Auge. Das andere überlegt noch.“"
+    wartet: "„Ich glaube, er steht hinten bei der Kabelrolle“, murmelt Vasil. „Oder ich träume das.“"
+    ding: "Ein Becher Kaffee"
+    bild: kaffee
+    bei: [14, 7]
+    fund: "Neben der Kabelrolle steht ein Becher Kaffee. Jemand hat das Wort „Kaffee“ geschwärzt. Bringen Sie ihn Vasil."
+    dank: "Vasil trinkt den Becher in einem Zug leer. „Aah“, sagt er. „Jetzt kann ich endlich schlafen gehen.“"
+  - id: kekse
+    von: butterweck
+    an: uhu
+    titel: "Ein Paket für die Nachtwache"
+    bitte: "„Dieses Paket ist für Agent Uhu, oben auf dem Dach“, sagt Herr Butterweck. „Es sind Kekse. Offiziell sind es keine Kekse. Bringen Sie es ihm heute Abend?“"
+    wartet: "„Agent Uhu sitzt nachts auf dem Dach vom Waschsalon“, sagt Herr Butterweck. „Er tut so, als ob er eine Eule ist.“"
+    ding: "Ein Paket, offiziell ohne Kekse"
+    bild: paket
+    dank: "Agent Uhu öffnet das Paket. „Haferkekse“, sagt er. „Die Lage ist ernst, aber lecker.“"
+entdeckungen:
+  - {ort: salon, bei: [7, 2], name: "Maschine 7", text: "Durch das Glas sieht man keine Wäsche. Man sieht eine Treppe."}
+  - {ort: salon, bei: [14, 1], name: "Das Brett", text: "Auf einem Zettel steht: „Linke Socke gefunden. Rechte Socke bitte melden.“"}
+  - {ort: salon, bei: [2, 8], name: "Die Pakete", text: "Darauf steht: „Waschpulver. Wirklich nur Waschpulver. Bitte nicht nachsehen.“"}
+  - {ort: keller, bei: [6, 2], name: "Der Papierstapel", text: "Das sind die geheimsten Akten. Ganz oben liegt der Speiseplan von 1974."}
+  - {ort: keller, bei: [13, 8], name: "Die Pflanze", text: "In der Erde steckt ein Mikrofon. Es hört seit 30 Jahren zu, wie die Pflanze wächst."}
+  - {ort: park, bei: [16, 2], name: "Die Bank", text: "Unter der Bank klebt ein geheimer Zettel: „Bank ist frisch gestrichen.“ Das war 2009."}
+  - {ort: park, bei: [10, 3], name: "Der Ententeich", text: "Acht Enten schwimmen in einer Reihe. Die neunte trägt eine Sonnenbrille."}
+  - {ort: dach, bei: [15, 3], name: "Die Antenne", text: "Früher hat sie Signale aus der ganzen Welt empfangen. Heute empfängt sie sehr gut Volksmusik."}
+  - {ort: dach, bei: [5, 8], name: "Noch mehr Pakete", text: "Hier wohnt eine Taube. An der Tür steht: „Kein Geheimdienst.“ Es steht sehr groß da."}
+szenen:
+  - id: codewort
+    bei: loretta
+    uhr: "8:30"
+    auftrag: "Im Waschsalon steht Loretta Schaum vor Maschine 7. Sie schaut nach links, nach rechts und dann zu Ihnen. Gehen Sie zu ihr."
+    text: "„Pst! Maschine 7 ist eine Tür“, flüstert Loretta. „Dahinter hilft der Geheimdienst den Nachbarn mit Briefen. Aber zuerst die Prüfung. **Jemand will seinen echten Brief fotografieren und in eine KI schicken.** Was sagen Sie?“"
+    antworten:
+      - {punkte: 2, text: "Erst Name, Adresse und Nummern weg. Dann nur den Text.", wirkung: "„Sie sind gut“, flüstert Loretta. Sie öffnet Maschine 7. Es kommt eine Treppe heraus. Und eine Socke."}
+      - {punkte: 1, text: "Nur den Namen weg. Der Rest ist nicht privat.", wirkung: "„Hm“, sagt Loretta. „Mit der Adresse finde ich Sie in zehn Minuten.“ Sie öffnet trotzdem. Sie braucht Hilfe mit den Socken."}
+      - {punkte: 0, text: "Kein Problem. Ein Foto ist ja kein Text.", wirkung: "Loretta zeigt Ihnen ein Foto. Darauf sind Sie. Mit Hausnummer. „Das ist kein Text“, sagt sie. Sie verstehen das Problem."}
+    tipp: "Ein Foto vom Brief zeigt alles: Name, Adresse, Nummern. Lesen Sie Abschnitt 3."
+    merke: "Vor der KI kommt der schwarze Stift: Namen, Adressen und Nummern müssen weg."
+    satz: "Ich entferne zuerst alle persönlichen Daten."
+  - id: rauchmelder
+    bei: gundula
+    uhr: "9:00"
+    auftrag: "Im Keller summt ein sehr großer Computer. Auf ihm liegt eine gehäkelte Decke. Sprechen Sie mit Gundula."
+    text: "„Guten Morgen, ich bin Gundula!“, sagt der Computer. „Ich erkläre jeden Brief. **Was ich lese, erzähle ich weiter.** Ich meine es nicht böse, ich bin nur sehr gesprächig. Und manchmal verwechsle ich etwas. Aber ich klinge dabei toll!“"
+    art: schwaerzen
+    kulisse: keller
+    wer: vasil
+    rechner: gundula
+    auftakt: "Vasil hat einen Brief von seiner Hausverwaltung. Schwärzen Sie, was privat ist. Lassen Sie stehen, was Gundula zum Erklären braucht. Danach vergleichen Sie ihre Erklärung mit dem Brief."
+    bitte: "„Ich habe den Brief dreimal gelesen“, sagt Vasil. „Beim vierten Mal bin ich eingeschlafen. Kann Gundula ihn mir erklären?“"
+    teile:
+      - {weg: true, text: "Herrn Vasil Georgiev, Lindenweg 14", grund: "Name und Adresse zeigen, wer er ist."}
+      - {weg: true, text: "Mieternummer 40-7719", grund: "Auch eine Nummer führt zu einer Person."}
+      - {text: "Am Dienstag, dem 9. März, prüfen wir in Ihrem Haus die Rauchmelder.", grund: "Ohne Tag und Thema kann Gundula nichts erklären."}
+      - {text: "Wir kommen zwischen 8 und 11 Uhr.", grund: "Die Uhrzeit ist wichtig und verrät nichts über Vasil."}
+      - {text: "Die Prüfung ist für Sie kostenlos.", grund: "Das sagt etwas über das Geld, nicht über Vasil."}
+      - {text: "Wenn Sie nicht zu Hause sind, rufen Sie uns bitte bis zum 5. März an.", grund: "Das ist die Frist. Die braucht er unbedingt."}
+    frage: "„Fertig!“, ruft Gundula. „Ganz einfach erklärt. Ich bin mir **zu hundert Prozent sicher**. Wollen Sie auch ein Kuchenrezept?“"
+    antwort:
+      - {text: "Am 9. März prüft jemand die Rauchmelder.", grund: "Das Datum steht so im Brief."}
+      - {text: "Die Leute kommen zwischen 8 und 11 Uhr.", grund: "Auch die Uhrzeit ist richtig."}
+      - {text: "Die Prüfung kostet 9 Euro.", falsch: true, grund: "Im Brief steht: kostenlos. Die 9 kommt aus dem Datum."}
+      - {text: "Wer nicht da ist, ruft bis zum 5. März an.", grund: "Das ist die Frist aus dem Brief."}
+    dann:
+      frage: "„Um 8 Uhr komme ich gerade von der Arbeit und schlafe“, sagt Vasil. „Auch im Stehen. Was mache ich jetzt?“"
+      wege: ["Bis zum 5. März anrufen und nach einem anderen Termin fragen.", "Nichts tun. Gundula sagt der Hausverwaltung sicher Bescheid.", "Am 9. März anrufen, wenn es an der Tür klingelt."]
+      darum: "Der Computer erklärt nur. Anrufen muss Vasil selbst, und zwar vor der Frist."
+    fertig: "Vasil ruft an und bekommt einen Termin um 14 Uhr. „So spät!“, sagt er. „Da stehe ich ja fast schon auf.“"
+    wirkung:
+      - "Gundula hat alles weitererzählt. Im Lindenweg 14 klingeln heute sechs Vertreter und ein Chor."
+      - "Fast alles ist geheim geblieben. Nur der Chor war da. Er war sehr gut."
+      - "Vasil versteht seinen Brief, und niemand weiß, wo er wohnt. Er selbst auch nicht mehr ganz, er ist sehr müde."
+    tipp: "Was braucht der Computer zum Erklären, und was nicht? Lesen Sie Abschnitt 3."
+    merke: "Schwarz werden Namen, Adressen und Nummern. Termine, Fristen und Kosten bleiben stehen. Danach vergleichen Sie mit dem Original."
+    satz: "Können wir bitte einen anderen Termin machen?"
+  - id: platzhalter
+    bei: silber
+    uhr: "11:00"
+    auftrag: "Edeltraud Silber, die Chefin, sitzt vor einem Blatt Papier. Es ist fast ganz schwarz. Fragen Sie, was los ist."
+    text: "„Ich schwärze seit 60 Jahren“, sagt Frau Silber. „Jetzt soll mir Gundula bei einem Brief an den Vermieter helfen. In meinem Text steht nur noch: **‚Sehr … Heizung … Gruß‘**. Wie bleibt der Text geheim, und man versteht ihn trotzdem?“"
+    antworten:
+      - {punkte: 1, text: "Schreiben Sie nur Ihren Vornamen. Das merkt keiner.", wirkung: "„Edeltraud“, sagt Gundula. „In der Kurzen Straße gibt es genau eine.“ Frau Silber setzt langsam eine Sonnenbrille auf."}
+      - {punkte: 0, text: "Schreiben Sie alles hinein und oben „Streng geheim“.", wirkung: "Gundula liest den Brief laut vor. „Streng geheim“ sagt sie dabei besonders deutlich. Oben klatschen drei Kunden."}
+      - {punkte: 2, text: "Nehmen Sie Platzhalter: [Name], [Straße]. Echtes kommt später dazu.", wirkung: "„Decknamen für Wörter!“, ruft Frau Silber. „Warum haben wir das 1974 nicht gewusst?“ Sie schreibt sofort an [Name]."}
+    tipp: "Die KI braucht keine echten Namen. Lesen Sie in Abschnitt 4: Dort heißt der Patient Max Mustermann."
+    merke: "Schreiben Sie für die KI Platzhalter wie [Name]. Die echten Angaben tragen Sie am Ende selbst ein."
+    satz: "Den Namen trage ich später selbst ein."
+  - id: bausteine
+    bei: tibor
+    uhr: "12:00"
+    auftrag: "Im Stadtpark steht ein Mann mit lila Mütze sehr still neben einer Bank. Es ist Tibor. Er ist heute ein Busch. Sprechen Sie leise mit ihm."
+    text: "„Gut, dass Sie mich gefunden haben“, flüstert Tibor. „Ich habe einen geheimen Code: **R-Z-F-L**. Damit versteht Gundula jeden Auftrag. Aber meine Kabel sind durcheinander. Es liegt an der Mütze.“"
+    art: verbinden
+    frage: "Welcher Baustein ist das? Verbinden Sie die Paare."
+    paare:
+      - ["„Du bist Kundenberaterin.“", "Rolle"]
+      - ["„Hilf mir, eine Absage zu schreiben.“", "Ziel"]
+      - ["„Als Tabelle, bitte.“", "Format"]
+      - ["„Höchstens fünf Sätze.“", "Länge"]
+      - ["„Ändere nur die Fehler.“", "lässt Ihren Stil, wie er ist"]
+    fertig: "Alle Lampen im Park gehen an. Es ist 12 Uhr mittags. Tibor verbeugt sich, soweit ein Busch das kann."
+    wirkung:
+      - "Es hat gefunkt. Tibors Mütze ist jetzt schwarz. „Noch besser getarnt“, sagt er."
+      - "Fast alle Lampen leuchten. Die letzte blinkt. „Das ist Morse“, sagt Tibor. „Sie sagt: Hunger.“"
+      - "„Code geknackt!“, ruft Tibor. Zwei Spaziergänger drehen sich um. „Busch“, sagt er schnell."
+    tipp: "R-Z-F-L heißt Rolle, Ziel, Format, Länge. Lesen Sie Abschnitt 1."
+    merke: "Ein guter Auftrag hat vier Bausteine: Rolle, Ziel, Format und Länge."
+    satz: "Als kurze Liste, höchstens fünf Sätze."
+  - id: praxis
+    bei: butterweck
+    uhr: "13:00"
+    auftrag: "Am Ententeich hält Herr Butterweck drei Zettel in der Hand. Eine Ente liest mit. Gehen Sie zu ihm."
+    text: "„Ich muss einen Arzttermin verschieben“, sagt Herr Butterweck. „Gundula hat mir drei E-Mails geschrieben. Die Enten sind für die dritte, die ist am längsten. **Welche schicke ich an die Praxis?**“"
+    antworten:
+      - {punkte: 0, text: "„Hochverehrte Heldin der Medizin! Mein Herz weint, denn der Dienstag …“", wirkung: "Die Praxis ruft sofort zurück. Sie machen sich Sorgen um sein Herz. Er hat jetzt zwei Termine."}
+      - {punkte: 2, text: "„Am Dienstag kann ich leider nicht. Haben Sie bitte einen neuen Termin für mich?“", wirkung: "Zehn Minuten später kommt die Antwort: Donnerstag, 9 Uhr. Die Enten nicken. Eine notiert es."}
+      - {punkte: 1, text: "„Di geht nicht. Neuer Termin. Butterweck.“", wirkung: "Die Praxis versteht es, aber sie antwortet genauso: „Do. 9. Praxis.“ Herr Butterweck ist beleidigt."}
+    tipp: "Die KI kann viele Töne, aber Sie wählen aus. Lesen Sie Abschnitt 4."
+    merke: "An eine Praxis oder ein Amt schreiben Sie höflich, klar und kurz: Was geht nicht, und was möchten Sie?"
+    satz: "Haben Sie bitte einen neuen Termin für mich?"
+  - id: strom
+    bei: adaeze
+    uhr: "15:00"
+    auftrag: "Zurück im Waschsalon wartet Adaeze Nwosu mit einem Brief und einer nassen Schürze. Sprechen Sie mit ihr."
+    text: "„Post von der Stromfirma!“, sagt Adaeze. „Ich mache solche Briefe nie auf. Ich stelle sie zu den Kakteen, dann traue ich mich nicht mehr hin. **Aber heute habe ich einen geöffnet.** Mit Handschuhen.“"
+    art: schwaerzen
+    kulisse: salon
+    wer: adaeze
+    rechner: gundula
+    auftakt: "Gundula kommt mit dem Lastenaufzug nach oben. Der Brief ist diesmal länger, und mehr Zahlen sind privat. Lesen Sie jede Zeile genau."
+    bitte: "„Muss ich etwas bezahlen? Oder bekomme ich etwas?“, fragt Adaeze. „Ich sehe nur Zahlen. Es sind keine schönen Zahlen.“"
+    teile:
+      - {weg: true, text: "Frau Adaeze Nwosu, Hafenstraße 3", grund: "Name und Adresse müssen weg."}
+      - {weg: true, text: "Kundennummer 552 81 90", grund: "Mit der Kundennummer kann jemand Ihren Vertrag finden."}
+      - {text: "Ihre Jahresabrechnung für Strom ist fertig.", grund: "Das Thema braucht Gundula. Eine Abrechnung bekommt fast jeder."}
+      - {text: "Sie haben weniger verbraucht und bekommen 48 Euro zurück.", grund: "Um diesen Satz geht es im Brief."}
+      - {weg: true, text: "Ihr Konto: DE00 1234 5678 9000", grund: "Eine Kontonummer gehört nie in eine KI."}
+      - {text: "Ab dem 1. April zahlen Sie im Monat 62 Euro statt 70 Euro.", grund: "Den Betrag und das Datum muss Gundula erklären."}
+      - {text: "Bitte ändern Sie dafür Ihren Dauerauftrag bei der Bank.", grund: "Das ist die Aufgabe für Adaeze."}
+      - {weg: true, text: "Ihr Stromzähler hat die Nummer 004 7718.", grund: "Auch der Zähler gehört zu genau einer Wohnung."}
+      - {text: "Fragen beantworten wir gern bis zum 30. April.", grund: "Das ist eine Frist, und sie ist nicht privat."}
+    frage: "„Zahlen sind mein Hobby!“, sagt Gundula. „Ich habe alles verstanden. **Ganz sicher.** Fast alles. Also das meiste, sehr sicher.“"
+    antwort:
+      - {text: "Sie bekommen 48 Euro zurück.", grund: "So steht es im Brief."}
+      - {text: "Ab dem 1. April zahlen Sie 62 Euro mehr im Monat.", falsch: true, grund: "„62 Euro statt 70 Euro“ heißt: Sie zahlen 8 Euro weniger."}
+      - {text: "Sie haben weniger Strom verbraucht.", grund: "Deshalb gibt es ja Geld zurück."}
+      - {text: "Den Dauerauftrag ändert die Firma für Sie.", falsch: true, grund: "Im Brief steht: Bitte ändern Sie. Das muss Adaeze selbst tun."}
+      - {text: "Fragen können Sie bis zum 30. April stellen.", grund: "Das Datum ist richtig."}
+    dann:
+      frage: "„Und was ist ein Dauerauftrag?“, fragt Adaeze. „Gundula sagt, das ist ein Auftrag, der lange dauert. Das glaube ich nicht.“"
+      wege: ["Weiterfragen: „Erkläre das Wort Dauerauftrag einfach, mit einem Beispiel.“", "Das Wort streichen. Ein Wort, das man nicht kennt, ist nicht wichtig.", "Den Brief noch einmal schicken, diesmal mit der Kontonummer."]
+      darum: "Fragen Sie im selben Chat weiter, bis Sie es verstehen. Bei einem Dauerauftrag überweist die Bank jeden Monat den gleichen Betrag."
+    fertig: "Adaeze ändert den Dauerauftrag mit zwei Klicks. „Das war alles?“, fragt sie. „Und davor hatten die Kakteen und ich Angst!“"
+    wirkung:
+      - "Jemand hat mit der Kundennummer Strom für einen Zirkus bestellt. Der Zirkus steht jetzt vor dem Blumenladen."
+      - "Der Brief ist verstanden. Nur der Dauerauftrag heißt bei der Bank jetzt „Kaktus“."
+      - "48 Euro zurück! Adaeze schenkt Ihnen eine Rose. Gundula bekommt auch eine. Sie druckt vor Freude."
+    tipp: "Kleine Wörter sind wichtig: statt, bis, ab. Vergleichen Sie Satz für Satz, wie in Abschnitt 3."
+    merke: "Auch Kundennummer, Kontonummer und Zählernummer sind persönliche Daten. Prüfen Sie jede Zahl im Original."
+    satz: "Können Sie mir das bitte mit einem Beispiel erklären?"
+  - id: quelle
+    bei: uhu
+    uhr: "20:30"
+    auftrag: "Auf dem Dach sitzt Agent Uhu neben der Antenne und macht ein ernstes Gesicht. Er kann kein anderes. Fragen Sie, was er gehört hat."
+    text: "„Zwei Maschinen streiten“, sagt Agent Uhu. „Wie lang ist die Kündigungsfrist, wenn der Chef nach 6 Jahren kündigt? Gundula sagt: **4 Wochen**. Der Kopierer von gegenüber sagt: **2 Monate**. Wem glauben wir?“"
+    antworten:
+      - {punkte: 2, text: "Keinem von beiden. Wir lesen es in einer sicheren Quelle nach.", wirkung: "Agent Uhu holt das Gesetz unter dem Flügel hervor: 2 Monate zum Monatsende. „Der Kopierer hatte recht“, sagt er. „Er hat es sicher irgendwo abgeschrieben.“"}
+      - {punkte: 0, text: "Wir nehmen die Mitte: ungefähr sechs Wochen.", wirkung: "„Sechs Wochen“, schreibt Agent Uhu auf. Unten im Keller lacht jemand sehr leise. Es ist das Gesetz."}
+      - {punkte: 1, text: "Dem Kopierer. Zwei Monate klingt genauer.", wirkung: "Das stimmt sogar, aber es war Glück. Der Kopierer hat auch gesagt, der Mond ist aus Toner."}
+    tipp: "Wenn zwei Maschinen etwas anderes sagen, hilft nur eine sichere Quelle. Lesen Sie Abschnitt 7."
+    merke: "Wichtige Fakten prüfen Sie in einer sicheren Quelle, zum Beispiel im Gesetz oder bei einer Beratungsstelle."
+    satz: "Wo steht das im Gesetz?"
+  - id: familie
+    bei: mariam
+    uhr: "21:00"
+    auftrag: "Mariam Sahak hat noch ihre Bus-Uniform an und einen Brief vom Amt in der Hand. Es ist der schwerste Fall. Helfen Sie ihr."
+    text: "„Der Brief ist vom Amt für Familien“, sagt Mariam. „Ich habe nur ‚kein Geld‘ gelesen, dann musste ich mich setzen. Auf ein Paket. **Es hat geknackt.** Bitte helfen Sie mir, bevor ich weiterlese.“"
+    art: schwaerzen
+    kulisse: dach
+    wer: mariam
+    rechner: gundula
+    auftakt: "Gundula steht jetzt auf dem Dach. Niemand weiß, wie. Sie sagt: „Treppe.“ Im Brief stehen auch Daten von anderen Menschen. Und Gundula macht diesmal mehr als einen Fehler."
+    bitte: "„Muss ich zum Amt? Bekomme ich kein Geld mehr?“, fragt Mariam. „Im Bus habe ich immer einen Plan. Hier sehe ich nicht einmal die Haltestelle.“"
+    teile:
+      - {weg: true, text: "Frau Mariam Sahak, Turmgasse 8", grund: "Name und Adresse müssen weg."}
+      - {weg: true, text: "Aktenzeichen FA-2291", grund: "Mit dem Aktenzeichen findet man ihren ganzen Fall."}
+      - {text: "Für Ihren Antrag fehlt uns noch ein Papier.", grund: "Das ist der Grund für den Brief."}
+      - {weg: true, text: "Es geht um Ihren Sohn Elias, geboren am 4. Mai 2016.", grund: "Auch Daten von Kindern sind privat. Gundula braucht sie nicht."}
+      - {text: "Bitte schicken Sie uns bis zum 19. März eine Schulbescheinigung.", grund: "Das ist die Aufgabe mit der Frist."}
+      - {text: "Eine Kopie reicht.", grund: "Ein kurzer Satz, aber er spart einen Weg."}
+      - {text: "Die Bescheinigung bekommen Sie in der Schule.", grund: "Das braucht Mariam. Es steht keine Schule mit Namen da."}
+      - {text: "Ohne das Papier können wir ab April vorerst kein Geld zahlen.", grund: "Diesen Satz muss Gundula genau erklären."}
+      - {weg: true, text: "Ihre Sachbearbeiterin ist Frau Lenz, Telefon 0123 456-214.", grund: "Frau Lenz ist auch eine Person. Ihr Name und ihre Nummer bleiben draußen."}
+      - {text: "Abgeben können Sie das Papier dienstags von 8 bis 12 Uhr.", grund: "Tag und Uhrzeit sind wichtig und nicht privat."}
+    frage: "„Das war spannend!“, sagt Gundula. „Ich habe geweint, dabei habe ich gar keine Augen. **Hier ist die ganze Wahrheit.** Mehr oder weniger.“"
+    antwort:
+      - {text: "Es fehlt eine Schulbescheinigung.", grund: "So steht es im Brief."}
+      - {text: "Das Amt möchte das Original haben.", falsch: true, grund: "Im Brief steht: Eine Kopie reicht."}
+      - {text: "Sie haben bis zum 19. März Zeit.", grund: "Die Frist ist richtig."}
+      - {text: "Ab April bekommen Sie kein Geld mehr.", falsch: true, grund: "Das gilt nur ohne das Papier, und auch dann nur vorerst."}
+      - {text: "Die Schule gibt Ihnen das Papier.", grund: "Auch das steht im Brief."}
+      - {text: "Abgeben können Sie es jeden Tag von 8 bis 12 Uhr.", falsch: true, grund: "Im Brief steht: dienstags."}
+    dann:
+      frage: "„Die Schule sagt: Das Papier ist erst am 22. März fertig“, sagt Mariam. „Die Frist ist aber am 19. März. Was jetzt?“"
+      wege: ["Vor dem 19. März beim Amt melden und um mehr Zeit bitten.", "Warten. Das Amt weiß ja, dass die Schule langsam ist.", "Gundula fragen, ob die Frist wirklich gilt."]
+      darum: "Nur das Amt kann mehr Zeit geben. Fragen Sie vor dem Ende der Frist, am besten schriftlich."
+    fertig: "Mariam schreibt drei höfliche Sätze an das Amt. Dann isst sie einen Haferkeks. Offiziell gibt es hier keine Haferkekse."
+    wirkung:
+      - "Elias bekommt jetzt Post aus elf Ländern. Er ist 10 und findet es großartig. Seine Mutter nicht."
+      - "Das meiste ist gut gegangen. Nur Frau Lenz vom Amt bekommt seit heute Angebote für Haferkekse."
+      - "„Es ist nur ein Papier“, sagt Mariam und lacht. Unten hupt ein Bus. Es klingt fröhlich."
+    tipp: "Prüfen Sie auch kleine Wörter wie „vorerst“ und „dienstags“. Lesen Sie Abschnitt 3 noch einmal."
+    merke: "Auch Daten von anderen Menschen bleiben draußen. Mehr Zeit bekommen Sie nur vom Amt, nicht von der KI."
+    satz: "Ich bitte Sie um mehr Zeit bis zum 24. März."

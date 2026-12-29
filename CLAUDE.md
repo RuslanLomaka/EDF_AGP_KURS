@@ -316,7 +316,9 @@ runs it, `abenteuer-bilder.js` draws, `abenteuer-spiele.js` holds the tasks betw
   commands a literal broom, wires the words, four talks, side quests, epilogue), `ki-spielplatz` (medium to hard: an allotment garden colony where a genie lives in a thermos flask, does
   exactly what one says, tells everything on and makes things up; three wishes, each harder, wires the sentences, four talks, side quests, epilogue),
   `feste-und-traditionen` (medium to hard: the year is a sea, feasts are islands and a storm has broken the bridges between holiday and weekend; three bridges of leave, each harder, catch the
-  legal holidays, choose the presents, wire the greetings, seven talks, side quests, epilogue).
+  legal holidays, choose the presents, wire the greetings, seven talks, side quests, epilogue),
+  `ki-im-alltag` (medium to hard: retired secret agents under a launderette help the neighbours with their letters; three letters, each harder, are blacked out for a computer from 1962 that keeps
+  no secrets and makes mistakes, wires the prompt code, four talks, side quests, epilogue).
 
 How it is written: a ` ```abenteuer ` block holds one line,
 `datei: <slug>.abenteuer.yaml`; the file next to the article holds the content, `abenteuer_html` in `build.py` checks it.
@@ -417,6 +419,10 @@ How it is written: a ` ```abenteuer ` block holds one line,
   days (not on those in `sperre`: day and reason) so that the longest chain of free days comes out, then walk; step 3: `zusatz` (`was`, three `wege` with `text`, `darum`, one `gut: true`). `fertig`: the last text; `kulisse`: ostern,
   mai, winter. One mistake still gives two points, two or three give one; the third failed walk shows the solution. Rules are tested in `assets/bruecke.test.js`. Map tiles of the feasts: `Ξ` giant egg, `Σ` lantern on a pole
   (glows in the evening), `Ψ` maypole; an island is grass `g` in open sea `3`; `wetter: konfetti`; `hut: narr` (fool's cap); `wesen` also has a `hase` and a `gans`.
+- `art: schwaerzen` (`abenteuer-schwaerzen.js`): a letter for a computer that passes everything on. `wer` (from `team`) says `bitte`; of the 5 to 12 `teile` (`text`, `grund`, `weg: true` = private) the learner
+  blacks out the private ones, no more and no less. Then the computer (`rechner`, from `team`) says `frage` and gives its `antwort` (3 to 7 sentences: `text`, `grund`, `falsch: true`), which is compared with the
+  letter; last `dann` (`frage`, three `wege`, the right one first, `darum`): what to do now. `auftakt`, `fertig`: texts; `kulisse`: salon, keller, dach. One mistake still gives two points, two or three
+  give one. Rules are tested in `assets/schwaerzen.test.js`. Map tiles: `Θ` washing machine, `Ж` dish antenna.
 - `ende.enden`: several endings (`titel`, `text`, `tipp`, `szene` + `punkte`, `geholfen` = side quests); the first that fits is shown,
   the last one has no condition.
 - `nebenaufgaben`: side quests (blue "?" over a person): somebody who is not the person of the scene asks for help, a thing is found or carried, thanks.
@@ -426,7 +432,7 @@ How it is written: a ` ```abenteuer ` block holds one line,
   outside a scene), `stufen` (levels from `ab` points), `entdeckungen` (hidden jokes and facts to tap;
   they only sparkle briefly, on purpose: finding them is part of the fun, so no hints or markers).
 - `ende`: the texts of the last screen (`titel`, `ort`, `alle`). Rain, snow and leaves fall only outdoors. `klein: true` in
-  `aussehen` draws a child, `hut` a helmet, pointed hat, crown, captain's or cowboy hat (`cowboy`), `troll: true` a troll; `wesen` a dragon, ghost (`farbe: rosa` for a pink one), will-o'-the-wisp, meadow people (`schnecke`, `ameise`, `grille`, `wespe`, `marienkaefer`, `muecke`), sea people (`krake`, `hai`, `krabbe`), robot, yeti, stork (`storch`), owl (`eule`), broom (`besen`), genie (`kannengeist`), garden gnome (`zwerg`), mole (`maulwurf`) or parrot (`papagei`).
+  `aussehen` draws a child, `hut` a helmet, pointed hat, crown, captain's or cowboy hat (`cowboy`), `troll: true` a troll; `wesen` a dragon, ghost (`farbe: rosa` for a pink one), will-o'-the-wisp, meadow people (`schnecke`, `ameise`, `grille`, `wespe`, `marienkaefer`, `muecke`), sea people (`krake`, `hai`, `krabbe`), robot, yeti, stork (`storch`), owl (`eule`), broom (`besen`), genie (`kannengeist`), garden gnome (`zwerg`), mole (`maulwurf`), old computer (`rechner`) or parrot (`papagei`).
 - `szenen`: one talk each, with `uhr`, `auftrag`, `text`, three `antworten` worth 2, 1 and 0 points, each with a
   `wirkung`; `tipp` after a weak answer, `merke` (the rule), `satz` (the phrase the learner collects), optional `weiter`,
   `plaetze`, `treff`, `knopf`, `laune`. `{name}`, `{vorname}`, `{anrede}` stand for the chosen figure.
