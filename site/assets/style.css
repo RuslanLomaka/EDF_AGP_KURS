@@ -753,7 +753,7 @@ html.ampel-offen { overflow: hidden; }
   .sn-titel, .sn-klein { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .sn-titel { font-weight: 700; font-size: 0.95rem; }
   .sn-klein { font-size: 0.8rem; color: var(--muted); }
-  .sn-ort:not(:empty) + .sn-stand:not(:empty)::before { content: " · "; }
+  .sn-ort:not(:empty):has(+ .sn-stand:not(:empty))::after { content: " · "; }
   @media (max-width: 30rem) { .sn-ort:has(+ .sn-stand:not(:empty)) { display: none; } }  /* no room for both */
   .sn-auf { flex: none; color: var(--muted); transition: transform 0.2s ease; }
   .offen .sn-auf { transform: rotate(180deg); }
