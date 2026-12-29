@@ -1,0 +1,492 @@
+# The game "Das Kalendermeer" in the lesson feste-und-traditionen (```abenteuer block): the year is a sea, every feast an island. A storm has broken
+# all bridges; the learner is the new bridge builder of the calendar office and has only a few planks: days of leave.
+# Main kind of play: "art: bruecke" (assets/abenteuer-bruecke.js): which days are legal holidays here, then the longest chain of free days.
+# Three bridges, each harder. All people are invented; the dates are real (2027), the rules stand in the lesson.
+# Translations of auftrag, merke and satz are in feste-und-traditionen.sprachen.yaml under the same scene ids.
+titel: "Das Kalendermeer"
+einleitung: "Das Jahr ist ein Meer. Jedes Fest ist eine Insel, und zwischen den Inseln schwimmen die Arbeitstage. Letzte Nacht hat ein Sturm alle Brücken kaputt gemacht. Niemand kommt mehr vom Feiertag ins Wochenende! Das Kalenderamt hat eine neue Person für den Brückenbau eingestellt: Sie. Die schlechte Nachricht: Ein Brett kostet einen Urlaubstag, und Sie haben nur wenige. Die gute Nachricht: Der Fährmann fährt Sie überallhin. Er heißt Herr Montag."
+ende:
+  titel: "Alle Brücken stehen. Frohes neues Jahr!"
+  ort: "auf der Weihnachtsinsel, kurz nach Mitternacht"
+  alle: "Sie haben alle Geheimnisse gefunden. Das Kalenderamt nennt einen Tag nach Ihnen: {vorname}tag. Er ist am 30. Februar. Sie haben immer frei."
+  spaeter: "Ein Jahr später …"
+  epilog:
+    - {szene: ankunft, gut: "Herr Montag hat an seinem Geburtstag drei Kuchen mitgebracht. Seitdem seufzt auf der Fähre niemand mehr. Jedenfalls nicht laut.", sonst: "Herr Montag hat Ihren zu frühen Glückwunsch überlebt. Er klopft trotzdem jeden Tag dreimal auf Holz. Auf einer Fähre ist das leicht."}
+    - {szene: ostern, gut: "Der Osterhase nimmt jetzt nach jedem Osterfest seinen Ersatzruhetag. Er verbringt ihn im Bett. Unter dem Bett liegen noch elf Eier.", sonst: "Der Osterhase hat seinen freien Tag vergessen. Dafür hat er ihn versteckt, sagt er. Er sucht noch."}
+    - {szene: koeln, gut: "Jupp war neun Tage lang mit dem Rad unterwegs. Er kam bis Düsseldorf. Dort hat er sehr leise „Alaaf“ gesagt.", sonst: "Jupp hatte nur fünf Tage frei. Er hat trotzdem „neun“ erzählt. In Köln zählt man an Karneval nicht so genau."}
+    - {szene: muenchen, gut: "Vroni hat zehn Tage frei gehabt und genau nichts gemacht. Sie sagt, es war der beste Urlaub ihres Lebens.", sonst: "Vroni kam am 7. Januar ins Büro. Dort war niemand. Alle anderen hatten eine Brücke gebaut."}
+    - {szene: allein, gut: "An Heiligabend saßen elf Leute an Ihrem Tisch. Herr Montag hat die Suppe gelobt und dann gesungen. Man hat ihn bis zur Osterinsel gehört.", sonst: "Herr Montag hat an Heiligabend mit Herrn Sonntag Karten gespielt. Beide haben geschummelt. Es war ein schöner Abend."}
+    - {aufgaben: 3, gut: "Gans Martina macht jetzt Karriere als Kindermädchen für Laternenkinder. Niemand hat etwas gemerkt. Alle Kinder können seitdem schnattern."}
+stufen:
+  - {ab: 0, name: "Schwimmring", text: "Sie sind noch oft ins Wasser gefallen. Lesen Sie die Abschnitte 2 bis 4 noch einmal, dann hält die nächste Brücke."}
+  - {ab: 10, name: "Holzsteg", text: "Es wackelt, aber es trägt. Bei den Feiertagen und den Bräuchen fehlt noch ein Nagel."}
+  - {ab: 17, name: "Steinbrücke", text: "Über Ihre Brücken geht man trocken ins Wochenende. Fast alles sitzt."}
+  - {ab: 23, name: "Regenbogenbrücke", text: "Aus vier Tagen machen Sie neun, und die Nachbarn feiern mit. Das Kalendermeer verneigt sich, so gut ein Meer das kann."}
+helden:
+  - {name: "Nora Winter", vorname: "Nora", anrede: "Frau Winter", aussehen: {haut: "#f1cbaa", haar: "#7a4a26", frisur: lang, hemd: "#c2410c", hose: "#2f3550"}}
+  - {name: "Ben Hofmann", vorname: "Ben", anrede: "Herr Hofmann", aussehen: {haut: "#eec3a0", haar: "#d8a441", frisur: kurz, brille: true, hemd: "#0f766e", hose: "#3e4354"}}
+  - {name: "Lucía Romero", vorname: "Lucía", anrede: "Frau Romero", aussehen: {haut: "#d9a47c", haar: "#1f1a24", frisur: locken, hemd: "#7c3aed", hose: "#39406b"}}
+  - {name: "Samuel Boateng", vorname: "Samuel", anrede: "Herr Boateng", aussehen: {haut: "#7d4e32", haar: "#1f1a24", frisur: kurz, bart: true, hemd: "#d99a00", hose: "#2f3550"}}
+orte:
+  karneval:
+    titel: "Die Karnevalsinsel"
+    wann: "Donnerstag, 4. Februar 2027. Es regnet Konfetti."
+    jahreszeit: winter
+    wetter: konfetti
+    start: [11, 8]
+    farben: {dach: "#d92d20"}
+    karte:
+      - "3333333333333333333333"
+      - "333XXXggXXXggXXXgggg33"
+      - "33gEdEggEdEggEdEgggg33"
+      - "3ggggggggggggggggggLg3"
+      - "3gghhhhhhhhhhhhhhhhgg3"
+      - "3LggggghhggggghhggggA3"
+      - "33gAggggghhghhggggggg3"
+      - "333gggggggghggggLggg33"
+      - "33333gggggghggggg33333"
+      - "3333333333oo3333333333"
+      - "3333333333oo3333333333"
+  ostern:
+    titel: "Die Osterinsel"
+    wann: "Samstag, 20. März 2027. Nein, es ist nicht die mit den großen Steinköpfen."
+    jahreszeit: fruehling
+    start: [10, 8]
+    tiere:
+      - {art: schmetterling, von: [12, 7], bis: [15, 7], name: "Ein Zitronenfalter", text: "Er ist der Erste in diesem Jahr. Er hat keinen Kalender und kommt trotzdem jedes Jahr pünktlich."}
+    karte:
+      - "3333333333333333333333"
+      - "33333gggggggggggg33333"
+      - "333ggggΞgggggAggggg333"
+      - "33gAgggggggggggggΞggg3"
+      - "3gggghhhhhhhhhhhgggg33"
+      - "3ggghhgggggggghhggggg3"
+      - "33Ξghgggg;gggggghggAg3"
+      - "333ghhgggggggggghggg33"
+      - "3333ghhhhhhhhhhhhggg33"
+      - "333333333oo33333333333"
+      - "333333333oo33333333333"
+  mai:
+    titel: "Die Maiinsel"
+    wann: "Freitag, 30. April 2027. Heute Nacht tanzt man in den Mai."
+    jahreszeit: sommer
+    start: [8, 8]
+    karte:
+      - "3333333333333333333333"
+      - "3333ggggggggggggggg333"
+      - "33ggAgggggggggggAggg33"
+      - "3gggggggggggggggggggg3"
+      - "3ggghhhhhhhhhhhhhhggg3"
+      - "3gggh{ggggΨggggg{hggg3"
+      - "33gghgggggggggggghgg33"
+      - "333ghhhhhhhhhhhhhhg333"
+      - "33333ggggiggggigg33333"
+      - "33333333oo333333333333"
+      - "33333333oo333333333333"
+  laternen:
+    titel: "Die Laterneninsel"
+    wann: "Donnerstag, 11. November 2027, am frühen Abend"
+    jahreszeit: herbst
+    licht: abend
+    wetter: laub
+    start: [11, 8]
+    karte:
+      - "3333333333333333333333"
+      - "333gggggggggggggggg333"
+      - "33gAggΣggggΣggggΣgAg33"
+      - "3gggggggggggggggggggg3"
+      - "3gghhhhhhhhhhhhhhhhgg3"
+      - "3gghggggggggggggggghg3"
+      - "3gghggΣgggg+ggggΣgghg3"
+      - "33ghhhhhhhhhhhhhhhhhg3"
+      - "333gggggAgggggAgggg333"
+      - "3333333333oo3333333333"
+      - "3333333333oo3333333333"
+  weihnachten:
+    titel: "Die Weihnachtsinsel"
+    wann: "Freitag, 17. Dezember 2027, 16 Uhr. Es schneit."
+    jahreszeit: winter
+    licht: abend
+    wetter: schnee
+    start: [11, 8]
+    karte:
+      - "3333333333333333333333"
+      - "3333gggggggggggggg3333"
+      - "33ggg^ggggggggg^gggg33"
+      - "3gggggggggggggggggggg3"
+      - "3ggghhhhhhhhhhhhhhggg3"
+      - "3gghhggmggg^gggg[]hgg3"
+      - "33ghgggggggggggggghgg3"
+      - "333hhhhhhhhhhhhhhhhg33"
+      - "33333ggLgggggggLgg3333"
+      - "3333333333oo3333333333"
+      - "3333333333oo3333333333"
+  silvester:
+    titel: "Die letzte Nacht im Jahr"
+    wann: "Freitag, 31. Dezember 2027, kurz vor Mitternacht"
+    jahreszeit: winter
+    licht: nacht
+    wetter: konfetti
+    start: [11, 8]
+    farben: {fassade: "#b8674d"}
+    karte:
+      - "3333333333333333333333"
+      - "3333gggggggggggggg3333"
+      - "33ggg^ggggggggg^gggg33"
+      - "3gggggggggggggggggggg3"
+      - "3ggghhhhhhhhXXXXXXggg3"
+      - "3gghhggmggg^EfdEfEhgg3"
+      - "33ghgggggggggggggghgg3"
+      - "333hhhhhhhhhhhhhhhhg33"
+      - "33333ggLgggggggLgg3333"
+      - "3333333333oo3333333333"
+      - "3333333333oo3333333333"
+personen:
+  - {id: montag, name: "Herr Montag", rolle: "Fährmann, der unbeliebteste Tag der Woche", ort: karneval, steht: [9, 8], treff: [10, 8], blick: rechts, aussehen: {haut: "#eec3a0", haar: "#8d8a95", frisur: kurz, bart: true, hut: kapitaen, hemd: "#475569", hose: "#1f2430"}, nebenbei: ["„Alle fragen: Ist denn schon wieder Montag?“, sagt Herr Montag. „Ja. Ich komme jede Woche. Ich habe mir das nicht ausgesucht.“", "„Freitag bekommt Blumen“, sagt Herr Montag. „Ich bekomme Kaffeeflecken.“", "„Früher war ich blau“, sagt Herr Montag. „Der blaue Montag. Da hat keiner gearbeitet. Das waren Zeiten!“"]}
+  - {id: jupp, name: "Jupp Schmitz", rolle: "aus Köln, seit dem 11. November gut gelaunt", ort: karneval, steht: [16, 3], treff: [16, 4], blick: unten, aussehen: {haut: "#f3cdb4", haar: "#c2571f", frisur: kurz, hut: narr, hemd: "#d92d20", hose: "#2563eb"}, nebenbei: ["„Et hätt noch immer jot jejange“, sagt Jupp. „Das ist Kölsch und heißt: Es ist noch immer gut gegangen. Ich bin damit bis hierher gekommen.“", "„Das ist kein Kostüm“, sagt Jupp und klingelt. „Das ist meine Dienstkleidung.“", "„In Düsseldorf ist es auch schön“, flüstert Jupp. „Aber das habe ich nie gesagt.“"]}
+  - {id: elif, name: "Elif Aydın", rolle: "Ihre Kollegin im Kalenderamt, Abteilung Vollmond", ort: karneval, steht: [5, 3], treff: [5, 4], blick: unten, aussehen: {haut: "#dfae84", haar: "#3a2418", frisur: lang, hemd: "#0e7490", hose: "#3f2a4d"}, nebenbei: ["„Ostern hängt am Mond, das Zuckerfest auch“, sagt Elif. „Seit ich hier arbeite, habe ich großen Respekt vor dem Mond. Und kein Wochenende.“", "„Mein Mann kommt aus Bremen“, sagt Elif. „Wir feiern alles. Letztes Jahr waren es 41 Feste und 9 Kilo.“"]}
+  - {id: freitag, name: "Frau Freitag", rolle: "der beliebteste Tag der Woche, und sie weiß es", ort: karneval, steht: [18, 6], treff: [17, 6], blick: links, aussehen: {haut: "#f1cbaa", haar: "#e0b04a", frisur: dutt, hemd: "#db2777", hose: "#7c3aed"}, nebenbei: ["„Danke, danke, bitte keine Fotos“, sagt Frau Freitag. „Ich bin auch nur ein Tag wie jeder andere.“ Sie glaubt es selbst nicht.", "„Ab 14 Uhr erreichen Sie mich nicht mehr“, sagt Frau Freitag. „Das ist Tradition.“"]}
+  - {id: hase, name: "Der Osterhase", rolle: "bringt Eier, legt sie aber nicht", ort: ostern, steht: [6, 3], treff: [6, 4], blick: unten, aussehen: {wesen: hase}, nebenbei: ["„Ich lege keine Eier“, sagt der Osterhase. „Das macht das Huhn. Das Huhn bekommt nie Post.“", "„Ich verstecke 400 Eier und schreibe alles auf“, sagt der Osterhase. „Dann verstecke ich den Zettel. Das ist mein Problem.“", "„Schokolade kann ich nicht mehr sehen“, sagt der Osterhase. „Ich esse nur Karotten. Heimlich.“"]}
+  - {id: sonntag, name: "Herr Sonntag", rolle: "möchte seine Ruhe", ort: ostern, steht: [14, 3], treff: [14, 4], blick: unten, aussehen: {haut: "#f1cbaa", haar: "#d9dde6", frisur: glatze, brille: true, bart: true, hemd: "#65a30d", hose: "#8d6545"}, nebenbei: ["„Pssst“, sagt Herr Sonntag.", "„Ich stehe im Grundgesetz“, flüstert Herr Sonntag stolz. „Dort bin ich geschützt. Donnerstag steht nicht drin.“"]}
+  - {id: martina, name: "Martina", rolle: "ist auf keinen Fall eine Gans", ort: laternen, steht: [18, 3], treff: [18, 4], blick: links, aussehen: {wesen: gans}, nebenbei: ["„Gans? Wo?“, fragt Martina und schaut sich um. „Ich bin eine große Taube. Mit Halsschmerzen.“", "„In vielen Familien gibt es heute Gans mit Rotkohl“, flüstert Martina. „Ich empfehle dieses Jahr nur den Rotkohl.“"]}
+  - {id: vroni, name: "Vroni Huber", rolle: "aus München, kennt jeden Heiligen persönlich", ort: weihnachten, steht: [6, 3], treff: [6, 4], blick: unten, aussehen: {haut: "#f3cdb4", haar: "#6b4a2f", frisur: dutt, hut: zipfel, hutfarbe: "#15803d", hemd: "#15803d", hose: "#4a3527"}, nebenbei: ["„In Bayern haben wir die meisten Feiertage“, sagt Vroni. „Wir geben aber nicht damit an. Nur montags bis sonntags.“", "„In Augsburg gibt es sogar noch einen mehr“, sagt Vroni. „Dort haben sie am 8. August frei, nur diese eine Stadt. Ich ziehe bald um.“"]}
+  - {id: heiligabend, name: "Herr Heiligabend", rolle: "der 24. Dezember, sehr feierlich", ort: weihnachten, steht: [13, 3], treff: [13, 4], blick: unten, aussehen: {haut: "#eec3a0", haar: "#ffffff", frisur: kurz, bart: true, hut: zipfel, hutfarbe: "#d92d20", hemd: "#d92d20", hose: "#7a1f1f"}, nebenbei: ["„Wissen Sie, was im Gesetz über mich steht?“, fragt Herr Heiligabend. „Ladenschluss 14 Uhr. Das ist alles. Ladenschluss!“", "„Alle singen über mich“, sagt Herr Heiligabend. „Aber einen freien Tag gibt mir keiner.“"]}
+  - {id: silvester, name: "Herr Silvester", rolle: "der 31. Dezember, sein lauter Bruder", ort: weihnachten, steht: [15, 3], treff: [16, 3], blick: rechts, aussehen: {haut: "#eec3a0", haar: "#1f1a24", frisur: kurz, hut: spitz, hemd: "#1f2430", hose: "#1f2430"}, nebenbei: ["„Ich bin auch kein Feiertag!“, ruft Herr Silvester. „Offiziell bin ich ein Freitag. Ein FREITAG!“", "„Zehn, neun, acht …“, sagt Herr Silvester. „Entschuldigung, das ist nur eine Angewohnheit.“"]}
+  - {id: lotte, name: "Lotte", rolle: "6 Jahre, wartet noch auf den Nikolaus", ort: weihnachten, steht: [4, 6], treff: [5, 6], blick: rechts, aussehen: {haut: "#f1cbaa", haar: "#c2571f", frisur: locken, hemd: "#2563eb", hose: "#db2777", klein: true}, nebenbei: ["„Ich war dieses Jahr zu 80 Prozent lieb“, sagt Lotte. „Mama sagt 60. Wir haben uns auf 70 geeinigt.“", "„Der Schneemann kann mich hören“, flüstert Lotte. „Er hat aber keine Meinung.“"]}
+nebenaufgaben:
+  - id: wochenende
+    von: freitag
+    titel: "Das verlorene Wochenende"
+    bitte: "„Eine Katastrophe!“, ruft Frau Freitag. „Mein Wochenende ist weg! Ein kleines Paket mit Schleife. Der Sturm hat es mitgenommen. Ich glaube, es liegt ganz links, bei den Bäumen. Ohne Wochenende bin ich ja nur … ein zweiter Donnerstag!“"
+    wartet: "„Ganz links bei den Bäumen“, sagt Frau Freitag und setzt sich auf ihren Koffer. „Bitte schnell. Es ist gleich 14 Uhr.“"
+    ding: "Ein Wochenende, gut verpackt"
+    bild: paket
+    bei: [2, 6]
+    fund: "Hier liegt es im Schnee! Auf dem Paket steht: „Bitte erst am Freitag öffnen.“ Es schnarcht leise."
+    dank: "„Mein Wochenende!“, ruft Frau Freitag und umarmt das Paket. „Es ist sogar noch warm.“ Dann ist sie weg. Es ist 13:59 Uhr."
+  - id: tarnung
+    von: martina
+    titel: "Martinas Tarnung"
+    bitte: "„Psst! Sie da!“, zischt jemand mit Sonnenbrille. „Heute ist der 11. November. Das ist für … Tauben wie mich ein gefährlicher Tag. Ich brauche eine Laterne! Dann denken alle, ich bin ein Kind. Unten links hat jemand eine vergessen.“"
+    wartet: "„Unten links, am Ufer“, zischt Martina. „Und gehen Sie ganz normal. Nicht watscheln. Watscheln fällt auf.“"
+    ding: "Eine Laterne"
+    bild: laterne
+    bei: [3, 8]
+    fund: "Eine Laterne mit einem lachenden Mond. Am Griff steht: „Gehört Oskar, Gruppe Regenwurm“. Oskar hat schon eine neue. Bringen Sie sie Martina."
+    dank: "Martina nimmt die Laterne in den Schnabel und singt: „Ich geh mit meiner Laterne …“ Drei Kitagruppen laufen sofort hinter ihr her. Sie ist nicht mehr zu erkennen."
+  - id: stiefel
+    von: lotte
+    titel: "Lottes Stiefel"
+    bitte: "„Mein Stiefel ist weg!“, sagt Lotte. „Ich habe ihn am 5. Dezember vor die Tür gestellt, ganz sauber. Am 6. war er weg! Der Nikolaus hat ihn mitgenommen, zum Füllen. Jetzt findet er nicht zurück. Hilfst du mir? Ich glaube, er ist oben rechts.“"
+    wartet: "„Oben rechts hinter dem Baum“, sagt Lotte. „Mein anderer Fuß wird langsam kalt.“"
+    ding: "Ein Stiefel, gut gefüllt"
+    bild: stiefel
+    bei: [18, 2]
+    fund: "Da steht der Stiefel im Schnee. Nüsse, eine Mandarine, ein Schokoladenmann ohne Kopf. Daneben sind die Spuren von einem Hund. Er hatte auch ein schönes Fest."
+    dank: "„Der Nikolaus war da!“, ruft Lotte. „Und er hat dem Schokoladenmann den Kopf abgebissen. Das ist okay. Er hatte einen langen Weg.“"
+entdeckungen:
+  - {ort: karneval, bei: [9, 2], name: "Das mittlere Zelt", text: "Im Zelt üben 14 Männer eine Pyramide aus Menschen. Oben steht die Katze vom Hausmeister. Sie macht das seit Jahren, und sie bekommt als Einzige Applaus."}
+  - {ort: karneval, bei: [20, 5], name: "Eine halbe Krawatte", text: "Sie hängt im Baum und ist sauber abgeschnitten. Heute ist Weiberfastnacht. Irgendwo läuft ein Mann mit der anderen Hälfte herum und ist stolz darauf."}
+  - {ort: ostern, bei: [7, 2], name: "Das riesige Ei", text: "Es klopft von innen. Dann hört es auf. Ein Zettel hängt daran: „Bitte nicht bemalen, bin noch nicht fertig.“ Sie gehen leise zwei Schritte zurück."}
+  - {ort: ostern, bei: [9, 6], name: "Ein Kleeblatt mit vier Blättern", text: "Das bringt Glück! An Silvester verschenkt man es in kleinen Töpfen, zusammen mit Schweinen aus Marzipan. Dieses hier ist noch im Dienst. Lassen Sie es stehen."}
+  - {ort: mai, bei: [10, 5], name: "Der Maibaum", text: "Unten klebt ein Zettel: „Heute Nacht gut aufpassen! Das Nachbardorf will ihn stehlen.“ In Bayern ist das wirklich ein alter Brauch. Den Baum bekommt man zurück, wenn man Bier und eine Brotzeit bezahlt."}
+  - {ort: laternen, bei: [11, 6], name: "Das Martinsfeuer", text: "Drei Kinder halten Brotteig am Stock ins Feuer. Außen ist er schwarz, innen noch weich. Alle sagen: „Lecker!“ So schmeckt Tradition."}
+  - {ort: weihnachten, bei: [7, 5], name: "Der Schneemann", text: "Er trägt einen Ausweis vom Kalenderamt: „Aushilfe, Dezember bis Februar“. Unter „Lohn“ steht: „eine Möhre, brutto“."}
+szenen:
+  - id: ankunft
+    bei: montag
+    uhr: "7:00"
+    auftrag: "Die Fähre legt an. Der Fährmann hat die ganze Fahrt nichts gesagt. Jetzt räuspert er sich. Gehen Sie zu ihm."
+    text: "„Willkommen auf der Karnevalsinsel, {anrede}“, sagt Herr Montag. „Alle seufzen, wenn ich komme. Sie nicht. Das ist nett.“ Er schaut auf seine Schuhe. „Morgen habe ich übrigens Geburtstag. An einem Freitag. Natürlich.“ Was sagen Sie?"
+    antworten:
+      - {punkte: 2, text: "„Oh, wie schön! Haben Sie morgen etwas vor?“", wirkung: "Herr Montag wird rot. „Ich bringe Kuchen mit“, sagt er. „So macht man das ja hier: Wer Geburtstag hat, bringt den Kuchen.“ Er lächelt. Es knirscht ein bisschen, er macht das selten."}
+      - {punkte: 1, text: "„Aha. Und wo muss ich hier hin?“", wirkung: "„Da lang“, sagt Herr Montag und seufzt. Sie haben nichts falsch gemacht. Aber eine kleine Frage hätte ihn gefreut. Morgen haben Sie noch eine Chance."}
+      - {punkte: 0, text: "„Herzlichen Glückwunsch! Alles, alles Gute!“", wirkung: "Die Möwen verstummen. Herr Montag klopft dreimal auf Holz. „VOR dem Geburtstag? Das bringt doch Unglück!“ In diesem Moment fällt sein Hut ins Wasser. Er sieht Sie sehr lange an."}
+    tipp: "Er hat erst morgen Geburtstag. Was kann man heute schon sagen, und was nicht?"
+    merke: "Gratulieren Sie nie vor dem Geburtstag. Viele glauben, das bringt Unglück. Fragen Sie lieber, was die Person vorhat."
+    satz: "Haben Sie morgen etwas Schönes vor?"
+  - id: feiertage
+    bei: jupp
+    uhr: "9:00"
+    art: fangen
+    auftrag: "Musik! Auf einem Wagen steht ein Mann mit Glöckchen am Hut und wirft Zettel in die Luft. Gehen Sie hin."
+    text: "„Alaaf!“, ruft Jupp Schmitz. „Normal werfen wir Bonbons. Aber der Sturm hat den ganzen Kalender zerrissen. Jetzt werfe ich Kalenderblätter. Sie sind doch vom Amt? Dann fangen Sie mal die Feiertage. Aber nur die echten!“"
+    frage: "Fangen Sie nur Feiertage, die überall in Deutschland gelten."
+    bild: stern
+    faellt:
+      - {text: "Neujahr", gut: true}
+      - {text: "Karfreitag", gut: true}
+      - {text: "Ostermontag", gut: true}
+      - {text: "1. Mai", gut: true}
+      - {text: "Himmelfahrt", gut: true}
+      - {text: "Pfingstmontag", gut: true}
+      - {text: "3. Oktober", gut: true}
+      - {text: "25. Dezember", gut: true}
+      - {text: "Rosenmontag"}
+      - {text: "Heiligabend"}
+      - {text: "Silvester"}
+      - {text: "Muttertag"}
+      - {text: "Nikolaus"}
+      - {text: "St. Martin"}
+      - {text: "Valentinstag"}
+      - {text: "Halloween"}
+    wirkung:
+      - "In Ihrem Kalender haben jetzt alle am Muttertag und an Halloween frei. „Den Kalender kaufe ich!“, ruft Jupp. Das Amt kauft ihn leider nicht."
+      - "„Fast alle!“, ruft Jupp. „Einer hat sich reingeschmuggelt. War es der Rosenmontag? Der versucht das bei mir jedes Jahr.“"
+      - "„Perfekt!“, ruft Jupp und klingelt mit dem ganzen Kopf. „Schade um den Rosenmontag. In Köln hat zwar fast jeder frei, aber im Gesetz steht er nicht. Ich habe zweimal hingeschrieben.“"
+    tipp: "Neun Tage gelten überall. Rosenmontag, Heiligabend und Silvester sind nicht dabei."
+    merke: "Neun Feiertage gelten in ganz Deutschland: Neujahr, Karfreitag, Ostermontag, 1. Mai, Himmelfahrt, Pfingstmontag, 3. Oktober, 25. und 26. Dezember."
+    satz: "Ist das bei uns ein gesetzlicher Feiertag?"
+  - id: zuckerfest
+    bei: elif
+    uhr: "11:30"
+    auftrag: "Neben dem Zelt steht Ihre Kollegin Elif. Sie schaut abwechselnd in den Himmel und in den Kalender."
+    text: "„Am 9. März ist Zuckerfest“, sagt Elif. „Da kommt meine ganze Familie. Ich möchte so gern frei haben. Aber die Chefin hat gerade viel Stress. Wissen Sie was? Ich sage es ihr am Abend vorher. Dann kann sie nicht so lange darüber nachdenken.“ Was raten Sie?"
+    antworten:
+      - {punkte: 2, text: "„Fragen Sie heute, und bieten Sie einen Tausch an. Vielleicht arbeiten Sie dafür an Heiligabend?“", wirkung: "Elif geht sofort zur Chefin. Nach zwei Minuten kommt sie zurück und strahlt. „Sie hat Ja gesagt! Und sie hat sich bedankt! An Heiligabend will sonst nie jemand.“"}
+      - {punkte: 1, text: "„Warten Sie noch zwei Wochen, dann hat die Chefin weniger Stress.“", wirkung: "„Gut“, sagt Elif. Zwei Wochen später haben schon drei andere für diese Woche Urlaub bekommen. Es klappt noch, aber nur, weil Jupp auf seinen Tag verzichtet. Früher ist besser."}
+      - {punkte: 0, text: "„Melden Sie sich an dem Tag krank. Das machen doch alle.“", wirkung: "Elif schaut Sie an, als hätten Sie den Mond gestohlen. „Mit Lammbraten in der Hand? Bei elf Verwandten, die Fotos machen?“ Eine falsche Krankmeldung kann den Job kosten."}
+    tipp: "Wann kann die Chefin am besten planen? Und was hat sie davon?"
+    merke: "Frei an Ihrem Fest? Fragen Sie früh, beantragen Sie Urlaub und bieten Sie einen Tausch an."
+    satz: "Kann ich am 9. März frei haben? Dafür arbeite ich an Heiligabend."
+  - id: ostern
+    bei: hase
+    uhr: "8:00"
+    ort: ostern
+    plaetze: {montag: [12, 8]}
+    treff: [6, 4]
+    art: bruecke
+    kulisse: ostern
+    code: NW
+    land: "überall in Deutschland"
+    auftrag: "Herr Montag fährt Sie zur nächsten Insel. Es riecht nach Farbe und nach Gras. Bei dem großen Ei sitzt jemand mit sehr langen Ohren."
+    text: "„Endlich! Der Brückenbau!“, sagt der Osterhase. „In einer Woche muss ich 400 Eier verstecken, und zwischen meinen Inseln ist nur Wasser. Ich habe vier Bretter gefunden. Wie weit komme ich damit?“"
+    frage: "Bauen Sie die längste Brücke rund um Ostern. Sie haben vier Tage Urlaub."
+    von: "2027-03-20"
+    bis: "2027-04-04"
+    bretter: 4
+    tage:
+      - {tag: "2027-03-21", name: "Palmsonntag", darum: "Das ist ein Fest der Kirche an einem Sonntag. Frei ist er, weil Sonntag ist."}
+      - {tag: "2027-03-25", name: "Gründonnerstag", darum: "Der Tag vor Karfreitag ist ein normaler Arbeitstag."}
+      - {tag: "2027-03-26", name: "Karfreitag", frei: true, darum: "Der Karfreitag ist überall frei. Außerdem ist er ein stiller Tag, vielerorts ohne Tanz und Partys."}
+      - {tag: "2027-03-27", name: "Karsamstag", darum: "Heute sind alle Geschäfte offen, und alle Menschen sind darin."}
+      - {tag: "2027-03-28", name: "Ostersonntag", darum: "Das wichtigste Fest, aber im Gesetz nur ein Sonntag. Nur Brandenburg macht einen eigenen Feiertag daraus."}
+      - {tag: "2027-03-29", name: "Ostermontag", frei: true, darum: "Der Ostermontag ist überall frei. Herr Montag hat Tränen in den Augen."}
+    zusatz:
+      was: "„Am Ostermontag arbeite ich“, sagt der Osterhase. „Bekomme ich dafür etwas?“"
+      wege:
+        - {text: "Ja, einen anderen freien Tag in den nächsten acht Wochen. Extra Geld nur, wenn es im Vertrag oder Tarifvertrag steht.", gut: true, darum: "Genau. Das ist der Ersatzruhetag. Einen Zuschlag schreibt das Gesetz nicht vor, aber viele Tarifverträge haben einen."}
+        - {text: "Ja, im Gesetz steht: Am Feiertag gibt es immer doppeltes Geld.", darum: "Das glauben viele. Im Gesetz steht aber kein Zuschlag für Feiertage. Schauen Sie in den Vertrag."}
+        - {text: "Nein. Wer am Feiertag arbeitet, hat einfach Pech.", darum: "Nein, für die Arbeit an einem Werktags-Feiertag gibt es einen anderen freien Tag. Auch für Hasen."}
+    fertig: "Zehn freie Tage für vier Bretter! Und die Brücke geht in beide Richtungen: Man kann auch die vier Tage nach Ostern nehmen."
+    wirkung:
+      - "Der Osterhase schwimmt. Er schwimmt nicht gut, und die Eier schwimmen in die andere Richtung. „Zählen Sie zuerst die Inseln“, ruft er. „Dann die Bretter!“"
+      - "Die Brücke wackelt, aber sie hält. „Beim ersten Mal falle ich auch immer ins Wasser“, sagt der Osterhase. „Einmal war das Wasser Eierfarbe. Drei Wochen lang war ich grün.“"
+      - "Der Osterhase hüpft über die Brücke und wieder zurück. „Zehn Tage!“, ruft er. „So lange habe ich noch nie … Moment. Wo habe ich den Zettel mit den Verstecken?“"
+    tipp: "Zwei Feiertage und zwei Wochenenden liegen dicht beieinander. Verbinden Sie sie auf einer Seite von Ostern."
+    merke: "Vier Tage Urlaub vor oder nach Ostern: Sie haben zehn Tage frei. Arbeit am Feiertag bringt einen anderen freien Tag."
+    satz: "Wer hat rund um Ostern schon Urlaub eingetragen?"
+  - id: stille
+    bei: sonntag
+    uhr: "15:00"
+    plaetze: {montag: [12, 8], jupp: [17, 5]}
+    auftrag: "Unter dem Baum liegt ein Herr und möchte schlafen. Neben ihm steht Jupp mit einem Rasenmäher. Das passt nicht zusammen."
+    text: "„Morgen ist mein Tag“, flüstert Herr Sonntag. „Und dieser Mensch da will morgen den Rasen mähen!“ Jupp zuckt mit den Schultern: „Unter der Woche habe ich keine Zeit. Und sonntags sind doch alle zu Hause und können zuschauen.“ Was sagen Sie zu Jupp?"
+    antworten:
+      - {punkte: 2, text: "„Mähen Sie lieber jetzt. Sonntags ist der Rasenmäher im Wohngebiet verboten.“", wirkung: "„Den ganzen Tag?“, fragt Jupp. „Auch mittags? Auch lustig?“ – „Auch lustig“, sagen Sie. Er mäht heute. Herr Sonntag hält sich so lange zwei Ostereier an die Ohren."}
+      - {punkte: 1, text: "„Fragen Sie morgen zuerst die Nachbarn. Wenn keiner etwas sagt, ist es okay.“", wirkung: "Fragen ist freundlich. Aber hier hilft es nicht: Laute Gartengeräte sind am Sonntag im Wohngebiet immer verboten. „Ich sage übrigens etwas“, sagt Herr Sonntag, und zwar ziemlich laut."}
+      - {punkte: 0, text: "„Gute Idee! Danach können Sie noch die Bohrmaschine holen.“", wirkung: "Am Sonntag um 9 Uhr öffnen sich elf Fenster. In jedem steht ein Mensch im Schlafanzug. Niemand schaut zu. Alle schauen Sie an. Herr Sonntag weint leise in sein Kissen."}
+    tipp: "Was gilt in Wohngebieten für laute Maschinen am Sonntag?"
+    merke: "Sonntags und an Feiertagen bleiben Rasenmäher und Bohrmaschine aus, den ganzen Tag. Kochen, putzen und spielen dürfen Sie."
+    satz: "Ich mähe den Rasen lieber am Samstag."
+  - id: koeln
+    bei: jupp
+    uhr: "9:00"
+    ort: mai
+    plaetze: {jupp: [7, 3], montag: [7, 8], sonntag: [15, 6], elif: [12, 3]}
+    treff: [7, 4]
+    art: bruecke
+    kulisse: mai
+    code: NW
+    land: "in Köln (Nordrhein-Westfalen)"
+    auftrag: "Die Maiinsel! In der Mitte steht ein Baum mit bunten Bändern. Jupp winkt mit einer Fahrradklingel."
+    text: "„Ich will mit dem Rad an den Rhein, so lange wie möglich!“, sagt Jupp. „Aber ich habe nur noch vier Tage Urlaub. Den Rest hat der Karneval gefressen. Und an zwei Tagen brauchen sie mich im Betrieb. Mehr als neun Tage schafft keiner, sagt der Chef. Schaffen wir neun?“"
+    frage: "Jupp arbeitet in Köln. Bauen Sie die längste Brücke im Mai. Es gibt vier Bretter und zwei gesperrte Tage."
+    von: "2027-05-01"
+    bis: "2027-05-30"
+    bretter: 4
+    sperre:
+      "2027-05-07": "Da kommen 200 Gäste in den Betrieb. Alle müssen helfen."
+      "2027-05-20": "Da kommt die neue Maschine. Nur Jupp weiß, wo der Schalter ist."
+    tage:
+      - {tag: "2027-05-01", name: "Tag der Arbeit", frei: true, darum: "Der 1. Mai ist überall frei. Leider ist er 2027 ein Samstag."}
+      - {tag: "2027-05-06", name: "Christi Himmelfahrt", frei: true, darum: "Immer ein Donnerstag, überall frei. Viele nennen ihn Vatertag."}
+      - {tag: "2027-05-09", name: "Muttertag", darum: "Ein Sonntag mit Blumen, aber kein Feiertag. Fragen Sie Ihre Mutter, sie findet das auch falsch."}
+      - {tag: "2027-05-16", name: "Pfingstsonntag", darum: "Im Gesetz von Nordrhein-Westfalen ist das nur ein Sonntag."}
+      - {tag: "2027-05-17", name: "Pfingstmontag", frei: true, darum: "Überall in Deutschland frei. Herr Montag verbeugt sich."}
+      - {tag: "2027-05-27", name: "Fronleichnam", frei: true, darum: "In Köln ist dieser Donnerstag frei, in Hamburg oder Berlin nicht."}
+    zusatz:
+      was: "Jupps Cousine wohnt in Köln, arbeitet aber jeden Tag in Hannover (Niedersachsen). Hat sie an Fronleichnam frei?"
+      wege:
+        - {text: "Nein. Es zählt der Ort, an dem sie arbeitet.", gut: true, darum: "Richtig. In Niedersachsen ist Fronleichnam ein normaler Arbeitstag. Dafür hat sie dort am 31. Oktober einen Feiertag."}
+        - {text: "Ja. Sie wohnt ja in Köln.", darum: "Die Wohnung zählt nicht. Es zählt, wo sie arbeitet."}
+        - {text: "Ja. Fronleichnam ist überall frei.", darum: "Nein, nur in sechs Bundesländern ganz, und in Sachsen und Thüringen nur in einigen Orten."}
+    fertig: "Neun Tage mit vier Brettern, und zwar ganz am Ende vom Mai. Die ersten Lücken sahen einfacher aus, aber dort waren die gesperrten Tage."
+    wirkung:
+      - "Jupp steht bis zum Hut im Wasser. Der Hut klingelt noch. „Im Rhein ist es auch schön“, sagt er tapfer. Schauen Sie auf die Donnerstage und lassen Sie die gesperrten Tage in Ruhe."
+      - "„Acht Tage trocken, ein Tag nass“, sagt Jupp. „Damit bin ich zufrieden.“ Dann reparieren Sie das letzte Brett doch noch."
+      - "„Neun!“, ruft Jupp. „Ich nehme alles zurück, was ich über Ämter gesagt habe. Fast alles.“ Er fährt sofort los. Der Urlaub beginnt erst in drei Wochen."
+    tipp: "Suchen Sie einen Donnerstag, der frei ist, und zwei Wochenenden ohne gesperrten Tag."
+    merke: "Feiertage hängen vom Bundesland ab, und es zählt der Ort, an dem man arbeitet. Prüfen Sie zuerst die gesperrten Tage."
+    satz: "An welchen Tagen brauchen Sie mich unbedingt?"
+  - id: nachbarn
+    bei: sonntag
+    uhr: "14:00"
+    ort: mai
+    plaetze: {jupp: [7, 3], montag: [7, 8], sonntag: [15, 6], elif: [12, 3]}
+    treff: [15, 7]
+    auftrag: "Heute Abend feiert das Kalenderamt „Tanz in den Mai“, und Sie organisieren das Fest. Nebenan wohnt ausgerechnet Herr Sonntag."
+    text: "Herr Sonntag schaut auf die Lautsprecher. Er schaut auf die Trommel. Er schaut auf Jupp. „Was wird das?“, fragt er. „Und wie lange?“ Was antworten Sie?"
+    antworten:
+      - {punkte: 2, text: "„Wir feiern heute. Ab 22 Uhr sind wir leise. Hier ist meine Nummer. Kommen Sie doch auf ein Stück Kuchen vorbei!“", wirkung: "„Kuchen?“, fragt Herr Sonntag. Um 20 Uhr ist er der Erste auf der Tanzfläche. Um 22 Uhr macht er selbst die Musik leiser. „Nachtruhe!“, sagt er zu Jupp. Dann nimmt er noch ein Stück mit."}
+      - {punkte: 1, text: "„Es wird ein bisschen lauter. Ich hänge noch einen Zettel an den Baum.“", wirkung: "Ein Zettel ist gut. Aber Herr Sonntag steht ja vor Ihnen! Sagen Sie ihm, bis wann es laut ist und wie er Sie erreicht. Sonst erreicht er um 22:05 Uhr die Polizei."}
+      - {punkte: 0, text: "„Einmal im Jahr darf man laut feiern. Das ist Gesetz!“", wirkung: "„In welchem Gesetz?“, fragt Herr Sonntag. Sie suchen. Sie suchen bis 22 Uhr. Dann ist Nachtruhe, und niemand hat getanzt. Das Gesetz gibt es nämlich nicht."}
+    tipp: "Was möchte ein Nachbar vor einer Feier wissen? Und was gilt ab 22 Uhr?"
+    merke: "Ab 22 Uhr gilt Nachtruhe, auch bei Festen. „Einmal im Jahr laut“ ist ein Mythos. Sprechen Sie vorher mit den Nachbarn und geben Sie Ihre Nummer."
+    satz: "Wir feiern am Samstag. Rufen Sie mich an, wenn es zu laut ist."
+  - id: gast
+    bei: elif
+    uhr: "17:00"
+    ort: mai
+    plaetze: {jupp: [7, 3], montag: [7, 8], sonntag: [15, 6], elif: [12, 3]}
+    treff: [12, 4]
+    art: sammeln
+    auftrag: "Elif hat eine Einladung für Sie: Kaffee und Kuchen am Sonntag um 15 Uhr. Gehen Sie zu ihr."
+    text: "„Es kommen nur meine Eltern, mein Mann und die Katze“, sagt Elif. „Ganz gemütlich.“ Sie freuen sich. Und dann denken Sie: Was macht man vor so einem Besuch? Auf der Insel liegen ein paar Ideen herum. Nicht alle sind gut."
+    frage: "Was gehört zu einem Besuch am Sonntag? Gehen Sie zu den Dingen auf der Insel."
+    wahl: "Ist das eine gute Idee für den Besuch?"
+    ja: "Gute Idee"
+    nein: "Lieber nicht"
+    tasche: "Für Sonntag"
+    dinge:
+      - {bild: handy, name: "Eine schnelle Antwort: „Danke, ich komme gern!“", bei: [3, 3], gut: true, text: "Antworten Sie bald und klar. Dann weiß Elif, wie viele Tassen sie braucht. Und schreiben Sie dazu, was Sie nicht essen."}
+      - {bild: blume, name: "Ein bunter Blumenstrauß", bei: [18, 6], gut: true, text: "Immer richtig. Nehmen Sie das Papier vor der Tür ab. Rote Rosen lassen Sie lieber, Elifs Mann ist auch da."}
+      - {bild: schokolade, name: "Süßes aus Ihrer Heimat", bei: [6, 5], gut: true, text: "Klein, persönlich und lecker. Und Sie haben sofort ein Thema: „Was ist denn das?“"}
+      - {bild: sonne, name: "Schon um 14:20 Uhr klingeln", bei: [13, 6], text: "Um 14:20 Uhr sitzt Elif noch im Bademantel und sucht die Katze. Kommen Sie um 15 Uhr, höchstens zehn Minuten später."}
+      - {bild: gruppe, name: "Vier Freunde, die Elif nicht kennt", bei: [18, 3], text: "Es gibt sechs Stück Kuchen. Fragen Sie vorher, wenn Sie jemanden mitbringen möchten. Mit „jemanden“ meint man eine Person."}
+      - {bild: muenzen, name: "80 Euro in einem Umschlag", bei: [11, 8], text: "Bei einer Hochzeit ist Geld normal. Beim Sonntagskaffee macht es Elif verlegen. Etwas Kleines für etwa zehn Euro reicht."}
+      - {bild: paket, name: "Ein neuer Staubsauger", bei: [16, 8], text: "Das ist sehr großzügig. Aber es ist auch eine Aussage über die Wohnung, die Sie noch nie gesehen haben."}
+    wirkung:
+      - "Sie kommen um 14:20 Uhr mit vier Freunden und einem Staubsauger. Elif lacht so sehr, dass sie sich setzen muss. „Nächstes Mal“, sagt sie, „kommen nur Sie. Und die Blumen.“"
+      - "Fast perfekt. Elifs Mutter erzählt die Geschichte noch Jahre später, aber sie erzählt sie freundlich."
+      - "Um 15:02 Uhr stehen Sie vor der Tür, mit Blumen und etwas Süßem. „Schuhe ausziehen?“, fragen Sie. Elifs Mutter flüstert: „Den nehmen wir.“ Oder „die“. Sie ist sehr begeistert."
+    tipp: "Klein, persönlich, pünktlich. Was wäre für Elif peinlich oder zu viel?"
+    merke: "Antworten Sie bald, kommen Sie pünktlich, bringen Sie etwas Kleines mit. Etwa zehn Euro reichen. Weitere Gäste nur nach Frage."
+    satz: "Vielen Dank für die Einladung! Kann ich etwas mitbringen?"
+  - id: gruesse
+    bei: montag
+    uhr: "17:30"
+    ort: laternen
+    plaetze: {montag: [8, 3], elif: [13, 5]}
+    treff: [8, 4]
+    art: verbinden
+    auftrag: "Es wird dunkel, und alle Laternen auf der Insel sind aus. Herr Montag steht davor und übt etwas. Er übt es laut."
+    text: "„Guten Rutsch! Mein Beileid! Alaaf!“, murmelt Herr Montag. „Ich sage immer das Falsche. Letzte Woche hat jemand geheiratet, und ich habe ‚Gute Besserung‘ gesagt.“ An jeder Laterne hängt ein Gruß. Sie leuchtet erst, wenn er zum richtigen Anlass kommt."
+    frage: "Welcher Gruß passt wann? Verbinden Sie, dann gehen die Laternen an."
+    fertig: "Eine Laterne nach der anderen geht an. Die Kinder rufen „Oooh!“. Herr Montag sagt: „Frohes neues Jahr!“ Es ist November. Er übt noch."
+    paare:
+      - ["Guten Rutsch!", "Ende Dezember, zum Abschied"]
+      - ["Mein herzliches Beileid.", "Jemand ist gestorben"]
+      - ["Zum Wohl!", "Alle heben das Glas"]
+      - ["Alaaf!", "Karneval in Köln"]
+      - ["Frohes Fest!", "Zuckerfest, Ostern oder Weihnachten"]
+      - ["Gute Besserung!", "Jemand ist krank"]
+    wirkung:
+      - "Herr Montag wünscht jetzt allen Kranken einen guten Rutsch. „Das war gut gemeint“, sagt er. Die Laternen flackern ein bisschen."
+      - "„Einer hat nicht gepasst“, sagt Herr Montag. „Aber das ‚Zum Wohl‘ konnte ich schon. Das übe ich seit 1987.“"
+      - "Alle Laternen leuchten. „So hell war es an einem Donnerstag noch nie“, sagt Herr Montag. Ein Kind drückt ihm eine Laterne in die Hand. Er hält sie sehr vorsichtig."
+    tipp: "Überlegen Sie: Ist es ein trauriger Anlass, ein Fest oder ein Abschied vor Neujahr?"
+    merke: "„Guten Rutsch!“ sagt man vor Neujahr, danach „Frohes neues Jahr!“. „Frohes Fest!“ passt zu vielen Festen. Bei Trauer: „Mein herzliches Beileid.“"
+    satz: "Frohes Fest und schöne Feiertage!"
+  - id: feier
+    bei: heiligabend
+    uhr: "16:00"
+    plaetze: {montag: [9, 8], elif: [12, 6], jupp: [16, 6]}
+    ort: weihnachten
+    treff: [13, 4]
+    auftrag: "Das Kalenderamt feiert Weihnachten, draußen im Schnee. Zwei Brüder begrüßen die Gäste. Der eine flüstert, der andere schreit."
+    text: "„Willkommen“, sagt Herr Heiligabend leise. „WILLKOMMEN!“, ruft sein Bruder Silvester. „Wir sind beide keine Feiertage, aber wir haben Glühwein.“ Er hält Ihnen einen dampfenden Becher hin. Sie möchten heute keinen Alkohol trinken. Alle schauen. Was sagen Sie?"
+    antworten:
+      - {punkte: 2, text: "„Danke, ich nehme gern den Kinderpunsch. Zum Wohl!“", wirkung: "„Mit oder ohne Marshmallow?“, fragt Herr Heiligabend. Mehr passiert nicht. Niemand wundert sich. Sie stoßen an und schauen sich in die Augen. Jupp nimmt auch einen Kinderpunsch. „Der ist ja besser!“, sagt er."}
+      - {punkte: 1, text: "„Nein.“ Und dann gehen Sie schnell an den Rand und schauen aufs Handy.", wirkung: "Nein sagen ist völlig in Ordnung. Aber jetzt stehen Sie allein neben dem Schneemann. Holen Sie sich einen Punsch und kommen Sie zurück. Der Schneemann erzählt nichts Neues."}
+      - {punkte: 0, text: "„Na gut, wenn es alle machen.“ Und noch einen. Und noch einen.", wirkung: "Um 18 Uhr bieten Sie dem Schneemann das Du an. Um 19 Uhr singen Sie ihm etwas vor. Am Montag sagt Herr Montag nur: „Schöne Stimme.“ Sie müssen nie trinken, weil andere trinken."}
+    tipp: "Sie müssen nichts erklären. Was können Sie freundlich stattdessen nehmen?"
+    merke: "Alkohol ist auf keiner Feier Pflicht. Sagen Sie freundlich, was Sie stattdessen möchten, und stoßen Sie mit an."
+    satz: "Für mich bitte etwas ohne Alkohol."
+  - id: muenchen
+    bei: vroni
+    uhr: "17:00"
+    ort: weihnachten
+    plaetze: {montag: [9, 8], elif: [12, 6], jupp: [16, 6]}
+    treff: [6, 4]
+    art: bruecke
+    kulisse: winter
+    code: BY
+    land: "in München (Bayern)"
+    auftrag: "Die letzte Brücke ist die schwerste. Vroni aus München wartet mit fünf Brettern und einer Thermoskanne."
+    text: "„Servus!“, sagt Vroni Huber. „Heuer ist alles schiefgegangen: Weihnachten ist am Wochenende, Neujahr auch. Drei Feiertage einfach weg! Fünf Urlaubstage hab ich noch. Mein Bruder sagt: Nimm die Woche nach Weihnachten, das sind neun Tage. Ich glaub, da geht mehr.“"
+    frage: "Vroni arbeitet in München. Bauen Sie eine Brücke, die besser ist als die von ihrem Bruder. Fünf Bretter!"
+    von: "2027-12-18"
+    bis: "2028-01-09"
+    bretter: 5
+    tage:
+      - {tag: "2027-12-24", name: "Heiligabend", darum: "Kein gesetzlicher Feiertag! Herr Heiligabend putzt sich die Nase."}
+      - {tag: "2027-12-25", name: "1. Weihnachtstag", frei: true, darum: "Überall frei. Leider ein Samstag."}
+      - {tag: "2027-12-26", name: "2. Weihnachtstag", frei: true, darum: "Auch überall frei. Leider ein Sonntag."}
+      - {tag: "2027-12-31", name: "Silvester", darum: "Ein normaler Freitag. „DAS STIMMT NICHT!“, ruft Herr Silvester. Doch, es stimmt."}
+      - {tag: "2028-01-01", name: "Neujahr", frei: true, darum: "Überall frei. Schon wieder ein Samstag."}
+      - {tag: "2028-01-06", name: "Heilige Drei Könige", frei: true, darum: "In Bayern, Baden-Württemberg und Sachsen-Anhalt ist der 6. Januar frei. 2028 ist er ein Donnerstag."}
+    zusatz:
+      was: "Am 24. Dezember hat Vroni keinen Urlaub. Im Vertrag steht nichts über Heiligabend. Muss sie arbeiten?"
+      wege:
+        - {text: "Ja, es ist ein normaler Arbeitstag. Aber sie fragt nach, viele Betriebe machen mittags Schluss.", gut: true, darum: "Genau. Ein Recht auf den freien Tag hat sie nur, wenn es im Vertrag, im Tarifvertrag oder in einer Regel vom Betrieb steht."}
+        - {text: "Nein, ab 14 Uhr ist Arbeiten im ganzen Land verboten.", darum: "Das gilt nur für viele Geschäfte: Sie schließen spätestens um 14 Uhr. Für Vronis Büro gilt es nicht."}
+        - {text: "Nein. Weihnachten ist ein Fest der Familie, da darf man zu Hause bleiben.", darum: "Schön wäre es. Wer ohne Urlaub zu Hause bleibt, fehlt unentschuldigt."}
+    fertig: "Zehn Tage, vom 31. Dezember bis zum 9. Januar. Das Geheimnis ist der 6. Januar: ein Feiertag, den Vronis Bruder in Hamburg nicht hat."
+    wirkung:
+      - "Platsch. Eiswasser. „Des war nix“, sagt Vroni und gibt Ihnen die Thermoskanne. Tippen Sie die Feiertage in Bayern noch einmal an und suchen Sie die lange Kette im Januar."
+      - "„Passt schon“, sagt Vroni. In Bayern ist das ein großes Lob. „Einmal waren wir nass, aber jetzt hält sie.“"
+      - "„Zehn Tage!“, ruft Vroni. „Mein Bruder wird narrisch!“ Sie schickt ihm sofort ein Foto von der Brücke. Er antwortet mit einem einzigen Wort. Wir übersetzen es nicht."
+    tipp: "Schauen Sie über Neujahr hinaus. In Bayern liegt noch eine Insel im Januar."
+    merke: "Heiligabend und Silvester kosten Urlaub, wenn nichts anderes vereinbart ist. In Bayern, Baden-Württemberg und Sachsen-Anhalt ist auch der 6. Januar frei."
+    satz: "Wie ist das bei uns an Heiligabend und Silvester?"
+  - id: allein
+    bei: montag
+    uhr: "18:30"
+    ort: weihnachten
+    plaetze: {montag: [9, 8], elif: [12, 6], jupp: [16, 6]}
+    treff: [10, 8]
+    auftrag: "Die Feier ist fast vorbei. Unten am Wasser macht Herr Montag die Fähre fertig. Er ist sehr still, auch für einen Montag."
+    text: "„An Heiligabend fahre ich nicht“, sagt Herr Montag. „Da will niemand irgendwohin. Alle sind schon da, wo sie sein wollen.“ Er poliert eine Lampe, die schon glänzt. „Ich mache mir eine Dosensuppe. Es ist ja nur ein Abend.“ Was sagen Sie?"
+    antworten:
+      - {punkte: 2, text: "„Möchten Sie zu uns kommen? Wir essen um sechs, ganz einfach. Und es gibt echte Suppe.“", wirkung: "Herr Montag poliert die Lampe noch schneller. „Um sechs“, sagt er. „Ich bin aber immer pünktlich.“ – „Das wissen wir“, sagen Sie. „Jede Woche.“ Er lacht. Zum ersten Mal klingt es nicht wie eine Tür."}
+      - {punkte: 1, text: "„Dann wünsche ich Ihnen trotzdem schöne Feiertage!“", wirkung: "„Danke, gleichfalls“, sagt Herr Montag. Das war höflich. Auf dem Weg nach Hause denken Sie noch an die Dosensuppe. Eine kleine Einladung hätte nichts gekostet."}
+      - {punkte: 0, text: "„Ganz allein an Weihnachten? Das ist ja furchtbar! Sie Armer!“", wirkung: "Bis eben war Herr Montag nur ein bisschen traurig. Jetzt ist er es richtig. Mitleid macht einsam, eine Einladung nicht. Zum Glück hat Elif zugehört und hat noch Platz am Tisch."}
+    tipp: "Mitleid hilft wenig. Was können Sie anbieten, mit einer Uhrzeit?"
+    merke: "Viele sind an Feiertagen allein. Eine konkrete Einladung hilft mehr als Mitleid. Und die Telefonseelsorge ist immer da: 0800 111 0 111."
+    satz: "Haben Sie an Heiligabend schon etwas vor?"
+  - id: feuerwerk
+    bei: silvester
+    uhr: "23:45"
+    ort: silvester
+    plaetze: {silvester: [15, 6], heiligabend: [13, 6], montag: [9, 8], elif: [7, 3], jupp: [9, 3], vroni: [5, 3], hase: [17, 3], sonntag: [4, 6], martina: [11, 3], lotte: [6, 6], freitag: [13, 8]}
+    treff: [15, 7]
+    auftrag: "Letzte Nacht im Jahr. Alle sind gekommen. Herr Silvester hat eine Kiste und ein Feuerzeug, und er steht genau neben der Tür vom Altenheim."
+    text: "„Noch fünfzehn Minuten!“, ruft Herr Silvester. „Ich starte gleich hier. Dann haben die alten Leute auch etwas davon!“ Aus dem Fenster schaut eine Dame mit Hörgerät. Hinter Ihnen zittert Martina mit ihrer Laterne. Was sagen Sie?"
+    antworten:
+      - {punkte: 2, text: "„Hier nicht, das ist neben dem Altenheim verboten. Gehen wir an den leeren Strand, und nur mit geprüften Raketen.“", wirkung: "„An den Strand!“, ruft Herr Silvester. Die alte Dame kommt im Mantel mit. Martina bekommt Ohrenschützer. Um Mitternacht ist der Himmel bunt, und das Meer ist es auch."}
+      - {punkte: 1, text: "„Dann nehmen Sie bitte nur die leisen.“", wirkung: "Das ist lieb gedacht. Aber neben Altenheimen, Krankenhäusern, Kinderheimen und Kirchen darf man gar kein Feuerwerk anzünden, auch kein leises. Sie gehen zusammen an den Strand."}
+      - {punkte: 0, text: "„Super! Ich habe auch welche, selbst gebaut, aus dem Internet.“", wirkung: "Es macht nicht „Zisch“. Es macht „Fump“. Die Feuerwehr kommt um 23:52 Uhr. Selbst gebaute Böller sind verboten und sehr gefährlich. Alle Finger sind noch da. Ihr Hut nicht."}
+    tipp: "Schauen Sie, was hinter Herrn Silvester steht. Und woran erkennt man geprüftes Feuerwerk?"
+    merke: "Feuerwerk nur am 31. Dezember und 1. Januar, ab 18 Jahren und nur geprüft. Nie neben Krankenhäusern, Altenheimen, Kinderheimen und Kirchen. Viele Städte haben Verbotszonen."
+    satz: "Gibt es in unserer Stadt eine Verbotszone für Feuerwerk?"

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -103,7 +104,7 @@ class SyntheticSite:
         # minimal assets the layout may reference
         for name in ("style.css", "kern.js", "hinweis.js", "animation.js", "quiz.js", "lektion.js",
                      "vorlesen.js", "stand.js", "suche.js", "uebung.js", "kopieren.js", "abschnitte.js", "karten.js",
-                     "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer-programm.js", "abenteuer-graben.js", "abenteuer-regie.js", "abenteuer-abrechnen.js", "abenteuer-kasse.js", "abenteuer-schicht.js", "abenteuer-pfiff.js", "abenteuer-sitzung.js", "abenteuer-tarif.js", "abenteuer-kochen.js", "abenteuer-freigeben.js", "abenteuer-wunsch.js", "abenteuer-brief.js", "abenteuer.js", "uhr.js", "worttipps.js"):
+                     "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer-programm.js", "abenteuer-graben.js", "abenteuer-regie.js", "abenteuer-abrechnen.js", "abenteuer-kasse.js", "abenteuer-schicht.js", "abenteuer-pfiff.js", "abenteuer-sitzung.js", "abenteuer-tarif.js", "abenteuer-kochen.js", "abenteuer-freigeben.js", "abenteuer-wunsch.js", "abenteuer-brief.js", "abenteuer-bruecke.js", "abenteuer.js", "uhr.js", "worttipps.js"):
             write(self.site / "assets" / name, "/* test */\n")
         write(self.site / "themen.yaml", "- Arbeit & Geld\n- Arbeitsrecht\n- Selbstständigkeit\n")
         write(self.site / "betreiber.yaml",
@@ -691,7 +692,7 @@ karten:
         szene = self.SPIEL["szenen"]
         for anders, fehler in ((dict(start=[0, 0]), "nobody can walk there"),
                                (dict(ende={"titel": "Geschafft!"}), "ende: 'ort'"),
-                               (dict(wetter="hagel"), "regen, schnee, laub, blasen or keins"),
+                               (dict(wetter="hagel"), "regen, schnee, laub, blasen, konfetti or keins"),
                                (dict(karte=["WWWWWW", "W..W.W", "W..W.W", "WWWW.W", "WWWWWW"], personen=[{**self.SPIEL["personen"][0], "steht": [4, 2], "treff": [4, 3]}]), "the way is blocked"),
                                (dict(karte=["WWWWWW", "W....W", "W..ß.W", "W....W", "WWWWWW"]), "unknown letters"),
                                (dict(szenen=[szene[0], {**szene[1], "weiter": "eins"}]), "later scene"),
@@ -1058,6 +1059,51 @@ karten:
             r = self.site.build(False)
             self.assertNotEqual(r.returncode, 0, anders)
             self.assertIn("runde", r.stderr + r.stdout)
+            self.site.cleanup()
+
+    def test_71_holidays_of_every_land(self):
+        for jahre, ok in (("[2027, 2028]", True), ("[2026]", False), ("2027", False)):
+            self.site = SyntheticSite()
+            self.site.add_article(body=good_article() + f"\n```feiertage\njahre: {jahre}\n```\n")
+            self.site.add_lesson()
+            r = self.site.build(ok)
+            if not ok:
+                self.assertIn("feiertage: needs 'jahre'", r.stderr + r.stdout)
+                self.site.cleanup()
+                continue
+            laender = {b.split("</summary>")[0]: b for b in self.seite("artikel/demo-artikel").split('<details class="feiertagsland"><summary>')[1:]}
+            self.assertEqual(len(laender), 16)
+            zeile = lambda land, fest: re.search(rf'<tr><th scope="row">{fest}(?: <small>[^<]*</small>)?</th>(.*?)</tr>', laender[land])
+            tage = lambda land, fest: re.findall(r"<td[^>]*>([^<]*)</td>", zeile(land, fest).group(1))
+            self.assertEqual(tage("Hessen", "Karfreitag"), ["Fr, 26. 3.", "Fr, 14. 4."])
+            self.assertEqual(tage("Hessen", "Pfingstmontag"), ["Mo, 17. 5.", "Mo, 5. 6."])
+            self.assertEqual(tage("Sachsen", "Buß- und Bettag"), ["Mi, 17. 11.", "Mi, 22. 11."])
+            self.assertEqual(tage("Berlin", "Jahrestag des Volksaufstands"), ["–", "Sa, 17. 6."])
+            self.assertIsNone(zeile("Berlin", "Fronleichnam"))
+            self.assertIn("<strong>8</strong> im Jahr 2027 · <strong>11</strong> im Jahr 2028", laender["Bayern"])
+            self.site.cleanup()
+
+    def test_72_game_with_bridges_of_leave(self):
+        tag = lambda t, name, **mehr: dict(tag=t, name=name, darum="Darum.", **mehr)
+        bruecke = dict(id="bruecke", art="bruecke", bei="uwe", uhr="9:00", auftrag="Los.", text="Hm.", tipp="Tipp", merke="Merke", satz="Satz", frage="Bauen Sie.", wirkung=["a", "b", "c"], kulisse="mai",
+                       code="HE", land="in Hessen", von="2027-05-15", bis="2027-05-30", bretter=4, fertig="Trocken.",
+                       tage=[tag("2027-05-16", "Pfingstsonntag"), tag("2027-05-17", "Pfingstmontag", frei=True), tag("2027-05-27", "Fronleichnam", frei=True)],
+                       zusatz=dict(was="Lohn?", wege=[dict(text="Ja", gut=True, darum="So ist es."), dict(text="Nein", darum="Doch."), dict(text="Doppelt", darum="Nein.")]))
+        self.spiel(szenen=[self.SPIEL["szenen"][0], bruecke])
+        self.site.build(True)
+        html = self.seite("artikel/demo-artikel")
+        self.assertIn("abenteuer-bruecke.js", html)
+        text = html[html.index("ab-textfassung"):]
+        for t in ("Pfingstmontag", "9 freie Tage", "Lohn?"):
+            self.assertIn(t, text)
+        self.site.cleanup()
+        ohne = [{k: v for k, v in x.items() if k != "frei"} for x in bruecke["tage"]]
+        for anders, fehler in ((dict(kulisse="mond"), "'kulisse' must be"), (dict(code="XX"), "'code' must be one of"), (dict(von="2027-05-14"), "must be a Saturday"),
+                               (dict(tage=ohne), "'frei' must be true"), (dict(code="NI"), "'frei' must be false"), (dict(tage=[bruecke["tage"][0], bruecke["tage"][1], tag("2027-05-28", "Freitag")]), "missing: 2027-05-27"),
+                               (dict(sperre={"2027-05-17": "Nein."}), "must be a working day"), (dict(sperre={"2027-05-18": "Nein.", "2027-05-28": "Nein.", "2027-05-26": "Nein."}), "join at least two islands")):
+            self.spiel(szenen=[self.SPIEL["szenen"][0], {**bruecke, **anders}])
+            r = self.site.build(False)
+            self.assertIn(fehler, r.stderr + r.stdout, anders)
             self.site.cleanup()
 
     def test_66_game_with_a_genie(self):

@@ -1171,6 +1171,25 @@ button.ab-tag { border-color: #d9cfae; background: #ffffff; cursor: pointer; }
 button.ab-tag.frei { color: #a3271b; background: #f7efe2; }
 button.ab-tag:hover { background: #ffe9a3; }
 button.ab-tag:disabled { color: #857c66; background: #e2dac5; text-decoration: line-through; cursor: default; }
+/* bridges over the sea of days: feasts to tap, then one calendar with planks */
+.ab-festliste { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr)); gap: 0.45rem; margin: 0.4rem 0 0.8rem; }
+.ab-fest { display: grid; gap: 0.1rem; min-height: 3rem; padding: 0.45rem 0.7rem; font: inherit; line-height: 1.25; text-align: left; color: var(--fg); background: var(--card); border: 2px solid var(--control); border-radius: 10px; cursor: pointer; }
+.ab-fest span { font-size: 0.9rem; }
+.ab-fest:hover:not(:disabled) { border-color: var(--ton); }
+.ab-fest:disabled { cursor: default; opacity: 0.75; }
+.ab-fest.richtig { color: #14532d; background: #dcfce7; border-color: #15803d; opacity: 1; }
+.ab-fest.richtig strong::before { content: "★ "; }
+.ab-fest.falsch { color: #7f1d1d; background: #fee2e2; border-color: #b91c1c; opacity: 1; }
+.ab-fest.falsch strong { text-decoration: line-through; }
+.ab-spiel .ab-planken { max-width: 26rem; margin: 0.4rem 0; }
+.ab-planken .ab-tag { grid-template-rows: auto auto; align-content: center; min-height: 3rem; line-height: 1.15; }
+.ab-planken .ab-tag small { font-size: 0.72rem; line-height: 1; }
+.ab-planken span.ab-tag { color: #574b2c; background: #f3e3b3; }
+.ab-planken span.ab-tag.fest { font-weight: 800; color: #14532d; background: #c9efd2; border-color: #15803d; }
+.ab-planken span.ab-tag.zu { color: #5b5468; background: #ddd8e6; }
+.ab-planken button.ab-tag[aria-pressed="true"] { font-weight: 800; color: #ffffff; background: #8a5626; border-color: #5a3d27; }
+.ab-legende, .ab-spiel .ab-sperre { margin: 0 0 0.7rem; font-size: 0.95rem; }
+.ab-spiel .ab-sperre { padding: 0; list-style: none; }
 /* the case file: paper with lines to tap, findings, stamp */
 .ab-akte { position: relative; display: grid; gap: 0.35rem; margin: 0.8rem 0; padding: 0.8rem; border: 1px solid #cfc7ad; border-radius: 4px; background: #fffdf2; color: #241c33; box-shadow: 0 2px 8px rgb(0 0 0 / 0.18); }
 .ab-spiel .ab-akte-kopf { margin: 0 0 0.3rem; padding-bottom: 0.4rem; border-bottom: 2px solid #241c33; font-weight: 750; }
@@ -1311,8 +1330,8 @@ button.ab-tag:disabled { color: #857c66; background: #e2dac5; text-decoration: l
 .muster td[style*="right"] { white-space: nowrap; font-variant-numeric: tabular-nums; }
 .muster table:has(td[style*="right"]) td:first-child { white-space: normal; }
 /* directing a silent film: one row of buttons per setting, a card like in an old film */
-.abenteuer:is([data-art="regie"], [data-art="kasse"], [data-art="schicht"], [data-art="pfiff"], [data-art="sitzung"], [data-art="brief"], [data-art="tarif"], [data-art="kochen"], [data-art="freigeben"], [data-art="wunsch"]) .ab-welt { cursor: default; touch-action: manipulation; }
-@media (max-width: 49.99rem) and (min-height: 40rem) { .abenteuer:is([data-art="regie"], [data-art="kasse"], [data-art="schicht"], [data-art="pfiff"], [data-art="sitzung"], [data-art="brief"], [data-art="tarif"], [data-art="kochen"], [data-art="freigeben"], [data-art="wunsch"]) .ab-buehne { position: sticky; top: 2.9rem; z-index: 1; } }  /* the actor stays in view while one chooses */
+.abenteuer:is([data-art="regie"], [data-art="kasse"], [data-art="schicht"], [data-art="pfiff"], [data-art="sitzung"], [data-art="brief"], [data-art="tarif"], [data-art="kochen"], [data-art="freigeben"], [data-art="wunsch"], [data-art="bruecke"]) .ab-welt { cursor: default; touch-action: manipulation; }
+@media (max-width: 49.99rem) and (min-height: 40rem) { .abenteuer:is([data-art="regie"], [data-art="kasse"], [data-art="schicht"], [data-art="pfiff"], [data-art="sitzung"], [data-art="brief"], [data-art="tarif"], [data-art="kochen"], [data-art="freigeben"], [data-art="wunsch"], [data-art="bruecke"]) .ab-buehne { position: sticky; top: 2.9rem; z-index: 1; } }  /* the actor stays in view while one chooses */
 .ab-regler { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.6rem), 1fr)); gap: 0.35rem 0.45rem; margin: 0 0 0.8rem; }
 .ab-spiel .ab-reglername { grid-column: 1 / -1; margin: 0; font-weight: 750; }
 .ab-stellung { min-height: 2.75rem; padding: 0.35rem 0.6rem; font: inherit; font-weight: 600; line-height: 1.25; color: var(--fg); background: var(--card); border: 2px solid var(--control); border-radius: 10px; cursor: pointer; }
@@ -1379,3 +1398,13 @@ button.ab-tag:disabled { color: #857c66; background: #e2dac5; text-decoration: l
 .ab-dreh { min-height: 2.75rem; font: inherit; font-size: 1.3rem; font-weight: 800; color: var(--fg); background: var(--card); border: 2px solid var(--control); border-radius: 10px; cursor: pointer; }
 .ab-spiel .ab-planfehler { margin: 0; }
 .ab-spiel .ab-planfehler.an { margin: 0 0 0.7rem; padding: 0.5rem 0.8rem; border-left: 4px solid #d92d20; border-radius: 0 8px 8px 0; background: var(--ton-soft); }
+/* Public holidays, one folded table per Land (```feiertage) */
+.feiertage { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 0.4rem 0.6rem; align-items: start; margin: 0.9rem 0 1.2rem; }
+.feiertage .feiertagsland { margin: 0; }
+.feiertagsland[open] { grid-column: 1 / -1; }
+.feiertagsland .wochenende { color: var(--muted); background: repeating-linear-gradient(135deg, transparent 0 6px, var(--ton-soft) 6px 12px); }
+.feiertagsland :is(th, td) { padding: 0.5rem 0.55rem; }
+.feiertagsland td { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.feiertagsland tbody th { hyphens: auto; }
+.feiertagsland th small { font-weight: 400; color: var(--muted); }
+.feiertagsland .feiertagszahl { margin: 0.5rem 0 0.2rem; }

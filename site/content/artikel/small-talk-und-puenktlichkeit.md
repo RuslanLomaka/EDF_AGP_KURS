@@ -196,7 +196,7 @@ Und dann gibt es noch das [„Hamburger Sie“]{#t-hamburg .plus text="Man sagt 
 
 - **Arbeit:** Beginnt Ihre Arbeit um 8 Uhr, sind Sie um 8 Uhr an Ihrem Platz und fangen an.
 - **Besprechung oder Termin:** etwa fünf Minuten früher. Beim [Vorstellungsgespräch](/artikel/vorstellungsgespraech/) etwa zehn Minuten früher.
-- **Einladung nach Hause:** genau pünktlich oder ein paar Minuten später, höchstens 15. **Nie früher!**
+- **Einladung nach Hause:** genau pünktlich oder ein paar Minuten später, höchstens 15. **Nie früher!** Was Sie mitbringen und was Sie sagen, steht in der Lektion [Feste und Traditionen](/artikel/feste-und-traditionen/#eingeladen).
 
 [Sind die Deutschen wirklich so pünktlich?]{#t-deutsche .plus art="spass" text="In einer Umfrage vom Dezember 2025 sagten über 90 Prozent: „Ich bin pünktlich.“ Und 70 Prozent sagten: Früher waren die Menschen pünktlicher. Irgendjemand irrt sich hier."} Ihre Züge sind es jedenfalls nicht immer: 2025 kamen nur etwa [60 von 100 Fernzügen]{#t-bahn .plus art="spass" text="Dabei zählt die Bahn einen Zug noch als pünktlich, wenn er weniger als sechs Minuten zu spät kommt. Über die Bahn zu schimpfen ist übrigens ein sehr gutes Small-Talk-Thema."} pünktlich an. Planen Sie deshalb Zeit ein: Wer einen Bus früher nimmt, hat morgens weniger Stress – und Zeit für Small Talk.
 

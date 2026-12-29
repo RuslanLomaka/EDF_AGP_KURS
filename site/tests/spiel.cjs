@@ -190,6 +190,24 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
         await feld.locator('.ab-steuer .ab-knopf').first().click();
       }
     },
+    /** Taps every legal holiday, lays the planks badly once, then builds the longest bridge and answers the question. */
+    bruecke: async s => {
+      const { beste, kette, reihe } = require('../assets/abenteuer-bruecke.js');
+      for (const x of s.tage.filter(q => q.frei)) await feld.locator(`.ab-fest[data-tag="${x.tag}"]`).click();
+      await feld.getByRole('button', { name: 'Weiter zu den Brettern' }).click();
+      const ziel = beste(s), ohne = kette(s, []), tag = t => feld.locator(`button.ab-tag[data-tag="${t}"]`);
+      if (ohne.laenge >= ziel.laenge) throw new Error('bridge: no leave is as good as the best leave');
+      await feld.getByRole('button', { name: 'Über die Brücke gehen' }).click();
+      await feld.locator('.ab-drin').filter({ hasText: 'Platsch!' }).waitFor();
+      if (await feld.locator('.ab-planken .zu').count() !== reihe(s).filter(d => d.sperre && !d.frei).length) throw new Error('bridge: blocked days are not shown');
+      for (const t of ziel.urlaub) {
+        await tag(t).click();
+        if (await tag(t).getAttribute('aria-pressed') !== 'true') throw new Error('bridge: no plank on ' + t);
+      }
+      await feld.getByRole('button', { name: 'Über die Brücke gehen' }).click();
+      await feld.locator('.ab-antwort').filter({ hasText: fuell(s.zusatz.wege.find(x => x.gut).text) }).click();
+      await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
+    },
     /** Checks a wrong plan once, then sets the wheels to one that follows the law (the first of all possible ones). */
     schicht: async s => {
       const { fehler, min } = require('../assets/abenteuer-schicht.js');

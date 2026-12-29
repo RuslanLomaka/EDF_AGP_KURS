@@ -55,6 +55,7 @@ materials/bildungssystem/     form of the lesson on the education system; genera
 materials/lebenslauf/         worksheet and template of the lesson on the CV; generator/erstellen.cjs rebuilds them
 materials/arbeitsvertrag/     forms of the lesson on contract and payslip; generator/erstellen.cjs rebuilds them
 materials/behoerdenbriefe/    forms of the lesson on official letters; generator/erstellen.cjs rebuilds them
+materials/feste/              forms of the lesson on feasts and holidays; generator/erstellen.cjs rebuilds them (new year: see its README)
 entwuerfe/                    own-words notes on handouts not yet turned into articles (not published)
 deploy/                       compose.yaml + nginx.conf for the web server on the Pi
 .github/workflows/deploy.yml  build on every push, deploy from main
@@ -261,6 +262,10 @@ karten:                  # 4 to 60 cards: a text, or text + tipp
 "Karte ziehen" shows one card at a time in big print, in a random order without repeats, then offers to shuffle
 again. Covered decks hide the list of all cards; without JavaScript all cards are listed. Nothing is stored.
 
+**Public holidays:** a ` ```feiertage ` block with `jahre: [2027, 2028]` (one or two years) shows one folded table per Land. `feiertage()` in `build.py`
+works out all dates itself from the holiday laws of the 16 Länder; when a Land changes its law, change it there. Every autumn, `feste-und-traditionen` moves
+on by one year (`materials/feste/README.md` lists what to change).
+
 **Setting a clock** (`uhr.js`): a ` ```uhr ` block with `frage:` and `zeiten:` (4 to 20 times in quotes, five-minute
 steps, e.g. `"9:30"`). The page says the time in words ("halb zehn", `kurs.uhrGesagt` in `kern.js`) and the learner sets
 the hands: five random times per round.
@@ -309,7 +314,9 @@ runs it, `abenteuer-bilder.js` draws, `abenteuer-spiele.js` holds the tasks betw
   carry papers, not babies; three flight plans with deadlines in the right order, each harder, catch what is forbidden in pregnancy, wire who pays, three talks, side quests, epilogue),
   `google-docs` (medium to hard: a school of magic where everybody writes in one enchanted book; the learner is its keeper and shares it in three rounds, each harder, turns back broken versions,
   commands a literal broom, wires the words, four talks, side quests, epilogue), `ki-spielplatz` (medium to hard: an allotment garden colony where a genie lives in a thermos flask, does
-  exactly what one says, tells everything on and makes things up; three wishes, each harder, wires the sentences, four talks, side quests, epilogue).
+  exactly what one says, tells everything on and makes things up; three wishes, each harder, wires the sentences, four talks, side quests, epilogue),
+  `feste-und-traditionen` (medium to hard: the year is a sea, feasts are islands and a storm has broken the bridges between holiday and weekend; three bridges of leave, each harder, catch the
+  legal holidays, choose the presents, wire the greetings, seven talks, side quests, epilogue).
 
 How it is written: a ` ```abenteuer ` block holds one line,
 `datei: <slug>.abenteuer.yaml`; the file next to the article holds the content, `abenteuer_html` in `build.py` checks it.
@@ -405,6 +412,11 @@ How it is written: a ` ```abenteuer ` block holds one line,
   until it is right (the third failed wish shows the solution). Then the genie (`geist`, both from `team`) gives his `antwort` (3 to 6 sentences: `text`, `grund`, `falsch: true` = made up), which is
   compared with the facts in `zettel`. `auftakt`, `erfuellt`, `fertig`: texts; `kulisse`: garten, laube, fest. One mistake still gives two points, two or three give one. Rules are tested in
   `assets/wunsch.test.js`. Map tiles of the garden colony: `Γ` garden gnome, `Φ` sunflower, `Π` giant pumpkin, `Λ` beans on poles.
+- `art: bruecke` (`abenteuer-bruecke.js`): days of leave as planks over the sea of days. The scene has a Land (`code`, e.g. `NW`, and `land`, how the text names it), `von` (a Saturday) and `bis` (a Sunday, two to
+  five weeks later), `bretter` (2 to 6) and 3 to 9 `tage` (`tag`, `name`, `darum`, `frei: true` for a legal holiday; the build knows the law and checks it). Step 1: tap the legal holidays; step 2: lay the planks on working
+  days (not on those in `sperre`: day and reason) so that the longest chain of free days comes out, then walk; step 3: `zusatz` (`was`, three `wege` with `text`, `darum`, one `gut: true`). `fertig`: the last text; `kulisse`: ostern,
+  mai, winter. One mistake still gives two points, two or three give one; the third failed walk shows the solution. Rules are tested in `assets/bruecke.test.js`. Map tiles of the feasts: `Ξ` giant egg, `Σ` lantern on a pole
+  (glows in the evening), `Ψ` maypole; an island is grass `g` in open sea `3`; `wetter: konfetti`; `hut: narr` (fool's cap); `wesen` also has a `hase` and a `gans`.
 - `ende.enden`: several endings (`titel`, `text`, `tipp`, `szene` + `punkte`, `geholfen` = side quests); the first that fits is shown,
   the last one has no condition.
 - `nebenaufgaben`: side quests (blue "?" over a person): somebody who is not the person of the scene asks for help, a thing is found or carried, thanks.
@@ -526,7 +538,7 @@ front matter.
   Printouts only for reading or cutting out stay PDF only, under "Nur zum Ausdrucken". The masters live in the owner's
   Drive folder "Compi Dompi GmbH", one subfolder per topic ("Vorstellungsgespräch – Vorlagen",
   "Kommunikation im Job – Vorlagen", "Bildungssystem – Vorlagen", "Lebenslauf – Vorlagen", "Arbeitsvertrag – Vorlagen",
-  "Briefe von Behörden – Vorlagen"): inherited sharing is off (course members are editors of the parent folder),
+  "Briefe von Behörden – Vorlagen", "Feste und Traditionen – Vorlagen"): inherited sharing is off (course members are editors of the parent folder),
   anyone with the link can view, only the owner edits. Change a master there, not
   by re-creating it, so the links stay the same; keep the PDF in `materials/` in step with it.
 

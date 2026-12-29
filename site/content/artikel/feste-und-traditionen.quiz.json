@@ -1,0 +1,245 @@
+{
+  "title": "Feste und Traditionen",
+  "questions": [
+    {
+      "question": "Ihr Vertrag sagt nichts über Heiligabend. Der 24. Dezember ist ein Freitag. Was gilt?",
+      "answers": [
+        {
+          "text": "Es ist ein normaler Arbeitstag.",
+          "correct": true
+        },
+        {
+          "text": "Es ist ein gesetzlicher Feiertag.",
+          "correct": false
+        },
+        {
+          "text": "Alle arbeiten nach dem Gesetz nur bis 14 Uhr.",
+          "correct": false
+        }
+      ],
+      "explanation": "Heiligabend steht in keinem Feiertagsgesetz als freier Tag. Viele Betriebe machen mittags Schluss, aber das ist ihre eigene Regel. Um 14 Uhr müssen nur viele Geschäfte schließen.",
+      "sources": [
+        {
+          "title": "IHK Hannover: Entgeltzahlung an Feiertagen",
+          "url": "https://www.ihk.de/hannover/hauptnavigation/recht/arbeitsrecht/arbeitsrecht-fuer-unternehmer2/entgeltzahlung-an-feiertagen-5184506"
+        }
+      ]
+    },
+    {
+      "question": "Sie wohnen in Hessen und arbeiten in Bayern. Haben Sie am 1. November frei?",
+      "answers": [
+        {
+          "text": "Nein, denn es zählt mein Wohnort.",
+          "correct": false
+        },
+        {
+          "text": "Ja, denn es zählt mein Arbeitsort.",
+          "correct": true
+        },
+        {
+          "text": "Ja, denn Allerheiligen gilt in allen Bundesländern.",
+          "correct": false
+        }
+      ],
+      "explanation": "In Bayern ist Allerheiligen ein Feiertag, in Hessen nicht. Es zählt der Ort, an dem Sie arbeiten.",
+      "sources": [
+        {
+          "title": "Techniker Krankenkasse: Feiertage für mobile Mitarbeiter",
+          "url": "https://www.tk.de/firmenkunden/service/fachthemen/ausland/feiertage-fuer-mobile-mitarbeiter-2131356"
+        }
+      ]
+    },
+    {
+      "question": "Der 1. Mai 2027 ist ein Samstag. Sie arbeiten von Montag bis Freitag. Was bekommen Sie?",
+      "answers": [
+        {
+          "text": "Am Montag danach frei",
+          "correct": false
+        },
+        {
+          "text": "Einen Urlaubstag mehr",
+          "correct": false
+        },
+        {
+          "text": "Keinen anderen freien Tag",
+          "correct": true
+        }
+      ],
+      "explanation": "Fällt ein Feiertag auf einen freien Tag, ist er einfach weg. In einigen anderen Ländern gibt es dafür den Montag, in Deutschland nicht.",
+      "sources": [
+        {
+          "title": "DGB: Feiertage",
+          "url": "https://www.dgb.de/service/ratgeber/feiertage/"
+        }
+      ]
+    },
+    {
+      "question": "Sie arbeiten am Ostermontag im Hotel. Was steht im Gesetz?",
+      "answers": [
+        {
+          "text": "Ich bekomme innerhalb von acht Wochen einen anderen freien Tag.",
+          "correct": true
+        },
+        {
+          "text": "Ich bekomme für diesen Tag das Doppelte.",
+          "correct": false
+        },
+        {
+          "text": "Ich darf die Arbeit an diesem Tag ablehnen.",
+          "correct": false
+        }
+      ],
+      "explanation": "Das ist der Ersatzruhetag. Einen Zuschlag schreibt das Gesetz nicht vor. Er kann aber im Tarifvertrag oder im Arbeitsvertrag stehen.",
+      "sources": [
+        {
+          "title": "DGB: Feiertage",
+          "url": "https://www.dgb.de/service/ratgeber/feiertage/"
+        }
+      ]
+    },
+    {
+      "question": "Sie haben eine ganze Woche Urlaub. Der Donnerstag in dieser Woche ist ein Feiertag. Wie viele Urlaubstage kostet das bei einer Fünf-Tage-Woche?",
+      "answers": [
+        {
+          "text": "Drei Tage",
+          "correct": false
+        },
+        {
+          "text": "Vier Tage",
+          "correct": true
+        },
+        {
+          "text": "Fünf Tage",
+          "correct": false
+        }
+      ],
+      "explanation": "Ein Feiertag im Urlaub kostet keinen Urlaubstag. Montag, Dienstag, Mittwoch und Freitag sind vier Tage.",
+      "sources": [
+        {
+          "title": "DGB: Feiertage",
+          "url": "https://www.dgb.de/service/ratgeber/feiertage/"
+        }
+      ]
+    },
+    {
+      "question": "Ihre Kollegin hat am Samstag Geburtstag. Am Freitag sehen Sie sie zum letzten Mal. Was sagen Sie am besten?",
+      "answers": [
+        {
+          "text": "„Alles Gute zum Geburtstag, schon heute!“",
+          "correct": false
+        },
+        {
+          "text": "„Herzlichen Glückwunsch für morgen!“",
+          "correct": false
+        },
+        {
+          "text": "„Ich wünsche Ihnen morgen einen schönen Tag!“",
+          "correct": true
+        }
+      ],
+      "explanation": "Vor dem Geburtstag gratuliert man nicht, denn viele glauben, das bringt Unglück. Einen schönen Tag wünschen dürfen Sie immer. Am Montag holen Sie den Glückwunsch nach.",
+      "sources": [
+        {
+          "title": "deutschland.de: Bloß nicht!",
+          "url": "https://www.deutschland.de/de/topic/leben/dos-and-donts-in-deutschland-bloss-nicht-diese-fehler-begehen"
+        }
+      ]
+    },
+    {
+      "question": "Sie feiern am Samstag Ihren Geburtstag in der Wohnung. Was gilt ab 22 Uhr?",
+      "answers": [
+        {
+          "text": "Musik nur noch so laut, dass man sie nebenan nicht hört",
+          "correct": true
+        },
+        {
+          "text": "Laute Musik ist erlaubt, wenn ein Aushang im Treppenhaus hängt",
+          "correct": false
+        },
+        {
+          "text": "Laute Musik ist einmal im Jahr bis Mitternacht erlaubt",
+          "correct": false
+        }
+      ],
+      "explanation": "Ab 22 Uhr gilt Nachtruhe, auch an Geburtstagen. Ein Aushang ist höflich, aber er ändert die Regel nicht. „Einmal im Jahr“ ist ein Mythos.",
+      "sources": [
+        {
+          "title": "Stiftung Warentest: Partyrecht",
+          "url": "https://www.test.de/Partyrecht-Was-beim-Feiern-erlaubt-ist-und-was-nicht-5098142-0/"
+        }
+      ]
+    },
+    {
+      "question": "Was dürfen Sie am Sonntag im Wohngebiet tun?",
+      "answers": [
+        {
+          "text": "Mittags kurz den Rasen mähen",
+          "correct": false
+        },
+        {
+          "text": "Die Wohnung putzen und kochen",
+          "correct": true
+        },
+        {
+          "text": "Bis 13 Uhr ein Regal an die Wand bohren",
+          "correct": false
+        }
+      ],
+      "explanation": "Laute Gartengeräte sind an Sonntagen und Feiertagen den ganzen Tag verboten, und auch die Bohrmaschine bleibt still. Normale Arbeiten in der Wohnung sind in Ordnung.",
+      "sources": [
+        {
+          "title": "§ 7 der 32. Bundes-Immissionsschutzverordnung",
+          "url": "https://www.gesetze-im-internet.de/bimschv_32/__7.html"
+        }
+      ]
+    },
+    {
+      "question": "Sie möchten am Zuckerfest frei haben. Was ist der beste Weg?",
+      "answers": [
+        {
+          "text": "Früh Urlaub beantragen und einen Tausch anbieten",
+          "correct": true
+        },
+        {
+          "text": "Am Tag vorher Bescheid sagen, denn Feste einer Religion sind immer frei",
+          "correct": false
+        },
+        {
+          "text": "Warten, bis der Betrieb von selbst fragt",
+          "correct": false
+        }
+      ],
+      "explanation": "Das Zuckerfest ist kein gesetzlicher Feiertag. Fragen Sie früh, beantragen Sie Urlaub und bieten Sie zum Beispiel Arbeit an Heiligabend an.",
+      "sources": [
+        {
+          "title": "Land Berlin: Gesetz über Sonntage und Feiertage",
+          "url": "https://www.berlin.de/sen/inneres/buerger-und-staat/verfassungs-und-verwaltungsrecht/artikel.1435639.php"
+        }
+      ]
+    },
+    {
+      "question": "Sie sind am Sonntag um 15 Uhr zum Kaffee eingeladen. Wann klingeln Sie?",
+      "answers": [
+        {
+          "text": "Um 14:45 Uhr",
+          "correct": false
+        },
+        {
+          "text": "Um 15:30 Uhr",
+          "correct": false
+        },
+        {
+          "text": "Um 15:05 Uhr",
+          "correct": true
+        }
+      ],
+      "explanation": "Pünktlich oder bis zu zehn Minuten später ist gut. Wer früher kommt, stört beim Vorbereiten. Wer eine halbe Stunde später kommt, schreibt vorher eine Nachricht.",
+      "sources": [
+        {
+          "title": "Beobachter: Einladungen und ihre Tücken",
+          "url": "https://www.beobachter.ch/konsum/knigge-einladungen-und-ihre-tucken"
+        }
+      ]
+    }
+  ]
+}

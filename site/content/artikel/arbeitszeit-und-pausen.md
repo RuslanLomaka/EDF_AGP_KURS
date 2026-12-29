@@ -183,7 +183,7 @@ Wer am Sonntag arbeitet, muss einen **Ersatzruhetag** bekommen – also einen an
 - **Nachtarbeitnehmer** im Sinn des Gesetzes ist, wer regelmäßig in Wechselschicht nachts arbeitet oder an mindestens 48 Tagen im Jahr.
 - Wer nachts arbeitet, darf sich regelmäßig von einer Ärztin oder einem Arzt **untersuchen lassen**. Der Arbeitgeber bezahlt das.
 - Auch wer sonntags arbeiten darf, muss **mindestens 15 Sonntage im Jahr frei** haben.
-- Für Arbeit an einem **Feiertag** gibt es ebenfalls einen Ersatzruhetag – innerhalb von **8 Wochen**, wenn der Feiertag auf einen Werktag fällt.
+- Für Arbeit an einem **Feiertag** gibt es ebenfalls einen Ersatzruhetag – innerhalb von **8 Wochen**, wenn der Feiertag auf einen Werktag fällt. Welche Tage in Ihrem Bundesland Feiertage sind und wie Sie mit wenig Urlaub lange frei haben, zeigt die Lektion [Feste und Traditionen](/artikel/feste-und-traditionen/#frei).
 - **Einen Zuschlag für den Sonntag** schreibt das Gesetz nicht vor. Er steht oft im Tarifvertrag oder im Arbeitsvertrag.
 :::
 

@@ -1,0 +1,282 @@
+# Translations of feste-und-traditionen.md, made by computer. The German text is the original.
+# kurz: one line per point of "Kurz gesagt". plus: the tips with a star. spiel: per scene of the game [task, rule, phrase].
+uk:
+  kurz:
+    - "Дев’ять святкових вихідних діють у всій Німеччині. Інші залежать від Вашої федеральної землі. Важливо, де Ви працюєте."
+    - "У святковий день більшість не працює, але зарплату все одно отримує."
+    - "Heiligabend (24 грудня) і Silvester (31 грудня) – не офіційні вихідні. Хто хоче бути вільним, зазвичай бере відпустку."
+    - "Кілька днів відпустки разом зі святами дають довгий відпочинок. Питайте заздалегідь."
+    - "Після 22-ї діє нічна тиша, навіть у день народження. Заздалегідь поговоріть із сусідами."
+    - "На роботі пиріг приносить сам іменинник. І ніхто не вітає до дня народження!"
+  plus:
+    t-jahr: "У 2028 році з дев’яти свят лише Новий рік припадає на вихідні. 1 травня буде понеділок, а Різдво – понеділок і вівторок. Тож чекайте на 2028 рік."
+    t-heiligabend: "Гарне запитання: «Як у нас із 24 і 31 грудня? Мені потрібен цілий день відпустки чи половина?» Німці теж щороку питають про це знову."
+    t-helau: "Хто в Кельні голосно крикне «Helau!», на того подивляться так, ніби він у ресторані замовив суп із виделкою. Це не заборонено. Це гірше."
+    t-hase: "Так, заєць. Так, із яйцями. Ні, ніхто не може цього толком пояснити. Запитайте трьох німців – отримаєте чотири відповіді."
+    t-vatertag: "Цього дня компанії чоловіків мандрують на природу з маленьким візком. У візку пиво. Не всі вони батьки. Колись цього дня через поля йшла церковна хода, а сьогодні їде візок."
+    t-dinner: "«Dinner for One» триває лише 18 хвилин, він англійською, і йому понад 60 років. Старенька пані святкує день народження з чотирма друзями, яких немає. Дворецький п’є за всіх. Майже кожен у Німеччині знає фразу: «The same procedure as every year»."
+    t-einheit: "Це єдине свято, яке записане в одному спільному договорі для всієї Німеччини. Усі інші стоять у законах 16 земель. Тому ця тема така складна."
+    t-zusammen: "Курбан-байрам починається 16 травня 2027 року. Саме в цю неділю – Трійця. Дві релігії святкують в один день, а в понеділок усі вільні. Таке буває нечасто, бо Курбан-байрам щороку зсувається приблизно на 11 днів уперед."
+    t-einstand: "Поставте поруч маленьку записку: що це і що всередині? Горіхи? М’ясо? Тоді скуштують і обережні. І Вам не доведеться чотирнадцять разів пояснювати рецепт."
+    t-nachbarn: "А хто не хоче приходити, той часто радіє наступного дня шматку пирога під дверима. Пиріг урятував уже багато сусідських стосунків."
+    t-blumen: "Папір із квітів знімають перед дверима. Червоні троянди дарують лише закохані. Білі лілії часто бачать на кладовищах. З яскравим букетом Ви не помилитеся."
+  spiel:
+    start: ["Рік – це море. Кожне свято – острів, а між островами плавають робочі дні. Минулої ночі буря зламала всі мости. Ніхто вже не дістанеться зі свята до вихідних! Відомство календаря найняло нову людину для будівництва мостів: Вас. Погана новина: одна дошка коштує один день відпустки, а їх у Вас мало. Добра новина: поромник довезе Вас куди завгодно. Його звати пан Понеділок."]
+    ankunft: ["Пором причалює. Поромник мовчав усю дорогу. Тепер він кашляє. Підійдіть до нього.", "Ніколи не вітайте до дня народження. Багато хто вірить, що це приносить нещастя. Краще запитайте, які в людини плани.", "У Вас завтра гарні плани?"]
+    feiertage: ["Музика! На візку стоїть чоловік із дзвіночками на капелюсі й кидає в повітря папірці. Підійдіть.", "Дев’ять свят діють у всій Німеччині: Новий рік, Страсна п’ятниця, Великодній понеділок, 1 травня, Вознесіння, понеділок після Трійці, 3 жовтня, 25 і 26 грудня.", "Це в нас офіційний вихідний?"]
+    zuckerfest: ["Біля намету стоїть Ваша колега Еліф. Вона дивиться то на небо, то в календар.", "Хочете бути вільні на своє свято? Питайте заздалегідь, подайте заяву на відпустку й запропонуйте обмін.", "Можна мені вихідний 9 березня? За це я попрацюю 24 грудня."]
+    ostern: ["Пан Понеділок везе Вас на наступний острів. Пахне фарбою й травою. Біля великого яйця сидить хтось із дуже довгими вухами.", "Чотири дні відпустки до або після Великодня – і Ви маєте десять вільних днів. За роботу у свято дають інший вихідний.", "Хто вже записав відпустку на Великдень?"]
+    stille: ["Під деревом лежить пан і хоче спати. Поруч стоїть Юпп із газонокосаркою. Це не пасує одне до одного.", "У неділю та свята газонокосарка й дриль мовчать увесь день. Варити, прибирати й гратися можна.", "Краще я покошу траву в суботу."]
+    koeln: ["Травневий острів! Посередині стоїть дерево з барвистими стрічками. Юпп махає велосипедним дзвінком.", "Свята залежать від федеральної землі, і важливе місце роботи. Спершу перевірте заблоковані дні.", "У які дні я Вам обов’язково потрібен?"]
+    nachbarn: ["Сьогодні ввечері відомство календаря святкує «танці до травня», і організовуєте Ви. А поруч живе саме пан Неділя.", "Після 22-ї – нічна тиша, і на святі теж. «Раз на рік можна голосно» – це міф. Заздалегідь поговоріть із сусідами й залиште свій номер.", "У суботу в нас свято. Зателефонуйте мені, якщо буде занадто голосно."]
+    gast: ["Еліф має для Вас запрошення: кава й пиріг у неділю о 15-й. Підійдіть до неї.", "Відповідайте швидко, приходьте вчасно, принесіть щось маленьке. Приблизно десяти євро досить. Інших гостей – лише якщо запитали.", "Дуже дякую за запрошення! Можна щось принести?"]
+    gruesse: ["Темніє, а всі ліхтарики на острові не світять. Перед ними стоїть пан Понеділок і щось репетирує. Уголос.", "«Guten Rutsch!» кажуть до Нового року, потім – «Frohes neues Jahr!». «Frohes Fest!» пасує до багатьох свят. У жалобі: «Mein herzliches Beileid.»", "Веселого свята й гарних вихідних!"]
+    feier: ["Відомство календаря святкує Різдво надворі, у снігу. Гостей зустрічають двоє братів. Один шепоче, другий кричить.", "Алкоголь на жодному святі не обов’язковий. Приязно скажіть, що Ви хочете натомість, і цокайтеся разом з усіма.", "Мені, будь ласка, щось без алкоголю."]
+    muenchen: ["Останній міст найважчий. Фроні з Мюнхена чекає з п’ятьма дошками й термосом.", "24 і 31 грудня коштують відпустки, якщо не домовлено інакше. У Баварії, Баден-Вюртемберзі та Саксонії-Ангальт вихідний і 6 січня.", "Як у нас із 24 і 31 грудня?"]
+    allein: ["Свято майже закінчилося. Унизу біля води пан Понеділок готує пором. Він дуже тихий, навіть як на понеділок.", "Багато людей на свята самі. Конкретне запрошення допомагає більше, ніж жаль. А телефон довіри працює завжди: 0800 111 0 111.", "У Вас уже є плани на 24 грудня?"]
+    feuerwerk: ["Остання ніч року. Прийшли всі. Пан Сильвестр має ящик і запальничку й стоїть просто біля дверей будинку для літніх людей.", "Феєрверк лише 31 грудня та 1 січня, від 18 років і тільки перевірений. Ніколи біля лікарень, будинків для літніх, дитячих будинків і церков. У багатьох містах є заборонені зони.", "Чи є в нашому місті зона, де феєрверк заборонено?"]
+ar:
+  kurz:
+    - "تسع عطل رسمية تسري في كل ألمانيا. والعطل الأخرى تختلف حسب الولاية. المهم هو المكان الذي تعمل فيه."
+    - "في يوم العطلة الرسمية لا يعمل معظم الناس، ومع ذلك يحصلون على أجرهم."
+    - "Heiligabend (24 ديسمبر) وSilvester (31 ديسمبر) ليسا عطلتين رسميتين. من يريد التفرّغ يحتاج غالبًا إلى إجازة."
+    - "بأيام إجازة قليلة مع العطل تحصل على راحة طويلة. اسأل مبكرًا."
+    - "بعد الساعة 22 يبدأ الهدوء الليلي، حتى في عيد الميلاد. تحدّث مع الجيران مسبقًا."
+    - "في العمل يُحضر صاحب عيد الميلاد الكعكة بنفسه. ولا أحد يهنّئ قبل يوم الميلاد!"
+  plus:
+    t-jahr: "في 2028 يقع رأس السنة وحده من العطل التسع في نهاية الأسبوع. الأول من مايو يوم اثنين، وعيد الميلاد يوما اثنين وثلاثاء. فاستبشر بعام 2028."
+    t-heiligabend: "جملة جيدة: «كيف نتعامل هنا مع 24 و31 ديسمبر؟ هل أحتاج إلى يوم إجازة كامل أم نصف يوم؟» هذا السؤال يطرحه الألمان أيضًا كل عام من جديد."
+    t-helau: "من يصيح في كولونيا «Helau!» ينظر إليه الناس كأنه طلب في المطعم حساءً مع شوكة. هذا ليس ممنوعًا. إنه أسوأ."
+    t-hase: "نعم، أرنب. نعم، ومعه بيض. لا، لا أحد يستطيع شرح ذلك جيدًا. اسأل ثلاثة ألمان وستحصل على أربع إجابات."
+    t-vatertag: "في هذا اليوم تخرج مجموعات من الرجال إلى الطبيعة مع عربة صغيرة. في العربة بيرة. وليسوا جميعًا آباء. قديمًا كانت الكنيسة تسير في هذا اليوم بين الحقول، واليوم تسير العربة."
+    t-dinner: "فيلم «Dinner for One» مدته 18 دقيقة فقط، وهو بالإنجليزية وعمره أكثر من 60 عامًا. سيدة عجوز تحتفل بعيد ميلادها مع أربعة أصدقاء غير موجودين، وخادمها يشرب عن الجميع. يعرف كل شخص تقريبًا في ألمانيا جملة: «The same procedure as every year»."
+    t-einheit: "هذه هي العطلة الوحيدة المكتوبة في اتفاقية مشتركة لكل ألمانيا. أما بقية العطل فهي في قوانين الولايات الست عشرة. لذلك الموضوع معقّد إلى هذا الحد."
+    t-zusammen: "يبدأ عيد الأضحى في 16 مايو 2027، وفي يوم الأحد نفسه عيد العنصرة. ديانتان تحتفلان في يوم واحد، ويوم الاثنين عطلة للجميع. هذا نادر، لأن عيد الأضحى يتقدّم كل عام نحو أحد عشر يومًا."
+    t-einstand: "ضع بجانبه ورقة صغيرة: ما هذا وماذا فيه؟ مكسّرات؟ لحم؟ عندها يتذوّق الحذرون أيضًا، ولن تشرح الوصفة أربع عشرة مرة."
+    t-nachbarn: "ومن لا يريد أن يأتي يفرح غالبًا في اليوم التالي بقطعة كعك أمام الباب. الكعك أنقذ علاقات جيرة كثيرة."
+    t-blumen: "أزل ورق التغليف عن الزهور أمام الباب. الورود الحمراء يهديها العشّاق فقط. والزنابق البيضاء تُرى كثيرًا في المقابر. مع باقة ملوّنة لن تخطئ."
+  spiel:
+    start: ["السنة بحر. كل عيد جزيرة، وبين الجزر تسبح أيام العمل. في الليلة الماضية حطّمت عاصفة كل الجسور. لا أحد يصل الآن من العطلة إلى نهاية الأسبوع! وظّف مكتب التقويم شخصًا جديدًا لبناء الجسور: أنت. الخبر السيئ: كل لوح يكلّف يوم إجازة، وليس عندك إلا القليل. الخبر الجيد: ربّان العبّارة يأخذك إلى أي مكان. اسمه السيد اثنين."]
+    ankunft: ["ترسو العبّارة. لم يقل الربّان شيئًا طوال الرحلة. الآن يتنحنح. اذهب إليه.", "لا تهنّئ أبدًا قبل يوم الميلاد. كثيرون يعتقدون أن ذلك يجلب الحظ السيئ. الأفضل أن تسأل عن خطط الشخص.", "هل لديك خطة جميلة للغد؟"]
+    feiertage: ["موسيقى! على عربة يقف رجل بأجراس على قبعته ويرمي أوراقًا في الهواء. اذهب إليه.", "تسع عطل تسري في كل ألمانيا: رأس السنة، الجمعة العظيمة، اثنين الفصح، 1 مايو، عيد الصعود، اثنين العنصرة، 3 أكتوبر، 25 و26 ديسمبر.", "هل هذا يوم عطلة رسمية عندنا؟"]
+    zuckerfest: ["بجانب الخيمة تقف زميلتك إليف. تنظر مرة إلى السماء ومرة إلى التقويم.", "تريد يوم عطلة في عيدك؟ اسأل مبكرًا، وقدّم طلب إجازة، واعرض تبادلًا.", "هل يمكنني أخذ عطلة في 9 مارس؟ في المقابل أعمل يوم 24 ديسمبر."]
+    ostern: ["يأخذك السيد اثنين إلى الجزيرة التالية. رائحة ألوان وعشب. عند البيضة الكبيرة يجلس أحد له أذنان طويلتان جدًا.", "أربعة أيام إجازة قبل عيد الفصح أو بعده تعطيك عشرة أيام حرّة. والعمل في يوم العطلة يُعوَّض بيوم راحة آخر.", "من سجّل إجازة حول عيد الفصح؟"]
+    stille: ["تحت الشجرة رجل يريد أن ينام، وبجانبه يوب مع آلة جزّ العشب. الأمران لا يتوافقان.", "في الأحد والعطل تبقى آلة جزّ العشب والمثقاب صامتتين طوال اليوم. أما الطبخ والتنظيف واللعب فمسموح.", "الأفضل أن أجزّ العشب يوم السبت."]
+    koeln: ["جزيرة مايو! في الوسط شجرة بشرائط ملوّنة. يوب يلوّح بجرس دراجته.", "تختلف العطل حسب الولاية، والمهم هو مكان العمل. افحص أولًا الأيام المقفلة.", "في أي أيام تحتاجون إليّ بالضرورة؟"]
+    nachbarn: ["الليلة يحتفل مكتب التقويم بـ«الرقص نحو مايو»، وأنت المنظّم. وبجواركم يسكن السيد أحد بالذات.", "بعد الساعة 22 يسري الهدوء الليلي، وفي الحفلات أيضًا. «مرة في السنة بصوت عالٍ» خرافة. تحدّث مع الجيران مسبقًا وأعطهم رقمك.", "نحتفل يوم السبت. اتصل بي إن كان الصوت عاليًا."]
+    gast: ["لدى إليف دعوة لك: قهوة وكعك يوم الأحد الساعة 15. اذهب إليها.", "أجب بسرعة، واحضر في الموعد، وأحضر شيئًا صغيرًا. نحو عشرة يوروهات تكفي. ولا تُحضر ضيوفًا آخرين إلا بعد السؤال.", "شكرًا جزيلًا على الدعوة! هل أُحضر شيئًا؟"]
+    gruesse: ["يحلّ الظلام وكل فوانيس الجزيرة مطفأة. أمامها يقف السيد اثنين ويتدرّب على شيء. بصوت عالٍ.", "تُقال «Guten Rutsch!» قبل رأس السنة، وبعده «Frohes neues Jahr!». و«Frohes Fest!» تناسب أعيادًا كثيرة. وفي الحداد: «Mein herzliches Beileid.»", "عيدًا سعيدًا وعطلة جميلة!"]
+    feier: ["مكتب التقويم يحتفل بعيد الميلاد في الخارج وسط الثلج. أخوان يستقبلان الضيوف: أحدهما يهمس والآخر يصرخ.", "الكحول ليس إلزاميًا في أي حفلة. قل بلطف ماذا تريد بدلًا منه، وشارك في قرع الكؤوس.", "لي من فضلك شيء بلا كحول."]
+    muenchen: ["الجسر الأخير هو الأصعب. فروني من ميونخ تنتظر بخمسة ألواح وترمس.", "يومَا 24 و31 ديسمبر يكلّفان إجازة ما لم يُتّفق على غير ذلك. وفي بافاريا وبادن-فورتمبيرغ وساكسونيا-أنهالت يكون 6 يناير عطلة أيضًا.", "كيف نتعامل هنا مع 24 و31 ديسمبر؟"]
+    allein: ["الحفلة أوشكت على الانتهاء. عند الماء يجهّز السيد اثنين العبّارة. إنه هادئ جدًا، حتى بالنسبة إلى يوم اثنين.", "كثيرون يكونون وحدهم في الأعياد. دعوة محدّدة تساعد أكثر من الشفقة. وخط المساندة الهاتفي متاح دائمًا: 0800 111 0 111.", "هل لديك خطة لمساء 24 ديسمبر؟"]
+    feuerwerk: ["آخر ليلة في السنة. حضر الجميع. السيد سيلفستر معه صندوق وولاعة، ويقف تمامًا بجانب باب دار المسنين.", "الألعاب النارية فقط في 31 ديسمبر و1 يناير، ومن عمر 18، والمفحوصة فقط. ولا تُشعل أبدًا قرب المستشفيات ودور المسنين والأطفال والكنائس. وفي مدن كثيرة مناطق محظورة.", "هل توجد في مدينتنا منطقة تُحظر فيها الألعاب النارية؟"]
+fa:
+  kurz:
+    - "نُه تعطیلی رسمی در سراسر آلمان برقرار است. بقیه به ایالت شما بستگی دارد. جایی مهم است که در آن کار می‌کنید."
+    - "در روز تعطیل رسمی بیشتر مردم کار نمی‌کنند و با این حال دستمزد می‌گیرند."
+    - "Heiligabend (۲۴ دسامبر) و Silvester (۳۱ دسامبر) تعطیل رسمی نیستند. هر کس بخواهد آزاد باشد معمولاً مرخصی لازم دارد."
+    - "با چند روز مرخصی و تعطیلات رسمی مدت طولانی آزاد هستید. زود بپرسید."
+    - "از ساعت ۲۲ سکوت شبانه است، حتی در روز تولد. از قبل با همسایه‌ها حرف بزنید."
+    - "در محل کار، صاحب تولد خودش کیک می‌آورد. و هیچ‌کس قبل از روز تولد تبریک نمی‌گوید!"
+  plus:
+    t-jahr: "در سال ۲۰۲۸ از نُه تعطیلی فقط سال نو به آخر هفته می‌افتد. اول مه دوشنبه است و کریسمس دوشنبه و سه‌شنبه. پس منتظر ۲۰۲۸ باشید."
+    t-heiligabend: "یک جملهٔ خوب: «۲۴ و ۳۱ دسامبر در شرکت ما چطور است؟ یک روز کامل مرخصی لازم دارم یا نصف روز؟» آلمانی‌ها هم هر سال دوباره همین را می‌پرسند."
+    t-helau: "هر کس در کلن بلند بگوید «Helau!»، طوری نگاهش می‌کنند که انگار در رستوران سوپ را با چنگال سفارش داده است. ممنوع نیست. بدتر است."
+    t-hase: "بله، خرگوش. بله، با تخم‌مرغ. نه، هیچ‌کس نمی‌تواند درست توضیحش بدهد. از سه آلمانی بپرسید، چهار جواب می‌گیرید."
+    t-vatertag: "در این روز گروه‌هایی از مردها با یک گاری کوچک به طبیعت می‌روند. در گاری آبجو است. همهٔ آن‌ها پدر نیستند. قدیم‌ها در این روز کلیسا از میان مزرعه‌ها می‌گذشت، امروز گاری می‌گذرد."
+    t-dinner: "«Dinner for One» فقط ۱۸ دقیقه است، به انگلیسی، و بیش از ۶۰ سال قدمت دارد. خانمی پیر با چهار دوست که نیستند تولدش را جشن می‌گیرد و پیشخدمتش به جای همه می‌نوشد. تقریباً همه در آلمان این جمله را می‌شناسند: «The same procedure as every year»."
+    t-einheit: "این تنها تعطیلی است که در یک پیمان مشترک برای سراسر آلمان نوشته شده است. بقیه در قانون‌های ۱۶ ایالت است. برای همین موضوع این‌قدر پیچیده است."
+    t-zusammen: "عید قربان ۱۶ مه ۲۰۲۷ شروع می‌شود. درست همان یکشنبه عید پنجاهه است. دو دین در یک روز جشن می‌گیرند و دوشنبه همه آزادند. این کم پیش می‌آید، چون عید قربان هر سال حدود یازده روز جلوتر می‌آید."
+    t-einstand: "یک یادداشت کوچک کنارش بگذارید: این چیست و داخلش چیست؟ آجیل؟ گوشت؟ آن‌وقت آدم‌های محتاط هم برمی‌دارند و لازم نیست دستور پخت را چهارده بار توضیح بدهید."
+    t-nachbarn: "و کسی که نمی‌خواهد بیاید، اغلب روز بعد از یک تکه کیک جلوی در خوشحال می‌شود. کیک تا حالا همسایگی‌های زیادی را نجات داده است."
+    t-blumen: "کاغذ گل را جلوی در باز کنید. رز قرمز را فقط عاشق‌ها هدیه می‌دهند. سوسن سفید را اغلب در گورستان می‌بینید. با یک دسته‌گل رنگارنگ اشتباه نمی‌کنید."
+  spiel:
+    start: ["سال یک دریاست. هر جشن یک جزیره است و بین جزیره‌ها روزهای کاری شناورند. دیشب توفان همهٔ پل‌ها را خراب کرد. دیگر هیچ‌کس از تعطیلی به آخر هفته نمی‌رسد! ادارهٔ تقویم برای ساختن پل یک نفر جدید استخدام کرده است: شما. خبر بد: هر تخته یک روز مرخصی می‌ارزد و شما کم دارید. خبر خوب: قایقران شما را همه‌جا می‌برد. اسمش آقای دوشنبه است."]
+    ankunft: ["قایق پهلو می‌گیرد. قایقران در تمام راه چیزی نگفت. حالا گلویش را صاف می‌کند. پیش او بروید.", "هیچ‌وقت پیش از روز تولد تبریک نگویید. خیلی‌ها فکر می‌کنند بدشانسی می‌آورد. بهتر است بپرسید چه برنامه‌ای دارد.", "فردا برنامهٔ قشنگی دارید؟"]
+    feiertage: ["موسیقی! روی یک ارابه مردی با زنگوله روی کلاهش ایستاده و کاغذ به هوا می‌اندازد. به آنجا بروید.", "نُه تعطیلی در سراسر آلمان برقرار است: سال نو، جمعهٔ نیک، دوشنبهٔ عید پاک، اول مه، عید معراج، دوشنبهٔ پنجاهه، ۳ اکتبر، ۲۵ و ۲۶ دسامبر.", "این روز پیش ما تعطیل رسمی است؟"]
+    zuckerfest: ["کنار چادر همکارتان الیف ایستاده است. یک بار به آسمان نگاه می‌کند و یک بار به تقویم.", "می‌خواهید در عید خودتان آزاد باشید؟ زود بپرسید، درخواست مرخصی بدهید و یک جابه‌جایی پیشنهاد کنید.", "می‌توانم ۹ مارس آزاد باشم؟ به جایش ۲۴ دسامبر کار می‌کنم."]
+    ostern: ["آقای دوشنبه شما را به جزیرهٔ بعدی می‌برد. بوی رنگ و علف می‌آید. کنار تخم‌مرغ بزرگ کسی با گوش‌های خیلی دراز نشسته است.", "چهار روز مرخصی پیش یا پس از عید پاک یعنی ده روز آزاد. برای کار در روز تعطیل، یک روز آزاد دیگر می‌گیرید.", "چه کسی برای دور و بر عید پاک مرخصی ثبت کرده است؟"]
+    stille: ["زیر درخت آقایی دراز کشیده و می‌خواهد بخوابد. کنارش یوپ با ماشین چمن‌زنی ایستاده است. این دو با هم جور نیستند.", "یکشنبه‌ها و روزهای تعطیل ماشین چمن‌زنی و دریل تمام روز خاموش می‌مانند. آشپزی، نظافت و بازی مجاز است.", "بهتر است چمن را شنبه بزنم."]
+    koeln: ["جزیرهٔ مه! وسط آن درختی با نوارهای رنگی است. یوپ با زنگ دوچرخه دست تکان می‌دهد.", "تعطیلات به ایالت بستگی دارد و محل کار مهم است. اول روزهای بسته را بررسی کنید.", "کدام روزها حتماً به من نیاز دارید؟"]
+    nachbarn: ["امشب ادارهٔ تقویم «رقص به سوی ماه مه» را جشن می‌گیرد و شما برگزارکننده هستید. همسایهٔ کناری هم درست آقای یکشنبه است.", "از ساعت ۲۲ سکوت شبانه است، در جشن‌ها هم. «سالی یک بار با صدای بلند» افسانه است. از قبل با همسایه‌ها حرف بزنید و شماره‌تان را بدهید.", "شنبه جشن داریم. اگر صدا زیاد بود به من زنگ بزنید."]
+    gast: ["الیف برای شما دعوتی دارد: قهوه و کیک، یکشنبه ساعت ۱۵. پیش او بروید.", "زود جواب بدهید، سر وقت بیایید و چیز کوچکی بیاورید. حدود ده یورو کافی است. مهمان دیگر فقط بعد از پرسیدن.", "خیلی ممنون از دعوت! چیزی بیاورم؟"]
+    gruesse: ["هوا تاریک می‌شود و همهٔ فانوس‌های جزیره خاموش‌اند. آقای دوشنبه جلوی آن‌ها ایستاده و چیزی را بلند تمرین می‌کند.", "«Guten Rutsch!» را پیش از سال نو می‌گویند و بعد از آن «Frohes neues Jahr!». «Frohes Fest!» برای خیلی از جشن‌ها مناسب است. در سوگواری: «Mein herzliches Beileid.»", "جشن شاد و تعطیلات خوش!"]
+    feier: ["ادارهٔ تقویم کریسمس را بیرون در برف جشن می‌گیرد. دو برادر به مهمان‌ها خوشامد می‌گویند. یکی پچ‌پچ می‌کند و دیگری فریاد می‌زند.", "الکل در هیچ جشنی اجباری نیست. دوستانه بگویید به جایش چه می‌خواهید و لیوانتان را هم بزنید.", "برای من لطفاً چیزی بدون الکل."]
+    muenchen: ["آخرین پل سخت‌ترین است. فرونی از مونیخ با پنج تخته و یک فلاسک منتظر است.", "۲۴ و ۳۱ دسامبر مرخصی می‌خواهد، مگر توافق دیگری باشد. در بایرن، بادن-وورتمبرگ و زاکسن-آنهالت ۶ ژانویه هم تعطیل است.", "۲۴ و ۳۱ دسامبر پیش ما چطور است؟"]
+    allein: ["جشن تقریباً تمام شده است. پایین کنار آب آقای دوشنبه قایق را آماده می‌کند. خیلی ساکت است، حتی برای یک دوشنبه.", "خیلی‌ها در روزهای جشن تنها هستند. یک دعوت مشخص بیشتر از دلسوزی کمک می‌کند. خط تلفنی مشاوره هم همیشه هست: ‎0800 111 0 111.", "برای شب ۲۴ دسامبر برنامه‌ای دارید؟"]
+    feuerwerk: ["آخرین شب سال. همه آمده‌اند. آقای سیلوستر یک جعبه و یک فندک دارد و درست کنار در خانهٔ سالمندان ایستاده است.", "آتش‌بازی فقط ۳۱ دسامبر و ۱ ژانویه، از ۱۸ سال و فقط با محصول آزموده. هرگز کنار بیمارستان، خانهٔ سالمندان، خانهٔ کودکان و کلیسا. خیلی از شهرها منطقهٔ ممنوعه دارند.", "در شهر ما منطقهٔ ممنوعه برای آتش‌بازی هست؟"]
+tr:
+  kurz:
+    - "Dokuz resmî tatil tüm Almanya’da geçerlidir. Diğerleri eyaletinize bağlıdır. Önemli olan, çalıştığınız yerdir."
+    - "Resmî tatilde çoğu kişi çalışmaz ama yine de ücretini alır."
+    - "Heiligabend (24 Aralık) ve Silvester (31 Aralık) resmî tatil değildir. Boş olmak isteyen genelde izin alır."
+    - "Birkaç izin günü ve resmî tatillerle uzun süre tatil yaparsınız. Erken sorun."
+    - "Saat 22’den sonra gece sessizliği başlar, doğum gününde de. Önceden komşularla konuşun."
+    - "İş yerinde pastayı doğum günü olan kişi kendisi getirir. Ve kimse doğum gününden önce kutlamaz!"
+  plus:
+    t-jahr: "2028’de dokuz tatilden yalnızca yılbaşı hafta sonuna denk geliyor. 1 Mayıs pazartesi, Noel ise pazartesi ve salı. Yani 2028’e sevinin."
+    t-heiligabend: "Güzel bir soru: “24 ve 31 Aralık bizde nasıl? Tam gün mü yoksa yarım gün mü izin gerekiyor?” Almanlar da bunu her yıl yeniden sorar."
+    t-helau: "Köln’de yüksek sesle “Helau!” diye bağırana, restoranda çorbayı çatalla istemiş gibi bakarlar. Yasak değil. Daha kötüsü."
+    t-hase: "Evet, bir tavşan. Evet, yumurtalarla. Hayır, bunu kimse tam açıklayamaz. Üç Alman’a sorun, dört cevap alırsınız."
+    t-vatertag: "Bu gün erkek grupları küçük bir el arabasıyla doğada gezer. Arabada bira vardır. Hepsi baba değildir. Eskiden bu gün kilise tarlalardan geçerdi, bugün el arabası geçiyor."
+    t-dinner: "“Dinner for One” yalnızca 18 dakika sürer, İngilizcedir ve 60 yaşından büyüktür. Yaşlı bir hanım, orada olmayan dört arkadaşıyla doğum gününü kutlar. Uşağı herkesin yerine içer. Almanya’da hemen herkes şu cümleyi bilir: “The same procedure as every year.”"
+    t-einheit: "Tüm Almanya için tek bir ortak antlaşmada yazan tek tatil budur. Diğerleri 16 eyaletin yasalarında yer alır. Konu bu yüzden bu kadar karışık."
+    t-zusammen: "Kurban Bayramı 16 Mayıs 2027’de başlıyor. Tam o pazar günü Pentekost da var. İki din aynı gün kutluyor ve pazartesi herkes tatil. Bu sık olmaz, çünkü Kurban Bayramı her yıl yaklaşık on bir gün öne gelir."
+    t-einstand: "Yanına küçük bir not koyun: Bu nedir, içinde ne var? Fındık mı? Et mi? O zaman temkinliler de alır. Siz de tarifi on dört kez anlatmazsınız."
+    t-nachbarn: "Gelmek istemeyen de ertesi gün kapıdaki bir dilim pastaya çoğu zaman sevinir. Bir pasta şimdiye kadar pek çok komşuluğu kurtardı."
+    t-blumen: "Çiçeğin kâğıdını kapının önünde çıkarın. Kırmızı gülü yalnızca âşıklar verir. Beyaz zambak çoğu zaman mezarlıklarda görülür. Renkli bir buketle yanlış yapmazsınız."
+  spiel:
+    start: ["Yıl bir denizdir. Her bayram bir adadır, adaların arasında iş günleri yüzer. Dün gece bir fırtına bütün köprüleri yıktı. Artık kimse tatilden hafta sonuna geçemiyor! Takvim Dairesi köprü yapımı için yeni birini işe aldı: sizi. Kötü haber: Bir tahta bir izin günü eder ve sizde az var. İyi haber: Feribotçu sizi her yere götürür. Adı Bay Pazartesi."]
+    ankunft: ["Feribot yanaşıyor. Feribotçu bütün yol boyunca hiçbir şey söylemedi. Şimdi boğazını temizliyor. Yanına gidin.", "Doğum gününden önce asla kutlamayın. Birçok kişi bunun uğursuzluk getirdiğine inanır. Onun yerine ne yapacağını sorun.", "Yarın için güzel bir planınız var mı?"]
+    feiertage: ["Müzik! Bir arabanın üstünde, şapkasında çanlar olan bir adam havaya kâğıt atıyor. Yanına gidin.", "Dokuz tatil tüm Almanya’da geçerlidir: Yılbaşı, Kutsal Cuma, Paskalya Pazartesisi, 1 Mayıs, İsa’nın Göğe Yükselişi, Pentekost Pazartesisi, 3 Ekim, 25 ve 26 Aralık.", "Bu bizde resmî tatil mi?"]
+    zuckerfest: ["Çadırın yanında iş arkadaşınız Elif duruyor. Bir gökyüzüne bakıyor, bir takvime.", "Kendi bayramınızda boş olmak mı istiyorsunuz? Erken sorun, izin isteyin ve değiş tokuş önerin.", "9 Mart’ta izinli olabilir miyim? Karşılığında 24 Aralık’ta çalışırım."]
+    ostern: ["Bay Pazartesi sizi bir sonraki adaya götürüyor. Boya ve çimen kokuyor. Büyük yumurtanın yanında çok uzun kulaklı biri oturuyor.", "Paskalya’dan önce ya da sonra dört gün izin: On gün boşsunuz. Tatilde çalışana başka bir boş gün verilir.", "Paskalya civarında kim izin yazdırdı?"]
+    stille: ["Ağacın altında bir bey yatıyor ve uyumak istiyor. Yanında Jupp çim biçme makinesiyle duruyor. Bu ikisi birbirine uymuyor.", "Pazar ve tatil günlerinde çim makinesi ve matkap bütün gün kapalı kalır. Yemek yapmak, temizlik ve oyun serbesttir.", "Çimi cumartesi biçsem daha iyi."]
+    koeln: ["Mayıs Adası! Ortada renkli kurdeleli bir ağaç var. Jupp bisiklet ziliyle el sallıyor.", "Tatiller eyalete bağlıdır ve önemli olan çalışılan yerdir. Önce kapalı günlere bakın.", "Hangi günler bana mutlaka ihtiyacınız var?"]
+    nachbarn: ["Bu akşam Takvim Dairesi “mayısa dans”ı kutluyor ve düzenleyen sizsiniz. Yan tarafta da tam Bay Pazar oturuyor.", "Saat 22’den sonra gece sessizliği var, eğlencelerde de. “Yılda bir kez gürültü serbest” bir efsanedir. Önceden komşularla konuşun ve numaranızı verin.", "Cumartesi kutlama yapıyoruz. Çok gürültülü olursa beni arayın."]
+    gast: ["Elif’in size bir daveti var: pazar günü saat 15’te kahve ve pasta. Yanına gidin.", "Çabuk cevap verin, zamanında gelin, küçük bir şey getirin. On avro civarı yeter. Başka misafir ancak sorduktan sonra.", "Davet için çok teşekkürler! Bir şey getireyim mi?"]
+    gruesse: ["Hava kararıyor ve adadaki bütün fenerler sönük. Önlerinde Bay Pazartesi bir şey çalışıyor. Yüksek sesle.", "“Guten Rutsch!” yılbaşından önce, “Frohes neues Jahr!” sonra söylenir. “Frohes Fest!” birçok bayrama uyar. Yasta: “Mein herzliches Beileid.”", "İyi bayramlar ve güzel tatiller!"]
+    feier: ["Takvim Dairesi Noel’i dışarıda, karda kutluyor. Konukları iki kardeş karşılıyor. Biri fısıldıyor, öbürü bağırıyor.", "Hiçbir kutlamada alkol zorunlu değildir. Onun yerine ne istediğinizi nazikçe söyleyin ve siz de kadeh tokuşturun.", "Bana lütfen alkolsüz bir şey."]
+    muenchen: ["Son köprü en zoru. Münihli Vroni beş tahta ve bir termosla bekliyor.", "24 ve 31 Aralık, başka bir anlaşma yoksa izin gerektirir. Bavyera, Baden-Württemberg ve Saksonya-Anhalt’ta 6 Ocak da tatildir.", "24 ve 31 Aralık bizde nasıl?"]
+    allein: ["Kutlama bitmek üzere. Aşağıda, suyun kenarında Bay Pazartesi feribotu hazırlıyor. Çok sessiz, bir pazartesi için bile.", "Birçok kişi bayramlarda yalnızdır. Somut bir davet acımaktan daha çok yardım eder. Telefonla destek hattı da her zaman açık: 0800 111 0 111.", "24 Aralık akşamı için planınız var mı?"]
+    feuerwerk: ["Yılın son gecesi. Herkes geldi. Bay Silvester’in elinde bir kutu ve bir çakmak var ve tam huzurevinin kapısının yanında duruyor.", "Havai fişek yalnızca 31 Aralık ve 1 Ocak’ta, 18 yaşından itibaren ve yalnızca denetlenmiş olanlar. Hastane, huzurevi, çocuk yurdu ve kiliselerin yanında asla. Birçok şehirde yasak bölgeler vardır.", "Şehrimizde havai fişek için yasak bölge var mı?"]
+bg:
+  kurz:
+    - "Девет официални празника важат в цяла Германия. Другите зависят от Вашата провинция. Важно е къде работите."
+    - "На официален празник повечето хора не работят и въпреки това получават заплата."
+    - "Heiligabend (24 декември) и Silvester (31 декември) не са официални празници. Който иска да е свободен, обикновено взема отпуск."
+    - "С няколко дни отпуск и празниците почивате дълго. Питайте рано."
+    - "От 22 часа е нощна тишина, и на рожден ден. Говорете със съседите предварително."
+    - "На работа тортата носи самият рожденик. И никой не поздравява преди рождения ден!"
+  plus:
+    t-jahr: "През 2028 г. от деветте празника само Нова година е в уикенд. 1 май е понеделник, а Коледа е понеделник и вторник. Така че се радвайте на 2028 г."
+    t-heiligabend: "Добър въпрос: „Как е при нас на 24 и 31 декември? Трябва ли ми цял ден отпуск или половин?“ Германците също го задават всяка година отново."
+    t-helau: "Който в Кьолн извика силно „Helau!“, го гледат, сякаш е поръчал в ресторант супа с вилица. Не е забранено. По-лошо е."
+    t-hase: "Да, заек. Да, с яйца. Не, никой не може да го обясни както трябва. Питайте трима германци и ще получите четири отговора."
+    t-vatertag: "На този ден групи мъже се разхождат сред природата с малка количка. В количката има бира. Не всички са бащи. Някога на този ден църковно шествие минавало през нивите, днес минава количката."
+    t-dinner: "„Dinner for One“ трае само 18 минути, на английски е и е на повече от 60 години. Стара дама празнува рожден ден с четирима приятели, които ги няма. Икономът пие вместо всички. Почти всеки в Германия знае изречението: „The same procedure as every year.“"
+    t-einheit: "Това е единственият празник, който за цяла Германия е записан в общ договор. Всички други са в законите на 16-те провинции. Затова темата е толкова сложна."
+    t-zusammen: "Курбан байрам започва на 16 май 2027 г. Точно в тази неделя е и Петдесетница. Две религии празнуват в един ден, а в понеделник всички почиват. Това се случва рядко, защото Курбан байрам идва всяка година с около единайсет дни по-рано."
+    t-einstand: "Сложете до него малка бележка: какво е това и какво има вътре? Ядки? Месо? Тогава ще си вземат и предпазливите. И няма да обяснявате рецептата четиринайсет пъти."
+    t-nachbarn: "А който не иска да дойде, често се радва на следващия ден на парче торта пред вратата. Една торта вече е спасила много съседства."
+    t-blumen: "Хартията на цветята се маха пред вратата. Червени рози подарява само влюбеният. Белите лилии често се виждат на гробища. С пъстър букет няма да сбъркате."
+  spiel:
+    start: ["Годината е море. Всеки празник е остров, а между островите плават работните дни. Снощи буря разруши всички мостове. Никой вече не стига от празника до уикенда! Службата за календара нае нов човек за строежа на мостове: Вас. Лошата новина: една дъска струва един ден отпуск, а Вие имате малко. Добрата новина: лодкарят ще Ви закара навсякъде. Казва се господин Понеделник."]
+    ankunft: ["Фериботът спира. Лодкарят не каза нищо през цялото пътуване. Сега се прокашля. Отидете при него.", "Никога не поздравявайте преди рождения ден. Много хора вярват, че носи нещастие. По-добре попитайте какви са плановете.", "Имате ли хубав план за утре?"]
+    feiertage: ["Музика! На една кола стои мъж със звънчета на шапката и хвърля хартийки във въздуха. Отидете там.", "Девет празника важат в цяла Германия: Нова година, Разпети петък, Великденски понеделник, 1 май, Възнесение, понеделникът след Петдесетница, 3 октомври, 25 и 26 декември.", "Това при нас официален празник ли е?"]
+    zuckerfest: ["До палатката стои колежката Ви Елиф. Гледа ту към небето, ту в календара.", "Искате ли почивка на своя празник? Питайте рано, поискайте отпуск и предложете размяна.", "Може ли да почивам на 9 март? В замяна ще работя на 24 декември."]
+    ostern: ["Господин Понеделник Ви кара до следващия остров. Мирише на боя и трева. До голямото яйце седи някой с много дълги уши.", "Четири дни отпуск преди или след Великден и имате десет свободни дни. За работа на празник има друг почивен ден.", "Кой вече си е записал отпуск около Великден?"]
+    stille: ["Под дървото лежи господин, който иска да спи. До него стои Юп с косачка. Двете неща не си подхождат.", "В неделя и на празници косачката и бормашината мълчат цял ден. Готвенето, чистенето и игрите са разрешени.", "По-добре да окося тревата в събота."]
+    koeln: ["Майският остров! В средата стои дърво с пъстри панделки. Юп маха с велосипеден звънец.", "Празниците зависят от провинцията и важно е мястото на работа. Първо проверете блокираните дни.", "В кои дни непременно Ви трябвам?"]
+    nachbarn: ["Тази вечер службата за календара празнува „танца към май“ и организатор сте Вие. А до Вас живее точно господин Неделя.", "От 22 часа е нощна тишина, и при празненства. „Веднъж годишно може силно“ е мит. Говорете предварително със съседите и дайте номера си.", "В събота празнуваме. Обадете ми се, ако е прекалено силно."]
+    gast: ["Елиф има за Вас покана: кафе и торта в неделя в 15 часа. Отидете при нея.", "Отговорете бързо, елате навреме, донесете нещо малко. Около десет евро стигат. Други гости само след питане.", "Много благодаря за поканата! Да донеса ли нещо?"]
+    gruesse: ["Стъмва се, а всички фенери на острова са угаснали. Пред тях стои господин Понеделник и упражнява нещо. На глас.", "„Guten Rutsch!“ се казва преди Нова година, след това „Frohes neues Jahr!“. „Frohes Fest!“ подхожда на много празници. При траур: „Mein herzliches Beileid.“", "Весел празник и приятни почивни дни!"]
+    feier: ["Службата за календара празнува Коледа навън, в снега. Двама братя посрещат гостите. Единият шепне, другият вика.", "На никое празненство алкохолът не е задължителен. Кажете любезно какво искате вместо това и се чукнете с другите.", "За мен, моля, нещо без алкохол."]
+    muenchen: ["Последният мост е най-трудният. Врони от Мюнхен чака с пет дъски и термос.", "24 и 31 декември струват отпуск, ако не е уговорено друго. В Бавария, Баден-Вюртемберг и Саксония-Анхалт и 6 януари е почивен.", "Как е при нас на 24 и 31 декември?"]
+    allein: ["Празникът почти свърши. Долу до водата господин Понеделник приготвя ферибота. Много е тих, дори за понеделник.", "Много хора са сами по празниците. Конкретна покана помага повече от съжаление. А телефонът за подкрепа винаги работи: 0800 111 0 111.", "Имате ли вече план за вечерта на 24 декември?"]
+    feuerwerk: ["Последната нощ на годината. Всички дойдоха. Господин Силвестър има кашон и запалка и стои точно до вратата на старческия дом.", "Фойерверки само на 31 декември и 1 януари, от 18 години и само проверени. Никога до болници, старчески домове, детски домове и църкви. Много градове имат забранени зони.", "Има ли в нашия град зона, в която фойерверките са забранени?"]
+ro:
+  kurz:
+    - "Nouă sărbători libere sunt valabile în toată Germania. Celelalte depind de landul dumneavoastră. Contează unde lucrați."
+    - "De sărbătorile legale cei mai mulți nu lucrează și primesc totuși salariul."
+    - "Heiligabend (24 decembrie) și Silvester (31 decembrie) nu sunt sărbători legale. Cine vrea liber are nevoie, de obicei, de concediu."
+    - "Cu puține zile de concediu și cu sărbătorile aveți mult timp liber. Întrebați din vreme."
+    - "De la ora 22 este liniște de noapte, chiar și la o zi de naștere. Vorbiți înainte cu vecinii."
+    - "La serviciu, cel care își serbează ziua aduce el însuși prăjitura. Și nimeni nu felicită înainte de zi!"
+  plus:
+    t-jahr: "În 2028, din cele nouă sărbători doar Anul Nou cade în weekend. 1 mai este atunci luni, iar Crăciunul este luni și marți. Așadar, bucurați-vă de 2028."
+    t-heiligabend: "O întrebare bună: „Cum este la noi pe 24 și 31 decembrie? Îmi trebuie o zi întreagă de concediu sau o jumătate?” Și germanii o pun din nou în fiecare an."
+    t-helau: "Cine strigă tare „Helau!” la Köln este privit de parcă și-ar fi comandat supa cu furculiță. Nu este interzis. Este mai rău."
+    t-hase: "Da, un iepure. Da, cu ouă. Nu, nimeni nu poate explica bine de ce. Întrebați trei germani și primiți patru răspunsuri."
+    t-vatertag: "În această zi, grupuri de bărbați merg prin natură cu un cărucior. În cărucior este bere. Nu toți sunt tați. Pe vremuri, în această zi biserica mergea în procesiune peste câmpuri; azi merge căruciorul."
+    t-dinner: "„Dinner for One” durează doar 18 minute, este în engleză și are peste 60 de ani. O doamnă în vârstă își serbează ziua cu patru prieteni care nu sunt acolo. Majordomul bea pentru toți. Aproape oricine din Germania știe replica: „The same procedure as every year.”"
+    t-einheit: "Este singura sărbătoare scrisă pentru toată Germania într-un tratat comun. Toate celelalte sunt în legile celor 16 landuri. De aceea tema este atât de complicată."
+    t-zusammen: "Sărbătoarea Sacrificiului începe pe 16 mai 2027. Exact în acea duminică sunt și Rusaliile. Două religii sărbătoresc în aceeași zi, iar luni toți sunt liberi. Se întâmplă rar, pentru că Sărbătoarea Sacrificiului vine în fiecare an cu vreo unsprezece zile mai devreme."
+    t-einstand: "Puneți alături un bilețel: ce este și ce conține? Nuci? Carne? Atunci gustă și cei prudenți. Și nu trebuie să explicați rețeta de paisprezece ori."
+    t-nachbarn: "Iar cine nu vrea să vină se bucură adesea a doua zi de o felie de prăjitură la ușă. O prăjitură a salvat deja multe relații de vecinătate."
+    t-blumen: "Scoateți hârtia florilor în fața ușii. Trandafiri roșii dăruiesc doar îndrăgostiții. Crini albi se văd des în cimitire. Cu un buchet colorat nu greșiți."
+  spiel:
+    start: ["Anul este o mare. Fiecare sărbătoare este o insulă, iar între insule plutesc zilele de lucru. Azi-noapte o furtună a rupt toate podurile. Nimeni nu mai ajunge de la sărbătoare la weekend! Oficiul Calendarului a angajat pe cineva nou pentru construit poduri: pe dumneavoastră. Vestea proastă: o scândură costă o zi de concediu, iar dumneavoastră aveți puține. Vestea bună: barcagiul vă duce oriunde. Îl cheamă domnul Luni."]
+    ankunft: ["Bacul acostează. Barcagiul nu a spus nimic tot drumul. Acum își drege vocea. Mergeți la el.", "Nu felicitați niciodată înainte de ziua de naștere. Mulți cred că aduce ghinion. Mai bine întrebați ce planuri are persoana.", "Aveți un plan frumos pentru mâine?"]
+    feiertage: ["Muzică! Pe un car stă un bărbat cu clopoței la pălărie și aruncă hârtii în aer. Mergeți acolo.", "Nouă sărbători sunt valabile în toată Germania: Anul Nou, Vinerea Mare, Lunea Paștelui, 1 mai, Înălțarea, Lunea Rusaliilor, 3 octombrie, 25 și 26 decembrie.", "Este aceasta la noi o sărbătoare legală?"]
+    zuckerfest: ["Lângă cort stă colega dumneavoastră Elif. Se uită când la cer, când în calendar.", "Vreți liber de sărbătoarea dumneavoastră? Întrebați din vreme, cereți concediu și propuneți un schimb.", "Pot fi liber pe 9 martie? În schimb lucrez pe 24 decembrie."]
+    ostern: ["Domnul Luni vă duce la insula următoare. Miroase a vopsea și a iarbă. Lângă oul cel mare stă cineva cu urechi foarte lungi.", "Patru zile de concediu înainte sau după Paște și aveți zece zile libere. Pentru munca de sărbători primiți altă zi liberă.", "Cine și-a trecut deja concediu în jurul Paștelui?"]
+    stille: ["Sub copac stă întins un domn care vrea să doarmă. Lângă el stă Jupp cu o mașină de tuns iarba. Nu se potrivesc.", "Duminica și de sărbători, mașina de tuns iarba și bormașina tac toată ziua. Gătitul, curățenia și jocul sunt permise.", "Mai bine tund iarba sâmbătă."]
+    koeln: ["Insula Mai! În mijloc stă un copac cu panglici colorate. Jupp face semn cu o sonerie de bicicletă.", "Sărbătorile depind de land, iar important este locul de muncă. Verificați întâi zilele blocate.", "În ce zile aveți neapărat nevoie de mine?"]
+    nachbarn: ["Diseară Oficiul Calendarului serbează „dansul spre mai”, iar organizatorul sunteți dumneavoastră. Alături locuiește tocmai domnul Duminică.", "De la ora 22 este liniște de noapte, și la petreceri. „O dată pe an ai voie tare” este un mit. Vorbiți înainte cu vecinii și lăsați-le numărul.", "Sâmbătă avem o petrecere. Sunați-mă dacă este prea tare."]
+    gast: ["Elif are o invitație pentru dumneavoastră: cafea și prăjitură duminică la ora 15. Mergeți la ea.", "Răspundeți repede, veniți la timp, aduceți ceva mic. Ajung cam zece euro. Alți invitați doar dacă ați întrebat.", "Mulțumesc mult pentru invitație! Pot să aduc ceva?"]
+    gruesse: ["Se întunecă și toate felinarele de pe insulă sunt stinse. În fața lor stă domnul Luni și exersează ceva. Cu voce tare.", "„Guten Rutsch!” se spune înainte de Anul Nou, apoi „Frohes neues Jahr!”. „Frohes Fest!” se potrivește la multe sărbători. La doliu: „Mein herzliches Beileid.”", "Sărbători fericite și zile libere frumoase!"]
+    feier: ["Oficiul Calendarului serbează Crăciunul afară, în zăpadă. Doi frați primesc oaspeții. Unul șoptește, celălalt strigă.", "La nicio petrecere alcoolul nu este obligatoriu. Spuneți prietenos ce doriți în schimb și ciocniți și dumneavoastră.", "Pentru mine, vă rog, ceva fără alcool."]
+    muenchen: ["Ultimul pod este cel mai greu. Vroni din München așteaptă cu cinci scânduri și un termos.", "24 și 31 decembrie costă concediu, dacă nu s-a convenit altceva. În Bavaria, Baden-Württemberg și Saxonia-Anhalt și 6 ianuarie este liber.", "Cum este la noi pe 24 și 31 decembrie?"]
+    allein: ["Petrecerea e aproape gata. Jos, la apă, domnul Luni pregătește bacul. Este foarte tăcut, chiar și pentru o zi de luni.", "Mulți oameni sunt singuri de sărbători. O invitație concretă ajută mai mult decât mila. Iar linia telefonică de sprijin este mereu acolo: 0800 111 0 111.", "Aveți deja un plan pentru seara de 24 decembrie?"]
+    feuerwerk: ["Ultima noapte a anului. Au venit toți. Domnul Silvester are o cutie și o brichetă și stă chiar lângă ușa căminului de bătrâni.", "Artificii doar pe 31 decembrie și 1 ianuarie, de la 18 ani și numai verificate. Niciodată lângă spitale, cămine de bătrâni, case de copii și biserici. Multe orașe au zone interzise.", "Există în orașul nostru o zonă în care artificiile sunt interzise?"]
+pl:
+  kurz:
+    - "Dziewięć świąt wolnych od pracy obowiązuje w całych Niemczech. Pozostałe zależą od kraju związkowego. Ważne jest, gdzie Pan/Pani pracuje."
+    - "W ustawowe święto większość osób nie pracuje, a mimo to dostaje wynagrodzenie."
+    - "Heiligabend (24 grudnia) i Silvester (31 grudnia) nie są ustawowo wolne. Kto chce mieć wolne, zwykle bierze urlop."
+    - "Kilka dni urlopu razem ze świętami daje długie wolne. Warto zapytać wcześnie."
+    - "Od godziny 22 obowiązuje cisza nocna, także w urodziny. Proszę wcześniej porozmawiać z sąsiadami."
+    - "W pracy ciasto przynosi sam solenizant. I nikt nie składa życzeń przed urodzinami!"
+  plus:
+    t-jahr: "W 2028 roku z dziewięciu świąt tylko Nowy Rok wypada w weekend. 1 maja to poniedziałek, a Boże Narodzenie – poniedziałek i wtorek. Jest więc na co czekać."
+    t-heiligabend: "Dobre pytanie: „Jak to jest u nas 24 i 31 grudnia? Potrzebuję całego dnia urlopu czy połowy?” Niemcy też pytają o to co roku od nowa."
+    t-helau: "Kto w Kolonii głośno zawoła „Helau!”, na tego patrzą tak, jakby w restauracji zamówił zupę z widelcem. To nie jest zabronione. To jest gorsze."
+    t-hase: "Tak, zając. Tak, z jajkami. Nie, nikt nie umie tego dobrze wyjaśnić. Proszę zapytać trzech Niemców, a usłyszy się cztery odpowiedzi."
+    t-vatertag: "Tego dnia grupy mężczyzn wędrują z małym wózkiem na łono natury. W wózku jest piwo. Nie wszyscy są ojcami. Dawniej tego dnia przez pola szła procesja, dziś jedzie wózek."
+    t-dinner: "„Dinner for One” trwa tylko 18 minut, jest po angielsku i ma ponad 60 lat. Starsza pani świętuje urodziny z czterema przyjaciółmi, których nie ma. Kamerdyner pije za wszystkich. Prawie każdy w Niemczech zna zdanie: „The same procedure as every year.”"
+    t-einheit: "To jedyne święto zapisane dla całych Niemiec we wspólnym traktacie. Wszystkie inne są w ustawach 16 krajów związkowych. Dlatego ten temat jest tak skomplikowany."
+    t-zusammen: "Święto Ofiarowania zaczyna się 16 maja 2027 roku. Dokładnie w tę niedzielę są też Zielone Świątki. Dwie religie świętują tego samego dnia, a w poniedziałek wszyscy mają wolne. To rzadkie, bo Święto Ofiarowania wypada co roku około jedenastu dni wcześniej."
+    t-einstand: "Proszę położyć obok karteczkę: co to jest i co jest w środku? Orzechy? Mięso? Wtedy sięgną też ostrożni. I nie trzeba czternaście razy tłumaczyć przepisu."
+    t-nachbarn: "A kto nie chce przyjść, często cieszy się następnego dnia z kawałka ciasta pod drzwiami. Ciasto uratowało już wiele sąsiedztw."
+    t-blumen: "Papier z kwiatów zdejmuje się przed drzwiami. Czerwone róże daje tylko zakochany. Białe lilie często widać na cmentarzach. Z kolorowym bukietem nie popełni się błędu."
+  spiel:
+    start: ["Rok jest morzem. Każde święto to wyspa, a między wyspami pływają dni robocze. Tej nocy burza zerwała wszystkie mosty. Nikt już nie dotrze ze święta do weekendu! Urząd Kalendarza zatrudnił nową osobę do budowy mostów: Pana/Panią. Zła wiadomość: jedna deska kosztuje dzień urlopu, a jest ich mało. Dobra wiadomość: przewoźnik zawiezie wszędzie. Nazywa się pan Poniedziałek."]
+    ankunft: ["Prom przybija do brzegu. Przewoźnik przez całą drogę nic nie mówił. Teraz odchrząkuje. Proszę do niego podejść.", "Nigdy nie składać życzeń przed urodzinami. Wiele osób wierzy, że to przynosi pecha. Lepiej zapytać o plany.", "Ma Pan/Pani na jutro jakieś miłe plany?"]
+    feiertage: ["Muzyka! Na wozie stoi mężczyzna z dzwoneczkami przy czapce i rzuca kartki w powietrze. Proszę tam podejść.", "Dziewięć świąt obowiązuje w całych Niemczech: Nowy Rok, Wielki Piątek, Poniedziałek Wielkanocny, 1 maja, Wniebowstąpienie, Poniedziałek Zielonoświątkowy, 3 października, 25 i 26 grudnia.", "Czy to jest u nas dzień ustawowo wolny?"]
+    zuckerfest: ["Przy namiocie stoi koleżanka z pracy, Elif. Patrzy raz w niebo, raz w kalendarz.", "Chce Pan/Pani mieć wolne w swoje święto? Pytać wcześnie, złożyć wniosek o urlop i zaproponować zamianę.", "Czy mogę mieć wolne 9 marca? W zamian pracuję 24 grudnia."]
+    ostern: ["Pan Poniedziałek wiezie na następną wyspę. Pachnie farbą i trawą. Przy wielkim jajku siedzi ktoś z bardzo długimi uszami.", "Cztery dni urlopu przed Wielkanocą albo po niej dają dziesięć dni wolnego. Za pracę w święto jest inny dzień wolny.", "Kto już wpisał urlop w okolicach Wielkanocy?"]
+    stille: ["Pod drzewem leży pan i chce spać. Obok stoi Jupp z kosiarką. Jedno nie pasuje do drugiego.", "W niedziele i święta kosiarka i wiertarka milczą cały dzień. Gotować, sprzątać i bawić się wolno.", "Lepiej skoszę trawę w sobotę."]
+    koeln: ["Majowa Wyspa! Pośrodku stoi drzewo z kolorowymi wstążkami. Jupp macha dzwonkiem rowerowym.", "Święta zależą od kraju związkowego, a liczy się miejsce pracy. Najpierw sprawdzić zablokowane dni.", "W które dni koniecznie mnie Państwo potrzebują?"]
+    nachbarn: ["Dziś wieczorem Urząd Kalendarza świętuje „taniec w maj”, a organizuje to właśnie Pan/Pani. Obok mieszka akurat pan Niedziela.", "Od godziny 22 obowiązuje cisza nocna, także na imprezach. „Raz w roku wolno głośno” to mit. Wcześniej porozmawiać z sąsiadami i podać swój numer.", "W sobotę mamy imprezę. Proszę zadzwonić, jeśli będzie za głośno."]
+    gast: ["Elif ma zaproszenie: kawa i ciasto w niedzielę o 15. Proszę do niej podejść.", "Szybko odpowiedzieć, przyjść punktualnie, przynieść coś małego. Około dziesięciu euro wystarczy. Inni goście tylko po zapytaniu.", "Bardzo dziękuję za zaproszenie! Czy mogę coś przynieść?"]
+    gruesse: ["Robi się ciemno, a wszystkie lampiony na wyspie są zgaszone. Stoi przed nimi pan Poniedziałek i coś ćwiczy. Na głos.", "„Guten Rutsch!” mówi się przed Nowym Rokiem, potem „Frohes neues Jahr!”. „Frohes Fest!” pasuje do wielu świąt. W żałobie: „Mein herzliches Beileid.”", "Wesołych świąt i miłych wolnych dni!"]
+    feier: ["Urząd Kalendarza świętuje Boże Narodzenie na dworze, w śniegu. Gości witają dwaj bracia. Jeden szepcze, drugi krzyczy.", "Na żadnej imprezie alkohol nie jest obowiązkowy. Uprzejmie powiedzieć, co chce się zamiast tego, i stuknąć się z innymi.", "Dla mnie poproszę coś bez alkoholu."]
+    muenchen: ["Ostatni most jest najtrudniejszy. Vroni z Monachium czeka z pięcioma deskami i termosem.", "24 i 31 grudnia kosztują urlop, chyba że umówiono się inaczej. W Bawarii, Badenii-Wirtembergii i Saksonii-Anhalt także 6 stycznia jest wolny.", "Jak to jest u nas 24 i 31 grudnia?"]
+    allein: ["Impreza prawie się skończyła. Na dole przy wodzie pan Poniedziałek szykuje prom. Jest bardzo cichy, nawet jak na poniedziałek.", "Wiele osób jest w święta samych. Konkretne zaproszenie pomaga bardziej niż litość. A telefon zaufania działa zawsze: 0800 111 0 111.", "Ma Pan/Pani już plany na wieczór 24 grudnia?"]
+    feuerwerk: ["Ostatnia noc roku. Przyszli wszyscy. Pan Silvester ma skrzynkę i zapalniczkę i stoi dokładnie przy drzwiach domu seniora.", "Fajerwerki tylko 31 grudnia i 1 stycznia, od 18 lat i tylko sprawdzone. Nigdy przy szpitalach, domach seniora, domach dziecka i kościołach. Wiele miast ma strefy zakazu.", "Czy w naszym mieście jest strefa, gdzie fajerwerki są zakazane?"]
+ku:
+  kurz:
+    - "Neh rojên betlaneyê li tevahiya Almanyayê derbas dibin. Yên din li gorî eyaleta we ne. Ya girîng ew e ku hûn li ku dixebitin."
+    - "Di roja betlaneya fermî de piraniya mirovan naxebitin û dîsa jî meaşê xwe distînin."
+    - "Heiligabend (24ê Kanûnê) û Silvester (31ê Kanûnê) betlaneyên fermî nînin. Kî bixwaze betal be, pirî caran îzin divê."
+    - "Bi çend rojên îznê û betlaneyan hûn demeke dirêj betal dibin. Zû bipirsin."
+    - "Ji saet 22an ve bêdengiya şevê ye, di rojbûnê de jî. Berî wê bi cîranan re biaxivin."
+    - "Li cihê kar kekê xwediyê rojbûnê bi xwe tîne. Û kes berî rojbûnê pîroz nake!"
+  plus:
+    t-jahr: "Di 2028an de ji neh betlaneyan tenê sersal dikeve dawiya hefteyê. 1ê Gulanê duşem e, Noel jî duşem û sêşem e. Ji ber vê yekê bi 2028an kêfxweş bibin."
+    t-heiligabend: "Pirseke baş: «Li cem me 24 û 31ê Kanûnê çawa ye? Rojeke tevahî îzin divê an nîv roj?» Alman jî her sal ji nû ve vê dipirsin."
+    t-helau: "Kî li Kölnê bi dengekî bilind «Helau!» bibêje, wisa lê dinêrin wek ku li restoranê şorbe bi çetelê xwestibe. Ne qedexe ye. Xirabtir e."
+    t-hase: "Erê, kêvroşkek. Erê, bi hêkan. Na, kes nikare vê baş rave bike. Ji sê Almanan bipirsin, hûn ê çar bersivan bistînin."
+    t-vatertag: "Di vê rojê de komên mêran bi erebokeke biçûk li xwezayê digerin. Di erebokê de bîra heye. Ne hemû bav in. Berê di vê rojê de dêr di nav zeviyan re diçû, îro erebok diçe."
+    t-dinner: "«Dinner for One» tenê 18 deqe ye, bi îngilîzî ye û ji 60 salî mezintir e. Jineke pîr rojbûna xwe bi çar hevalên ku ne li wir in pîroz dike. Xizmetkarê wê li şûna hemûyan vedixwe. Li Almanyayê hema her kes vê hevokê nas dike: «The same procedure as every year.»"
+    t-einheit: "Ev tenê betlane ye ku ji bo tevahiya Almanyayê di peymaneke hevpar de hatiye nivîsandin. Yên din hemû di qanûnên 16 eyaletan de ne. Ji ber vê yekê mijar ewqas tevlihev e."
+    t-zusammen: "Cejna Qurbanê di 16ê Gulana 2027an de dest pê dike. Di wê yekşemê de Pentekost jî heye. Du ol di heman rojê de cejnê dikin û duşemê her kes betal e. Ev kêm dibe, ji ber ku Cejna Qurbanê her sal nêzîkî yazdeh rojan pêştir tê."
+    t-einstand: "Kaxezeke biçûk deynin tenişta wê: ev çi ye û tê de çi heye? Gûz? Goşt? Wê gavê yên hişyar jî dixwin. Û hûn neçar namînin ku çardeh caran reçeteyê bibêjin."
+    t-nachbarn: "Û yê ku nexwaze bê, pirî caran roja din bi perçeyek kek li ber derî kêfxweş dibe. Kekekê heta niha gelek cîrantî rizgar kirine."
+    t-blumen: "Kaxeza kulîlkan li ber derî jê bikin. Gulên sor tenê evîndar didin. Sosinên spî pirî caran li goristanan tên dîtin. Bi deste gulekî rengîn hûn şaşiyê nakin."
+  spiel:
+    start: ["Sal deryayek e. Her cejn giravek e û di navbera giravan de rojên kar avjenî dikin. Şeva borî bahozekê hemû pir şikandin. Êdî kes nikare ji betlaneyê bigihîje dawiya hefteyê! Daîreya Salnameyê ji bo avakirina piran kesekî nû girt: hûn. Nûçeya xirab: depek rojek îzin e û yên we kêm in. Nûçeya baş: keştîvan we dibe her derê. Navê wî Birêz Duşem e."]
+    ankunft: ["Keştî disekine. Keştîvan di tevahiya rê de tiştek negot. Niha gewriya xwe paqij dike. Herin cem wî.", "Qet berî rojbûnê pîroz nekin. Gelek kes bawer dikin ku ew bêşansiyê tîne. Baştir e hûn li planên wî bipirsin.", "Ji bo sibê planeke we ya xweş heye?"]
+    feiertage: ["Muzîk! Li ser erebeyekê zilamek bi zengilên li ser kumê xwe radiweste û kaxezan diavêje hewayê. Herin wir.", "Neh betlane li tevahiya Almanyayê derbas dibin: Sersal, Înê Pîroz, Duşema Paskalyayê, 1ê Gulanê, Hilkişîna Îsa, Duşema Pentekostê, 3ê Cotmehê, 25 û 26ê Kanûnê.", "Ev li cem me betlaneya fermî ye?"]
+    zuckerfest: ["Li tenişta konê hevkara we Elif radiweste. Carekê li ezman, carekê li salnameyê dinêre.", "Hûn dixwazin di cejna xwe de betal bin? Zû bipirsin, îzin bixwazin û guhertinekê pêşniyar bikin.", "Ez dikarim di 9ê Adarê de betal bim? Li şûna wê ez di 24ê Kanûnê de dixebitim."]
+    ostern: ["Birêz Duşem we dibe girava din. Bêhna rengan û giyayê tê. Li cem hêka mezin yek bi guhên pir dirêj rûniştiye.", "Çar rojên îznê berî an piştî Paskalyayê: hûn deh rojan betal in. Ji bo karê di roja betlaneyê de rojeke din a betal heye.", "Kê ji bo derdora Paskalyayê îzna xwe nivîsandiye?"]
+    stille: ["Li bin darê birêzek radizê û dixwaze razê. Li tenişta wî Jupp bi makîneya giyabirrînê radiweste. Ev li hev nayên.", "Yekşeman û rojên betlaneyê makîneya giyabirrînê û matkab tevahiya rojê bêdeng in. Çêkirina xwarinê, paqijî û lîstik serbest in.", "Baştir e ez giya şemiyê bibirrim."]
+    koeln: ["Girava Gulanê! Di nîvî de darek bi şirîtên rengîn heye. Jupp bi zengila duçerxeyê dest dihejîne.", "Betlane li gorî eyaletê ne û cihê kar girîng e. Pêşî li rojên girtî binêrin.", "Di kîjan rojan de hewcedariya we teqez bi min heye?"]
+    nachbarn: ["Îşev Daîreya Salnameyê «dansa ber bi Gulanê ve» pîroz dike û yê ku amade dike hûn in. Li tenişta we jî Birêz Yekşem dijî.", "Ji saet 22an ve bêdengiya şevê ye, di cejnan de jî. «Salê carekê dengê bilind serbest e» efsane ye. Berî wê bi cîranan re biaxivin û hejmara xwe bidin.", "Şemiyê şahiya me heye. Ger pir bideng be, telefonî min bikin."]
+    gast: ["Elifê ji we re vexwendinek heye: qehwe û kek, yekşemê saet 15an. Herin cem wê.", "Zû bersiv bidin, di wextê xwe de werin, tiştekî biçûk bînin. Nêzîkî deh euro bes e. Mêvanên din tenê piştî pirsînê.", "Gelek spas ji bo vexwendinê! Ez tiştekî bînim?"]
+    gruesse: ["Dinya tarî dibe û hemû fanosên giravê vemirandî ne. Birêz Duşem li ber wan radiweste û tiştekî bi dengê bilind dubare dike.", "«Guten Rutsch!» berî sersalê tê gotin, piştre «Frohes neues Jahr!». «Frohes Fest!» ji bo gelek cejnan guncaw e. Di şînê de: «Mein herzliches Beileid.»", "Cejna we pîroz be û rojên xweş ên betlaneyê!"]
+    feier: ["Daîreya Salnameyê Noelê li derve, di berfê de pîroz dike. Du bira mêvanan pêşwazî dikin. Yek bi pistepist diaxive, yê din diqîre.", "Di tu şahiyê de alkol ne mecbûrî ye. Bi dostane bibêjin hûn li şûna wê çi dixwazin û hûn jî qedehê lê bixin.", "Ji bo min, ji kerema xwe, tiştekî bê alkol."]
+    muenchen: ["Pira dawî ya herî dijwar e. Vroni ya ji Munîhê bi pênc depan û termosekê li bendê ye.", "24 û 31ê Kanûnê îzin divê, heke tiştekî din nehatibe peymankirin. Li Bavyera, Baden-Württemberg û Saksonya-Anhaltê 6ê Çileyê jî betlane ye.", "Li cem me 24 û 31ê Kanûnê çawa ye?"]
+    allein: ["Şahî hema qediya. Li jêr, li ber avê, Birêz Duşem keştiyê amade dike. Ew pir bêdeng e, heta ji bo duşemekê jî.", "Gelek kes di cejnan de bi tenê ne. Vexwendineke zelal ji dilpêşewatê bêtir alîkar e. Telefona alîkariyê jî her dem heye: 0800 111 0 111.", "Ji bo êvara 24ê Kanûnê planeke we heye?"]
+    feuerwerk: ["Şeva dawî ya salê. Her kes hatiye. Birêz Silvester qutiyek û çeqmaqek pê re ye û tam li ber deriyê mala kal û pîran radiweste.", "Agirbazî tenê di 31ê Kanûnê û 1ê Çileyê de, ji 18 salî ve û tenê yên kontrolkirî. Qet li cem nexweşxane, mala kal û pîran, mala zarokan û dêran na. Li gelek bajaran deverên qedexe hene.", "Li bajarê me devereke ku agirbazî lê qedexe ye heye?"]

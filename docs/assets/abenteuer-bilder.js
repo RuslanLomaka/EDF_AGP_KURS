@@ -27,7 +27,7 @@
     .toString(16).padStart(2, '0')).join('');
 
   const figurenLager = new Map();
-  // ---- creatures and hats of the fairy tale: aussehen may hold wesen (drache, geist, irrlicht, roboter, yeti, papagei, schnecke, ameise, grille, wespe, marienkaefer, muecke, krake, hai, krabbe, storch, eule, besen, kannengeist, zwerg, maulwurf), hut (helm, spitz, zipfel, krone, kapitaen, cowboy, pharao, koch), troll
+  // ---- creatures and hats of the fairy tale: aussehen may hold wesen (drache, geist, irrlicht, roboter, yeti, papagei, schnecke, ameise, grille, wespe, marienkaefer, muecke, krake, hai, krabbe, storch, eule, besen, kannengeist, zwerg, maulwurf, hase, gans), hut (narr = jester's cap with bells, helm, spitz, zipfel, krone, kapitaen, cowboy, pharao, koch), troll
   /** Filled ellipse with hard pixel edges. */
   const oval = (g, cx, cy, rx, ry, f) => { g.fillStyle = f; for (let y = Math.ceil(cy - ry); y <= cy + ry; y++) { const b = rx * Math.sqrt(Math.max(0, 1 - ((y - cy) / ry) ** 2)); g.fillRect(Math.round(cx - b), y, Math.max(1, Math.round(2 * b)), 1); } };
   const WESEN = {
@@ -129,6 +129,23 @@
       p(4, 15, 4, 1, '#6b2f1e'); p(2, 16, 3, 1, '#6b2f1e'); p(14, 15, 4, 1, '#6b2f1e'); p(17, 13, 2, 3, '#6b2f1e'); p(3, 19, 4, 1, '#6b2f1e'); p(15, 19, 4, 1, '#6b2f1e'); p(6, 26, 2, 2, '#6b2f1e'); p(14, 26, 2, 2, '#6b2f1e');
       p(0, 14, 4, 5, '#ffffff'); p(1, 15, 2, 1, '#8791a8'); p(1, 17, 2, 1, '#8791a8');
     }],
+    // the Easter bunny with a basket of eggs on his back and a pencil behind his ear, facing left, 26 × 38
+    hase: [26, 38, (g, p) => {
+      const [f, h, d] = ['#b98a5c', '#dcb58a', '#8b5e3c'];
+      p(6, 0, 4, 13, f); p(7, 2, 2, 10, '#f3b6c0'); p(12, 1, 4, 12, f); p(13, 3, 2, 9, '#f3b6c0'); p(15, 0, 4, 3, f);  // ears, one of them bent
+      p(17, 19, 8, 10, '#c98f56'); p(16, 17, 10, 3, '#a8703f'); [[17, 13, '#ec6ba6'], [21, 12, '#2563eb'], [23, 15, '#ffd34d'], [19, 15, '#4f9a42']].forEach(([x, y, c]) => { p(x, y, 4, 5, c); p(x, y + 2, 4, 1, '#ffffff'); });  // basket
+      oval(g, 11, 26, 6.5, 8, f); oval(g, 9, 27, 4, 6, h); oval(g, 10, 15, 6.5, 5.5, f); oval(g, 7, 18, 4, 3, h);  // body, head
+      p(5, 13, 3, 3, '#ffffff'); p(11, 13, 3, 3, '#ffffff'); p(5, 14, 2, 2, DUNKEL); p(11, 14, 2, 2, DUNKEL); p(6, 17, 2, 1, '#d6697d'); p(6, 19, 3, 2, '#ffffff'); p(7, 19, 1, 2, '#c9c2b2'); p(1, 17, 4, 1, d); p(1, 19, 4, 1, d);
+      p(6, 21, 9, 2, '#2563eb'); p(8, 23, 2, 4, '#2563eb'); p(3, 24, 4, 3, f); p(14, 25, 3, 5, d); p(4, 34, 6, 3, d); p(12, 34, 6, 3, d); p(20, 30, 4, 4, '#ffffff');  // scarf, paws, tail
+    }],
+    // a goose in disguise: sunglasses and a woollen scarf, facing left, 28 × 34
+    gans: [28, 34, (g, p) => {
+      p(13, 28, 2, 4, '#e8762c'); p(19, 28, 2, 4, '#e8762c'); p(10, 32, 6, 2, '#e8762c'); p(17, 32, 6, 2, '#e8762c');
+      oval(g, 17, 22, 9, 7, '#ffffff'); p(24, 15, 4, 5, '#ffffff'); p(16, 20, 9, 4, '#dfe6ee'); p(18, 24, 7, 1, '#c5d0dc');  // body, tail, wing
+      p(8, 7, 5, 14, '#ffffff'); p(12, 9, 1, 10, '#dfe6ee'); oval(g, 9, 6, 5, 4.5, '#ffffff'); p(0, 6, 5, 3, '#e8762c'); p(1, 8, 4, 1, '#b4481c');  // neck, head, beak
+      p(4, 4, 4, 3, '#1b1622'); p(9, 4, 4, 3, '#1b1622'); p(3, 4, 11, 1, '#1b1622'); p(5, 5, 1, 1, '#8fd0ff'); p(10, 5, 1, 1, '#8fd0ff');
+      p(6, 13, 9, 4, '#7c3aed'); [7, 11].forEach(x => p(x, 13, 2, 4, '#ffd34d')); p(12, 17, 4, 7, '#7c3aed'); p(12, 21, 4, 1, '#ffd34d');
+    }],
     // a cricket with a violin, 24 × 30
     grille: [24, 30, (g, p) => {
       p(5, 0, 1, 6, '#3f7a34'); p(3, 0, 2, 1, '#3f7a34'); p(13, 0, 1, 6, '#3f7a34'); p(14, 0, 3, 1, '#3f7a34'); oval(g, 9, 9, 6, 5, '#7cbf4f'); p(5, 7, 3, 4, '#ffffff'); p(10, 7, 3, 4, '#ffffff'); p(5, 8, 2, 2, DUNKEL); p(10, 8, 2, 2, DUNKEL); p(6, 12, 5, 1, '#3f6b2a');
@@ -219,6 +236,9 @@
     } else if (a.hut === 'pharao') {  // striped cloth of a pharaoh, down to the shoulders, with a small golden snake
       if (gross) { p(10, 3, 28, 9, '#ffd34d'); p(7, 8, 6, 26, '#ffd34d'); p(35, 8, 6, 26, '#ffd34d'); [5, 9].forEach(y => p(10, y, 28, 2, '#2563a8')); [13, 18, 23, 28].forEach(y => { p(7, y, 6, 2, '#2563a8'); p(35, y, 6, 2, '#2563a8'); }); p(22, 1, 4, 8, '#d99a00'); p(23, 2, 2, 2, '#d92d20'); }
       else { p(2, 0, 12, 4, '#ffd34d'); p(1, 2, 2, 11, '#ffd34d'); p(13, 2, 2, 11, '#ffd34d'); p(2, 2, 12, 1, '#2563a8'); [5, 8, 11].forEach(y => { p(1, y, 2, 1, '#2563a8'); p(13, y, 2, 1, '#2563a8'); }); p(7, -2, 2, 4, '#d99a00'); }
+    } else if (a.hut === 'narr') {  // jester's cap with bells
+      if (gross) { p(11, 8, 26, 6, '#d92d20'); p(24, 8, 13, 6, '#2563eb'); p(6, 3, 12, 7, '#d92d20'); p(3, 7, 5, 8, '#d92d20'); p(30, 3, 12, 7, '#2563eb'); p(40, 7, 5, 8, '#2563eb'); p(19, 1, 10, 8, '#ffd34d'); p(2, 14, 6, 5, '#ffd34d'); p(40, 14, 6, 5, '#ffd34d'); p(21, 0, 6, 3, '#fff3c9'); p(11, 12, 26, 2, '#ffd34d'); }
+      else { p(2, 1, 12, 3, '#d92d20'); p(8, 1, 6, 3, '#2563eb'); p(0, -2, 6, 4, '#d92d20'); p(-2, 0, 3, 4, '#d92d20'); p(10, -2, 6, 4, '#2563eb'); p(15, 0, 3, 4, '#2563eb'); p(6, -4, 4, 5, '#ffd34d'); p(-3, 4, 3, 3, '#ffd34d'); p(16, 4, 3, 3, '#ffd34d'); p(7, -6, 2, 2, '#fff3c9'); p(2, 3, 12, 1, '#ffd34d'); }
     } else if (a.hut === 'koch') {  // hat of a cook
       if (gross) { p(12, 6, 24, 7, '#ffffff'); p(9, 0, 30, 7, '#ffffff'); [17, 24, 30].forEach(x => p(x, 3, 1, 7, '#c9d5e0')); p(12, 12, 24, 1, '#c9d5e0'); }
       else { p(3, 0, 10, 3, '#ffffff'); p(2, -5, 12, 5, '#ffffff'); p(5, -3, 1, 4, '#c9d5e0'); p(10, -3, 1, 4, '#c9d5e0'); p(3, 2, 10, 1, '#c9d5e0'); }
@@ -642,8 +662,8 @@
           if (an(x + 1, y) === '9') { p(13, 2, 3, 12, '#eef4fa'); p(11, 5, 2, 6, '#eef4fa'); }
         } else if (z === '3') {  // the open sea
           p(0, 0, 16, 16, '#2f7fb0'); [[2, 3, 5], [9, 8, 4], [4, 13, 6]].forEach(([dx, dy, l]) => p((dx + Math.floor(zufall(x, y) * 6)) % 11, dy, l, 1, zufall(y, x + dy) > 0.5 ? '#6fb3d9' : '#24688f'));
-          if ('h6'.includes(an(x, y - 1))) p(0, 0, 16, 3, '#e8f6fb'); if ('h6'.includes(an(x, y + 1))) p(0, 13, 16, 3, '#e8f6fb');
-          if ('h6'.includes(an(x - 1, y))) p(0, 0, 3, 16, '#e8f6fb'); if ('h6'.includes(an(x + 1, y))) p(13, 0, 3, 16, '#e8f6fb');
+          if ('h6g'.includes(an(x, y - 1))) p(0, 0, 16, 3, '#e8f6fb'); if ('h6g'.includes(an(x, y + 1))) p(0, 13, 16, 3, '#e8f6fb');
+          if ('h6g'.includes(an(x - 1, y))) p(0, 0, 3, 16, '#e8f6fb'); if ('h6g'.includes(an(x + 1, y))) p(13, 0, 3, 16, '#e8f6fb');
         } else if (z === '4') {  // rail of a ship
           const unten = an(x, y + 1) === '3', seite = an(x, y - 1) === '4' || an(x, y + 1) === '4';
           if (seite) { p(5, 0, 6, 16, '#7b4a2a'); p(5, 0, 2, 16, '#a8703f'); p(4, 5, 8, 4, '#5a3d27'); }
@@ -815,6 +835,19 @@
           p(0, 5, 16, 11, '#4f7f6b'); p(0, 5, 16, 1, '#7fb09b'); p(2, -5, 9, 10, '#4f7f6b'); p(2, -5, 9, 1, '#7fb09b'); p(5, 5, 3, 5, '#c9d0da'); p(6, 10, 1, 3, '#8791a8'); p(12, 8, 2, 2, '#d92d20'); p(12, 11, 2, 2, '#15803d'); p(4, -3, 5, 3, '#ffd34d'); p(5, -2, 1, 1, DUNKEL); p(7, -2, 1, 1, DUNKEL); p(0, 14, 16, 2, '#2f4f43');
         } else if (z === 'u') {  // cable drum
           p(1, 2, 14, 13, '#c98f56'); p(3, 0, 10, 16, '#c98f56'); p(4, 4, 8, 8, '#e3b27d'); p(6, 6, 4, 4, '#7b4a2a'); p(1, 13, 13, 2, '#8b5e3c'); p(13, 12, 3, 2, '#2563eb'); p(3, 2, 10, 1, '#2563eb'); p(3, 13, 9, 1, '#2563eb');
+        } else if (z === 'Ξ') {  // a giant painted Easter egg
+          breit.push(() => {
+          p(0, 13, 17, 3, 'rgba(36,28,51,0.2)');
+          for (let k = 0; k < 28; k++) { const v = (k + 0.5) / 28, h = Math.round(9 * Math.sqrt(Math.max(0, 1 - ((v - 0.58) / (v < 0.58 ? 0.58 : 0.42)) ** 2))); if (!h) continue; const f = k < 7 ? '#ffd34d' : k < 10 ? '#ffffff' : k < 16 ? '#ec6ba6' : k < 19 ? '#ffffff' : '#2f9ec4'; p(8 - h, -13 + k, h * 2, 1, f); p(8 - h, -13 + k, Math.max(1, h >> 2), 1, 'rgba(255,255,255,0.45)'); p(8 + h - Math.max(1, h >> 1), -13 + k, Math.max(1, h >> 1), 1, 'rgba(36,28,51,0.12)'); }
+          [[1, 0], [6, 1], [11, 0]].forEach(([a, c2]) => { p(a + 1, c2 - 1, 3, 3, '#ffffff'); p(a + 2, c2, 1, 1, '#ffd34d'); });
+          });
+        } else if (z === 'Σ') {  // a paper lantern on a pole
+          p(7, -6, 2, 21, '#7b4a2a'); p(5, 14, 6, 2, '#5a3d27'); p(7, -20, 2, 3, '#5a3d27'); oval(g, X + 7.5, Y - 11, 7, 7, '#f2a93b'); oval(g, X + 7.5, Y - 11, 5, 6, '#ffd34d'); p(4, -13, 2, 2, '#7a4a10'); p(9, -13, 2, 2, '#7a4a10'); p(5, -9, 5, 1, '#7a4a10'); p(2, -18, 12, 1, '#d92d20'); p(2, -5, 12, 1, '#d92d20');
+        } else if (z === 'Ψ') {  // maypole with a wreath and ribbons
+          breit.push(() => {
+          p(3, 13, 11, 3, '#5a3d27'); p(7, -46, 3, 60, '#ffffff'); for (let k = 0; k < 10; k++) p(7, -46 + k * 6, 3, 3, '#2563eb');
+          p(-2, -36, 21, 4, '#3f7a34'); p(-1, -37, 19, 1, '#6cc25c'); p(-2, -32, 21, 1, '#2f5f27'); [['#d92d20', -1], ['#ffd34d', 3], ['#ec6ba6', 12], ['#2563eb', 16]].forEach(([f, a], i) => p(a, -31, 2, 14 + (i % 2) * 5, f)); p(5, -54, 7, 9, '#3f7a34'); p(6, -57, 5, 4, '#4f9a42'); p(1, -36, 2, 2, '#ffd34d'); p(13, -36, 2, 2, '#ec6ba6');
+          });
         } else if (z === 'L') {
           p(7, -8, 2, 24, '#3e4354'); p(4, -11, 8, 4, '#565c6e'); p(5, -8, 6, 2, '#ffe9a3'); p(5, 14, 6, 2, '#3e4354');
         }
@@ -839,6 +872,10 @@
     o: '#e8762c', n: '#7b4a2a', N: '#5a3d27', h: '#c9d0da', d: '#565c6e', p: '#ec6ba6', s: '#f1c9a5' };
   const DINGE = {
     glocke: ['.....yy.....', '....y..y....', '.....yy.....', '....yyyy....', '...yywyyY...', '...ywyyyY...', '..yywyyyYY..', '..yyyyyyYY..', '.yyyyyyyyYY.', '.YYYYYYYYYY.', '.....nn.....', '............'],
+    blume: ['...rr..yy...', '..rRRryYYy..', '..rRRryYYy..', '...rrppyy...', '....pppp.g..', '..g.ppppgg..', '..gg.gg.g...', '...gggggg...', '....wwww....', '....wggw....', '....wggw....', '.....ww.....'],
+    ei: ['............', '....yyyy....', '...yyyyyy...', '..wwwwwwww..', '..pppppppp..', '.pppwppwppp.', '.pppppppppp.', '.wwwwwwwwww.', '.bbbbbbbbbb.', '..bbbbbbbb..', '...bbbbbb...', '............'],
+    stiefel: ['....gg.oo...', '...ggyyoo...', '..wwwwwwww..', '..rrrrrrrr..', '..rrrrrrrr..', '..rrrrrrr...', '..rrrrrrr...', '..rrrrrrrr..', '..rrrrrrrrr.', '..rrrrrrrrrr', '..nnnnnnnnnn', '............'],
+    laterne: ['.....nn.....', '....rrrr....', '...yyyyyy...', '..yyooooyy..', '..yokookoy..', '..yooooooy..', '..yokkkkoy..', '..yyooooyy..', '...yyyyyy...', '....rrrr....', '............', '............'],
     moehre: ['........g.g.', '.......ggg..', '......googg.', '.....oooo...', '....ooooo...', '...oorooo...', '...ooooo....', '..ooroo.....', '..oooo......', '.oooo.......', '.oo.........', '............'],
     pfeife: ['............', '..yy........', '.y..y.......', '.y..y.......', '..yyhhhhhhhh', '...hhhhhhhhh', '..hhhhkkhhhh', '..hhhhkkhh..', '..hhhhhhhh..', '..dhhhhhhd..', '...dhhhhd...', '....dddd....'],
     wurst: ['............', '............', '.........oo.', '........oooo', '..ssss.oooRs', '.ssssooooRss', 'sssooooRsss.', 'ssooooRsss..', '.oooRssss...', '.ooRssss....', '..oo........', '............'],

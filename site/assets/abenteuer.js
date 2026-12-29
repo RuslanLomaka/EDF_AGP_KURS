@@ -273,6 +273,7 @@
       toene(ox, oy, art === 'nacht' ? 0.6 : 0.5);
       karte.forEach((zeile, y) => [...zeile].forEach((c, x) => {
         if (c === 'f') { g.fillStyle = 'rgba(255,224,130,0.75)'; g.fillRect(x * T + 3 - ox, y * T + 2 - oy, 4, 9); g.fillRect(x * T + 9 - ox, y * T + 2 - oy, 4, 9); }
+        if (c === 'Σ') schein(x * T + 8 - ox, y * T - 11 - oy, 34, 0.8);
         if (c === 'L') schein(x * T + 8 - ox, y * T - 6 - oy, 30, 0.75);
         if (c === '+') schein(x * T + 8 - ox, y * T + 4 - oy, 44 + Math.sin(performance.now() / 130 + x) * 3, 0.7);  // campfire
         if (c === 'f') schein(x * T + 8 - ox, y * T + 14 - oy, 20, 0.35);
@@ -314,17 +315,17 @@
     function maleWetter(t, ox, oy) {
       const w = ort.wetter;
       if (ruhig.matches || w === 'keins') return;
-      const flaecheB = breite * T, flaecheH = hoehe * T, menge = Math.min(90, Math.round(breite * hoehe / (w === 'laub' || w === 'blasen' ? 16 : 5)));
+      const flaecheB = breite * T, flaecheH = hoehe * T, menge = Math.min(90, Math.round(breite * hoehe / (w === 'laub' || w === 'blasen' || w === 'konfetti' ? 16 : 5)));
       while (tropfen.length < menge) tropfen.push({ x: Math.random() * flaecheB, y: Math.random() * flaecheH, v: Math.random() });
       tropfen.forEach((r, i) => {
         r.y += w === 'regen' ? 2.6 + r.v : (w === 'blasen' ? -1 : 1) * (0.28 + r.v * 0.3);
-        r.x -= w === 'regen' ? 0.4 : Math.sin(t / 700 + r.v * 40) * (w === 'laub' ? 0.6 : 0.2);
+        r.x -= w === 'regen' ? 0.4 : Math.sin(t / 700 + r.v * 40) * (w === 'laub' || w === 'konfetti' ? 0.6 : 0.2);
         if (r.y < -4) r.y = flaecheH;
         if (r.y > flaecheH || r.x < 0 || r.x >= flaecheB) { r.y = r.y > flaecheH ? -4 : r.y; r.x = Math.random() * flaecheB; }
         const reihe = aussen[Math.max(0, Math.floor(r.y / T))];
         if (!reihe || !reihe[Math.floor(r.x / T)]) return;
-        g.fillStyle = w === 'regen' ? 'rgba(214,235,255,0.75)' : w === 'blasen' ? 'rgba(255,255,255,0.7)' : w === 'schnee' ? 'rgba(255,255,255,0.95)' : ['#d9741f', '#b4481c', '#f2a93b'][i % 3];
-        g.fillRect(Math.round(r.x - ox), Math.round(r.y - oy), w === 'laub' || w === 'blasen' ? 2 : 1, w === 'regen' ? 3 : w === 'blasen' ? 2 : 1);
+        g.fillStyle = w === 'regen' ? 'rgba(214,235,255,0.75)' : w === 'blasen' ? 'rgba(255,255,255,0.7)' : w === 'schnee' ? 'rgba(255,255,255,0.95)' : w === 'konfetti' ? ['#d92d20', '#ffd34d', '#2563eb', '#15803d', '#ec6ba6'][i % 5] : ['#d9741f', '#b4481c', '#f2a93b'][i % 3];
+        g.fillRect(Math.round(r.x - ox), Math.round(r.y - oy), ['laub', 'blasen', 'konfetti'].includes(w) ? 2 : 1, w === 'regen' ? 3 : w === 'blasen' ? 2 : 1);
       });
     }
     /** Animals walk to and fro between "von" and "bis". */

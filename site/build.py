@@ -206,6 +206,7 @@ STILLEPOST_BLOCK = re.compile(r"^```stillepost[ \t]*\n(.*?)^```[ \t]*$", re.M | 
 KARTEN_BLOCK = re.compile(r"^```karten[ \t]*\n(.*?)^```[ \t]*$", re.M | re.S)
 ABENTEUER_BLOCK = re.compile(r"^```abenteuer[ \t]*\n(.*?)^```[ \t]*$", re.M | re.S)
 UHR_BLOCK = re.compile(r"^```uhr[ \t]*\n(.*?)^```[ \t]*$", re.M | re.S)
+FEIERTAGE_BLOCK = re.compile(r"^```feiertage[ \t]*\n(.*?)^```[ \t]*$", re.M | re.S)
 
 
 def uebung_id(path, nr, d, gesehen):
@@ -280,6 +281,14 @@ def uebungen(path, body, vorleser=None):
     body = KARTEN_BLOCK.sub(karten, body)
     body = ABENTEUER_BLOCK.sub(abenteuer, body)
     body = UHR_BLOCK.sub(uhr, body)
+    def feiertage(m):
+        try:
+            daten = yaml.safe_load(m.group(1))
+        except yaml.YAMLError as e:
+            fail(path, f"feiertage: invalid YAML: {e}")
+        fertig.append(feiertage_html(path, daten))
+        return f"<!--uebung-{len(fertig) - 1}-->"
+    body = FEIERTAGE_BLOCK.sub(feiertage, body)
     return STILLEPOST_BLOCK.sub(stillepost, body), fertig
 
 
@@ -335,15 +344,16 @@ def karten_html(path, d):
 # Workshop in winter: [ and ] back and front of a sleigh (side by side), ^ fir tree with candles.
 # Stone Age: % cliff, ? mouth of a cave, ! wall inside the cave with paintings, = tent of hides, + campfire with a pot, & skull of a mammoth, @ boulder.
 # Allotment garden: Γ garden gnome, Φ sunflower, Π giant pumpkin, Λ beans on poles.
+# Sea of the calendar: Ξ giant painted egg, Σ paper lantern on a pole (shines), Ψ maypole with ribbons.
 BEGEHBAR = ".,:_*pgDhvao9()"
-WESEN = ("drache", "geist", "irrlicht", "roboter", "yeti", "papagei", "schnecke", "ameise", "grille", "wespe", "marienkaefer", "muecke", "krake", "hai", "krabbe", "storch", "eule", "besen", "kannengeist", "zwerg", "maulwurf")
-KACHELN = set(BEGEHBAR + "s#WFUwTcMStKQBRPCHbALkeGyEfdZXzjimr~NlxVquIJnYO0123456789%?!=+&@$/|[]^<>{};-Δ§£¦¤°ψƒµø¶Ω¥¢ΓΦΠΛ")
+WESEN = ("drache", "geist", "irrlicht", "roboter", "yeti", "papagei", "schnecke", "ameise", "grille", "wespe", "marienkaefer", "muecke", "krake", "hai", "krabbe", "storch", "eule", "besen", "kannengeist", "zwerg", "maulwurf", "hase", "gans")
+KACHELN = set(BEGEHBAR + "s#WFUwTcMStKQBRPCHbALkeGyEfdZXzjimr~NlxVquIJnYO0123456789%?!=+&@$/|[]^<>{};-Δ§£¦¤°ψƒµø¶Ω¥¢ΓΦΠΛΞΣΨ")
 REGIE = {"blick": {"an", "boden", "weg", "starr"}, "gesicht": {"laecheln", "ernst", "breit", "genervt"}, "haltung": {"aufrecht", "krumm", "hocke", "beugen"},
          "haende": {"offen", "geben", "tasche", "arme", "handy", "schulter", "zeigen"}, "abstand": {"arm", "nah", "weit"},
          "stimme": {"ruhig", "laut", "leise"}}  # settings of an actor; words and drawings: abenteuer-regie.js, pose() in abenteuer-bilder.js
 KRAEFTE = ("mut", "geduld", "ordnung")
 FRISUREN = {"kurz", "lang", "locken", "dutt", "glatze", "tuch"}
-DINGE = set("handschuh stifte radierer schokolade seil ball kaffee hammer brokkoli brief buch schluessel ordner stempel mond sonne stern muenzen urkunde helm gruppe paket handy lupe klammer pfeife wurst glocke moehre".split())  # abenteuer-bilder.js
+DINGE = set("handschuh stifte radierer schokolade seil ball kaffee hammer brokkoli brief buch schluessel ordner stempel mond sonne stern muenzen urkunde helm gruppe paket handy lupe klammer pfeife wurst glocke moehre blume ei laterne stiefel".split())  # abenteuer-bilder.js
 
 
 def aufgabe_pruefen(s, wo, txt, ort, fail, gemeinsam=None):
@@ -770,6 +780,61 @@ def aufgabe_pruefen(s, wo, txt, ort, fail, gemeinsam=None):
                     tag += timedelta(days=1)
                 teile.append(f"{f['was']} – {WOCHENTAGE[tag.weekday()]}, {tag.day}. {MONATE[tag.month - 1]} {tag.year}. {f['gut']}")
         return ["Der Brief: " + " / ".join(zeilen.values())] + teile + [s["fertig"]]
+    if s["art"] == "bruecke":  # bridges of leave over the sea of days: which feasts are legal holidays here, then the longest chain (abenteuer-bruecke.js)
+        if s.get("kulisse") not in ("ostern", "mai", "winter"):
+            fail(f"{wo}: 'kulisse' must be ostern, mai or winter")
+        for key in ("land", "fertig"):
+            txt(s.get(key), f"{wo}: '{key}'")
+        if s.get("code") not in LAENDER or type(s.get("bretter")) is not int or not 2 <= s["bretter"] <= 6:
+            fail(f"{wo}: 'code' must be one of {', '.join(LAENDER)}, 'bretter' (days of leave) a number from 2 to 6")
+        tagform = lambda x: isinstance(x, str) and re.fullmatch(r"\d{4}-\d\d-\d\d", x)
+        if not tagform(s.get("von")) or not tagform(s.get("bis")):
+            fail(f"{wo}: 'von' and 'bis' need a date in quotes, e.g. \"2027-05-01\"")
+        von, bis = date.fromisoformat(s["von"]), date.fromisoformat(s["bis"])
+        if von.weekday() != 5 or bis.weekday() != 6 or not 12 <= (bis - von).days < 35:
+            fail(f"{wo}: 'von' must be a Saturday and 'bis' a Sunday, two to five weeks later")
+        echt = {tag.isoformat(): name for j in {von.year, bis.year} for tag, name, _ in feiertage(j, s["code"]) if von <= tag <= bis}
+        feste = paarliste("tage", 3, 9)
+        for x in feste:
+            for key in ("name", "darum"):
+                txt(x.get(key), f"{wo}: tage: '{key}'")
+            if not tagform(x.get("tag")) or not s["von"] <= x["tag"] <= s["bis"] or bool(x.get("frei")) != (x["tag"] in echt):
+                fail(f"{wo}: tage: '{x['name']}' needs a 'tag' between von and bis; by the law of {LAENDER[s['code']]} 'frei' must be {str(x.get('tag') in echt).lower()}")
+        fehlt = set(echt) - {x["tag"] for x in feste}
+        if fehlt or not any(not x.get("frei") for x in feste):
+            fail(f"{wo}: 'tage' needs every legal holiday (missing: {', '.join(sorted(fehlt)) or 'none'}) and at least one feast that is a working day or just a Sunday")
+        for tag, warum in (s.get("sperre") or {}).items():
+            txt(warum, f"{wo}: sperre")
+            if not tagform(tag) or tag in echt or not s["von"] <= tag <= s["bis"]:
+                fail(f"{wo}: sperre: '{tag}' must be a working day between von and bis")
+        tage = [von + timedelta(days=i) for i in range((bis - von).days + 1)]
+        frei = [t.weekday() > 4 or t.isoformat() in echt for t in tage]
+        bester, urlaub = (0, 0), []
+        for i in range(len(tage)):
+            bretter = []
+            for k in range(i, len(tage)):
+                if not frei[k]:
+                    if tage[k].isoformat() in (s.get("sperre") or {}) or len(bretter) == s["bretter"]:
+                        break
+                    bretter.append(tage[k])
+                if k - i + 1 > bester[1] - bester[0]:
+                    bester, urlaub = (i, k + 1), list(bretter)
+        laenge = bester[1] - bester[0]
+        if len(urlaub) != s["bretter"] or laenge < s["bretter"] + 4:
+            fail(f"{wo}: the longest bridge should need all planks and join at least two islands (now {laenge} days with {len(urlaub)} of {s['bretter']})")
+        z = s.get("zusatz") if isinstance(s.get("zusatz"), dict) else {}
+        txt(z.get("was"), f"{wo}: zusatz: 'was'")
+        if not isinstance(z.get("wege"), list) or len(z["wege"]) != 3 or [bool(x.get("gut")) for x in z["wege"]].count(True) != 1:
+            fail(f"{wo}: 'zusatz' needs three wege, one of them 'gut: true'")
+        for x in z["wege"]:
+            for key in ("text", "darum"):
+                txt(x.get(key), f"{wo}: zusatz: wege: '{key}'")
+        gut = next(x for x in z["wege"] if x.get("gut"))
+        kurz = lambda t: f"{t.day}. {MONATE[t.month - 1]}"
+        return [f"{x['name']}, {kurz(date.fromisoformat(x['tag']))}: {'gesetzlicher Feiertag' if x.get('frei') else 'kein gesetzlicher Feiertag'} {s['land']}. {x['darum']}" for x in feste] \
+            + [f"Hier geht kein Urlaub: {kurz(date.fromisoformat(t))}. {warum}" for t, warum in (s.get("sperre") or {}).items()] \
+            + [f"Die längste Brücke mit {s['bretter']} Tagen Urlaub: {', '.join(map(kurz, urlaub))}. Das sind {laenge} freie Tage am Stück, vom {kurz(tage[bester[0]])} bis zum {kurz(tage[bester[1] - 1])}.",
+               f"{z['was']} – {gut['text']} {gut['darum']}", s["fertig"]]
     if s["art"] == "freigeben":  # sharing a book: everybody gets the role they need, then the right older version (abenteuer-freigeben.js)
         team, rollen = gemeinsam or {}, dict(kein="Kein Zugriff", lesen="Betrachter", kommentieren="Kommentator", bearbeiten="Mitbearbeiter")
         if s.get("kulisse") not in ("bibliothek", "kueche", "turm"):
@@ -823,7 +888,7 @@ def aufgabe_pruefen(s, wo, txt, ort, fail, gemeinsam=None):
         return [f"{team[s['wer']]['name']}: {s['bitte']}", "Der gute Wunsch: " + " ".join(q["text"] for q in saetze if q["art"] == "gut"),
                 "Nicht hinein: " + " / ".join(q["text"] for q in saetze if q["art"] != "gut"), "Sicher ist: " + " ".join(s["zettel"]),
                 *(f"{'Erfunden' if q.get('falsch') else 'Stimmt'}: „{q['text'].rstrip(',')}“ {q['grund']}" for q in antwort), s["fertig"]]
-    fail(f"{wo}: unknown 'art' (sammeln, fangen, verbinden, verteidigen, wuerfeln, akte, programm, graben, regie, abrechnen, kasse, schicht, pfiff, sitzung, brief, tarif, kochen, freigeben, wunsch)")
+    fail(f"{wo}: unknown 'art' (sammeln, fangen, verbinden, verteidigen, wuerfeln, akte, programm, graben, regie, abrechnen, kasse, schicht, pfiff, sitzung, brief, tarif, kochen, freigeben, wunsch, bruecke)")
 
 
 def abenteuer_html(path, block, vorleser=None):
@@ -886,7 +951,7 @@ def abenteuer_html(path, block, vorleser=None):
         jahr = o.setdefault("jahreszeit", "sommer")
         o.setdefault("wetter", {"winter": "schnee", "herbst": "laub"}.get(jahr, "keins"))
         o.setdefault("licht", "tag")
-        for key, erlaubt in (("jahreszeit", ("winter", "fruehling", "sommer", "herbst", "wueste", "meer")), ("wetter", ("regen", "schnee", "laub", "blasen", "keins")),
+        for key, erlaubt in (("jahreszeit", ("winter", "fruehling", "sommer", "herbst", "wueste", "meer")), ("wetter", ("regen", "schnee", "laub", "blasen", "konfetti", "keins")),
                              ("licht", ("tag", "abend", "nacht", "dunkel"))):
             if o[key] not in erlaubt:
                 fail(quelle, f"{oid}: '{key}' must be {', '.join(erlaubt[:-1])} or {erlaubt[-1]}")
@@ -921,9 +986,9 @@ def abenteuer_html(path, block, vorleser=None):
             if a.get("farbe", "weiss") not in ("weiss", "rosa"):
                 fail(quelle, f"{wo}: 'farbe' of a ghost can be weiss or rosa")
             return
-        if isinstance(a, dict) and a.get("hut", "helm") not in ("helm", "spitz", "krone", "kapitaen", "cowboy", "zipfel", "pharao", "koch") \
+        if isinstance(a, dict) and a.get("hut", "helm") not in ("helm", "spitz", "krone", "kapitaen", "cowboy", "zipfel", "pharao", "koch", "narr") \
                 or isinstance(a, dict) and not re.fullmatch(r"#[0-9a-f]{6}", str(a.get("hutfarbe", "#d92d20"))):
-            fail(quelle, f"{wo}: 'hut' can be helm, spitz, krone, kapitaen, cowboy, pharao, koch or zipfel (with hutfarbe as #rrggbb)")
+            fail(quelle, f"{wo}: 'hut' can be helm, spitz, krone, kapitaen, cowboy, pharao, koch, narr or zipfel (with hutfarbe as #rrggbb)")
         if not isinstance(a, dict) or a.get("frisur") not in FRISUREN \
                 or not all(re.fullmatch(r"#[0-9a-f]{6}", str(a.get(k, ""))) for k in ("haut", "haar", "hemd", "hose")):
             fail(quelle, f"{wo}: 'aussehen' needs frisur ({', '.join(sorted(FRISUREN))}) and the colours haut, haar, hemd, hose as #rrggbb")
@@ -1132,6 +1197,58 @@ def uhr_html(path, d):
     return (f'<div class="uhr-uebung" data-zeiten="{esc(json.dumps(zeiten))}"><p class="uhr-kopf"><span class="ue-marke">Übung</span> '
             f'{esc(d["frage"].strip())}</p><div class="uhr-spiel" hidden></div>'
             '<noscript><p class="hinweis">Für diese Übung muss JavaScript eingeschaltet sein.</p></noscript></div>')
+
+
+LAENDER = {"BW": "Baden-Württemberg", "BY": "Bayern", "BE": "Berlin", "BB": "Brandenburg", "HB": "Bremen", "HH": "Hamburg",
+           "HE": "Hessen", "MV": "Mecklenburg-Vorpommern", "NI": "Niedersachsen", "NW": "Nordrhein-Westfalen", "RP": "Rheinland-Pfalz",
+           "SL": "Saarland", "SN": "Sachsen", "ST": "Sachsen-Anhalt", "SH": "Schleswig-Holstein", "TH": "Thüringen"}
+
+
+def feiertage(jahr, land=None):
+    """The legal holidays of a year as [(date, name, note)], for one Land or, without one, those that are free in all of Germany.
+    "note" says where in the Land the day is free, if not everywhere. Source: the holiday laws of the Länder (list of the DGB)."""
+    a, b, c = jahr % 19, jahr // 100, jahr % 100  # Easter Sunday (Gregorian calendar)
+    h = (19 * a + b - b // 4 - (b - (b + 8) // 25 + 1) // 3 + 15) % 30
+    n = (32 + 2 * (b % 4) + 2 * (c // 4) - h - c % 4) % 7
+    m = (a + 11 * h + 22 * n) // 451
+    ostern = date(jahr, (h + n - 7 * m + 114) // 31, (h + n - 7 * m + 114) % 31 + 1)
+    nach = lambda tage: ostern + timedelta(days=tage)
+    busstag = date(jahr, 11, 22) - timedelta(days=(date(jahr, 11, 22).weekday() - 2) % 7)  # the Wednesday from 16 to 22 November
+    liste = [(date(jahr, 1, 1), "Neujahr", None), (date(jahr, 1, 6), "Heilige Drei Könige", "BW BY ST"), (date(jahr, 3, 8), "Internationaler Frauentag", "BE MV"),
+             (nach(-2), "Karfreitag", None), (nach(0), "Ostersonntag", "BB"), (nach(1), "Ostermontag", None), (date(jahr, 5, 1), "Tag der Arbeit", None),
+             (nach(39), "Christi Himmelfahrt", None), (nach(49), "Pfingstsonntag", "BB"), (nach(50), "Pfingstmontag", None),
+             (nach(60), "Fronleichnam", "BW BY HE NW RP SL SN TH"), (date(jahr, 8, 8), "Augsburger Friedensfest", "BY"), (date(jahr, 8, 15), "Mariä Himmelfahrt", "BY SL"),
+             (date(jahr, 9, 20), "Weltkindertag", "TH"), (date(jahr, 10, 3), "Tag der Deutschen Einheit", None),
+             (date(jahr, 10, 31), "Reformationstag", "BB HB HH MV NI SN ST SH TH"), (date(jahr, 11, 1), "Allerheiligen", "BW BY NW RP SL"),
+             (busstag, "Buß- und Bettag", "SN"), (date(jahr, 12, 25), "1. Weihnachtstag", None), (date(jahr, 12, 26), "2. Weihnachtstag", None)]
+    if jahr == 2028:  # once only: 75 years after the uprising of 1953
+        liste.append((date(2028, 6, 17), "Jahrestag des Volksaufstands", "BE"))
+    nur = {("Fronleichnam", "SN"): "nur in einigen Gemeinden", ("Fronleichnam", "TH"): "nur in einigen Gemeinden", ("Augsburger Friedensfest", "BY"): "nur in der Stadt Augsburg",
+           ("Mariä Himmelfahrt", "BY"): "nur in vielen Gemeinden, nicht überall", ("Jahrestag des Volksaufstands", "BE"): "einmalig"}
+    return [(tag, name, nur.get((name, land), "")) for tag, name, wo in sorted(liste) if wo is None or land in (wo or "").split()]
+
+
+def feiertage_html(path, d):
+    """```feiertage: tap a Land and see its legal holidays. "jahre": one or two years, e.g. [2027, 2028]. No script needed."""
+    jahre = d.get("jahre") if isinstance(d, dict) else None
+    if not isinstance(jahre, list) or not 1 <= len(jahre) <= 2 or not all(type(j) is int and 2027 <= j <= 2040 for j in jahre):
+        fail(path, "feiertage: needs 'jahre', a list with one or two years, e.g. [2027, 2028]")
+    def zelle(tag):
+        if tag is None:
+            return "<td>–</td>"
+        kurz = f"{WOCHENTAGE[tag.weekday()][:2]}, {tag.day}. {tag.month}."
+        return f'<td class="wochenende">{kurz}</td>' if tag.weekday() > 4 else f"<td>{kurz}</td>"
+    teile = []
+    for code, land in LAENDER.items():
+        listen = [{name: (tag, wo) for tag, name, wo in feiertage(j, code)} for j in jahre]
+        namen = sorted({n for x in listen for n in x}, key=lambda n: next(x[n][0].replace(year=2000) for x in listen if n in x))
+        werktags = [sum(tag.weekday() < 5 and not wo.startswith("nur in ") for tag, wo in x.values()) for x in listen]
+        reihen = "".join(f'<tr><th scope="row">{n}' + (f" <small>({wo})</small>" if (wo := next(x[n][1] for x in listen if n in x)) else "") + "</th>"
+                         + "".join(zelle(x[n][0] if n in x else None) for x in listen) + "</tr>" for n in namen)
+        teile.append(f'<details class="feiertagsland"><summary>{land}</summary><div class="tabelle"><table><thead><tr><th scope="col">Feiertag</th>'
+                     + "".join(f'<th scope="col">{j}</th>' for j in jahre) + f"</tr></thead><tbody>{reihen}</tbody></table></div>"
+                     f'<p class="feiertagszahl">An einem Tag von Montag bis Freitag: {" · ".join(f"<strong>{n}</strong> im Jahr {j}" for n, j in zip(werktags, jahre))}</p></details>')
+    return f'<div class="feiertage">{"".join(teile)}</div>'
 
 
 def stillepost_html(path, d):
@@ -1633,6 +1750,7 @@ def layout(title, active, main, description="", scripts=(), noindex=False, farbe
                    *(["abenteuer-programm.js"] if "&quot;art&quot;:&quot;programm&quot;" in main else []),
                    *(["abenteuer-graben.js"] if "&quot;art&quot;:&quot;graben&quot;" in main else []),
                    *(["abenteuer-regie.js"] if "&quot;art&quot;:&quot;regie&quot;" in main else []),
+                   *(["abenteuer-bruecke.js"] if "&quot;art&quot;:&quot;bruecke&quot;" in main else []),
                    *(["abenteuer-brief.js"] if "&quot;art&quot;:&quot;brief&quot;" in main else []),
                    *(["abenteuer-abrechnen.js"] if "&quot;art&quot;:&quot;abrechnen&quot;" in main else []),
                    *(["abenteuer-kasse.js"] if "&quot;art&quot;:&quot;kasse&quot;" in main else []),
