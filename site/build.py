@@ -351,10 +351,11 @@ def karten_html(path, d):
 # Allotment garden: Γ garden gnome, Φ sunflower, Π giant pumpkin, Λ beans on poles.
 # Mount Olympus: Д amphora, Ю marble statue.
 # Music festival: Э tower of loudspeakers, Ф drum kit, Ш tour bus (three or more side by side).
+# Castle of the vampires: Ч coffin, И tomatoes on a stake.
 # Sea of the calendar: Ξ giant painted egg, Σ paper lantern on a pole (shines), Ψ maypole with ribbons.
 BEGEHBAR = ".,:_*pgDhvao9()"
-WESEN = ("drache", "geist", "irrlicht", "roboter", "yeti", "papagei", "schnecke", "ameise", "grille", "wespe", "marienkaefer", "muecke", "krake", "hai", "krabbe", "storch", "eule", "besen", "kannengeist", "zwerg", "maulwurf", "hase", "gans", "rechner")
-KACHELN = set(BEGEHBAR + "s#WFUwTcMStKQBRPCHbALkeGyEfdZXzjimr~NlxVquIJnYO0123456789%?!=+&@$/|[]^<>{};-Δ§£¦¤°ψƒµø¶Ω¥¢ΓΦΠΛΞΣΨΘЖБЦДЮЭФШ")
+WESEN = ("drache", "geist", "irrlicht", "roboter", "yeti", "papagei", "schnecke", "ameise", "grille", "wespe", "marienkaefer", "muecke", "krake", "hai", "krabbe", "storch", "eule", "besen", "kannengeist", "zwerg", "maulwurf", "hase", "gans", "rechner", "fledermaus")
+KACHELN = set(BEGEHBAR + "s#WFUwTcMStKQBRPCHbALkeGyEfdZXzjimr~NlxVquIJnYO0123456789%?!=+&@$/|[]^<>{};-Δ§£¦¤°ψƒµø¶Ω¥¢ΓΦΠΛΞΣΨΘЖБЦДЮЭФШЧИ")
 REGIE = {"blick": {"an", "boden", "weg", "starr"}, "gesicht": {"laecheln", "ernst", "breit", "genervt"}, "haltung": {"aufrecht", "krumm", "hocke", "beugen"},
          "haende": {"offen", "geben", "tasche", "arme", "handy", "schulter", "zeigen"}, "abstand": {"arm", "nah", "weit"},
          "stimme": {"ruhig", "laut", "leise"}}  # settings of an actor; words and drawings: abenteuer-regie.js, pose() in abenteuer-bilder.js
@@ -994,7 +995,36 @@ def aufgabe_pruefen(s, wo, txt, ort, fail, gemeinsam=None):
             zeilen.append(f"{l['titel']} ({'Gewinn' if l['art'] == 'gewinn' else 'Rechnung'} {betrag} €): {' '.join(l['zettel'])} – "
                           + ", ".join(f"{team[k['wer']]['name']}: {int(x)} €" for k, x in zip(kanaele, werte)) + f". {l['darum']}")
         return zeilen + [s["fertig"]]
-    fail(f"{wo}: unknown 'art' (sammeln, fangen, verbinden, verteidigen, wuerfeln, akte, programm, graben, regie, abrechnen, kasse, schicht, pfiff, sitzung, brief, tarif, kochen, freigeben, wunsch, bruecke, schwaerzen, schneidern, laufzettel, mischpult)")
+    if s["art"] == "gruft":  # three coffins for three answers: every letter goes into the right one (abenteuer-gruft.js)
+        team = gemeinsam or {}
+        if s.get("kulisse") not in ("keller", "garten", "saal"):
+            fail(f"{wo}: 'kulisse' must be keller, garten or saal")
+        for key in ("auftakt", "fertig"):
+            txt(s.get(key), f"{wo}: '{key}'")
+        faecher, zettel, r = s.get("faecher"), s.get("zettel", []), s.get("rechnung")
+        if not isinstance(faecher, list) or len(faecher) != 3 or len(set(map(str, faecher))) != 3:
+            fail(f"{wo}: 'faecher' needs the names of the three coffins")
+        if not isinstance(zettel, list) or len(zettel) > 6:
+            fail(f"{wo}: 'zettel' is a list of up to 6 facts")
+        for t in (*faecher, *zettel):
+            txt(t, f"{wo}: 'faecher' and 'zettel'")
+        faelle = paarliste("faelle", 5, 9)
+        for q in faelle:
+            for key in ("was", "sagt", "darum"):
+                txt(q.get(key), f"{wo}: faelle: '{key}'")
+            if q.get("wer") not in team or "wesen" in team[q["wer"]]["aussehen"] or type(q.get("fach")) is not int or not 0 <= q["fach"] <= 2:
+                fail(f"{wo}: faelle: '{q['was']}' needs wer (a person: {', '.join(team)}) and fach (0 to 2)")
+        if len({q["fach"] for q in faelle}) < 3:
+            fail(f"{wo}: every coffin needs at least one letter")
+        zeilen = [*zettel, *(f"{q['was']} ({team[q['wer']]['name']}): {faecher[q['fach']]}. {q['darum']}" for q in faelle)]
+        if r is not None:
+            if not isinstance(r, dict) or not isinstance(r.get("wege"), list) or len(set(map(str, r["wege"]))) != 3:
+                fail(f"{wo}: 'rechnung' needs 'frage', 'darum' and three 'wege', the right one first")
+            for t in (r.get("frage"), r.get("darum"), *r["wege"]):
+                txt(t, f"{wo}: rechnung: 'frage', 'darum' and 'wege'")
+            zeilen.append(f"{r['frage']} – {r['wege'][0]} {r['darum']}")
+        return zeilen + [s["fertig"]]
+    fail(f"{wo}: unknown 'art' (sammeln, fangen, verbinden, verteidigen, wuerfeln, akte, programm, graben, regie, abrechnen, kasse, schicht, pfiff, sitzung, brief, tarif, kochen, freigeben, wunsch, bruecke, schwaerzen, schneidern, laufzettel, mischpult, gruft)")
 
 
 def abenteuer_html(path, block, vorleser=None):
@@ -1158,7 +1188,7 @@ def abenteuer_html(path, block, vorleser=None):
                 fail(quelle, f"{wo}: 'partner' (and 'spielt', if somebody else than the learner acts) must be one of {', '.join(personen)}")
             if s["art"] == "abrechnen" and (s.get("kasse") not in personen or s.get("wer", s["kasse"]) not in personen):
                 fail(quelle, f"{wo}: 'kasse' (who pays) and 'wer' (whose money it is, if not the learner's) must be one of {', '.join(personen)}")
-            s["lesen"] = aufgabe_pruefen(s, wo, txt, lambda o, w, frei: ort(o, w, frei, hier), lambda t: fail(quelle, t), d.get({"wuerfeln": "wuerfel", "kasse": "kasse", "pfiff": "team", "sitzung": "team", "tarif": "team", "kochen": "team", "freigeben": "team", "wunsch": "team", "schwaerzen": "team", "schneidern": "team", "laufzettel": "team", "mischpult": "team"}.get(s["art"], "verteidigung")))
+            s["lesen"] = aufgabe_pruefen(s, wo, txt, lambda o, w, frei: ort(o, w, frei, hier), lambda t: fail(quelle, t), d.get({"wuerfeln": "wuerfel", "kasse": "kasse", "pfiff": "team", "sitzung": "team", "tarif": "team", "kochen": "team", "freigeben": "team", "wunsch": "team", "schwaerzen": "team", "schneidern": "team", "laufzettel": "team", "mischpult": "team", "gruft": "team"}.get(s["art"], "verteidigung")))
             if not isinstance(s.get("wirkung"), list) or len(s["wirkung"]) != 3 or not all(isinstance(t, str) and t.strip() for t in s["wirkung"]):
                 fail(quelle, f"{wo}: 'wirkung' needs three reactions: for 0, 1 and 2 points")
         antworten = s.get("antworten") if "art" not in s else [{"punkte": 2 - n, "text": "–", "wirkung": s["wirkung"][2 - n]} for n in range(3)]
@@ -1872,6 +1902,7 @@ def layout(title, active, main, description="", scripts=(), noindex=False, farbe
                    *(["abenteuer-schneidern.js"] if "&quot;art&quot;:&quot;schneidern&quot;" in main else []),
                    *(["abenteuer-laufzettel.js"] if "&quot;art&quot;:&quot;laufzettel&quot;" in main else []),
                    *(["abenteuer-mischpult.js"] if "&quot;art&quot;:&quot;mischpult&quot;" in main else []),
+                   *(["abenteuer-gruft.js"] if "&quot;art&quot;:&quot;gruft&quot;" in main else []),
                    *(["abenteuer-kochen.js"] if "&quot;art&quot;:&quot;kochen&quot;" in main else []),
                    *(["abenteuer-tarif.js"] if "&quot;art&quot;:&quot;tarif&quot;" in main else []),
                    *(["abenteuer-sitzung.js"] if "&quot;art&quot;:&quot;sitzung&quot;" in main else []), "abenteuer.js")

@@ -1,0 +1,368 @@
+# The game "Haften für immer" in the lesson gmbh-ug-ag (```abenteuer block): a family of vampires starts companies that sell tomato juice.
+# Main kind of play: "art: gruft" (assets/abenteuer-gruft.js): three coffins, a bat brings the post; who pays, who decides?
+# All people, firms and the castle are invented; the rules are those of the lesson.
+# Translations of auftrag, merke and satz are in gmbh-ug-ag.sprachen.yaml under the same scene ids.
+titel: "Haften für immer"
+einleitung: "Auf Burg Eckzahn wohnen Vampire. Seit 130 Jahren trinken sie nur noch Tomatensaft, und der ist sehr gut. Jetzt wollen sie ihn verkaufen. Aber die Gräfin hat Angst vor Schulden: Wer 612 Jahre alt ist, haftet vielleicht noch sehr lange. Sie sind heute Nacht die Beratung. Bitte bringen Sie keinen Knoblauch mit."
+ende:
+  titel: "Die Sonne geht auf. Alle Firmen stehen."
+  ort: "auf Burg Eckzahn"
+  alle: "Sie haben alles entdeckt. Fridolin, die Fledermaus, trägt jetzt Ihr Foto bei sich. Es ist leider ein Foto von Ihrem Schuh."
+  spaeter: "Ein Jahr später …"
+  epilog:
+    - {szene: post-gmbh, gut: "Die Tomatensaft Eckzahn GmbH verkauft 90.000 Flaschen. Die Gräfin schläft jeden Tag durch. Ihr Sarg hat jetzt eine Tür zum Büro.", sonst: "Die GmbH hat den neuen Sarg der Gräfin bezahlt. Das Finanzamt möchte ihn gern einmal ansehen. Tagsüber."}
+    - {szene: post-ug, gut: "Kevins UG hat viermal zurückgelegt und wächst. Die Sonnencreme wirkt so gut, dass er jetzt in einem Freibad arbeitet. Nachts.", sonst: "Kevin hat den ganzen Gewinn ausgegeben. Er besitzt jetzt 400 Sonnenbrillen. Er sieht nichts mehr."}
+    - {szene: post-ag, gut: "Die Hauptversammlung dauert nur noch eine Nacht. Früher waren es elf.", sonst: "In der Nachtschicht AG entscheiden alle alles. Die letzte Sitzung läuft seit März."}
+    - {szene: pleite, gut: "Hortensia war rechtzeitig beim Gericht. Sie hat neu angefangen und verkauft jetzt Särge für Haustiere. Es gibt sie auch für Fische.", sonst: "Hortensia hat zu lange gewartet. Jetzt schreibt ihr das Gericht. Und Vampire können Briefe nicht einfach aussitzen. Sie hat es versucht."}
+    - {aufgaben: 3, gut: "Und Fridolin? Er hat eine Brille bekommen. Seitdem landet die Post im Briefkasten und nicht mehr in der Suppe."}
+stufen:
+  - {ab: 0, name: "Gast mit Schal", text: "Der Hals ist gut geschützt, das Geld noch nicht. Lesen Sie die Abschnitte 1 bis 6 und kommen Sie morgen Nacht wieder."}
+  - {ab: 8, name: "Nachtschicht im Büro", text: "Sie wissen, welche Kasse zahlt. Achten Sie noch auf die Ausnahmen: Bürgschaft, Einlage und Eintrag."}
+  - {ab: 13, name: "Beratung mit Biss", text: "GmbH, UG und AG bringt bei Ihnen niemand mehr durcheinander. Die Gräfin zeigt beim Lächeln alle Zähne."}
+  - {ab: 17, name: "Unsterblich gut", text: "Sie trennen Firma und Privat im Dunkeln. Onkel Zacharias ist aufgewacht, nur um zu klatschen."}
+helden:
+  - {name: "Jamila Osman", vorname: "Jamila", anrede: "Frau Osman", aussehen: {haut: "#8a5a3c", haar: "#1f1a24", frisur: tuch, hemd: "#0f766e", hose: "#334155"}}
+  - {name: "Thilo Brandes", vorname: "Thilo", anrede: "Herr Brandes", aussehen: {haut: "#f3cdb4", haar: "#a8693a", frisur: locken, brille: true, hemd: "#d97706", hose: "#374151"}}
+  - {name: "Mei-Lin Chou", vorname: "Mei-Lin", anrede: "Frau Chou", aussehen: {haut: "#f0cda0", haar: "#1b1720", frisur: lang, hemd: "#2563eb", hose: "#4b2142"}}
+  - {name: "Goran Marić", vorname: "Goran", anrede: "Herr Marić", aussehen: {haut: "#e8bc96", haar: "#6b7280", frisur: kurz, bart: true, hemd: "#15803d", hose: "#475569"}}
+team:
+  graefin: {name: "Gräfin Adelgunde", rolle: "Vampirin, 612 Jahre", aussehen: {haut: "#e4dcec", haar: "#2b2430", frisur: dutt, hemd: "#7f1d1d", hose: "#1f1a24", umhang: "#3b1130"}}
+  milica: {name: "Milica Perić", rolle: "verkauft Flaschen und Etiketten", aussehen: {haut: "#efc6a4", haar: "#c2410c", frisur: lang, hemd: "#0891b2", hose: "#334155"}}
+  bartosz: {name: "Bartosz Nowicki", rolle: "Gärtner, trägt einen dicken Schal", aussehen: {haut: "#f3cdb4", haar: "#b5702c", frisur: kurz, bart: true, hemd: "#3f7a34", hose: "#57534e", schal: "#d92d20"}}
+  modersohn: {name: "Frau Modersohn", rolle: "Haushälterin, putzt auch Spinnweben", aussehen: {haut: "#f1c9a5", haar: "#9ca3af", frisur: dutt, brille: true, hemd: "#ffffff", hose: "#1f2937"}}
+  listig: {name: "Ein Herr mit Aktentasche", rolle: "sagt, er kommt vom Register", aussehen: {haut: "#eec3a0", haar: "#111827", frisur: kurz, hemd: "#a16207", hose: "#292524", jacke: "#44403c"}}
+  pohl: {name: "Frau Pohl", rolle: "Finanzamt, Nachtschalter", aussehen: {haut: "#d9a47c", haar: "#3a2418", frisur: kurz, brille: true, hemd: "#93c5fd", hose: "#1e3a8a"}}
+  haarig: {name: "Wolfram Haarig", rolle: "Steuerberater, bei Vollmond Werwolf", aussehen: {haut: "#d8ab84", haar: "#6b4228", frisur: lang, bart: true, brille: true, hemd: "#e5e7eb", hose: "#44403c", jacke: "#57534e"}}
+  silber: {name: "Herr Silber", rolle: "von der Bank", aussehen: {haut: "#f1cbaa", haar: "#d1d5db", frisur: glatze, brille: true, hemd: "#ffffff", hose: "#1f2937", jacke: "#374151"}}
+  kevin: {name: "Kevin von Eckzahn", rolle: "Vampir, erst 141 Jahre", aussehen: {haut: "#e4dcec", haar: "#facc15", frisur: locken, hemd: "#a21caf", hose: "#312e81", umhang: "#1e1b4b"}}
+  hortensia: {name: "Tante Hortensia", rolle: "Vampirin, verkauft Särge", aussehen: {haut: "#e4dcec", haar: "#a78bfa", frisur: locken, hemd: "#4c1d95", hose: "#1f1a24", umhang: "#14532d"}}
+  zacharias: {name: "Onkel Zacharias", rolle: "Vampir, 1.204 Jahre, meistens müde", aussehen: {haut: "#ddd6e8", haar: "#f3f4f6", frisur: glatze, bart: true, hemd: "#1f2937", hose: "#1f2937", umhang: "#7f1d1d"}}
+  farida: {name: "Farida Rahimi", rolle: "leitet die Nachtschicht AG", aussehen: {haut: "#d9a982", haar: "#2b1d24", frisur: lang, hemd: "#f59e0b", hose: "#1f2937", jacke: "#334155"}}
+orte:
+  saal:
+    titel: "Der Saal von Burg Eckzahn"
+    wann: "21 Uhr, die Familie steht gerade auf"
+    licht: nacht
+    start: [10, 9]
+    farben: {mauer: "#2f2440", wand: "#6d2a4a", boden: "#7a5a4a"}
+    karte:
+      - "######################"
+      - "#WIWUWWFWWWIWWFWWNWIW#"
+      - "#Ч__________________R#"
+      - "#____________________#"
+      - "#__________MM________#"
+      - "#____________________#"
+      - "#________________tt__#"
+      - "#P_______________tt__#"
+      - "#____________________#"
+      - "#O__________________P#"
+      - "##########DD##########"
+  garten:
+    titel: "Der Tomatengarten"
+    wann: "23 Uhr, der Mond scheint auf das Gemüse"
+    jahreszeit: sommer
+    licht: nacht
+    start: [2, 6]
+    farben: {mauer: "#6b6580", fassade: "#8a83a3", dach: "#3b2f52"}
+    karte:
+      - "XXXXXXXXXXXXXXXXXXXXXX"
+      - "XXXXXXXXXXXXXXXXXXXXXX"
+      - "EEfEEfEEEddEEEfEEfEEfE"
+      - "ggggggggghhggggggggggg"
+      - "gИgИgИggghhggИgИgИggLg"
+      - "ggggggggghhggggggggggg"
+      - "hhhhhhhhhhhhhhhhhhhhhh"
+      - "gИgИgИgggggggИgИgИgggg"
+      - "gggggggggggggggggggggg"
+      - "gLgИgИgИggi~~~~ggggOgg"
+      - "jjjjjjjjjjjjjjjjjjjjjj"
+  gruft:
+    titel: "Kevins Büro in der Gruft"
+    wann: "1 Uhr, tief unter der Burg"
+    licht: dunkel
+    start: [2, 8]
+    farben: {mauer: "#241d33", wand: "#4b4560", boden: "#5c5570"}
+    karte:
+      - "####################"
+      - "#WIWWWIWWWNWWIWWWIW#"
+      - "#Ч_Ч____________Ч_Ч#"
+      - "#__________________#"
+      - "#_______M__________#"
+      - "#__________________#"
+      - "#__________________#"
+      - "#Y______________R__#"
+      - "#__________________#"
+      - "#O_______________YY#"
+      - "####################"
+  versammlung:
+    titel: "Die Hauptversammlung"
+    wann: "4 Uhr, noch zwei Stunden bis zur Sonne"
+    licht: nacht
+    start: [2, 8]
+    farben: {mauer: "#2f2440", wand: "#6d2a4a", boden: "#7a5a4a"}
+    karte:
+      - "######################"
+      - "#WIWFWWWIWWWWIWWWFWIW#"
+      - "#P__________________P#"
+      - "#______MM____________#"
+      - "#____________________#"
+      - "#__S_S_S______S_S_S__#"
+      - "#____________________#"
+      - "#__S_S_S______S_S_S__#"
+      - "#____________________#"
+      - "#Ч________________B__#"
+      - "######################"
+personen:
+  - {id: graefin, name: "Gräfin Adelgunde", rolle: "Vampirin, 612 Jahre, hat Angst vor Schulden", ort: saal, steht: [6, 4], treff: [7, 4], blick: rechts, aussehen: {haut: "#e4dcec", haar: "#2b2430", frisur: dutt, hemd: "#7f1d1d", hose: "#1f1a24", umhang: "#3b1130"}, nebenbei: ["„Früher haben wir Menschen erschreckt“, sagt die Gräfin. „Heute erschrecken uns die Strompreise.“", "Die Gräfin schaut in den Spiegel. Sie sieht nichts. „Perfekt wie immer“, sagt sie."]}
+  - {id: haddad, name: "Dr. Leila Haddad", rolle: "Notarin mit Nachtdienst", ort: saal, steht: [15, 4], treff: [14, 4], blick: links, aussehen: {haut: "#e2b48c", haar: "#3a2418", frisur: lang, hemd: "#1e3a8a", hose: "#1f2937", jacke: "#334155"}, nebenbei: ["„Ich lese alles laut vor“, sagt Dr. Haddad. „Auch das Kleingedruckte. Auch, wenn jemand heult. Manchmal ist es der Wolf.“", "„Der Termin ist um Mitternacht“, sagt sie. „Endlich Kundschaft, die nicht zu früh kommt.“"]}
+  - {id: bartosz, name: "Bartosz Nowicki", rolle: "Gärtner, trägt einen dicken Schal", ort: garten, steht: [7, 5], treff: [8, 5], blick: rechts, aussehen: {haut: "#f3cdb4", haar: "#b5702c", frisur: kurz, bart: true, hemd: "#3f7a34", hose: "#57534e", schal: "#d92d20"}, nebenbei: ["„Die Vampire sind sehr nett“, sagt Bartosz. „Der Schal ist nur wegen der Kälte.“ Es sind 24 Grad.", "„Meine Tomaten wachsen nachts“, sagt Bartosz. „Sie wollen der Familie gefallen.“"]}
+  - {id: milica, name: "Milica Perić", rolle: "verkauft Flaschen und Etiketten", ort: garten, steht: [18, 6], treff: [17, 6], blick: links, aussehen: {haut: "#efc6a4", haar: "#c2410c", frisur: lang, hemd: "#0891b2", hose: "#334155"}, nebenbei: ["„Auf dem Etikett steht: ‚Kühl und dunkel lagern‘“, sagt Milica. „Die Familie dachte, das ist eine Einladung.“", "„Ich liefere bis an die Tür“, sagt sie. „Weiter nicht. Ich habe Filme gesehen.“"]}
+  - {id: silber, name: "Herr Silber", rolle: "von der Bank, macht alle hier nervös", ort: gruft, steht: [5, 5], treff: [4, 5], blick: links, aussehen: {haut: "#f1cbaa", haar: "#d1d5db", frisur: glatze, brille: true, hemd: "#ffffff", hose: "#1f2937", jacke: "#374151"}, nebenbei: ["„Ich heiße nur so“, sagt Herr Silber. „Trotzdem gibt mir hier niemand die Hand.“", "„Unser Tresor ist auch unterirdisch“, sagt er. „Aber bei uns schläft niemand darin. Außer in der Mittagspause.“"]}
+  - {id: kevin, name: "Kevin von Eckzahn", rolle: "Vampir, erst 141 Jahre", ort: gruft, steht: [10, 5], treff: [11, 5], blick: rechts, aussehen: {haut: "#e4dcec", haar: "#facc15", frisur: locken, hemd: "#a21caf", hose: "#312e81", umhang: "#1e1b4b"}, nebenbei: ["„Meine Sonnencreme hat Faktor 5000“, sagt Kevin. „Ich habe sie an Onkel Zacharias getestet. Er hat nichts gemerkt. Er hat geschlafen.“", "„Ich bin der einzige Vampir mit Praktikum“, sagt Kevin stolz. „Im Blumenladen. Es war sehr hell.“"]}
+  - {id: haarig, name: "Wolfram Haarig", rolle: "Steuerberater, bei Vollmond Werwolf", ort: gruft, steht: [15, 5], treff: [14, 5], blick: links, aussehen: {haut: "#d8ab84", haar: "#6b4228", frisur: lang, bart: true, brille: true, hemd: "#e5e7eb", hose: "#44403c", jacke: "#57534e"}, nebenbei: ["„Zahlen beruhigen mich“, sagt Herr Haarig. „Bei Vollmond brauche ich sehr viele Zahlen.“", "Herr Haarig kratzt sich hinter dem Ohr. „Doppelte Buchführung“, sagt er. „Eine mit der Hand, eine mit der Pfote.“"]}
+  - {id: zacharias, name: "Onkel Zacharias", rolle: "Vampir, 1.204 Jahre, meistens müde", ort: versammlung, steht: [10, 4], treff: [11, 4], blick: rechts, aussehen: {haut: "#ddd6e8", haar: "#f3f4f6", frisur: glatze, bart: true, hemd: "#1f2937", hose: "#1f2937", umhang: "#7f1d1d"}, nebenbei: ["„Ich mache nur kurz die Augen zu“, sagt Onkel Zacharias. Das hat er 1783 auch gesagt.", "„Zu meiner Zeit gab es keine Aktien“, sagt er. „Es gab Schafe. Man konnte sie besser streicheln.“"]}
+  - {id: hortensia, name: "Tante Hortensia", rolle: "Vampirin, verkauft Särge", ort: versammlung, steht: [17, 8], treff: [16, 8], blick: links, aussehen: {haut: "#e4dcec", haar: "#a78bfa", frisur: locken, hemd: "#4c1d95", hose: "#1f1a24", umhang: "#14532d"}, nebenbei: ["„Särge sind ein schwieriges Geschäft“, sagt Tante Hortensia. „Unsere Familie kauft einen und benutzt ihn 900 Jahre.“", "„Ich habe auch ein Modell mit Balkon“, sagt sie. „Niemand wollte es. Ich verstehe das nicht.“"]}
+nebenaufgaben:
+  - id: brille
+    von: haddad
+    titel: "Fridolins Brille"
+    bitte: "„Die Post kommt hier mit einer Fledermaus“, sagt Dr. Haddad. „Fridolin ist sehr fleißig, aber heute hat er meinen Vertrag in die Suppe geworfen. Er hat seine Brille verloren, irgendwo rechts unten beim kleinen Tisch.“"
+    wartet: "„Eine sehr kleine Brille“, sagt Dr. Haddad. „Beim Tisch rechts. Bitte nicht darauf treten.“"
+    ding: "Eine winzige Brille"
+    bild: lupe
+    bei: [16, 8]
+    fund: "Die Brille ist so klein wie zwei Erbsen. An der Seite steht „F. Fledermaus“. Bringen Sie sie Dr. Haddad."
+    dank: "Fridolin setzt die Brille auf. Er schaut Sie an. Er schaut die Gräfin an. Dann nimmt er die Brille kurz wieder ab."
+  - id: tomate
+    von: bartosz
+    an: zacharias
+    titel: "Eine Tomate für den Onkel"
+    bitte: "„Das ist die erste reife Tomate vom Jahr“, sagt Bartosz. „Onkel Zacharias bekommt sie immer. Er hat keine Zähne mehr, aber sagen Sie ihm das bitte nicht. Er sitzt später in der Hauptversammlung.“"
+    wartet: "„Onkel Zacharias ist oben in der Hauptversammlung“, sagt Bartosz. „Folgen Sie dem Schnarchen.“"
+    ding: "Die erste Tomate"
+    bild: ei
+    dank: "Onkel Zacharias riecht an der Tomate und ist sofort wach. „Sommer!“, sagt er. „Schon wieder? Der letzte war doch erst.“"
+  - id: stempel
+    von: kevin
+    titel: "Kevins Firmenstempel"
+    bitte: "„Mein Firmenstempel ist weg!“, sagt Kevin. „Er lag bei den Papieren links unten. Ohne Stempel sehe ich aus wie 90.“"
+    wartet: "„Links unten“, sagt Kevin. „Hinter dem Haufen mit den Formularen. Dort ist es dunkel. Also schön.“"
+    ding: "Ein Stempel"
+    bild: stempel
+    bei: [2, 7]
+    fund: "Auf dem Stempel steht nur „Kevins Sonnenschutz UG“. Darunter ist noch viel Platz. Bringen Sie ihn Kevin."
+    dank: "„Da fehlt doch etwas!“, ruft Kevin und schreibt mit der Hand dazu: „(haftungsbeschränkt)“. Der Zusatz gehört zum Namen. Der neue Stempel ist so breit wie ein Sarg."
+entdeckungen:
+  - {ort: saal, bei: [17, 1], name: "Der Aushang", text: "Hausordnung der Burg: „1. Kein Knoblauch. 2. Keine Spiegel im Flur, das macht traurig. 3. Bitte nicht vor 20 Uhr klingeln.“"}
+  - {ort: saal, bei: [1, 2], name: "Ein Sarg", text: "Auf dem Schild steht: „Gästezimmer 1. Frühstück um 22 Uhr.“"}
+  - {ort: saal, bei: [4, 1], name: "Die große Uhr", text: "Sie geht zwölf Stunden falsch. Für die Familie geht sie richtig."}
+  - {ort: garten, bei: [13, 4], name: "Eine Tomatenpflanze", text: "An der Pflanze hängt ein Zettel: „Ich heiße Renate. Bitte nicht pflücken.“"}
+  - {ort: garten, bei: [19, 9], name: "Kisten mit Flaschen", text: "Auf dem Etikett steht: „Eckzahn. Tomatensaft mit Charakter. Ohne Zusätze. Wirklich. Nur Tomate.“"}
+  - {ort: gruft, bei: [10, 1], name: "Die Pinnwand", text: "Kevins Ziele für dieses Jahrhundert: „Firma gründen. Schwimmen lernen. Weniger dramatisch in Türen stehen.“"}
+  - {ort: gruft, bei: [17, 9], name: "Alte Papiere", text: "Eine Rechnung über drei Kutschen von 1794. Der Absender ist seit 200 Jahren tot. Die Gräfin hebt sie trotzdem auf. Man weiß nie, wer wiederkommt."}
+  - {ort: versammlung, bei: [18, 9], name: "Der Kuchen", text: "Eine Torte zum 1.204. Geburtstag. Für die Kerzen kam die Feuerwehr."}
+szenen:
+  - id: angst
+    bei: graefin
+    uhr: "21:00"
+    auftrag: "Im Saal wartet die Gräfin. Sie geht langsam hin und her, und ihr Umhang weht. Es gibt hier keinen Wind. Sprechen Sie mit ihr."
+    text: "„Ich will Tomatensaft verkaufen“, sagt Gräfin Adelgunde. „Aber ich will nicht mit der Burg für Schulden zahlen. Ich bin unsterblich! Das wäre sehr lange. Ich bin allein und habe 25.000 Euro. Was passt?“"
+    antworten:
+      - {punkte: 1, text: "Suchen Sie eine Partnerin. Allein darf man keine GmbH gründen.", wirkung: "„Eine Partnerin?“, sagt die Gräfin. „Die letzte habe ich 1702 verloren. In einem Moor.“ Zum Glück braucht sie niemanden: Eine GmbH kann auch eine Person allein gründen."}
+      - {punkte: 2, text: "Eine GmbH. Für Schulden der Firma haftet dann nur das Geld der Firma.", wirkung: "Die Gräfin lächelt. Man sieht jetzt alle Zähne. „Die Firma haftet“, flüstert sie, „und die Burg darf weiterschlafen.“"}
+      - {punkte: 0, text: "Ein Einzelunternehmen. Das ist am billigsten.", wirkung: "„Und die Burg?“, fragt die Gräfin. Billig ist es wirklich. Aber sie haftet dann mit allem: Burg, Garten, Sarg. Irgendwo fällt eine Ritterrüstung um."}
+    tipp: "Die Gräfin will ihr Privatvermögen schützen. Lesen Sie die Abschnitte 1 und 2."
+    merke: "Bei einer Kapitalgesellschaft haftet für Schulden normalerweise nur das Geld der Firma. Eine GmbH kann auch eine Person allein gründen."
+    satz: "Welche Rechtsform schützt mein Privatvermögen?"
+  - id: notarin
+    bei: haddad
+    uhr: "21:30"
+    auftrag: "Rechts am Tisch packt die Notarin ihre Papiere aus. Neben ihr sitzt eine Fledermaus und tut so, als könnte sie lesen. Gehen Sie zu Dr. Haddad."
+    text: "„Wir haben es zuerst online versucht, per Video“, sagt Dr. Haddad. „Aber die Kamera zeigt keine Vampire. Ich habe zwanzig Minuten mit einem leeren Stuhl gesprochen. Also unterschreiben wir hier. Die Gräfin fragt: Gibt es die GmbH dann sofort?“"
+    antworten:
+      - {punkte: 0, text: "Ja. Unterschrift genügt. Sie kann heute noch Flaschen bestellen.", wirkung: "Die Gräfin bestellt sofort 10.000 Flaschen. Die GmbH gibt es noch nicht. Jetzt haftet sie dafür persönlich. Die zweite Ritterrüstung fällt um."}
+      - {punkte: 1, text: "Nein, erst wenn das Finanzamt eine Nummer schickt.", wirkung: "„Die Steuernummer braucht sie auch“, sagt Dr. Haddad. „Aber geboren wird die GmbH woanders: im Handelsregister.“ Die Fledermaus nickt. Sie hat kein Wort verstanden."}
+      - {punkte: 2, text: "Nein, erst mit dem Eintrag im Handelsregister.", wirkung: "„Genau“, sagt Dr. Haddad. „Davor muss noch Geld auf das Konto, mindestens 12.500 Euro.“ Die Gräfin zählt. Einige Münzen zeigen noch einen Kaiser."}
+    tipp: "Zuerst Notar, dann Geld einzahlen, dann Register. Lesen Sie Abschnitt 2."
+    merke: "Die GmbH gibt es erst mit dem Eintrag im Handelsregister. Wer vorher in ihrem Namen etwas bestellt, haftet dafür persönlich."
+    satz: "Ist die Firma schon im Handelsregister eingetragen?"
+  - id: post-gmbh
+    bei: graefin
+    uhr: "22:00"
+    art: gruft
+    auftrag: "Einige Wochen später: Die GmbH ist eingetragen, und die erste Post ist da. Die Gräfin hat drei Särge geöffnet. Gehen Sie zu ihr."
+    text: "„Ein Sarg für die Firma, einer für mich, einer für Unsinn“, sagt die Gräfin. „Fridolin bringt die Briefe. Sie sagen ihm, wohin. Aber genau, bitte! Wenn ein Brief im falschen Sarg liegt, muss der Sarg niesen.“"
+    kulisse: saal
+    frage: "Wer muss zahlen?"
+    auftakt: "Lesen Sie zuerst, was Sie wissen. Dann kommt die Post, ein Brief nach dem anderen. Entscheiden Sie: Zahlt die GmbH, die Gräfin privat oder niemand?"
+    faecher: ["die GmbH", "die Gräfin privat", "niemand"]
+    zettel: ["Die Firma heißt „Tomatensaft Eckzahn GmbH“. Sie steht im Handelsregister.", "Die Gräfin ist die einzige Gesellschafterin und auch Geschäftsführerin.", "Stammkapital: 25.000 Euro. Eingezahlt sind erst 15.000 Euro.", "Die Etiketten sind schon bezahlt."]
+    faelle:
+      - {wer: milica, was: "4.000 Flaschen für den Tomatensaft: 2.000 Euro", fach: 0, sagt: "„Hier ist meine Rechnung. Die Flaschen stehen im Hof. Ich gehe jetzt lieber, es wird dunkel. Noch dunkler.“", darum: "Die GmbH hat die Flaschen für ihr Geschäft gekauft. Also zahlt sie mit ihrem Geld."}
+      - {wer: modersohn, was: "Roter Samt für das Bett der Gräfin: 900 Euro", fach: 1, sagt: "„Der Samt für den Sarg, Frau Gräfin. Schreiben wir das auch auf die Firma? Das merkt doch keiner.“", darum: "Das ist ein privater Kauf. Firmengeld ist kein Taschengeld, auch nicht für die einzige Gesellschafterin."}
+      - {wer: bartosz, was: "Lohn für den Gärtner der GmbH: 2.600 Euro", fach: 0, sagt: "„Guten Abend. Ich bin seit einem Monat bei der GmbH. Ich lebe noch. Jetzt hätte ich gern meinen Lohn.“", darum: "Bartosz hat seinen Arbeitsvertrag mit der GmbH. Sie ist sein Arbeitgeber und zahlt den Lohn."}
+      - {wer: listig, was: "„Europäisches Zentralregister“, Eintrag für 899 Euro", fach: 2, sagt: "„Guten Tag. Neue Firma? Dann zahlen Sie bitte heute noch 899 Euro. Sonst werden Sie gelöscht. Hier ist sogar ein Adler drauf.“", darum: "So ein Register gibt es nicht. Viele neue Firmen bekommen Briefe, die amtlich aussehen. Es ist nur Werbung oder Betrug. Nicht zahlen, erst prüfen."}
+      - {wer: haarig, was: "Der Rest vom Stammkapital: 10.000 Euro", fach: 1, sagt: "„Die GmbH braucht jetzt das ganze Stammkapital. 15.000 Euro sind da, 10.000 fehlen noch. Wuff. Entschuldigung.“", darum: "Die Gräfin hat 25.000 Euro versprochen. Den Rest schuldet sie der GmbH, und sie zahlt ihn von ihrem privaten Geld."}
+      - {wer: pohl, was: "Körperschaftsteuer: 3.000 Euro", fach: 0, sagt: "„Guten Abend, Finanzamt, Nachtschalter. Ihr Tomatensaft macht Gewinn. Wir gratulieren und möchten mittrinken.“", darum: "Körperschaftsteuer ist die Steuer der Firma auf ihren Gewinn. Die GmbH zahlt sie selbst."}
+      - {wer: milica, was: "Etiketten, zweite Rechnung: 300 Euro", fach: 2, sagt: "„Ich bin es noch einmal. Im Computer steht: Etiketten nicht bezahlt. Das ist aber auch ein alter Computer.“", darum: "Sie wissen: Die Etiketten sind schon bezahlt. Zeigen Sie den Beleg. Zweimal zahlt niemand."}
+    rechnung:
+      frage: "Die Gräfin fragt: „Und wenn die GmbH pleitegeht? Ich habe keine Fehler gemacht und nichts extra unterschrieben. Was verliere ich dann höchstens?“"
+      wege: ["Die 25.000 Euro Stammkapital.", "Alles, auch die Burg.", "Gar nichts."]
+      darum: "Ihre Einlage kann weg sein, der Rest ist geschützt. „Kein Risiko“ stimmt also nicht. Aber die Burg bleibt."
+    fertig: "Alle Särge sind zu. Fridolin landet auf Ihrer Schulter und möchte gelobt werden."
+    wirkung:
+      - "Es wird viel geniest in dieser Nacht. Am Ende hat die GmbH roten Samt gekauft, und Bartosz bekommt ein Kissen statt Lohn."
+      - "Ein paar Briefe sind falsch geflogen. Die Gräfin holt sie mit zwei Fingern zurück. „Ordnung“, sagt sie, „ist die halbe Ewigkeit.“"
+      - "„Firma ist Firma, und Samt ist Samt“, sagt die Gräfin feierlich. Sie bekommen ein Glas Tomatensaft. Es ist wirklich Tomatensaft."
+    tipp: "Fragen Sie jedes Mal: Ist es für das Geschäft oder privat? Und was fehlt noch vom Stammkapital? Lesen Sie die Abschnitte 1 und 2."
+    merke: "Die GmbH zahlt ihre Rechnungen, Löhne und Steuern selbst. Private Käufe und die fehlende Einlage zahlt die Gesellschafterin."
+    satz: "Ist das eine Ausgabe der Firma oder privat?"
+  - id: ball
+    bei: bartosz
+    uhr: "23:00"
+    auftrag: "Im Garten steht Bartosz zwischen den Tomaten und schaut unglücklich zur Burg. Gehen Sie zu ihm."
+    text: "„Die Gräfin feiert bald ihren 613. Geburtstag“, sagt Bartosz. „Sie will 8.000 Euro aus der Kasse der GmbH nehmen. Für ein Orchester und Nebel. Sie sagt: ‚Die GmbH gehört mir, also gehört mir auch das Geld.‘ Stimmt das?“"
+    antworten:
+      - {punkte: 2, text: "Nein. Sie kann einen Gewinn ausschütten: beschließen, Steuer zahlen, dann feiern.", wirkung: "Die Gräfin beschließt ordentlich eine Ausschüttung. Sie ist die einzige Gesellschafterin, die Abstimmung dauert vier Sekunden. Sie lässt sich trotzdem feiern."}
+      - {punkte: 0, text: "Ja. Es ist ihre Firma, also ihr Geld.", wirkung: "Die Gräfin nimmt 8.000 Euro. Im nächsten Monat fehlt das Geld für den Lohn. Bartosz bekommt Nebel. In Flaschen."}
+      - {punkte: 1, text: "Nein. Aus einer GmbH bekommt man nie Geld heraus.", wirkung: "„Nie?“, sagt Bartosz. „Warum macht man sie dann?“ Gute Frage. Es geht schon, aber mit Regeln: als Gewinn, den man beschließt, oder als Gehalt für die Arbeit."}
+    tipp: "Das Geld gehört der Firma, nicht der Person. Wie kommt der Gewinn heraus? Lesen Sie Abschnitt 5."
+    merke: "Das Geld der GmbH gehört der GmbH. Gesellschafter bekommen Gewinn, wenn sie eine Ausschüttung beschließen. Wer in der Firma arbeitet, bekommt ein Gehalt."
+    satz: "Wird der Gewinn ausgeschüttet oder bleibt er in der Firma?"
+  - id: etiketten
+    bei: milica
+    uhr: "23:30"
+    art: verbinden
+    auftrag: "Milica steht am Weg und hält fünf Etiketten in der Hand. Der Wind hat sie durcheinandergebracht. Helfen Sie ihr."
+    text: "„Die Familie will gleich drei Firmen“, sagt Milica. „Auf jede Flasche soll das richtige Etikett. Beim letzten Mal habe ich zwei verwechselt. Seitdem gibt es Sonnencreme mit Tomatengeschmack.“"
+    frage: "Was gehört zusammen? Verbinden Sie die Paare."
+    paare:
+      - ["GmbH", "mindestens 25.000 Euro Stammkapital"]
+      - ["UG (haftungsbeschränkt)", "ab 1 Euro, ein Viertel vom Gewinn bleibt"]
+      - ["AG", "mindestens 50.000 Euro, aufgeteilt in Aktien"]
+      - ["Einzelunternehmen", "kein Kapital nötig, haftet auch privat"]
+      - ["Verein (e. V.)", "mindestens 7 Mitglieder, keine normale Firma"]
+    fertig: "Alle Etiketten kleben richtig. Eine Tomate rollt vorbei. Milica klebt vorsichtshalber auch darauf eines."
+    wirkung:
+      - "Auf der Sonnencreme steht jetzt „Aktien, gut schütteln“. Milica seufzt und holt neue Etiketten."
+      - "Fast alles klebt richtig. Nur Onkel Zacharias hat ein Etikett auf der Stirn. Er schläft. Er wird es im Frühling merken."
+      - "„Perfekt“, sagt Milica. „Wollen Sie bei mir anfangen? Wir arbeiten tagsüber. Es ist herrlich.“"
+    tipp: "Merken Sie sich drei Zahlen: 1, 25.000 und 50.000. Lesen Sie die Abschnitte 2 bis 4."
+    merke: "UG: ab 1 Euro. GmbH: mindestens 25.000 Euro. AG: mindestens 50.000 Euro in Aktien."
+    satz: "Wie viel Kapital brauche ich mindestens?"
+  - id: bank
+    bei: silber
+    uhr: "1:00"
+    auftrag: "Tief unter der Burg hat Kevin sein Büro. Dort steht ein Mann von der Bank mit einem Kugelschreiber. Der Kugelschreiber ist aus Silber. Gehen Sie hin."
+    text: "„Kevins UG bekommt einen Kredit“, sagt Herr Silber freundlich. „10.000 Euro. Wir brauchen nur noch eine kleine Unterschrift von Kevin persönlich. Hier steht: Bürgschaft.“ Kevin flüstert: „Egal, oder? Bei der UG hafte ich ja nicht.“"
+    antworten:
+      - {punkte: 0, text: "Egal. Unterschreiben Sie, die Haftung ist beschränkt.", wirkung: "Kevin unterschreibt mit Schwung. Jetzt haftet er für den Kredit auch privat. Herr Silber lächelt. Etwas blitzt. Kevin geht einen Schritt zurück."}
+      - {punkte: 1, text: "Nie unterschreiben! Banken sind gefährlich.", wirkung: "„Ich habe auch eine Mutter“, sagt Herr Silber leise. Eine Bürgschaft ist normal und nicht verboten. Kevin muss nur wissen, was er da verspricht."}
+      - {punkte: 2, text: "Vorsicht: Mit der Bürgschaft haften Sie für diesen Kredit doch privat.", wirkung: "Kevin liest die Seite noch einmal. Dann handelt er mit Herrn Silber: nur bis 3.000 Euro. „Nicht schlecht“, sagt Herr Silber. „Für jemanden unter 150.“"}
+    tipp: "Eine Unterschrift kann den Schutz der UG für einen Kredit aufheben. Lesen Sie den roten Kasten in Abschnitt 1."
+    merke: "Wer eine persönliche Bürgschaft unterschreibt, haftet für diesen Kredit auch privat. Das gilt trotz GmbH oder UG."
+    satz: "Muss ich persönlich bürgen? Bis zu welchem Betrag?"
+  - id: post-ug
+    bei: kevin
+    uhr: "2:00"
+    art: gruft
+    auftrag: "Kevin sitzt auf seinem Schreibtisch und schwingt die Beine. Vor ihm liegt viel Post. Sprechen Sie mit ihm."
+    text: "„Tante Adelgunde hat gesagt, Sie können das“, sagt Kevin. „Ich habe jetzt eine UG. Gegründet mit 500 Euro! Aber die Briefe sind komisch. Bei manchen steht mein Name, bei manchen die Firma. Und bei einem steht nur: ‚Du weißt schon warum.‘“"
+    kulisse: keller
+    frage: "Wer muss zahlen?"
+    auftakt: "Diese Post ist schwerer. Achten Sie auf Kevins Unterschrift, auf den Eintrag im Register und auf Leute, die nur so tun."
+    faecher: ["die UG", "Kevin privat", "niemand"]
+    zettel: ["„Kevins Sonnenschutz UG (haftungsbeschränkt)“ steht im Handelsregister.", "Stammkapital: 500 Euro, ganz eingezahlt.", "Für den Kredit bei Herrn Silber hat Kevin privat gebürgt, bis 3.000 Euro.", "Seine erste Firma, die „Mondmilch UG“, wurde nie eingetragen."]
+    faelle:
+      - {wer: milica, was: "300 leere Tuben für die Sonnencreme: 450 Euro", fach: 0, sagt: "„Tuben! Ihre UG hat sie bestellt. Ich habe sie ins Dunkle gestellt. Das war nicht schwer.“", darum: "Die UG ist eingetragen und hat für ihr Geschäft bestellt. Also zahlt die UG."}
+      - {wer: silber, was: "Kredit, die UG kann nicht zahlen: 3.000 Euro", fach: 1, sagt: "„Die UG hat gerade kein Geld. Aber ich habe hier eine sehr schöne Unterschrift.“", darum: "Das ist die Bürgschaft. Für diesen Betrag haftet Kevin mit seinem privaten Geld."}
+      - {wer: modersohn, was: "200 Milchflaschen für die „Mondmilch UG“: 160 Euro", fach: 1, sagt: "„Die habe ich Ihnen verkauft, junger Herr. Sie haben gesagt, das zahlt die Firma. Welche Firma?“", darum: "Die „Mondmilch UG“ wurde nie eingetragen. Wer trotzdem in ihrem Namen kauft, haftet persönlich."}
+      - {wer: hortensia, was: "Miete für den Stand auf dem Nachtmarkt: 120 Euro", fach: 0, sagt: "„Dein Stand auf meinem Nachtmarkt, mein Lieber. Familie zahlt auch. Du hast dort Sonnencreme verkauft. Um Mitternacht. Mutig.“", darum: "Der Stand war für das Geschäft der UG. Auch die Familie bekommt ihr Geld von der Firma."}
+      - {wer: listig, was: "Fünf Prozent vom Gewinn „für die Idee“", fach: 2, sagt: "„Kevin hat mir einmal von Sonnencreme erzählt. Ich habe genickt. Ohne mein Nicken gäbe es keine Firma. Fünf Prozent, bitte.“", darum: "Es gibt keinen Vertrag und keinen Anteil. Nicken kostet nichts, und zahlen muss niemand."}
+      - {wer: pohl, was: "Ohne Licht geflogen, privat: 40 Euro", fach: 1, sagt: "„Das ist eigentlich nicht mein Amt. Aber die Polizei traut sich nicht herein. Letzten Sonntag, ohne Licht, mit Freunden.“", darum: "Der Flug war privat. Mit der Firma hat das nichts zu tun."}
+      - {wer: haarig, was: "Rechnung für die Bilanz der UG: 700 Euro", fach: 0, sagt: "„Ihre Bilanz ist fertig. Auf Seite 4 ist etwas Fell. Das gehört nicht zum Gewinn.“", darum: "Eine UG muss eine Bilanz machen. Die Kosten dafür trägt die Firma."}
+    rechnung:
+      frage: "Die UG hat in ihrem ersten Jahr 8.000 Euro Gewinn gemacht. Kevin will alles für Sonnenbrillen ausgeben. Wie viel darf die UG höchstens ausschütten?"
+      wege: ["6.000 Euro", "8.000 Euro", "2.000 Euro"]
+      darum: "Ein Viertel muss als Rücklage in der UG bleiben, das sind 2.000 Euro. So wächst die Mini-GmbH langsam."
+    fertig: "Kevin stempelt den letzten Brief. Dann stempelt er den Tisch, den Sarg und seine Hand. Er ist sehr glücklich."
+    wirkung:
+      - "Kevin zahlt alles aus einer Schachtel, auf der „Geld“ steht. Herr Haarig sieht die Schachtel und heult. Dabei ist gar kein Vollmond."
+      - "Fast alles richtig. Nur der Mann mit dem Nicken ist jetzt sehr stolz und nickt weiter."
+      - "„Krass“, sagt Kevin. Für einen Vampir von 141 Jahren ist das ein wunderschöner Dank."
+    tipp: "Drei Fallen: Bürgschaft, kein Eintrag, privat geflogen. Lesen Sie die Abschnitte 1 und 3."
+    merke: "Bei der UG bleibt jedes Jahr ein Viertel vom Gewinn als Rücklage in der Firma. Ohne Eintrag im Handelsregister gibt es keinen Schutz."
+    satz: "Wie viel müssen wir in die Rücklage legen?"
+  - id: pflichten
+    bei: haarig
+    uhr: "3:00"
+    art: fangen
+    auftrag: "Herr Haarig, der Steuerberater, schaut nervös nach oben. Morgen ist Vollmond. Bis dahin muss alles fertig sein. Gehen Sie zu ihm."
+    text: "„Morgen habe ich Krallen, da kann ich nicht tippen“, sagt Herr Haarig. „Alle reden von der Haftung. Niemand redet von den Pflichten! Fangen Sie, was zu einer GmbH gehört. Und nur das.“"
+    frage: "Fangen Sie nur, was bei einer GmbH oder UG dazugehört."
+    bild: ordner
+    faellt:
+      - {text: "eine Bilanz", gut: true}
+      - {text: "Gewerbesteuer", gut: true}
+      - {text: "Handelsregister", gut: true}
+      - {text: "ein Firmenkonto", gut: true}
+      - {text: "Steuererklärung", gut: true}
+      - {text: "Jahresabschluss", gut: true}
+      - {text: "Stammkapital", gut: true}
+      - {text: "ein Notartermin", gut: true}
+      - {text: "ein Freibetrag"}
+      - {text: "eine Burg"}
+      - {text: "Kirchensteuer"}
+      - {text: "Fell-Shampoo"}
+      - {text: "ein Knoblauch"}
+      - {text: "Mondlicht"}
+    wirkung:
+      - "Herr Haarig öffnet den Ordner. Darin liegen Knoblauch und Shampoo. „Das Finanzamt wird Fragen haben“, sagt er."
+      - "Ein guter Ordner. Nur der Freibetrag ist hineingerutscht. Den gibt es für Einzelunternehmen und GbR, aber nicht für eine GmbH."
+      - "„Vollständig!“, ruft Herr Haarig und wedelt. Womit, möchten Sie lieber nicht wissen."
+    tipp: "Den Freibetrag bei der Gewerbesteuer gibt es hier nicht. Lesen Sie Abschnitt 6."
+    merke: "Eine GmbH oder UG braucht immer eine Bilanz und einen Jahresabschluss. Sie zahlt Körperschaftsteuer und hat bei der Gewerbesteuer keinen Freibetrag."
+    satz: "Bis wann muss der Jahresabschluss veröffentlicht sein?"
+  - id: post-ag
+    bei: zacharias
+    uhr: "4:00"
+    art: gruft
+    auftrag: "Im Saal sitzen alle Aktionäre. Onkel Zacharias leitet die Versammlung. Er hat die Augen zu. Wecken Sie ihn vorsichtig."
+    text: "„Hm? Was? Wer ist König?“, fragt Onkel Zacharias. „Ach ja, die Nachtschicht AG. Unsere größte Firma, Saft für ganz Europa. Leider weiß hier niemand, wer was entscheidet. Letztes Jahr haben alle alles entschieden. Es gab Verletzte.“"
+    kulisse: garten
+    frage: "Wer entscheidet das in der AG?"
+    auftakt: "Jetzt geht es nicht um Rechnungen. In der AG gibt es drei Gruppen. Welche ist zuständig?"
+    faecher: ["der Vorstand", "der Aufsichtsrat", "die Haupt­versammlung"]
+    zettel: ["Farida Rahimi ist der Vorstand der Nachtschicht AG.", "Im Aufsichtsrat sitzen drei Personen: Milica Perić, Frau Modersohn und Tante Hortensia.", "Es gibt 1.000 Aktien. Onkel Zacharias hat 300 davon."]
+    faelle:
+      - {wer: bartosz, was: "20 neue Leute für die Tomatenernte einstellen", fach: 0, sagt: "„Die Tomaten sind reif, und ich habe nur zwei Hände. Wer darf Leute einstellen? Auch welche, die tagsüber arbeiten?“", darum: "Das ist normale Leitung der Firma. Dafür ist der Vorstand da."}
+      - {wer: hortensia, was: "Wie viel Dividende bekommen wir?", fach: 2, sagt: "„Der Saft läuft gut. Ich möchte Geld sehen! Wer entscheidet, wie viel wir bekommen?“", darum: "Über den Gewinn und die Dividende beschließen die Aktionäre in der Hauptversammlung."}
+      - {wer: haarig, was: "Arbeitet Frau Rahimi gut? Das muss jemand kontrollieren.", fach: 1, sagt: "„Frau Rahimi leitet alles allein. Wer schaut ihr auf die Finger? Ich frage für einen Freund.“", darum: "Der Aufsichtsrat kontrolliert den Vorstand. Darum hat er seinen Namen."}
+      - {wer: farida, was: "Mein Gehalt soll steigen", fach: 1, sagt: "„Ich arbeite jede Nacht. Ich möchte zehn Prozent mehr. Kann ich das einfach selbst unterschreiben?“", darum: "Leider nein. Über das Gehalt vom Vorstand entscheidet der Aufsichtsrat. Sonst wären alle Chefs sehr reich."}
+      - {wer: kevin, was: "Die AG soll „Blutrot AG“ heißen", fach: 2, sagt: "„Nachtschicht klingt nach Arbeit. Ich will einen coolen Namen. ‚Blutrot AG‘! Wer kann das ändern?“", darum: "Der Name steht in der Satzung. Die Satzung ändert nur die Hauptversammlung."}
+      - {wer: milica, was: "Neue Flaschen aus dünnem Glas bestellen", fach: 0, sagt: "„Ich habe leichtere Flaschen. Soll ich 50.000 Stück liefern? Oder muss ich dafür alle Aktionäre wecken?“", darum: "Bestellungen gehören zum Alltag. Das entscheidet der Vorstand."}
+      - {wer: modersohn, was: "Frau Rahimi hört auf: Wer bestimmt den neuen Vorstand?", fach: 1, sagt: "„Nur ein Beispiel, sie bleibt ja. Aber wenn sie geht: Wer sucht den Neuen aus? Ich nehme gern jemanden, der seine Schuhe auszieht.“", darum: "Den Vorstand bestellt der Aufsichtsrat. Die Aktionäre wählen den Aufsichtsrat, und der bestimmt den Vorstand."}
+    rechnung:
+      frage: "Die Hauptversammlung beschließt 40.000 Euro Dividende. Onkel Zacharias hat 300 von 1.000 Aktien. Wie viel bekommt er vor Steuern?"
+      wege: ["12.000 Euro", "13.333 Euro", "40.000 Euro"]
+      darum: "300 von 1.000 sind 30 Prozent. 30 Prozent von 40.000 Euro sind 12.000 Euro."
+    fertig: "„Abstimmung beendet“, sagt Onkel Zacharias. Alle klatschen. Er wacht davon auf und fragt, wer König ist."
+    wirkung:
+      - "Bartosz bestimmt jetzt den Aufsichtsrat, der Aufsichtsrat pflückt Tomaten, und Kevin zahlt sich eine Dividende. Es gibt wieder Verletzte."
+      - "Fast alle wissen jetzt, was sie dürfen. Nur Frau Rahimi unterschreibt heimlich mit der linken Hand."
+      - "Zum ersten Mal seit 1998 ist die Versammlung vor Sonnenaufgang fertig. Onkel Zacharias weint eine kleine, staubige Träne."
+    tipp: "Der Vorstand leitet, der Aufsichtsrat kontrolliert, die Hauptversammlung beschließt das Große. Lesen Sie Abschnitt 4."
+    merke: "In der AG leitet der Vorstand die Firma. Der Aufsichtsrat bestellt und kontrolliert ihn. Die Hauptversammlung entscheidet über Dividende und Satzung."
+    satz: "Wer ist dafür zuständig: Vorstand, Aufsichtsrat oder Hauptversammlung?"
+  - id: pleite
+    bei: hortensia
+    uhr: "5:30"
+    auftrag: "Alle gehen schlafen. Nur Tante Hortensia sitzt noch da und hält eine Rechnung verkehrt herum. Gehen Sie schnell zu ihr. Es wird bald hell."
+    text: "„Meine Sarg GmbH kann seit gestern keine Rechnung mehr bezahlen“, flüstert Hortensia. „Kein Geld, kein Kredit, nichts. Ich bin die Geschäftsführerin. Aber ich habe einen Plan: Ich warte ein Jahr. Was ist schon ein Jahr? Für uns ist das ein langes Wochenende.“"
+    antworten:
+      - {punkte: 1, text: "Warten ist schlecht. Zahlen Sie einfach alles privat.", wirkung: "„Alles?“, sagt Hortensia und hält ihren Sarg fest. Privat muss sie normalerweise nicht zahlen. Aber sie muss handeln, und zwar schnell: Beratung holen und den Antrag stellen."}
+      - {punkte: 0, text: "Gute Idee. Die GmbH haftet ja, nicht Sie.", wirkung: "Hortensia wartet und bestellt weiter Holz. Das ist strafbar, und jetzt haftet sie auch noch selbst. Die Sonne geht auf. Es wird sehr warm für sie."}
+      - {punkte: 2, text: "Nicht warten! Sie müssen schnell zum Gericht, spätestens nach drei Wochen.", wirkung: "„Drei Wochen?“, sagt Hortensia. „So schnell habe ich zuletzt 1650 etwas gemacht.“ Aber noch vor Sonnenaufgang ruft sie die Beratung an. Es ist zum Glück ein Anrufbeantworter mit Nachtdienst."}
+    tipp: "Eine GmbH, die nicht mehr zahlen kann, darf nicht einfach weitermachen. Lesen Sie den roten Kasten in Abschnitt 6."
+    merke: "Kann eine GmbH oder UG nicht mehr zahlen, muss die Geschäftsführung schnell Insolvenz beantragen, spätestens nach drei Wochen. Wer wartet, haftet selbst und macht sich strafbar."
+    satz: "Wir können die Rechnungen nicht mehr bezahlen. Was muss ich jetzt tun?"

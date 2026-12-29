@@ -618,7 +618,27 @@ woerter:
   "die Schulden": {uk: "борги", ar: "ديون", fa: "بدهی", tr: "borçlar", bg: "дългове", ro: "datorii", pl: "długi", ku: "deyn"}
   "der Anteil, die Anteile": {formen: [Anteilen], uk: "частка", ar: "حصة، نصيب", fa: "سهم", tr: "pay", bg: "дял", ro: "parte, cotă", pl: "udział, część", ku: "par"}
 
+  "die Kapitalgesellschaft, die Kapitalgesellschaften": {uk: "капітальне товариство", ar: "شركة أموال", fa: "شرکت سرمایه‌ای", tr: "sermaye şirketi", bg: "капиталово дружество", ro: "societate de capital", pl: "spółka kapitałowa", ku: "şîrketa sermayeyê"}
+  "beschränkt": {formen: [beschränkter, beschränkte], uk: "обмежений", ar: "محدود", fa: "محدود", tr: "sınırlı", bg: "ограничен", ro: "limitat", pl: "ograniczony", ku: "sînorkirî"}
+  "das Stammkapital": {uk: "статутний капітал (GmbH, UG)", ar: "رأس المال التأسيسي (GmbH وUG)", fa: "سرمایهٔ اولیهٔ شرکت (GmbH و UG)", tr: "esas sermaye (GmbH, UG)", bg: "дружествен капитал (GmbH, UG)", ro: "capital social (GmbH, UG)", pl: "kapitał zakładowy (GmbH, UG)", ku: "sermayeya bingehîn (GmbH, UG)"}
+  "der Geschäftsführer, die Geschäftsführer, die Geschäftsführerin, die Geschäftsführerinnen": {formen: [Geschäftsführung], uk: "директор, директорка фірми", ar: "المدير التنفيذي / المديرة التنفيذية", fa: "مدیر شرکت", tr: "şirket müdürü", bg: "управител, управителка", ro: "administrator, administratoare", pl: "prezes, dyrektor spółki", ku: "rêveberê şîrketê"}
+  "die Bürgschaft, die Bürgschaften": {uk: "порука (обіцянка заплатити чужий борг)", ar: "كفالة", fa: "ضمانت", tr: "kefalet", bg: "поръчителство", ro: "fideiusiune, garanție personală", pl: "poręczenie", ku: "kefalet"}
+  "die Rücklage, die Rücklagen": {uk: "резерв, відкладені гроші", ar: "احتياطي مالي", fa: "اندوختهٔ مالی", tr: "yedek akçe", bg: "резерв, спестени пари", ro: "rezervă", pl: "rezerwa, kapitał zapasowy", ku: "pereyê yedek"}
+  "ausschütten": {formen: [ausgeschüttet, schütten, Ausschüttung], uk: "виплачувати прибуток", ar: "يوزّع الأرباح", fa: "سود را پرداخت کردن", tr: "kâr dağıtmak", bg: "разпределям печалба", ro: "a distribui profitul", pl: "wypłacać zysk", ku: "qezencê belav kirin"}
+  "die Insolvenz, die Insolvenzen": {uk: "неплатоспроможність, банкрутство", ar: "إفلاس", fa: "ورشکستگی", tr: "iflas", bg: "несъстоятелност", ro: "insolvență", pl: "upadłość", ku: "îflas"}
+  "zahlungsunfähig": {uk: "неплатоспроможний", ar: "عاجز عن الدفع", fa: "ناتوان از پرداخت", tr: "ödeme gücü olmayan", bg: "неплатежоспособен", ro: "în incapacitate de plată", pl: "niewypłacalny", ku: "nikare deynan bide"}
+  "der Geschäftsanteil, die Geschäftsanteile": {uk: "частка в GmbH", ar: "حصة في الشركة", fa: "سهم در شرکت", tr: "şirket payı", bg: "дружествен дял", ro: "parte socială", pl: "udział w spółce", ku: "para şîrketê"}
+  "die Aktie, die Aktien": {uk: "акція", ar: "سهم", fa: "سهام", tr: "hisse senedi", bg: "акция", ro: "acțiune", pl: "akcja", ku: "hîse"}
+  "die Dividende, die Dividenden": {uk: "дивіденди", ar: "أرباح الأسهم", fa: "سود سهام", tr: "temettü", bg: "дивидент", ro: "dividend", pl: "dywidenda", ku: "qezenca hîseyan"}
+  "der Vorstand, die Vorstände": {uk: "правління", ar: "مجلس الإدارة التنفيذي", fa: "هیئت مدیره", tr: "yönetim kurulu", bg: "управителен съвет", ro: "directorat, conducerea firmei", pl: "zarząd", ku: "desteya rêveber"}
+  "der Aufsichtsrat, die Aufsichtsräte": {uk: "наглядова рада", ar: "مجلس الرقابة", fa: "هیئت نظارت", tr: "denetim kurulu", bg: "надзорен съвет", ro: "consiliu de supraveghere", pl: "rada nadzorcza", ku: "desteya çavdêriyê"}
+  "die Hauptversammlung, die Hauptversammlungen": {uk: "загальні збори акціонерів", ar: "الجمعية العامة للمساهمين", fa: "مجمع عمومی سهام‌داران", tr: "genel kurul", bg: "общо събрание на акционерите", ro: "adunarea generală a acționarilor", pl: "walne zgromadzenie", ku: "civîna giştî ya hîsedaran"}
+  "die Körperschaftsteuer": {uk: "податок на прибуток фірми", ar: "ضريبة دخل الشركات", fa: "مالیات بر درآمد شرکت", tr: "kurumlar vergisi", bg: "корпоративен данък", ro: "impozit pe profitul firmei", pl: "podatek dochodowy od spółek", ku: "baca şîrketan"}
+  "das Grundkapital": {uk: "статутний капітал AG", ar: "رأس مال الشركة المساهمة (AG)", fa: "سرمایهٔ اولیهٔ AG", tr: "AG’nin esas sermayesi", bg: "основен капитал на AG", ro: "capitalul social al unei AG", pl: "kapitał zakładowy AG", ku: "sermayeya bingehîn a AG"}
+  "die Bilanz, die Bilanzen": {uk: "бухгалтерський баланс", ar: "الميزانية العمومية", fa: "ترازنامه", tr: "bilanço", bg: "счетоводен баланс", ro: "bilanț", pl: "bilans", ku: "bilanço"}
+  "beurkunden": {formen: [beurkundet, Beurkundung], uk: "нотаріально посвідчувати", ar: "يوثّق رسميًا (عند كاتب العدل)", fa: "رسماً ثبت و تأیید کردن (نزد سردفتر)", tr: "noterde resmî olarak düzenlemek", bg: "заверявам нотариално", ro: "a autentifica la notar", pl: "sporządzić akt notarialny", ku: "li cem noterê fermî kirin"}
 knoepfe:
+  "Post holen": {uk: "Забрати пошту", ar: "أحضر البريد", fa: "گرفتن نامه‌ها", tr: "Postayı al", bg: "Вземи пощата", ro: "Ia poșta", pl: "Odbierz pocztę", ku: "Posteyê bîne"}
   "Mischpult einschalten": {uk: "Увімкнути пульт", ar: "شغّل طاولة المزج", fa: "میز میکس را روشن کنید", tr: "Ses masasını aç", bg: "Включи пулта", ro: "Pornește pupitrul", pl: "Włącz mikser", ku: "Maseya mîksê veke"}
   "Abspielen": {uk: "Зіграти", ar: "شغّل الموسيقى", fa: "پخش", tr: "Çal", bg: "Пусни", ro: "Redă", pl: "Odtwórz", ku: "Lê bixe"}
   "Nächstes Lied": {uk: "Наступна пісня", ar: "الأغنية التالية", fa: "آهنگ بعدی", tr: "Sonraki şarkı", bg: "Следваща песен", ro: "Cântecul următor", pl: "Następna piosenka", ku: "Strana din"}

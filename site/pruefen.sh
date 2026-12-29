@@ -29,7 +29,9 @@ SUMS
 .venv/bin/python -m unittest discover -s site/tests -p 'test_*.py' 2>&1 | tail -25 & regeln=$!
 node --test site/assets/*.test.js | grep -E '^(# (pass|fail)|not ok)' & js=$!
 node site/tests/browser.cjs & browser=$!
-wait $regeln; wait $js; wait $browser
+# wait for all three before stopping: a test left behind would go on reading site/dist while the next build replaces it
+gut=true; for lauf in $regeln $js $browser; do wait "$lauf" || gut=false; done
+$gut || { echo "CHECKS FAILED"; exit 1; }
 if [ "${1:-}" != "schnell" ]; then
   PIPER_MODEL=.piper/$stimme .venv/bin/python site/pages.py
 fi

@@ -27,10 +27,17 @@
     .toString(16).padStart(2, '0')).join('');
 
   const figurenLager = new Map();
-  // ---- creatures and hats of the fairy tale: aussehen may hold wesen (drache, geist, irrlicht, roboter, yeti, papagei, schnecke, ameise, grille, wespe, marienkaefer, muecke, krake, hai, krabbe, storch, eule, besen, kannengeist, zwerg, maulwurf, hase, gans, rechner), hut (narr = jester's cap with bells, helm, spitz, zipfel, krone, kapitaen, cowboy, pharao, koch), troll
+  // ---- creatures and hats of the fairy tale: aussehen may hold wesen (drache, geist, irrlicht, roboter, yeti, papagei, schnecke, ameise, grille, wespe, marienkaefer, muecke, krake, hai, krabbe, storch, eule, besen, kannengeist, zwerg, maulwurf, hase, gans, rechner, fledermaus), hut (narr = jester's cap with bells, helm, spitz, zipfel, krone, kapitaen, cowboy, pharao, koch), troll
   /** Filled ellipse with hard pixel edges. */
   const oval = (g, cx, cy, rx, ry, f) => { g.fillStyle = f; for (let y = Math.ceil(cy - ry); y <= cy + ry; y++) { const b = rx * Math.sqrt(Math.max(0, 1 - ((y - cy) / ry) ** 2)); g.fillRect(Math.round(cx - b), y, Math.max(1, Math.round(2 * b)), 1); } };
   const WESEN = {
+    // a small bat with big ears and a red bow tie, 30 × 20
+    fledermaus: [30, 20, (g, p, schritt) => {
+      const [a, d] = ['#5b5270', '#453d57'], y = schritt ? 3 : 0;  // the wings go up and down
+      [[0, 4, 5], [5, 2, 8], [9, 4, 7]].forEach(([x, o, h]) => { p(x, o + y, 5, h, d); p(29 - x - 4, o + y, 5, h, d); }); [[1, 9], [6, 10], [10, 11]].forEach(([x, o]) => { p(x, o + y, 2, 2, d); p(28 - x - 1, o + y, 2, 2, d); });
+      oval(g, 14.5, 10, 5, 6, a); p(9, 0, 3, 6, a); p(18, 0, 3, 6, a); p(10, 2, 1, 3, '#ec9aa8'); p(19, 2, 1, 3, '#ec9aa8');
+      p(11, 7, 3, 3, '#ffffff'); p(16, 7, 3, 3, '#ffffff'); p(12, 8, 2, 2, DUNKEL); p(16, 8, 2, 2, DUNKEL); p(13, 11, 4, 1, DUNKEL); p(13, 12, 1, 1, '#ffffff'); p(16, 12, 1, 1, '#ffffff'); p(12, 14, 2, 2, '#d92d20'); p(16, 14, 2, 2, '#d92d20'); p(14, 14, 2, 1, '#a01c12'); p(12, 17, 1, 2, d); p(17, 17, 1, 2, d);
+    }],
     // an enchanted broom with eyes and thin arms, 20 × 38
     // a genie made of steam with a tea towel around his head, 26 × 32
     kannengeist: [26, 32, (g, p) => {
@@ -304,6 +311,7 @@
     p(3, 3, 10, 9, a.haut);
     p(4, 12, 8, 1, haut2);
     if (a.maske && richtung !== 'oben') p(3, 6, seite ? 8 : 10, 3, a.maske);
+    if (a.schal) { p(4, 11, 8, 2, a.schal); if (richtung !== 'oben') p(seite ? 9 : 10, 13, 2, 4, schatten(a.schal, 0.85)); }  // a scarf
     const auge = (x) => { p(x, 7, 1, 2, DUNKEL); };
     if (richtung === 'unten') {
       auge(5); auge(10);
@@ -382,6 +390,7 @@
     p(13, 11, 22, 23, a.haut); p(12, 14, 24, 16, a.haut); p(15, 34, 18, 2, a.haut); p(17, 35, 14, 1, haut2);
     if (a.frisur !== 'tuch') { p(10, 20, 2, 6, haut2); p(36, 20, 2, 6, haut2); }
     if (a.maske) p(12, 17, 24, 9, a.maske);
+    if (a.schal) { p(13, 35, 22, 6, a.schal); p(13, 39, 22, 2, schatten(a.schal, 0.8)); p(28, 40, 6, 8, schatten(a.schal, 0.9)); }
     const y = 20;
     [17, 27].forEach((x, i) => {
       p(x, y, 5, 4, '#ffffff');
@@ -875,6 +884,10 @@
           for (let k = 0; k < 28; k++) { const v = (k + 0.5) / 28, h = Math.round(9 * Math.sqrt(Math.max(0, 1 - ((v - 0.58) / (v < 0.58 ? 0.58 : 0.42)) ** 2))); if (!h) continue; const f = k < 7 ? '#ffd34d' : k < 10 ? '#ffffff' : k < 16 ? '#ec6ba6' : k < 19 ? '#ffffff' : '#2f9ec4'; p(8 - h, -13 + k, h * 2, 1, f); p(8 - h, -13 + k, Math.max(1, h >> 2), 1, 'rgba(255,255,255,0.45)'); p(8 + h - Math.max(1, h >> 1), -13 + k, Math.max(1, h >> 1), 1, 'rgba(36,28,51,0.12)'); }
           [[1, 0], [6, 1], [11, 0]].forEach(([a, c2]) => { p(a + 1, c2 - 1, 3, 3, '#ffffff'); p(a + 2, c2, 1, 1, '#ffd34d'); });
           });
+        } else if (z === 'Ч') {  // a coffin leaning on the wall, with a pillow and a name plate
+          p(1, 14, 14, 2, 'rgba(36,28,51,0.25)'); p(4, -9, 8, 24, '#3b2417'); p(2, -5, 12, 14, '#3b2417'); p(3, 8, 10, 6, '#3b2417'); p(5, -8, 6, 22, '#8a5a36'); p(3, -4, 10, 12, '#8a5a36'); p(4, 8, 8, 5, '#8a5a36'); p(3, -4, 1, 12, '#a8703f'); p(5, -8, 6, 1, '#a8703f'); p(6, -3, 4, 3, '#ffd34d'); p(7, -2, 2, 1, '#a87500'); p(11, 3, 1, 3, '#ffd34d');
+        } else if (z === 'И') {  // tomatoes on a stake
+          p(3, 14, 10, 2, 'rgba(36,28,51,0.2)'); p(8, -9, 1, 24, '#a8703f'); p(4, -5, 8, 18, '#2f6b3c'); p(2, -1, 12, 11, '#3a7d47'); p(3, -3, 4, 3, '#57a35f'); p(9, 2, 4, 3, '#57a35f'); [[4, 0], [10, -3], [7, 4], [3, 7], [11, 8]].forEach(([a, c2]) => { p(a, c2, 3, 3, '#e23b2e'); p(a, c2, 1, 1, '#ff8a7a'); p(a + 1, c2 - 1, 1, 1, '#1f4d2a'); });
         } else if (z === 'Б') {  // tailor's dummy with a half-finished suit
           const f = ['#2563eb', '#d92d20', '#7c3aed', '#15803d'][(x * 3 + y) % 4];
           p(3, 14, 10, 2, 'rgba(36,28,51,0.25)'); p(7, 8, 2, 7, '#7b4a2a'); p(4, 14, 8, 1, '#7b4a2a'); p(4, -5, 8, 13, '#e6d3b0'); p(3, -4, 10, 6, '#e6d3b0'); p(8, -5, 4, 13, f); p(12, -4, 1, 6, f); p(6, -8, 4, 3, '#c9a06a'); p(7, -9, 2, 1, '#7b4a2a'); p(4, 6, 4, 1, '#ffffff'); p(5, -1, 1, 1, '#d92d20'); p(6, 2, 1, 1, '#d92d20'); p(8, -4, 1, 11, schatten(f, 0.75));
@@ -1041,6 +1054,7 @@
     if (a.bart) { q(10, 17, 13, 4, a.haar); q(15, 17, 7, 2, a.haut); }
     // eyes: white with a pupil that shows where one looks
     if (a.maske) q(9, 9, 14, 7, a.maske);
+    if (a.schal) { q(10, 20, 12, 4, a.schal); q(18, 23, 4, 7, schatten(a.schal, 0.85)); }
     const [ax, ay] = { an: [2, 1], boden: [1, 2], weg: [0, 1], starr: [2, 1] }[h.blick] || [1, 1], gross = h.blick === 'starr' ? 1 : 0;
     [13, 18].forEach(x => {
       q(x, 11 - gross, 4, 4 + gross, '#ffffff');

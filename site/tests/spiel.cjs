@@ -269,6 +269,19 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
       await feld.locator('.ab-naechste').click();
       await feld.getByRole('button', { name: W('Zum Ergebnis') }).click();
     },
+    /** Puts the first letter into a wrong coffin, all others into the right one, then answers the last question. */
+    gruft: async s => {
+      await feld.locator('.ab-aufklappen').click();
+      for (const [i, q] of s.faelle.entries()) {
+        await feld.locator('.ab-sarg-' + (i ? q.fach : (q.fach + 1) % 3)).click();
+        await feld.locator('.ab-naechste').click();
+      }
+      if (s.rechnung) {
+        await feld.locator('.ab-weg').filter({ hasText: s.rechnung.wege[0] }).click();
+        await feld.locator('.ab-naechste').click();
+      }
+      await feld.getByRole('button', { name: W('Zum Ergebnis') }).click();
+    },
     /** Gives every guest the right role, except the first one, then finds the good version. */
     freigeben: async s => {
       await feld.locator('.ab-aufklappen').click();

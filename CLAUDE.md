@@ -338,7 +338,9 @@ runs it, `abenteuer-bilder.js` draws, `abenteuer-spiele.js` holds the tasks betw
   words, five talks, side quests, epilogue), `selbststaendig-werden` (hard: the Olympus closes and the Greek gods start small firms; the learner advises them in three rounds, each harder: which offices does each
   founder really need, catch what belongs in a business plan, wire the fuse box, four talks, side quests, epilogue),
   `allein-oder-zusammen-gruenden` (hard: an old rock band plays again after 40 years and learns that it is a GbR; three rounds at the mixing desk, each harder: who gets how much profit, who can be asked for how much
-  debt, catch what belongs in the contract, wire the bus, four talks, side quests, epilogue).
+  debt, catch what belongs in the contract, wire the bus, four talks, side quests, epilogue),
+  `gmbh-ug-ag` (hard: vampires who only drink tomato juice found companies because they are afraid of debts that last forever; a bat brings the post, three rounds with three coffins, each harder: who must pay, who
+  decides; wire the labels, catch the yearly duties, five talks, side quests, epilogue).
 
 How it is written: a ` ```abenteuer ` block holds one line,
 `datei: <slug>.abenteuer.yaml`; the file next to the article holds the content, `abenteuer_html` in `build.py` checks it.
@@ -455,6 +457,10 @@ How it is written: a ` ```abenteuer ` block holds one line,
   `team`, `hinweis`, `darum`) of two kinds: `art: gewinn` shares the profit `nach: anteile` or `einlagen` (each fader has a `teil`) or `koepfe` (all the same); `art: schuld` asks how much a creditor may demand from each person at most
   (`haftet`: voll, nichts or the part of the contribution that is still missing). Page and build work out the right positions. `frage`, `auftakt`, `fertig`: texts; `kulisse`: proberaum, wiese, buehne. Every wrong "Abspielen" whistles; one
   still gives two points, two or three give one; the third in a song shows the solution. Rules are tested in `assets/mischpult.test.js`. Map tiles: `Э` tower of loudspeakers, `Ф` drum kit, `Ш` tour bus (three or more side by side).
+- `art: gruft` (`abenteuer-gruft.js`): three coffins, a bat brings the post. `faecher`: the names of the three coffins (who must pay, who decides, which of three things it is); 5 to 9 `faelle` (`wer` from `team`, `was` = the
+  letter, `sagt`, `fach` 0 to 2, `darum`; every coffin must occur) go into the right one, `zettel` (up to 6 facts) stands beside them. Optional `rechnung` (`frage`, three `wege`, the right one first, `darum`) at the end. `frage`,
+  `auftakt`, `fertig`: texts; `kulisse`: keller, garten, saal. One mistake still gives two points, two or three give one. Rules are tested in `assets/gruft.test.js`. Map tiles: `Ч` coffin, `И` tomatoes on a stake; `wesen` also
+  has a `fledermaus`; `schal` (a colour) in `aussehen` is a scarf.
 - `ende.enden`: several endings (`titel`, `text`, `tipp`, `szene` + `punkte`, `geholfen` = side quests); the first that fits is shown,
   the last one has no condition.
 - `nebenaufgaben`: side quests (blue "?" over a person): somebody who is not the person of the scene asks for help, a thing is found or carried, thanks.

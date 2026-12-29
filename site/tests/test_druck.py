@@ -256,6 +256,24 @@ class Lektionen(unittest.TestCase):
             voll, halb = (namen.index(x.lower()) for x in re.search(r"^(\w+) Leute in Vollzeit, (\w+) mit", f[0]).groups())
             self.assertEqual(voll + halb / 2, int(f[1]), f[0])
 
+    def test_gmbh_ug_ag(self):
+        z = self.z
+        (ruecklage, dividende, pleite), t = self.lies("gmbh-ug-ag")
+        for a, b, *_ in ruecklage + [(f[0], f[1]) for f in t["wort"][0]]:
+            self.assertEqual(z(a)[0] / 4, z(b)[0], a)
+        for a, b, *_ in dividende:
+            self.assertEqual(z(a)[0] * 0.3, z(b)[0], a)
+        for f in t["wort"][1]:
+            self.assertEqual(z(f[0])[0] * z(f[0])[1] / 100, z(f[1])[0], f[0])
+        for f in t["wort"][3]:
+            self.assertEqual(z(f[0])[0] - z(f[0])[1], z(f[1])[0], f[0])
+        for a, b, *_ in pleite:
+            tag, monat = a.split(". ")
+            self.assertEqual(f"{int(tag) + 21}. {monat}", b, a)
+            self.assertLess(int(tag) + 21, 31, a)
+        for f in t["wort"][4]:
+            self.assertEqual(z(f[0])[0] + 21, int(f[1]), f[0])
+
     def test_betriebsrat(self):
         z = self.z
         (ja, woche, schutz), t = self.lies("betriebsrat")

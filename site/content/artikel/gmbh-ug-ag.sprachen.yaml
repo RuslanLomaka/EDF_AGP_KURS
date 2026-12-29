@@ -1,0 +1,218 @@
+# Translations of gmbh-ug-ag.md, made by computer. The German text is the original.
+# kurz: one line per point of "Kurz gesagt". plus: the tips with a star. spiel: per scene of the game [task, rule, phrase].
+uk:
+  kurz:
+    - "GmbH, UG і AG – це капітальні товариства: за борги зазвичай відповідають лише гроші фірми, а не приватне майно учасників."
+    - "GmbH: щонайменше 25 000 євро статутного капіталу, нотаріус, торговельний реєстр. Заснувати її може навіть одна людина."
+    - "UG (haftungsbeschränkt): «маленька GmbH» – від 1 євро, але чверть прибутку має залишатися у фірмі."
+    - "AG: щонайменше 50 000 євро, поділених на акції – для великих фірм."
+    - "Гроші фірми – це не Ваші приватні гроші. Учасники отримують прибуток за своїми частками, якщо вони ухвалять рішення про виплату."
+    - "Якщо фірма більше не може платити, керівництво має швидко подати заяву про неплатоспроможність, не пізніше ніж за 3 тижні."
+  plus:
+    t-juristisch: "GmbH може купити авто, піти до суду і платити податки. Одружитися вона не може. А день народження в неї тоді, коли її записали в торговельний реєстр."
+    t-buergschaft: "Запитайте в банку: «Чи можна без поруки?» А якщо ні: «Чи можна з максимальною сумою і лише на певний час?» Іноді допомагає спеціальний банк порук (Bürgschaftsbank)."
+    t-video: "Із серпня 2022 року GmbH або UG можна заснувати онлайн. Нотаріуси мають для цього власну безпечну систему. Потрібні відповідне посвідчення і смартфон."
+    t-mini: "UG існує з 2008 року. Тоді багато людей у Німеччині засновували англійську «Limited», бо вона майже не потребувала капіталу. UG стала німецькою відповіддю."
+    t-aktie: "Навіть з однією-єдиною акцією Ви можете піти на загальні збори. Раніше там часто давали сосиски. Кажуть, дехто купував акції лише заради цього."
+    t-register: "Тут Ви можете й самі подивитися: чи існує фірма, де я хочу працювати? Яка вона завбільшки? Здебільшого це безкоштовно і допомагає перед співбесідою."
+  spiel:
+    start: ["У замку Екцан живуть вампіри. Уже 130 років вони п’ють лише томатний сік, і він дуже смачний. Тепер вони хочуть його продавати. Але графиня боїться боргів: кому 612 років, той, може, відповідатиме ще дуже довго. Сьогодні вночі консультуєте Ви. Часник, будь ласка, не приносьте."]
+    "angst": ["У залі чекає графиня. Вона повільно ходить туди-сюди, і її плащ майорить. Вітру тут немає. Поговоріть із нею.", "У капітальному товаристві за борги зазвичай відповідають лише гроші фірми. GmbH може заснувати й одна людина.", "Яка правова форма захищає моє приватне майно?"]
+    "notarin": ["Праворуч біля столу нотаріуска розкладає папери. Поруч сидить кажан і вдає, ніби вміє читати. Підійдіть до д-ра Гаддад.", "GmbH існує лише після запису в торговельному реєстрі. Хто раніше щось замовляє від її імені, відповідає особисто.", "Фірма вже записана в торговельному реєстрі?"]
+    "post-gmbh": ["Минуло кілька тижнів: GmbH записано, і прийшла перша пошта. Графиня відкрила три труни. Підійдіть до неї.", "GmbH сама платить свої рахунки, зарплати й податки. Приватні покупки і несплачений внесок платить учасниця.", "Це витрата фірми чи приватна?"]
+    "ball": ["У саду між помідорами стоїть Бартош і сумно дивиться на замок. Підійдіть до нього.", "Гроші GmbH належать GmbH. Учасники отримують прибуток, якщо вирішать його виплатити. Хто працює у фірмі, отримує зарплату.", "Прибуток виплачують чи він залишається у фірмі?"]
+    "etiketten": ["Міліца стоїть біля доріжки і тримає п’ять етикеток. Вітер їх переплутав. Допоможіть їй.", "UG: від 1 євро. GmbH: щонайменше 25 000 євро. AG: щонайменше 50 000 євро в акціях.", "Скільки капіталу мені потрібно щонайменше?"]
+    "bank": ["Глибоко під замком у Кевіна є кабінет. Там стоїть чоловік із банку з ручкою. Ручка срібна. Підійдіть.", "Хто підписує особисту поруку, відповідає за цей кредит і приватно. Це діє попри GmbH чи UG.", "Чи мушу я особисто поручитися? До якої суми?"]
+    "post-ug": ["Кевін сидить на столі й гойдає ногами. Перед ним багато пошти. Поговоріть із ним.", "В UG щороку чверть прибутку залишається у фірмі як резерв. Без запису в торговельному реєстрі захисту немає.", "Скільки ми маємо відкласти в резерв?"]
+    "pflichten": ["Пан Гааріг, податковий консультант, нервово дивиться вгору. Завтра повний місяць. До того часу все має бути готове. Підійдіть до нього.", "GmbH або UG завжди потребує балансу і річного звіту. Вона платить податок на прибуток і не має неоподатковуваної суми в Gewerbesteuer.", "До якого часу треба оприлюднити річний звіт?"]
+    "post-ag": ["У залі сидять усі акціонери. Збори веде дядько Захаріас. Очі в нього заплющені. Обережно розбудіть його.", "В AG фірмою керує правління. Наглядова рада призначає і контролює його. Загальні збори вирішують про дивіденди і статут.", "Хто за це відповідає: правління, наглядова рада чи загальні збори?"]
+    "pleite": ["Усі йдуть спати. Лише тітка Гортензія ще сидить і тримає рахунок догори ногами. Швидко підійдіть до неї. Скоро стане світло.", "Якщо GmbH або UG більше не може платити, керівництво має швидко подати заяву про неплатоспроможність, не пізніше ніж за три тижні. Хто чекає, відповідає сам і порушує закон.", "Ми більше не можемо платити за рахунками. Що мені тепер робити?"]
+ar:
+  kurz:
+    - "GmbH وUG وAG هي شركات أموال: عادةً تتحمل الديون أموال الشركة فقط، وليس المال الخاص للشركاء."
+    - "GmbH: رأس مال لا يقل عن 25.000 يورو، وكاتب عدل، وسجل تجاري. ويمكن لشخص واحد أيضًا أن يؤسسها."
+    - "UG (haftungsbeschränkt): «GmbH الصغيرة»، تبدأ من 1 يورو، لكن يجب أن يبقى ربع الربح في الشركة."
+    - "AG: ما لا يقل عن 50.000 يورو مقسمة إلى أسهم، وهي للشركات الكبيرة."
+    - "مال الشركة ليس مالك الخاص. يحصل الشركاء على الربح حسب حصصهم إذا قرروا توزيعه."
+    - "إذا لم تعد الشركة قادرة على الدفع، يجب على الإدارة أن تقدّم طلب الإفلاس بسرعة، خلال 3 أسابيع على الأكثر."
+  plus:
+    t-juristisch: "يمكن للـ GmbH أن تشتري سيارة وتذهب إلى المحكمة وتدفع الضرائب. لكنها لا تستطيع الزواج. وعيد ميلادها هو يوم تسجيلها في السجل التجاري."
+    t-buergschaft: "اسأل البنك: «هل يمكن ذلك بدون كفالة؟» وإذا كان الجواب لا: «هل يمكن بحد أقصى للمبلغ ولمدة محددة فقط؟» أحيانًا يساعد بنك الكفالات (Bürgschaftsbank)."
+    t-video: "منذ آب/أغسطس 2022 يمكن تأسيس GmbH أو UG عبر الإنترنت. لدى كتّاب العدل نظام خاص وآمن لذلك. تحتاج إلى هوية مناسبة وهاتف ذكي."
+    t-mini: "الـ UG موجودة منذ عام 2008. في ذلك الوقت كان كثيرون في ألمانيا يؤسسون شركة «Limited» الإنجليزية لأنها لا تحتاج تقريبًا إلى رأس مال. فكانت الـ UG هي الجواب الألماني."
+    t-aktie: "حتى بسهم واحد يحق لك حضور الجمعية العامة. في الماضي كانت تُقدَّم هناك النقانق كثيرًا. ويقال إن بعض الناس اشتروا الأسهم لهذا السبب فقط."
+    t-register: "هنا يمكنك أن تبحث بنفسك: هل الشركة التي أريد العمل فيها موجودة؟ وما حجمها؟ هذا مجاني في الغالب ومفيد قبل مقابلة العمل."
+  spiel:
+    start: ["في قلعة إكتسان يعيش مصاصو دماء. منذ 130 عامًا لا يشربون إلا عصير الطماطم، وهو لذيذ جدًا. والآن يريدون بيعه. لكن الكونتيسة تخاف من الديون: من عمره 612 عامًا قد يبقى مسؤولًا لوقت طويل جدًا. أنت المستشار هذه الليلة. من فضلك لا تحضر ثومًا."]
+    "angst": ["في القاعة تنتظر الكونتيسة. تمشي ببطء ذهابًا وإيابًا وعباءتها تتطاير. لا توجد ريح هنا. تحدث معها.", "في شركة الأموال تتحمل الديون عادةً أموال الشركة فقط. ويمكن لشخص واحد أيضًا أن يؤسس GmbH.", "أي شكل قانوني يحمي مالي الخاص؟"]
+    "notarin": ["على اليمين عند الطاولة تُخرج كاتبة العدل أوراقها. بجانبها خفاش يتظاهر بأنه يعرف القراءة. اذهب إلى الدكتورة حداد.", "لا توجد الـ GmbH إلا بعد تسجيلها في السجل التجاري. من يطلب شيئًا باسمها قبل ذلك يتحمل المسؤولية شخصيًا.", "هل الشركة مسجلة بالفعل في السجل التجاري؟"]
+    "post-gmbh": ["بعد بضعة أسابيع: الـ GmbH مسجلة، ووصل أول بريد. فتحت الكونتيسة ثلاثة توابيت. اذهب إليها.", "الـ GmbH تدفع فواتيرها ورواتبها وضرائبها بنفسها. أما المشتريات الخاصة والحصة الناقصة فتدفعها الشريكة.", "هل هذا مصروف للشركة أم خاص؟"]
+    "ball": ["في الحديقة يقف بارتوش بين الطماطم وينظر بحزن إلى القلعة. اذهب إليه.", "مال الـ GmbH ملك للـ GmbH. يحصل الشركاء على الربح إذا قرروا توزيعه. ومن يعمل في الشركة يحصل على راتب.", "هل يوزَّع الربح أم يبقى في الشركة؟"]
+    "etiketten": ["تقف ميليتسا عند الطريق وفي يدها خمس ملصقات. خلطتها الريح. ساعدها.", "UG: من 1 يورو. GmbH: على الأقل 25.000 يورو. AG: على الأقل 50.000 يورو في أسهم.", "ما أقل رأس مال أحتاج إليه؟"]
+    "bank": ["في أعماق القلعة مكتب كيفين. هناك رجل من البنك معه قلم. القلم من الفضة. اذهب إلى هناك.", "من يوقّع كفالة شخصية يتحمل هذا القرض بماله الخاص أيضًا. هذا صحيح رغم وجود GmbH أو UG.", "هل يجب أن أكفل شخصيًا؟ وحتى أي مبلغ؟"]
+    "post-ug": ["يجلس كيفين على مكتبه ويؤرجح ساقيه. أمامه بريد كثير. تحدث معه.", "في الـ UG يبقى كل عام ربع الربح كاحتياطي في الشركة. وبدون التسجيل في السجل التجاري لا توجد حماية.", "كم يجب أن نضع في الاحتياطي؟"]
+    "pflichten": ["السيد هاريغ، مستشار الضرائب، ينظر إلى الأعلى بتوتر. غدًا يكتمل القمر. يجب أن ينتهي كل شيء قبل ذلك. اذهب إليه.", "الـ GmbH أو UG تحتاج دائمًا إلى ميزانية وحسابات سنوية. وتدفع ضريبة دخل الشركات، وليس لها مبلغ معفى في الـ Gewerbesteuer.", "إلى متى يجب نشر الحسابات السنوية؟"]
+    "post-ag": ["في القاعة يجلس كل المساهمين. العم زكرياس يدير الاجتماع. عيناه مغمضتان. أيقظه بحذر.", "في الـ AG يدير الـ Vorstand الشركة. الـ Aufsichtsrat يعيّنه ويراقبه. والجمعية العامة تقرر أرباح الأسهم والنظام الأساسي.", "من المسؤول عن هذا: Vorstand أم Aufsichtsrat أم Hauptversammlung؟"]
+    "pleite": ["الجميع يذهب إلى النوم. فقط العمة هورتنسيا ما زالت جالسة وتمسك فاتورة بالمقلوب. اذهب إليها بسرعة. سيطلع الضوء قريبًا.", "إذا لم تعد الـ GmbH أو UG قادرة على الدفع، يجب على الإدارة أن تقدّم طلب الإفلاس بسرعة، خلال ثلاثة أسابيع على الأكثر. من ينتظر يتحمل المسؤولية بنفسه ويرتكب جريمة.", "لم نعد نستطيع دفع الفواتير. ماذا يجب أن أفعل الآن؟"]
+fa:
+  kurz:
+    - "GmbH، UG و AG شرکت‌های سرمایه‌ای هستند: معمولاً فقط پول شرکت مسئول بدهی‌هاست، نه دارایی شخصی شریکان."
+    - "GmbH: حداقل ۲۵٬۰۰۰ یورو سرمایه، سردفتر و ثبت در دفتر تجاری. یک نفر تنها هم می‌تواند آن را تأسیس کند."
+    - "UG (haftungsbeschränkt): «GmbH کوچک»، از ۱ یورو، ولی یک‌چهارم سود باید در شرکت بماند."
+    - "AG: حداقل ۵۰٬۰۰۰ یورو که به سهام تقسیم شده است، برای شرکت‌های بزرگ."
+    - "پول شرکت پول شخصی شما نیست. شریکان وقتی تصمیم به پرداخت سود بگیرند، بر اساس سهم خود سود می‌گیرند."
+    - "اگر شرکت دیگر نتواند پرداخت کند، مدیر باید سریع درخواست ورشکستگی بدهد، حداکثر تا ۳ هفته."
+  plus:
+    t-juristisch: "یک GmbH می‌تواند ماشین بخرد، به دادگاه برود و مالیات بدهد. ازدواج نمی‌تواند بکند. و تولدش روزی است که در دفتر تجاری ثبت می‌شود."
+    t-buergschaft: "از بانک بپرسید: «بدون ضمانت هم می‌شود؟» و اگر نه: «با یک سقف مبلغ و فقط برای مدتی مشخص می‌شود؟» گاهی بانک ضمانت (Bürgschaftsbank) هم کمک می‌کند."
+    t-video: "از اوت ۲۰۲۲ می‌توان GmbH یا UG را آنلاین تأسیس کرد. سردفترها برای این کار سیستم امن خودشان را دارند. شما یک کارت شناسایی مناسب و یک گوشی هوشمند لازم دارید."
+    t-mini: "UG از سال ۲۰۰۸ وجود دارد. آن زمان خیلی‌ها در آلمان یک «Limited» انگلیسی تأسیس می‌کردند، چون تقریباً سرمایه‌ای لازم نداشت. UG پاسخ آلمان بود."
+    t-aktie: "حتی با یک سهم هم اجازه دارید به مجمع عمومی بروید. قدیم‌ها آنجا اغلب سوسیس می‌دادند. می‌گویند بعضی‌ها فقط برای همین سهام خریده‌اند."
+    t-register: "اینجا خودتان هم می‌توانید نگاه کنید: شرکتی که می‌خواهم در آن کار کنم وجود دارد؟ چقدر بزرگ است؟ بیشتر وقت‌ها رایگان است و پیش از مصاحبهٔ کاری کمک می‌کند."
+  spiel:
+    start: ["در قلعهٔ اکتسان خون‌آشام‌ها زندگی می‌کنند. ۱۳۰ سال است که فقط آب گوجه‌فرنگی می‌نوشند و خیلی خوشمزه است. حالا می‌خواهند آن را بفروشند. ولی کنتس از بدهی می‌ترسد: کسی که ۶۱۲ سال دارد شاید مدت خیلی زیادی مسئول بماند. امشب شما مشاور هستید. لطفاً سیر نیاورید."]
+    "angst": ["کنتس در تالار منتظر است. آرام بالا و پایین می‌رود و شنلش تکان می‌خورد. اینجا بادی نیست. با او حرف بزنید.", "در شرکت سرمایه‌ای معمولاً فقط پول شرکت مسئول بدهی‌هاست. یک نفر تنها هم می‌تواند GmbH تأسیس کند.", "کدام شکل حقوقی از دارایی شخصی من محافظت می‌کند؟"]
+    "notarin": ["سمت راست کنار میز، سردفتر کاغذهایش را درمی‌آورد. کنارش خفاشی نشسته و وانمود می‌کند که خواندن بلد است. پیش دکتر حداد بروید.", "GmbH فقط با ثبت در دفتر تجاری به وجود می‌آید. هر کس پیش از آن به نام شرکت چیزی سفارش دهد، شخصاً مسئول است.", "آیا شرکت در دفتر تجاری ثبت شده است؟"]
+    "post-gmbh": ["چند هفته بعد: GmbH ثبت شده و اولین نامه‌ها رسیده‌اند. کنتس سه تابوت باز کرده است. پیش او بروید.", "GmbH خودش صورت‌حساب‌ها، حقوق‌ها و مالیاتش را می‌دهد. خریدهای شخصی و سهم پرداخت‌نشده را شریک می‌دهد.", "این هزینهٔ شرکت است یا شخصی؟"]
+    "ball": ["در باغ، بارتوش بین گوجه‌ها ایستاده و ناراحت به قلعه نگاه می‌کند. پیش او بروید.", "پول GmbH مال GmbH است. شریکان وقتی تصمیم به پرداخت بگیرند سود می‌گیرند. هر کس در شرکت کار کند حقوق می‌گیرد.", "سود پرداخت می‌شود یا در شرکت می‌ماند؟"]
+    "etiketten": ["میلیتسا کنار راه ایستاده و پنج برچسب در دست دارد. باد آن‌ها را به هم ریخته است. کمکش کنید.", "UG: از ۱ یورو. GmbH: حداقل ۲۵٬۰۰۰ یورو. AG: حداقل ۵۰٬۰۰۰ یورو به شکل سهام.", "حداقل چقدر سرمایه لازم دارم؟"]
+    "bank": ["کوین در عمق زیر قلعه دفتر دارد. آنجا مردی از بانک با یک خودکار ایستاده است. خودکار از نقره است. به آنجا بروید.", "هر کس ضمانت شخصی امضا کند، برای این وام با پول شخصی هم مسئول است. با وجود GmbH یا UG هم همین‌طور است.", "آیا باید شخصاً ضامن شوم؟ تا چه مبلغی؟"]
+    "post-ug": ["کوین روی میزش نشسته و پاهایش را تکان می‌دهد. جلویش نامه‌های زیادی است. با او حرف بزنید.", "در UG هر سال یک‌چهارم سود به‌عنوان اندوخته در شرکت می‌ماند. بدون ثبت در دفتر تجاری محافظتی وجود ندارد.", "چقدر باید در اندوخته بگذاریم؟"]
+    "pflichten": ["آقای هاریگ، مشاور مالیاتی، نگران به بالا نگاه می‌کند. فردا ماه کامل است. تا آن موقع همه چیز باید آماده باشد. پیش او بروید.", "GmbH یا UG همیشه ترازنامه و حساب سالانه لازم دارد. مالیات بر درآمد شرکت می‌دهد و در Gewerbesteuer معافیت ندارد.", "حساب سالانه تا کی باید منتشر شود؟"]
+    "post-ag": ["همهٔ سهام‌داران در تالار نشسته‌اند. عمو زکریا جلسه را اداره می‌کند. چشم‌هایش بسته است. با احتیاط بیدارش کنید.", "در AG، Vorstand شرکت را اداره می‌کند. Aufsichtsrat آن را تعیین و کنترل می‌کند. مجمع عمومی دربارهٔ سود سهام و اساسنامه تصمیم می‌گیرد.", "چه کسی مسئول این کار است: Vorstand، Aufsichtsrat یا Hauptversammlung؟"]
+    "pleite": ["همه می‌روند بخوابند. فقط خاله هورتنزیا هنوز نشسته و یک صورت‌حساب را وارونه گرفته است. زود پیش او بروید. به‌زودی هوا روشن می‌شود.", "اگر GmbH یا UG دیگر نتواند پرداخت کند، مدیر باید سریع درخواست ورشکستگی بدهد، حداکثر تا سه هفته. هر کس صبر کند خودش مسئول می‌شود و جرم می‌کند.", "دیگر نمی‌توانیم صورت‌حساب‌ها را بپردازیم. حالا باید چه کار کنم؟"]
+tr:
+  kurz:
+    - "GmbH, UG ve AG sermaye şirketleridir: Borçlardan normalde yalnızca şirketin parası sorumludur, ortakların özel malvarlığı değil."
+    - "GmbH: en az 25.000 euro esas sermaye, noter, ticaret sicili. Tek bir kişi de kurabilir."
+    - "UG (haftungsbeschränkt): “küçük GmbH” – 1 eurodan başlar, ama kârın dörtte biri şirkette kalmak zorundadır."
+    - "AG: hisse senetlerine bölünmüş en az 50.000 euro – büyük şirketler için."
+    - "Şirketin parası sizin özel paranız değildir. Ortaklar, dağıtıma karar verirlerse kârı paylarına göre alır."
+    - "Şirket artık ödeme yapamıyorsa yönetim hızla iflas başvurusu yapmalıdır, en geç 3 hafta içinde."
+  plus:
+    t-juristisch: "Bir GmbH araba alabilir, mahkemeye gidebilir ve vergi ödeyebilir. Evlenemez. Doğum günü ise ticaret siciline yazıldığı gündür."
+    t-buergschaft: "Bankaya sorun: “Kefalet olmadan da olur mu?” Olmazsa: “Üst sınır ile ve yalnızca belirli bir süre için olur mu?” Bazen bir kefalet bankası (Bürgschaftsbank) da yardım eder."
+    t-video: "Ağustos 2022’den beri GmbH veya UG internetten kurulabiliyor. Noterlerin bunun için kendi güvenli sistemi var. Uygun bir kimlik ve akıllı telefon gerekir."
+    t-mini: "UG 2008’den beri var. O zamanlar Almanya’da birçok kişi neredeyse hiç sermaye istemediği için İngiliz “Limited” kuruyordu. UG, Almanya’nın cevabıydı."
+    t-aktie: "Tek bir hisseyle bile genel kurula gidebilirsiniz. Eskiden orada sık sık sosis verilirdi. Bazılarının sırf bunun için hisse aldığı söylenir."
+    t-register: "Burada kendiniz de bakabilirsiniz: Çalışmak istediğim şirket var mı? Ne kadar büyük? Çoğu zaman ücretsizdir ve iş görüşmesinden önce işe yarar."
+  spiel:
+    start: ["Eckzahn Kalesi’nde vampirler yaşıyor. 130 yıldır yalnızca domates suyu içiyorlar ve çok lezzetli. Şimdi onu satmak istiyorlar. Ama kontes borçlardan korkuyor: 612 yaşında olan, belki daha çok uzun süre sorumlu kalır. Bu gece danışman sizsiniz. Lütfen sarımsak getirmeyin."]
+    "angst": ["Salonda kontes bekliyor. Yavaşça gidip geliyor, pelerini dalgalanıyor. Burada rüzgâr yok. Onunla konuşun.", "Sermaye şirketinde borçlardan normalde yalnızca şirketin parası sorumludur. GmbH’yi tek bir kişi de kurabilir.", "Hangi hukuki şekil özel malvarlığımı korur?"]
+    "notarin": ["Sağdaki masada noter evraklarını çıkarıyor. Yanında bir yarasa oturuyor ve okuyabiliyormuş gibi yapıyor. Dr. Haddad’ın yanına gidin.", "GmbH ancak ticaret siciline yazılınca var olur. Daha önce onun adına bir şey sipariş eden kişisel olarak sorumludur.", "Şirket ticaret siciline yazıldı mı?"]
+    "post-gmbh": ["Birkaç hafta sonra: GmbH tescil edildi ve ilk posta geldi. Kontes üç tabut açtı. Yanına gidin.", "GmbH faturalarını, maaşları ve vergilerini kendisi öder. Özel alışverişi ve eksik sermaye payını ortak öder.", "Bu şirketin gideri mi, yoksa özel mi?"]
+    "ball": ["Bahçede Bartosz domateslerin arasında duruyor ve üzgün üzgün kaleye bakıyor. Yanına gidin.", "GmbH’nin parası GmbH’ye aittir. Ortaklar, dağıtıma karar verirlerse kâr alır. Şirkette çalışan maaş alır.", "Kâr dağıtılacak mı, yoksa şirkette mi kalacak?"]
+    "etiketten": ["Milica yolun kenarında duruyor, elinde beş etiket var. Rüzgâr hepsini karıştırdı. Ona yardım edin.", "UG: 1 eurodan başlar. GmbH: en az 25.000 euro. AG: hisse olarak en az 50.000 euro.", "En az ne kadar sermayeye ihtiyacım var?"]
+    "bank": ["Kalenin çok altında Kevin’in bürosu var. Orada bankadan bir adam tükenmez kalemle duruyor. Kalem gümüşten. Oraya gidin.", "Kişisel kefalet imzalayan, bu krediden özel parasıyla da sorumludur. GmbH veya UG olsa bile bu geçerlidir.", "Kişisel olarak kefil olmam gerekiyor mu? Hangi tutara kadar?"]
+    "post-ug": ["Kevin masasının üstünde oturmuş, bacaklarını sallıyor. Önünde bir sürü posta var. Onunla konuşun.", "UG’de her yıl kârın dörtte biri yedek olarak şirkette kalır. Ticaret sicili kaydı olmadan koruma yoktur.", "Yedeğe ne kadar koymamız gerekiyor?"]
+    "pflichten": ["Vergi danışmanı Bay Haarig gergin gergin yukarı bakıyor. Yarın dolunay. O zamana kadar her şey bitmeli. Yanına gidin.", "GmbH veya UG’nin her zaman bilançoya ve yıl sonu hesabına ihtiyacı vardır. Kurumlar vergisi öder ve Gewerbesteuer’de muafiyeti yoktur.", "Yıl sonu hesabı ne zamana kadar yayımlanmalı?"]
+    "post-ag": ["Salonda bütün hissedarlar oturuyor. Toplantıyı Zacharias Amca yönetiyor. Gözleri kapalı. Onu dikkatlice uyandırın.", "AG’de şirketi Vorstand yönetir. Aufsichtsrat onu atar ve denetler. Genel kurul temettüye ve ana sözleşmeye karar verir.", "Bundan kim sorumlu: Vorstand mı, Aufsichtsrat mı, Hauptversammlung mu?"]
+    "pleite": ["Herkes uyumaya gidiyor. Yalnızca Hortensia Teyze hâlâ oturuyor ve bir faturayı ters tutuyor. Çabuk yanına gidin. Birazdan gün doğacak.", "GmbH veya UG artık ödeyemiyorsa yönetim hızla iflas başvurusu yapmalıdır, en geç üç hafta içinde. Bekleyen kendisi sorumlu olur ve suç işler.", "Faturaları artık ödeyemiyoruz. Şimdi ne yapmam gerekiyor?"]
+bg:
+  kurz:
+    - "GmbH, UG и AG са капиталови дружества: за дълговете обикновено отговарят само парите на фирмата, а не личното имущество на съдружниците."
+    - "GmbH: най-малко 25 000 евро капитал, нотариус, търговски регистър. Може да я основе и сам човек."
+    - "UG (haftungsbeschränkt): „малката GmbH“ – от 1 евро, но една четвърт от печалбата трябва да остане във фирмата."
+    - "AG: най-малко 50 000 евро, разделени на акции – за големи фирми."
+    - "Парите на фирмата не са Вашите лични пари. Съдружниците получават печалбата според дяловете си, ако решат да я разпределят."
+    - "Ако фирмата вече не може да плаща, ръководството трябва бързо да подаде молба за несъстоятелност, най-късно до 3 седмици."
+  plus:
+    t-juristisch: "Една GmbH може да купи кола, да отиде в съда и да плаща данъци. Да се ожени не може. А рожденият ѝ ден е денят, в който я вписват в търговския регистър."
+    t-buergschaft: "Попитайте банката: „Може ли и без поръчителство?“ А ако не: „Може ли с максимална сума и само за определено време?“ Понякога помага и гаранционна банка (Bürgschaftsbank)."
+    t-video: "От август 2022 г. GmbH или UG може да се основе онлайн. Нотариусите имат за това своя сигурна система. Нужни са подходяща лична карта и смартфон."
+    t-mini: "UG съществува от 2008 г. Тогава много хора в Германия основаваха английска „Limited“, защото тя не искаше почти никакъв капитал. UG беше немският отговор."
+    t-aktie: "Дори само с една акция можете да отидете на общото събрание. Преди там често имаше наденички. Казват, че някои купували акции само заради това."
+    t-register: "Тук можете и сами да проверите: съществува ли фирмата, в която искам да работя? Колко е голяма? Обикновено е безплатно и помага преди интервю за работа."
+  spiel:
+    start: ["В замъка Екцан живеят вампири. От 130 години пият само доматен сок и той е много вкусен. Сега искат да го продават. Но графинята се страхува от дългове: който е на 612 години, може би ще отговаря още много дълго. Тази нощ консултантът сте Вие. Моля, не носете чесън."]
+    "angst": ["В залата чака графинята. Тя ходи бавно напред-назад и наметалото ѝ се вее. Тук няма вятър. Говорете с нея.", "При капиталовото дружество за дълговете обикновено отговарят само парите на фирмата. GmbH може да основе и сам човек.", "Коя правна форма защитава личното ми имущество?"]
+    "notarin": ["Вдясно на масата нотариусът вади документите си. До нея седи прилеп и се прави, че може да чете. Отидете при д-р Хадад.", "GmbH съществува едва след вписването в търговския регистър. Който преди това поръча нещо от нейно име, отговаря лично.", "Вписана ли е вече фирмата в търговския регистър?"]
+    "post-gmbh": ["Няколко седмици по-късно: GmbH е вписана и първата поща е тук. Графинята е отворила три ковчега. Отидете при нея.", "GmbH сама плаща сметките, заплатите и данъците си. Личните покупки и липсващата вноска плаща съдружничката.", "Това разход на фирмата ли е, или личен?"]
+    "ball": ["В градината Бартош стои между доматите и гледа тъжно към замъка. Отидете при него.", "Парите на GmbH принадлежат на GmbH. Съдружниците получават печалба, ако решат да я разпределят. Който работи във фирмата, получава заплата.", "Печалбата ще се разпредели ли, или остава във фирмата?"]
+    "etiketten": ["Милица стои на пътеката с пет етикета в ръка. Вятърът ги е разбъркал. Помогнете ѝ.", "UG: от 1 евро. GmbH: най-малко 25 000 евро. AG: най-малко 50 000 евро в акции.", "Колко капитал ми трябва най-малко?"]
+    "bank": ["Дълбоко под замъка е кабинетът на Кевин. Там стои мъж от банката с химикалка. Химикалката е от сребро. Отидете там.", "Който подпише лично поръчителство, отговаря за този кредит и с личните си пари. Това важи въпреки GmbH или UG.", "Трябва ли да поръчителствам лично? До каква сума?"]
+    "post-ug": ["Кевин седи на бюрото си и клати крака. Пред него има много поща. Говорете с него.", "При UG всяка година една четвърт от печалбата остава във фирмата като резерв. Без вписване в търговския регистър няма защита.", "Колко трябва да отделим за резерва?"]
+    "pflichten": ["Господин Хаариг, данъчният консултант, гледа нервно нагоре. Утре е пълнолуние. Дотогава всичко трябва да е готово. Отидете при него.", "GmbH или UG винаги има нужда от баланс и годишен отчет. Тя плаща корпоративен данък и няма необлагаема сума при Gewerbesteuer.", "До кога трябва да се публикува годишният отчет?"]
+    "post-ag": ["В залата седят всички акционери. Чичо Захариас води събранието. Очите му са затворени. Събудете го внимателно.", "В AG фирмата се ръководи от Vorstand. Aufsichtsrat го назначава и контролира. Общото събрание решава за дивидента и устава.", "Кой отговаря за това: Vorstand, Aufsichtsrat или Hauptversammlung?"]
+    "pleite": ["Всички отиват да спят. Само леля Хортензия още седи и държи една сметка наопаки. Отидете бързо при нея. Скоро ще съмне.", "Ако GmbH или UG вече не може да плаща, ръководството трябва бързо да подаде молба за несъстоятелност, най-късно до три седмици. Който чака, сам отговаря и извършва престъпление.", "Вече не можем да плащаме сметките. Какво трябва да направя сега?"]
+ro:
+  kurz:
+    - "GmbH, UG și AG sunt societăți de capital: pentru datorii răspund în mod normal doar banii firmei, nu averea privată a asociaților."
+    - "GmbH: capital social de cel puțin 25.000 de euro, notar, registrul comerțului. O poate înființa și o singură persoană."
+    - "UG (haftungsbeschränkt): „mica GmbH” – de la 1 euro, dar un sfert din profit trebuie să rămână în firmă."
+    - "AG: cel puțin 50.000 de euro, împărțiți în acțiuni – pentru firme mari."
+    - "Banii firmei nu sunt banii dumneavoastră privați. Asociații primesc profitul după părțile lor, dacă hotărăsc distribuirea."
+    - "Dacă firma nu mai poate plăti, administratorul trebuie să ceară repede insolvența, cel târziu după 3 săptămâni."
+  plus:
+    t-juristisch: "Un GmbH poate cumpăra o mașină, poate merge la tribunal și poate plăti impozite. Nu se poate căsători. Iar ziua lui de naștere este ziua înscrierii în registrul comerțului."
+    t-buergschaft: "Întrebați banca: „Se poate și fără garanție personală?” Iar dacă nu: „Se poate cu o sumă maximă și doar pentru un timp anume?” Uneori ajută și o bancă de garantare (Bürgschaftsbank)."
+    t-video: "Din august 2022, un GmbH sau un UG se poate înființa online. Notarii au pentru asta un sistem propriu și sigur. Aveți nevoie de un act de identitate potrivit și de un smartphone."
+    t-mini: "UG există din 2008. Pe atunci, mulți oameni din Germania înființau un „Limited” englezesc, pentru că nu cerea aproape deloc capital. UG a fost răspunsul german."
+    t-aktie: "Chiar și cu o singură acțiune puteți merge la adunarea generală. Pe vremuri se dădeau acolo adesea cârnăciori. Se spune că unii cumpărau acțiuni doar pentru asta."
+    t-register: "Aici puteți căuta și singur: există firma la care vreau să lucrez? Cât de mare este? De obicei este gratuit și ajută înainte de interviul de angajare."
+  spiel:
+    start: ["În castelul Eckzahn locuiesc vampiri. De 130 de ani beau doar suc de roșii, și este foarte bun. Acum vor să îl vândă. Dar contesa se teme de datorii: cine are 612 ani poate că va răspunde încă foarte mult timp. În noaptea asta consultanța sunteți dumneavoastră. Vă rugăm să nu aduceți usturoi."]
+    "angst": ["În sală așteaptă contesa. Merge încet încolo și încoace, iar pelerina îi flutură. Aici nu bate vântul. Vorbiți cu ea.", "La o societate de capital, pentru datorii răspund în mod normal doar banii firmei. Un GmbH poate fi înființat și de o singură persoană.", "Ce formă juridică îmi protejează averea privată?"]
+    "notarin": ["La masa din dreapta, notara își scoate hârtiile. Lângă ea stă un liliac și se preface că știe să citească. Mergeți la dr. Haddad.", "GmbH există abia după înscrierea în registrul comerțului. Cine comandă înainte ceva în numele ei răspunde personal.", "Firma este deja înscrisă în registrul comerțului?"]
+    "post-gmbh": ["Câteva săptămâni mai târziu: GmbH este înscrisă, iar prima poștă a sosit. Contesa a deschis trei sicrie. Mergeți la ea.", "GmbH își plătește singură facturile, salariile și impozitele. Cumpărăturile private și aportul lipsă le plătește asociata.", "Este o cheltuială a firmei sau una privată?"]
+    "ball": ["În grădină, Bartosz stă printre roșii și se uită trist spre castel. Mergeți la el.", "Banii GmbH-ului aparțin GmbH-ului. Asociații primesc profit dacă hotărăsc distribuirea. Cine lucrează în firmă primește salariu.", "Profitul se distribuie sau rămâne în firmă?"]
+    "etiketten": ["Milica stă lângă drum cu cinci etichete în mână. Vântul le-a amestecat. Ajutați-o.", "UG: de la 1 euro. GmbH: cel puțin 25.000 de euro. AG: cel puțin 50.000 de euro în acțiuni.", "De cât capital am nevoie cel puțin?"]
+    "bank": ["Adânc sub castel, Kevin își are biroul. Acolo stă un bărbat de la bancă cu un pix. Pixul este din argint. Mergeți acolo.", "Cine semnează o garanție personală răspunde pentru acest credit și cu banii privați. Asta e valabil în ciuda GmbH-ului sau UG-ului.", "Trebuie să garantez personal? Până la ce sumă?"]
+    "post-ug": ["Kevin stă pe birou și își leagănă picioarele. În fața lui e multă poștă. Vorbiți cu el.", "La UG, în fiecare an un sfert din profit rămâne în firmă ca rezervă. Fără înscriere în registrul comerțului nu există protecție.", "Cât trebuie să punem în rezervă?"]
+    "pflichten": ["Domnul Haarig, consultantul fiscal, se uită nervos în sus. Mâine e lună plină. Până atunci totul trebuie să fie gata. Mergeți la el.", "Un GmbH sau un UG are mereu nevoie de bilanț și de situații anuale. Plătește impozit pe profit și nu are sumă scutită la Gewerbesteuer.", "Până când trebuie publicate situațiile anuale?"]
+    "post-ag": ["În sală stau toți acționarii. Unchiul Zacharias conduce adunarea. Are ochii închiși. Treziți-l cu grijă.", "Într-un AG, firma este condusă de Vorstand. Aufsichtsrat îl numește și îl controlează. Adunarea generală hotărăște dividendele și statutul.", "Cine răspunde de asta: Vorstand, Aufsichtsrat sau Hauptversammlung?"]
+    "pleite": ["Toți merg la culcare. Doar mătușa Hortensia mai stă și ține o factură cu susul în jos. Mergeți repede la ea. În curând se luminează.", "Dacă un GmbH sau un UG nu mai poate plăti, administratorul trebuie să ceară repede insolvența, cel târziu după trei săptămâni. Cine așteaptă răspunde personal și comite o infracțiune.", "Nu mai putem plăti facturile. Ce trebuie să fac acum?"]
+pl:
+  kurz:
+    - "GmbH, UG i AG to spółki kapitałowe: za długi odpowiadają zwykle tylko pieniądze firmy, a nie majątek prywatny wspólników."
+    - "GmbH: co najmniej 25 000 euro kapitału zakładowego, notariusz, rejestr handlowy. Może ją założyć także jedna osoba."
+    - "UG (haftungsbeschränkt): „mała GmbH” – od 1 euro, ale jedna czwarta zysku musi zostać w firmie."
+    - "AG: co najmniej 50 000 euro, podzielone na akcje – dla dużych firm."
+    - "Pieniądze firmy to nie są Państwa prywatne pieniądze. Wspólnicy dostają zysk według udziałów, jeśli uchwalą wypłatę."
+    - "Jeśli firma nie może już płacić, zarząd musi szybko złożyć wniosek o upadłość, najpóźniej po 3 tygodniach."
+  plus:
+    t-juristisch: "GmbH może kupić samochód, iść do sądu i płacić podatki. Ożenić się nie może. A urodziny ma w dniu wpisu do rejestru handlowego."
+    t-buergschaft: "Proszę zapytać w banku: „Czy można bez poręczenia?” A jeśli nie: „Czy można z kwotą maksymalną i tylko na określony czas?” Czasem pomaga też bank poręczeń (Bürgschaftsbank)."
+    t-video: "Od sierpnia 2022 roku GmbH albo UG można założyć online. Notariusze mają do tego własny, bezpieczny system. Potrzebny jest odpowiedni dowód i smartfon."
+    t-mini: "UG istnieje od 2008 roku. Wtedy wiele osób w Niemczech zakładało angielską „Limited”, bo nie wymagała prawie żadnego kapitału. UG była niemiecką odpowiedzią."
+    t-aktie: "Nawet z jedną jedyną akcją można iść na walne zgromadzenie. Dawniej często podawano tam kiełbaski. Podobno niektórzy kupowali akcje tylko dlatego."
+    t-register: "Tutaj można też samemu sprawdzić: czy istnieje firma, w której chcę pracować? Jak jest duża? Zwykle nic to nie kosztuje i pomaga przed rozmową o pracę."
+  spiel:
+    start: ["W zamku Eckzahn mieszkają wampiry. Od 130 lat piją już tylko sok pomidorowy, i to bardzo dobry. Teraz chcą go sprzedawać. Ale hrabina boi się długów: kto ma 612 lat, może odpowiadać jeszcze bardzo długo. Tej nocy to Państwo doradzają. Proszę nie przynosić czosnku."]
+    "angst": ["W sali czeka hrabina. Powoli chodzi tam i z powrotem, a jej peleryna powiewa. Tu nie ma wiatru. Proszę z nią porozmawiać.", "W spółce kapitałowej za długi odpowiadają zwykle tylko pieniądze firmy. GmbH może założyć także jedna osoba.", "Jaka forma prawna chroni mój majątek prywatny?"]
+    "notarin": ["Po prawej przy stole notariuszka wyjmuje papiery. Obok siedzi nietoperz i udaje, że umie czytać. Proszę podejść do dr Haddad.", "GmbH istnieje dopiero od wpisu do rejestru handlowego. Kto wcześniej zamawia coś w jej imieniu, odpowiada osobiście.", "Czy firma jest już wpisana do rejestru handlowego?"]
+    "post-gmbh": ["Kilka tygodni później: GmbH jest wpisana i przyszła pierwsza poczta. Hrabina otworzyła trzy trumny. Proszę do niej podejść.", "GmbH sama płaci swoje rachunki, pensje i podatki. Prywatne zakupy i brakujący wkład płaci wspólniczka.", "Czy to wydatek firmy, czy prywatny?"]
+    "ball": ["W ogrodzie wśród pomidorów stoi Bartosz i smutno patrzy na zamek. Proszę do niego podejść.", "Pieniądze GmbH należą do GmbH. Wspólnicy dostają zysk, jeśli uchwalą wypłatę. Kto pracuje w firmie, dostaje pensję.", "Czy zysk zostanie wypłacony, czy zostaje w firmie?"]
+    "etiketten": ["Milica stoi przy ścieżce i trzyma pięć etykiet. Wiatr je pomieszał. Proszę jej pomóc.", "UG: od 1 euro. GmbH: co najmniej 25 000 euro. AG: co najmniej 50 000 euro w akcjach.", "Ile kapitału potrzebuję co najmniej?"]
+    "bank": ["Głęboko pod zamkiem Kevin ma biuro. Stoi tam pan z banku z długopisem. Długopis jest ze srebra. Proszę tam podejść.", "Kto podpisuje osobiste poręczenie, odpowiada za ten kredyt także prywatnie. Tak jest mimo GmbH czy UG.", "Czy muszę osobiście poręczyć? Do jakiej kwoty?"]
+    "post-ug": ["Kevin siedzi na biurku i macha nogami. Przed nim leży dużo poczty. Proszę z nim porozmawiać.", "W UG co roku jedna czwarta zysku zostaje w firmie jako rezerwa. Bez wpisu do rejestru handlowego nie ma ochrony.", "Ile musimy odłożyć na rezerwę?"]
+    "pflichten": ["Pan Haarig, doradca podatkowy, nerwowo patrzy w górę. Jutro pełnia. Do tego czasu wszystko musi być gotowe. Proszę do niego podejść.", "GmbH albo UG zawsze potrzebuje bilansu i sprawozdania rocznego. Płaci podatek dochodowy od spółek i nie ma kwoty wolnej w Gewerbesteuer.", "Do kiedy trzeba opublikować sprawozdanie roczne?"]
+    "post-ag": ["W sali siedzą wszyscy akcjonariusze. Zebranie prowadzi wujek Zacharias. Ma zamknięte oczy. Proszę go ostrożnie obudzić.", "W AG firmą kieruje Vorstand. Aufsichtsrat go powołuje i kontroluje. Walne zgromadzenie decyduje o dywidendzie i statucie.", "Kto za to odpowiada: Vorstand, Aufsichtsrat czy Hauptversammlung?"]
+    "pleite": ["Wszyscy idą spać. Tylko ciocia Hortensia jeszcze siedzi i trzyma rachunek do góry nogami. Proszę szybko do niej podejść. Zaraz zrobi się jasno.", "Jeśli GmbH lub UG nie może już płacić, zarząd musi szybko złożyć wniosek o upadłość, najpóźniej po trzech tygodniach. Kto czeka, sam odpowiada i popełnia przestępstwo.", "Nie możemy już płacić rachunków. Co muszę teraz zrobić?"]
+ku:
+  kurz:
+    - "GmbH, UG û AG şîrketên sermayeyê ne: ji bo deynan bi gelemperî tenê pereyê şîrketê berpirsiyar e, ne malê taybet ê hevparan."
+    - "GmbH: herî kêm 25.000 euro sermaye, noter, tomara bazirganiyê. Kesek bi tenê jî dikare wê damezrîne."
+    - "UG (haftungsbeschränkt): “GmbH-ya biçûk” – ji 1 euro dest pê dike, lê divê çaryeka qezencê di şîrketê de bimîne."
+    - "AG: herî kêm 50.000 euro, li hîseyan parvekirî – ji bo şîrketên mezin."
+    - "Pereyê şîrketê ne pereyê we yê taybet e. Hevpar qezencê li gorî para xwe digirin, eger biryara belavkirinê bidin."
+    - "Eger şîrket êdî nikaribe bide, divê rêveberî zû serlêdana îflasê bike, herî dereng piştî 3 hefteyan."
+  plus:
+    t-juristisch: "GmbH dikare erebeyekê bikire, here dadgehê û bacê bide. Nikare bizewice. Û rojbûna wê ew roj e ku di tomara bazirganiyê de tê nivîsandin."
+    t-buergschaft: "Ji bankê bipirsin: “Bê kefalet jî dibe?” Û eger na: “Bi sînorê herî zêde û tenê ji bo demekê dibe?” Carinan bankeke kefaletê (Bürgschaftsbank) jî alîkariyê dike."
+    t-video: "Ji Tebaxa 2022 ve mirov dikare GmbH an UG online damezrîne. Ji bo vê noter sîstemeke xwe ya ewle heye. Nasnameyeke guncan û smartphone lazim in."
+    t-mini: "UG ji 2008 ve heye. Wê demê gelek kesan li Almanyayê “Limited” a Îngilîzî damezrandin, ji ber ku hema bêje sermaye nedixwest. UG bersiva Almanyayê bû."
+    t-aktie: "Hûn bi hîseyekê tenê jî dikarin herin civîna giştî. Berê li wir pir caran sosîs hebûn. Dibêjin hin kesan tenê ji ber vê hîse kirîne."
+    t-register: "Hûn dikarin li vir bi xwe jî binêrin: Şîrketa ku ez dixwazim lê bixebitim heye? Çiqas mezin e? Pir caran belaş e û berî hevpeyvîna kar alîkar e."
+  spiel:
+    start: ["Li keleha Eckzahn vampîr dijîn. Ev 130 sal in tenê ava bacanan vedixwin, û pir xweş e. Niha dixwazin wê bifiroşin. Lê kontes ji deynan ditirse: kesê 612 salî belkî hê gelek dirêj berpirsiyar bimîne. Îşev şêwirmend hûn in. Ji kerema xwe sîr neynin."]
+    "angst": ["Li salonê kontes li bendê ye. Hêdî diçe û tê, û pelerîna wê difire. Li vir ba tune ye. Pê re biaxivin.", "Di şîrketa sermayeyê de ji bo deynan bi gelemperî tenê pereyê şîrketê berpirsiyar e. GmbH-yê kesek bi tenê jî dikare damezrîne.", "Kîjan forma hiqûqî malê min ê taybet diparêze?"]
+    "notarin": ["Li aliyê rastê, li ber maseyê noter kaxezên xwe derdixe. Li kêleka wê şevşevokek rûniştiye û wisa dike wek ku dikare bixwîne. Herin cem Dr. Haddad.", "GmbH tenê bi tomarkirina di tomara bazirganiyê de çêdibe. Kesê ku berê bi navê wê tiştekî bixwaze, bi xwe berpirsiyar e.", "Şîrket di tomara bazirganiyê de hatiye nivîsandin?"]
+    "post-gmbh": ["Çend hefte şûnda: GmbH hatiye tomarkirin û posteya yekem hatiye. Kontesê sê tabût vekirine. Herin cem wê.", "GmbH fatûre, meaş û bacên xwe bi xwe dide. Kirînên taybet û para kêm hevpar dide.", "Ev lêçûna şîrketê ye an taybet e?"]
+    "ball": ["Li baxçe Bartosz di nav bacanan de radiweste û bi xemgînî li kelehê dinêre. Herin cem wî.", "Pereyê GmbH-yê yê GmbH-yê ye. Hevpar qezencê digirin, eger biryara belavkirinê bidin. Kesê ku di şîrketê de dixebite meaş digire.", "Qezenc tê belavkirin an di şîrketê de dimîne?"]
+    "etiketten": ["Milica li ber rê radiweste û pênc etîket di destê wê de ne. Bayê ew tevlihev kirine. Alîkariya wê bikin.", "UG: ji 1 euro. GmbH: herî kêm 25.000 euro. AG: herî kêm 50.000 euro bi hîseyan.", "Herî kêm çiqas sermaye ji min re lazim e?"]
+    "bank": ["Li binê kelehê ofîsa Kevin heye. Li wir zilamekî bankê bi pênûsekê radiweste. Pênûs ji zîv e. Herin wir.", "Kesê ku kefaleta taybet îmze bike, ji bo vê krediyê bi pereyê xwe jî berpirsiyar e. Tevî GmbH an UG jî wisa ye.", "Divê ez bi xwe bibim kefîl? Heta kîjan mîqdarî?"]
+    "post-ug": ["Kevin li ser maseya xwe rûniştiye û lingên xwe dihejîne. Li ber wî gelek poste heye. Pê re biaxivin.", "Di UG de her sal çaryeka qezencê wek yedek di şîrketê de dimîne. Bê tomarkirina di tomara bazirganiyê de parastin tune ye.", "Divê em çiqas bixin yedekê?"]
+    "pflichten": ["Birêz Haarig, şêwirmendê bacê, bi fikar li jor dinêre. Sibê hîv tije ye. Heta wê demê divê her tişt qediya be. Herin cem wî.", "Ji GmbH an UG re her tim bilanço û hesabê salane lazim e. Ew baca şîrketan dide û di Gewerbesteuer de beşa bêbac tune ye.", "Divê hesabê salane heta kengî bê weşandin?"]
+    "post-ag": ["Li salonê hemû hîsedar rûniştine. Apo Zacharias civînê birêve dibe. Çavên wî girtî ne. Wî bi baldarî şiyar bikin.", "Di AG de Vorstand şîrketê birêve dibe. Aufsichtsrat wî destnîşan û kontrol dike. Civîna giştî li ser qezenca hîseyan û destûrnameyê biryar dide.", "Kî ji vê berpirsiyar e: Vorstand, Aufsichtsrat an Hauptversammlung?"]
+    "pleite": ["Hemû diçin razên. Tenê xaltîka Hortensia hê rûniştiye û fatûreyekê berevajî digire. Zû herin cem wê. Nêzîk e roj derkeve.", "Eger GmbH an UG êdî nikaribe bide, divê rêveberî zû serlêdana îflasê bike, herî dereng piştî sê hefteyan. Kesê ku bisekine bi xwe berpirsiyar dibe û sûc dike.", "Em êdî nikarin fatûreyan bidin. Niha divê ez çi bikim?"]

@@ -17,7 +17,7 @@
           "correct": false
         }
       ],
-      "explanation": "Das Privatvermögen der Gesellschafter ist normalerweise geschützt.",
+      "explanation": "Bei GmbH und UG haftet normalerweise nur die Firma mit ihrem Vermögen. Wie viel Schulden sie macht, ist nicht begrenzt.",
       "sources": [
         {
           "title": "§ 13 GmbHG",
@@ -26,27 +26,23 @@
       ]
     },
     {
-      "question": "Wie hoch ist das Stammkapital einer GmbH mindestens?",
+      "question": "Wie viel Geld muss bei einer normalen GmbH mindestens auf dem Konto sein, bevor sie eingetragen wird?",
       "answers": [
         {
-          "text": "25.000 Euro",
+          "text": "12.500 Euro",
           "correct": true
+        },
+        {
+          "text": "25.000 Euro",
+          "correct": false
         },
         {
           "text": "1 Euro",
           "correct": false
-        },
-        {
-          "text": "50.000 Euro",
-          "correct": false
         }
       ],
-      "explanation": "Vor der Eintragung müssen mindestens 12.500 Euro eingezahlt sein.",
+      "explanation": "Das Stammkapital ist 25.000 Euro. Vor der Eintragung genügt die Hälfte. Den Rest schulden die Gesellschafter der Firma.",
       "sources": [
-        {
-          "title": "§ 5 GmbHG",
-          "url": "https://www.gesetze-im-internet.de/gmbhg/__5.html"
-        },
         {
           "title": "§ 7 GmbHG",
           "url": "https://www.gesetze-im-internet.de/gmbhg/__7.html"
@@ -54,127 +50,127 @@
       ]
     },
     {
-      "question": "Wer muss den Gesellschaftsvertrag einer GmbH beurkunden?",
+      "question": "Kann eine Person allein eine GmbH gründen?",
       "answers": [
         {
-          "text": "Ein Notar",
+          "text": "Ja, eine Person genügt",
           "correct": true
         },
         {
-          "text": "Das Finanzamt",
+          "text": "Nein, man braucht mindestens zwei",
           "correct": false
         },
         {
-          "text": "Die Bank",
+          "text": "Ja, aber dann haftet sie privat",
           "correct": false
         }
       ],
-      "explanation": "Für einfache Fälle gibt es ein Musterprotokoll, auch online per Video.",
+      "explanation": "Eine GmbH kann auch eine einzige Person gründen. Auch dann haftet nur das Geld der Firma.",
       "sources": [
         {
-          "title": "§ 2 GmbHG",
-          "url": "https://www.gesetze-im-internet.de/gmbhg/__2.html"
+          "title": "§ 1 GmbHG",
+          "url": "https://www.gesetze-im-internet.de/gmbhg/__1.html"
         }
       ]
     },
     {
-      "question": "Ab wie viel Kapital kann man eine UG gründen?",
+      "question": "Lina war heute beim Notar. Am Nachmittag kauft sie im Namen der neuen GmbH einen Kühlschrank. Der Eintrag im Handelsregister fehlt noch. Wer haftet?",
       "answers": [
         {
-          "text": "Ab 1 Euro",
+          "text": "Lina persönlich",
           "correct": true
         },
         {
-          "text": "Ab 12.500 Euro",
+          "text": "Die GmbH",
           "correct": false
         },
         {
-          "text": "Ab 100.000 Euro",
+          "text": "Der Notar",
           "correct": false
         }
       ],
-      "explanation": "Man muss den ganzen Betrag als Geld einzahlen, zum Beispiel mit einer Überweisung auf das Firmenkonto.",
+      "explanation": "Die GmbH gibt es erst mit dem Eintrag. Wer vorher in ihrem Namen handelt, haftet persönlich.",
       "sources": [
         {
-          "title": "§ 5a GmbHG – UG",
+          "title": "§ 11 GmbHG",
+          "url": "https://www.gesetze-im-internet.de/gmbhg/__11.html"
+        }
+      ]
+    },
+    {
+      "question": "Eine UG macht in ihrem ersten Jahr 4.000 Euro Gewinn. Wie viel muss sie als Rücklage behalten?",
+      "answers": [
+        {
+          "text": "1.000 Euro",
+          "correct": true
+        },
+        {
+          "text": "400 Euro",
+          "correct": false
+        },
+        {
+          "text": "4.000 Euro",
+          "correct": false
+        }
+      ],
+      "explanation": "Ein Viertel vom Gewinn bleibt in der Firma, bis das Kapital 25.000 Euro erreicht.",
+      "sources": [
+        {
+          "title": "§ 5a GmbHG",
           "url": "https://www.gesetze-im-internet.de/gmbhg/__5a.html"
         }
       ]
     },
     {
-      "question": "Wie viel vom Jahresgewinn muss die UG behalten?",
+      "question": "Karim hat eine UG und will ein altes Auto als Stammkapital einbringen. Geht das?",
       "answers": [
         {
-          "text": "25 Prozent",
+          "text": "Nein, bei der UG zählt nur eingezahltes Geld",
           "correct": true
         },
         {
-          "text": "10 Prozent",
+          "text": "Ja, wenn der Notar das Auto gesehen hat",
           "correct": false
         },
         {
-          "text": "100 Prozent",
+          "text": "Ja, aber es zählt nur halb so viel",
           "correct": false
         }
       ],
-      "explanation": "Die Rücklage bleibt, bis das Kapital 25.000 Euro erreicht.",
+      "explanation": "Bei der UG sind Sachen als Einlage nicht erlaubt. Bei der GmbH ist das möglich.",
       "sources": [
         {
-          "title": "§ 5a GmbHG – UG",
+          "title": "§ 5a GmbHG",
           "url": "https://www.gesetze-im-internet.de/gmbhg/__5a.html"
         }
       ]
     },
     {
-      "question": "Wie hoch ist das Grundkapital einer AG mindestens?",
+      "question": "Die Geschäftsführerin einer GmbH hat für den Kredit der Firma persönlich gebürgt. Die GmbH kann nicht mehr zahlen. Was gilt?",
       "answers": [
         {
-          "text": "50.000 Euro",
+          "text": "Die Bank darf das Geld auch von ihr privat verlangen",
           "correct": true
         },
         {
-          "text": "25.000 Euro",
+          "text": "Die Bank bekommt nichts, denn die Haftung ist beschränkt",
           "correct": false
         },
         {
-          "text": "500 Euro",
+          "text": "Die anderen Gesellschafter müssen den Kredit teilen",
           "correct": false
         }
       ],
-      "explanation": "Das Grundkapital ist in Aktien aufgeteilt.",
+      "explanation": "Mit der Bürgschaft hat sie versprochen, für die Firma zu zahlen. Darum hilft die beschränkte Haftung hier nicht.",
       "sources": [
         {
-          "title": "§ 7 AktG",
-          "url": "https://www.gesetze-im-internet.de/aktg/__7.html"
+          "title": "§ 765 BGB",
+          "url": "https://www.gesetze-im-internet.de/bgb/__765.html"
         }
       ]
     },
     {
-      "question": "Wer entscheidet in der AG über die Dividende?",
-      "answers": [
-        {
-          "text": "Die Hauptversammlung",
-          "correct": true
-        },
-        {
-          "text": "Der Vorstand",
-          "correct": false
-        },
-        {
-          "text": "Der Aufsichtsrat",
-          "correct": false
-        }
-      ],
-      "explanation": "Die Aktionäre bekommen die Dividende nach der Zahl ihrer Aktien.",
-      "sources": [
-        {
-          "title": "§ 174 AktG",
-          "url": "https://www.gesetze-im-internet.de/aktg/__174.html"
-        }
-      ]
-    },
-    {
-      "question": "Eine GmbH schüttet 50.000 Euro aus. Wie viel bekommt, wer 40 Prozent hält?",
+      "question": "Eine GmbH schüttet 50.000 Euro aus. Der Vertrag regelt nichts Besonderes. Wie viel bekommt eine Person mit 40 Prozent Anteil vor Steuern?",
       "answers": [
         {
           "text": "20.000 Euro",
@@ -189,7 +185,7 @@
           "correct": false
         }
       ],
-      "explanation": "Ohne andere Regel im Vertrag zählt das Verhältnis der Geschäftsanteile.",
+      "explanation": "Der Gewinn wird nach den Anteilen verteilt: 40 Prozent von 50.000 Euro sind 20.000 Euro.",
       "sources": [
         {
           "title": "§ 29 GmbHG",
@@ -198,50 +194,50 @@
       ]
     },
     {
-      "question": "Welche Steuer zahlt eine GmbH auf ihren Gewinn?",
+      "question": "Wer bestimmt in einer AG, wer im Vorstand sitzt?",
       "answers": [
         {
-          "text": "Körperschaftsteuer",
+          "text": "Der Aufsichtsrat",
           "correct": true
         },
         {
-          "text": "Einkommensteuer",
+          "text": "Die Hauptversammlung",
           "correct": false
         },
         {
-          "text": "Kapitalertragsteuer",
+          "text": "Der alte Vorstand",
           "correct": false
         }
       ],
-      "explanation": "Sie beträgt 15 Prozent und sinkt bis 2032 auf 10 Prozent.",
+      "explanation": "Die Aktionäre wählen den Aufsichtsrat. Der Aufsichtsrat bestellt den Vorstand und kontrolliert ihn.",
       "sources": [
         {
-          "title": "§ 23 KStG",
-          "url": "https://www.gesetze-im-internet.de/kstg_1977/__23.html"
+          "title": "§ 84 AktG",
+          "url": "https://www.gesetze-im-internet.de/aktg/__84.html"
         }
       ]
     },
     {
-      "question": "Wo muss eine GmbH ihren Jahresabschluss veröffentlichen?",
+      "question": "Eine GmbH kann ihre Rechnungen nicht mehr bezahlen. Bis wann muss die Geschäftsführung spätestens Insolvenz beantragen?",
       "answers": [
         {
-          "text": "Im Unternehmensregister",
+          "text": "Nach 3 Wochen",
           "correct": true
         },
         {
-          "text": "Im Grundbuch",
+          "text": "Nach 6 Monaten",
           "correct": false
         },
         {
-          "text": "Beim Gewerbeamt",
+          "text": "Am Ende des Geschäftsjahres",
           "correct": false
         }
       ],
-      "explanation": "Spätestens 12 Monate nach Ende des Geschäftsjahres.",
+      "explanation": "Sie muss sofort handeln, spätestens nach drei Wochen. Wer zu lange wartet, macht sich strafbar.",
       "sources": [
         {
-          "title": "§ 325 HGB",
-          "url": "https://www.gesetze-im-internet.de/hgb/__325.html"
+          "title": "§ 15a InsO",
+          "url": "https://www.gesetze-im-internet.de/inso/__15a.html"
         }
       ]
     }

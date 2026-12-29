@@ -104,7 +104,7 @@ class SyntheticSite:
         # minimal assets the layout may reference
         for name in ("style.css", "tor.js", "kern.js", "hinweis.js", "animation.js", "quiz.js", "lektion.js",
                      "vorlesen.js", "stand.js", "suche.js", "uebung.js", "kopieren.js", "abschnitte.js", "karten.js",
-                     "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer-programm.js", "abenteuer-graben.js", "abenteuer-regie.js", "abenteuer-abrechnen.js", "abenteuer-kasse.js", "abenteuer-schicht.js", "abenteuer-pfiff.js", "abenteuer-sitzung.js", "abenteuer-tarif.js", "abenteuer-kochen.js", "abenteuer-freigeben.js", "abenteuer-wunsch.js", "abenteuer-schwaerzen.js", "abenteuer-schneidern.js", "abenteuer-laufzettel.js", "abenteuer-mischpult.js", "abenteuer-brief.js", "abenteuer-bruecke.js", "abenteuer.js", "uhr.js", "worttipps.js", "englisch.js"):
+                     "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer-programm.js", "abenteuer-graben.js", "abenteuer-regie.js", "abenteuer-abrechnen.js", "abenteuer-kasse.js", "abenteuer-schicht.js", "abenteuer-pfiff.js", "abenteuer-sitzung.js", "abenteuer-tarif.js", "abenteuer-kochen.js", "abenteuer-freigeben.js", "abenteuer-wunsch.js", "abenteuer-schwaerzen.js", "abenteuer-schneidern.js", "abenteuer-laufzettel.js", "abenteuer-mischpult.js", "abenteuer-gruft.js", "abenteuer-brief.js", "abenteuer-bruecke.js", "abenteuer.js", "uhr.js", "worttipps.js", "englisch.js"):
             write(self.site / "assets" / name, "/* test */\n")
         write(self.site / "themen.yaml", "- Arbeit & Geld\n- Arbeitsrecht\n- Selbstständigkeit\n")
         write(self.site / "betreiber.yaml",
@@ -1069,6 +1069,27 @@ karten:
         self.site.cleanup()
         for anders in (dict(kulisse="mond"), dict(gaeste=[gast("ida", "chef"), *runde["gaeste"][1:]]), dict(gaeste=[gast("ida", "lesen")] * 4), dict(gaeste=[gast(w, "lesen") for w in team]),
                        dict(zurueck={**zurueck, "versionen": [dict(v, gut=True) for v in zurueck["versionen"]]})):
+            self.spiel(szenen=[self.SPIEL["szenen"][0], {**runde, **anders}], team=team)
+            r = self.site.build(False)
+            self.assertNotEqual(r.returncode, 0, anders)
+            self.assertIn("runde", r.stderr + r.stdout)
+            self.site.cleanup()
+
+    def test_72_game_with_three_coffins(self):
+        fall = lambda wer, fach: dict(wer=wer, fach=fach, was=f"Rechnung von {wer}", sagt="Bitte.", darum="Darum.")
+        rechnung = dict(frage="Wie viel?", wege=["6.000 Euro", "8.000 Euro", "2.000 Euro"], darum="Ein Viertel bleibt.")
+        runde = dict(id="runde", art="gruft", bei="uwe", uhr="23:00", auftrag="Los.", text="Hm.", tipp="Tipp", merke="Merke", satz="Satz", frage="Wer zahlt?", wirkung=["a", "b", "c"], kulisse="saal",
+                     auftakt="Post!", faecher=["Firma", "Privat", "Niemand"], zettel=["Eingetragen."], faelle=[fall("ida", 0), fall("tom", 1), fall("ida", 2), fall("tom", 0), fall("ida", 1)], rechnung=rechnung, fertig="Aus.")
+        team = {w: dict(name=w.title(), rolle="Burg", aussehen=self.SPIEL["helden"][0]["aussehen"]) for w in ("ida", "tom")} | {"fee": dict(name="Fee", rolle="Post", aussehen={"wesen": "fledermaus"})}
+        self.spiel(szenen=[self.SPIEL["szenen"][0], runde], team=team)
+        self.site.build(True)
+        html = self.seite("artikel/demo-artikel")
+        self.assertIn("abenteuer-gruft.js", html)
+        for t in ("Rechnung von tom (Tom): Privat.", "Wie viel? – 6.000 Euro"):
+            self.assertIn(t, html[html.index("ab-textfassung"):])
+        self.site.cleanup()
+        for anders in (dict(kulisse="mond"), dict(faecher=["Firma", "Firma", "Niemand"]), dict(faelle=[fall("ida", 0)] * 5), dict(faelle=[fall("ida", 3), *runde["faelle"][1:]]),
+                       dict(faelle=[fall("fee", 0), *runde["faelle"][1:]]), dict(rechnung={**rechnung, "wege": ["6.000 Euro"]})):
             self.spiel(szenen=[self.SPIEL["szenen"][0], {**runde, **anders}], team=team)
             r = self.site.build(False)
             self.assertNotEqual(r.returncode, 0, anders)
