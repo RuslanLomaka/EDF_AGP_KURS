@@ -1,0 +1,180 @@
+# Worksheet and test of the lesson "Betriebsrat"; format: CLAUDE.md, "Worksheets and tests".
+blatt:
+  titel: "Wahl in der Spielzeugwerkstatt"
+  auftakt: "Das Team wählt einen Betriebsrat. Helfen Sie dabei und finden Sie das **Lösungswort**."
+  wissen:
+    - ["Jede große Firma muss einen Betriebsrat haben.", nein]
+    - ["Der Betriebsrat ist auch für mich da, wenn ich in keiner Gewerkschaft bin.", ja]
+    - ["Mitglieder im Betriebsrat bekommen dafür mehr Lohn.", nein]
+    - ["Ich brauche einen deutschen Pass, um zu wählen.", nein]
+    - ["Vor jeder Kündigung muss der Chef den Betriebsrat anhören.", ja]
+    - ["Azubis mit 17 Jahren dürfen wählen.", ja]
+    - ["Der Betriebsrat darf zum Streik aufrufen.", nein]
+    - ["Ich darf in der Arbeitszeit zum Betriebsrat gehen.", ja]
+  rechnen:
+    titel: "Zählen und rechnen Sie."
+    beispiel: {person: elif, text: "6 Leute stimmen ab. Für ein Ja braucht man mehr als die Hälfte: **4 Stimmen**.", leiste: ["6 Leute", "Hälfte: 3", "+ 1", "=", "4 Stimmen"]}
+    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    plaetze:
+      - person: nkechi
+        text: "**{}** Leute stimmen ab. Für ein Ja braucht man: ____"
+        varianten:
+          - ["7", "4 Stimmen", "3 Stimmen", "7 Stimmen"]
+          - ["8", "5 Stimmen", "4 Stimmen", "8 Stimmen"]
+          - ["11", "6 Stimmen", "5 Stimmen", "11 Stimmen"]
+          - ["5", "3 Stimmen", "2 Stimmen", "5 Stimmen"]
+          - ["12", "7 Stimmen", "6 Stimmen", "12 Stimmen"]
+      - person: tadeusz
+        text: "Der Chef will kündigen und sagt es am **{}** dem Betriebsrat. Der hat eine Woche Zeit, bis: ____"
+        varianten:
+          - ["Dienstag, 2. März", "9. März", "5. März", "2. April"]
+          - ["Montag, 10. Mai", "17. Mai", "13. Mai", "10. Juni"]
+          - ["Donnerstag, 26. August", "2. September", "29. August", "26. September"]
+          - ["Mittwoch, 14. April", "21. April", "17. April", "14. Mai"]
+          - ["Freitag, 25. Juni", "2. Juli", "28. Juni", "25. Juli"]
+      - person: bogdan
+        text: "Er war im Betriebsrat bis **{}**. Sein Schutz vor Kündigung geht noch bis: ____"
+        tipp: "Tipp: Der Schutz geht 1 Jahr weiter."
+        varianten:
+          - ["Mai 2030", "Mai 2031", "Mai 2034", "Juni 2030"]
+          - ["April 2027", "April 2028", "April 2031", "Mai 2027"]
+          - ["März 2030", "März 2031", "März 2034", "April 2030"]
+          - ["Oktober 2028", "Oktober 2029", "Oktober 2032", "November 2028"]
+          - ["Januar 2029", "Januar 2030", "Januar 2033", "Februar 2029"]
+  wahl:
+    titel: "Wer darf was bei der Wahl?"
+    anleitung: "Wählen heißt: eine Stimme abgeben. Kreuzen Sie an."
+    optionen: ["darf nichts davon", "darf nur wählen", "darf wählen und gewählt werden"]
+    plaetze:
+      - person: finn
+        varianten:
+          - {text: "Er ist 17 und seit einem Jahr Azubi hier.", richtig: 1, warum: "Wählen ab 16, gewählt werden erst ab 18."}
+          - {text: "Er ist 19 und seit zwei Jahren Azubi hier.", richtig: 2, warum: "Er ist über 18 und länger als 6 Monate da."}
+          - {text: "Er ist 15 und macht hier ein Praktikum für die Schule.", richtig: 0, warum: "Wählen darf man erst ab 16."}
+          - {text: "Er ist 16 und hat letzten Monat die Ausbildung angefangen.", richtig: 1, warum: "Mit 16 darf er schon wählen."}
+          - {text: "Er ist 20 und arbeitet seit drei Jahren hier.", richtig: 2, warum: "Alter und Zeit stimmen."}
+      - person: olli
+        varianten:
+          - {text: "Er ist 45 und arbeitet seit 9 Jahren in Teilzeit hier.", richtig: 2, warum: "Teilzeit zählt genauso."}
+          - {text: "Er ist 30 und hat vor 2 Monaten hier angefangen.", richtig: 1, warum: "Gewählt werden kann man erst nach 6 Monaten."}
+          - {text: "Er ist 52, hat keinen deutschen Pass und ist seit 4 Jahren hier.", richtig: 2, warum: "Der Pass spielt keine Rolle."}
+          - {text: "Er ist Leiharbeiter und nur für 3 Wochen hier.", richtig: 0, warum: "Leiharbeiter wählen erst mit, wenn sie länger als 3 Monate eingesetzt sind."}
+          - {text: "Er ist 28 und seit 5 Monaten hier.", richtig: 1, warum: "Es fehlt noch ein Monat."}
+      - person: winterbart
+        varianten:
+          - {text: "Ihm gehört die Firma. Er ist der Arbeitgeber.", richtig: 0, warum: "Der Betriebsrat vertritt die Beschäftigten."}
+          - {text: "Sein Fahrer (61) ist seit 20 Jahren hier.", richtig: 2, warum: "Nach oben gibt es kein Höchstalter."}
+          - {text: "Seine neue Kollegin im Büro (40) ist seit 1 Woche hier.", richtig: 1, warum: "Wählen darf sie sofort."}
+          - {text: "Seine Kundin (35) kauft hier jede Woche ein.", richtig: 0, warum: "Sie arbeitet nicht im Betrieb."}
+          - {text: "Seine Köchin (24) ist seit 3 Monaten hier.", richtig: 1, warum: "Gewählt werden kann sie erst nach 6 Monaten."}
+  suche:
+    - ["Sie stimmen ab. Wer gewinnt?", was, MEHRHEIT]
+    - ["Wer spricht für den ganzen Betriebsrat?", was, VORSITZENDE]
+    - ["In dieser Zeit können alle mit Fragen kommen.", aufgaben, SPRECHSTUNDE]
+    - ["Chef und Betriebsrat streiten. Wer entscheidet?", rechte, EINIGUNGSSTELLE]
+    - ["Wie heißt das stärkste Recht?", rechte, MITBESTIMMUNG]
+    - ["Wer bereitet die Wahl vor?", pflicht, WAHLVORSTAND]
+    - ["Man arbeitet für andere und bekommt kein extra Geld dafür.", mitglieder, EHRENAMT]
+    - ["Geheimes darf man nicht weitererzählen. Wie heißt das?", mitglieder, SCHWEIGEPFLICHT]
+    - ["Wer verhandelt für seine Mitglieder über Tarifverträge?", unterschiede, GEWERKSCHAFT]
+    - ["Wie heißt der „Betriebsrat“ in einem Amt?", unterschiede, PERSONALRAT]
+  woerter: [SCHLITTEN, SPIELZEUG, GESCHENKE, WERKSTATT, WELTKARTE]
+  spiel: "Nach dem Fest"
+  spickzettel:
+    - ["Betriebsrat möglich ab", 5, "Beschäftigten"]
+    - ["Wählen darf man ab", 16, "Jahren"]
+    - ["Gewählt werden: ab 18 und nach", 6, "Monaten"]
+    - ["Eine Amtszeit dauert", 4, "Jahre"]
+    - ["Er antwortet auf eine Kündigung in", 1, "Woche"]
+raetsel:
+  - ["Man gibt eine Stimme ab.", WAHL]
+  - ["Mehrere Menschen arbeiten zusammen.", TEAM]
+  - ["Er leitet die Firma.", CHEF]
+  - ["Kinder spielen damit.", PUPPE]
+  - ["Es fällt im Winter vom Himmel.", SCHNEE]
+  - ["Der erste Monat im Jahr", JANUAR]
+  - ["Sie spielen und lernen noch.", KINDER]
+  - ["Geld für die Arbeit", LOHN]
+  - ["Baum für Weihnachten", TANNE]
+  - ["Zeit zum Ausruhen", PAUSE]
+  - ["Man arbeitet früh, spät oder in der Nacht.", SCHICHT]
+  - ["Das sagt man, wenn man eine Lösung hat: Ich habe eine …", IDEE]
+test:
+  abc:
+    - - ["Ein Betrieb hat 30 Beschäftigte. Wie viele Mitglieder hat der Betriebsrat?", "3", "1", "5", "21 bis 50: drei Mitglieder."]
+      - ["Ein Betrieb hat 12 Beschäftigte. Wie viele Mitglieder hat der Betriebsrat?", "1", "3", "5", "5 bis 20: ein Mitglied."]
+      - ["Ein Betrieb hat 80 Beschäftigte. Wie viele Mitglieder hat der Betriebsrat?", "5", "3", "7", "51 bis 100: fünf Mitglieder."]
+      - ["Ein Betrieb hat 150 Beschäftigte. Wie viele Mitglieder hat der Betriebsrat?", "7", "5", "9", "101 bis 200: sieben Mitglieder."]
+      - ["Ein Betrieb hat 300 Beschäftigte. Wie viele Mitglieder hat der Betriebsrat?", "9", "7", "11", "201 bis 400: neun Mitglieder."]
+    - - ["Der Chef will neue Schichten. Der Betriebsrat sagt Nein. Was gilt?", "Der Chef muss verhandeln.", "Der Chef entscheidet sofort ganz allein.", "Alle arbeiten sofort nachts.", "Bei der Arbeitszeit bestimmt der Betriebsrat mit."]
+      - ["Der Chef möchte Kameras aufhängen, die das Team überwachen. Was braucht er?", "ein Ja vom Betriebsrat", "ein Ja von der Polizei in der Stadt", "nur gute Kameras", "Das ist Mitbestimmung."]
+      - ["Chef und Betriebsrat können sich über den Urlaubsplan nicht einigen. Wer entscheidet?", "die Einigungsstelle", "der Chef allein", "die Krankenkasse", "Dort sitzen gleich viele Personen von beiden Seiten."]
+      - ["Der Betriebsrat schlägt einen Deutschkurs vor. Wer entscheidet am Ende?", "der Arbeitgeber", "der Betriebsrat ganz allein", "die Volkshochschule", "Hier darf er vorschlagen, aber nicht entscheiden."]
+      - ["Die Firma plant eine neue Halle. Was muss der Chef tun?", "den Betriebsrat informieren", "die Halle allein bauen und dann einladen", "nichts sagen", "Rechtzeitig und mit Unterlagen."]
+    - - ["Eine Kündigung kommt, aber niemand hat den Betriebsrat gefragt. Was gilt?", "Sie ist unwirksam.", "Sie gilt trotzdem immer.", "Sie gilt erst nach einem Jahr.", "Klagen muss man trotzdem in 3 Wochen."]
+      - ["Der Betriebsrat sagt eine Woche lang nichts zu einer Kündigung. Was bedeutet das?", "Er hat zugestimmt.", "Er hat Nein gesagt.", "Er fragt das Gericht.", "Schweigen zählt wie ein Ja."]
+      - ["Der Betriebsrat widerspricht einer Kündigung. Ist sie damit weg?", "nein, klagen Sie", "ja, sofort und für immer", "ja, nach einer Woche", "Der Widerspruch hilft, aber er stoppt sie nicht."]
+      - ["Der Betriebsrat wurde nicht gefragt. Sie tun 4 Wochen lang nichts. Was passiert meistens?", "Die Kündigung gilt.", "Der Chef nimmt sie zurück.", "Sie bekommen mehr Lohn.", "Man muss in 3 Wochen klagen."]
+      - ["Was muss der Chef dem Betriebsrat vor einer Kündigung sagen?", "die Gründe", "die Adresse vom Anwalt", "das Wetter von morgen", "Name und Gründe gehören dazu."]
+    - - ["Der neue Ofen ist zu laut, und Sie trauen sich nicht zum Chef. Was tun Sie?", "zum Betriebsrat gehen", "selbst den Ofen ausschalten", "nicht mehr arbeiten", "Er spricht mit dem Chef."]
+      - ["Sie sprechen morgen mit dem Chef über Ihr Gehalt und sind nervös. Was dürfen Sie?", "jemanden mitnehmen", "die ganze Familie mitbringen", "das Gespräch filmen", "Ein Mitglied vom Betriebsrat darf dabei sein."]
+      - ["Sie gehen in der Arbeitszeit zur Sprechstunde. Was machen Sie vorher?", "kurz Bescheid sagen", "Urlaub nehmen", "sich krankmelden", "Dann ist alles in Ordnung."]
+      - ["Sie finden den Dienstplan unfair. Was kann der Betriebsrat tun?", "die Beschwerde prüfen", "den Chef sofort entlassen", "Ihnen Geld geben", "Er muss sie annehmen und prüfen."]
+      - ["Sie haben eine gute Idee für die Kantine. Wem dürfen Sie sie sagen?", "dem Betriebsrat", "nur der Gewerkschaft im Rathaus", "niemandem", "Alle dürfen Themen vorschlagen."]
+    - - ["Ihre Firma hat noch keinen Betriebsrat. Wann kann das Team wählen?", "jederzeit", "erst im Jahr 2030", "nur im Januar", "Ohne Betriebsrat muss man nicht warten."]
+      - ["Wer bezahlt die Wahl?", "der Arbeitgeber", "das Team zusammen", "die Stadt mit Steuern", "Die Kosten zahlt die Firma."]
+      - ["Der Chef sagt: „Wer zur Wahl geht, bekommt Ärger.“ Darf er das?", "nein", "ja, er ist der Chef", "ja, in kleinen Firmen", "Niemand darf die Wahl behindern."]
+      - ["Wer kann zur ersten Versammlung einladen?", "drei Beschäftigte", "nur der Chef persönlich", "nur ein Richter", "Oder eine Gewerkschaft."]
+      - ["Wie wählt man den Betriebsrat?", "geheim", "laut im Büro vom Chef", "mit einem Brief an die Stadt", "Niemand sieht, wen Sie wählen."]
+    - - ["Bei wem sind Sie freiwillig Mitglied und bezahlen einen Beitrag?", "Gewerkschaft", "Betriebsrat", "Arbeitsgericht", "Der Betriebsrat kostet Sie nichts."]
+      - ["Frau Diallo arbeitet im Rathaus. Wer vertritt sie dort?", "der Personalrat", "der Betriebsrat der Bäckerei", "der Elternrat", "Im öffentlichen Dienst heißt er anders."]
+      - ["Im Betrieb gibt es viele Azubis. Wer setzt sich extra für sie ein?", "die JAV", "die Polizei", "die Krankenkasse", "Das ist die Jugend- und Auszubildendenvertretung."]
+      - ["Wer darf zum Streik aufrufen?", "die Gewerkschaft", "der Betriebsrat", "der Personalrat", "Der Betriebsrat als Gruppe darf nicht streiken."]
+      - ["Wen vertritt der Betriebsrat?", "alle im Betrieb", "nur Leute mit deutschem Pass", "nur seine Freunde", "Ohne Beitrag und ohne Mitgliedschaft."]
+  janein:
+    - - ["Ein Kiosk hat 3 Beschäftigte. Kann das Team einen Betriebsrat wählen?", nein, "Es müssen mindestens 5 sein."]
+      - ["Eine Großbäckerei hat 600 Beschäftigte und keinen Betriebsrat. Ist das erlaubt?", ja, "Er ist keine Pflicht."]
+      - ["Ein Lager hat 9 Beschäftigte, alle über 18 und lange da. Können sie einen Betriebsrat wählen?", ja, "Ab 5 geht es."]
+      - ["Muss man den Chef fragen, ob man wählen darf?", nein, "Eine Erlaubnis braucht niemand."]
+      - ["Wählt man in ganz Deutschland normalerweise alle vier Jahre im Frühling?", ja, "Vom 1. März bis 31. Mai."]
+    - - ["Bekommt ein Mitglied im Betriebsrat extra Geld dafür?", nein, "Es ist ein Ehrenamt."]
+      - ["Wird der Lohn gekürzt, wenn ein Mitglied für den Betriebsrat arbeitet?", nein, "Der Lohn bleibt gleich."]
+      - ["Zahlt die Firma ein nötiges Seminar für ein neues Mitglied?", ja, "Auch Reise und Hotel."]
+      - ["Darf ein Mitglied Firmengeheimnisse zu Hause erzählen?", nein, "Es gibt eine Schweigepflicht."]
+      - ["Ein Mitglied geht zur Sitzung. Muss es den Chef um Erlaubnis bitten?", nein, "Abmelden reicht."]
+    - - ["4 Leute sagen Ja, 4 sagen Nein. Ist der Vorschlag angenommen?", nein, "Gleich viele Stimmen reichen nicht."]
+      - ["5 Leute sagen Ja, 4 sagen Nein. Ist der Vorschlag angenommen?", ja, "Das ist die Mehrheit."]
+      - ["Darf die Vorsitzende allein etwas anderes sagen, als alle beschlossen haben?", nein, "Sie spricht für die Gruppe."]
+      - ["Darf der Chef dem Betriebsrat Befehle geben?", nein, "Er ist unabhängig."]
+      - ["Darf der Betriebsrat im Betrieb Werbung für eine Partei machen?", nein, "Parteipolitik ist verboten."]
+    - - ["Gibt es viermal im Jahr eine Versammlung für alle?", ja, "Einmal im Vierteljahr."]
+      - ["Bekommen Sie während der Betriebsversammlung normalerweise Ihren Lohn?", ja, "Sie ist meistens in der Arbeitszeit."]
+      - ["Kann ein Mitglied mitkommen, wenn Sie Ihre Personalakte ansehen?", ja, "Das ist erlaubt."]
+      - ["Kann der Betriebsrat Ihnen auch bei einer Abmahnung helfen?", ja, "Fragen Sie in der Sprechstunde."]
+      - ["Muss der Betriebsrat Ihre Beschwerde annehmen?", ja, "Er muss sie auch prüfen."]
+  wort:
+    - - ["9 Leute stimmen ab. Wie viele Ja-Stimmen braucht man mindestens?", "5", "—", "Mehr als die Hälfte."]
+      - ["10 Leute stimmen ab. Wie viele Ja-Stimmen braucht man mindestens?", "6", "—", "Mehr als die Hälfte."]
+      - ["13 Leute stimmen ab. Wie viele Ja-Stimmen braucht man mindestens?", "7", "—", "Mehr als die Hälfte."]
+      - ["4 Leute stimmen ab. Wie viele Ja-Stimmen braucht man mindestens?", "3", "—", "Mehr als die Hälfte."]
+      - ["15 Leute stimmen ab. Wie viele Ja-Stimmen braucht man mindestens?", "8", "—", "Mehr als die Hälfte."]
+    - - ["Ab wie vielen Jahren darf man wählen?", "16", "—", "Auch Azubis."]
+      - ["Ab wie vielen Jahren kann man gewählt werden?", "18", "—", "Und nach 6 Monaten im Betrieb."]
+      - ["Wie viele Jahre dauert eine Amtszeit?", "4", "—", "Dann wählt man neu."]
+      - ["Nach wie vielen Monaten im Betrieb kann man gewählt werden?", "6", "—", "Und ab 18 Jahren."]
+      - ["Ab wie vielen Beschäftigten kann man einen Betriebsrat wählen?", "5", "—", "Mindestens 3 müssen wählbar sein."]
+    - - ["Alle Mitglieder treffen sich und entscheiden zusammen. Wie heißt das Treffen?", "Sitzung", "Betriebsratssitzung", "Dort stimmen sie ab."]
+      - ["Man arbeitet für andere und bekommt kein Geld dafür. Wie heißt das?", "Ehrenamt", "—", "So ist es auch im Betriebsrat."]
+      - ["Was geht zuerst: Der Betriebsrat bekommt alle Pläne gezeigt. Stufe 1 heißt …", "Information", "—", "Danach kommen Mitreden und Mitbestimmen."]
+      - ["Wer hilft dem Betriebsrat mit Rat und kann zur ersten Wahl einladen?", "Gewerkschaft", "—", "Sie kennt die Regeln."]
+      - ["Wie heißt der Betriebsrat in einem Amt oder einer Stadtverwaltung?", "Personalrat", "—", "Für ihn gelten eigene Gesetze."]
+    - - ["Amtszeit zu Ende im Mai 2030. Bis zu welchem Jahr geht der Schutz vor Kündigung weiter?", "2031", "—", "Noch ein Jahr."]
+      - ["Amtszeit zu Ende im Juni 2028. Bis zu welchem Jahr geht der Schutz vor Kündigung weiter?", "2029", "—", "Noch ein Jahr."]
+      - ["Das Team wählt im April 2030. In welchem Jahr ist normalerweise die nächste Wahl?", "2034", "—", "Vier Jahre später."]
+      - ["Das Team hat 2026 normal gewählt. In welchem Jahr ist die nächste Wahl?", "2030", "—", "Vier Jahre später."]
+      - ["Amtszeit zu Ende im März 2034. Bis zu welchem Jahr geht der Schutz vor Kündigung weiter?", "2035", "—", "Noch ein Jahr."]
+    - - ["Der Chef informiert den Betriebsrat am Montag über eine Kündigung. An welchem Wochentag endet die Woche?", "Montag", "—", "Eine Woche später, der gleiche Tag."]
+      - ["Der Chef informiert den Betriebsrat am 3. November über eine Kündigung. Am wievielten November endet die Woche?", "10", "10. November", "3 + 7."]
+      - ["Der Chef informiert den Betriebsrat am 12. Oktober über eine Kündigung. Am wievielten Oktober endet die Woche?", "19", "19. Oktober", "12 + 7."]
+      - ["Der Chef informiert den Betriebsrat am 5. Juli über eine Kündigung. Am wievielten Juli endet die Woche?", "12", "12. Juli", "5 + 7."]
+      - ["Der Chef informiert den Betriebsrat am 8. Juni über eine Kündigung. Am wievielten Juni endet die Woche?", "15", "15. Juni", "8 + 7."]

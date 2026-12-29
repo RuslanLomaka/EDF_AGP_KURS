@@ -243,7 +243,7 @@ def ankreuzen():
 
 def blatt_html(d, x, nr, l):
     b = d["blatt"]
-    name = lambda p: e(re.match(r"(?:(?:Frau|Herr|Dr\.|Graf|Tante|Onkel|Dona|Käpt’n) )*\S+", l["personen"][p])[0])
+    name = lambda p: e(re.match(r"(?:(?:Frau|Herr|Lady|Dr\.|Graf|Tante|Onkel|Dona|Käpt’n) )*\S+", l["personen"][p])[0])
     a1 = "<table>" + "".join(f'<tr><td>{e(t)}</td><td class="dr-ja">{ankreuzen()} ja</td><td class="dr-ja">{ankreuzen()} nein</td></tr>' for t, _ in x["wissen"]) + "</table>"
     r = b["rechnen"]
     bsp = r["beispiel"]

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Worksheets and tests (druck.py): the mixing rules for every lesson that has them, and the law behind the times of one lesson."""
 import copy
+import datetime
 import itertools
 import re
 import sys
@@ -213,6 +214,85 @@ class Abmahnung(unittest.TestCase):
             self.assertEqual(self.uhr(f[0])[1] - self.uhr(f[0])[0], int(f[1]), f[0])
         for f in self.d["test"]["wort"][3]:
             self.assertEqual(self.uhr(f[0])[1] - self.uhr(f[0])[2], int(f[1]), f[0])
+
+
+TAGE = ("Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag")
+MONATE = Kuendigung.MONATE
+
+
+def spaeter(text, tage):
+    """'Dienstag, 2. März' in 2027, some days later; the day of the week must be right too."""
+    name, tag, monat = re.search(r"(\w+), (\d+)\. (\w+)", text).groups()
+    d = datetime.date(2027, MONATE.index(monat) + 1, int(tag))
+    assert TAGE[d.weekday()] == name, text
+    d += datetime.timedelta(tage)
+    return f"{d.day}. {MONATE[d.month - 1]}"
+
+
+class Lektionen(unittest.TestCase):
+    """Numbers and dates of more lessons, worked out again."""
+    def lies(self, slug):
+        d = druck.lese(next((SITE / "content").glob(f"*/{slug}.druck.yaml")))
+        return [p["varianten"] for p in d["blatt"]["rechnen"]["plaetze"]], d["test"]
+
+    @staticmethod
+    def z(text):
+        return [int(x.replace(".", "")) for x in re.findall(r"\d+(?:\.\d{3})*", str(text))]
+
+    def test_kuendigungsschutz(self):
+        z = self.z
+        (leute, klage, geld), t = self.lies("kuendigungsschutz")
+        for a, b, *_ in leute:
+            self.assertEqual(z(a)[0] + z(a)[1] / 2, z(b)[0], a)
+        for a, b, *_ in klage + [(f[0], f[1]) for f in t["abc"][0]]:
+            self.assertEqual(spaeter(a, 21), b, a)
+        for a, b, *_ in geld + t["wort"][1]:
+            self.assertEqual(z(a)[0] * z(a)[1] / 2, z(b)[0], a)
+        for f in t["janein"][0]:
+            voll, rest = z(f[0])[:2]
+            self.assertEqual("ja" if voll + (0 if "Auszubildende" in f[0] else rest / 2) > 10 else "nein", f[1], f[0])
+        namen = ("null", "eins", "zwei", "drei", "vier", "fünf", "sechs", "sieben", "acht", "neun", "zehn", "elf")
+        for f in t["wort"][0]:
+            voll, halb = (namen.index(x.lower()) for x in re.search(r"^(\w+) Leute in Vollzeit, (\w+) mit", f[0]).groups())
+            self.assertEqual(voll + halb / 2, int(f[1]), f[0])
+
+    def test_betriebsrat(self):
+        z = self.z
+        (ja, woche, schutz), t = self.lies("betriebsrat")
+        for a, b, *_ in ja + t["wort"][0]:
+            self.assertEqual(z(a)[0] // 2 + 1, z(b)[0], a)
+        for a, b, *_ in woche:
+            self.assertEqual(spaeter(a, 7), b, a)
+        for a, b, *_ in schutz:
+            self.assertEqual((a.split()[0], int(a.split()[1]) + 1), (b.split()[0], int(b.split()[1])), a)
+        groesse = ((20, 1), (50, 3), (100, 5), (200, 7), (400, 9))  # § 9 BetrVG
+        for f in t["abc"][0]:
+            self.assertEqual(next(m for bis, m in groesse if z(f[0])[0] <= bis), int(f[1]), f[0])
+        for f in t["wort"][3]:
+            jahr = next(x for x in z(f[0]) if x > 2000) if "." not in f[0] else int(re.search(r"20\d\d", f[0])[0])
+            self.assertEqual(jahr + (1 if "Schutz" in f[0] else 4), int(f[1]), f[0])
+        for f in t["wort"][4][1:]:
+            self.assertEqual(z(f[0])[0] + 7, int(f[1]), f[0])
+
+    def test_arbeitsvertrag(self):
+        z = self.z
+        (urlaub, lohn, frist), t = self.lies("arbeitsvertrag-und-lohnabrechnung")
+        for a, b, *_ in urlaub + t["wort"][2]:
+            self.assertEqual(z(a)[0] * 4, z(b)[0], a)
+        for a, b, *_ in lohn + t["wort"][0]:
+            self.assertEqual(z(a)[0], z(a)[1] * z(b)[0], a)
+        for f in t["wort"][1]:
+            self.assertEqual(z(f[0])[0] * z(f[0])[1], z(f[1])[0], f[0])
+        for f in t["janein"][2]:
+            brutto, stunden = z(f[0])[:2]
+            self.assertEqual("ja" if brutto / stunden >= 14.6 else "nein", f[1], f[0])
+        letzter = (31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31)
+        for a, b, *_ in frist:
+            m = (MONATE.index(a.split()[1]) + 3) % 12
+            self.assertEqual(f"{letzter[m]}. {MONATE[m]}", b, a)
+        for f in t["abc"][5]:
+            m = (MONATE.index(re.search(r"am \d+\. (\w+)", f[0])[1]) - 3) % 12
+            self.assertEqual(f"Ende {MONATE[m]}", f[1], f[0])
 
 
 if __name__ == "__main__":

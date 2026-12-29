@@ -1,0 +1,182 @@
+# Worksheet and test of the lesson "Arbeitsvertrag und Lohnabrechnung"; format: CLAUDE.md, "Worksheets and tests".
+blatt:
+  titel: "Muscheln, Lohn und Vertrag"
+  auftakt: "Bei Fels & Töchter gibt es Lohn. Prüfen Sie alles genau und finden Sie das **Lösungswort**."
+  wissen:
+    - ["Ich darf den Vertrag zu Hause lesen.", ja]
+    - ["Ohne Papier habe ich keinen Vertrag und keine Rechte.", nein]
+    - ["Unter dem Mindestlohn ist erlaubt, wenn ich unterschreibe.", nein]
+    - ["Im Minijob bekomme ich bezahlten Urlaub.", ja]
+    - ["Die Firma darf meinen Pass behalten.", nein]
+    - ["Ich soll jeden Monat meine Abrechnung prüfen.", ja]
+    - ["In der Ausbildung bekommt man auch Geld.", ja]
+    - ["Fehlenden Lohn kann ich noch nach vielen Jahren verlangen.", nein]
+  rechnen:
+    titel: "Rechnen Sie den Vertrag nach."
+    beispiel: {person: frieda, text: "2.080 € brutto im Monat für 130 Stunden: **16 € pro Stunde**.", leiste: ["2.080 €", "geteilt durch", "130 Std.", "=", "16 €"]}
+    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    plaetze:
+      - person: tomasz
+        text: "Er arbeitet an **{}** pro Woche. Urlaub im Jahr mindestens: ____"
+        tipp: "Tipp: Das sind immer 4 Wochen."
+        varianten:
+          - ["3 Tagen", "12 Tage", "3 Tage", "15 Tage"]
+          - ["5 Tagen", "20 Tage", "5 Tage", "25 Tage"]
+          - ["2 Tagen", "8 Tage", "2 Tage", "10 Tage"]
+          - ["4 Tagen", "16 Tage", "4 Tage", "24 Tage"]
+          - ["6 Tagen", "24 Tage", "6 Tage", "30 Tage"]
+      - person: meike
+        text: "Im Monat **{}** Stunden. Pro Stunde: ____"
+        varianten:
+          - ["2.340 € für 156", "15 €", "14 €", "23 €"]
+          - ["1.768 € für 104", "17 €", "16 €", "19 €"]
+          - ["1.170 € für 65", "18 €", "17 €", "11 €"]
+          - ["3.211 € für 169", "19 €", "21 €", "32 €"]
+          - ["2.600 € für 130", "20 €", "26 €", "13 €"]
+      - person: hinnerk
+        text: "Am **{}** fehlt Lohn. Im Vertrag steht: 3 Monate Zeit. Er schreibt spätestens am: ____"
+        varianten:
+          - ["31. März", "30. Juni", "31. Mai", "30. September"]
+          - ["31. Januar", "30. April", "31. März", "31. Juli"]
+          - ["31. Mai", "31. August", "31. Juli", "30. November"]
+          - ["31. Juli", "31. Oktober", "30. September", "31. Januar"]
+          - ["31. Oktober", "31. Januar", "31. Dezember", "30. April"]
+  wahl:
+    titel: "Arbeit oder Ausbildung?"
+    anleitung: "In welchem Vertrag gilt das? Kreuzen Sie an."
+    optionen: ["nur Arbeitsvertrag", "nur Ausbildungsvertrag", "beide"]
+    plaetze:
+      - person: ines
+        varianten:
+          - {text: "Man geht auch in die Berufsschule.", richtig: 1, warum: "Azubis lernen im Betrieb und in der Schule."}
+          - {text: "Es gibt bezahlten Urlaub.", richtig: 2, warum: "Urlaub bekommen alle."}
+          - {text: "Der gesetzliche Mindestlohn von 14,60 € gilt.", richtig: 0, warum: "Für Azubis gilt eine eigene Mindestvergütung."}
+          - {text: "Die Probezeit dauert höchstens 4 Monate.", richtig: 1, warum: "Beim Arbeitsvertrag sind es höchstens 6 Monate."}
+          - {text: "Eine Kündigung gilt nur auf Papier.", richtig: 2, warum: "Papier und Unterschrift braucht jede Kündigung."}
+      - person: pelle
+        varianten:
+          - {text: "Die Probezeit darf 6 Monate dauern.", richtig: 0, warum: "In der Ausbildung sind es höchstens 4 Monate."}
+          - {text: "Man schreibt ein Berichtsheft.", richtig: 1, warum: "Azubis notieren, was sie gelernt haben."}
+          - {text: "Man bezahlt Beiträge für die Rente.", richtig: 2, warum: "Auch Azubis zahlen Sozialversicherung."}
+          - {text: "In der Probezeit kündigt man meistens mit 2 Wochen Frist.", richtig: 0, warum: "In der Ausbildung geht es in der Probezeit sofort."}
+          - {text: "Der Vertrag endet mit der bestandenen Prüfung.", richtig: 1, warum: "Danach braucht man einen Arbeitsvertrag."}
+      - person: lotte
+        varianten:
+          - {text: "Sie fragt: „Wo bekommt man auch bei Krankheit Geld?“", richtig: 2, warum: "Bei Krankheit sind die Regeln fast gleich."}
+          - {text: "Sie fragt: „Wo ist das Ziel, einen Beruf zu lernen?“", richtig: 1, warum: "In der Ausbildung zählt, was man lernt."}
+          - {text: "Sie fragt: „Wo bekommt man eine Abrechnung?“", richtig: 2, warum: "Prüfen Sie sie in beiden Fällen."}
+          - {text: "Sie fragt: „Wo darf man ohne Grund für 2 Jahre befristen?“", richtig: 0, warum: "Eine Ausbildung endet nach der Ausbildungszeit."}
+          - {text: "Sie fragt: „Wo steigt das Geld jedes Jahr?“", richtig: 1, warum: "Die Vergütung steigt mit jedem Jahr der Ausbildung."}
+  suche:
+    - ["Dieses Gesetz sagt: Die Firma muss Ihnen die Regeln geben.", zusage, NACHWEISGESETZ]
+    - ["Die Firma schickt Sie an einen anderen Ort. Wie heißt das?", vertrag, VERSETZUNG]
+    - ["Ein Vertrag ohne Ende ist …", genau-lesen, UNBEFRISTET]
+    - ["Vier Wochen frei im Jahr, das bekommen alle.", genau-lesen, MINDESTURLAUB]
+    - ["Lohn bar und ohne Abrechnung: Wie heißt das?", warnzeichen, SCHWARZARBEIT]
+    - ["Wo rechnet man in der Firma den Lohn aus?", unterlagen, LOHNBÜRO]
+    - ["Welche Versicherung zahlt später Geld im Alter?", abrechnung, RENTENVERSICHERUNG]
+    - ["Darauf schreiben Sie jeden Tag Beginn, Ende und Pause.", pruefen, STUNDENZETTEL]
+    - ["Dort lernen Azubis die Theorie.", ausbildungsvertrag, BERUFSSCHULE]
+    - ["Sie suchen sie selbst aus, nicht die Firma.", unterlagen, KRANKENKASSE]
+    - ["Mit ihr bekommen viele Menschen Geld zurück.", aufheben, STEUERERKLÄRUNG]
+    - ["Bei ihr meldet der Betrieb den Ausbildungsvertrag an.", ausbildungsvertrag, KAMMER]
+  woerter: [FAUSTKEIL, STEINZEIT, FELLWESTE, GARDEROBE, VORSCHUSS]
+  spiel: "Zahltag in der Steinzeit"
+  spickzettel:
+    - ["Mindestlohn ab 1. Januar 2027:", "14,60", "Euro brutto"]
+    - ["Urlaub: mindestens", 4, "Wochen"]
+    - ["Probezeit höchstens", 6, "Monate"]
+    - ["Fehlenden Lohn verlangen: oft nur", 3, "Monate Zeit"]
+    - ["Lohn und Zeit schriftlich: am", "ersten", "Arbeitstag"]
+raetsel:
+  - ["Geld für die Arbeit", LOHN]
+  - ["Es brennt und ist heiß.", FEUER]
+  - ["Freie Tage im Jahr", URLAUB]
+  - ["Er kocht das Essen.", KOCH]
+  - ["Man liegt nachts darin.", BETT]
+  - ["Er leitet die Firma.", CHEF]
+  - ["Man liest ihn vor der Unterschrift.", VERTRAG]
+  - ["12 Monate", JAHR]
+  - ["60 Minuten", STUNDE]
+  - ["Dort liegt Ihr Geld.", KONTO]
+  - ["Zeit zum Ausruhen", PAUSE]
+  - ["Man packt Papiere hinein.", ORDNER]
+test:
+  abc:
+    - - ["Die Chefin sagt: „Schnell unterschreiben, das ist nur eine Formalität!“ Was sagen Sie?", "„Ich lese es zu Hause.“", "„Gut, wo soll ich unterschreiben?“", "„Ich kann leider nicht lesen.“", "Zeit zum Lesen ist ganz normal."]
+      - ["Der Chef sagt: „Wir brauchen nichts Schriftliches.“ Was stimmt?", "Er muss Ihnen die Regeln geben.", "Er hat recht, ein Wort unter Freunden reicht immer.", "Sie bekommen dann mehr Geld.", "Das steht im Nachweisgesetz."]
+      - ["Die Firma will Ihren Pass behalten, solange Sie dort arbeiten. Was machen Sie?", "ihn wieder mitnehmen", "ihn bis zum Ende der Probezeit abgeben", "eine Kopie behalten", "Ansehen und kopieren ist erlaubt, behalten nicht."]
+      - ["Die Firma will 200 € von Ihnen, bevor Sie anfangen. Was ist das?", "Betrug", "eine normale Gebühr", "die Lohnsteuer", "Für eine Stelle bezahlt man nichts."]
+      - ["Der Chef sagt: „Unterschreiben Sie das leere Blatt, den Rest mache ich später.“ Was tun Sie?", "nicht unterschreiben", "unterschreiben und ein Foto davon machen", "mit Bleistift unterschreiben", "Niemals ein leeres Blatt."]
+    - - ["Im Vertrag stehen 12,50 € pro Stunde. Sie haben schon unterschrieben. Was gilt 2027?", "mindestens 14,60 €", "12,50 €, denn Vertrag ist Vertrag", "gar kein Lohn", "Auf den Mindestlohn kann niemand verzichten."]
+      - ["Im Vertrag steht: „Alle Stunden extra sind mit dem Gehalt bezahlt.“ Eine Grenze steht nicht da. Was stimmt meistens?", "Der Satz ist ungültig.", "Sie arbeiten ohne Ende und ohne Geld.", "Mehr Arbeit ist verboten.", "Es muss klar sein, wie viele Stunden gemeint sind."]
+      - ["Im Vertrag steht: „Kein Geld bei Krankheit.“ Was stimmt?", "Der Satz ist ungültig.", "Der Satz gilt nur im Minijob.", "Man darf nicht krank werden.", "Dieses Recht haben alle, auch im Minijob."]
+      - ["Sie haben einen Chef, einen Dienstplan und feste Zeiten. Auf dem Papier steht „selbstständig“. Was stimmt wohl?", "Sie sind angestellt.", "Sie sind Ihr eigener Chef.", "Sie sind Azubi in der Firma.", "Es zählt, wie Sie wirklich arbeiten."]
+      - ["Der Vertrag hat ein Ende. Den Vertrag haben Sie erst nach dem ersten Arbeitstag unterschrieben. Was gilt?", "Er ist unbefristet.", "Er ist sofort zu Ende.", "Er wird verboten und Sie zahlen eine Strafe.", "Die Befristung muss vorher unterschrieben sein."]
+    - - ["Auf der Abrechnung fehlen drei Stunden. Was machen Sie zuerst?", "freundlich fragen", "sofort zum Gericht gehen", "wütend kündigen", "Meistens war es nur ein Fehler."]
+      - ["Sie haben gefragt, aber der Lohn fehlt immer noch. Was ist der nächste Schritt?", "eine E-Mail schreiben", "ein Jahr lang warten und hoffen", "das Werkzeug mitnehmen", "Mit Monat, Stunden, Betrag und Termin."]
+      - ["Auf der Abrechnung steht: „Strafe für kaputte Tasse, 15 €“. Was denken Sie?", "Das gehört da nicht hin.", "Das ist die Steuer für Geschirr in der Küche.", "Das ist normal.", "Nur Steuern, Versicherungen und Vereinbartes."]
+      - ["Womit vergleichen Sie die Stunden auf der Abrechnung?", "mit eigenen Notizen", "mit dem Kalender vom Nachbarn", "mit dem Wetterbericht", "Schreiben Sie jeden Tag Beginn, Ende und Pause auf."]
+      - ["Die Firma sagt Nein und zahlt nicht. Wer hilft?", "eine Beratungsstelle", "die Bank mit einem Kredit", "das Lohnbüro der Nachbarfirma", "Oder Gewerkschaft und Betriebsrat."]
+    - - ["Die Firma hat Ihre Steuer-ID nicht. Was passiert?", "Sie zahlen viel mehr Steuern.", "Sie zahlen in diesem Jahr überhaupt keine Steuern.", "Sie bekommen Urlaub.", "Dann gilt Klasse VI."]
+      - ["Die Steuer-ID ist weg. Wie bekommen Sie sie wieder?", "nur per Post", "in fünf Minuten am Telefon", "von der Bank per SMS", "Das kann einige Wochen dauern."]
+      - ["Wo steht der Name Ihrer Krankenkasse?", "auf der Gesundheitskarte", "auf dem Führerschein", "auf dem Mietvertrag", "Die Kasse suchen Sie selbst aus."]
+      - ["Wie lange heben Sie Lohnabrechnungen auf?", "bis zur Rente", "bis zum nächsten Ersten", "genau drei Monate und keinen Tag länger", "Sie sind ein Beweis für die Rentenversicherung."]
+      - ["Eine Firma fragt schon in der ersten E-Mail nach Ihrer Kontonummer. Was machen Sie?", "vorsichtig sein", "sofort antworten", "auch die PIN schicken", "Vor der Unterschrift braucht die Firma sie nicht."]
+    - - ["Was zählt in der Ausbildung am meisten?", "dass Sie lernen", "dass Sie den ganzen Tag putzen", "dass Sie viel verkaufen", "Putzen darf nicht die Hauptarbeit sein."]
+      - ["Im Betrieb ist viel los, aber heute ist Berufsschule. Was gilt?", "Der Azubi geht zur Schule.", "Der Azubi nimmt Urlaub.", "Der Azubi arbeitet und lernt in der Nacht.", "Der Betrieb muss ihn gehen lassen."]
+      - ["Wer bezahlt das Werkzeug in der Ausbildung?", "der Betrieb", "der Azubi", "die Eltern", "Werkzeug und Material sind kostenlos."]
+      - ["Eine Azubi hat die Probezeit geschafft. Wann darf der Betrieb noch kündigen?", "bei einem wichtigen Grund", "immer mit zwei Wochen Frist", "an jedem Monatsende", "Zum Beispiel bei Diebstahl."]
+      - ["Der Betrieb verlangt 500 € im Jahr für die Ausbildung. Was stimmt?", "Das ist verboten.", "Das ist eine normale Schulgebühr für alle Azubis.", "Das zahlt man am Ende.", "Azubis bekommen Geld und bezahlen keins."]
+    - - ["Ihr Vertrag endet am 31. Dezember. Wann melden Sie sich bei der Agentur für Arbeit?", "Ende September", "am 31. Dezember", "im Januar, wenn Zeit ist", "Drei Monate vorher."]
+      - ["Der Vertrag endet am 30. Juni. Wann melden Sie sich bei der Agentur für Arbeit?", "Ende März", "am 30. Juni", "im Juli nach dem Urlaub", "Drei Monate vorher."]
+      - ["Der Vertrag endet am 31. August. Wann melden Sie sich bei der Agentur für Arbeit?", "Ende Mai", "am 31. August", "im September in der ersten Woche", "Drei Monate vorher."]
+      - ["Der Vertrag endet am 31. März. Wann melden Sie sich bei der Agentur für Arbeit?", "Ende Dezember", "am 31. März", "im April", "Drei Monate vorher."]
+      - ["Der Vertrag endet am 31. Oktober. Wann melden Sie sich bei der Agentur für Arbeit?", "Ende Juli", "am 31. Oktober", "im November", "Drei Monate vorher."]
+  janein:
+    - - ["Sie haben nur mündlich Ja gesagt und arbeiten schon. Haben Sie einen Vertrag?", ja, "Auch mündlich gilt er, aber der Beweis fehlt."]
+      - ["Reicht es, wenn die Firma den Lohn erst nach einem Jahr aufschreibt?", nein, "Lohn und Arbeitszeit müssen am ersten Tag da sein."]
+      - ["Darf man in der Probezeit weniger als den Mindestlohn zahlen?", nein, "Er gilt vom ersten Tag an."]
+      - ["Hat man in der Probezeit schon Urlaub gesammelt?", ja, "Jeden Monat ein Zwölftel."]
+      - ["Darf die Probezeit im Arbeitsvertrag ein Jahr dauern?", nein, "Höchstens sechs Monate."]
+    - - ["Bezahlt die Firma einen Teil der Sozialversicherung?", ja, "Fast genauso viel wie Sie."]
+      - ["Zählen Urlaubstage auf der Abrechnung wie Arbeitstage?", ja, "Urlaub ist bezahlt."]
+      - ["Steht auf jeder Abrechnung Kirchensteuer?", nein, "Nur bei Mitgliedern einer Kirche."]
+      - ["Der Chef kündigt am Telefon. Ist das gültig?", nein, "Nur Papier mit Unterschrift gilt."]
+      - ["Braucht man vor dem Arbeitsgericht in der ersten Instanz einen Anwalt?", nein, "Die Rechtsantragstelle hilft beim Schreiben."]
+    - - ["Verkäuferin, 1.500 € brutto für 130 Stunden: Ist das 2027 genug?", nein, "Das sind rund 11,54 € pro Stunde."]
+      - ["Lagerhelfer, 1.950 € brutto für 130 Stunden: Ist das 2027 genug?", ja, "Das sind 15 € pro Stunde."]
+      - ["Kellnerin, 1.040 € brutto für 65 Stunden: Ist das 2027 genug?", ja, "Das sind 16 € pro Stunde."]
+      - ["Reinigungskraft, 1.352 € brutto für 104 Stunden: Ist das 2027 genug?", nein, "Das sind 13 € pro Stunde."]
+      - ["Fahrer, 2.366 € brutto für 169 Stunden: Ist das 2027 genug?", nein, "Das sind 14 € pro Stunde."]
+    - - ["Darf ein Azubi 2027 im ersten Jahr nur 500 € bekommen?", nein, "Mindestens 764 €, in wenigen Tarifverträgen etwas weniger."]
+      - ["Muss ein Azubi Urlaub nehmen, wenn Berufsschule ist?", nein, "Die Zeit ist bezahlt."]
+      - ["Kann ein Azubi kündigen, wenn er einen anderen Beruf lernen will?", ja, "Mit vier Wochen Frist."]
+      - ["Endet die Ausbildung sofort, wenn die Prüfung bestanden ist?", ja, "Fragen Sie vorher, ob der Betrieb Sie übernimmt."]
+      - ["Müssen die Eltern zustimmen, wenn ein Azubi 17 ist?", ja, "Unter 18 Jahren immer."]
+  wort:
+    - - ["1.625 € brutto für 65 Stunden. Wie viel Euro sind das pro Stunde?", "25", "—", "1.625 geteilt durch 65."]
+      - ["1.560 € brutto für 104 Stunden. Wie viel Euro sind das pro Stunde?", "15", "—", "1.560 geteilt durch 104."]
+      - ["2.210 € brutto für 130 Stunden. Wie viel Euro sind das pro Stunde?", "17", "—", "2.210 geteilt durch 130."]
+      - ["2.808 € brutto für 156 Stunden. Wie viel Euro sind das pro Stunde?", "18", "—", "2.808 geteilt durch 156."]
+      - ["1.040 € brutto für 52 Stunden. Wie viel Euro sind das pro Stunde?", "20", "—", "1.040 geteilt durch 52."]
+    - - ["Sie arbeiten 5 Stunden extra, 16 € pro Stunde. Wie viel Euro brutto bekommen Sie extra?", "80", "—", "5 mal 16."]
+      - ["Sie arbeiten 4 Stunden extra, 15 € pro Stunde. Wie viel Euro brutto bekommen Sie extra?", "60", "—", "4 mal 15."]
+      - ["Sie arbeiten 3 Stunden extra, 18 € pro Stunde. Wie viel Euro brutto bekommen Sie extra?", "54", "—", "3 mal 18."]
+      - ["Sie arbeiten 6 Stunden extra, 15 € pro Stunde. Wie viel Euro brutto bekommen Sie extra?", "90", "—", "6 mal 15."]
+      - ["Sie arbeiten 7 Stunden extra, 20 € pro Stunde. Wie viel Euro brutto bekommen Sie extra?", "140", "—", "7 mal 20."]
+    - - ["Sie arbeiten an 2 Tagen in der Woche. Wie viele Tage Urlaub gibt es mindestens im Jahr?", "8", "—", "4 Wochen mal 2 Tage."]
+      - ["Sie arbeiten an 3 Tagen in der Woche. Wie viele Tage Urlaub gibt es mindestens im Jahr?", "12", "—", "4 Wochen mal 3 Tage."]
+      - ["Sie arbeiten an 4 Tagen in der Woche. Wie viele Tage Urlaub gibt es mindestens im Jahr?", "16", "—", "4 Wochen mal 4 Tage."]
+      - ["Sie arbeiten an 5 Tagen in der Woche. Wie viele Tage Urlaub gibt es mindestens im Jahr?", "20", "—", "4 Wochen mal 5 Tage."]
+      - ["Sie arbeiten an 6 Tagen in der Woche. Wie viele Tage Urlaub gibt es mindestens im Jahr?", "24", "—", "4 Wochen mal 6 Tage."]
+    - - ["Am Anfang lernen sich beide Seiten kennen. Wie heißt diese Zeit?", "Probezeit", "—", "Sie bekommen in dieser Zeit vollen Lohn."]
+      - ["Der Vertrag hört an einem festen Tag auf. Er ist …", "befristet", "—", "Er endet von selbst."]
+      - ["Nach dieser Zeit ist fehlender Lohn weg. Wie heißt sie?", "Ausschlussfrist", "Verfallfrist", "Meistens drei Monate."]
+      - ["Arbeit über die vereinbarte Zeit hinaus nennt man …", "Überstunden", "Überstunde", "Dafür gibt es Geld oder freie Zeit."]
+      - ["Der Chef bezahlt bar und meldet Sie nicht an. Wie heißt das?", "Schwarzarbeit", "—", "Niemand zahlt dann für Ihre Rente."]
+    - - ["RV auf der Abrechnung: Wofür sparen Sie da?", "Rente", "Rentenversicherung, Alter", "RV heißt Rentenversicherung."]
+      - ["KV: Welche Versicherung ist das?", "Krankenversicherung", "—", "Arzt, Krankenhaus, Medikamente."]
+      - ["LSt: Welche Steuer ist das?", "Lohnsteuer", "—", "Sie geht an den Staat."]
+      - ["PV: Welche Versicherung ist das?", "Pflegeversicherung", "—", "Hilfe, wenn man gepflegt werden muss."]
+      - ["Wie heißt das Geld, das wirklich auf dem Konto ankommt?", "netto", "Nettolohn, Auszahlung", "Es steht unten auf der Abrechnung."]

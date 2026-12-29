@@ -1,0 +1,180 @@
+# Worksheet and test of the lesson "Kündigungsschutzgesetz"; format: CLAUDE.md, "Worksheets and tests".
+blatt:
+  titel: "Duell im Wilden Westen"
+  auftakt: "Parkchef Goldzahn will alle loswerden. Kennen Sie die Regeln? Finden Sie das **Lösungswort**."
+  wissen:
+    - ["In sehr kleinen Firmen gilt das Kündigungsschutzgesetz nicht.", ja]
+    - ["Für eine Klage habe ich ein Jahr Zeit.", nein]
+    - ["Der Chef braucht in größeren Firmen einen erlaubten Grund.", ja]
+    - ["Wer klagt, bekommt immer eine Abfindung.", nein]
+    - ["Das Arbeitsgericht kann mich ins Gefängnis schicken.", nein]
+    - ["Beim Gericht hilft man mir, die Klage zu schreiben.", ja]
+    - ["Teilzeit zählt bei der Größe der Firma gar nicht.", nein]
+    - ["Der Chef muss den Grund vor Gericht beweisen.", ja]
+  rechnen:
+    titel: "Rechnen Sie wie beim Gericht."
+    beispiel: {person: rosalie, text: "9 Leute in Vollzeit, 4 Leute mit 20 Stunden (jede Person zählt halb): **11 Leute**.", leiste: ["9", "+", "4 halbe", "=", "11"]}
+    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    plaetze:
+      - person: jurek
+        text: "In der Firma: **{}** mit 20 Stunden (zählen halb). Zusammen: ____"
+        varianten:
+          - ["8 Leute in Vollzeit, 6", "11 Leute", "14 Leute", "8 Leute"]
+          - ["5 Leute in Vollzeit, 8", "9 Leute", "13 Leute", "5 Leute"]
+          - ["10 Leute in Vollzeit, 4", "12 Leute", "14 Leute", "10 Leute"]
+          - ["6 Leute in Vollzeit, 2", "7 Leute", "8 Leute", "6 Leute"]
+          - ["9 Leute in Vollzeit, 8", "13 Leute", "17 Leute", "9 Leute"]
+      - person: kwabena
+        text: "Der Brief kommt am **{}**. Letzter Tag für die Klage: ____"
+        tipp: "Tipp: 3 Wochen sind 21 Tage."
+        varianten:
+          - ["Dienstag, 2. März", "23. März", "2. April", "16. März"]
+          - ["Mittwoch, 7. April", "28. April", "7. Mai", "21. April"]
+          - ["Donnerstag, 3. Juni", "24. Juni", "3. Juli", "17. Juni"]
+          - ["Montag, 6. September", "27. September", "6. Oktober", "20. September"]
+          - ["Freitag, 5. November", "26. November", "5. Dezember", "19. November"]
+      - person: nilufar
+        text: "Abfindung: ein halber Monatslohn pro Jahr. **{}** in der Firma. Das sind: ____"
+        varianten:
+          - ["2.000 € im Monat, 6 Jahre", "6.000 €", "12.000 €", "2.000 €"]
+          - ["2.400 € im Monat, 5 Jahre", "6.000 €", "12.000 €", "2.400 €"]
+          - ["3.000 € im Monat, 4 Jahre", "6.000 €", "12.000 €", "3.000 €"]
+          - ["2.200 € im Monat, 10 Jahre", "11.000 €", "22.000 €", "2.200 €"]
+          - ["2.800 € im Monat, 5 Jahre", "7.000 €", "14.000 €", "2.800 €"]
+  wahl:
+    titel: "Gilt hier das Kündigungsschutzgesetz?"
+    anleitung: "Zwei Dinge müssen stimmen: Zeit und Größe. Kreuzen Sie an."
+    optionen: ["Es gilt.", "Person ist zu kurz da.", "Firma ist zu klein."]
+    plaetze:
+      - person: konstantin
+        varianten:
+          - {text: "Seit 3 Jahren da. Fotoladen mit 4 Leuten.", richtig: 2, warum: "Es müssen mehr als 10 sein."}
+          - {text: "Seit 2 Monaten da. Kaufhaus mit 200 Leuten.", richtig: 1, warum: "Es müssen mehr als 6 Monate sein."}
+          - {text: "Seit 1 Jahr da. Druckerei mit 40 Leuten.", richtig: 0, warum: "Zeit und Größe stimmen."}
+          - {text: "Seit 8 Jahren da. Café mit 7 Leuten.", richtig: 2, warum: "Auch nach vielen Jahren: Die Firma ist zu klein."}
+          - {text: "Seit 5 Monaten da. Lager mit 90 Leuten.", richtig: 1, warum: "Es fehlt noch mehr als ein Monat."}
+      - person: moritz
+        varianten:
+          - {text: "Seit 7 Monaten da. Hotel mit 25 Leuten.", richtig: 0, warum: "Mehr als 6 Monate und mehr als 10 Leute."}
+          - {text: "Seit 4 Jahren da. Bar mit 10 Leuten, alle in Vollzeit.", richtig: 2, warum: "Genau 10 reicht nicht."}
+          - {text: "Seit 3 Wochen da. Brauerei mit 60 Leuten.", richtig: 1, warum: "Es müssen mehr als 6 Monate sein."}
+          - {text: "Seit 2 Jahren da. Restaurant mit 15 Leuten in Vollzeit.", richtig: 0, warum: "Zeit und Größe stimmen."}
+          - {text: "Seit 5 Jahren da. Kiosk mit 2 Leuten.", richtig: 2, warum: "Die Firma ist zu klein."}
+      - person: karacho
+        varianten:
+          - {text: "Seit 4 Monaten da. Zirkus mit 80 Leuten.", richtig: 1, warum: "Es müssen mehr als 6 Monate sein."}
+          - {text: "Seit 6 Jahren da. Theater mit 11 Leuten in Vollzeit.", richtig: 0, warum: "11 ist mehr als 10."}
+          - {text: "Seit 9 Jahren da. Reitschule mit 5 Leuten.", richtig: 2, warum: "Die Firma ist zu klein."}
+          - {text: "Seit 1 Monat da. Filmstudio mit 300 Leuten.", richtig: 1, warum: "Die Größe stimmt, aber die Zeit nicht."}
+          - {text: "Seit 3 Jahren da. Sportverein mit 20 Leuten in Vollzeit.", richtig: 0, warum: "Zeit und Größe stimmen."}
+  suche:
+    - ["Vor welchem Gericht streitet man über den Job?", frist, ARBEITSGERICHT]
+    - ["Der erste Termin beim Gericht. Alle suchen eine Einigung.", gericht, GÜTEVERHANDLUNG]
+    - ["Geld, das man einmal bekommt, wenn der Job endet", gericht, ABFINDUNG]
+    - ["Wen trifft es am wenigsten hart? Das muss der Chef prüfen.", saeulen, SOZIALAUSWAHL]
+    - ["Wer hilft beim Gericht kostenlos beim Schreiben?", frist, RECHTSANTRAGSTELLE]
+    - ["Vor einer Kündigung wegen Verhalten kommt meistens die …", saeulen, ABMAHNUNG]
+    - ["Wenig Geld? Dann bezahlt vielleicht der Staat die Anwältin.", frist, PROZESSKOSTENHILFE]
+    - ["Frauen, die ein Baby erwarten, haben besonderen Schutz.", besonderer-schutz, SCHWANGERE]
+    - ["Der Brief ist bei Ihnen angekommen. Wie heißt das?", frist, ZUGANG]
+    - ["Ein Beispiel für sehr falsches Verhalten: Man nimmt etwas weg.", saeulen, DIEBSTAHL]
+  woerter: [PIANISTIN, SCHMIEDIN, WOHNWAGEN, HOLZPFERD, BARKEEPER]
+  spiel: "Duell um zwölf"
+  spickzettel:
+    - ["Das Gesetz gilt nach mehr als", 6, "Monaten"]
+    - ["und in Firmen mit mehr als", 10, "Leuten"]
+    - ["Klage beim Gericht: in", 3, "Wochen"]
+    - ["So viele erlaubte Gründe gibt es:", 3, ""]
+    - ["Schwanger? Sagen Sie es in", 2, "Wochen"]
+raetsel:
+  - ["Ein Tier, auf dem man reitet", PFERD]
+  - ["Hut, Pferd und Sterne am Abend: Er arbeitet im Wilden Westen.", COWBOY]
+  - ["Man trägt ihn auf dem Kopf.", HUT]
+  - ["Er leitet die Firma.", CHEF]
+  - ["Sie kommt im Umschlag.", POST]
+  - ["7 Tage", WOCHE]
+  - ["Geld für die Arbeit", LOHN]
+  - ["Darauf schreibt man.", PAPIER]
+  - ["Man sitzt darauf.", STUHL]
+  - ["Es leuchtet nachts am Himmel.", MOND]
+  - ["Ein anderes Wort für Firma", BETRIEB]
+  - ["Wer eine Frage bekommt, gibt eine …", ANTWORT]
+test:
+  abc:
+    - - ["Der Brief kommt am Montag, 12. Juli. Wann ist der letzte Tag für die Klage?", "2. August", "12. August", "26. Juli", "3 Wochen später, wieder ein Montag."]
+      - ["Der Brief kommt am Dienstag, 19. Januar. Wann ist der letzte Tag für die Klage?", "9. Februar", "19. Februar", "2. Februar", "3 Wochen später, wieder ein Dienstag."]
+      - ["Der Brief kommt am Mittwoch, 18. August. Wann ist der letzte Tag für die Klage?", "8. September", "18. September", "1. September", "3 Wochen später, wieder ein Mittwoch."]
+      - ["Der Brief kommt am Donnerstag, 14. Oktober. Wann ist der letzte Tag für die Klage?", "4. November", "14. November", "28. Oktober", "3 Wochen später, wieder ein Donnerstag."]
+      - ["Der Brief kommt am Dienstag, 25. Mai. Wann ist der letzte Tag für die Klage?", "15. Juni", "25. Juni", "8. Juni", "3 Wochen später, wieder ein Dienstag."]
+    - - ["Die Firma hat zu wenig Aufträge und streicht Stellen. Welcher Grund ist das?", "betriebsbedingt", "personenbedingt", "verhaltensbedingt", "Der Grund liegt in der Firma."]
+      - ["Jemand arbeitet trotz Abmahnung einfach nicht. Welcher Grund ist das?", "verhaltensbedingt", "personenbedingt", "betriebsbedingt", "Die Person verhält sich falsch."]
+      - ["Eine Pflegerin ist sehr lange krank, Besserung ist nicht in Sicht. Welcher Grund ist das?", "personenbedingt", "betriebsbedingt", "verhaltensbedingt", "Sie kann nichts dafür."]
+      - ["Zwei Abteilungen werden eine, drei Stellen fallen weg. Welcher Grund ist das?", "betriebsbedingt", "verhaltensbedingt", "personenbedingt", "Die Firma wird umgebaut."]
+      - ["Der Chef mag Ihre laute Stimme nicht. Welcher erlaubte Grund ist das?", "gar keiner", "personenbedingt", "verhaltensbedingt", "Geschmack ist kein erlaubter Grund."]
+    - - ["Eine Stelle fällt weg. Wen trifft die Kündigung wohl härter?", "Vater mit drei Kindern, 55 Jahre", "Mann ohne Kinder, 25 Jahre, erst ein Jahr in der Firma", "beide genau gleich", "Alter, Zeit in der Firma und Kinder zählen."]
+      - ["Der Chef muss auswählen, wer geht. Was darf dabei zählen?", "wie lange jemand da ist", "wie freundlich jemand lacht", "aus welchem Land jemand kommt", "Auch Alter, Kinder und Schwerbehinderung zählen."]
+      - ["Ihre Stelle fällt weg. Wonach fragen Sie in der Firma?", "nach einer anderen freien Stelle", "nach der Adresse vom Chef", "nach dem Lohn der Kollegin aus dem Büro", "Eine freie Stelle kann die Kündigung verhindern."]
+      - ["Der Chef hat Sie ausgewählt, nicht den Kollegen. Was dürfen Sie verlangen?", "eine Erklärung", "die Stelle vom Chef", "ein neues Auto", "Er muss sagen, warum."]
+      - ["Was darf bei der Auswahl keine Rolle spielen?", "die Religion", "die Kinder", "das Alter", "Das wäre verboten."]
+    - - ["Sie verpassen die 3 Wochen. Was passiert meistens?", "Die Kündigung gilt.", "Der Chef muss neu schreiben.", "Sie bekommen noch ein Jahr.", "Auch dann, wenn sie einen Fehler hat."]
+      - ["Heute ist der letzte Tag für Ihre Klage. Was machen Sie?", "sie zum Gericht bringen", "sie heute mit der Post schicken", "bis nächste Woche warten", "Sie muss heute beim Gericht sein."]
+      - ["Sie möchten klagen und können nicht gut schreiben. Wohin gehen Sie?", "zur Rechtsantragstelle", "zur Krankenkasse im Zentrum", "zum Finanzamt", "Dort hilft man kostenlos."]
+      - ["Was bringen Sie zum Gericht mit?", "Brief und Arbeitsvertrag", "Geburtsurkunde und Fotos", "Mietvertrag und Schlüssel", "Und die letzten Lohnabrechnungen."]
+      - ["Ab wann zählen die 3 Wochen?", "Der Brief ist da.", "Der Chef hat ihn geschrieben.", "Sie haben mit einem Anwalt gesprochen.", "Es zählt der Tag, an dem er ankommt."]
+    - - ["Was ist das Arbeitsgericht?", "Es löst Streit im Job.", "Es bestraft Diebe mit Gefängnis.", "Es sucht neue Jobs für Leute.", "Es ist kein Strafgericht."]
+      - ["Was passiert beim ersten Termin?", "Alle suchen eine Einigung.", "Der Chef bekommt eine Strafe vom Richter.", "Sie müssen eine Prüfung machen.", "Eine Richterin oder ein Richter spricht mit beiden."]
+      - ["Der Richter schlägt etwas vor, und Sie verstehen es nicht. Was sagen Sie?", "„Bitte einfacher.“", "„Ja, ich unterschreibe.“", "nichts", "Nachfragen ist erlaubt."]
+      - ["Sie gewinnen beim ersten Prozess. Wer bezahlt Ihre Anwältin?", "Sie selbst", "die Firma allein", "das Finanzamt", "In der ersten Instanz zahlt jede Seite selbst."]
+      - ["Beide Seiten einigen sich nicht. Was kommt am Ende?", "ein Urteil", "eine Abmahnung", "ein neuer Vertrag", "Nach einem zweiten Termin."]
+    - - ["Wie kommt eine gültige Kündigung?", "auf Papier, unterschrieben", "als Nachricht auf dem Handy", "mit einem Anruf am Abend", "Papier und Unterschrift mit der Hand."]
+      - ["Sie sind schwanger, der Chef weiß es nicht und kündigt. Was machen Sie?", "es ihm schnell sagen", "erst nach der Geburt sprechen", "sofort den Koffer packen", "Innerhalb von 2 Wochen."]
+      - ["Kleine Werkstatt mit 4 Leuten. Was muss der Chef trotzdem einhalten?", "die Frist", "die Auswahl nach Alter und Kindern", "eine Wahl im Team", "Frist und Form gelten überall."]
+      - ["Kleine Bäckerei mit 3 Leuten: „Ich kündige Ihnen wegen Ihrer Herkunft.“ Darf der Chef das?", "nein, nie", "ja, die Firma ist klein", "ja, mit einer Frist", "Dieser Grund ist überall verboten."]
+      - ["Wem darf man oft nur kündigen, wenn eine Behörde Ja sagt?", "Eltern in Elternzeit", "allen Leuten mit einem Hund", "allen über 30 Jahren", "Auch Schwangeren und schwerbehinderten Menschen."]
+  janein:
+    - - ["6 Leute in Vollzeit und 6 Leute mit 20 Stunden: Sind das mehr als 10?", nein, "6 + 3 = 9."]
+      - ["8 Leute in Vollzeit und 10 Leute mit 20 Stunden: Sind das mehr als 10?", ja, "8 + 5 = 13."]
+      - ["9 Leute in Vollzeit und 2 Leute mit 20 Stunden: Sind das mehr als 10?", nein, "9 + 1 = 10. Genau 10 reicht nicht."]
+      - ["10 Leute in Vollzeit und 5 Auszubildende: Zählt die Firma mehr als 10?", nein, "Auszubildende zählen nicht mit."]
+      - ["7 Leute in Vollzeit und 8 Leute mit 20 Stunden: Sind das mehr als 10?", ja, "7 + 4 = 11."]
+    - - ["Gilt die Frist für die Klage auch in kleinen Firmen?", ja, "Auch dort sind es 3 Wochen."]
+      - ["Reicht es, wenn die Klage am letzten Tag bei der Post ist?", nein, "Sie muss beim Gericht sein."]
+      - ["Kann man auch ohne Anwältin klagen?", ja, "Die Rechtsantragstelle hilft."]
+      - ["Muss man für die Hilfe in der Rechtsantragstelle bezahlen?", nein, "Sie ist kostenlos."]
+      - ["Muss der Chef vor Gericht zeigen, dass der Grund stimmt?", ja, "Er muss es beweisen."]
+    - - ["Hat jede Person nach einer Kündigung das Recht auf Geld von der Firma?", nein, "Einen allgemeinen Anspruch gibt es nicht."]
+      - ["Kann man sich vor Gericht einigen und dafür Geld bekommen?", ja, "Das passiert oft."]
+      - ["Sie unterschreiben ein Angebot vor Gericht. Müssen Sie es vorher verstehen?", ja, "Fragen Sie nach, bis alles klar ist."]
+      - ["Schickt das Arbeitsgericht Menschen ins Gefängnis?", nein, "Es ist kein Strafgericht."]
+      - ["Haben Sie wenig Geld: Gibt es trotzdem Hilfe für die Anwaltskosten?", ja, "Fragen Sie nach Prozesskostenhilfe."]
+    - - ["Fristlos wegen einmal 5 Minuten zu spät: Ist das in Ordnung?", nein, "Das ist kein schwerer Fall."]
+      - ["Der Chef kündigt Ihnen, weil Sie eine andere Religion haben. Ist das erlaubt?", nein, "Das ist immer verboten."]
+      - ["Haben Mitglieder im Betriebsrat besonderen Schutz?", ja, "Man kann ihnen nur schwer kündigen."]
+      - ["Der Chef kündigt per Fax. Gilt das?", nein, "Papier mit echter Unterschrift ist nötig."]
+      - ["Ist eine Kündigung wegen langer Krankheit immer verboten?", nein, "Sie ist manchmal möglich, aber schwer."]
+  wort:
+    - - ["Vier Leute in Vollzeit, sechs mit 20 Stunden. Wie viele zählt das Gesetz?", "7", "sieben", "4 + 3."]
+      - ["Zehn Leute in Vollzeit, zwei mit 20 Stunden. Wie viele zählt das Gesetz?", "11", "elf", "10 + 1."]
+      - ["Sechs Leute in Vollzeit, vier mit 20 Stunden. Wie viele zählt das Gesetz?", "8", "acht", "6 + 2."]
+      - ["Drei Leute in Vollzeit, vier mit 20 Stunden. Wie viele zählt das Gesetz?", "5", "fünf", "3 + 2."]
+      - ["Elf Leute in Vollzeit, acht mit 20 Stunden. Wie viele zählt das Gesetz?", "15", "fünfzehn", "11 + 4."]
+    - - ["2.000 € Lohn im Monat, 8 Jahre in der Firma. Die Firma bietet ein halbes Gehalt pro Jahr. Wie viel Euro sind das?", "8.000", "8000", "1.000 mal 8."]
+      - ["2.600 € Lohn im Monat, 2 Jahre in der Firma. Die Firma bietet ein halbes Gehalt pro Jahr. Wie viel Euro sind das?", "2.600", "2600", "1.300 mal 2."]
+      - ["3.000 € Lohn im Monat, 3 Jahre in der Firma. Die Firma bietet ein halbes Gehalt pro Jahr. Wie viel Euro sind das?", "4.500", "4500", "1.500 mal 3."]
+      - ["2.400 € Lohn im Monat, 10 Jahre in der Firma. Die Firma bietet ein halbes Gehalt pro Jahr. Wie viel Euro sind das?", "12.000", "12000", "1.200 mal 10."]
+      - ["2.200 € Lohn im Monat, 4 Jahre in der Firma. Die Firma bietet ein halbes Gehalt pro Jahr. Wie viel Euro sind das?", "4.400", "4400", "1.100 mal 4."]
+    - - ["Mehr als wie viele Monate müssen Sie da sein, damit das Gesetz gilt?", "6", "—", "Ohne Unterbrechung."]
+      - ["Mehr als wie viele Leute muss die Firma haben, damit das Gesetz gilt?", "10", "—", "Genau 10 reicht nicht."]
+      - ["Wie viele Gruppen von erlaubten Gründen gibt es?", "3", "—", "Verhalten, Person, Betrieb."]
+      - ["Sie sind schwanger und gekündigt. Wie viele Wochen haben Sie, um es dem Chef zu sagen?", "2", "—", "Am besten schriftlich."]
+      - ["Nach der Kündigung: In wie vielen Tagen melden Sie sich bei der Agentur für Arbeit?", "3", "—", "Wenn der Job in weniger als 3 Monaten endet."]
+    - - ["Wie heißt das Geld, das man manchmal einmal zum Abschied bekommt?", "Abfindung", "—", "Man bekommt es nicht automatisch."]
+      - ["Der Brief ist bei Ihnen angekommen. Ab diesem Tag zählt die Frist. Wie heißt das Wort dafür?", "Zugang", "—", "Zum Beispiel, wenn er im Briefkasten liegt."]
+      - ["Beide Seiten geben nach und einigen sich vor Gericht. Wie heißt das?", "Vergleich", "Einigung", "So enden viele Verfahren."]
+      - ["Wie heißt die Entscheidung vom Gericht am Ende?", "Urteil", "—", "Wenn sich niemand einigt."]
+      - ["Wer hilft Mitgliedern bei Streit im Job? (Verein für Arbeitnehmer)", "Gewerkschaft", "—", "Sie berät ihre Mitglieder."]
+    - - ["Womit warnt der Chef Sie meistens, bevor er wegen Ihres Verhaltens kündigt?", "Abmahnung", "—", "Sie bekommen eine Chance."]
+      - ["Was muss mit der Hand auf der Kündigung stehen?", "Unterschrift", "—", "Sonst gilt sie nicht."]
+      - ["Eine Kündigung ohne Frist nennt man …", "fristlos", "außerordentlich", "Nur bei schweren Fällen."]
+      - ["Wie heißt die Auswahl nach Alter, Kindern und Zeit in der Firma?", "Sozialauswahl", "—", "Nur bei Gründen aus dem Betrieb."]
+      - ["Zwölf Wochen kein Geld nach eigener Kündigung: Wie heißt das?", "Sperrzeit", "—", "Auch nach einem Aufhebungsvertrag."]
