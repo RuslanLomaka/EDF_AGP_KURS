@@ -164,7 +164,7 @@ szenen:
     bei: hera
     uhr: "8:00"
     auftrag: "Vor dem Tempel steht Hera mit einer Liste. Alle Götter bekommen heute ihre Papiere. Gehen Sie zu ihr."
-    text: "„Der Olymp macht zu“, sagt Hera. „Ab morgen wollen alle selbstständig sein. Mein Mann glaubt: **Dann bekommt er jeden Monat Lohn, nur ohne Chef.** Sagen Sie ihm bitte, was selbstständig wirklich heißt.“"
+    text: "„Der Olymp macht zu“, sagt Hera. „Ab morgen wollen alle selbstständig sein. Mein Mann glaubt: Dann bekommt er jeden Monat Lohn, nur ohne Chef. Sagen Sie ihm bitte, was selbstständig wirklich heißt.“"
     antworten:
       - {punkte: 1, text: "Selbstständig heißt: Man hat keinen Chef und immer frei.", wirkung: "„Keinen Chef, das stimmt“, sagt Hera. „Aber frei? Der Nächste, der das glaubt, ist Dionysos.“ Hinter dem Tempel klirrt ein Glas."}
       - {punkte: 2, text: "Man arbeitet auf eigene Rechnung und trägt das Risiko selbst.", wirkung: "„Kein Kunde, kein Geld“, sagt Hera langsam. Hinter ihr wird es dunkel. Zeus hat zugehört."}
@@ -176,7 +176,7 @@ szenen:
     bei: hermes
     uhr: "8:30"
     auftrag: "Hermes läuft auf der Stelle. Er kann nicht anders. Gehen Sie zu ihm, er ist der erste Kunde."
-    text: "„Schnell, ich will heute noch gründen!“, ruft Hermes. „Unten in der Stadt gibt es sechs Stationen. **Muss ich wirklich zu allen sechs?** Dann bin ich ja erst in vier Minuten fertig!“"
+    text: "„Schnell, ich will heute noch gründen!“, ruft Hermes. „Unten in der Stadt gibt es sechs Stationen. Muss ich wirklich zu allen sechs? Dann bin ich ja erst in vier Minuten fertig!“"
     art: laufzettel
     frage: "Welche Stationen sind nötig? Tippen Sie alle an, aber keine zu viel."
     kulisse: wolken
@@ -204,7 +204,7 @@ szenen:
     bei: ikarus
     uhr: "9:30"
     auftrag: "Am Rand der Wolke steht Ikarus mit neuen Flügeln und sehr viel Papier. Der Wind wartet schon. Helfen Sie ihm."
-    text: "„Ich mache Rundflüge!“, sagt Ikarus. „Die IHK sagt, ich brauche zuerst einen **Businessplan**. Ich habe alles aufgeschrieben, was mir eingefallen ist. Dann kam der Wind.“ Ein Blatt fliegt vorbei. Darauf ist eine Sonne mit einem bösen Gesicht."
+    text: "„Ich mache Rundflüge!“, sagt Ikarus. „Die IHK sagt, ich brauche zuerst einen Businessplan. Ich habe alles aufgeschrieben, was mir eingefallen ist. Dann kam der Wind.“ Ein Blatt fliegt vorbei. Darauf ist eine Sonne mit einem bösen Gesicht."
     art: fangen
     frage: "Fangen Sie nur, was in einen Businessplan gehört."
     bild: brief
@@ -234,7 +234,7 @@ szenen:
     bei: hephaistos
     uhr: "10:30"
     auftrag: "Im Gründerzentrum ist es dunkel. Hephaistos, der Hausmeister, steht vor dem Sicherungskasten. Gehen Sie zu ihm."
-    text: "„Zeus wollte nur sein Handy laden“, sagt Hephaistos. „**Jetzt ist der ganze siebte Stock ohne Strom.** Und die Kabel haben Schilder mit Amtsdeutsch. Schmieden kann ich. Aber wer schreibt denn solche Wörter auf ein Kabel?“"
+    text: "„Zeus wollte nur sein Handy laden“, sagt Hephaistos. „Jetzt ist der ganze siebte Stock ohne Strom. Und die Kabel haben Schilder mit Amtsdeutsch. Schmieden kann ich. Aber wer schreibt denn solche Wörter auf ein Kabel?“"
     art: verbinden
     frage: "Was gehört zusammen? Verbinden Sie die Paare."
     paare:
@@ -255,7 +255,7 @@ szenen:
     bei: apollon
     uhr: "11:30"
     auftrag: "Zwischen zwei Regalen übt Apollon ein Lied über sich selbst. Warten Sie auf eine Pause. Oder gehen Sie einfach hin."
-    text: "„Ich singe auf Hochzeiten, und ich verkaufe T-Shirts mit meinem Gesicht“, sagt Apollon. „Singen ist Kunst, also ein freier Beruf. **Dann schreibe ich einfach überall ‚Künstler‘ hin**, auch für die T-Shirts. Richtig?“"
+    text: "„Ich singe auf Hochzeiten, und ich verkaufe T-Shirts mit meinem Gesicht“, sagt Apollon. „Singen ist Kunst, also ein freier Beruf. Dann schreibe ich einfach überall ‚Künstler‘ hin, auch für die T-Shirts. Richtig?“"
     antworten:
       - {punkte: 0, text: "Ja. Wer sich Künstler nennt, ist einer.", wirkung: "Am nächsten Tag nennen sich alle Künstler. Sogar der Kopierer. Das Finanzamt hat viele Fragen."}
       - {punkte: 2, text: "Vorsicht, T-Shirts sind Handel. Fragen Sie vorher beim Finanzamt.", wirkung: "„Dann bin ich ja zwei!“, ruft Apollon. „Ein Künstler und ein Laden!“ Er schreibt sofort ein Duett."}
@@ -267,7 +267,7 @@ szenen:
     bei: zeus
     uhr: "14:00"
     auftrag: "In der Gründerstraße steht Zeus und hält eine Wartenummer in der Hand. Sie raucht ein bisschen. Gehen Sie vorsichtig zu ihm."
-    text: "„Ich habe die Menschen gerettet, und jetzt soll ich **einen Antrag** ausfüllen?“, donnert Zeus. Es beginnt zu regnen. Es hört wieder auf. „Verzeihung. Das passiert, wenn ich Formulare sehe. Meine Familie ist auch da. Alle haben Ideen. Leider.“"
+    text: "„Ich habe die Menschen gerettet, und jetzt soll ich einen Antrag ausfüllen?“, donnert Zeus. Es beginnt zu regnen. Es hört wieder auf. „Verzeihung. Das passiert, wenn ich Formulare sehe. Meine Familie ist auch da. Alle haben Ideen. Leider.“"
     art: laufzettel
     frage: "Welche Stationen sind nötig? Tippen Sie alle an, aber keine zu viel."
     kulisse: strasse
@@ -300,7 +300,7 @@ szenen:
     bei: sisyphos
     uhr: "15:00"
     auftrag: "Im Park steht Sisyphos neben einem großen Stein. Er macht gerade Pause. Der Stein nicht. Sprechen Sie mit ihm."
-    text: "„Ich bin schon lange selbstständig“, sagt Sisyphos stolz. „Ich habe **einen einzigen Kunden**. Er sagt mir, wann ich komme, welchen Stein ich nehme und welchen Berg. Urlaub gibt es nicht. Ich schreibe jeden Monat eine Rechnung. Ist doch toll, oder?“"
+    text: "„Ich bin schon lange selbstständig“, sagt Sisyphos stolz. „Ich habe einen einzigen Kunden. Er sagt mir, wann ich komme, welchen Stein ich nehme und welchen Berg. Urlaub gibt es nicht. Ich schreibe jeden Monat eine Rechnung. Ist doch toll, oder?“"
     antworten:
       - {punkte: 2, text: "Das klingt wie angestellt. Lassen Sie das prüfen.", wirkung: "„Dann hätte ich ja Urlaub gehabt“, sagt Sisyphos. „Dreitausend Jahre Urlaub.“ Er setzt sich. Der Stein setzt sich auch."}
       - {punkte: 1, text: "Suchen Sie sich einfach noch einen zweiten Berg.", wirkung: "„Mehr Kunden sind gut“, sagt Sisyphos. „Aber der erste Chef bleibt ja ein Chef.“ Er schaut den Berg an. Der Berg schaut weg."}
@@ -312,7 +312,7 @@ szenen:
     bei: persephone
     uhr: "16:00"
     auftrag: "Vor dem letzten Haus streicht Persephone ein Ladenschild: „Blumen und Granatäpfel“. Die Farbe ist noch nass. Gehen Sie zu ihr."
-    text: "„Ich bekomme Arbeitslosengeld, noch 200 Tage“, sagt Persephone. „Morgen mache ich meinen Blumenladen auf! Und wenn er gut läuft, **beantrage ich nächste Woche den Gründungszuschuss**. So kann ich zuerst testen. Schlau, oder?“"
+    text: "„Ich bekomme Arbeitslosengeld, noch 200 Tage“, sagt Persephone. „Morgen mache ich meinen Blumenladen auf! Und wenn er gut läuft, beantrage ich nächste Woche den Gründungszuschuss. So kann ich zuerst testen. Schlau, oder?“"
     antworten:
       - {punkte: 0, text: "Sehr schlau. Das Geld kommt dann rückwirkend.", wirkung: "Persephone macht auf. Nächste Woche macht das Amt zu. Also nicht das Amt, aber der Ordner mit ihrem Namen."}
       - {punkte: 1, text: "Besser gar nicht beantragen. Das bekommt sowieso niemand.", wirkung: "„Schade“, sagt Persephone. „Fragen kostet doch nichts.“ Sie hat recht. Sogar in der Unterwelt gibt es eine Beratung."}
@@ -324,7 +324,7 @@ szenen:
     bei: medusa
     uhr: "19:00"
     auftrag: "Auf dem Eröffnungsfest leuchten die Laternen. Medusa trägt eine Sonnenbrille, und das ist gut so. Gehen Sie zu ihr. Schauen Sie auf die Schuhe."
-    text: "„Meine Haare sind nervös“, sagt Medusa. Es zischt. „Wir sind die letzten drei. Alle sagen, **unsere Fälle sind kompliziert**. Der letzte Berater hat mich angesehen und dann nichts mehr gesagt. Er steht noch im Büro.“"
+    text: "„Meine Haare sind nervös“, sagt Medusa. Es zischt. „Wir sind die letzten drei. Alle sagen, unsere Fälle sind kompliziert. Der letzte Berater hat mich angesehen und dann nichts mehr gesagt. Er steht noch im Büro.“"
     art: laufzettel
     frage: "Welche Stationen sind nötig? Tippen Sie alle an, aber keine zu viel."
     kulisse: abend

@@ -75,7 +75,7 @@ Als **Selbstständige** oder **Selbstständiger** ist das anders:
 - Sie verdienen nur Geld, wenn Kunden zahlen. Einen festen Lohn gibt es nicht.
 - Sie tragen das **Risiko**: Wenn das Geschäft schlecht läuft, verlieren Sie Geld.
 - Um Steuern und Versicherungen kümmern Sie sich **selbst**.
-- Wenn Sie krank sind oder Urlaub machen, bezahlt Sie niemand.
+- Wenn Sie krank sind oder Urlaub machen, zahlt kein Arbeitgeber weiter.
 
 Ein Beispiel: Tarek ist Maler. Als Angestellter bekommt er seinen Lohn auch im Februar, wenn es wenig Arbeit gibt. Als Selbstständiger verdient er im Mai vielleicht viel und im Februar gar nichts. Die Miete für sein Lager kommt trotzdem jeden Monat.
 
@@ -118,7 +118,7 @@ Man kann auch **beides** haben. Ein Beispiel: Lucía malt Bilder. Das ist Kunst,
 |---|---|---|
 | Anmeldung | Gewerbeamt | nur Finanzamt |
 | Gewerbesteuer | ja | nein |
-| IHK oder Handwerkskammer | Mitglied | nein |
+| IHK oder Hand&shy;werks&shy;kammer | Mitglied | nein |
 
 ::: info
 **Wer entscheidet?** Nicht Sie selbst, sondern die Ämter: vor allem das **Finanzamt**, manchmal auch das Gewerbeamt. Wenn Sie unsicher sind, fragen Sie dort oder bei der IHK nach – am besten, bevor Sie anfangen. Viele Berufe finden Sie auch im [Berufe-Lexikon](https://www.wir-gruenden-in-deutschland.de/berufe-lexikon) von „Wir gründen in Deutschland“.
@@ -165,7 +165,7 @@ Für manche Gewerbe brauchen Sie eine **Erlaubnis**, bevor Sie anfangen dürfen.
 - **Makler**, zum Beispiel für Wohnungen,
 - eine **Gaststätte**, die Alkohol ausschenkt (in vielen Bundesländern).
 
-Fragen Sie beim **Gewerbeamt**, bevor Sie Miete bezahlen oder Geräte kaufen. Ein Beispiel: Samira mietet einen Raum für ein kleines Lokal. Die Erlaubnis bekommt sie dort nicht, denn der Raum hat keine Toilette für Gäste. Die Miete muss sie trotzdem zahlen. [Und wenn ich Essen verkaufe?]{#t-essen .plus art="tipp" text="Wer mit offenen Lebensmitteln arbeitet, braucht vorher eine kurze Schulung beim Gesundheitsamt. Das gilt auch für Angestellte in der Küche. Fragen Sie nach der „Belehrung nach dem Infektionsschutzgesetz“."}
+Fragen Sie beim **Gewerbeamt**, bevor Sie Miete bezahlen oder Geräte kaufen. Ein Beispiel: Samira mietet einen Raum für ein kleines Lokal. Die Erlaubnis bekommt sie dort nicht, denn der Raum ist für ein Lokal nicht geeignet. Die Miete muss sie trotzdem zahlen. [Und wenn ich Essen verkaufe?]{#t-essen .plus art="tipp" text="Wer mit offenen Lebensmitteln arbeitet, braucht vorher eine kurze Schulung beim Gesundheitsamt. Das gilt auch für Angestellte in der Küche. Fragen Sie nach der „Belehrung nach dem Infektionsschutzgesetz“."}
 
 ## Handwerk: Brauche ich einen Meisterbrief? {#handwerk}
 
@@ -189,9 +189,9 @@ Andere Handwerke sind **zulassungsfrei**, zum Beispiel Schuhmacher, Maßschneide
 5. **Anmelden**: Gewerbeamt, Finanzamt, eventuell Handelsregister und Versicherungen. Mehr dazu in [Teil 4](/artikel/firma-anmelden/).
 6. **Pflichten erfüllen**: Buchhaltung, Steuern, Rechnungen. Mehr dazu in [Teil 5](/artikel/pflichten-als-unternehmer/).
 
-## Hilfe und Geld für den Start {#hilfe}
+## Hilfe und Geld für den Start {#geld}
 
-**Beratung** gibt es zum Beispiel bei der **IHK** (Industrie- und Handelskammer), bei der **Handwerkskammer** und in Gründerzentren. Die Seite [Wir gründen in Deutschland](https://www.wir-gruenden-in-deutschland.de/) erklärt die Gründung in mehreren Sprachen. Dort finden Sie auch eine [Beratungsstelle in Ihrer Nähe](https://www.wir-gruenden-in-deutschland.de/beratungsstellen-finder).
+[**Beratung**]{#hilfe} gibt es zum Beispiel bei der **IHK** (Industrie- und Handelskammer), bei der **Handwerkskammer** und in Gründerzentren. Die Seite [Wir gründen in Deutschland](https://www.wir-gruenden-in-deutschland.de/) erklärt die Gründung in mehreren Sprachen. Dort finden Sie auch eine [Beratungsstelle in Ihrer Nähe](https://www.wir-gruenden-in-deutschland.de/beratungsstellen-finder).
 
 **Gründungszuschuss** [**Grün**·dungs·zu·schuss]{.aussprache} von der **Agentur für Arbeit** – für Menschen, die Arbeitslosengeld bekommen:
 
@@ -395,7 +395,7 @@ Hilf mir bei einem einfachen Businessplan. Meine Idee: [Idee in einem Satz]. Mei
 ### „Lohnt sich das überhaupt?“ {#ki-rechnen}
 
 ::: prompt
-Rechne mit mir, ob meine Idee genug Geld bringt. Ich biete an: [Angebot]. Ein Auftrag kostet beim Kunden [Preis] Euro. Material pro Auftrag: [Betrag] Euro. Feste Kosten im Monat: [Miete, Auto, Versicherung …]. Zum Leben brauche ich im Monat [Betrag] Euro. Rechne Schritt für Schritt aus, wie viele Aufträge ich im Monat brauche. Benutze einfache Sätze (Niveau B1) und eine kleine Tabelle. Nenne mir fünf Kosten, die viele vergessen, zum Beispiel Steuern und Krankenversicherung. Sag deutlich, dass das nur eine grobe Rechnung ist.
+Rechne mit mir, ob meine Idee genug Geld bringt. Ich biete an: [Angebot]. Ein Auftrag kostet beim Kunden [Preis] Euro. Material pro Auftrag: [Materialkosten] Euro. Feste Kosten im Monat: [Miete, Auto, Versicherung …]. Zum Leben brauche ich im Monat [Geld zum Leben] Euro. Rechne Schritt für Schritt aus, wie viele Aufträge ich im Monat brauche. Benutze einfache Sätze (Niveau B1) und eine kleine Tabelle. Nenne mir fünf Kosten, die viele vergessen, zum Beispiel Steuern und Krankenversicherung. Sag deutlich, dass das nur eine grobe Rechnung ist.
 :::
 
 ### „Ich muss bei der Ausländerbehörde fragen und weiß nicht, wie.“ {#ki-behoerde}
