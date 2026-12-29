@@ -1,0 +1,114 @@
+/* Worksheets and tests (/…/teacher/druck/): the page of the teacher and the paper. Paper is always light, in A4 and in mm;
+   colours, corners and fonts are those of style.css. druck.py writes the HTML. */
+.dr-karte { padding: 1rem 1.2rem; border: 1.5px solid var(--ton-rand); border-radius: var(--r); background: linear-gradient(135deg, var(--ton-soft), var(--card) 70%); box-shadow: var(--shadow); }
+.dr-karte > p { margin: 0.6rem 0; }
+.dr-zahl { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; font-weight: 700; font-size: 1.15rem; }
+.dr-zahl button, .dr-zahl input { min-width: 2.75rem; height: 2.75rem; font: inherit; font-weight: 800; text-align: center; color: var(--fg); background: var(--card); border: 1.5px solid var(--control); border-radius: 12px; }
+.dr-zahl button { cursor: pointer; }
+.dr-zahl input { width: 4.2rem; font-size: 1.4rem; appearance: textfield; -moz-appearance: textfield; }
+.dr-zahl input::-webkit-inner-spin-button { display: none; }
+#dr-drucken { min-height: 3.4rem; padding: 0.6rem 1.8rem; font: inherit; font-size: 1.2rem; font-weight: 800; color: #fff; background: var(--t); border: 0; border-radius: 14px; cursor: pointer; }
+#dr-papier { font-weight: 700; }
+.dr-loesung { margin: 1rem 0; padding: 0.8rem 1.1rem; border: 1px solid var(--line); border-radius: var(--r); background: var(--card); box-shadow: var(--shadow); }
+.dr-loesung[hidden] { display: none; }
+.dr-loesung h3 { margin: 0 0 0.4rem; }
+.dr-loesung details p { margin: 0.3rem 0; }
+.dr-gross { letter-spacing: 0.12em; color: var(--ton); }
+.dr-rollen { overflow-x: auto; padding: 3px; }
+.dr-grund { margin: 0.6rem 0; }
+.dr-rollen .dr-streifen { width: 100%; min-width: 38rem; padding: 1mm 0 0; }
+.dr-rollen [data-n] { cursor: pointer; color: #15803d; }
+.dr-rollen [data-n].an { background: #dff5e6; border-color: #15803d; }
+#dr-papierstapel { display: none; }
+
+/* ---------- paper */
+.dr-seite, .dr-streifen { --fg: #161a2e; --muted: #535a6e; --line: #c9cede; --ton: var(--dr-t, #4338ca); --ton-soft: color-mix(in srgb, var(--ton) 9%, #fff); --ton-rand: color-mix(in srgb, var(--ton) 42%, #fff);
+  color: var(--fg); font: 11pt/1.38 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; -webkit-print-color-adjust: exact; print-color-adjust: exact; hyphens: manual; }
+.dr-seite *, .dr-streifen * { box-sizing: border-box; }
+.dr-seite { box-sizing: border-box; position: relative; display: flex; flex-direction: column; width: 210mm; height: 296.5mm; padding: 11mm 13mm 9mm; overflow: hidden; background: #fff; }
+.dr-seite p { margin: 0; }
+.dr-kopf { display: flex; gap: 5mm; align-items: flex-start; }
+.dr-kopf > div:first-child { flex: 1; }
+.dr-marke { display: inline-flex; align-items: center; gap: 2mm; margin-right: 1mm; font-weight: 800; font-size: 10.5pt; }
+.dr-marke::before { content: "K"; display: grid; place-items: center; width: 7mm; height: 7mm; border-radius: 2.2mm; background: var(--brand); color: #fff; }
+.dr-pille, .dr-zeit { display: inline-block; padding: 0.4mm 3mm; border: 1px solid var(--ton-rand); border-radius: 99px; background: var(--ton-soft); color: var(--ton); font-size: 9pt; font-weight: 700; white-space: nowrap; }
+.dr-seite .dr-titel { margin: 2.5mm 0 1mm; font-size: 21pt; font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; }
+.dr-klein { font-size: 9.5pt; color: var(--muted); }
+.dr-mitte { text-align: center; }
+.dr-qr { width: 29mm; text-align: center; font-size: 8.5pt; font-weight: 700; }
+.dr-qr svg { display: block; width: 29mm; height: 29mm; margin-top: -1mm; }
+.dr-seite .dr-name { display: flex; gap: 3mm; margin-top: 3mm; font-size: 10pt; font-weight: 600; }
+.dr-name i, .dr-oben i { flex: 1; border-bottom: 1.2px solid var(--fg); }
+.dr-name i.kurz-linie { flex: 0 0 32mm; }
+.dr-kasten { margin-top: 3.4mm; padding: 2.8mm 4mm; border: 1.5px solid var(--ton-rand); border-radius: 4mm; background: #fff; }
+.dr-kasten:first-child { margin-top: 0; }
+.dr-seite .dr-aufgabe { display: flex; align-items: center; gap: 2.5mm; margin-bottom: 1mm; font-size: 12.5pt; font-weight: 750; line-height: 1.2; }
+.dr-aufgabe .dr-zeit { margin-left: auto; }
+.dr-nr { display: inline-grid; place-items: center; min-width: 7mm; height: 7mm; border-radius: 2.2mm; background: var(--ton); color: #fff; font-weight: 800; }
+.dr-blau { background: #eef5ff; border-color: #a9c4f5; }
+.dr-blau .dr-nr { background: #2563eb; }
+.dr-behalten { flex: 1; display: flex; flex-direction: column; margin-bottom: 3mm; border-style: dashed; }
+.dr-seite table { width: 100%; margin: 0; border: 0; border-collapse: collapse; border-radius: 0; background: none; font-size: 10.5pt; }
+.dr-seite td { padding: 1.4mm 1.5mm; border: 0; border-bottom: 1px solid var(--line); }
+.dr-seite table:not(.dr-gitter) tr:last-child td { border-bottom: 0; }
+.dr-seite td.dr-ja { width: 18mm; white-space: nowrap; }
+.dr-kreuz { display: inline-block; width: 4.6mm; height: 4.6mm; border: 1.4px solid var(--fg); border-radius: 1.2mm; background: #fff; vertical-align: -0.8mm; }
+.dr-feld { position: relative; flex: none; width: 8.5mm; height: 9.5mm; border: 1.6px solid var(--fg); border-radius: 1.8mm; background: #fff; }
+.dr-feld sub { position: absolute; right: 0.7mm; bottom: 0.5mm; font-size: 7pt; line-height: 1; color: var(--muted); }
+.dr-person { display: flex; align-items: center; gap: 3mm; margin-top: 1.7mm; }
+.dr-person > div { flex: 1; }
+.dr-bild { flex: none; width: 13mm; height: 13mm; border: 1.2px solid var(--line); border-radius: 2.5mm; }
+.dr-luecke { display: inline-block; border-bottom: 1.3px solid var(--fg); }
+.dr-hoch { margin-top: 4.5mm; }
+.dr-leiste { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; height: 5.6mm; margin-top: 1mm; border: 1.2px solid var(--fg); border-radius: 1.4mm; overflow: hidden; font-size: 8pt; line-height: 5.2mm; text-align: center; }
+.dr-leiste span { background: #dbe0f3; border-right: 1px solid var(--line); }
+.dr-leiste .rand { background: var(--ton); color: #fff; font-weight: 700; }
+.dr-seite .dr-luft { margin-top: 2mm; }
+.dr-code { display: flex; gap: 1.5mm; margin-top: 1.8mm; }
+.dr-code span { flex: 1; padding: 0.6mm 0; border: 1.2px solid var(--line); border-radius: 2mm; font-size: 10pt; text-align: center; white-space: nowrap; }
+.dr-balken { position: relative; height: 6.6mm; border-bottom: 1.2px solid var(--fg); }
+.dr-balken b { position: absolute; top: 0.8mm; height: 5mm; border: 1.2px solid var(--ton); border-radius: 1mm; background: var(--ton-rand); font-size: 8pt; line-height: 4.6mm; text-align: center; }
+.dr-balken b.pause { background: #fff; border: 1.2px dashed var(--fg); }
+.dr-wahl { display: flex; gap: 4mm; margin-top: 1mm; font-size: 10pt; white-space: nowrap; }
+.dr-wahl b { color: var(--ton); }
+.dr-wort { display: flex; justify-content: center; gap: 2mm; margin: 2mm 0; }
+.dr-wort .dr-feld { width: 13mm; height: 12.5mm; }
+.dr-spick { display: flex; align-items: flex-end; gap: 3mm; max-width: 150mm; margin-top: 2.6mm; }
+.dr-spick span { flex: 1; }
+.dr-spick i { width: 20mm; border-bottom: 1.3px solid var(--fg); }
+.dr-spick em { width: 26mm; font-style: normal; }
+.dr-platz { flex: 1; min-height: 16mm; margin-top: 4mm; padding: 1mm 2.5mm; border: 1.2px dashed var(--line); border-radius: 2.5mm; font-size: 9pt; color: var(--muted); }
+.dr-seite .dr-fuss { display: flex; justify-content: space-between; margin-top: auto; font-size: 8pt; color: var(--muted); }
+/* test */
+.dr-fragen { columns: 2; column-gap: 8mm; margin-top: 3mm; font-size: 11pt; line-height: 1.32; }
+.dr-seite .dr-art { margin-bottom: 1.6mm; font-size: 10pt; font-weight: 750; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ton); break-after: avoid; }
+.dr-frage { position: relative; margin-bottom: 2.6mm; padding-left: 8mm; break-inside: avoid; }
+.dr-frage > b { position: absolute; left: 0; color: var(--ton); }
+.dr-frage ol { margin: 0.4mm 0 0; padding-left: 5.5mm; list-style: upper-alpha; }
+.dr-frage li::marker { font-weight: 800; }
+.dr-seite .dr-schnitt { position: relative; height: 0; margin: auto -13mm 0; border-top: 1.5px dashed var(--fg); }
+.dr-schnitt span { position: absolute; left: 13mm; top: -2.7mm; padding: 0 2mm; background: #fff; font-size: 8.5pt; color: var(--muted); }
+.dr-streifen { width: 184mm; padding-top: 5mm; }
+.dr-streifen .dr-oben { display: flex; align-items: flex-end; gap: 4mm; margin: 0; font-weight: 600; }
+.dr-version { padding: 1mm 3.5mm; border-radius: 2mm; background: var(--ton); color: #fff; font-size: 12pt; font-weight: 800; }
+.dr-reihe { display: grid; grid-template-columns: repeat(6, 1fr) 2.5mm repeat(4, 1.25fr); gap: 1.6mm; margin-top: 2.6mm; }
+.dr-worte { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1.6mm; margin-top: 1.8mm; }
+.dr-reihe div, .dr-worte div { position: relative; display: grid; place-items: center; height: 12mm; padding-top: 2mm; border: 1.4px solid var(--fg); border-radius: 2mm; background: #fff; font-size: 14pt; font-weight: 800; }
+.dr-worte div { font-size: 11pt; }
+.dr-worte div.eng { font-size: 8.6pt; letter-spacing: -0.03em; }
+.dr-reihe small, .dr-worte small { position: absolute; left: 1.4mm; top: 0.5mm; font-size: 7.5pt; line-height: 1.3; font-weight: 700; color: var(--ton); }
+/* puzzle on the back of the test; the strip is cut off behind it, so its last 70 mm stay free */
+.dr-seite table.dr-gitter { width: auto; margin: 5mm auto 0; }
+.dr-seite table.dr-gitter td { width: 9.4mm; height: 9.4mm; padding: 0; border: 1px solid var(--line); text-align: center; vertical-align: middle; font-size: 13pt; font-weight: 700; }
+.dr-raetsel { columns: 2; column-gap: 8mm; margin: 4mm 0 0; padding-left: 6mm; font-size: 10.5pt; }
+.dr-raetsel li { margin-bottom: 1.6mm; break-inside: avoid; }
+.dr-raetsel li::marker { font-weight: 800; color: var(--ton); }
+
+@page { size: A4; margin: 0; }
+@media print {
+  body:has(#dr-papierstapel) > :not(#dr-papierstapel) { display: none !important; }
+  body:has(#dr-papierstapel) { margin: 0; padding: 0; background: #fff; }
+  #dr-papierstapel { display: block; }
+  .dr-seite { break-after: page; break-inside: avoid; }
+  .dr-seite:last-child { break-after: auto; }
+}

@@ -8,7 +8,7 @@ Content:
   site/content/edv-kurs/*.md      interactive lessons with steps; images in site/content/edv-kurs/bilder/
   site/themen.yaml                allowed article topics, in display order
 The build stops with "ERROR in <file>: <reason>" on any content mistake and checks every link and anchor
-in the finished site. Needs: pandoc, PyYAML.
+in the finished site. Needs: pandoc, PyYAML; segno for lessons with a worksheet (druck.py).
 """
 import calendar
 import functools
@@ -32,6 +32,8 @@ from pathlib import Path
 from urllib.parse import quote, unquote, urlsplit
 
 import yaml
+
+import druck
 
 # KURS_SITE: optional path to a site/ tree (for tests and vergleich.py). Default: this directory.
 SITE = Path(os.environ["KURS_SITE"]).resolve() if os.environ.get("KURS_SITE") else Path(__file__).resolve().parent
@@ -1771,7 +1773,7 @@ def write(rel, content):
     out.write_text(content, encoding="utf-8")
 
 
-def layout(title, active, main, description="", scripts=(), noindex=False, farbe=None, sprache="de", andere=None):
+def layout(title, active, main, description="", scripts=(), noindex=False, farbe=None, sprache="de", andere=None, stile=()):
     """andere: {language: address} when the page exists in two languages (link rel="alternate")."""
     current = ' aria-current="page"'
     links = "".join(f'<a href="{href}"{current if key == active else ""}>{label}</a>' for key, href, label in NAV)
@@ -1824,7 +1826,7 @@ def layout(title, active, main, description="", scripts=(), noindex=False, farbe
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(full_title)}</title>
 <meta name="description" content="{esc(description)}">{'<meta name="robots" content="noindex, nofollow">' if noindex else ''}{alternativ}
-<link rel="stylesheet" href="{asset('style.css')}">
+<link rel="stylesheet" href="{asset('style.css')}">{"".join(f'<link rel="stylesheet" href="{asset(s)}">' for s in stile)}
 </head>
 <body>
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
@@ -2533,7 +2535,12 @@ def write_article(a, lehrer, serie, weiter):
     skripte = ["quiz.js", "vorlesen.js"]
     ordner = a["url"].strip("/")
     if lehrer:
-        main = lehrer_banner(a["url"], inhalt.count('<div class="notiz">')) + "\n" + lehrer_links(main)
+        drucken = ""
+        if not en and (CONTENT / "artikel" / f"{a['slug']}.druck.yaml").is_file():
+            write_druck(a)
+            drucken = (f'<p class="lehrer-druck"><a href="{a["url"]}{LEHRER}/druck/">Arbeitsblätter und Test drucken</a><br>'
+                       'Sie sagen, wie viele Personen da sind. Alles kommt in einem Dokument, die Lösungen stehen daneben.</p>')
+        main = lehrer_banner(a["url"], inhalt.count('<div class="notiz">')) + "\n" + drucken + lehrer_links(main)
         write(f"{ordner}/{LEHRER}/index.html", layout(f"Lehrkraft: {a['title']}", "lektionen", main, a["kurz"], skripte, noindex=True,
                                                       farbe=a["programm"]["farbe"], sprache=a["sprache"]))
     else:
@@ -2541,6 +2548,33 @@ def write_article(a, lehrer, serie, weiter):
             write(f"{ordner}/hilfe-{code}.json", daten)
         write(f"{ordner}/index.html", layout(a["title"], "lektionen", main, a["kurz"], skripte, farbe=a["programm"]["farbe"],
                                              sprache=a["sprache"], andere=andere))
+
+
+def write_druck(a):
+    """/…/teacher/druck/: worksheets and tests to print, made in advance from <slug>.druck.yaml (druck.py). Only the teacher view links to it."""
+    path = CONTENT / "artikel" / f"{a['slug']}.druck.yaml"
+    spiel = path.with_name(f"{a['slug']}.abenteuer.yaml")
+    if not spiel.is_file():
+        fail(path, "the worksheet needs the game of the lesson (people, solution words)")
+    text = spiel.read_text(encoding="utf-8")
+    personen = {p["id"]: p for p in yaml.safe_load(text)["personen"]}
+    abschnitte = {hid: nr for nr, hid, _ in nummeriere(a["body"])[1]} if a["nummern"] else {}
+    try:
+        d = druck.lese(path)
+        flach = re.sub(r"[\s\u00ad]+", " ", text).lower()
+        for w in d["blatt"]["woerter"]:
+            druck.muss(w.lower() in flach, f"woerter: {w} does not appear in the game")
+        for _, hid, w in d["blatt"]["suche"]:
+            m = re.search(rf'<h2 id="{re.escape(hid)}">.*?(?=<h2 |$)', a["body"], re.S)
+            druck.muss(m and w.lower() in re.sub(r"<[^>]+>|\u00ad", "", m.group(0)).lower(), f"suche: {w} does not stand in the section #{hid}")
+        main = druck.seite(d, {"titel": a["title"].split(":")[0], "bereich": a["programm"]["titel"], "adresse": f"https://{ADRESSE}{a['url']}",
+                               "url": a["url"], "abschnitte": abschnitte, "personen": {k: p["name"] for k, p in personen.items()},
+                               "koepfe": {k: p["aussehen"] for k, p in personen.items()}})
+    except (druck.Fehler, KeyError, TypeError, ValueError, yaml.YAMLError) as f:
+        fail(path, f"{type(f).__name__ + ': ' if not isinstance(f, druck.Fehler) else ''}{f}")
+    write(f"{a['url'].strip('/')}/{LEHRER}/druck/index.html",
+          layout(f"Drucken: {a['title']}", "lektionen", main, "Arbeitsblätter und Tests für die Lehrkraft.", ["abenteuer-bilder.js", "druck.js"],
+                 noindex=True, farbe=a["programm"]["farbe"], stile=["druck.css"]))
 
 
 def newest_first(articles):
@@ -3021,8 +3055,9 @@ def build_lehrer_index(programm):
     """/teacher/: every page that has a teacher view. Like those pages, it is linked from nowhere."""
     def zeile(x):
         n = x["body_lehrer"].count('<div class="notiz">')
+        blatt = f' · <a href="{x["url"]}{LEHRER}/druck/">Arbeitsblätter und Test</a>' if (CONTENT / "artikel" / f'{x["slug"]}.druck.yaml').is_file() else ""
         return (f'<li><a href="{x["url"]}{LEHRER}/">{esc(x["title"])}</a> '
-                f'<span class="meta">{anzahl(n, "Notiz", "Notizen") if n else "noch keine Notizen"}</span></li>')
+                f'<span class="meta">{anzahl(n, "Notiz", "Notizen") if n else "noch keine Notizen"}{blatt}</span></li>')
     listen = "".join(f'<h2>{esc(b["titel"])}</h2><ul class="liste">{"".join(map(zeile, seiten_von(b)))}</ul>\n' for b in programm if seiten_von(b))
     main = f"""<p class="lehrer-banner"><strong>Ansicht für die Lehrkraft</strong> · nirgends verlinkt</p>
 <h1>Seiten mit Notizen für die Lehrkraft</h1>
@@ -3151,7 +3186,7 @@ def check_public_no_notiz():
     """Fail if a teacher note leaked onto a normal page (only /…/teacher/ may have class=\"notiz\")."""
     leaks = [f"/{f.relative_to(DIST).as_posix()}"
              for f in DIST.rglob("*.html")
-             if LEHRER not in f.relative_to(DIST).parts and 'class="notiz"' in f.read_text(encoding="utf-8")]
+             if LEHRER not in f.relative_to(DIST).parts and re.search(r'class="notiz"|id="dr-vorrat"', f.read_text(encoding="utf-8"))]
     if leaks:
         raise SystemExit("ERROR: teacher note on a public page:\n  " + "\n  ".join(leaks))
 

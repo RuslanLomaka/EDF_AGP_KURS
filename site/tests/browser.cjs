@@ -1,6 +1,7 @@
 // Uses the built site (site/dist) like a learner and stops with exit code 1 when something is broken. Needs Playwright
 // with Chromium. Run: node site/tests/browser.cjs            (site/pruefen.sh does this and everything else)
 //   1. every page on a phone and on the board: no JavaScript errors, nothing wider than the phone screen
+//      print pages of the teacher: 4 pages per person in one document, nothing too full or cut off
 //   2. every exercise can be solved; every prompt is copied with the filled-in gaps
 //   3. tips on words: every help language loads, a tip opens
 //   4. every game (spiel.cjs): with the best answers, all discoveries and side quests; with "wrong first, then right" on a
@@ -97,6 +98,42 @@ async function verteilt(liste, n, tu) {  // n pages at the same time
     if (!s.url.includes('/teacher/') && /href="[^"]*\/teacher\//.test(s.html)) fehler.push(s.url + ' links to the teacher view');
   });
   console.log(seiten.length + ' pages on phone and board');
+
+  // 1b. print pages of the teacher: one document, whole sheets, nothing cut off, the picture of a sheet is drawn
+  let druckseiten = 0;
+  await verteilt(seiten.filter(s => s.url.endsWith('/teacher/druck/')), 2, async s => {
+    const c = await kontext(PC);
+    await c.addInitScript(() => { window.print = () => { window.gedruckt = (window.gedruckt || 0) + 1; }; });
+    const p = await auf(c, s.url);
+    for (const n of [5, 12]) {
+      await p.fill('#dr-n', String(n));
+      await p.click('#dr-drucken');
+      const pdf = (await p.pdf({ preferCSSPageSize: true, printBackground: true })).toString('latin1');
+      const zahl = (pdf.match(/\/Type\s*\/Page\b(?!s)/g) || []).length;
+      if (zahl !== n * 4) fehler.push(s.url + ' prints ' + zahl + ' pages for ' + n + ' people instead of ' + n * 4);
+    }
+    if (await p.evaluate(() => window.gedruckt) !== 2) fehler.push(s.url + ' does not open the print window');
+    if (await p.locator('.dr-loesung:visible').count() !== 10) fehler.push(s.url + ' does not show the ten solutions');
+    await p.locator('.dr-loesung').first().locator('[data-n="7"]').click();
+    if (!/^7\. .{15,}/.test(T(await p.locator('.dr-grund').first().textContent()))) fehler.push(s.url + ' shows no reason for an answer');
+    if (await p.evaluate(() => [...document.querySelectorAll('.dr-rollen, .dr-rollen [data-n]')].some(x => x.scrollWidth > x.clientWidth + 1))) fehler.push(s.url + ' cuts off a solution on a laptop');
+    await p.emulateMedia({ media: 'print' });
+    const probleme = await p.evaluate(() => [...document.querySelectorAll('#dr-papierstapel .dr-seite')].flatMap((seite, i) => {
+      const r = seite.getBoundingClientRect(), ende = seite.querySelector('.dr-fuss, .dr-schnitt'), mm = 96 / 25.4, aus = [];
+      const grenze = ende ? ende.getBoundingClientRect().top : r.bottom - 70 * mm;  // behind the strip the paper stays free
+      const teile = [...seite.querySelectorAll('*')].filter(x => !x.closest('svg, .dr-fuss, .dr-schnitt, .dr-streifen'));
+      if (teile.some(x => x.getBoundingClientRect().bottom > grenze + 1)) aus.push('page ' + (i + 1) + ' is too full');
+      if ([...seite.querySelectorAll('.dr-kasten, .dr-code span, .dr-wahl, .dr-streifen div')].some(x => x.scrollWidth > x.clientWidth + 1)) aus.push('page ' + (i + 1) + ': text is cut off');
+      if (seite.textContent.trim().length < 150) aus.push('page ' + (i + 1) + ' is empty');
+      const bild = seite.querySelector('canvas');
+      if (bild && !bild.getContext('2d').getImageData(96, 96, 1, 1).data[3]) aus.push('page ' + (i + 1) + ': a picture is missing');
+      return aus;
+    }));
+    probleme.forEach(x => fehler.push(s.url + ' ' + x));
+    druckseiten++;
+    await c.close();
+  });
+  console.log(druckseiten + ' print pages for the teacher');
 
   // 2. exercises and prompts
   let uebungen = 0, prompts = 0;

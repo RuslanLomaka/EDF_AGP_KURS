@@ -1,0 +1,182 @@
+# Worksheet and test of the lesson "Arbeitszeit und Pausen" for the print page of the teacher (/teacher/druck/).
+# druck.py mixes ten versions out of it, checks them and lays them out; format: CLAUDE.md, "Worksheets and tests".
+blatt:
+  titel: "Rettet die Wetterfabrik!"
+  auftakt: "Alle sind müde. Helfen Sie mit und finden Sie das **Lösungswort**."
+  wissen:              # task 1: four of them per version
+    - ["Der Samstag ist ein Werktag.", ja]
+    - ["Ohne Pause darf ich früher nach Hause.", nein]
+    - ["Bei 8 Stunden Arbeit reichen 20 Minuten Pause.", nein]
+    - ["Ich habe zwei Jobs. Die Stunden zählen zusammen.", ja]
+    - ["Meine Pause darf ich teilen.", ja]
+    - ["Mit 17 Jahren gelten die gleichen Pausen wie mit 30.", nein]
+    - ["Mein Weg zur Arbeit ist normalerweise keine Arbeitszeit.", ja]
+    - ["Wenn ich es will, darf ich jeden Tag 12 Stunden arbeiten.", nein]
+  rechnen:             # task 2: [number in the text, right, wrong, wrong]
+    titel: "Wann darf die Arbeit beginnen?"
+    beispiel: {person: nepomuk, text: "Feierabend: 22 Uhr. Beginn frühestens: **9 Uhr**.", leiste: [22, 23, 24, 1, 2, 3, 4, 5, 6, 7, 8, 9]}
+    anleitung: "Suchen Sie Ihre Uhrzeit. Schreiben Sie den Buchstaben in das Kästchen."
+    plaetze:
+      - person: marisol
+        text: "Feierabend: **{} Uhr**. Beginn frühestens: ____ Uhr"
+        tipp: "Tipp: Rechnen Sie plus 12 Stunden, dann eine Stunde zurück."
+        varianten:
+          - ["20:30", "7:30", "6:30", "8:30"]
+          - ["21:30", "8:30", "7:30", "9:30"]
+          - ["20:00", "7:00", "6:00", "8:00"]
+          - ["22:30", "9:30", "8:30", "10:30"]
+          - ["21:00", "8:00", "7:00", "9:00"]
+      - person: kofi
+        text: "Feierabend: **{} Uhr**. Beginn frühestens: ____ Uhr"
+        varianten:
+          - ["23:15", "10:15", "9:15", "11:15"]
+          - ["22:45", "9:45", "8:45", "10:45"]
+          - ["21:45", "8:45", "7:45", "9:45"]
+          - ["19:45", "6:45", "5:45", "7:45"]
+          - ["22:15", "9:15", "8:15", "10:15"]
+      - person: janek
+        text: "Beginn: **{} Uhr**. Feierabend am Tag davor spätestens: ____ Uhr"
+        varianten:
+          - ["6:45", "19:45", "18:45", "20:45"]
+          - ["5:30", "18:30", "17:30", "19:30"]
+          - ["7:15", "20:15", "19:15", "21:15"]
+          - ["8:45", "21:45", "20:45", "22:45"]
+          - ["9:30", "22:30", "21:30", "23:30"]
+  wahl:                # task 3: balken = [from, to, break from, break to] in hours, richtig = number of the option from 0
+    titel: "Sind diese Pläne erlaubt?"
+    anleitung: "Rechnen Sie die Stunden ohne Pause. Kreuzen Sie dann an."
+    optionen: ["Pause zu kurz", "Pause zur falschen Zeit", "alles erlaubt"]
+    achse: [6, 22]
+    plaetze:
+      - person: ole
+        varianten:
+          - {text: "8:00 bis 18:00 Uhr, Pause 12:00 bis 12:30 Uhr. Arbeit: ____ Stunden", balken: [8, 18, 12, 12.5], zahl: "9,5", richtig: 0, warum: "9,5 Stunden brauchen 45 Minuten Pause."}
+          - {text: "7:00 bis 17:30 Uhr, Pause 12:00 bis 12:30 Uhr. Arbeit: ____ Stunden", balken: [7, 17.5, 12, 12.5], zahl: "10", richtig: 0, warum: "10 Stunden brauchen 45 Minuten Pause."}
+          - {text: "9:00 bis 17:30 Uhr, Pause 9:00 bis 9:30 Uhr. Arbeit: ____ Stunden", balken: [9, 17.5, 9, 9.5], zahl: "8", richtig: 1, warum: "Die Pause liegt am Anfang."}
+          - {text: "8:00 bis 16:30 Uhr, Pause 12:00 bis 12:30 Uhr. Arbeit: ____ Stunden", balken: [8, 16.5, 12, 12.5], zahl: "8", richtig: 2, warum: "8 Stunden: 30 Minuten reichen."}
+          - {text: "6:00 bis 14:00 Uhr, Pause 13:30 bis 14:00 Uhr. Arbeit: ____ Stunden", balken: [6, 14, 13.5, 14], zahl: "7,5", richtig: 1, warum: "Die Pause liegt am Ende."}
+      - person: leyla
+        varianten:
+          - {text: "6:00 bis 14:30 Uhr, Pause 14:00 bis 14:30 Uhr. Arbeit: ____ Stunden", balken: [6, 14.5, 14, 14.5], zahl: "8", richtig: 1, warum: "Die Pause liegt am Ende."}
+          - {text: "13:00 bis 21:30 Uhr, Pause 13:00 bis 13:30 Uhr. Arbeit: ____ Stunden", balken: [13, 21.5, 13, 13.5], zahl: "8", richtig: 1, warum: "Die Pause liegt am Anfang."}
+          - {text: "9:00 bis 19:00 Uhr, Pause 13:00 bis 13:30 Uhr. Arbeit: ____ Stunden", balken: [9, 19, 13, 13.5], zahl: "9,5", richtig: 0, warum: "9,5 Stunden brauchen 45 Minuten Pause."}
+          - {text: "7:00 bis 16:30 Uhr, Pause 12:00 bis 12:30 Uhr. Arbeit: ____ Stunden", balken: [7, 16.5, 12, 12.5], zahl: "9", richtig: 2, warum: "9 Stunden: 30 Minuten reichen."}
+          - {text: "10:00 bis 20:30 Uhr, Pause 14:00 bis 14:30 Uhr. Arbeit: ____ Stunden", balken: [10, 20.5, 14, 14.5], zahl: "10", richtig: 0, warum: "10 Stunden brauchen 45 Minuten Pause."}
+      - person: holle
+        varianten:
+          - {text: "9:00 bis 15:00 Uhr, keine Pause. Arbeit: ____ Stunden", balken: [9, 15], zahl: "6", richtig: 2, warum: "Bis 6 Stunden ist keine Pause Pflicht."}
+          - {text: "8:00 bis 17:30 Uhr, Pause 12:00 bis 12:30 Uhr. Arbeit: ____ Stunden", balken: [8, 17.5, 12, 12.5], zahl: "9", richtig: 2, warum: "9 Stunden: 30 Minuten reichen."}
+          - {text: "7:00 bis 14:30 Uhr, Pause 11:00 bis 11:30 Uhr. Arbeit: ____ Stunden", balken: [7, 14.5, 11, 11.5], zahl: "7", richtig: 2, warum: "7 Stunden: 30 Minuten reichen."}
+          - {text: "8:00 bis 15:15 Uhr, Pause 12:00 bis 12:15 Uhr. Arbeit: ____ Stunden", balken: [8, 15.25, 12, 12.25], zahl: "7", richtig: 0, warum: "7 Stunden brauchen 30 Minuten Pause."}
+          - {text: "12:00 bis 20:30 Uhr, Pause 20:00 bis 20:30 Uhr. Arbeit: ____ Stunden", balken: [12, 20.5, 20, 20.5], zahl: "8", richtig: 1, warum: "Die Pause liegt am Ende."}
+  suche:               # task 4: [question, section, word in the lesson]
+    - ["Sie arbeiten am Sonntag. Dafür haben Sie einen anderen Tag frei. Wie heißt er?", nacht-und-sonntag, ERSATZRUHETAG]
+    - ["Sie arbeiten länger als im Vertrag. Wie heißen diese Stunden?", ueberstunden, ÜBERSTUNDEN]
+    - ["Müssen Sie länger arbeiten? Das steht im Arbeitsvertrag oder im …", ueberstunden, TARIFVERTRAG]
+    - ["Sie arbeiten nachts und bekommen mehr Geld pro Stunde. Wie heißt das?", nacht-und-sonntag, LOHNZUSCHLAG]
+    - ["Sie haben ein Problem mit dem Plan. Wer in der Firma hilft?", kontrolle, BETRIEBSRAT]
+    - ["Restaurants arbeiten auch am Sonntag. Wie heißt dieser Bereich?", nacht-und-sonntag, GASTRONOMIE]
+    - ["Sie arbeiten von 23 bis 6 Uhr. Wie heißt diese Arbeit?", nacht-und-sonntag, NACHTARBEIT]
+    - ["Heute 10 Stunden, später weniger: Wie heißt diese Zeit von 6 Monaten?", arbeitszeit, AUSGLEICHSZEITRAUM]
+  woerter: [REGENTANK, GUMMIBOOT, WOLKENHOF, MONDWARTE, FRÜHSTÜCK]   # nine letters each, all to be found in the game
+  spiel: "Die Wetterfabrik"
+  spickzettel:         # task 6: [before the gap, answer, after the gap]
+    - ["Ein normaler Tag: höchstens", 8, "Stunden"]
+    - ["Eine Woche im Durchschnitt:", 48, "Stunden"]
+    - ["Ruhe nach Feierabend: mindestens", 11, "Stunden"]
+    - ["Mehr als 6 Stunden Arbeit:", 30, "Min. Pause"]
+    - ["Mehr als 9 Stunden Arbeit:", 45, "Min. Pause"]
+    - ["Ein Teil der Pause: mindestens", 15, "Minuten"]
+raetsel:               # back of the test: eight of them per version, never an answer of the same test
+  - ["Zeit zum Essen und Ausruhen", PAUSE]
+  - ["Die Arbeit ist für heute zu Ende.", FEIERABEND]
+  - ["Geld, das man extra bekommt", ZUSCHLAG]
+  - ["Der Tag nach dem Samstag", SONNTAG]
+  - ["Etwas Schlimmes passiert plötzlich.", NOTFALL]
+  - ["Man ist nicht krank.", GESUNDHEIT]
+  - ["Sie leitet die Firma.", CHEFIN]
+  - ["Geld für die Arbeit, jeden Monat", GEHALT]
+  - ["Hier gilt die Regel nicht.", AUSNAHME]
+  - ["Früh, spät oder in der Nacht: die …", SCHICHT]
+  - ["Er zeigt, wer wann arbeitet: der …", PLAN]
+  - ["60 Minuten", STUNDE]
+test:                  # 15 places with 5 questions each. abc: [question, right, wrong, wrong, reason],
+                       # janein: [question, ja/nein, reason], wort: [question, answer, also right (or —), reason]
+  abc:
+    - - ["Sie arbeiten 6 Stunden und 15 Minuten. Wie lang ist die Pause mindestens?", "30 Minuten", "15 Minuten", "45 Minuten", "Mehr als 6 Stunden: 30 Minuten."]
+      - ["Sie arbeiten genau 9 Stunden. Wie lang ist die Pause mindestens?", "30 Minuten", "45 Minuten", "60 Minuten", "45 Minuten gelten erst bei mehr als 9 Stunden."]
+      - ["Sie arbeiten 9,5 Stunden. Wie lang ist die Pause mindestens?", "45 Minuten", "30 Minuten", "60 Minuten", "Mehr als 9 Stunden: 45 Minuten."]
+      - ["Sie arbeiten genau 6 Stunden. Welche Pause ist Pflicht?", "keine", "15 Minuten", "30 Minuten", "Bis 6 Stunden gibt es keine Pflicht-Pause."]
+      - ["Sie arbeiten 10 Stunden. Wie lang ist die Pause mindestens?", "45 Minuten", "30 Minuten", "60 Minuten", "Mehr als 9 Stunden: 45 Minuten."]
+    - - ["Feierabend ist um 21:30 Uhr. Wann darf die Arbeit morgen frühestens beginnen?", "8:30 Uhr", "7:30 Uhr", "9:30 Uhr", "11 Stunden Ruhe."]
+      - ["Feierabend ist um 22:15 Uhr. Wann darf die Arbeit morgen frühestens beginnen?", "9:15 Uhr", "8:15 Uhr", "10:15 Uhr", "11 Stunden Ruhe."]
+      - ["Feierabend ist um 20:45 Uhr. Wann darf die Arbeit morgen frühestens beginnen?", "7:45 Uhr", "6:45 Uhr", "8:45 Uhr", "11 Stunden Ruhe."]
+      - ["Feierabend ist um 23:00 Uhr. Wann darf die Arbeit morgen frühestens beginnen?", "10:00 Uhr", "9:00 Uhr", "11:00 Uhr", "11 Stunden Ruhe."]
+      - ["Feierabend ist um 19:30 Uhr. Wann darf die Arbeit morgen frühestens beginnen?", "6:30 Uhr", "5:30 Uhr", "7:30 Uhr", "11 Stunden Ruhe."]
+    - - ["Beginn: 7:00 Uhr. Sie arbeiten 8 Stunden und machen nur die Pflicht-Pause. Wann ist Feierabend?", "15:30 Uhr", "15:00 Uhr", "15:45 Uhr", "8 Stunden + 30 Minuten Pause."]
+      - ["Beginn: 8:00 Uhr. Sie arbeiten 9,5 Stunden und machen nur die Pflicht-Pause. Wann ist Feierabend?", "18:15 Uhr", "17:30 Uhr", "18:00 Uhr", "9,5 Stunden + 45 Minuten Pause."]
+      - ["Beginn: 6:30 Uhr. Sie arbeiten 7 Stunden und machen nur die Pflicht-Pause. Wann ist Feierabend?", "14:00 Uhr", "13:30 Uhr", "14:15 Uhr", "7 Stunden + 30 Minuten Pause."]
+      - ["Beginn: 9:15 Uhr. Sie arbeiten 8 Stunden und machen nur die Pflicht-Pause. Wann ist Feierabend?", "17:45 Uhr", "17:15 Uhr", "18:00 Uhr", "8 Stunden + 30 Minuten Pause."]
+      - ["Beginn: 6:00 Uhr. Sie arbeiten 10 Stunden und machen nur die Pflicht-Pause. Wann ist Feierabend?", "16:45 Uhr", "16:00 Uhr", "16:30 Uhr", "10 Stunden + 45 Minuten Pause."]
+    - - ["Im Vertrag steht: „Alle Überstunden sind mit dem Gehalt abgegolten.“ Ihr Gehalt ist normal. Was stimmt meistens?", "Der Satz ist ungültig.", "Der Satz gilt mit Unterschrift.", "Der Satz gilt ein Jahr.", "Bei normalem Einkommen ist so ein Satz meistens ungültig."]
+      - ["Sie haben Überstunden gemacht. Was bekommen Sie dafür normalerweise?", "Geld oder freie Zeit", "nur Geld, nie freie Zeit", "Urlaub im nächsten Jahr", "Überstunden werden bezahlt oder mit Freizeit ausgeglichen."]
+      - ["Sie arbeiten 6 Tage mit je 10 Stunden. Wann ist das erlaubt?", "wenn es später weniger sind", "wenn es mehr Geld gibt", "wenn Sie es selbst wollen", "Im Durchschnitt von 6 Monaten müssen es wieder 8 Stunden sein."]
+      - ["Sie arbeiten 8 Stunden im Büro. Am Abend arbeiten Sie noch im Café. Wie lange höchstens?", "2 Stunden", "4 Stunden", "so lange Sie wollen", "Alle Jobs zählen zusammen, höchstens 10 Stunden."]
+      - ["Auf dem Lohnzettel fehlen Ihre Überstunden. Was machen Sie?", "bald nachfragen", "bis zum Jahresende warten", "weniger arbeiten", "In vielen Verträgen steht eine Frist, oft nur 3 Monate."]
+    - - ["Ein Koch arbeitet am Sonntag. Was muss er dafür bekommen?", "einen freien Tag", "doppelten Lohn", "einen Urlaubstag extra", "Für Sonntagsarbeit gibt es einen Ersatzruhetag."]
+      - ["Samira arbeitet immer nachts. Was muss sie dafür bekommen?", "freie Tage oder mehr Geld", "doppelten Lohn", "einen Platz in der Frühschicht", "Bezahlte freie Tage oder ein Lohnzuschlag."]
+      - ["Sie arbeiten oft sonntags. Wie viele Sonntage im Jahr sind mindestens frei?", "15", "10", "26", "Mindestens 15 Sonntage im Jahr sind frei."]
+      - ["Wann ist im Gesetz normalerweise Nacht?", "23 bis 6 Uhr", "22 bis 5 Uhr", "20 bis 6 Uhr", "22 bis 5 Uhr gilt nur in Bäckereien."]
+      - ["Der Feiertag ist ein Mittwoch, und Sie arbeiten. Wann bekommen Sie dafür frei?", "in 8 Wochen", "in 2 Wochen", "in 6 Monaten", "2 Wochen gelten für Sonntage, 8 Wochen für Feiertage."]
+    - - ["Arbeit von 8 bis 16:30 Uhr, Pause von 16 bis 16:30 Uhr. Was ist falsch?", "Die Pause liegt am Ende.", "Die Pause ist zu kurz.", "Der Tag ist zu lang.", "Die Pause liegt mitten in der Arbeit."]
+      - ["Arbeit von 7 bis 17:30 Uhr, Pause von 12 bis 12:30 Uhr. Was ist falsch?", "Die Pause ist zu kurz.", "Die Pause liegt falsch.", "Der Tag ist zu lang.", "10 Stunden Arbeit: 45 Minuten Pause."]
+      - ["Arbeit von 6 bis 18 Uhr, Pause von 11:30 bis 12:30 Uhr. Was ist falsch?", "Der Tag ist zu lang.", "Die Pause ist zu kurz.", "Die Pause liegt falsch.", "11 Stunden Arbeit, erlaubt sind höchstens 10."]
+      - ["Montag 13:30 bis 22 Uhr, Dienstag 8 bis 16:30 Uhr, je 30 Minuten Pause in der Mitte. Was ist falsch?", "Die Ruhezeit ist zu kurz.", "Die Pause ist zu kurz.", "Der Tag ist zu lang.", "Nur 10 Stunden Ruhe statt 11."]
+      - ["Arbeit von 7 bis 15:30 Uhr, Pause von 14 bis 14:30 Uhr. Was ist falsch?", "Die Pause kommt zu spät.", "Die Pause ist zu kurz.", "Der Tag ist zu lang.", "7 Stunden am Stück, erlaubt sind höchstens 6."]
+  janein:
+    - - ["Feierabend um 21 Uhr, Beginn um 8 Uhr. Ist das erlaubt?", ja, "Genau 11 Stunden Ruhe."]
+      - ["Feierabend um 22:30 Uhr, Beginn um 9 Uhr. Ist das normalerweise erlaubt?", nein, "Nur 10,5 Stunden Ruhe."]
+      - ["Feierabend um 20:15 Uhr, Beginn um 7 Uhr. Ist das normalerweise erlaubt?", nein, "Nur 10 Stunden und 45 Minuten Ruhe."]
+      - ["Feierabend um 19:45 Uhr, Beginn um 6:45 Uhr. Ist das erlaubt?", ja, "Genau 11 Stunden Ruhe."]
+      - ["Feierabend um 23:30 Uhr, Beginn um 10 Uhr. Ist das normalerweise erlaubt?", nein, "Nur 10,5 Stunden Ruhe."]
+    - - ["8 Stunden Arbeit, zweimal 15 Minuten Pause. Reicht das?", ja, "Zusammen 30 Minuten, jeder Teil hat 15 Minuten."]
+      - ["8 Stunden Arbeit, dreimal 10 Minuten Pause. Reicht das?", nein, "Jeder Teil braucht mindestens 15 Minuten."]
+      - ["10 Stunden Arbeit, dreimal 15 Minuten Pause. Reicht das?", ja, "Zusammen 45 Minuten, jeder Teil hat 15 Minuten."]
+      - ["Sie essen und müssen auch ans Telefon gehen. Ist das eine richtige Pause?", nein, "In der Pause arbeitet man nicht."]
+      - ["Ein Azubi ist 17 und arbeitet 5 Stunden. Ist eine Pause Pflicht?", ja, "Unter 18 schon bei mehr als 4,5 Stunden."]
+    - - ["Ist der Samstag im Gesetz ein Werktag?", ja, "Werktage sind Montag bis Samstag."]
+      - ["Die Firma bezahlt die Mittagspause nicht. Ist das normalerweise erlaubt?", ja, "Pausen zählen meistens nicht zur Arbeitszeit."]
+      - ["Im Vertrag steht nichts über Überstunden. Müssen Sie sie normalerweise machen?", nein, "Nur mit Regel im Vertrag oder Tarifvertrag, oder im Notfall."]
+      - ["Zählt der Weg zur Arbeit normalerweise als Arbeitszeit?", nein, "Der Weg ist normalerweise Freizeit."]
+      - ["Sie möchten freiwillig 12 Stunden am Tag arbeiten. Ist das normalerweise erlaubt?", nein, "Die Grenze gilt für beide Seiten."]
+    - - ["Darf ein normales Büro einfach jeden Sonntag arbeiten lassen?", nein, "Sonntagsarbeit ist grundsätzlich verboten."]
+      - ["Gibt es im Gesetz mehr Geld für den Sonntag?", nein, "Ein Zuschlag steht oft im Tarifvertrag oder Vertrag."]
+      - ["Muss die Firma Ihre Arbeitszeit aufschreiben?", ja, "So hat es das Bundesarbeitsgericht 2022 entschieden."]
+      - ["Kann die Ruhezeit im Krankenhaus kürzer als 11 Stunden sein?", ja, "10 Stunden sind dort mit Ausgleich möglich."]
+      - ["Sechs Tage mit je 8 Stunden: Ist das nach dem Gesetz erlaubt?", ja, "6 × 8 = 48 Stunden, das ist die Grenze."]
+  wort:
+    - - ["Wie heißt die freie Zeit zwischen zwei Arbeitstagen?", "Ruhezeit", "Ruhe", "Mindestens 11 Stunden."]
+      - ["Sie arbeiten länger als geplant. Wie heißen diese Stunden?", "Überstunden", "Mehrarbeit", "Geld oder freie Zeit dafür."]
+      - ["Sie arbeiten von 23 bis 6 Uhr. Wie heißt diese Arbeit?", "Nachtarbeit", "Nachtschicht", "Dafür gibt es freie Tage oder mehr Geld."]
+      - ["Sie arbeiten am Sonntag. Wie heißt der Tag, den Sie dafür bekommen?", "Ersatzruhetag", "Ersatztag", "Innerhalb von 2 Wochen."]
+      - ["Wie heißen die Tage von Montag bis Samstag in einem Wort?", "Werktage", "Werktag", "Auch der Samstag gehört dazu."]
+    - - ["Wie viele Stunden darf man höchstens ohne Pause arbeiten?", "6", "sechs", "Nie mehr als 6 Stunden ohne Pause."]
+      - ["Sie teilen Ihre Pause. Wie viele Minuten hat jeder Teil mindestens?", "15", "eine Viertelstunde", "Kürzere Teile zählen nicht."]
+      - ["Wie viele Stunden pro Woche sind im Durchschnitt höchstens erlaubt?", "48", "6 × 8", "6 Werktage × 8 Stunden."]
+      - ["Viel zu tun! Wie viele Stunden kann eine einzelne Woche höchstens haben?", "60", "6 × 10", "6 Werktage × 10 Stunden."]
+      - ["Wie viele Stunden arbeitet man an einem normalen Tag höchstens?", "8", "acht", "10 Stunden nur mit Ausgleich."]
+    - - ["Sie sind von 8 bis 16:45 Uhr in der Firma und machen 45 Minuten Pause. Wie viele Stunden arbeiten Sie?", "8", "8 Std.", "8:45 minus 0:45."]
+      - ["Sie sind von 7 bis 14:30 Uhr in der Firma und machen 30 Minuten Pause. Wie viele Stunden arbeiten Sie?", "7", "7 Std.", "7:30 minus 0:30."]
+      - ["Sie sind von 9 bis 18:45 Uhr in der Firma und machen 45 Minuten Pause. Wie viele Stunden arbeiten Sie?", "9", "9 Std.", "9:45 minus 0:45."]
+      - ["Sie sind von 6 bis 15 Uhr in der Firma und machen 30 Minuten Pause. Wie viele Stunden arbeiten Sie?", "8,5", "8:30, 8 ½", "9:00 minus 0:30."]
+      - ["Sie sind von 10 bis 16:30 Uhr in der Firma und machen 30 Minuten Pause. Wie viele Stunden arbeiten Sie?", "6", "6 Std.", "6:30 minus 0:30."]
+    - - ["Welches Amt kontrolliert die Arbeitszeit?", "Gewerbeaufsichtsamt", "Gewerbeaufsicht, Amt für Arbeitsschutz", "Der Name ist je nach Bundesland anders."]
+      - ["Wie schreibt man „Arbeitszeitgesetz“ kurz?", "ArbZG", "—", "Arb-Z-G."]
+      - ["In welchem Papier steht, wie viele Stunden Sie arbeiten sollen?", "Arbeitsvertrag", "Vertrag", "Das Gesetz nennt nur die Grenze."]
+      - ["Die Firma bricht die Regeln. Was muss sie vielleicht bezahlen?", "Bußgeld", "Strafe, Geldstrafe", "Bis zu 30.000 Euro."]
+      - ["Das Team wählt ihn, und er hilft bei Problemen in der Firma. Wie heißt er?", "Betriebsrat", "—", "Nicht jede Firma hat einen."]
+    - - ["Morgen beginnen Sie um 7 Uhr. Wann ist heute spätestens Feierabend?", "20 Uhr", "20:00, 8 Uhr abends", "11 Stunden zurück."]
+      - ["Morgen beginnen Sie um 6:30 Uhr. Wann ist heute spätestens Feierabend?", "19:30 Uhr", "halb acht abends", "11 Stunden zurück."]
+      - ["Morgen beginnen Sie um 8:15 Uhr. Wann ist heute spätestens Feierabend?", "21:15 Uhr", "Viertel nach neun abends", "11 Stunden zurück."]
+      - ["Morgen beginnen Sie um 9:30 Uhr. Wann ist heute spätestens Feierabend?", "22:30 Uhr", "halb elf abends", "11 Stunden zurück."]
+      - ["Morgen beginnen Sie um 5:45 Uhr. Wann ist heute spätestens Feierabend?", "18:45 Uhr", "Viertel vor sieben abends", "11 Stunden zurück."]

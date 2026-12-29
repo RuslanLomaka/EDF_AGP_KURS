@@ -9,6 +9,7 @@ command -v pandoc >/dev/null && command -v ffmpeg >/dev/null || {
   apt-get update -q >/dev/null 2>&1 || true   # other package sources may be unreachable
   apt-get install -y -q --no-install-recommends pandoc ffmpeg python3-venv >/dev/null; }
 [ -x .venv/bin/piper ] || { python3 -m venv .venv && .venv/bin/pip install -q piper-tts==1.8.0 pyyaml==6.0.3; }
+.venv/bin/python -c "import segno" 2>/dev/null || .venv/bin/pip install -q segno==1.6.6   # QR codes of the worksheets
 # the same voice as in .github/workflows/deploy.yml, pinned to a commit and checked by hash
 stimme=de_DE-thorsten-medium.onnx
 mkdir -p .piper

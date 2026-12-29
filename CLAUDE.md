@@ -31,6 +31,7 @@ site/
   content/artikel/*.quiz.json  one quiz per article (Quiz Forger JSON format)
   content/artikel/*.abenteuer.yaml   map, people and scenes of a game (see "The game")
   content/artikel/<slug>.en.*  English version of a lesson, so far one (see "English version"); englisch.yaml holds the labels
+  content/artikel/*.druck.yaml       worksheet and test of a lesson to print (see "Worksheets and tests")
   content/artikel/*.sprachen.yaml    translations of one article (see "Tips and help languages")
   woerter.yaml                help languages, translated glossary words and button labels, shared by all pages
   assets/                     style.css, suche.js (search over all lessons), lektion.js (lesson steps, quick
@@ -40,8 +41,9 @@ site/
                               animation.js (slide-in and confetti), hinweis.js (short privacy notice once a day),
                               vorlesen.js (reading aloud), stand.js ("Weiter bei"), jetzt.js (teacher "Jetzt" bar),
                               stillepost.js (Stille Post start in `ki-spielplatz`), abenteuer*.js (the game), uhr.js (setting a
-                              clock), worttipps.js (tips on words, help language)
+                              clock), worttipps.js (tips on words, help language), druck.js + druck.css (print page of the teacher)
   build.py                    builds everything into site/dist/ (git-ignored) and checks it
+  druck.py                    mixes and lays out worksheets and tests (called by build.py; needs segno for the QR code)
   pages.py                    builds the GitHub Pages copy into docs/ (see "Hosting and CI/CD")
   pruefen.sh                  one command: build, all tests, docs/ with the German voice (see "Build and check")
   tests/                      test_build.py (build rules), browser.cjs (uses every page like a learner)
@@ -171,7 +173,7 @@ central word list). Breadcrumbs: "Alle Lektionen › <area>". Footer: also Suche
 ```bash
 site/pruefen.sh                                # before every push: installs what is missing, builds, runs all tests, rebuilds docs/
 materials/bewerbungshelfer/build_exe.sh       # once: builds the program that `bewerbungshelfer` offers (needs Go)
-python3 site/build.py                          # needs pandoc and PyYAML
+python3 site/build.py                          # needs pandoc, PyYAML and segno (all in .venv after pruefen.sh)
 cd site/dist && python3 -m http.server 8000    # links are absolute (/artikel/...), so preview over HTTP
 ```
 
@@ -465,6 +467,25 @@ How it is written: a ` ```abenteuer ` block holds one line,
 - **Change both together:** the build stops when sections (`{#ids}`), pictures, prompts, exercises or notes of the two do not match.
 - Simple English. The CV itself stays German: samples and example lines are German (`{lang=de}`, `::: muster`) with the English meaning; the glossary explains German words in English.
 - The labels of the site come from `site/englisch.yaml` (build and `assets/englisch.js`, which translates what other scripts write). `browser.cjs` reports every German label it sees on the English page.
+
+**Worksheets and tests** (`<slug>.druck.yaml` next to an article with a game; so far `arbeitszeit-und-pausen`, a trial: the owner tries it in class
+before other lessons get one). The teacher view links to `/artikel/<slug>/teacher/druck/`: the teacher says how many people are there and prints
+**one document**; the solutions stand on the same page and look like the answer strip.
+- **Made in advance:** the build mixes ten fixed versions; worksheet 3 belongs to test 3. The browser only picks as many as needed (person 11 gets
+  number 1 again). Nothing is made on the server, nothing is stored or sent.
+- **Paper:** 2, 4 or 6 full pages per person, never an odd number and never an empty page, so double-sided printing is always right. Now 4:
+  worksheet (2 pages) and test (1 page + puzzle on its back; the last 70 mm behind the strip stay free). All worksheets first, then all tests.
+- **Questions:** very simple language, little text per page. A/B/C, yes/no, or one word, phrase or number; never an open text (people let an AI
+  write it). All answers of the test go into the strip at the bottom, the only part that is handed in. No theory: the QR code leads to the lesson.
+- **Worksheet:** 1 what do you think (no phone), 2 calculate, 3 check, 4 find words in the lesson; 2 to 4 give the letters of a nine-letter
+  word that appears in the game; 6 a cheat sheet that is allowed in the test. So the worksheet is worth doing, and one look at the word checks it.
+- **Content file:** `blatt` (`wissen`, `rechnen`, `wahl`, `suche`, `woerter`, `spickzettel`), `raetsel` (at least 12 words) and `test`: `abc` (6 places),
+  `janein` (4), `wort` (5), with 5 questions per place that ask for the same skill. People are ids from the game. Take new cases, not the
+  questions of the online quiz. The comments in the example explain each list.
+- **The build stops** when two tests of 1–5 or 6–10 would share a question, a question gives away another answer, the right answer is
+  too often the longest, the letters do not give the word, or a word is not in the game or in its section. `test_druck.py` works out the numbers of a lesson
+  again (add a class for each lesson with numbers), `browser.cjs` prints and looks for pages that are too full.
+- The solutions are hidden like the rest of the teacher view, not secret: for practice, not for graded exams.
 
 **Animations.** Content below the first screen slides in, quiz answers pop or shake, steps in order exercises glide to
 their new place (arrows, dragging, "Neu mischen"), and top results get confetti.
