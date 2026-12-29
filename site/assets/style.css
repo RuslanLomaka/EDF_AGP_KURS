@@ -185,6 +185,9 @@ h3 { font-size: 1.1rem; letter-spacing: -0.01em; margin: 1.7rem 0 0.5rem; }
 .hero h1 { color: #fff; font-size: clamp(2.1rem, 1.3rem + 4vw, 3rem); margin: 0 0 0.4rem; }
 .hero .lead { color: rgb(255 255 255 / 0.92); max-width: 28rem; }
 .hero .startsuche { margin: 1.1rem 0 0.2rem; max-width: 30rem; }
+.lehrer-tuer { margin: 0.8rem 0 0; }
+.lehrer-tuer a { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0.3rem 1.1rem; border: 1.5px solid rgb(255 255 255 / 0.7); border-radius: 99px; color: #fff; font-size: 0.95rem; font-weight: 700; text-decoration: none; }
+.lehrer-tuer a:is(:hover, :focus-visible) { background: rgb(255 255 255 / 0.16); }
 .hero .search { border: 0; box-shadow: 0 8px 24px -10px rgb(0 0 0 / 0.45); background-color: #fff; color: #161a2e; }
 @media (min-width: 40rem) {
   .hero { padding: 2.6rem 15rem 2.2rem 2.2rem; }
@@ -1311,6 +1314,7 @@ button.ab-tag:disabled { color: #857c66; background: #e2dac5; text-decoration: l
   a, main a { color: #000; }
   .hero { color: #000; background: none; box-shadow: none; padding: 0; }
   .hero h1, .hero .lead { color: #000; }
+  .lehrer-tuer { display: none; }
   * { box-shadow: none !important; }
   details > summary { list-style: none; }
   details::details-content { content-visibility: visible; display: block; }

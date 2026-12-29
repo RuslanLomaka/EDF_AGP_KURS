@@ -64,7 +64,7 @@ SYMBOLE = {  # icons of the programme areas (site/programm.yaml, 'symbol')
     "hut": SVG.format('<path d="M12 5 2 10l10 5 10-5z"/><path d="M6 12.2V17c3.5 2.4 8.5 2.4 12 0v-4.8M22 10v5"/>'),
     "laden": SVG.format('<path d="M4.5 11v9h15v-9"/><path d="M3 10.5 5 4h14l2 6.5z"/><path d="M10 20v-5h4v5"/>'),
 }
-LEHRER = "teacher"  # /<page>/teacher/: the same page with the teacher's notes; behind a password, linked from nowhere on the site
+LEHRER = "teacher"  # /<page>/teacher/: the same page with the teacher's notes; behind a password, linked only from the start page
 SLUG = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
 DATUM = re.compile(r"\d{4}-\d{2}-\d{2}")
 DATEINAME = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]*")
@@ -3114,7 +3114,7 @@ und halten Sie das Handy hoch.</p>
 
 
 def build_lehrer_index(programm):
-    """/teacher/: every page that has a teacher view. Like those pages, it is linked from nowhere."""
+    """/teacher/: every page that has a teacher view. Only the start page links to it; the password opens it."""
     def zeile(x):
         n = x["body_lehrer"].count('<div class="notiz">')
         blatt = f' · <a href="{x["url"]}{LEHRER}/druck/">Arbeitsblätter und Lernkontrolle drucken</a>' if (CONTENT / "artikel" / f'{x["slug"]}.druck.yaml').is_file() else ""
@@ -3123,7 +3123,7 @@ def build_lehrer_index(programm):
     listen = "".join(f'<h2>{esc(b["titel"])}</h2><ul class="liste">{"".join(map(zeile, seiten_von(b)))}</ul>\n' for b in programm if seiten_von(b))
     main = f"""<p class="lehrer-banner"><strong>Ansicht für die Lehrkraft</strong></p>
 <h1>Seiten mit Notizen für die Lehrkraft</h1>
-<p>Der kurze Weg hierher: Tippen Sie auf einer Lektion <strong>fünfmal schnell unten auf die dunkle Fußzeile</strong>, neben die Links. Dann
+<p>Hierher kommen Sie immer über „Ich bin Lehrkraft“ auf der Startseite. Noch schneller geht es in einer Lektion: Tippen Sie <strong>fünfmal schnell unten auf die dunkle Fußzeile</strong>, neben die Links. Dann
 öffnet sich diese Lektion mit Ihren Notizen (lila Kästen) und, wenn es sie gibt, mit den Blättern zum Drucken.</p>
 {listen}"""
     write(f"{LEHRER}/index.html", layout("Lehrkraft", "", main, "Notizen für die Lehrkraft.", noindex=True))
@@ -3176,6 +3176,7 @@ def build_start(programm):
 <h1>{BRAND}</h1>
 <p class="lead">Arbeit, Alltag und Computer in Deutschland: einfach erklärt, mit Übungen und Spielen.</p>
 {SUCHFORMULAR}
+<p class="lehrer-tuer"><a href="/{LEHRER}/" rel="nofollow">Ich bin Lehrkraft</a></p>
 </section>
 <section id="weiter" hidden>
 <h2>Weitermachen</h2>

@@ -102,7 +102,7 @@ async function verteilt(liste, n, tu) {  // n pages at the same time
     if (breit > 0) fehler.push(s.url + ' is ' + breit + ' px wider than a phone');
     await p.close();
     await (await auf(tafel, s.url + '?tafel')).close();
-    if (!s.url.includes('/teacher/') && /href="[^"]*\/teacher\//.test(s.html)) fehler.push(s.url + ' links to the teacher view');
+    if (s.url !== '/' && !s.url.includes('/teacher/') && /href="[^"]*\/teacher\//.test(s.html)) fehler.push(s.url + ' links to the teacher view');
   });
   console.log(seiten.length + ' pages on phone and board');
 
@@ -125,7 +125,9 @@ async function verteilt(liste, n, tu) {  // n pages at the same time
     if (!await zu()) fehler.push(tuer.url + ' opens with a wrong password');
     await p.fill('#tor-wort', 'nur ein Versuch'); await p.click('#tor button');
     await p.locator('main').waitFor({ timeout: 5000 }).catch(() => fehler.push(tuer.url + ' does not open with the password'));
-    await p.goto(basis + '/teacher/');
+    await p.goto(basis + '/');
+    await p.click('text=Ich bin Lehrkraft');
+    await p.waitForURL('**/teacher/');
     if (await zu()) fehler.push('the door is closed again on the next page');
     await c.close();
   }

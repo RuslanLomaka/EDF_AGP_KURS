@@ -161,9 +161,9 @@ central word list). Breadcrumbs: "Alle Lektionen › <area>". Footer: also Suche
 - `/artikel/thema/<topic>/`: old topic pages. They keep working, but nothing links to them.
 - **Teacher view:** `<page>/teacher/` for every lesson and article, plus an overview at `/teacher/`. It is the same
   page with the teacher's notes (purple boxes) and a banner; links to other pages stay in the teacher view.
-  - **Never link to it** from any public page or document. It is `noindex`.
-  - **The way in** (`tor.js`): five quick taps on the footer, beside the links, lead to the teacher view of the open lesson (from
-    other pages to `/teacher/`). Every teacher page asks for the password, once per browser tab. Do not mention the taps on public pages.
+  - **The way in** (`tor.js`): "Ich bin Lehrkraft" on the start page leads to `/teacher/`, the list of all lessons with their notes and sheets.
+    No other public page links to the teacher view; it is `noindex`. Every teacher page asks for the password, once per browser tab.
+  - Short cut: five quick taps on the footer of a lesson, beside the links, lead to its teacher view. Mentioned only behind the password.
   - **Password:** `python3 site/passwort.py` sets a new one, then build and push. `site/lehrkraft.yaml` holds only a salt and a slow
     hash. The password itself never goes into the repository; only the owner has it.
   - The door stops curious learners, it is no real protection: the page is hidden by the browser, and this repository is public. So

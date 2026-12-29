@@ -1,6 +1,6 @@
 // The door of the teacher view. On a teacher page: asks for the password and opens the page when it is right. The browser only
 // compares a slow hash; nothing is sent. Until the tab is closed it remembers that the door is open (sessionStorage).
-// On every other page: five quick taps on the footer (not on a link) lead to the teacher view of this page. This keeps
+// The start page links to it. A short cut on every other page: five quick taps on the footer (not on a link) lead to the teacher view of this page. This keeps
 // curious learners out, it is no real protection: the repository is public.
 (function () {
   'use strict';
