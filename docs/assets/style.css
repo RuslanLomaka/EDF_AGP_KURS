@@ -1311,8 +1311,8 @@ button.ab-tag:disabled { color: #857c66; background: #e2dac5; text-decoration: l
 .muster td[style*="right"] { white-space: nowrap; font-variant-numeric: tabular-nums; }
 .muster table:has(td[style*="right"]) td:first-child { white-space: normal; }
 /* directing a silent film: one row of buttons per setting, a card like in an old film */
-.abenteuer:is([data-art="regie"], [data-art="kasse"], [data-art="schicht"], [data-art="pfiff"], [data-art="sitzung"], [data-art="brief"], [data-art="tarif"], [data-art="kochen"], [data-art="freigeben"]) .ab-welt { cursor: default; touch-action: manipulation; }
-@media (max-width: 49.99rem) and (min-height: 40rem) { .abenteuer:is([data-art="regie"], [data-art="kasse"], [data-art="schicht"], [data-art="pfiff"], [data-art="sitzung"], [data-art="brief"], [data-art="tarif"], [data-art="kochen"], [data-art="freigeben"]) .ab-buehne { position: sticky; top: 2.9rem; z-index: 1; } }  /* the actor stays in view while one chooses */
+.abenteuer:is([data-art="regie"], [data-art="kasse"], [data-art="schicht"], [data-art="pfiff"], [data-art="sitzung"], [data-art="brief"], [data-art="tarif"], [data-art="kochen"], [data-art="freigeben"], [data-art="wunsch"]) .ab-welt { cursor: default; touch-action: manipulation; }
+@media (max-width: 49.99rem) and (min-height: 40rem) { .abenteuer:is([data-art="regie"], [data-art="kasse"], [data-art="schicht"], [data-art="pfiff"], [data-art="sitzung"], [data-art="brief"], [data-art="tarif"], [data-art="kochen"], [data-art="freigeben"], [data-art="wunsch"]) .ab-buehne { position: sticky; top: 2.9rem; z-index: 1; } }  /* the actor stays in view while one chooses */
 .ab-regler { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.6rem), 1fr)); gap: 0.35rem 0.45rem; margin: 0 0 0.8rem; }
 .ab-spiel .ab-reglername { grid-column: 1 / -1; margin: 0; font-weight: 750; }
 .ab-stellung { min-height: 2.75rem; padding: 0.35rem 0.6rem; font: inherit; font-weight: 600; line-height: 1.25; color: var(--fg); background: var(--card); border: 2px solid var(--control); border-radius: 10px; cursor: pointer; }

@@ -4,7 +4,7 @@
 // box shows where to paste it.
 (function () {
   const KI = [['Gemini', 'https://gemini.google.com'], ['ChatGPT', 'https://chatgpt.com'], ['Copilot', 'https://copilot.microsoft.com'],
-    ['Claude', 'https://claude.ai'], ['Le Chat', 'https://chat.mistral.ai'], ['Duck.ai (ohne Konto)', 'https://duck.ai']];
+    ['Claude', 'https://claude.ai'], ['Vibe (früher Le Chat)', 'https://chat.mistral.ai'], ['Duck.ai (ohne Konto)', 'https://duck.ai']];
   const DEUTSCH = { uk: 'Ukrainisch', ar: 'Arabisch', fa: 'Persisch', tr: 'Türkisch', bg: 'Bulgarisch', ro: 'Rumänisch', pl: 'Polnisch', ku: 'Kurdisch (Kurmandschi)' };
   const LUECKE = /\[([^\]\n]{1,60})\]/g;
 

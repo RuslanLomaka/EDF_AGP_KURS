@@ -447,7 +447,7 @@ datei: feedback.abenteuer.yaml
 
 ## KI hilft: fünf fertige Prompts {#ki}
 
-Kopieren Sie einen Text in eine KI, zum Beispiel ChatGPT, Gemini, Copilot oder Le Chat. Füllen Sie vorher die Lücken aus. Wie das geht, üben Sie in der Lektion [KI-Spielplatz](/edv-kurs/ki-spielplatz/).
+Kopieren Sie einen Text in eine KI, zum Beispiel ChatGPT, Gemini, Copilot oder Vibe. Füllen Sie vorher die Lücken aus. Wie das geht, üben Sie in der Lektion [KI-Spielplatz](/edv-kurs/ki-spielplatz/).
 
 ::: achtung
 **Vorsicht mit echten Personen.** Schreiben Sie **keine echten Namen** von Kolleginnen, Kollegen oder Firmen in die KI, auch keine E-Mails aus der Firma und nichts über Krankheiten. Schreiben Sie „ein Kollege“ oder „meine Chefin“. Die KI kennt nur Ihre Seite der Geschichte. Ob ein Satz zu dieser Person passt, entscheiden **Sie**. Geht es um eine Abmahnung oder um Ihre Rechte, fragen Sie Menschen, die sich damit auskennen.

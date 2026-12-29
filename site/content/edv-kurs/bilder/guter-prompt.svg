@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Zwei Prompts im Vergleich. Links steht nur „Schreib was über Katzen.“ Die KI fragt sich: Was? Für wen? Wie lang? Rechts stehen vier Teile. Rolle: Du bist Tierärztin. Aufgabe: Gib Tipps für eine Katze. Ton: freundlich und einfach. Länge: höchstens 5 Sätze. Dann versteht die KI, was sie tun soll.</title>
+<rect width="400" height="400" fill="#ffffff"/>
+<text x="200" y="30" font-size="21" fill="#1f4e79" text-anchor="middle" font-weight="700">Was soll die KI tun?</text>
+<rect x="8" y="46" width="150" height="346" rx="12" fill="#fdf0ee" stroke="#b3261e" stroke-width="2"/>
+<rect x="168" y="46" width="224" height="346" rx="12" fill="#eef7f0" stroke="#1c7a3d" stroke-width="2"/>
+<g font-weight="700" text-anchor="middle" font-size="18"><text x="83" y="74" fill="#b3261e">✗ zu wenig</text><text x="280" y="74" fill="#1c7a3d">✓ genau</text></g>
+<rect x="18" y="90" width="130" height="58" rx="8" fill="#fff" stroke="#b5bcc4" stroke-width="1.5"/>
+<g font-size="16" fill="#1d232b" text-anchor="middle"><text x="83" y="115">„Schreib was</text><text x="83" y="136">über Katzen.“</text></g>
+<g font-size="17" font-weight="700" fill="#b3261e" text-anchor="middle"><text x="83" y="190">Was?</text><text x="83" y="216">Für wen?</text><text x="83" y="242">Wie lang?</text></g>
+<g id="ki1" stroke="#1d232b" stroke-width="2.5"><line x1="83" y1="282" x2="83" y2="296"/><circle cx="83" cy="278" r="5" fill="#d9831f"/><rect x="48" y="296" width="70" height="54" rx="10" fill="#d9dee4"/><circle cx="69" cy="318" r="6" fill="#fff"/><circle cx="97" cy="318" r="6" fill="#fff"/><path d="M68 339 q15 -11 30 0" fill="none"/></g>
+<text x="83" y="378" font-size="15" fill="#5b6672" text-anchor="middle">Die KI muss raten.</text>
+<g fill="#fff" stroke-width="2"><rect x="178" y="88" width="204" height="44" rx="8" stroke="#6a3d9a"/><rect x="178" y="138" width="204" height="44" rx="8" stroke="#1f4e79"/><rect x="178" y="188" width="204" height="44" rx="8" stroke="#b26a00"/><rect x="178" y="238" width="204" height="44" rx="8" stroke="#00796b"/></g>
+<g font-size="15" font-weight="700"><text x="188" y="106" fill="#6a3d9a">Rolle</text><text x="188" y="156" fill="#1f4e79">Aufgabe</text><text x="188" y="206" fill="#b26a00">Ton</text><text x="188" y="256" fill="#00796b">Länge</text></g>
+<g font-size="15" fill="#1d232b"><text x="188" y="125">Du bist Tierärztin.</text><text x="188" y="175">Gib Tipps für eine Katze.</text><text x="188" y="225">freundlich und einfach</text><text x="188" y="275">höchstens 5 Sätze</text></g>
+<g stroke="#1d232b" stroke-width="2.5"><line x1="280" y1="300" x2="280" y2="308"/><circle cx="280" cy="297" r="5" fill="#1c9a57"/><rect x="245" y="308" width="70" height="46" rx="10" fill="#d9dee4"/><circle cx="266" cy="326" r="6" fill="#fff"/><circle cx="294" cy="326" r="6" fill="#fff"/><path d="M265 339 q15 11 30 0" fill="none"/></g>
+<text x="280" y="378" font-size="15" fill="#5b6672" text-anchor="middle">Die KI weiß, was Sie wollen.</text>
+</svg>

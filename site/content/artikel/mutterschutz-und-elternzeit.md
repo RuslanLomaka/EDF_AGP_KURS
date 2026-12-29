@@ -435,7 +435,7 @@ datei: mutterschutz-und-elternzeit.abenteuer.yaml
 
 ## KI hilft: fünf fertige Prompts {#ki}
 
-Kopieren Sie einen Text in eine KI, zum Beispiel ChatGPT, Gemini, Copilot oder Le Chat. Füllen Sie vorher die Lücken aus. Wie das geht, üben Sie in der Lektion [KI-Spielplatz](/edv-kurs/ki-spielplatz/).
+Kopieren Sie einen Text in eine KI, zum Beispiel ChatGPT, Gemini, Copilot oder Vibe. Füllen Sie vorher die Lücken aus. Wie das geht, üben Sie in der Lektion [KI-Spielplatz](/edv-kurs/ki-spielplatz/).
 
 ::: achtung
 **Eine Schwangerschaft ist sehr privat.** Schreiben Sie **keine Namen, keine Diagnosen, keine Versicherungsnummer** und nichts aus dem Mutterpass in die KI. Laden Sie auch keine Fotos von Papieren hoch. Der Name Ihrer Firma bleibt ebenfalls draußen. Die KI kann Fristen und Beträge falsch nennen: Prüfen Sie jedes Datum mit Abschnitt 7 oder bei einer Beratungsstelle. Fragen zu Ihrer Gesundheit beantworten nur Ärztin, Arzt oder Hebamme.

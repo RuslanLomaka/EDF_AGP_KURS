@@ -308,7 +308,8 @@ runs it, `abenteuer-bilder.js` draws, `abenteuer-spiele.js` holds the tasks betw
   ingredients, wire the four ears, three talks, side quests, epilogue), `mutterschutz-und-elternzeit` (medium to hard: an airport where storks are the pilots and
   carry papers, not babies; three flight plans with deadlines in the right order, each harder, catch what is forbidden in pregnancy, wire who pays, three talks, side quests, epilogue),
   `google-docs` (medium to hard: a school of magic where everybody writes in one enchanted book; the learner is its keeper and shares it in three rounds, each harder, turns back broken versions,
-  commands a literal broom, wires the words, four talks, side quests, epilogue).
+  commands a literal broom, wires the words, four talks, side quests, epilogue), `ki-spielplatz` (medium to hard: an allotment garden colony where a genie lives in a thermos flask, does
+  exactly what one says, tells everything on and makes things up; three wishes, each harder, wires the sentences, four talks, side quests, epilogue).
 
 How it is written: a ` ```abenteuer ` block holds one line,
 `datei: <slug>.abenteuer.yaml`; the file next to the article holds the content, `abenteuer_html` in `build.py` checks it.
@@ -399,6 +400,11 @@ How it is written: a ` ```abenteuer ` block holds one line,
   smallest role that is enough: kein, lesen, kommentieren or bearbeiten (at least three of them must occur). `buch` is the title on the book. Optional `zurueck` (`frage`, 3 to 5 `versionen` with `zeit` and `was`,
   newest first, one `gut: true`, `darum`): which older version to restore. `fertig`: the last text; `kulisse`: bibliothek, kueche, turm. One mistake still gives two points, two or three give one. Rules are
   tested in `assets/freigeben.test.js`.
+- `art: wunsch` (`abenteuer-wunsch.js`): a wish for a genie who takes everything literally, like a prompt for an AI. `wer` (the one who needs something) says `bitte`; of the 5 to 9
+  `saetze` (`text`, `art`: gut, privat or unnoetig, `folge` = what goes wrong, `bild` from the small things = what falls from the sky) the learner picks those that belong in the wish and corrects it
+  until it is right (the third failed wish shows the solution). Then the genie (`geist`, both from `team`) gives his `antwort` (3 to 6 sentences: `text`, `grund`, `falsch: true` = made up), which is
+  compared with the facts in `zettel`. `auftakt`, `erfuellt`, `fertig`: texts; `kulisse`: garten, laube, fest. One mistake still gives two points, two or three give one. Rules are tested in
+  `assets/wunsch.test.js`. Map tiles of the garden colony: `Γ` garden gnome, `Φ` sunflower, `Π` giant pumpkin, `Λ` beans on poles.
 - `ende.enden`: several endings (`titel`, `text`, `tipp`, `szene` + `punkte`, `geholfen` = side quests); the first that fits is shown,
   the last one has no condition.
 - `nebenaufgaben`: side quests (blue "?" over a person): somebody who is not the person of the scene asks for help, a thing is found or carried, thanks.
@@ -408,7 +414,7 @@ How it is written: a ` ```abenteuer ` block holds one line,
   outside a scene), `stufen` (levels from `ab` points), `entdeckungen` (hidden jokes and facts to tap;
   they only sparkle briefly, on purpose: finding them is part of the fun, so no hints or markers).
 - `ende`: the texts of the last screen (`titel`, `ort`, `alle`). Rain, snow and leaves fall only outdoors. `klein: true` in
-  `aussehen` draws a child, `hut` a helmet, pointed hat, crown, captain's or cowboy hat (`cowboy`), `troll: true` a troll; `wesen` a dragon, ghost (`farbe: rosa` for a pink one), will-o'-the-wisp, meadow people (`schnecke`, `ameise`, `grille`, `wespe`, `marienkaefer`, `muecke`), sea people (`krake`, `hai`, `krabbe`), robot, yeti, stork (`storch`), owl (`eule`), broom (`besen`) or parrot (`papagei`).
+  `aussehen` draws a child, `hut` a helmet, pointed hat, crown, captain's or cowboy hat (`cowboy`), `troll: true` a troll; `wesen` a dragon, ghost (`farbe: rosa` for a pink one), will-o'-the-wisp, meadow people (`schnecke`, `ameise`, `grille`, `wespe`, `marienkaefer`, `muecke`), sea people (`krake`, `hai`, `krabbe`), robot, yeti, stork (`storch`), owl (`eule`), broom (`besen`), genie (`kannengeist`), garden gnome (`zwerg`), mole (`maulwurf`) or parrot (`papagei`).
 - `szenen`: one talk each, with `uhr`, `auftrag`, `text`, three `antworten` worth 2, 1 and 0 points, each with a
   `wirkung`; `tipp` after a weak answer, `merke` (the rule), `satz` (the phrase the learner collects), optional `weiter`,
   `plaetze`, `treff`, `knopf`, `laune`. `{name}`, `{vorname}`, `{anrede}` stand for the chosen figure.
@@ -556,7 +562,7 @@ Create `site/content/edv-kurs/<slug>.md` like `bewerbung-auf-knopfdruck.md` and 
   2. "Prompt kopieren" stays locked until then; it copies the prompt with the sentence and three random languages
      (one per family, random order, 🎲 for others);
   3. "Gemini öffnen"; 4. Strg + V, Enter.
-  Gemini starts right away with round 1 (ChatGPT, Copilot, Le Chat, Duck.ai), shows "Schritt n von 5" and explains
+  Gemini starts right away with round 1 (ChatGPT, Copilot, Vibe, Duck.ai), shows "Schritt n von 5" and explains
   the result at the end. Any change after copying asks for a new copy.
 - **Quiz (optional):** `site/content/edv-kurs/<slug>.quiz.json`, same format as for articles. With `"mode": "test"`,
   learners answer everything first. "Auswerten" then shows the score, a title, strengths and weak areas, and every
