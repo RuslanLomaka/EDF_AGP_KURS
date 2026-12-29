@@ -5,7 +5,7 @@
       "question": "Was ist typisch für Selbstständige?",
       "answers": [
         {
-          "text": "Sie arbeiten auf eigene Rechnung und tragen das Risiko für ihre Firma",
+          "text": "Sie arbeiten auf eigene Rechnung und tragen das Risiko",
           "correct": true
         },
         {
@@ -101,23 +101,23 @@
       "question": "Wer entscheidet, ob eine Tätigkeit ein Gewerbe oder ein freier Beruf ist?",
       "answers": [
         {
-          "text": "Das Finanzamt",
+          "text": "Die Ämter, vor allem das Finanzamt",
           "correct": true
         },
         {
-          "text": "Die Gründerin selbst",
+          "text": "Die Gründerin selbst, bei der Anmeldung",
           "correct": false
         },
         {
-          "text": "Das Gewerbeamt",
+          "text": "Die IHK, wenn sie den Businessplan prüft",
           "correct": false
         }
       ],
-      "explanation": "Fragen Sie im Zweifel vor dem Start nach.",
+      "explanation": "Fragen Sie im Zweifel vor dem Start beim Finanzamt nach. Selbst aussuchen kann man es nicht.",
       "sources": [
         {
-          "title": "§ 18 EStG – freie Berufe",
-          "url": "https://www.gesetze-im-internet.de/estg/__18.html"
+          "title": "Unternehmen anmelden (Existenzgründungsportal)",
+          "url": "https://www.existenzgruendungsportal.de/Navigation/DE/So-gehts/Unternehmensanmeldung/unternehmensanmeldung"
         }
       ]
     },
@@ -238,6 +238,30 @@
         {
           "title": "§ 16b SGB II – Einstiegsgeld",
           "url": "https://www.gesetze-im-internet.de/sgb_2/__16b.html"
+        }
+      ]
+    },
+    {
+      "question": "Karim hat einen einzigen Kunden. Der sagt ihm, wann und wie er arbeiten muss. Was könnte das sein?",
+      "answers": [
+        {
+          "text": "Scheinselbstständigkeit",
+          "correct": true
+        },
+        {
+          "text": "Ein freier Beruf mit festem Vertrag",
+          "correct": false
+        },
+        {
+          "text": "Ein Nebengewerbe ohne Anmeldung",
+          "correct": false
+        }
+      ],
+      "explanation": "Wer wie ein Angestellter arbeitet, ist vielleicht auch einer. Es zählt, wie man wirklich arbeitet, nicht die Rechnung.",
+      "sources": [
+        {
+          "title": "§ 7 SGB IV – Beschäftigung",
+          "url": "https://www.gesetze-im-internet.de/sgb_4/__7.html"
         }
       ]
     }

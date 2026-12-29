@@ -323,7 +323,8 @@ runs it, `abenteuer-bilder.js` draws, `abenteuer-spiele.js` holds the tasks betw
   `ki-im-alltag` (medium to hard: retired secret agents under a launderette help the neighbours with their letters; three letters, each harder, are blacked out for a computer from 1962 that keeps
   no secrets and makes mistakes, wires the prompt code, four talks, side quests, epilogue),
   `lebenslauf-verbessern` (hard: superheroes without villains look for normal jobs; the learner works in a tailor's shop that makes CVs to measure; three fittings, each harder, wire the signal
-  words, five talks, side quests, epilogue).
+  words, five talks, side quests, epilogue), `selbststaendig-werden` (hard: the Olympus closes and the Greek gods start small firms; the learner advises them in three rounds, each harder: which offices does each
+  founder really need, catch what belongs in a business plan, wire the fuse box, four talks, side quests, epilogue).
 
 How it is written: a ` ```abenteuer ` block holds one line,
 `datei: <slug>.abenteuer.yaml`; the file next to the article holds the content, `abenteuer_html` in `build.py` checks it.
@@ -432,6 +433,10 @@ How it is written: a ` ```abenteuer ` block holds one line,
   sorts; then every one of the 2 to 4 `teile` (`wunsch`, three `wege`, the right one first, `darum`) gets the line for the CV that is honest and proves something. `auftakt`, `fertig`: texts; `kulisse`: atelier, stadt,
   kueche. One mistake still gives two points, two or three give one. Rules are tested in `assets/schneidern.test.js`. Map tiles: `Б` tailor's dummy, `Ц` rail with costumes; `umhang` and `maske` (colours) in `aussehen`
   make a superhero.
+- `art: laufzettel` (`abenteuer-laufzettel.js`): the way through the offices. 2 to 5 `gruender` (`wer` from `team`, `sagt` = the idea, `braucht` = stations, `warum` = reasons by station, `danach`) come one after the other;
+  the learner ticks exactly the stations this person needs: auslaenderbehoerde, foerderung, handwerksrolle, erlaubnis, gewerbeamt, finanzamt (always one of them). Give a reason also for stations people wrongly tick.
+  `frage`, `auftakt`, `fertig`: texts; `kulisse`: wolken, strasse, abend. Every wrong or missing station counts; one mistake still gives two points, two or three give one. Rules are tested in
+  `assets/laufzettel.test.js`. Map tiles: `Д` amphora, `Ю` marble statue.
 - `ende.enden`: several endings (`titel`, `text`, `tipp`, `szene` + `punkte`, `geholfen` = side quests); the first that fits is shown,
   the last one has no condition.
 - `nebenaufgaben`: side quests (blue "?" over a person): somebody who is not the person of the scene asks for help, a thing is found or carried, thanks.
