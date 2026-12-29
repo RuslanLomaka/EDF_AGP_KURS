@@ -104,7 +104,7 @@ class SyntheticSite:
         # minimal assets the layout may reference
         for name in ("style.css", "kern.js", "hinweis.js", "animation.js", "quiz.js", "lektion.js",
                      "vorlesen.js", "stand.js", "suche.js", "uebung.js", "kopieren.js", "abschnitte.js", "karten.js",
-                     "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer-programm.js", "abenteuer-graben.js", "abenteuer-regie.js", "abenteuer-abrechnen.js", "abenteuer-kasse.js", "abenteuer-schicht.js", "abenteuer-pfiff.js", "abenteuer-sitzung.js", "abenteuer-tarif.js", "abenteuer-kochen.js", "abenteuer-freigeben.js", "abenteuer-wunsch.js", "abenteuer-schwaerzen.js", "abenteuer-schneidern.js", "abenteuer-brief.js", "abenteuer-bruecke.js", "abenteuer.js", "uhr.js", "worttipps.js", "englisch.js"):
+                     "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer-programm.js", "abenteuer-graben.js", "abenteuer-regie.js", "abenteuer-abrechnen.js", "abenteuer-kasse.js", "abenteuer-schicht.js", "abenteuer-pfiff.js", "abenteuer-sitzung.js", "abenteuer-tarif.js", "abenteuer-kochen.js", "abenteuer-freigeben.js", "abenteuer-wunsch.js", "abenteuer-schwaerzen.js", "abenteuer-schneidern.js", "abenteuer-laufzettel.js", "abenteuer-brief.js", "abenteuer-bruecke.js", "abenteuer.js", "uhr.js", "worttipps.js", "englisch.js"):
             write(self.site / "assets" / name, "/* test */\n")
         write(self.site / "themen.yaml", "- Arbeit & Geld\n- Arbeitsrecht\n- Selbstständigkeit\n")
         write(self.site / "betreiber.yaml",
@@ -1163,6 +1163,26 @@ karten:
             self.assertIn(t, html[html.index("ab-textfassung"):])
         self.site.cleanup()
         for anders in (dict(kulisse="mond"), dict(wer="tier"), dict(zeilen=[zeile("Alles", "muss")] * 5), dict(teile=[dict(wunsch="Fahren", wege=["Eins."], darum=".")] * 2)):
+            self.spiel(szenen=[self.SPIEL["szenen"][0], {**runde, **anders}], team=team)
+            r = self.site.build(False)
+            self.assertNotEqual(r.returncode, 0, anders)
+            self.assertIn("runde", r.stderr + r.stdout)
+            self.site.cleanup()
+
+    def test_74b_game_with_founders(self):
+        runde = dict(id="runde", art="laufzettel", bei="uwe", uhr="23:00", auftrag="Los.", text="Hm.", tipp="Tipp", merke="Merke", satz="Satz", wirkung=["a", "b", "c"], kulisse="wolken", frage="Welche?", auftakt="Auf.", fertig="Aus.",
+                     gruender=[dict(wer="ida", sagt="Ein Laden.", braucht=["gewerbeamt", "finanzamt"], warum={"gewerbeamt": "Handel ist ein Gewerbe."}, danach="Gut."),
+                               dict(wer="ida", sagt="Kurse.", braucht=["finanzamt"], warum={}, danach="Gut.")])
+        team = {"ida": dict(name="Ida", rolle="Gründerin", aussehen=self.SPIEL["helden"][0]["aussehen"])}
+        self.spiel(szenen=[self.SPIEL["szenen"][0], runde], team=team)
+        self.site.build(True)
+        html = self.seite("artikel/demo-artikel")
+        self.assertIn("abenteuer-laufzettel.js", html)
+        self.assertIn("Ida: Ein Laden. – Gewerbeamt: Handel ist ein Gewerbe. Finanzamt: Das braucht jede Firma.", html[html.index("ab-textfassung"):])
+        self.site.cleanup()
+        eine = runde["gruender"][1]
+        for anders in (dict(kulisse="mond"), dict(gruender=[eine]), dict(gruender=[eine, dict(eine, wer="tom")]), dict(gruender=[eine, dict(eine, braucht=["gewerbeamt"])]),
+                       dict(gruender=[eine, dict(eine, braucht=["erlaubnis", "finanzamt"], warum={"erlaubnis": "Ja."})]), dict(gruender=[eine, dict(eine, braucht=["gewerbeamt", "finanzamt"])])):
             self.spiel(szenen=[self.SPIEL["szenen"][0], {**runde, **anders}], team=team)
             r = self.site.build(False)
             self.assertNotEqual(r.returncode, 0, anders)

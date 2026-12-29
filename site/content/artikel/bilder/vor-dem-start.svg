@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Vier Fragen vor dem Start: 1. Aufenthaltstitel, unsicher: Ausländerbehörde. 2. Erlaubnis, fragen: Gewerbeamt. 3. Handwerk mit Meisterpflicht, dann: Handwerkskammer. 4. Fördergeld, zuerst: Agentur für Arbeit oder Jobcenter. Erst dann anmelden und anfangen.</title>
+<rect width="400" height="400" fill="#ffffff"/>
+<text x="200" y="30" font-size="21" fill="#1f4e79" text-anchor="middle" font-weight="700">Vier Fragen vor dem Start</text>
+<line x1="36" y1="70" x2="36" y2="340" stroke="#d9dee4" stroke-width="4" stroke-linecap="round"/>
+<g font-size="18" font-weight="700" fill="#1d232b">
+<rect x="62" y="44" width="326" height="64" rx="10" fill="#e8f0f8"/><rect x="62" y="116" width="326" height="64" rx="10" fill="#fff3df"/><rect x="62" y="188" width="326" height="64" rx="10" fill="#f8e9e4"/><rect x="62" y="260" width="326" height="64" rx="10" fill="#fbf4d3"/>
+<text x="76" y="70">Erlaubt mein Titel das?</text><text x="76" y="142">Brauche ich eine Erlaubnis?</text><text x="76" y="214">Handwerk mit Meister?</text><text x="76" y="286">Möchte ich Fördergeld?</text>
+</g>
+<g font-size="15" fill="#4a5562"><text x="76" y="94">unsicher → Ausländerbehörde</text><text x="76" y="166">z. B. Bewachung → Gewerbeamt fragen</text><text x="76" y="238">z. B. Friseur → Handwerkskammer</text><text x="76" y="310">zuerst → Arbeitsagentur, Jobcenter</text></g>
+<g font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle"><circle cx="36" cy="76" r="16" fill="#1f4e79"/><circle cx="36" cy="148" r="16" fill="#b26a00"/><circle cx="36" cy="220" r="16" fill="#a5442c"/><circle cx="36" cy="292" r="16" fill="#7a6200"/><text x="36" y="82">1</text><text x="36" y="154">2</text><text x="36" y="226">3</text><text x="36" y="298">4</text></g>
+<rect x="14" y="340" width="374" height="48" rx="10" fill="#1c7a45"/>
+<rect x="30" y="348" width="22" height="34" rx="2" fill="#ffffff"/><circle cx="47" cy="366" r="2" fill="#1c7a45"/>
+<text x="218" y="370" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">Erst dann: anmelden, anfangen</text>
+</svg>
