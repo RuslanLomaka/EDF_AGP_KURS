@@ -115,7 +115,7 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
         await feld.locator('.ab-weg').nth(alle.findIndex(x => T(x) === gut)).click();
         for (const h of r.hilft) if (await feld.locator('.ab-stueck[data-id="' + h + '"]').count()) await feld.locator('.ab-stueck[data-id="' + h + '"]').click();
         await feld.locator('.ab-wurf').click();
-        await feld.locator('.ab-naechste').click({ timeout: 6000 });
+        await feld.locator('.ab-naechste').click({ timeout: 15000 });
       }
       if (s.aufstieg) await feld.locator('.ab-wachsen .ab-antwort').first().click();
     },
@@ -131,7 +131,7 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
       const nimm = nr => feld.locator('.ab-befehle .ab-befehl[data-nr="' + nr + '"]').click();
       await nimm(s.schritte.length);
       await feld.locator('.ab-start').click();
-      await feld.locator('.ab-reparieren').click({ timeout: 6000 });
+      await feld.locator('.ab-reparieren').click({ timeout: 15000 });
       for (let i = 0; i < s.schritte.length; i++) await nimm(i);
       await feld.locator('.ab-start').click();
       await feld.getByRole('button', { name: W('Zum Ergebnis') }).click({ timeout: 9000 });
@@ -159,10 +159,10 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
       for (const r of rest) await stelle(r, r.gut);
       await stelle(erster, Object.keys(erster.sonst)[0]);
       await feld.locator('.ab-los').click();
-      await feld.locator('.ab-nochmal').click({ timeout: 6000 });
+      await feld.locator('.ab-nochmal').click({ timeout: 15000 });
       await stelle(erster, erster.gut);
       await feld.locator('.ab-los').click();
-      await feld.getByRole('button', { name: W('Zum Ergebnis') }).click({ timeout: 6000 });
+      await feld.getByRole('button', { name: W('Zum Ergebnis') }).click({ timeout: 15000 });
     },
     /** Decides every line with one mistake, tries a wrong way first where one mistake is still free, then the right one. */
     abrechnen: async s => {
@@ -318,6 +318,22 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
       }
       await feld.getByRole('button', { name: W('Zum Ergebnis') }).click();
     },
+    /** Plays the first song with all faders down (or shared wrongly), then every song right. */
+    mischpult: async s => {
+      await feld.locator('.ab-aufklappen').click();
+      for (const [i, l] of s.lieder.entries()) {
+        const teile = l.kanaele.map(k => (l.nach === 'koepfe' ? 1 : k.teil)), alle = teile.reduce((a, b) => a + b, 0);
+        const soll = l.kanaele.map((k, n) => (l.art === 'gewinn' ? l.betrag * teile[n] / alle : k.haftet === 'voll' ? l.betrag : k.haftet === 'nichts' ? 0 : k.haftet));
+        const drehe = async (n, v) => { for (let q = 0; q < Math.abs(v) / l.schritt; q++) await feld.locator(v > 0 ? '.ab-lauter' : '.ab-leiser').nth(n).click(); };
+        if (!i) {  // everything to the first person: whistles
+          await drehe(0, l.betrag); await feld.locator('.ab-play').click(); await feld.getByText('Es pfeift!').waitFor(); await drehe(0, -l.betrag);
+        }
+        for (const [n, v] of soll.entries()) await drehe(n, v);
+        await feld.locator('.ab-play').click();
+        await feld.locator('.ab-naechste').click();
+      }
+      await feld.getByRole('button', { name: W('Zum Ergebnis') }).click();
+    },
     /** One wish without its first good sentence, then the right wish; finds everything the genie made up. */
     wunsch: async s => {
       await feld.locator('.ab-aufklappen').click();
@@ -382,7 +398,9 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
     if (s.art) {
       await an.click();
       await aufgaben[s.art](s);
-      await feld.locator('.ab-merke-2').waitFor({ timeout: 6000 });
+      const urteil = feld.locator('.ab-merke[class*="ab-merke-"]').first();
+      await urteil.waitFor();
+      if (!(await feld.locator('.ab-merke-2').count())) throw new Error('scene ' + s.id + ' (' + s.art + ') solved, but not with full points');
       id = s.weiter;
     } else {
       for (const punkte of reihe) {

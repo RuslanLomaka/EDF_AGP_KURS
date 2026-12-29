@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Wer bekommt wie viel Gewinn?</title>
+<rect width="400" height="400" fill="#fff"/>
+<text x="200" y="30" font-size="22" fill="#1f4e79" text-anchor="middle" font-weight="700">Wer bekommt wie viel Gewinn?</text>
+<rect x="12" y="48" width="196" height="84" rx="10" fill="#eaf2f9" stroke="#1f4e79" stroke-width="1.5"/>
+<circle cx="38" cy="75" r="16" fill="#1f4e79"/>
+<text x="38" y="81" font-size="18" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+<text x="62" y="74" font-size="15" fill="#1d232b" text-anchor="start" font-weight="700">Stehen Anteile</text>
+<text x="62" y="94" font-size="15" fill="#1d232b" text-anchor="start" font-weight="700">im Vertrag?</text>
+<path d="M212 90h24" stroke="#2e7d32" stroke-width="4"/><path d="M234 82l12 8l-12 8z" fill="#2e7d32"/>
+<text x="228" y="75" font-size="15" fill="#2e7d32" text-anchor="middle" font-weight="700">ja</text>
+<path d="M110 134v18" stroke="#c0392b" stroke-width="4"/><path d="M101 150l9 13l9 -13z" fill="#c0392b"/>
+<text x="124" y="154" font-size="15" fill="#c0392b" text-anchor="start" font-weight="700">nein</text>
+<rect x="252" y="48" width="136" height="84" rx="10" fill="#edf7ee" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="320" y="74" font-size="15" fill="#1d232b" text-anchor="middle" font-weight="700">60 % und 40 %</text>
+<rect x="262" y="90" width="69" height="28" fill="#2e7d32"/><rect x="334" y="90" width="44" height="28" fill="#d99a00"/>
+<rect x="12" y="166" width="196" height="84" rx="10" fill="#eaf2f9" stroke="#1f4e79" stroke-width="1.5"/>
+<circle cx="38" cy="193" r="16" fill="#1f4e79"/>
+<text x="38" y="199" font-size="18" fill="#fff" text-anchor="middle" font-weight="700">2</text>
+<text x="62" y="192" font-size="15" fill="#1d232b" text-anchor="start" font-weight="700">Steht dort der Wert</text>
+<text x="62" y="212" font-size="15" fill="#1d232b" text-anchor="start" font-weight="700">der Einlagen?</text>
+<path d="M212 208h24" stroke="#2e7d32" stroke-width="4"/><path d="M234 200l12 8l-12 8z" fill="#2e7d32"/>
+<text x="228" y="193" font-size="15" fill="#2e7d32" text-anchor="middle" font-weight="700">ja</text>
+<path d="M110 252v18" stroke="#c0392b" stroke-width="4"/><path d="M101 268l9 13l9 -13z" fill="#c0392b"/>
+<text x="124" y="272" font-size="15" fill="#c0392b" text-anchor="start" font-weight="700">nein</text>
+<rect x="252" y="166" width="136" height="84" rx="10" fill="#edf7ee" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="320" y="192" font-size="15" fill="#1d232b" text-anchor="middle" font-weight="700">3 zu 1</text>
+<rect x="262" y="208" width="87" height="28" fill="#2e7d32"/><rect x="352" y="208" width="26" height="28" fill="#d99a00"/>
+<rect x="12" y="284" width="196" height="84" rx="10" fill="#eaf2f9" stroke="#1f4e79" stroke-width="1.5"/>
+<circle cx="38" cy="311" r="16" fill="#1f4e79"/>
+<text x="38" y="317" font-size="18" fill="#fff" text-anchor="middle" font-weight="700">3</text>
+<text x="62" y="317" font-size="15" fill="#1d232b" text-anchor="start" font-weight="700">Nichts vereinbart</text>
+<text x="62" y="342" font-size="15" fill="#5b6672" text-anchor="start">das Gesetz hilft</text>
+<path d="M212 326h24" stroke="#2e7d32" stroke-width="4"/><path d="M234 318l12 8l-12 8z" fill="#2e7d32"/>
+<rect x="252" y="284" width="136" height="84" rx="10" fill="#edf7ee" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="320" y="310" font-size="15" fill="#1d232b" text-anchor="middle" font-weight="700">alle gleich viel</text>
+<rect x="262" y="326" width="58" height="28" fill="#2e7d32"/><rect x="323" y="326" width="55" height="28" fill="#d99a00"/>
+<rect x="66" y="378" width="14" height="14" fill="#2e7d32"/>
+<text x="86" y="391" font-size="15" fill="#1d232b" text-anchor="start">Person A</text>
+<rect x="216" y="378" width="14" height="14" fill="#d99a00"/>
+<text x="236" y="391" font-size="15" fill="#1d232b" text-anchor="start">Person B</text>
+</svg>

@@ -247,6 +247,16 @@ h3 { font-size: 1.1rem; letter-spacing: -0.01em; margin: 1.7rem 0 0.5rem; }
 .prog-liste .bald .prog-titel { font-weight: 600; }
 .prog-liste .stand { margin: 0.25rem 0 0 0.8rem; }
 
+/* Small pictures: what a lesson offers (game, quiz, languages …). The text shows on hover; a line above the list explains them on a phone */
+.angebote { position: relative; display: flex; flex-wrap: wrap; gap: 0.3rem; margin-top: 0.3rem; }
+.angebote:empty { display: none; }
+.angebot { display: grid; place-items: center; width: 1.7rem; height: 1.7rem; border-radius: 8px; background: var(--ton-soft); color: var(--ton); }
+.angebot svg, .legende svg { width: 1.15rem; height: 1.15rem; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.angebot::after { content: attr(data-tipp); display: none; position: absolute; left: 0; top: calc(100% + 0.35rem); z-index: 5; box-sizing: border-box; width: max-content; max-width: min(100%, 22rem); padding: 0.45rem 0.7rem; border-radius: 10px; background: var(--fg); color: var(--bg); font-size: 0.85rem; font-weight: 500; line-height: 1.35; box-shadow: var(--shadow); pointer-events: none; }
+@media (hover: hover) { .angebot:hover { background: var(--ton); color: var(--card); } .angebot:hover::after { display: block; } }
+.legende { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 0.9rem; margin: 0.8rem 0; color: var(--muted); font-size: 0.88rem; }
+.legende > span { display: inline-flex; align-items: center; gap: 0.3rem; }
+
 /* Search field (start page and article list) */
 .search {
   width: 100%;
@@ -1353,8 +1363,8 @@ button.ab-tag:disabled { color: #857c66; background: #e2dac5; text-decoration: l
 .muster td[style*="right"] { white-space: nowrap; font-variant-numeric: tabular-nums; }
 .muster table:has(td[style*="right"]) td:first-child { white-space: normal; }
 /* directing a silent film: one row of buttons per setting, a card like in an old film */
-.abenteuer:is([data-art="regie"], [data-art="kasse"], [data-art="schicht"], [data-art="pfiff"], [data-art="sitzung"], [data-art="brief"], [data-art="tarif"], [data-art="kochen"], [data-art="freigeben"], [data-art="wunsch"], [data-art="schwaerzen"], [data-art="schneidern"], [data-art="laufzettel"], [data-art="bruecke"]) .ab-welt { cursor: default; touch-action: manipulation; }
-@media (max-width: 49.99rem) and (min-height: 40rem) { .abenteuer:is([data-art="regie"], [data-art="kasse"], [data-art="schicht"], [data-art="pfiff"], [data-art="sitzung"], [data-art="brief"], [data-art="tarif"], [data-art="kochen"], [data-art="freigeben"], [data-art="wunsch"], [data-art="schwaerzen"], [data-art="schneidern"], [data-art="laufzettel"], [data-art="bruecke"]) .ab-buehne { position: sticky; top: 2.9rem; z-index: 1; } }  /* the actor stays in view while one chooses */
+.abenteuer:is([data-art="regie"], [data-art="kasse"], [data-art="schicht"], [data-art="pfiff"], [data-art="sitzung"], [data-art="brief"], [data-art="tarif"], [data-art="kochen"], [data-art="freigeben"], [data-art="wunsch"], [data-art="schwaerzen"], [data-art="schneidern"], [data-art="laufzettel"], [data-art="mischpult"], [data-art="bruecke"]) .ab-welt { cursor: default; touch-action: manipulation; }
+@media (max-width: 49.99rem) and (min-height: 40rem) { .abenteuer:is([data-art="regie"], [data-art="kasse"], [data-art="schicht"], [data-art="pfiff"], [data-art="sitzung"], [data-art="brief"], [data-art="tarif"], [data-art="kochen"], [data-art="freigeben"], [data-art="wunsch"], [data-art="schwaerzen"], [data-art="schneidern"], [data-art="laufzettel"], [data-art="mischpult"], [data-art="bruecke"]) .ab-buehne { position: sticky; top: 2.9rem; z-index: 1; } }  /* the actor stays in view while one chooses */
 .ab-regler { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.6rem), 1fr)); gap: 0.35rem 0.45rem; margin: 0 0 0.8rem; }
 .ab-spiel .ab-reglername { grid-column: 1 / -1; margin: 0; font-weight: 750; }
 .ab-stellung { min-height: 2.75rem; padding: 0.35rem 0.6rem; font: inherit; font-weight: 600; line-height: 1.25; color: var(--fg); background: var(--card); border: 2px solid var(--control); border-radius: 10px; cursor: pointer; }
@@ -1408,6 +1418,18 @@ button.ab-tag:disabled { color: #857c66; background: #e2dac5; text-decoration: l
 .ab-karten { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.4rem; margin: 0 0 0.8rem; }
 .ab-karten .ab-stellung { min-height: 3.2rem; padding: 0.35rem 0.2rem; font-size: clamp(0.75rem, 3.6vw, 1rem); }
 .ab-spiel .ab-stationen .ab-stellung { font-size: 0.95rem; hyphens: manual; }
+/* mixing desk: one fader per person */
+.ab-pult { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 0.4rem; margin: 0 0 0.5rem; padding: 0.6rem 0.5rem; border-radius: 12px; background: #2b2440; }
+.ab-kanal { display: flex; flex-direction: column; align-items: center; gap: 0.35rem; color: #ffffff; }
+.ab-kanal strong { font-size: 0.95rem; line-height: 1.2; text-align: center; overflow-wrap: anywhere; }
+.ab-kanal .ab-stellung { width: 100%; max-width: 5rem; font-size: 1.35rem; font-weight: 800; }
+.ab-kanal .ab-stellung:disabled { opacity: 0.45; cursor: default; }
+.ab-saeule { width: 2.4rem; height: 5.5rem; border: 2px solid #8f84ad; border-radius: 7px; cursor: pointer; background: linear-gradient(0deg, #4ade80 calc(var(--voll, 0) * 100%), #14101f 0); }
+.ab-kanal output { font-weight: 750; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.ab-spiel .ab-pultsumme { margin: 0 0 0.8rem; font-weight: 650; }
+.ab-spiel .ab-liedzettel ul { display: block; margin: 0; padding-left: 1.1rem; list-style: disc; }
+.ab-spiel .ab-liedzettel li { margin: 0.15rem 0 0; padding: 0; background: none; line-height: 1.4; }
+.ab-spiel .ab-liedzettel .ab-forderung { margin: 0.2rem 0 0.3rem; padding: 0.15rem 0.7rem; }
 .ab-karten.ab-rollen { grid-template-columns: repeat(auto-fit, minmax(8.2rem, 1fr)); }  /* four roles: two and two on a phone */
 .ab-rolle-kein { border-left: 8px solid #8791a8; }
 .ab-rolle-lesen { border-left: 8px solid #2563eb; }

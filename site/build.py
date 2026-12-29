@@ -350,10 +350,11 @@ def karten_html(path, d):
 # Launderette of the secret service: Θ washing machine, Ж dish antenna on the roof.
 # Allotment garden: Γ garden gnome, Φ sunflower, Π giant pumpkin, Λ beans on poles.
 # Mount Olympus: Д amphora, Ю marble statue.
+# Music festival: Э tower of loudspeakers, Ф drum kit, Ш tour bus (three or more side by side).
 # Sea of the calendar: Ξ giant painted egg, Σ paper lantern on a pole (shines), Ψ maypole with ribbons.
 BEGEHBAR = ".,:_*pgDhvao9()"
 WESEN = ("drache", "geist", "irrlicht", "roboter", "yeti", "papagei", "schnecke", "ameise", "grille", "wespe", "marienkaefer", "muecke", "krake", "hai", "krabbe", "storch", "eule", "besen", "kannengeist", "zwerg", "maulwurf", "hase", "gans", "rechner")
-KACHELN = set(BEGEHBAR + "s#WFUwTcMStKQBRPCHbALkeGyEfdZXzjimr~NlxVquIJnYO0123456789%?!=+&@$/|[]^<>{};-Δ§£¦¤°ψƒµø¶Ω¥¢ΓΦΠΛΞΣΨΘЖБЦДЮ")
+KACHELN = set(BEGEHBAR + "s#WFUwTcMStKQBRPCHbALkeGyEfdZXzjimr~NlxVquIJnYO0123456789%?!=+&@$/|[]^<>{};-Δ§£¦¤°ψƒµø¶Ω¥¢ΓΦΠΛΞΣΨΘЖБЦДЮЭФШ")
 REGIE = {"blick": {"an", "boden", "weg", "starr"}, "gesicht": {"laecheln", "ernst", "breit", "genervt"}, "haltung": {"aufrecht", "krumm", "hocke", "beugen"},
          "haende": {"offen", "geben", "tasche", "arme", "handy", "schulter", "zeigen"}, "abstand": {"arm", "nah", "weit"},
          "stimme": {"ruhig", "laut", "leise"}}  # settings of an actor; words and drawings: abenteuer-regie.js, pose() in abenteuer-bilder.js
@@ -958,7 +959,42 @@ def aufgabe_pruefen(s, wo, txt, ort, fail, gemeinsam=None):
                 txt(warum.get(x), f"{wo}: gruender: {q['wer']}: 'warum' of {x}")
             zeilen.append(f"{team[q['wer']]['name']}: {q['sagt']} – " + " ".join(f"{namen[x]}: {warum.get(x) or 'Das braucht jede Firma.'}" for x in stationen if x in braucht))
         return zeilen + [s["fertig"]]
-    fail(f"{wo}: unknown 'art' (sammeln, fangen, verbinden, verteidigen, wuerfeln, akte, programm, graben, regie, abrechnen, kasse, schicht, pfiff, sitzung, brief, tarif, kochen, freigeben, wunsch, bruecke, schwaerzen, schneidern, laufzettel)")
+    if s["art"] == "mischpult":  # profit and debts on a mixing desk, one fader per person (abenteuer-mischpult.js)
+        team, zeilen = gemeinsam or {}, []
+        if s.get("kulisse") not in ("proberaum", "wiese", "buehne"):
+            fail(f"{wo}: 'kulisse' must be proberaum, wiese or buehne")
+        for key in ("auftakt", "fertig"):
+            txt(s.get(key), f"{wo}: '{key}'")
+        for l in paarliste("lieder", 2, 5):
+            hier = f"{wo}: lieder: {txt(l.get('titel'), f'{wo}: lieder: titel')}"
+            for key in ("hinweis", "darum"):
+                txt(l.get(key), f"{hier}: '{key}'")
+            if not isinstance(l.get("zettel"), list) or not 2 <= len(l["zettel"]) <= 6:
+                fail(f"{hier}: 'zettel' needs 2 to 6 facts")
+            for x in l["zettel"]:
+                txt(x, f"{hier}: zettel")
+            betrag, schritt, kanaele = l.get("betrag"), l.get("schritt"), l.get("kanaele")
+            if type(betrag) is not int or type(schritt) is not int or schritt < 1 or betrag % schritt or not 3 <= betrag // schritt <= 12:
+                fail(f"{hier}: 'betrag' must be 3 to 12 times 'schritt'")
+            if not isinstance(kanaele, list) or not 2 <= len(kanaele) <= 4 or len({k.get("wer") for k in kanaele}) < len(kanaele) or {k.get("wer") for k in kanaele} - set(team):
+                fail(f"{hier}: 'kanaele' needs 2 to 4 different people of the team")
+            if l.get("art") == "gewinn":
+                if l.get("nach") not in ("anteile", "einlagen", "koepfe") or l["nach"] != "koepfe" and not all(type(k.get("teil")) is int and k["teil"] > 0 for k in kanaele):
+                    fail(f"{hier}: 'nach' must be anteile or einlagen (everybody has a 'teil') or koepfe")
+                teile = [1 if l["nach"] == "koepfe" else k["teil"] for k in kanaele]
+                werte = [betrag * x / sum(teile) for x in teile]
+            elif l.get("art") == "schuld":
+                if not all(k.get("haftet") in ("voll", "nichts") or type(k.get("haftet")) is int and 0 < k["haftet"] < betrag for k in kanaele):
+                    fail(f"{hier}: 'haftet' must be voll, nichts or a sum below the bill")
+                werte = [{"voll": betrag, "nichts": 0}.get(k["haftet"], k["haftet"]) for k in kanaele]
+            else:
+                fail(f"{hier}: 'art' must be gewinn or schuld")
+            if any(x % schritt for x in werte):
+                fail(f"{hier}: every right value must be a multiple of 'schritt': {werte}")
+            zeilen.append(f"{l['titel']} ({'Gewinn' if l['art'] == 'gewinn' else 'Rechnung'} {betrag} €): {' '.join(l['zettel'])} – "
+                          + ", ".join(f"{team[k['wer']]['name']}: {int(x)} €" for k, x in zip(kanaele, werte)) + f". {l['darum']}")
+        return zeilen + [s["fertig"]]
+    fail(f"{wo}: unknown 'art' (sammeln, fangen, verbinden, verteidigen, wuerfeln, akte, programm, graben, regie, abrechnen, kasse, schicht, pfiff, sitzung, brief, tarif, kochen, freigeben, wunsch, bruecke, schwaerzen, schneidern, laufzettel, mischpult)")
 
 
 def abenteuer_html(path, block, vorleser=None):
@@ -1122,7 +1158,7 @@ def abenteuer_html(path, block, vorleser=None):
                 fail(quelle, f"{wo}: 'partner' (and 'spielt', if somebody else than the learner acts) must be one of {', '.join(personen)}")
             if s["art"] == "abrechnen" and (s.get("kasse") not in personen or s.get("wer", s["kasse"]) not in personen):
                 fail(quelle, f"{wo}: 'kasse' (who pays) and 'wer' (whose money it is, if not the learner's) must be one of {', '.join(personen)}")
-            s["lesen"] = aufgabe_pruefen(s, wo, txt, lambda o, w, frei: ort(o, w, frei, hier), lambda t: fail(quelle, t), d.get({"wuerfeln": "wuerfel", "kasse": "kasse", "pfiff": "team", "sitzung": "team", "tarif": "team", "kochen": "team", "freigeben": "team", "wunsch": "team", "schwaerzen": "team", "schneidern": "team", "laufzettel": "team"}.get(s["art"], "verteidigung")))
+            s["lesen"] = aufgabe_pruefen(s, wo, txt, lambda o, w, frei: ort(o, w, frei, hier), lambda t: fail(quelle, t), d.get({"wuerfeln": "wuerfel", "kasse": "kasse", "pfiff": "team", "sitzung": "team", "tarif": "team", "kochen": "team", "freigeben": "team", "wunsch": "team", "schwaerzen": "team", "schneidern": "team", "laufzettel": "team", "mischpult": "team"}.get(s["art"], "verteidigung")))
             if not isinstance(s.get("wirkung"), list) or len(s["wirkung"]) != 3 or not all(isinstance(t, str) and t.strip() for t in s["wirkung"]):
                 fail(quelle, f"{wo}: 'wirkung' needs three reactions: for 0, 1 and 2 points")
         antworten = s.get("antworten") if "art" not in s else [{"punkte": 2 - n, "text": "–", "wirkung": s["wirkung"][2 - n]} for n in range(3)]
@@ -1715,7 +1751,7 @@ def worttipps(path, a, woerter, fertig):
             a[body] = re.sub(r"<dt>(?=(?:<strong>)?" + re.escape(esc(wort)) + r"(?:</strong>)?[ <])", f'<dt id="{wid}">', a[body], count=1)
         # without JavaScript the browser shows the extra as a plain hint
         a[body] = re.sub(r'(<span id="[^"]+" class="plus"[^>]*?)data-text="([^"]*)"', r'\1data-text="\2" title="\2"', a[body])
-    a["hilfe"] = texte
+    a["hilfe"], a["hilfe_namen"] = texte, list(woerter["sprachen"].values())
     version = hashlib.sha256("".join(texte.values()).encode()).hexdigest()[:8]
     optionen = "".join(f'<option value="{c}" lang="{"kmr" if c == "ku" else c}">{esc(n)}</option>' for c, n in woerter["sprachen"].items())
     a["sprachwahl"] = (f'<div class="hilfesprache" data-adresse="{a["url"]}hilfe-" data-version="{version}" hidden>'
@@ -1835,6 +1871,7 @@ def layout(title, active, main, description="", scripts=(), noindex=False, farbe
                    *(["abenteuer-schwaerzen.js"] if "&quot;art&quot;:&quot;schwaerzen&quot;" in main else []),
                    *(["abenteuer-schneidern.js"] if "&quot;art&quot;:&quot;schneidern&quot;" in main else []),
                    *(["abenteuer-laufzettel.js"] if "&quot;art&quot;:&quot;laufzettel&quot;" in main else []),
+                   *(["abenteuer-mischpult.js"] if "&quot;art&quot;:&quot;mischpult&quot;" in main else []),
                    *(["abenteuer-kochen.js"] if "&quot;art&quot;:&quot;kochen&quot;" in main else []),
                    *(["abenteuer-tarif.js"] if "&quot;art&quot;:&quot;tarif&quot;" in main else []),
                    *(["abenteuer-sitzung.js"] if "&quot;art&quot;:&quot;sitzung&quot;" in main else []), "abenteuer.js")
@@ -2809,8 +2846,54 @@ def merkmale(x):
     """The small line under a title in the list: what to expect."""
     dauer = re.sub(r" *\(.*\)", "", x["dauer"]) if x["fortschritt"] else f"ca. {x['minuten']} Min. lesen"
     teil = f"Teil {x['teil']} von {len(x['serie_teile'])}" if x["serie"] else ""
-    return " · ".join(esc(t) for t in (teil, dauer, "mit Spiel" if 'class="abenteuer"' in x["body"] else "",
-                                            "auch auf Englisch" if x.get("englisch") else "") if t)
+    return " · ".join(esc(t) for t in (teil, dauer) if t)
+
+
+# Small pictures in the lists: what a lesson offers. id: (name, drawing); the text on hover comes from angebote().
+ANGEBOTE = {
+    "spiel": ("Spiel", '<rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 10.5v4M5 12.5h4M15.5 14h.01M18 11.5h.01"/>'),
+    "quiz": ("Quiz", '<circle cx="12" cy="12" r="9"/><path d="M9.6 9.6a2.5 2.5 0 1 1 3.5 2.3c-.8.4-1.1.9-1.1 1.7M12 16.8h.01"/>'),
+    "sprachen": ("Hilfe in Ihrer Sprache", '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.400 5.600 12 3z"/>'),
+    "englisch": ("Englisch", '<rect x="2" y="5" width="20" height="14" rx="3"/><path d="M10 9H6v6h4M6 12h3.200M13.500 15V9l4.500 6V9"/>'),
+    "dateien": ("Dateien", '<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M12 11.500v6M9.500 15l2.500 2.500 2.500-2.500"/>'),
+    "blatt": ("Arbeitsblätter", '<path d="M7 8V3h10v5M7 17H5a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M7 14h10v7H7z"/>'),
+}
+
+
+def druck_datei(x):
+    return CONTENT / "artikel" / f'{x["slug"]}.druck.yaml'
+
+
+def angebote(x, lehrer=False):
+    """What this lesson offers, worked out from its content: {id: text on hover}. Worksheets are only named in the teacher view."""
+    n = len(x["quiz"]["questions"]) if x["quiz"] else 0
+    da = {
+        "spiel": "Mit Spiel: Diese Lektion hat ein interaktives Spiel." if 'class="abenteuer"' in x["body"] else "",
+        "quiz": f"Mit Quiz: {n} Fragen online, mit Auswertung und Erklärung." if n else "",
+        "sprachen": f"Hilfe in {len(x['hilfe'])} Sprachen: {', '.join(f'\u2068{n}\u2069' for n in x['hilfe_namen'])}." if x["hilfe"] else "",
+        "englisch": "Diese Lektion gibt es auch ganz auf Englisch." if x.get("englisch") else "",
+        "dateien": "Mit Vorlagen oder Dateien zum Herunterladen und Ausdrucken." if x["dateien"] else "",
+        "blatt": "Zum Drucken: Arbeitsblätter und Lernkontrolle als PDF, Anzahl frei wählbar, jede Person bekommt eine andere Variante."
+                 if lehrer and druck_datei(x).is_file() else "",
+    }
+    return {k: v for k, v in da.items() if v}
+
+
+def zeichen(k):
+    return f'<svg viewBox="0 0 24 24" aria-hidden="true">{ANGEBOTE[k][1]}</svg>'
+
+
+def angebote_html(x, lehrer=False):
+    return ('<span class="angebote">' + "".join(
+        f'<span class="angebot" role="img" aria-label="{esc(ANGEBOTE[k][0])}" data-tipp="{esc(t)}">{zeichen(k)}</span>'
+        for k, t in angebote(x, lehrer).items()) + "</span>")
+
+
+def angebote_legende(seiten, lehrer=False):
+    """One line that explains the pictures: on a phone there is no mouse to hover with."""
+    da = {k for x in seiten for k in angebote(x, lehrer)}
+    return ('<p class="legende"><span class="legende-titel">Das bietet eine Lektion:</span> ' + " ".join(
+        f'<span>{zeichen(k)} {esc(name)}</span>' for k, (name, _) in ANGEBOTE.items() if k in da) + "</p>")
 
 
 def bereich_chips(bereiche, seite=""):
@@ -2821,7 +2904,7 @@ def build_programm(bereiche):
     def zeile(x):
         if isinstance(x, str):  # upcoming: plain text, nothing to click
             return f'<li class="bald"><span class="prog-titel">{esc(x)}</span><small>Kommt bald</small></li>'
-        return (f'<li><a href="{x["url"]}"><span class="prog-titel">{esc(x["title"])}</span><small>{merkmale(x)}</small></a>'
+        return (f'<li><a href="{x["url"]}"><span class="prog-titel">{esc(x["title"])}</span><small>{merkmale(x)}</small>{angebote_html(x)}</a>'
                 + (stand_platz(x) if x["fortschritt"] else "") + "</li>")
     teile = ""
     for b in bereiche:
@@ -2833,6 +2916,7 @@ def build_programm(bereiche):
 <p class="lead">{anzahl(sum(len(seiten_von(b)) for b in bereiche), "Lektion", "Lektionen")} in {anzahl(len(bereiche), "Bereich", "Bereichen")}. <strong>Grau</strong> heißt: Diese Lektion kommt bald.</p></header>
 {SUCHFORMULAR}
 <ul class="chips" aria-label="Bereiche">{bereich_chips(bereiche)}</ul>
+{angebote_legende([x for b in bereiche for x in seiten_von(b)])}
 {teile}"""
     html = layout("Alle Lektionen", "lektionen", main, "Alle Lektionen, nach Bereichen sortiert.", ["stand.js"])
     write("programm/index.html", html)
@@ -3117,14 +3201,15 @@ def build_lehrer_index(programm):
     """/teacher/: every page that has a teacher view. Only the start page links to it; the password opens it."""
     def zeile(x):
         n = x["body_lehrer"].count('<div class="notiz">')
-        blatt = f' · <a href="{x["url"]}{LEHRER}/druck/">Arbeitsblätter und Lernkontrolle drucken</a>' if (CONTENT / "artikel" / f'{x["slug"]}.druck.yaml').is_file() else ""
+        blatt = f' · <a href="{x["url"]}{LEHRER}/druck/">Arbeitsblätter und Lernkontrolle drucken</a>' if druck_datei(x).is_file() else ""
         return (f'<li><a href="{x["url"]}{LEHRER}/">{esc(x["title"])}</a> '
-                f'<span class="meta">{anzahl(n, "Notiz", "Notizen") if n else "noch keine Notizen"}{blatt}</span></li>')
+                f'<span class="meta">{anzahl(n, "Notiz", "Notizen") if n else "noch keine Notizen"}{blatt}</span>{angebote_html(x, True)}</li>')
     listen = "".join(f'<h2>{esc(b["titel"])}</h2><ul class="liste">{"".join(map(zeile, seiten_von(b)))}</ul>\n' for b in programm if seiten_von(b))
     main = f"""<p class="lehrer-banner"><strong>Ansicht für die Lehrkraft</strong></p>
 <h1>Seiten mit Notizen für die Lehrkraft</h1>
 <p>Hierher kommen Sie immer über „Ich bin Lehrkraft“ auf der Startseite. Noch schneller geht es in einer Lektion: Tippen Sie <strong>fünfmal schnell unten auf die dunkle Fußzeile</strong>, neben die Links. Dann
 öffnet sich diese Lektion mit Ihren Notizen (lila Kästen) und, wenn es sie gibt, mit den Blättern zum Drucken.</p>
+{angebote_legende([x for b in programm for x in seiten_von(b)], True)}
 {listen}"""
     write(f"{LEHRER}/index.html", layout("Lehrkraft", "", main, "Notizen für die Lehrkraft.", noindex=True))
 

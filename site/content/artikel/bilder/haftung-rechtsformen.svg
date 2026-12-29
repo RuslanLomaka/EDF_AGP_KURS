@@ -35,10 +35,14 @@
 <path d="M290.88 317.0 V306.752 A15.12 10.584 0 0 1 321.12 306.752 V317.0 Z" fill="#2e7d32"/>
 <circle cx="350" cy="286.76" r="8.4" fill="#2e7d32"/>
 <path d="M334.88 317.0 V306.752 A15.12 10.584 0 0 1 365.12 306.752 V317.0 Z" fill="#2e7d32"/>
+<g transform="translate(0 -14)">
 <circle cx="34" cy="355.4" r="6.0" fill="#c0392b"/>
 <path d="M23.200000000000003 377.0 V369.68 A10.799999999999999 7.559999999999999 0 0 1 44.8 369.68 V377.0 Z" fill="#c0392b"/>
 <text x="56" y="366.0" font-size="15" fill="#1d232b" text-anchor="start">haftet mit Privatvermögen</text>
+</g>
+<g transform="translate(0 -9)">
 <circle cx="34" cy="381.4" r="6.0" fill="#2e7d32"/>
 <path d="M23.200000000000003 403.0 V395.68 A10.799999999999999 7.559999999999999 0 0 1 44.8 395.68 V403.0 Z" fill="#2e7d32"/>
 <text x="56" y="392.0" font-size="15" fill="#1d232b" text-anchor="start">nur mit der Einlage (Kommanditist)</text>
+</g>
 </svg>

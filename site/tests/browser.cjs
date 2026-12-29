@@ -271,7 +271,10 @@ async function verteilt(liste, n, tu) {  // n pages at the same time
       const p = await auf(c, s.url), f = [];
       p.setDefaultTimeout(12000);
       const d = await p.locator('[data-abenteuer]').evaluate(e => JSON.parse(e.dataset.abenteuer));
-      await spieleSpiel(p, d, { ...wie, fehler: f }).catch(e => f.push('game: ' + e.message.split('\n')[0]));
+      await spieleSpiel(p, d, { ...wie, fehler: f }).catch(async e => {  // say where it stopped, so that nobody has to guess
+        const wo = await p.locator('.ab-feld').innerText({ timeout: 2000 }).catch(() => '?');
+        f.push('game: ' + e.message.split('\n').slice(0, 4).map(x => x.trim()).join(' ') + ' | ' + (flott ? 'moving' : JSON.stringify(wie)) + ' | on the screen: ' + wo.replace(/\s+/g, ' ').slice(0, 260));
+      });
       fehler.push(...f.map(t => s.url + ' ' + t));
       await c.close();
     };

@@ -82,7 +82,7 @@ Ein Beispiel: Tarek ist Maler. Als Angestellter bekommt er seinen Lohn auch im F
 Das Gründen einer eigenen Firma heißt auch **Existenzgründung** [Exis·**tenz**·grün·dung]{.aussprache}. [Selbstständig oder selbständig?]{#t-schreibung .plus art="wissen" text="Beides ist richtig geschrieben. In Gesetzen steht meistens „selbständig“, in Zeitungen meistens „selbstständig“. Gesprochen klingt beides fast gleich."}
 
 ::: achtung
-**Selbstständig nur auf dem Papier?** Sie haben nur einen einzigen Kunden, feste Zeiten und bekommen Anweisungen wie von einem Chef? Dann sind Sie vielleicht in Wirklichkeit angestellt. Das heißt **Scheinselbstständigkeit** [**Schein**·selbst·stän·dig·keit]{.aussprache}. Eine Rechnung allein macht niemanden selbstständig. Mehr dazu in der Lektion [Arbeitsvertrag und Lohnabrechnung](/artikel/arbeitsvertrag-und-lohnabrechnung/).
+**Selbstständig nur auf dem Papier?** Sie haben nur einen einzigen Kunden, feste Zeiten und bekommen Anweisungen wie von einem Chef? Dann sind Sie vielleicht in Wirklichkeit angestellt. Das heißt **Scheinselbstständigkeit** [**Schein**·selbst·stän·dig·keit]{.aussprache}. Eine Rechnung allein macht niemanden selbstständig. Vorsicht auch, wenn Sie „Gesellschafter“ werden sollen: Was das bei Schulden bedeutet, steht in der Lektion [Allein oder zusammen](/artikel/allein-oder-zusammen-gruenden/#gbr). Mehr dazu in der Lektion [Arbeitsvertrag und Lohnabrechnung](/artikel/arbeitsvertrag-und-lohnabrechnung/).
 :::
 
 ## Gewerbe oder freier Beruf? {#gewerbe-oder-freier-beruf}

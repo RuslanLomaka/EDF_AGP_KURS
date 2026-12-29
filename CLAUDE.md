@@ -118,7 +118,10 @@ central word list). Breadcrumbs: "Alle Lektionen › <area>". Footer: also Suche
 - `/`: search box; "Weitermachen" (only when a lesson was started on this device, `stand.js`); "Was möchten Sie lernen?" with one
   tile per area, leading to that area in the list; the lessons added on the latest day; the warm-up. No other lists here.
 - `/programm/`: "Alle Lektionen", sorted into areas, each split into "Das müssen Sie wissen" and "Gut zu
-  wissen", with a small line for part, duration and game. The build reads `site/programm.yaml` and stops when a page is missing there or listed twice.
+  wissen", with a small line for part and duration, and small pictures for what a lesson offers. The build reads `site/programm.yaml` and stops when a page is missing there or listed twice.
+  - **Small pictures** (`ANGEBOTE` and `angebote()` in `build.py`): game, quiz, help languages, English version, files; in the list of the teacher
+    also worksheets. The build finds out by itself what a lesson has; the text shows on hover, a line above the list explains them on phones. Visitors
+    never see the internal standard, and no public page mentions the worksheets.
   - Upcoming topics are `bald: <Titel>` entries: grey, "Kommt bald", plain text, never a link. When the page is ready,
     replace the entry with its slug.
   - Order: topics that belong together stand next to each other, in the order in which one needs them. A new topic goes
@@ -330,7 +333,9 @@ runs it, `abenteuer-bilder.js` draws, `abenteuer-spiele.js` holds the tasks betw
   no secrets and makes mistakes, wires the prompt code, four talks, side quests, epilogue),
   `lebenslauf-verbessern` (hard: superheroes without villains look for normal jobs; the learner works in a tailor's shop that makes CVs to measure; three fittings, each harder, wire the signal
   words, five talks, side quests, epilogue), `selbststaendig-werden` (hard: the Olympus closes and the Greek gods start small firms; the learner advises them in three rounds, each harder: which offices does each
-  founder really need, catch what belongs in a business plan, wire the fuse box, four talks, side quests, epilogue).
+  founder really need, catch what belongs in a business plan, wire the fuse box, four talks, side quests, epilogue),
+  `allein-oder-zusammen-gruenden` (hard: an old rock band plays again after 40 years and learns that it is a GbR; three rounds at the mixing desk, each harder: who gets how much profit, who can be asked for how much
+  debt, catch what belongs in the contract, wire the bus, four talks, side quests, epilogue).
 
 How it is written: a ` ```abenteuer ` block holds one line,
 `datei: <slug>.abenteuer.yaml`; the file next to the article holds the content, `abenteuer_html` in `build.py` checks it.
@@ -443,6 +448,10 @@ How it is written: a ` ```abenteuer ` block holds one line,
   the learner ticks exactly the stations this person needs: auslaenderbehoerde, foerderung, handwerksrolle, erlaubnis, gewerbeamt, finanzamt (always one of them). Give a reason also for stations people wrongly tick.
   `frage`, `auftakt`, `fertig`: texts; `kulisse`: wolken, strasse, abend. Every wrong or missing station counts; one mistake still gives two points, two or three give one. Rules are tested in
   `assets/laufzettel.test.js`. Map tiles: `Д` amphora, `Ю` marble statue.
+- `art: mischpult` (`abenteuer-mischpult.js`): a mixing desk with one fader per person. 2 to 5 `lieder` (`titel`, `betrag`, `schritt` = step of a fader, `zettel` = 2 to 6 facts, `kanaele` = 2 to 4 people as `wer` from
+  `team`, `hinweis`, `darum`) of two kinds: `art: gewinn` shares the profit `nach: anteile` or `einlagen` (each fader has a `teil`) or `koepfe` (all the same); `art: schuld` asks how much a creditor may demand from each person at most
+  (`haftet`: voll, nichts or the part of the contribution that is still missing). Page and build work out the right positions. `frage`, `auftakt`, `fertig`: texts; `kulisse`: proberaum, wiese, buehne. Every wrong "Abspielen" whistles; one
+  still gives two points, two or three give one; the third in a song shows the solution. Rules are tested in `assets/mischpult.test.js`. Map tiles: `Э` tower of loudspeakers, `Ф` drum kit, `Ш` tour bus (three or more side by side).
 - `ende.enden`: several endings (`titel`, `text`, `tipp`, `szene` + `punkte`, `geholfen` = side quests); the first that fits is shown,
   the last one has no condition.
 - `nebenaufgaben`: side quests (blue "?" over a person): somebody who is not the person of the scene asks for help, a thing is found or carried, thanks.
@@ -690,5 +699,9 @@ are cached for one year. The Content-Security-Policy header stays on every respo
 
 ## Open points
 
+- **Until 3 January 2027 (owner's order of 29 December 2026):** every lesson at the standard and with worksheets and tests to print. A scheduled
+  session works on it four times a day.
+- **After that, not before:** look at every page for small visual mistakes (e.g. numbers in circles on the print page that do not sit in the
+  middle); replace the quick navigation on phones (up to 18 circles take half of the screen) by a proven modern pattern, not an own invention.
 - The owner still decides whether the programme and employer may be named in public files: the day plan PDF and
   the repository name mention them.
