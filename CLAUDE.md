@@ -330,7 +330,9 @@ runs it, `abenteuer-bilder.js` draws, `abenteuer-spiele.js` holds the tasks betw
   no secrets and makes mistakes, wires the prompt code, four talks, side quests, epilogue),
   `lebenslauf-verbessern` (hard: superheroes without villains look for normal jobs; the learner works in a tailor's shop that makes CVs to measure; three fittings, each harder, wire the signal
   words, five talks, side quests, epilogue), `selbststaendig-werden` (hard: the Olympus closes and the Greek gods start small firms; the learner advises them in three rounds, each harder: which offices does each
-  founder really need, catch what belongs in a business plan, wire the fuse box, four talks, side quests, epilogue).
+  founder really need, catch what belongs in a business plan, wire the fuse box, four talks, side quests, epilogue),
+  `allein-oder-zusammen-gruenden` (hard: an old rock band plays again after 40 years and learns that it is a GbR; three rounds at the mixing desk, each harder: who gets how much profit, who can be asked for how much
+  debt, catch what belongs in the contract, wire the bus, four talks, side quests, epilogue).
 
 How it is written: a ` ```abenteuer ` block holds one line,
 `datei: <slug>.abenteuer.yaml`; the file next to the article holds the content, `abenteuer_html` in `build.py` checks it.
@@ -443,6 +445,10 @@ How it is written: a ` ```abenteuer ` block holds one line,
   the learner ticks exactly the stations this person needs: auslaenderbehoerde, foerderung, handwerksrolle, erlaubnis, gewerbeamt, finanzamt (always one of them). Give a reason also for stations people wrongly tick.
   `frage`, `auftakt`, `fertig`: texts; `kulisse`: wolken, strasse, abend. Every wrong or missing station counts; one mistake still gives two points, two or three give one. Rules are tested in
   `assets/laufzettel.test.js`. Map tiles: `Д` amphora, `Ю` marble statue.
+- `art: mischpult` (`abenteuer-mischpult.js`): a mixing desk with one fader per person. 2 to 5 `lieder` (`titel`, `betrag`, `schritt` = step of a fader, `zettel` = 2 to 6 facts, `kanaele` = 2 to 4 people as `wer` from
+  `team`, `hinweis`, `darum`) of two kinds: `art: gewinn` shares the profit `nach: anteile` or `einlagen` (each fader has a `teil`) or `koepfe` (all the same); `art: schuld` asks how much a creditor may demand from each person at most
+  (`haftet`: voll, nichts or the part of the contribution that is still missing). Page and build work out the right positions. `frage`, `auftakt`, `fertig`: texts; `kulisse`: proberaum, wiese, buehne. Every wrong "Abspielen" whistles; one
+  still gives two points, two or three give one; the third in a song shows the solution. Rules are tested in `assets/mischpult.test.js`. Map tiles: `Э` tower of loudspeakers, `Ф` drum kit, `Ш` tour bus (three or more side by side).
 - `ende.enden`: several endings (`titel`, `text`, `tipp`, `szene` + `punkte`, `geholfen` = side quests); the first that fits is shown,
   the last one has no condition.
 - `nebenaufgaben`: side quests (blue "?" over a person): somebody who is not the person of the scene asks for help, a thing is found or carried, thanks.

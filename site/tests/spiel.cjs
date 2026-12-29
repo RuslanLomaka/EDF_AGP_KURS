@@ -318,6 +318,22 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
       }
       await feld.getByRole('button', { name: W('Zum Ergebnis') }).click();
     },
+    /** Plays the first song with all faders down (or shared wrongly), then every song right. */
+    mischpult: async s => {
+      await feld.locator('.ab-aufklappen').click();
+      for (const [i, l] of s.lieder.entries()) {
+        const teile = l.kanaele.map(k => (l.nach === 'koepfe' ? 1 : k.teil)), alle = teile.reduce((a, b) => a + b, 0);
+        const soll = l.kanaele.map((k, n) => (l.art === 'gewinn' ? l.betrag * teile[n] / alle : k.haftet === 'voll' ? l.betrag : k.haftet === 'nichts' ? 0 : k.haftet));
+        const drehe = async (n, v) => { for (let q = 0; q < Math.abs(v) / l.schritt; q++) await feld.locator(v > 0 ? '.ab-lauter' : '.ab-leiser').nth(n).click(); };
+        if (!i) {  // everything to the first person: whistles
+          await drehe(0, l.betrag); await feld.locator('.ab-play').click(); await feld.getByText('Es pfeift!').waitFor(); await drehe(0, -l.betrag);
+        }
+        for (const [n, v] of soll.entries()) await drehe(n, v);
+        await feld.locator('.ab-play').click();
+        await feld.locator('.ab-naechste').click();
+      }
+      await feld.getByRole('button', { name: W('Zum Ergebnis') }).click();
+    },
     /** One wish without its first good sentence, then the right wish; finds everything the genie made up. */
     wunsch: async s => {
       await feld.locator('.ab-aufklappen').click();

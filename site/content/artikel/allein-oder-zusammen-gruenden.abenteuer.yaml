@@ -1,0 +1,399 @@
+# The game "Die Thermoskannen" in the lesson allein-oder-zusammen-gruenden: an old rock band comes back and learns that it has been a GbR all the time.
+# Main kind of play: the mixing desk (art: mischpult, assets/abenteuer-mischpult.js): who gets how much profit, who can be asked for how much debt?
+# The band and all firms are invented. Translations of auftrag, merke and satz: allein-oder-zusammen-gruenden.sprachen.yaml.
+titel: "Die Thermoskannen"
+einleitung: "1987 hatte die Rockband „Die Thermoskannen“ genau einen Hit: „Tür zu, es zieht!“ Heute spielt sie wieder, nach fast 40 Jahren Pause. Das Festival heißt „Matsch am Deich“, und so sieht es dort auch aus. Sie sind ab heute im Management. Die Band kann laut sein. Aber niemand weiß, wer den Gewinn bekommt und wer die Schulden bezahlt. Das regeln Sie, am Mischpult."
+ende:
+  titel: "Zugabe! Zugabe!"
+  ort: "in der Garage, unterwegs und auf dem Festival"
+  alle: "Sie haben alles entdeckt. Samuel hat Ihnen einen eigenen Regler gebaut. Er macht nichts, aber er leuchtet."
+  spaeter: "Ein Jahr später …"
+  epilog:
+    - {szene: soundcheck, gut: "Der Gewinn wird immer richtig geteilt. Kemal hat sich von seinem Teil einen Übungsraum gekauft. Die Nachbarn haben zusammengelegt.", sonst: "Den Gewinn verteilt die Band jetzt mit Würfeln. Olek gewinnt oft. Es sind seine Würfel."}
+    - {szene: regen, gut: "Das Hotel hat ein neues Aquarium. Die Fische hören gern Rock. Herr Quast sagt, sie nicken.", sonst: "Drei Leute dachten: Die anderen bezahlen das Aquarium. Herr Quast denkt an alle drei. Jeden Morgen, per Brief."}
+    - {szene: tante, gut: "Tante Hedwig ist die beliebteste Kommanditistin im Norden. Zu jeder Versammlung bringt sie Kekse mit. Abgestimmt wird mit vollem Mund.", sonst: "Tante Hedwig hat ihr Geld in Wolle angelegt. Der Bus trägt jetzt einen Pullover."}
+    - {szene: zugabe, gut: "Der neue Song heißt „Lies den Vertrag, Baby“. Er ist sieben Minuten lang und hat zwölf Paragrafen. Notare tanzen dazu.", sonst: "Die Band hat den Vertrag verloren. Er war auf der Rückseite vom Liedtext. Den hat ein Fan gefangen."}
+    - {aufgaben: 3, gut: "Ein Museum hat angerufen. Es möchte Kemals Stiefel ausstellen. Mit Matsch.", sonst: "Auf der Wiese steht noch immer ein einzelner Stiefel. Es wohnt jetzt eine Ente darin."}
+stufen:
+  - {ab: 0, name: "Kabelträgerin oder Kabelträger", text: "Es hat oft gepfiffen. Lesen Sie die Abschnitte 3 bis 5 noch einmal und spielen Sie noch eine Runde."}
+  - {ab: 8, name: "Management auf Probe", text: "Der Rhythmus stimmt. Achten Sie genau darauf, wer für welche Schulden haftet."}
+  - {ab: 13, name: "Management der Thermoskannen", text: "Die Band vertraut Ihnen ihr Geld an. Und ihre Haarbürsten. Das ist ein großer Schritt."}
+  - {ab: 17, name: "Legende am Mischpult", text: "GbR, OHG und KG: Sie hören den Unterschied. Samuel sagt: Das hat er in 40 Jahren nie erlebt."}
+helden:
+  - {name: "Marisol Vega", vorname: "Marisol", anrede: "Frau Vega", aussehen: {haut: "#d9a47c", haar: "#3a2418", frisur: locken, hemd: "#0f766e", hose: "#334155"}}
+  - {name: "Henning Paulsen", vorname: "Henning", anrede: "Herr Paulsen", aussehen: {haut: "#f3cdb4", haar: "#c98a3a", frisur: kurz, bart: true, hemd: "#1d4ed8", hose: "#475569"}}
+  - {name: "Amina Diallo", vorname: "Amina", anrede: "Frau Diallo", aussehen: {haut: "#7a4c32", haar: "#1b1720", frisur: dutt, hemd: "#d99a00", hose: "#4b2142"}}
+  - {name: "Dawid Kowalczyk", vorname: "Dawid", anrede: "Herr Kowalczyk", aussehen: {haut: "#efc6a4", haar: "#4a3424", frisur: kurz, brille: true, hemd: "#9333ea", hose: "#374151"}}
+team:
+  doro: {name: "Doro", rolle: "Gesang, sehr laut", aussehen: {haut: "#f3cdb4", haar: "#d92d20", frisur: locken, hemd: "#2b2430", hose: "#7c3aed"}}
+  kemal: {name: "Kemal", rolle: "Gitarre, Zahnarzt", aussehen: {haut: "#d9a07a", haar: "#5b5270", frisur: lang, bart: true, hemd: "#ffffff", hose: "#2f3f7a"}}
+  olek: {name: "Olek", rolle: "Schlagzeug, Bäcker", aussehen: {haut: "#f0c4a2", haar: "#c9c4cf", frisur: glatze, bart: true, hemd: "#4f9a42", hose: "#57534e"}}
+  mai: {name: "Mai", rolle: "Keyboard und Bus", aussehen: {haut: "#f0cda0", haar: "#1b1720", frisur: kurz, brille: true, hemd: "#ec6ba6", hose: "#1f3f8f"}}
+  hedwig: {name: "Tante Hedwig", rolle: "88 Jahre, hat Geld und Kekse", aussehen: {haut: "#f6d9c4", haar: "#eceff4", frisur: dutt, brille: true, hemd: "#7c5cc4", hose: "#5a4f6e"}}
+orte:
+  garage:
+    titel: "Doros Garage"
+    wann: "Samstag, 8 Uhr, erste Probe seit 1987"
+    start: [9, 8]
+    farben: {wand: "#e9c79c", mauer: "#6b4f3a", boden: "#b9a9a0"}
+    karte:
+      - "####################"
+      - "#WFWWNWWUWWWWWxWFWW#"
+      - "#RR..........ЭM...R#"
+      - "#..................#"
+      - "#....Э.Ф..Э........#"
+      - "#..................#"
+      - "#..............tt..#"
+      - "#.u............SS..#"
+      - "#..................#"
+      - "#O...............P.#"
+      - "#########DD#########"
+  rast:
+    titel: "Der Rasthof"
+    wann: "11 Uhr, der Bus macht Pause. Der Bus will das so."
+    start: [2, 5]
+    farben: {mauer: "#b98a6a", fassade: "#dcc7a8"}
+    tiere:
+      - {art: hund, von: [12, 8], bis: [18, 8], name: "Ein Hund", text: "Er fährt immer im Bus mit. Er gehört niemandem in der Band. Beim Gewinn möchte er trotzdem mitreden."}
+    verkehr:
+      - {art: auto, reihe: 9, richtung: links, tempo: 6, abstand: 11}
+    karte:
+      - "XXXXXXXXXXXXXXXXXXXXXX"
+      - "XXXXXXXXXXXXXXXXXXXXXX"
+      - "EEfEdfEEfEEfEdfEEfEfEE"
+      - "pppppppppppppppppppppp"
+      - "pLppppppppppppppVpppLp"
+      - "pppppppppppppppppppppp"
+      - "ppppШШШШpppppppppppppp"
+      - "pppppppppppppppppppppp"
+      - "gAggggggAgggggggggggAg"
+      - "ssssssssssssssssssssss"
+      - "gggggggggggggggggggggg"
+  wiese:
+    titel: "Matsch am Deich"
+    wann: "15 Uhr, es regnet seit Donnerstag"
+    jahreszeit: herbst
+    wetter: regen
+    start: [2, 6]
+    farben: {mauer: "#c9b79a", fassade: "#efe2c6", dach: "#c2410c"}
+    tiere:
+      - {art: ente, von: [4, 9], bis: [9, 9], name: "Eine Ente", text: "Sie ist der einzige Gast ohne Beschwerde. „Endlich mal ein gutes Festival“, sagt ihr Blick."}
+    karte:
+      - "jjjjjjjjjjjjjjjjjjjjjj"
+      - "gXXXXggXXXXggXXXXggggg"
+      - "gXXXXggXXXXggXXXXggggg"
+      - "gEfdEggEdfEggEfdEggЭgg"
+      - "hhhhhhhhhhhhhhhhhhhhhh"
+      - "hhhhhhhhhhhhhhhhhhhhhh"
+      - "ghhghhhghhhhghhhhghhgg"
+      - "gggggghhggggghhggggggg"
+      - "ggi~~~~~~~~ggggggOgggg"
+      - "ggg~~~~~~~~ggggggggAgg"
+      - "gggggggggggggggggggggg"
+  buehne:
+    titel: "Die große Bühne"
+    wann: "20 Uhr, 4000 Menschen und ein Aquarium"
+    licht: abend
+    wetter: konfetti
+    start: [3, 6]
+    farben: {mauer: "#4b3a66", fassade: "#5d4a7c", dach: "#3a2c55"}
+    karte:
+      - "XXXXXXXXXXXXXXXXXXXXXX"
+      - "XXXXXXXXXXXXXXXXXXXXXX"
+      - "EEEEEEEEEEEEEEEEEEEEEE"
+      - "oЭooooooooФoooooooooЭo"
+      - "oooooooooooooooooooooo"
+      - "oooooooooooooooooooooo"
+      - "oooooooooooooooooooooo"
+      - "zzzzzzzzzzzzzzzzzzzzzz"
+      - "ggggggggggggLggggggggg"
+      - "gLgggggggggggggggggLgg"
+      - "jjjjjjjjjjjjjjjjjjjjjj"
+personen:
+  - {id: doro, name: "Doro", rolle: "Gesang, sehr laut", ort: garage, steht: [6, 6], treff: [7, 6], blick: rechts, aussehen: {haut: "#f3cdb4", haar: "#d92d20", frisur: locken, hemd: "#2b2430", hose: "#7c3aed"}, nebenbei: ["„Ich arbeite in der Bibliothek“, brüllt Doro. „Den ganzen Tag FLÜSTERN!“", "„Unser Hit war auf Platz 48“, sagt Doro. „In Dänemark. Eine Woche. Es war eine schöne Woche.“"]}
+  - {id: samuel, name: "Samuel", rolle: "Tontechnik, hört alles", ort: garage, steht: [14, 3], treff: [13, 3], blick: links, aussehen: {haut: "#8a5a3a", haar: "#e5e7eb", frisur: kurz, bart: true, hemd: "#374151", hose: "#1f2937"}, nebenbei: ["„Wie bitte?“, fragt Samuel. Dann lacht er. „Kleiner Scherz. Ich habe Sie schon auf der Straße gehört.“", "„Jeder Regler hat eine Aufgabe“, sagt Samuel. „Der rote ist für Notfälle. Er macht die Kaffeemaschine an.“"]}
+  - {id: quast, name: "Herr Quast", rolle: "Direktor vom Hotel Seeblick", ort: rast, steht: [10, 5], treff: [9, 5], blick: links, aussehen: {haut: "#efc6a4", haar: "#6b5a4a", frisur: glatze, brille: true, hemd: "#1f2937", hose: "#111827"}, nebenbei: ["„Ich bin dem Bus 80 Kilometer nachgefahren“, sagt Herr Quast. „Er fährt 60. Es war ein langer Vormittag.“", "„Der Seeblick ist im Prospekt“, sagt Herr Quast. „Vom Hotel aus sieht man den Parkplatz.“"]}
+  - {id: mai, name: "Mai", rolle: "Keyboard und Bus", ort: rast, steht: [3, 7], treff: [4, 7], blick: rechts, aussehen: {haut: "#f0cda0", haar: "#1b1720", frisur: kurz, brille: true, hemd: "#ec6ba6", hose: "#1f3f8f"}, nebenbei: ["„Der Bus ist älter als ich“, sagt Mai. „Er hupt in a-Moll.“", "„Ich bin die Neue“, sagt Mai. „Ich darf nur drei Töne spielen. Mehr hat der Song nicht.“"]}
+  - {id: kemal, name: "Kemal", rolle: "Gitarre, Zahnarzt", ort: wiese, steht: [6, 5], treff: [5, 5], blick: links, aussehen: {haut: "#d9a07a", haar: "#5b5270", frisur: lang, bart: true, hemd: "#ffffff", hose: "#2f3f7a"}, nebenbei: ["„Mein Solo dauert elf Minuten“, sagt Kemal. „Meine Patienten sagen: Das merkt man kaum, wenn man vorher eine Spritze bekommt.“", "„Bitte lächeln Sie einmal“, sagt Kemal. „Sehr schön. Hinten links sollten wir reden.“"]}
+  - {id: hedwig, name: "Tante Hedwig", rolle: "88 Jahre, hat Geld und Kekse", ort: wiese, steht: [12, 5], treff: [11, 5], blick: links, aussehen: {haut: "#f6d9c4", haar: "#eceff4", frisur: dutt, brille: true, hemd: "#7c5cc4", hose: "#5a4f6e"}, nebenbei: ["„Ich höre die Musik nicht so gut“, sagt Tante Hedwig. „Deshalb bin ich ein Fan.“", "„Ich stricke gerade einen Schal für das Schlagzeug“, sagt Tante Hedwig. „Es steht ja immer hinten im Zug.“"]}
+  - {id: petrescu, name: "Frau Petrescu", rolle: "Notarin in Gummistiefeln", ort: wiese, steht: [17, 6], treff: [16, 6], blick: links, aussehen: {haut: "#e8bc96", haar: "#2b1f1a", frisur: lang, hemd: "#334155", hose: "#166534"}, nebenbei: ["„Ich lese alles laut vor“, sagt Frau Petrescu. „Auch die Speisekarte. Das ist eine Berufskrankheit.“", "„Mein Zelt hat drei Paragrafen und ein Loch“, sagt Frau Petrescu."]}
+  - {id: olek, name: "Olek", rolle: "Schlagzeug, Bäcker", ort: buehne, steht: [10, 5], treff: [9, 5], blick: links, aussehen: {haut: "#f0c4a2", haar: "#c9c4cf", frisur: glatze, bart: true, hemd: "#4f9a42", hose: "#57534e"}, nebenbei: ["„Ich stehe seit 40 Jahren um zwei Uhr auf“, sagt Olek. „Für Rockstars ist das spät. Für mich ist es früh.“", "„Trommeln und Teig kneten ist das Gleiche“, sagt Olek. „Nur klebt das Schlagzeug nicht. Heute schon.“"]}
+  - {id: dorob, name: "Doro", rolle: "Gesang, sehr laut", ort: buehne, steht: [17, 5], treff: [16, 5], blick: links, aussehen: {haut: "#f3cdb4", haar: "#d92d20", frisur: locken, hemd: "#2b2430", hose: "#7c3aed"}, nebenbei: ["„Hören Sie das?“, fragt Doro. „4000 Leute rufen meinen Namen. Oder sie rufen: Tor zu. Das wäre auch schön.“", "„Ich habe kein Lampenfieber“, sagt Doro. Sie hält das Mikrofon verkehrt herum."]}
+nebenaufgaben:
+  - id: glocke
+    von: doro
+    titel: "Mehr Kuhglocke"
+    bitte: "„In der dritten Strophe kommt eine Kuhglocke“, sagt Doro. „Ohne die Glocke ist es nur ein Lied über eine Tür. Sie muss hier irgendwo liegen. Seit 1987.“"
+    wartet: "„Schauen Sie links unten, bei den alten Kabeln“, sagt Doro. „Und passen Sie auf. Da liegt auch noch ein Käsebrot von damals.“"
+    ding: "Eine alte Kuhglocke"
+    bild: glocke
+    bei: [3, 8]
+    fund: "Neben der Kabelrolle liegt eine Kuhglocke. Innen klebt ein Zettel: „Eigentum von Kuh Berta“. Bringen Sie sie Doro."
+    dank: "Doro schlägt einmal auf die Glocke. Irgendwo weit weg antwortet eine Kuh. „Sie erinnert sich“, sagt Doro leise."
+  - id: kaffee
+    von: mai
+    an: hedwig
+    titel: "Kaffee für Tante Hedwig"
+    bitte: "„Auf dem Festival wartet Tante Hedwig“, sagt Mai. „Ohne Kaffee gibt sie keine Interviews und kein Geld. Nehmen Sie ihr den hier mit? Er ist sehr stark. Der Löffel steht.“"
+    wartet: "„Tante Hedwig ist auf der Wiese vor den Zelten“, sagt Mai. „Folgen Sie dem Geruch von Keksen.“"
+    ding: "Ein sehr starker Kaffee"
+    bild: kaffee
+    dank: "Tante Hedwig trinkt den Kaffee in einem Zug. Dann strickt sie doppelt so schnell. Man hört ein leises Summen."
+  - id: stiefel
+    von: kemal
+    titel: "Der verlorene Stiefel"
+    bitte: "„Der Matsch hat meinen Stiefel gegessen“, sagt Kemal. „Ich stehe seit einer Stunde auf einem Bein. Die Leute denken, das gehört zur Show.“"
+    wartet: "„Er muss rechts unten sein“, sagt Kemal und hüpft. „Ich habe ihn noch schmatzen gehört.“"
+    ding: "Ein roter Stiefel"
+    bild: stiefel
+    bei: [20, 7]
+    fund: "Aus dem Matsch schaut ein roter Stiefel. Er macht „Plopp“, als Sie ihn herausziehen. Bringen Sie ihn Kemal."
+    dank: "Kemal zieht den Stiefel an und steht wieder auf zwei Beinen. Das Publikum ist enttäuscht."
+entdeckungen:
+  - {ort: garage, bei: [5, 1], name: "Das Brett", text: "Ein Plakat von 1987: „Die Thermoskannen. Eintritt 3 Mark. Bitte Hausschuhe mitbringen.“"}
+  - {ort: garage, bei: [1, 9], name: "Alte Kartons", text: "Darin sind 2000 Schallplatten. Es wurden 2012 gedruckt. Doros Mutter hat zwölf gekauft."}
+  - {ort: garage, bei: [15, 6], name: "Der Frühstückstisch", text: "Neben dem Kaffee liegt der Bandvertrag. Er steht auf einer Serviette. Man liest nur noch: „Alle sind nett zueinan“."}
+  - {ort: rast, bei: [7, 6], name: "Der Bus", text: "Hinten klebt ein Schild: „Wenn Sie das lesen können, sind wir liegen geblieben.“"}
+  - {ort: rast, bei: [16, 4], name: "Der Automat", text: "Fach 14 gibt immer zwei Riegel heraus. Der Automat ist auch ein Fan."}
+  - {ort: wiese, bei: [2, 8], name: "Eine Bank im Wasser", text: "Heute Morgen stand sie noch neben dem Teich. Der Teich ist größer geworden. Das Festival nennt es „Beachbereich“."}
+  - {ort: wiese, bei: [17, 8], name: "Kisten vom Fan-Shop", text: "300 Thermoskannen mit dem Gesicht der Band. Olek hat auf allen die Augen zu."}
+  - {ort: buehne, bei: [10, 3], name: "Das Schlagzeug", text: "Auf dem Hocker liegt ein Kopfkissen. Es ist noch warm."}
+  - {ort: buehne, bei: [1, 3], name: "Der linke Lautsprecher", text: "Jemand hat daran geschrieben: „Bitte nicht füttern.“ Darunter liegen Krümel."}
+szenen:
+  - id: anfang
+    bei: doro
+    uhr: "8:00"
+    auftrag: "In der Garage steht Doro und singt sich warm. Zwei Fenster in der Straße gehen zu. Gehen Sie zu ihr."
+    text: "„Wir sind doch keine Firma!“, ruft Doro. „Kemal, Olek und ich machen zusammen Musik. Wir treten auf, wir nehmen Geld, wir teilen alles. Einen Vertrag haben wir nie unterschrieben. Nur einen Handschlag, 1987. Also sind wir einfach Freunde. Richtig?“"
+    antworten:
+      - {punkte: 0, text: "Richtig. Ohne Papier gibt es keine Firma.", wirkung: "„Sehr gut“, sagt Doro und wirft drei Rechnungen weg. Die Rechnungen sehen das anders."}
+      - {punkte: 1, text: "Sie sollten aufhören. Das ist verboten.", wirkung: "„Verboten?“, ruft Doro begeistert. „Dann sind wir ja richtige Rocker!“ Verboten ist hier aber nichts. Es fehlt nur ein guter Vertrag."}
+      - {punkte: 2, text: "Freunde, ja. Aber zusammen sind Sie auch eine GbR.", wirkung: "„Seit 1987 eine Firma“, flüstert Doro. Es ist das erste Mal, dass jemand sie flüstern hört. Die Garage wackelt trotzdem."}
+    tipp: "Eine GbR kann auch ohne Papier entstehen. Lesen Sie Abschnitt 3."
+    merke: "Wenn zwei oder mehr Personen gemeinsam etwas aufbauen und damit Geld verdienen, sind sie oft schon eine GbR. Auch ohne schriftlichen Vertrag."
+    satz: "Haben wir einen schriftlichen Vertrag?"
+  - id: soundcheck
+    bei: samuel
+    uhr: "9:00"
+    auftrag: "Samuel sitzt vor dem Mischpult. Es hat viele Knöpfe und eine Tasse. Gehen Sie zu ihm. Fassen Sie die Tasse nicht an."
+    text: "„Ich mache den Ton seit 40 Jahren“, sagt Samuel. „Jetzt soll ich auch noch das Geld mischen. Jede Person hat einen Regler. Ist er zu hoch oder zu niedrig, dann pfeift es. Bei Kemal pfeift es immer. Aber das ist sein Gesang.“"
+    art: mischpult
+    frage: "Wie viel Gewinn bekommt jede Person?"
+    kulisse: proberaum
+    auftakt: "Sie verteilen den Gewinn auf drei Regler. Denken Sie an die Reihenfolge: Zuerst zählen die vereinbarten Anteile. Gibt es keine, zählt der vereinbarte Wert der Beiträge. Gibt es auch den nicht, bekommen alle gleich viel."
+    lieder:
+      - titel: "Tür zu, es zieht!"
+        art: gewinn
+        nach: koepfe
+        betrag: 900
+        schritt: 100
+        zettel: ["Doro, Kemal und Olek sind eine GbR.", "Über Anteile haben sie nie gesprochen.", "Über den Wert der Beiträge auch nicht.", "Doro sagt: „Ich bin aber am lautesten.“"]
+        kanaele: [{wer: doro}, {wer: kemal}, {wer: olek}]
+        hinweis: "Es ist nichts vereinbart, gar nichts. Was sagt dann das Gesetz?"
+        darum: "Es ist nichts vereinbart. Dann bekommen alle gleich viel. Lautstärke zählt nicht."
+      - titel: "Kaffee ohne Deckel"
+        art: gewinn
+        nach: anteile
+        betrag: 1000
+        schritt: 100
+        zettel: ["Im Vertrag stehen Anteile.", "Doro 50 Prozent, Kemal 30 Prozent, Olek 20 Prozent.", "Olek hat an diesem Abend am meisten gearbeitet."]
+        kanaele: [{wer: doro, teil: 50}, {wer: kemal, teil: 30}, {wer: olek, teil: 20}]
+        hinweis: "Die Anteile stehen im Vertrag. Rechnen Sie mit den Prozenten."
+        darum: "Es gelten die Anteile aus dem Vertrag. Wer mehr arbeitet, bekommt nur mehr, wenn das vereinbart ist."
+      - titel: "Drei Sachen im Keller"
+        art: gewinn
+        nach: einlagen
+        betrag: 1200
+        schritt: 100
+        zettel: ["Anteile haben sie nicht vereinbart.", "Im Vertrag steht aber der Wert der Beiträge.", "Doro bringt die Lautsprecher ein: 3.000 Euro.", "Kemal bringt den Bus ein: 2.000 Euro.", "Olek bringt das Schlagzeug ein: 1.000 Euro."]
+        kanaele: [{wer: doro, teil: 3}, {wer: kemal, teil: 2}, {wer: olek, teil: 1}]
+        hinweis: "Zusammen sind die Beiträge 6.000 Euro wert. Doro hat davon die Hälfte eingebracht."
+        darum: "Ohne Anteile zählt der vereinbarte Wert der Beiträge: Doro die Hälfte, Kemal ein Drittel, Olek ein Sechstel."
+    fertig: "Es pfeift nicht mehr. Samuel nimmt vorsichtig die Kopfhörer ab. „Stille“, sagt er. „Mein Lieblingslied.“"
+    wirkung:
+      - "Es pfeift so hoch, dass alle Hunde der Straße kommen. Sie bleiben. Sie finden die Band gut."
+      - "Ein paar Mal hat es gepfiffen. Das Publikum hält es für das Solo von Kemal und klatscht."
+      - "„Sie haben goldene Ohren“, sagt Samuel. Dann schaut er genauer hin. „Und Marmelade am Kinn.“"
+    tipp: "Drei Fragen der Reihe nach: Gibt es Anteile? Gibt es einen Wert der Beiträge? Sonst alle gleich. Lesen Sie Abschnitt 5."
+    merke: "Beim Gewinn gilt zuerst der Vertrag mit den Anteilen, dann der vereinbarte Wert der Beiträge. Ist nichts vereinbart, bekommen alle gleich viel."
+    satz: "Wie teilen wir den Gewinn auf?"
+  - id: hotel
+    bei: quast
+    uhr: "11:00"
+    auftrag: "Am Rasthof wartet Herr Quast vom Hotel Seeblick. Er hält eine Rechnung und einen nassen Fisch aus Plastik. Sprechen Sie mit ihm."
+    text: "„Die Band hat gestern bei mir geübt“, sagt Herr Quast. „Im Zimmer. Der Bass hat mein Aquarium kaputt gemacht. 2.400 Euro! Herr Olek ist der Einzige, der heute Morgen ans Telefon gegangen ist. Darf ich das ganze Geld von ihm allein verlangen?“"
+    antworten:
+      - {punkte: 2, text: "Ja, das dürfen Sie. Olek holt sich dann die Teile der anderen.", wirkung: "„Ich habe nur das Telefon abgehoben“, sagt Olek. „Einmal im Leben.“ Er schreibt Doro und Kemal sofort eine Nachricht. In Großbuchstaben."}
+      - {punkte: 0, text: "Nein, von Olek bekommen Sie höchstens 800 Euro.", wirkung: "Herr Quast lächelt und holt ein Gesetzbuch aus der Jacke. Er hatte gehofft, dass jemand das sagt."}
+      - {punkte: 1, text: "Rufen Sie doch zuerst die anderen beiden an.", wirkung: "„Sehr freundlich“, sagt Herr Quast. „Aber ich muss nicht.“ Er hat recht. Er darf sich aussuchen, wen er fragt."}
+    tipp: "In der GbR haftet jede Person für die ganzen Schulden. Lesen Sie Abschnitt 3."
+    merke: "Ein Gläubiger darf das ganze Geld von einer einzigen Person aus der GbR verlangen. Diese Person holt sich danach die Anteile der anderen."
+    satz: "Wir haften alle für die ganze Summe."
+  - id: kabel
+    bei: mai
+    uhr: "11:30"
+    auftrag: "Der Bus springt nicht an. Mai steht davor und hat fünf Kabel in der Hand. Helfen Sie ihr."
+    text: "„Der Bus hat früher einer Anwaltskanzlei gehört“, sagt Mai. „Deshalb stehen auf den Kabeln keine Farben, sondern Rechtsformen. Wenn wir falsch verbinden, spielt er nur das Radio. Und zwar Volksmusik.“"
+    art: verbinden
+    frage: "Was gehört zusammen? Verbinden Sie die Paare."
+    paare:
+      - ["Einzelunternehmen", "eine Person entscheidet alles allein"]
+      - ["GbR", "zwei Freunde öffnen ein kleines Café"]
+      - ["OHG", "steht im Handelsregister, alle haften voll"]
+      - ["Komplementär", "haftet in der KG mit allem"]
+      - ["Kommanditist", "haftet in der KG nur bis zu seiner Einlage"]
+    fertig: "Der Motor hustet, dann läuft er. Der Bus hupt vor Freude in a-Moll. Alle steigen ein, auch der Hund."
+    wirkung:
+      - "Der Bus fährt, aber nur rückwärts. Mai winkt den anderen Autos freundlich zu."
+      - "Der Bus fährt. Bei jeder Linkskurve gehen die Scheibenwischer an. Man gewöhnt sich daran."
+      - "„Sie sind im falschen Beruf“, sagt Mai. „Oder ich.“ Der Bus schnurrt."
+    tipp: "Komplementär klingt wie komplett: Er haftet komplett. Lesen Sie die Abschnitte 2 bis 4."
+    merke: "Einzelunternehmen: eine Person. GbR und OHG: Alle haften voll. KG: Der Komplementär haftet voll, der Kommanditist nur bis zu seiner Einlage."
+    satz: "Welche Rechtsform passt zu uns?"
+  - id: regen
+    bei: kemal
+    uhr: "15:00"
+    auftrag: "Auf der Festivalwiese steht Kemal im Regen und hält drei Briefe hoch, damit sie trocken bleiben. Das klappt nicht. Gehen Sie zu ihm."
+    text: "„Drei Rechnungen“, sagt Kemal. „Ich bin Zahnarzt. Schmerzen kenne ich nur von anderen. Samuel hat das Mischpult unter das Zelt gestellt. Diesmal geht es nicht um Gewinn. Diesmal tut es weh.“"
+    art: mischpult
+    frage: "Wie viel darf man höchstens von jeder Person verlangen?"
+    kulisse: wiese
+    auftakt: "Jetzt geht es um Schulden. Stellen Sie jeden Regler so: Wie viel darf der Gläubiger höchstens von dieser Person verlangen? Die Rechnung wird nur einmal bezahlt. Aber die Regler dürfen trotzdem alle oben sein."
+    lieder:
+      - titel: "Das Aquarium"
+        art: schuld
+        betrag: 2400
+        schritt: 400
+        zettel: ["Die Band ist eine GbR.", "Doro, Kemal und Olek sind die Gesellschafter.", "Der Bass war zu laut für das Aquarium."]
+        kanaele: [{wer: doro, haftet: voll}, {wer: kemal, haftet: voll}, {wer: olek, haftet: voll}]
+        hinweis: "Teilen Sie nicht durch drei. Von wie vielen Personen darf Herr Quast die ganze Summe verlangen?"
+        darum: "In der GbR haftet jede Person für die ganze Rechnung. Das Hotel darf wählen, wen es fragt. Es bekommt das Geld aber nur einmal."
+      - titel: "Nicht mit mir"
+        art: schuld
+        betrag: 3000
+        schritt: 500
+        zettel: ["Die Band hat Nebelmaschinen gekauft, als GbR.", "Im Bandvertrag steht: „Kemal zahlt niemals Schulden.“", "Der Verkäufer möchte sein Geld."]
+        kanaele: [{wer: doro, haftet: voll}, {wer: kemal, haftet: voll}, {wer: olek, haftet: voll}]
+        hinweis: "Der Satz im Bandvertrag gilt nur zwischen den dreien. Gilt er auch für den Verkäufer?"
+        darum: "Der Satz im Vertrag hilft Kemal nur gegenüber Doro und Olek. Gegenüber dem Verkäufer ist er unwirksam. Kemal haftet voll."
+      - titel: "Oleks Brötchen"
+        art: schuld
+        betrag: 1200
+        schritt: 200
+        zettel: ["Olek hat eine kleine Bäckerei.", "Sie gehört ihm allein. Er ist Einzelunternehmer.", "Doro und Kemal essen dort nur Brötchen.", "Das Mehl ist noch nicht bezahlt."]
+        kanaele: [{wer: doro, haftet: nichts}, {wer: kemal, haftet: nichts}, {wer: olek, haftet: voll}]
+        hinweis: "Wem gehört die Bäckerei?"
+        darum: "Die Bäckerei ist Oleks Einzelunternehmen. Er haftet allein, mit seinem Privatvermögen. Brötchen essen macht niemanden zum Gesellschafter."
+    fertig: "Die drei Briefe sind beantwortet und fast trocken. Kemal spielt vor Erleichterung ein Solo. Der Regen hört kurz auf. Dann fängt er wieder an, etwas stärker."
+    wirkung:
+      - "Es hat so gepfiffen, dass drei Zelte weggelaufen sind. Kemal zahlt vorsichtshalber alles. Dann holt er sich eine Spritze."
+      - "Fast alles stimmt. Ein Brief ist im Matsch gelandet. Er wächst vielleicht."
+      - "„Das war fast schmerzfrei“, sagt Kemal. „Sie könnten bei mir anfangen. Aber dort sind die Regler Bohrer.“"
+    tipp: "Wer Gesellschafter in der GbR ist, haftet für alles. Wer nur Kunde ist, haftet für nichts. Lesen Sie die Abschnitte 2 und 3."
+    merke: "Ein Satz im Vertrag wie „Kemal haftet nicht“ schützt nicht vor den Gläubigern. In der GbR haften alle für die ganzen Schulden."
+    satz: "Gilt das auch gegenüber den Gläubigern?"
+  - id: tante
+    bei: hedwig
+    uhr: "16:00"
+    auftrag: "Vor den Zelten strickt Tante Hedwig. Sie ist 88 und hat die beste Laune auf der ganzen Wiese. Gehen Sie zu ihr."
+    text: "„Der Fan-Shop braucht 10.000 Euro“, sagt Tante Hedwig. „Die gebe ich gern. Aber nicht mehr! Mein Haus und meine Katzen bleiben draußen. Doro führt den Laden und haftet für alles, das macht ihr nichts aus. Was bin dann ich?“"
+    antworten:
+      - {punkte: 1, text: "Am sichersten ist es, Sie geben nichts.", wirkung: "„Das ist sicher, aber langweilig“, sagt Tante Hedwig. „Ich bin 88. Langweilig kann ich später noch.“"}
+      - {punkte: 0, text: "Eine Partnerin in der GbR. Sagen Sie einfach allen, dass Sie nicht haften.", wirkung: "Tante Hedwig sagt es allen. Die Gläubiger nicken höflich. Dann fragen sie nach der Adresse der Katzen."}
+      - {punkte: 2, text: "Kommanditistin in einer KG. Warten Sie auf den Eintrag im Handelsregister.", wirkung: "„Kom-man-di-tis-tin“, sagt Tante Hedwig langsam. „Das klingt nach Uniform.“ Sie strickt sich eine Mütze dazu."}
+    tipp: "In der KG gibt es eine Person, die voll haftet, und andere, die nur Geld geben. Lesen Sie Abschnitt 4."
+    merke: "Eine Kommanditistin haftet nur bis zu ihrer Einlage. Hat sie alles eingezahlt, haftet sie nicht mehr persönlich. Wichtig ist der Eintrag im Handelsregister, bevor die Firma startet."
+    satz: "Ich möchte nur mit meiner Einlage haften."
+  - id: vertrag
+    bei: petrescu
+    uhr: "17:00"
+    auftrag: "Neben den Zelten steht die Notarin, Frau Petrescu, in Gummistiefeln. Der Wind hat ihr alle Papiere weggenommen. Helfen Sie ihr."
+    text: "„Die Band möchte endlich einen richtigen Vertrag“, sagt Frau Petrescu. „Jeder hat Vorschläge aufgeschrieben. Olek vier Seiten, davon drei über Frühstück. Dann kam der Wind. Fangen Sie nur, was wirklich hineingehört!“"
+    art: fangen
+    frage: "Fangen Sie nur, was in einen Gesellschaftsvertrag gehört."
+    bild: urkunde
+    faellt:
+      - {text: "die Anteile", gut: true}
+      - {text: "die Einlagen", gut: true}
+      - {text: "der Gewinn", gut: true}
+      - {text: "Unterschriften", gut: true}
+      - {text: "die Kündigung", gut: true}
+      - {text: "die Abfindung", gut: true}
+      - {text: "wie man abstimmt", gut: true}
+      - {text: "die Entnahmen", gut: true}
+      - {text: "Lieblingslied"}
+      - {text: "Sternzeichen"}
+      - {text: "wer schnarcht"}
+      - {text: "Haarspray"}
+      - {text: "der Traumurlaub"}
+      - {text: "Oleks Kissen"}
+    wirkung:
+      - "Im Vertrag steht jetzt genau, wer schnarcht. Wer unterschreiben darf, weiß niemand. Es unterschreiben alle. Auch der Hund."
+      - "Ein guter Vertrag. Nur Paragraf 9 regelt das Haarspray. Frau Petrescu lässt ihn drin. „Das wird später wichtig“, sagt sie."
+      - "Frau Petrescu liest den Vertrag laut vor. Vor ihrem Zelt sitzen 200 Leute und hören zu. Am Ende wollen sie eine Zugabe."
+    tipp: "Es geht um Geld, Rechte und den Abschied. Lesen Sie Abschnitt 6."
+    merke: "In den Gesellschaftsvertrag gehören: Beiträge, Anteile, Gewinn, Entnahmen, Unterschriften, Abstimmung, Kündigung und Abfindung."
+    satz: "Wer darf für die Firma unterschreiben?"
+  - id: ausstieg
+    bei: olek
+    uhr: "20:00"
+    auftrag: "Auf der Bühne sitzt Olek und schaut sehr müde ins Publikum. Noch fünf Minuten bis zum Auftritt. Sprechen Sie mit ihm."
+    text: "„Ich höre auf“, sagt Olek. „Heute ist der 22. August. Die Bäckerei und die Band, das ist zu viel. In unserem Vertrag haben wir die Kündigung vergessen. Bin ich dann morgen früh schon draußen?“"
+    antworten:
+      - {punkte: 0, text: "Ja. Und ohne Sie gibt es auch die GbR nicht mehr.", wirkung: "Olek geht. Die Band sucht am nächsten Morgen ihren Schlagzeuger und findet nur ein warmes Kissen. Die GbR gibt es immer noch."}
+      - {punkte: 2, text: "Nein. Die Frist ist drei Monate zum Jahresende, also bis 31. Dezember.", wirkung: "„Dann spiele ich noch Weihnachten“, sagt Olek. Er zählt die Auftritte an den Fingern ab. Dann schläft er bei sieben ein."}
+      - {punkte: 1, text: "Reden Sie mit den anderen. Vielleicht einigen Sie sich auf morgen.", wirkung: "Reden ist immer gut, und einigen darf man sich. Aber Doro sagt nein. Man hört es bis Dänemark. Dann gilt die Frist aus dem Gesetz."}
+    tipp: "Ohne Regel im Vertrag gilt das Gesetz: drei Monate zum Jahresende. Lesen Sie Abschnitt 7."
+    merke: "Wer aus der GbR aussteigt, hat ohne andere Regel eine Frist von drei Monaten zum Jahresende. Für alte Schulden haftet man auch danach noch, bis zu fünf Jahre."
+    satz: "Ich möchte zum Jahresende kündigen."
+  - id: zugabe
+    bei: dorob
+    uhr: "21:30"
+    auftrag: "Das Publikum will eine Zugabe. Doro steht am Rand der Bühne und winkt Ihnen. Laufen Sie zu ihr!"
+    text: "„Jetzt singe ich über meine Albträume!“, ruft Doro. „Vier Lieder, vier schlimme Fälle. Aber mit einem sauberen Ton! Samuel hat sich die Ohren zugehalten. Sie sind jetzt allein am Mischpult.“"
+    art: mischpult
+    frage: "Wie stehen die Regler richtig?"
+    kulisse: buehne
+    auftakt: "Das sind die schwersten Lieder. Lesen Sie jedes Wort auf dem Zettel. Ist es eine GbR oder eine KG? Wer war wann dabei? Und was ist schon bezahlt?"
+    lieder:
+      - titel: "300 Kannen"
+        art: schuld
+        betrag: 9000
+        schritt: 1000
+        zettel: ["Der Fan-Shop ist eine KG, und er steht im Handelsregister.", "Doro ist Komplementärin.", "Tante Hedwig ist Kommanditistin. Einlage: 10.000 Euro, alles bezahlt.", "Kemal ist Kommanditist. Einlage: 5.000 Euro, davon hat er erst 3.000 Euro bezahlt."]
+        kanaele: [{wer: doro, haftet: voll}, {wer: hedwig, haftet: nichts}, {wer: kemal, haftet: 2000}]
+        hinweis: "Bei einem Kommanditisten zählt nur, was von der Einlage noch fehlt."
+        darum: "Doro haftet voll. Tante Hedwig hat alles eingezahlt, von ihr kann man nichts mehr verlangen. Bei Kemal fehlen noch 2.000 Euro."
+      - titel: "Olek ist schon weg"
+        art: schuld
+        betrag: 4000
+        schritt: 1000
+        zettel: ["Die Band ist eine GbR.", "Im Oktober hat sie Lautsprecher gekauft. Olek war noch dabei.", "Ende Dezember ist Olek ausgestiegen.", "Im Februar ist Mai Gesellschafterin geworden.", "Im März kommt die Mahnung für die Lautsprecher."]
+        kanaele: [{wer: kemal, haftet: voll}, {wer: olek, haftet: voll}, {wer: mai, haftet: voll}]
+        hinweis: "Denken Sie an zwei Regeln: Wer geht, haftet noch für alte Schulden. Und wer neu kommt?"
+        darum: "Olek haftet noch, denn die Schuld ist aus seiner Zeit. Mai haftet auch, denn wer neu in eine GbR kommt, haftet auch für alte Schulden."
+      - titel: "Mikrofone im April"
+        art: schuld
+        betrag: 3000
+        schritt: 500
+        zettel: ["Olek ist seit Januar nicht mehr in der GbR.", "Alle Geschäftspartner wissen das.", "Mai ist seit Februar dabei.", "Im April kauft die Band neue Mikrofone."]
+        kanaele: [{wer: kemal, haftet: voll}, {wer: olek, haftet: nichts}, {wer: mai, haftet: voll}]
+        hinweis: "Von wann ist die Schuld? Wer war zu dieser Zeit in der Band?"
+        darum: "Die Mikrofone sind eine neue Schuld. Olek war da schon weg, und alle wussten es. Kemal und Mai haften voll."
+      - titel: "Mein Geld, dein Geld"
+        art: gewinn
+        nach: anteile
+        betrag: 2000
+        schritt: 200
+        zettel: ["Endlich wieder Gewinn!", "Im Vertrag steht der Wert der Beiträge: Doro 6.000 Euro, Kemal 3.000 Euro, Mai 1.000 Euro.", "Im Vertrag stehen auch Anteile: Doro 40 Prozent, Kemal 40 Prozent, Mai 20 Prozent."]
+        kanaele: [{wer: doro, teil: 40}, {wer: kemal, teil: 40}, {wer: mai, teil: 20}]
+        hinweis: "Im Vertrag steht beides. Was zählt zuerst: die Anteile oder der Wert der Beiträge?"
+        darum: "Vereinbarte Anteile gehen immer vor. Der Wert der Beiträge zählt nur, wenn es keine Anteile gibt."
+    fertig: "Der letzte Ton ist sauber. 4000 Menschen rufen: „Tür zu!“ Die Band antwortet: „Es zieht!“ In der ersten Reihe weint Herr Quast. Die Fische auch, aber das sieht man nicht."
+    wirkung:
+      - "Es pfeift bis Dänemark. Dort steigt der Song auf Platz 47."
+      - "Es hat ein paar Mal gepfiffen. Die Zeitung schreibt: „Mutig. Modern. Aua.“"
+      - "Doro umarmt Sie, das Mischpult und einen Fan. „Sie gehören zur Band!“, ruft sie. Vorsicht: Lassen Sie sich das schriftlich geben."
+    tipp: "KG oder GbR? Alte oder neue Schuld? Anteile oder Beiträge? Lesen Sie die Abschnitte 4, 5 und 7."
+    merke: "Wer neu in eine GbR kommt, haftet auch für alte Schulden. Wer geht, haftet nicht für neue. Beim Kommanditisten zählt, was von der Einlage noch fehlt."
+    satz: "Gibt es in der Firma alte Schulden?"

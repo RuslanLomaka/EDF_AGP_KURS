@@ -61,7 +61,7 @@
           "correct": false
         },
         {
-          "text": "Einen Notar",
+          "text": "Einen Vertrag vom Notar",
           "correct": false
         }
       ],
@@ -74,22 +74,22 @@
       ]
     },
     {
-      "question": "Die GbR hat Schulden. Wer haftet?",
+      "question": "Die GbR hat Schulden. Von wem darf der Gläubiger das ganze Geld verlangen?",
       "answers": [
         {
-          "text": "Jeder Gesellschafter persönlich – auch für die ganzen Schulden",
+          "text": "Von jedem Gesellschafter",
           "correct": true
         },
         {
-          "text": "Jeder für seinen Anteil, bei zwei Personen also die Hälfte",
+          "text": "Von der Person, die bestellt hat",
           "correct": false
         },
         {
-          "text": "Die GbR mit ihrem Geschäftsvermögen, nicht die Personen",
+          "text": "Von niemandem, jede Person zahlt nur ihren Anteil",
           "correct": false
         }
       ],
-      "explanation": "Ein Gläubiger kann sich das ganze Geld von einer Person holen.",
+      "explanation": "Jeder Gesellschafter haftet für die ganzen Schulden. Der Gläubiger bekommt das Geld aber nur einmal.",
       "sources": [
         {
           "title": "§ 721 BGB",
@@ -129,11 +129,11 @@
           "correct": true
         },
         {
-          "text": "Unbeschränkt mit seinem ganzen Privatvermögen",
+          "text": "Mit seinem ganzen Privatvermögen, wie alle anderen",
           "correct": false
         },
         {
-          "text": "Gar nicht, sobald die KG eingetragen ist",
+          "text": "Gar nicht, sobald die KG im Handelsregister eingetragen ist",
           "correct": false
         }
       ],
@@ -149,7 +149,7 @@
       "question": "Was gilt zuerst bei der Gewinnverteilung in der GbR?",
       "answers": [
         {
-          "text": "Was die Gesellschafter im Vertrag vereinbart haben",
+          "text": "Was im Vertrag vereinbart ist",
           "correct": true
         },
         {
@@ -157,11 +157,11 @@
           "correct": false
         },
         {
-          "text": "Das Finanzamt legt die Anteile fest",
+          "text": "Alle bekommen gleich viel, auch wenn im Vertrag etwas anderes steht",
           "correct": false
         }
       ],
-      "explanation": "Ohne Vertrag zählen die vereinbarten Anteile, dann der Wert der Einlagen, sonst gleiche Teile.",
+      "explanation": "Zuerst zählen die vereinbarten Anteile, dann der vereinbarte Wert der Einlagen, sonst gleiche Teile.",
       "sources": [
         {
           "title": "§ 709 BGB",
@@ -170,7 +170,7 @@
       ]
     },
     {
-      "question": "Anna bringt 30.000 Euro ein, Ben 10.000 Euro, sonst ist nichts vereinbart. Wie wird der Gewinn verteilt?",
+      "question": "Im Vertrag steht: Anna bringt 30.000 Euro ein, Ben 10.000 Euro. Über Anteile steht dort nichts. Wie wird der Gewinn verteilt?",
       "answers": [
         {
           "text": "3/4 für Anna, 1/4 für Ben",
@@ -185,7 +185,7 @@
           "correct": false
         }
       ],
-      "explanation": "Ohne vereinbarte Anteile zählt der Wert der Einlagen.",
+      "explanation": "Ohne vereinbarte Anteile zählt der vereinbarte Wert der Einlagen.",
       "sources": [
         {
           "title": "§ 709 BGB",
@@ -197,7 +197,7 @@
       "question": "Ein Gesellschafter der GbR kündigt. Was passiert seit 2024?",
       "answers": [
         {
-          "text": "Er scheidet aus, und die GbR besteht mit den anderen weiter",
+          "text": "Er scheidet aus, und die anderen machen weiter",
           "correct": true
         },
         {
@@ -238,6 +238,54 @@
         {
           "title": "§ 707 BGB",
           "url": "https://www.gesetze-im-internet.de/bgb/__707.html"
+        }
+      ]
+    },
+    {
+      "question": "Sie werden neue Gesellschafterin in einer GbR. Haften Sie auch für Schulden von früher?",
+      "answers": [
+        {
+          "text": "Ja, auch für alte Schulden",
+          "correct": true
+        },
+        {
+          "text": "Nein, erst ab dem Tag, an dem Sie dabei sind",
+          "correct": false
+        },
+        {
+          "text": "Nur mit dem Geld, das Sie selbst einbringen",
+          "correct": false
+        }
+      ],
+      "explanation": "Fragen Sie vor dem Einstieg nach alten Schulden und lassen Sie sich die Zahlen zeigen.",
+      "sources": [
+        {
+          "title": "§ 721a BGB",
+          "url": "https://www.gesetze-im-internet.de/bgb/__721a.html"
+        }
+      ]
+    },
+    {
+      "question": "Im GbR-Vertrag steht nichts zur Kündigung. Sie kündigen am 10. Oktober. Wann sind Sie draußen?",
+      "answers": [
+        {
+          "text": "Am 31. Dezember des nächsten Jahres",
+          "correct": true
+        },
+        {
+          "text": "Am 31. Dezember dieses Jahres",
+          "correct": false
+        },
+        {
+          "text": "Am 10. Januar, also nach drei Monaten",
+          "correct": false
+        }
+      ],
+      "explanation": "Die Frist ist drei Monate zum Jahresende. Für dieses Jahr hätten Sie bis zum 30. September kündigen müssen.",
+      "sources": [
+        {
+          "title": "§ 725 BGB",
+          "url": "https://www.gesetze-im-internet.de/bgb/__725.html"
         }
       ]
     }

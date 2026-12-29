@@ -104,7 +104,7 @@ class SyntheticSite:
         # minimal assets the layout may reference
         for name in ("style.css", "tor.js", "kern.js", "hinweis.js", "animation.js", "quiz.js", "lektion.js",
                      "vorlesen.js", "stand.js", "suche.js", "uebung.js", "kopieren.js", "abschnitte.js", "karten.js",
-                     "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer-programm.js", "abenteuer-graben.js", "abenteuer-regie.js", "abenteuer-abrechnen.js", "abenteuer-kasse.js", "abenteuer-schicht.js", "abenteuer-pfiff.js", "abenteuer-sitzung.js", "abenteuer-tarif.js", "abenteuer-kochen.js", "abenteuer-freigeben.js", "abenteuer-wunsch.js", "abenteuer-schwaerzen.js", "abenteuer-schneidern.js", "abenteuer-laufzettel.js", "abenteuer-brief.js", "abenteuer-bruecke.js", "abenteuer.js", "uhr.js", "worttipps.js", "englisch.js"):
+                     "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer-programm.js", "abenteuer-graben.js", "abenteuer-regie.js", "abenteuer-abrechnen.js", "abenteuer-kasse.js", "abenteuer-schicht.js", "abenteuer-pfiff.js", "abenteuer-sitzung.js", "abenteuer-tarif.js", "abenteuer-kochen.js", "abenteuer-freigeben.js", "abenteuer-wunsch.js", "abenteuer-schwaerzen.js", "abenteuer-schneidern.js", "abenteuer-laufzettel.js", "abenteuer-mischpult.js", "abenteuer-brief.js", "abenteuer-bruecke.js", "abenteuer.js", "uhr.js", "worttipps.js", "englisch.js"):
             write(self.site / "assets" / name, "/* test */\n")
         write(self.site / "themen.yaml", "- Arbeit & Geld\n- Arbeitsrecht\n- Selbstständigkeit\n")
         write(self.site / "betreiber.yaml",
@@ -1200,6 +1200,26 @@ karten:
             self.spiel(szenen=[self.SPIEL["szenen"][0], {**runde, **anders}], team=team)
             r = self.site.build(False)
             self.assertNotEqual(r.returncode, 0, anders)
+            self.assertIn("runde", r.stderr + r.stdout)
+            self.site.cleanup()
+
+    def test_74c_game_with_mixing_desk(self):
+        lied = dict(titel="Eins", art="gewinn", nach="einlagen", betrag=900, schritt=100, zettel=["Ida gibt 2.", "Uli gibt 1."], kanaele=[dict(wer="ida", teil=2), dict(wer="uli", teil=1)], hinweis="Hm.", darum="Darum.")
+        rechnung = dict(lied, titel="Zwei", art="schuld", kanaele=[dict(wer="ida", haftet="voll"), dict(wer="uli", haftet=200)])
+        runde = dict(id="runde", art="mischpult", bei="uwe", uhr="23:00", auftrag="Los.", text="Hm.", tipp="Tipp", merke="Merke", satz="Satz", wirkung=["a", "b", "c"], kulisse="wiese", frage="Wie viel?", auftakt="Auf.", fertig="Aus.", lieder=[lied, rechnung])
+        team = {x: dict(name=x.title(), rolle="Band", aussehen=self.SPIEL["helden"][0]["aussehen"]) for x in ("ida", "uli")}
+        self.spiel(szenen=[self.SPIEL["szenen"][0], runde], team=team)
+        self.site.build(True)
+        html = self.seite("artikel/demo-artikel")
+        self.assertIn("abenteuer-mischpult.js", html)
+        for x in ("Ida: 600 €, Uli: 300 €", "Ida: 900 €, Uli: 200 €"):
+            self.assertIn(x, html[html.index("ab-textfassung"):])
+        self.site.cleanup()
+        for falsch in (dict(lied, schritt=200), dict(lied, nach="laune"), dict(lied, betrag=1000), dict(lied, kanaele=lied["kanaele"][:1]), dict(lied, kanaele=[dict(wer="ida", teil=1), dict(wer="tom", teil=1)]),
+                       dict(rechnung, kanaele=[dict(wer="ida", haftet="voll"), dict(wer="uli", haftet=5000)]), dict(rechnung, art="lotto")):
+            self.spiel(szenen=[self.SPIEL["szenen"][0], {**runde, "lieder": [lied, falsch]}], team=team)
+            r = self.site.build(False)
+            self.assertNotEqual(r.returncode, 0, falsch)
             self.assertIn("runde", r.stderr + r.stdout)
             self.site.cleanup()
 

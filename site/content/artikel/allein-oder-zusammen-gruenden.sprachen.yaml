@@ -1,0 +1,202 @@
+# Translations of allein-oder-zusammen-gruenden.md, made by computer. The German text is the original.
+# kurz: one line per point of "Kurz gesagt". plus: the tips with a star. spiel: per scene of the game [task, rule, phrase].
+uk:
+  kurz:
+    - "Правова форма (Rechtsform) визначає, хто відповідає за борги, як реєструватися і які податки платити."
+    - "Самі та без GmbH, UG чи AG: тоді у Вас автоматично Einzelunternehmen (одноосібне підприємство). GmbH теж може заснувати одна людина, але це вже не Einzelunternehmen (частина 3)."
+    - "Удвох чи більше і без капітального товариства: здебільшого це GbR. Більші фірми – це OHG або KG."
+    - "У всіх цих правових формах власники відповідають своїм приватним майном. Виняток – лише Kommanditist у KG."
+    - "Укладіть письмовий договір товариства: хто що вносить, хто скільки прибутку отримує, що буде, коли хтось виходить?"
+  plus:
+    t-wechsel: "Багато фірм починають маленькими, як Einzelunternehmen або GbR. Коли справа більшає або зростає ризик, вони переходять, наприклад, на GmbH. Спершу порадьтеся з фахівцями, бо тут ідеться і про податки."
+    t-firma: "У побуті Firma – це підприємство. У законі Firma – це лише ім’я, під яким працює комерсант. Тож «я йду на фірму» для юристів означає: я йду в ім’я."
+    t-handschlag: "Троє людей створюють гурт і беруть гроші за виступи: часто це вже GbR. Тобто багато рок-гуртів є фірмами і не знають цього. У грі нижче Ви зустрінете саме такий гурт."
+    t-komplett: "Так легко запам’ятати два складні слова: Komplementär відповідає повністю («komplett»). Kommanditist відповідає лише маленькою подушкою з грошей – своїм внеском."
+    t-entnahme: "Прибуток – це ще не гроші на витрати. Відкладайте частину на податки, найкраще на окремий рахунок. Рахунок від податкової часто приходить аж через багато місяців."
+    t-fuenfjahre: "Письмово повідомте всіх ділових партнерів, що Ви вже не в товаристві: банк, орендодавця, постачальників. Якщо GbR записана в Gesellschaftsregister, Ваше ім’я треба прибрати і звідти."
+  spiel:
+    start: ["У 1987 році рок-гурт «Термоси» мав рівно один хіт: «Зачини двері, протяг!» Сьогодні він знову грає, після майже 40 років перерви. Фестиваль зветься «Болото біля дамби», і виглядає там саме так. Відсьогодні Ви в менеджменті. Гурт уміє бути гучним. Але ніхто не знає, хто отримує прибуток і хто платить борги. Це вирішуєте Ви, за мікшерним пультом."]
+    "anfang": ["У гаражі стоїть Доро й розспівується. На вулиці зачиняються два вікна. Підійдіть до неї.", "Якщо двоє чи більше людей разом щось створюють і заробляють цим гроші, вони часто вже є GbR. Навіть без письмового договору.", "Чи є в нас письмовий договір?"]
+    "soundcheck": ["Самуель сидить за мікшерним пультом. Там багато кнопок і одна чашка. Підійдіть до нього. Чашку не чіпайте.", "Щодо прибутку спершу діє договір із частками, потім домовлена вартість внесків. Якщо нічого не домовлено, усі отримують порівну.", "Як ми ділимо прибуток?"]
+    "hotel": ["На стоянці чекає пан Кваст із готелю «Зеєблік». У нього в руках рахунок і мокра пластмасова рибка. Поговоріть із ним.", "Кредитор може вимагати всю суму від однієї-єдиної людини з GbR. Потім ця людина забирає частки в інших.", "Ми всі відповідаємо за всю суму."]
+    "kabel": ["Автобус не заводиться. Май стоїть перед ним із п’ятьма кабелями в руці. Допоможіть їй.", "Einzelunternehmen: одна людина. GbR і OHG: усі відповідають повністю. KG: Komplementär відповідає повністю, Kommanditist – лише до суми свого внеску.", "Яка правова форма нам підходить?"]
+    "regen": ["На фестивальному лузі під дощем стоїть Кемаль і тримає три листи високо вгорі, щоб вони не намокли. Не виходить. Підійдіть до нього.", "Речення в договорі на кшталт «Кемаль не відповідає» не захищає від кредиторів. У GbR усі відповідають за всі борги.", "Чи діє це й щодо кредиторів?"]
+    "tante": ["Перед наметами плете тітка Гедвіґ. Їй 88, і в неї найкращий настрій на всьому лузі. Підійдіть до неї.", "Kommanditistin відповідає лише до суми свого внеску. Якщо вона все сплатила, особисто вона більше не відповідає. Важливо: запис у Handelsregister має бути до початку роботи фірми.", "Я хочу відповідати лише своїм внеском."]
+    "vertrag": ["Біля наметів стоїть нотаріуска, пані Петреску, в гумових чоботах. Вітер забрав у неї всі папери. Допоможіть їй.", "У договорі товариства мають бути: внески, частки, прибуток, зняття грошей, право підпису, голосування, вихід і компенсація.", "Хто має право підписувати за фірму?"]
+    "ausstieg": ["На сцені сидить Олек і дуже втомлено дивиться на публіку. До виступу п’ять хвилин. Поговоріть із ним.", "Хто виходить із GbR, без іншого правила має строк три місяці до кінця року. За старі борги людина відповідає і після цього, до п’яти років.", "Я хочу вийти наприкінці року."]
+    "zugabe": ["Публіка хоче пісню на біс. Доро стоїть скраю сцени й махає Вам. Біжіть до неї!", "Хто приходить у GbR новим, відповідає і за старі борги. Хто йде, не відповідає за нові. У Kommanditist рахується те, чого ще бракує від внеску.", "Чи є у фірми старі борги?"]
+ar:
+  kurz:
+    - "الشكل القانوني (Rechtsform) يحدد من يتحمل الديون، وكيف يتم التسجيل، وما هي الضرائب المطلوبة."
+    - "وحدك وبدون GmbH أو UG أو AG: عندها يكون لديك تلقائيًا Einzelunternehmen (مؤسسة فردية). يمكن لشخص واحد أيضًا أن يؤسس GmbH، لكنها ليست Einzelunternehmen (الجزء 3)."
+    - "شخصان أو أكثر وبدون شركة أموال: غالبًا تكون GbR. الشركات الأكبر تكون OHG أو KG."
+    - "في كل هذه الأشكال يتحمل أصحاب الشركة الديون بأموالهم الخاصة، ما عدا الـ Kommanditist في الـ KG."
+    - "اكتبوا عقد شراكة: من يقدّم ماذا، ومن يحصل على كم من الربح، وماذا يحدث عند خروج أحدكم؟"
+  plus:
+    t-wechsel: "كثير من الشركات تبدأ صغيرة، كمؤسسة فردية أو GbR. وعندما يكبر العمل أو يزيد الخطر، تتحول مثلًا إلى GmbH. اطلب استشارة قبل ذلك، فالأمر يتعلق بالضرائب أيضًا."
+    t-firma: "في الحياة اليومية Firma هي مكان العمل. أما في القانون فهي فقط الاسم الذي يعمل به التاجر. إذن «أنا ذاهب إلى الـ Firma» تعني عند رجال القانون: أنا ذاهب إلى الاسم."
+    t-handschlag: "ثلاثة أشخاص يؤسسون فرقة موسيقية ويأخذون مالًا مقابل حفلاتهم: غالبًا لديهم GbR. أي أن كثيرًا من فرق الروك شركات ولا تعرف ذلك. في اللعبة بالأسفل ستقابل فرقة كهذه."
+    t-komplett: "هكذا تحفظ الكلمتين الصعبتين: الـ Komplementär يتحمل المسؤولية كاملة (komplett). والـ Kommanditist يتحملها فقط بوسادة صغيرة من المال، أي بحصته التي قدّمها."
+    t-entnahme: "الربح ليس كله مالًا للإنفاق. ضع جزءًا منه جانبًا للضرائب، والأفضل في حساب منفصل. فاتورة مصلحة الضرائب تأتي غالبًا بعد أشهر كثيرة."
+    t-fuenfjahre: "أخبر كل الشركاء التجاريين كتابةً أنك لم تعد معهم: البنك والمؤجر والمورّدين. وإذا كانت الـ GbR مسجلة في Gesellschaftsregister، فيجب حذف اسمك من هناك أيضًا."
+  spiel:
+    start: ["في عام 1987 كان لفرقة الروك «التِرمسات» أغنية ناجحة واحدة فقط: «أغلق الباب، هناك تيار هواء!» اليوم تعزف من جديد بعد استراحة دامت نحو 40 عامًا. اسم المهرجان «وحل عند السد»، وهكذا يبدو المكان فعلًا. أنت منذ اليوم في الإدارة. الفرقة تجيد الصوت العالي. لكن لا أحد يعرف من يأخذ الربح ومن يدفع الديون. أنت من ينظم ذلك، على طاولة المزج."]
+    "anfang": ["دورو تقف في المرآب وتُحمّي صوتها بالغناء. تُغلق نافذتان في الشارع. اذهب إليها.", "عندما يبني شخصان أو أكثر شيئًا معًا ويكسبون منه المال، فهم غالبًا GbR، حتى بدون عقد مكتوب.", "هل لدينا عقد مكتوب؟"]
+    "soundcheck": ["صموئيل يجلس أمام طاولة المزج. فيها أزرار كثيرة وفنجان. اذهب إليه. لا تلمس الفنجان.", "في الربح يُطبَّق أولًا العقد الذي فيه الحصص، ثم القيمة المتفق عليها للمساهمات. وإذا لم يُتفق على شيء، يحصل الجميع على نصيب متساوٍ.", "كيف نقسم الربح؟"]
+    "hotel": ["في استراحة الطريق ينتظر السيد كفاست من فندق زيبليك. في يده فاتورة وسمكة بلاستيكية مبللة. تحدث معه.", "يحق للدائن أن يطلب المبلغ كله من شخص واحد فقط في الـ GbR. وهذا الشخص يسترد بعد ذلك حصص الآخرين.", "كلنا مسؤولون عن المبلغ كله."]
+    "kabel": ["الحافلة لا تعمل. ماي تقف أمامها وفي يدها خمسة أسلاك. ساعدها.", "Einzelunternehmen: شخص واحد. GbR وOHG: الجميع مسؤولون بالكامل. KG: الـ Komplementär مسؤول بالكامل، والـ Kommanditist فقط حتى قيمة مساهمته.", "أي شكل قانوني يناسبنا؟"]
+    "regen": ["في مرج المهرجان يقف كمال تحت المطر ويرفع ثلاث رسائل عاليًا كي تبقى جافة. لا ينجح ذلك. اذهب إليه.", "جملة في العقد مثل «كمال غير مسؤول» لا تحمي من الدائنين. في الـ GbR الجميع مسؤولون عن كل الديون.", "هل ينطبق هذا على الدائنين أيضًا؟"]
+    "tante": ["أمام الخيام تحيك الخالة هيدفيغ. عمرها 88 عامًا ومزاجها الأفضل في المرج كله. اذهب إليها.", "الـ Kommanditistin مسؤولة فقط حتى قيمة مساهمتها. وإذا دفعتها كاملة فلا تتحمل بعدها مسؤولية شخصية. المهم أن يتم التسجيل في Handelsregister قبل أن تبدأ الشركة.", "أريد أن أكون مسؤولًا بمساهمتي فقط."]
+    "vertrag": ["بجانب الخيام تقف كاتبة العدل السيدة بتريسكو في حذاء مطاطي. أخذت الريح كل أوراقها. ساعدها.", "في عقد الشراكة يجب أن يوجد: المساهمات، الحصص، الربح، المسحوبات، حق التوقيع، التصويت، إنهاء الشراكة والتعويض.", "من يحق له التوقيع باسم الشركة؟"]
+    "ausstieg": ["على المسرح يجلس أوليك وينظر إلى الجمهور وهو متعب جدًا. بقيت خمس دقائق على العرض. تحدث معه.", "من يخرج من الـ GbR، وليس هناك اتفاق آخر، فمهلته ثلاثة أشهر حتى نهاية السنة. ويبقى مسؤولًا عن الديون القديمة بعد ذلك حتى خمس سنوات.", "أريد إنهاء الشراكة في نهاية السنة."]
+    "zugabe": ["الجمهور يريد أغنية إضافية. دورو تقف على طرف المسرح وتلوّح لك. اركض إليها!", "من ينضم إلى GbR يصبح مسؤولًا عن الديون القديمة أيضًا. ومن يخرج لا يتحمل الديون الجديدة. وعند الـ Kommanditist يُحسب ما لم يُدفع بعد من مساهمته.", "هل على الشركة ديون قديمة؟"]
+fa:
+  kurz:
+    - "شکل حقوقی (Rechtsform) تعیین می‌کند چه کسی مسئول بدهی‌هاست، ثبت چگونه انجام می‌شود و چه مالیاتی باید داد."
+    - "تنها و بدون GmbH، UG یا AG: در این صورت شما خودبه‌خود یک Einzelunternehmen (شرکت تک‌نفره) دارید. یک نفر می‌تواند GmbH هم تأسیس کند، ولی آن Einzelunternehmen نیست (بخش ۳)."
+    - "دو نفر یا بیشتر و بدون شرکت سرمایه‌ای: بیشتر وقت‌ها یک GbR است. شرکت‌های بزرگ‌تر OHG یا KG هستند."
+    - "در همهٔ این شکل‌ها صاحبان شرکت با دارایی شخصی خود مسئول‌اند؛ فقط Kommanditist در KG این‌طور نیست."
+    - "یک قرارداد شراکت بنویسید: چه کسی چه چیزی می‌آورد، چه کسی چقدر سود می‌گیرد، و هنگام خروج چه می‌شود؟"
+  plus:
+    t-wechsel: "خیلی از شرکت‌ها کوچک شروع می‌کنند، به شکل Einzelunternehmen یا GbR. وقتی کار بزرگ‌تر یا خطر بیشتر می‌شود، مثلاً به GmbH تغییر می‌کنند. قبلش مشاوره بگیرید، چون موضوع مالیات هم هست."
+    t-firma: "در زندگی روزمره Firma یعنی محل کار. در قانون فقط نامی است که تاجر با آن کار می‌کند. پس «می‌روم Firma» برای حقوق‌دان‌ها یعنی: می‌روم توی نام."
+    t-handschlag: "سه نفر یک گروه موسیقی درست می‌کنند و برای اجراهایشان پول می‌گیرند: بیشتر وقت‌ها دیگر یک GbR هستند. یعنی خیلی از گروه‌های راک شرکت‌اند و خبر ندارند. در بازیِ پایین با چنین گروهی آشنا می‌شوید."
+    t-komplett: "این دو کلمهٔ سخت را این‌طور به خاطر بسپارید: Komplementär کامل (komplett) مسئول است. Kommanditist فقط با یک بالشتک کوچک پول، یعنی آوردهٔ خودش، مسئول است."
+    t-entnahme: "سود همان پولِ خرج‌کردنی نیست. بخشی را برای مالیات کنار بگذارید، بهتر است در حسابی جدا. صورت‌حساب ادارهٔ مالیات اغلب ماه‌ها بعد می‌آید."
+    t-fuenfjahre: "به همهٔ طرف‌های کاری کتبی خبر بدهید که دیگر عضو نیستید: بانک، صاحب‌خانه و تأمین‌کنندگان. اگر GbR در Gesellschaftsregister ثبت است، نام شما باید از آنجا هم حذف شود."
+  spiel:
+    start: ["در سال ۱۹۸۷ گروه راک «فلاسک‌ها» دقیقاً یک آهنگ پرطرفدار داشت: «در را ببند، باد می‌آید!» امروز بعد از نزدیک به ۴۰ سال دوباره می‌نوازد. نام جشنواره «گِل کنار سد» است و آنجا واقعاً همین شکلی است. شما از امروز در مدیریت هستید. گروه بلند زدن را بلد است. اما هیچ‌کس نمی‌داند سود به چه کسی می‌رسد و بدهی‌ها را چه کسی می‌دهد. این را شما تنظیم می‌کنید، پشت میز میکس."]
+    "anfang": ["دورو در گاراژ ایستاده و صدایش را گرم می‌کند. در خیابان دو پنجره بسته می‌شود. پیش او بروید.", "وقتی دو نفر یا بیشتر با هم چیزی می‌سازند و از آن پول درمی‌آورند، اغلب دیگر یک GbR هستند؛ حتی بدون قرارداد کتبی.", "آیا قرارداد کتبی داریم؟"]
+    "soundcheck": ["ساموئل پشت میز میکس نشسته است. میز دکمه‌های زیاد و یک فنجان دارد. پیش او بروید. به فنجان دست نزنید.", "در تقسیم سود اول قراردادی که سهم‌ها در آن آمده معتبر است، بعد ارزش توافق‌شدهٔ آورده‌ها. اگر چیزی توافق نشده باشد، همه به یک اندازه می‌گیرند.", "سود را چگونه تقسیم کنیم؟"]
+    "hotel": ["در استراحتگاه جاده آقای کواست از هتل زِه‌بلیک منتظر است. یک صورت‌حساب و یک ماهی پلاستیکی خیس در دست دارد. با او صحبت کنید.", "طلبکار می‌تواند همهٔ پول را فقط از یک نفر از GbR بخواهد. آن نفر بعداً سهم بقیه را از آن‌ها می‌گیرد.", "همهٔ ما مسئول کل مبلغ هستیم."]
+    "kabel": ["اتوبوس روشن نمی‌شود. مای جلوی آن ایستاده و پنج سیم در دست دارد. به او کمک کنید.", "Einzelunternehmen: یک نفر. GbR و OHG: همه کامل مسئول‌اند. KG: ‏Komplementär کامل مسئول است، Kommanditist فقط تا اندازهٔ آوردهٔ خود.", "کدام شکل حقوقی برای ما مناسب است؟"]
+    "regen": ["در چمن جشنواره کمال زیر باران ایستاده و سه نامه را بالا گرفته تا خشک بمانند. نمی‌شود. پیش او بروید.", "جمله‌ای در قرارداد مثل «کمال مسئول نیست» در برابر طلبکاران محافظت نمی‌کند. در GbR همه مسئول همهٔ بدهی‌ها هستند.", "آیا این در برابر طلبکاران هم اعتبار دارد؟"]
+    "tante": ["جلوی چادرها خاله هدویگ بافتنی می‌بافد. ۸۸ سال دارد و خوش‌اخلاق‌ترین آدم این چمن است. پیش او بروید.", "Kommanditistin فقط تا اندازهٔ آوردهٔ خود مسئول است. اگر همه را پرداخته باشد، دیگر شخصاً مسئول نیست. مهم است که ثبت در Handelsregister پیش از شروع کار شرکت انجام شود.", "می‌خواهم فقط با آوردهٔ خودم مسئول باشم."]
+    "vertrag": ["کنار چادرها خانم پترسکو، سردفتر، با چکمهٔ لاستیکی ایستاده است. باد همهٔ کاغذهایش را برده. به او کمک کنید.", "در قرارداد شراکت باید باشد: آورده‌ها، سهم‌ها، سود، برداشت پول، حق امضا، رأی‌گیری، فسخ و پرداختِ هنگام خروج.", "چه کسی اجازه دارد برای شرکت امضا کند؟"]
+    "ausstieg": ["اولک روی صحنه نشسته و خیلی خسته به تماشاگران نگاه می‌کند. پنج دقیقه تا اجرا مانده. با او صحبت کنید.", "کسی که از GbR خارج می‌شود، اگر قاعدهٔ دیگری نباشد، مهلت سه‌ماهه تا پایان سال دارد. برای بدهی‌های قدیمی بعد از آن هم تا پنج سال مسئول است.", "می‌خواهم برای پایان سال خارج شوم."]
+    "zugabe": ["تماشاگران یک آهنگ دیگر می‌خواهند. دورو کنار صحنه ایستاده و برایتان دست تکان می‌دهد. بدوید پیش او!", "کسی که تازه وارد GbR می‌شود، مسئول بدهی‌های قدیمی هم هست. کسی که می‌رود، مسئول بدهی‌های جدید نیست. برای Kommanditist آن بخشی از آورده حساب می‌شود که هنوز پرداخت نشده.", "آیا شرکت بدهی قدیمی دارد؟"]
+tr:
+  kurz:
+    - "Hukuki yapı (Rechtsform), borçlardan kimin sorumlu olduğunu, kaydın nasıl yapıldığını ve hangi vergilerin ödendiğini belirler."
+    - "Tek başınıza ve GmbH, UG ya da AG olmadan: O zaman otomatik olarak bir Einzelunternehmen’iniz (şahıs işletmesi) olur. Bir GmbH’yi tek kişi de kurabilir, ama o bir Einzelunternehmen değildir (3. bölüm)."
+    - "İki veya daha çok kişi ve sermaye şirketi yok: Çoğunlukla bir GbR’dir. Daha büyük firmalar OHG ya da KG olur."
+    - "Bütün bu yapılarda sahipler kişisel mal varlıklarıyla sorumludur; yalnızca KG’deki Kommanditist böyle değildir."
+    - "Bir ortaklık sözleşmesi yazın: Kim ne getiriyor, kim ne kadar kâr alıyor, biri ayrılınca ne oluyor?"
+  plus:
+    t-wechsel: "Birçok firma Einzelunternehmen ya da GbR olarak küçük başlar. İş büyüyünce veya risk artınca örneğin GmbH’ye geçer. Önceden danışın, çünkü konu vergiyle de ilgilidir."
+    t-firma: "Günlük dilde Firma işyeridir. Kanunda ise yalnızca tacirin çalışırken kullandığı addır. Yani «Firma’ya gidiyorum» hukukçular için şu demektir: Adın içine gidiyorum."
+    t-handschlag: "Üç kişi bir müzik grubu kurup konserleri için para alıyorsa çoğu zaman zaten bir GbR’leri vardır. Yani birçok rock grubu bir şirkettir ve bunu bilmez. Aşağıdaki oyunda böyle bir grupla tanışacaksınız."
+    t-komplett: "İki zor kelimeyi böyle aklınızda tutun: Komplementär komple sorumludur. Kommanditist ise yalnızca küçük bir para yastığıyla, yani getirdiği payla sorumludur."
+    t-entnahme: "Kâr, harcanacak para demek değildir. Bir kısmını vergi için ayırın, en iyisi ayrı bir hesapta. Vergi dairesinin faturası çoğu zaman aylar sonra gelir."
+    t-fuenfjahre: "Artık ortak olmadığınızı bütün iş ortaklarına yazılı bildirin: bankaya, ev sahibine, tedarikçilere. GbR Gesellschaftsregister’de kayıtlıysa adınız oradan da silinmelidir."
+  spiel:
+    start: ["1987’de rock grubu «Termoslar»ın tam bir tane hit şarkısı vardı: «Kapıyı kapat, cereyan var!» Bugün, neredeyse 40 yıl aradan sonra yeniden çalıyor. Festivalin adı «Setin Dibinde Çamur» ve orası gerçekten de öyle görünüyor. Bugünden itibaren yönetimdesiniz. Grup yüksek sesle çalmayı biliyor. Ama kârı kimin aldığını, borçları kimin ödediğini kimse bilmiyor. Bunu siz ayarlıyorsunuz, ses masasında."]
+    "anfang": ["Garajda Doro sesini ısıtıyor. Sokakta iki pencere kapanıyor. Yanına gidin.", "İki veya daha çok kişi birlikte bir şey kurup para kazanıyorsa çoğu zaman zaten bir GbR’dir. Yazılı sözleşme olmasa bile.", "Yazılı bir sözleşmemiz var mı?"]
+    "soundcheck": ["Samuel ses masasının başında oturuyor. Masada çok düğme ve bir fincan var. Yanına gidin. Fincana dokunmayın.", "Kârda önce payların yazdığı sözleşme geçerlidir, sonra katkıların kararlaştırılan değeri. Hiçbir şey kararlaştırılmadıysa herkes eşit alır.", "Kârı nasıl paylaşıyoruz?"]
+    "hotel": ["Mola yerinde Seeblick Oteli’nden Bay Quast bekliyor. Elinde bir fatura ve ıslak bir plastik balık var. Onunla konuşun.", "Alacaklı, paranın tamamını GbR’deki tek bir kişiden isteyebilir. Bu kişi sonra diğerlerinin payını onlardan alır.", "Hepimiz toplam tutardan sorumluyuz."]
+    "kabel": ["Otobüs çalışmıyor. Mai elinde beş kabloyla önünde duruyor. Ona yardım edin.", "Einzelunternehmen: tek kişi. GbR ve OHG: Herkes tam sorumludur. KG: Komplementär tam sorumludur, Kommanditist yalnızca getirdiği pay kadar.", "Bize hangi hukuki yapı uyar?"]
+    "regen": ["Festival çayırında Kemal yağmurda duruyor ve üç mektubu kuru kalsın diye yukarıda tutuyor. İşe yaramıyor. Yanına gidin.", "Sözleşmedeki «Kemal sorumlu değildir» gibi bir cümle alacaklılara karşı korumaz. GbR’de herkes borçların tamamından sorumludur.", "Bu, alacaklılara karşı da geçerli mi?"]
+    "tante": ["Çadırların önünde Hedwig Teyze örgü örüyor. 88 yaşında ve çayırdaki en neşeli kişi. Yanına gidin.", "Kommanditistin yalnızca getirdiği pay kadar sorumludur. Hepsini ödediyse artık kişisel olarak sorumlu değildir. Önemli olan, firma başlamadan Handelsregister’e kaydın yapılmasıdır.", "Yalnızca getirdiğim payla sorumlu olmak istiyorum."]
+    "vertrag": ["Çadırların yanında noter Bayan Petrescu lastik çizmeleriyle duruyor. Rüzgâr bütün kâğıtlarını aldı. Ona yardım edin.", "Ortaklık sözleşmesinde şunlar olmalı: katkılar, paylar, kâr, para çekme, imza yetkisi, oylama, fesih ve ayrılma bedeli.", "Firma adına kim imza atabilir?"]
+    "ausstieg": ["Sahnede Olek oturuyor ve çok yorgun gözlerle seyirciye bakıyor. Konsere beş dakika var. Onunla konuşun.", "GbR’den ayrılan kişi için başka bir kural yoksa süre, yıl sonuna üç aydır. Eski borçlardan ayrıldıktan sonra da beş yıla kadar sorumludur.", "Yıl sonunda ayrılmak istiyorum."]
+    "zugabe": ["Seyirci bir şarkı daha istiyor. Doro sahnenin kenarında duruyor ve size el sallıyor. Yanına koşun!", "GbR’ye yeni giren eski borçlardan da sorumludur. Ayrılan, yeni borçlardan sorumlu değildir. Kommanditist’te, getireceği paydan eksik kalan kısım sayılır.", "Firmanın eski borçları var mı?"]
+bg:
+  kurz:
+    - "Правната форма (Rechtsform) определя кой отговаря за дълговете, как става регистрацията и какви данъци се плащат."
+    - "Сам и без GmbH, UG или AG: тогава автоматично имате Einzelunternehmen (едноличен търговец). И един човек може да основе GmbH, но това не е Einzelunternehmen (част 3)."
+    - "Двама или повече и без капиталово дружество: най-често е GbR. По-големите фирми са OHG или KG."
+    - "При всички тези форми собствениците отговарят с личното си имущество. Само командитистът (Kommanditist) в KG – не."
+    - "Напишете дружествен договор: кой какво внася, кой колко печалба получава, какво става при напускане?"
+  plus:
+    t-wechsel: "Много фирми започват малки, като Einzelunternehmen или GbR. Когато работата порасне или рискът се увеличи, минават например към GmbH. Преди това се посъветвайте, защото става дума и за данъци."
+    t-firma: "В ежедневието Firma е предприятие. В закона Firma е само името, под което работи търговецът. Затова „отивам във фирмата“ за юристите значи: отивам в името."
+    t-handschlag: "Трима души правят група и взимат пари за концертите си: често вече имат GbR. Значи много рок групи са фирми и не го знаят. В играта по-долу ще срещнете точно такава група."
+    t-komplett: "Така се помнят двете трудни думи: Komplementär отговаря изцяло („komplett“). Kommanditist отговаря само с една малка възглавничка от пари – своята вноска."
+    t-entnahme: "Печалбата не е равна на пари за харчене. Отделяйте част за данъка, най-добре в отделна сметка. Сметката от данъчната служба често идва чак след много месеци."
+    t-fuenfjahre: "Съобщете писмено на всички делови партньори, че вече не участвате: на банката, наемодателя, доставчиците. Ако GbR е вписано в Gesellschaftsregister, името Ви трябва да се махне и оттам."
+  spiel:
+    start: ["През 1987 г. рок групата „Термосите“ имаше точно един хит: „Затвори вратата, става течение!“ Днес тя свири отново, след почти 40 години пауза. Фестивалът се казва „Кал край дигата“ и там изглежда точно така. От днес Вие сте в мениджмънта. Групата умее да е шумна. Но никой не знае кой получава печалбата и кой плаща дълговете. Това го нагласяте Вие, на смесителния пулт."]
+    "anfang": ["В гаража Доро разпява гласа си. На улицата се затварят два прозореца. Идете при нея.", "Когато двама или повече души градят нещо заедно и печелят пари от него, те често вече са GbR. И без писмен договор.", "Имаме ли писмен договор?"]
+    "soundcheck": ["Самуел седи пред смесителния пулт. На него има много копчета и една чаша. Идете при него. Не пипайте чашата.", "За печалбата първо важи договорът с дяловете, после уговорената стойност на вноските. Ако нищо не е уговорено, всички получават поравно.", "Как си делим печалбата?"]
+    "hotel": ["На крайпътната почивка чака господин Кваст от хотел „Зеблик“. Държи сметка и мокра пластмасова риба. Говорете с него.", "Кредиторът може да поиска всички пари само от един човек от GbR. После този човек си взима дяловете от другите.", "Всички отговаряме за цялата сума."]
+    "kabel": ["Автобусът не пали. Май стои пред него с пет кабела в ръка. Помогнете ѝ.", "Einzelunternehmen: един човек. GbR и OHG: всички отговарят изцяло. KG: Komplementär отговаря изцяло, Kommanditist – само до размера на вноската си.", "Коя правна форма е подходяща за нас?"]
+    "regen": ["На фестивалната поляна Кемал стои в дъжда и държи три писма високо, за да останат сухи. Не се получава. Идете при него.", "Изречение в договора като „Кемал не отговаря“ не пази от кредиторите. В GbR всички отговарят за всички дългове.", "Важи ли това и пред кредиторите?"]
+    "tante": ["Пред палатките плете леля Хедвиг. Тя е на 88 и е в най-доброто настроение на цялата поляна. Идете при нея.", "Командитистката отговаря само до размера на вноската си. Ако е внесла всичко, вече не отговаря лично. Важно е вписването в Handelsregister да стане, преди фирмата да започне.", "Искам да отговарям само с вноската си."]
+    "vertrag": ["До палатките стои нотариусът, госпожа Петреску, с гумени ботуши. Вятърът е отнесъл всичките ѝ документи. Помогнете ѝ.", "В дружествения договор трябва да има: вноски, дялове, печалба, теглене на пари, право на подпис, гласуване, напускане и обезщетение.", "Кой може да подписва от името на фирмата?"]
+    "ausstieg": ["На сцената седи Олек и гледа много уморено към публиката. Остават пет минути до концерта. Говорете с него.", "Който напуска GbR, без друго правило има срок три месеца до края на годината. За стари дългове отговаря и след това, до пет години.", "Искам да напусна в края на годината."]
+    "zugabe": ["Публиката иска бис. Доро стои в края на сцената и Ви маха. Тичайте при нея!", "Който влиза нов в GbR, отговаря и за старите дългове. Който напуска, не отговаря за новите. При Kommanditist се брои каквото още липсва от вноската.", "Има ли фирмата стари дългове?"]
+ro:
+  kurz:
+    - "Forma juridică (Rechtsform) stabilește cine răspunde pentru datorii, cum se face înregistrarea și ce impozite se plătesc."
+    - "Singur și fără GmbH, UG sau AG: aveți automat un Einzelunternehmen (întreprindere individuală). Și o singură persoană poate înființa un GmbH, dar acela nu este Einzelunternehmen (partea 3)."
+    - "Doi sau mai mulți și fără societate de capital: de obicei un GbR. Firmele mai mari sunt OHG sau KG."
+    - "În toate aceste forme proprietarii răspund cu averea personală. Doar comanditarul (Kommanditist) din KG nu."
+    - "Scrieți un contract de societate: cine ce aduce, cine cât profit primește, ce se întâmplă când pleacă cineva?"
+  plus:
+    t-wechsel: "Multe firme încep mici, ca Einzelunternehmen sau GbR. Când afacerea crește sau riscul e mai mare, trec de exemplu la GmbH. Cereți sfaturi înainte, pentru că e vorba și de impozite."
+    t-firma: "În viața de zi cu zi, Firma este o întreprindere. În lege, Firma este doar numele sub care lucrează un comerciant. „Merg la firmă” înseamnă deci pentru juriști: merg în nume."
+    t-handschlag: "Trei oameni fac o trupă și iau bani pentru concerte: de multe ori au deja un GbR. Deci multe trupe rock sunt firme și nu știu asta. În jocul de mai jos întâlniți o astfel de trupă."
+    t-komplett: "Așa țineți minte cele două cuvinte grele: Komplementär răspunde complet. Kommanditist răspunde doar cu o pernuță de bani, aportul lui."
+    t-entnahme: "Profitul nu înseamnă bani de cheltuit. Puneți o parte deoparte pentru impozit, cel mai bine într-un cont separat. Factura de la administrația fiscală vine adesea abia după multe luni."
+    t-fuenfjahre: "Anunțați în scris toți partenerii de afaceri că nu mai faceți parte din firmă: banca, proprietarul spațiului, furnizorii. Dacă GbR este înscris în Gesellschaftsregister, numele dumneavoastră trebuie scos și de acolo."
+  spiel:
+    start: ["În 1987, trupa rock „Termosurile” avea exact un hit: „Închide ușa, trage curentul!” Astăzi cântă din nou, după aproape 40 de ani de pauză. Festivalul se numește „Noroi la dig” și chiar așa arată acolo. De azi sunteți în management. Trupa știe să cânte tare. Dar nimeni nu știe cine primește profitul și cine plătește datoriile. Asta reglați dumneavoastră, la pupitrul de mixaj."]
+    "anfang": ["În garaj, Doro își încălzește vocea. Pe stradă se închid două ferestre. Mergeți la ea.", "Când doi sau mai mulți oameni construiesc ceva împreună și câștigă bani din asta, sunt adesea deja un GbR. Chiar și fără contract scris.", "Avem un contract scris?"]
+    "soundcheck": ["Samuel stă la pupitrul de mixaj. Are multe butoane și o ceașcă. Mergeți la el. Nu atingeți ceașca.", "La profit contează întâi contractul cu cotele, apoi valoarea convenită a aporturilor. Dacă nu s-a convenit nimic, toți primesc la fel.", "Cum împărțim profitul?"]
+    "hotel": ["La popasul de pe autostradă așteaptă domnul Quast de la hotelul Seeblick. Are în mână o factură și un pește de plastic ud. Vorbiți cu el.", "Un creditor poate cere toți banii de la o singură persoană din GbR. Apoi acea persoană își ia de la ceilalți părțile lor.", "Răspundem cu toții pentru toată suma."]
+    "kabel": ["Autobuzul nu pornește. Mai stă în fața lui cu cinci cabluri în mână. Ajutați-o.", "Einzelunternehmen: o persoană. GbR și OHG: toți răspund integral. KG: Komplementär răspunde integral, Kommanditist doar până la aportul lui.", "Ce formă juridică ni se potrivește?"]
+    "regen": ["Pe pajiștea festivalului, Kemal stă în ploaie și ține trei scrisori sus, ca să rămână uscate. Nu merge. Mergeți la el.", "O propoziție în contract ca „Kemal nu răspunde” nu vă apără de creditori. În GbR toți răspund pentru toate datoriile.", "Este valabil și față de creditori?"]
+    "tante": ["În fața corturilor tricotează mătușa Hedwig. Are 88 de ani și cea mai bună dispoziție de pe toată pajiștea. Mergeți la ea.", "O comanditară răspunde doar până la aportul ei. Dacă a plătit tot, nu mai răspunde personal. Important: înscrierea în Handelsregister trebuie făcută înainte ca firma să înceapă.", "Vreau să răspund doar cu aportul meu."]
+    "vertrag": ["Lângă corturi stă notara, doamna Petrescu, în cizme de cauciuc. Vântul i-a luat toate hârtiile. Ajutați-o.", "În contractul de societate trebuie să fie: aporturile, cotele, profitul, retragerile de bani, dreptul de semnătură, votul, retragerea din firmă și despăgubirea.", "Cine are voie să semneze pentru firmă?"]
+    "ausstieg": ["Pe scenă stă Olek și se uită foarte obosit la public. Mai sunt cinci minute până la concert. Vorbiți cu el.", "Cine iese din GbR are, fără altă regulă, un termen de trei luni înainte de sfârșitul anului. Pentru datoriile vechi răspunde și după aceea, până la cinci ani.", "Vreau să ies la sfârșitul anului."]
+    "zugabe": ["Publicul vrea un bis. Doro stă la marginea scenei și vă face cu mâna. Fugiți la ea!", "Cine intră nou într-un GbR răspunde și pentru datoriile vechi. Cine pleacă nu răspunde pentru cele noi. La Kommanditist contează cât mai lipsește din aport.", "Are firma datorii vechi?"]
+pl:
+  kurz:
+    - "Forma prawna (Rechtsform) określa, kto odpowiada za długi, jak się zarejestrować i jakie podatki się płaci."
+    - "Samodzielnie i bez GmbH, UG czy AG: wtedy automatycznie mają Państwo Einzelunternehmen (firmę jednoosobową). GmbH też może założyć jedna osoba, ale to nie jest Einzelunternehmen (część 3)."
+    - "We dwoje lub więcej osób i bez spółki kapitałowej: najczęściej GbR. Większe firmy to OHG albo KG."
+    - "We wszystkich tych formach właściciele odpowiadają majątkiem prywatnym. Tylko komandytariusz (Kommanditist) w KG nie."
+    - "Proszę spisać umowę spółki: kto co wnosi, kto ile dostaje z zysku, co się dzieje, gdy ktoś odchodzi?"
+  plus:
+    t-wechsel: "Wiele firm zaczyna od małej Einzelunternehmen lub GbR. Gdy interes rośnie albo ryzyko jest większe, przechodzą na przykład na GmbH. Wcześniej warto się poradzić, bo chodzi też o podatki."
+    t-firma: "Na co dzień Firma to zakład pracy. W ustawie Firma to tylko nazwa, pod którą działa kupiec. „Idę do firmy” znaczy więc dla prawników: idę do nazwy."
+    t-handschlag: "Trzy osoby zakładają zespół i biorą pieniądze za koncerty: często mają już GbR. Wiele zespołów rockowych to więc firmy, które o tym nie wiedzą. W grze poniżej spotkają Państwo właśnie taki zespół."
+    t-komplett: "Tak można zapamiętać dwa trudne słowa: Komplementär odpowiada kompletnie. Kommanditist odpowiada tylko małą poduszką z pieniędzy, czyli swoim wkładem."
+    t-entnahme: "Zysk to nie to samo co pieniądze do wydania. Część warto odłożyć na podatek, najlepiej na osobne konto. Rachunek z urzędu skarbowego przychodzi często dopiero po wielu miesiącach."
+    t-fuenfjahre: "Proszę pisemnie zawiadomić wszystkich partnerów handlowych, że nie są już Państwo w spółce: bank, wynajmującego, dostawców. Jeśli GbR jest wpisana do Gesellschaftsregister, trzeba usunąć nazwisko także tam."
+  spiel:
+    start: ["W 1987 roku zespół rockowy „Termosy” miał dokładnie jeden hit: „Zamknij drzwi, bo wieje!” Dziś znowu gra, po prawie 40 latach przerwy. Festiwal nazywa się „Błoto przy wale” i tak właśnie tam wygląda. Od dziś są Państwo w menedżmencie. Zespół umie być głośny. Ale nikt nie wie, kto dostaje zysk, a kto płaci długi. To ustawiają Państwo, przy stole mikserskim."]
+    "anfang": ["W garażu stoi Doro i rozgrzewa głos. Na ulicy zamykają się dwa okna. Proszę do niej podejść.", "Gdy dwie osoby lub więcej wspólnie coś budują i na tym zarabiają, często są już GbR. Nawet bez pisemnej umowy.", "Czy mamy pisemną umowę?"]
+    "soundcheck": ["Samuel siedzi przy stole mikserskim. Jest tam dużo guzików i jedna filiżanka. Proszę do niego podejść. Filiżanki nie dotykać.", "Przy zysku najpierw liczy się umowa z udziałami, potem uzgodniona wartość wkładów. Jeśli nic nie uzgodniono, wszyscy dostają po równo.", "Jak dzielimy zysk?"]
+    "hotel": ["Na parkingu przy trasie czeka pan Quast z hotelu Seeblick. Trzyma rachunek i mokrą plastikową rybę. Proszę z nim porozmawiać.", "Wierzyciel może żądać całej kwoty od jednej osoby z GbR. Ta osoba odbiera potem części od pozostałych.", "Wszyscy odpowiadamy za całą kwotę."]
+    "kabel": ["Autobus nie chce odpalić. Mai stoi przed nim z pięcioma kablami w ręce. Proszę jej pomóc.", "Einzelunternehmen: jedna osoba. GbR i OHG: wszyscy odpowiadają w pełni. KG: Komplementär odpowiada w pełni, Kommanditist tylko do wysokości wkładu.", "Jaka forma prawna do nas pasuje?"]
+    "regen": ["Na łące festiwalowej Kemal stoi w deszczu i trzyma trzy listy wysoko, żeby nie zmokły. Nie udaje się. Proszę do niego podejść.", "Zdanie w umowie typu „Kemal nie odpowiada” nie chroni przed wierzycielami. W GbR wszyscy odpowiadają za całość długów.", "Czy to obowiązuje też wobec wierzycieli?"]
+    "tante": ["Przed namiotami robi na drutach ciocia Hedwig. Ma 88 lat i najlepszy humor na całej łące. Proszę do niej podejść.", "Komandytariuszka odpowiada tylko do wysokości swojego wkładu. Jeśli wpłaciła wszystko, nie odpowiada już osobiście. Ważne: wpis do Handelsregister musi być, zanim firma zacznie działać.", "Chcę odpowiadać tylko swoim wkładem."]
+    "vertrag": ["Obok namiotów stoi notariuszka, pani Petrescu, w kaloszach. Wiatr zabrał jej wszystkie papiery. Proszę jej pomóc.", "W umowie spółki powinny być: wkłady, udziały, zysk, wypłaty, prawo podpisu, głosowanie, wypowiedzenie i odprawa.", "Kto może podpisywać w imieniu firmy?"]
+    "ausstieg": ["Na scenie siedzi Olek i bardzo zmęczony patrzy na publiczność. Zostało pięć minut do występu. Proszę z nim porozmawiać.", "Kto odchodzi z GbR, ma – bez innej zasady – termin trzech miesięcy na koniec roku. Za stare długi odpowiada też potem, do pięciu lat.", "Chcę odejść z końcem roku."]
+    "zugabe": ["Publiczność chce bisu. Doro stoi na skraju sceny i macha. Proszę do niej pobiec!", "Kto wchodzi do GbR jako nowy, odpowiada też za stare długi. Kto odchodzi, nie odpowiada za nowe. U komandytariusza liczy się to, czego jeszcze brakuje do wkładu.", "Czy firma ma stare długi?"]
+ku:
+  kurz:
+    - "Forma hiqûqî (Rechtsform) diyar dike kî ji deynan berpirsiyar e, tomarkirin çawa dibe û kîjan bac tên dayîn."
+    - "Bi tenê û bê GmbH, UG an AG: wê demê bixweber Einzelunternehmen (karsaziya yekkesî) ya we heye. Kesek bi tenê dikare GmbH jî damezrîne, lê ew ne Einzelunternehmen e (beş 3)."
+    - "Du kes an zêdetir û bê şîrketa sermayeyê: pir caran GbR ye. Şîrketên mezintir OHG an KG ne."
+    - "Di hemû van formayan de xwedî bi malê xwe yê taybet berpirsiyar in. Tenê Kommanditist di KG de ne wisa ye."
+    - "Peymana hevkariyê binivîsin: kî çi tîne, kî çiqas qezencê distîne, dema yek derkeve çi dibe?"
+  plus:
+    t-wechsel: "Gelek şîrket biçûk dest pê dikin, wek Einzelunternehmen an GbR. Dema kar mezin dibe an rîsk zêde dibe, ew mînak derbasî GmbH dibin. Berê şêwirê bistînin, ji ber ku mijar bac e jî."
+    t-firma: "Di jiyana rojane de Firma cihê kar e. Di qanûnê de Firma tenê nav e ku bazirgan pê dixebite. Loma “ez diçim Firma” ji bo hiqûqnasan tê vê wateyê: ez diçim nav navê."
+    t-handschlag: "Sê kes komeke muzîkê ava dikin û ji bo konserên xwe pere digirin: pir caran êdî GbR ya wan heye. Ango gelek komên rockê şîrket in û pê nizanin. Di lîstika jêrîn de hûn ê komeke wisa nas bikin."
+    t-komplett: "Du peyvên zor wisa di bîra xwe de bigirin: Komplementär bi temamî (komplett) berpirsiyar e. Kommanditist tenê bi balgiyekî biçûk ê pereyan, ango bi para ku aniye, berpirsiyar e."
+    t-entnahme: "Qezenc ne pereyê xerckirinê ye. Beşekî ji bo bacê deynin aliyekî, ya baş di hesabekî cuda de. Fatûreya daîreya bacê pir caran piştî gelek mehan tê."
+    t-fuenfjahre: "Ji hemû hevkarên karsaziyê re bi nivîskî bibêjin ku hûn êdî ne tê de ne: bank, xwediyê xanî, dabînker. Eger GbR di Gesellschaftsregister de tomarkirî be, divê navê we ji wir jî were jêbirin."
+  spiel:
+    start: ["Di 1987an de koma rockê “Termos” tenê straneke navdar hebû: “Derî bigire, ba tê!” Îro piştî nêzîkî 40 salan navberê ew dîsa lê dixe. Navê festîvalê “Herî li ber bendê” ye û li wir jî bi rastî wisa ye. Ji îro ve hûn di rêveberiyê de ne. Kom dikare dengbilind be. Lê kes nizane kî qezencê distîne û kî deynan dide. Vê yekê hûn eyar dikin, li ber maseya mîksê."]
+    "anfang": ["Li garajê Doro dengê xwe germ dike. Li kolanê du pace tên girtin. Biçin ba wê.", "Dema du kes an zêdetir bi hev re tiştekî ava dikin û pê pere qezenc dikin, pir caran ew êdî GbR ne. Bê peymana nivîskî jî.", "Peymaneke me ya nivîskî heye?"]
+    "soundcheck": ["Samuel li ber maseya mîksê rûniştiye. Li ser wê gelek bişkok û fîncanek hene. Biçin ba wî. Dest nedin fîncanê.", "Ji bo qezencê pêşî peymana bi paran derbasdar e, paşê nirxê lihevkirî yê tiştên anîn. Eger li ser tiştekî li hev nehatibe kirin, her kes wek hev distîne.", "Em qezencê çawa parve dikin?"]
+    "hotel": ["Li bêhnvedana rê birêz Quast ji otêla Seeblick li bendê ye. Di destê wî de fatûreyek û masiyekî plastîk ê şil heye. Pê re biaxivin.", "Deyndêr dikare hemû pereyî ji kesekî tenê yê GbR bixwaze. Ew kes paşê parên kesên din ji wan distîne.", "Em hemû ji tevahiya pereyî berpirsiyar in."]
+    "kabel": ["Otobus naxebite. Mai li ber wê ye û pênc kablo di destê wê de ne. Alîkariya wê bikin.", "Einzelunternehmen: kesek. GbR û OHG: her kes bi temamî berpirsiyar e. KG: Komplementär bi temamî berpirsiyar e, Kommanditist tenê heta para ku aniye.", "Kîjan forma hiqûqî li me tê?"]
+    "regen": ["Li mêrga festîvalê Kemal di bin baranê de ye û sê nameyan bilind digire da ku ziwa bimînin. Nabe. Biçin ba wî.", "Hevokeke peymanê wek “Kemal ne berpirsiyar e” li hember deyndêran naparêze. Di GbR de her kes ji hemû deynan berpirsiyar e.", "Ev li hember deyndêran jî derbasdar e?"]
+    "tante": ["Li ber konan meta Hedwig dihûne. Ew 88 salî ye û kêfa wê ji ya her kesî xweştir e. Biçin ba wê.", "Kommanditistin tenê heta para ku aniye berpirsiyar e. Eger hemû dabe, êdî bi xwe ne berpirsiyar e. Girîng e ku tomarkirina di Handelsregister de berî destpêka şîrketê be.", "Ez dixwazim tenê bi para xwe berpirsiyar bim."]
+    "vertrag": ["Li kêleka konan notera birêz Petrescu bi cizmeyên lastîkî ye. Bayê hemû kaxezên wê birine. Alîkariya wê bikin.", "Di peymana hevkariyê de divê hebin: tiştên anîn, par, qezenc, pere derxistin, mafê îmzeyê, dengdan, derketin û tezmînat.", "Kî dikare ji bo şîrketê îmze bike?"]
+    "ausstieg": ["Li ser dikê Olek rûniştiye û pir westiyayî li temaşevanan dinêre. Pênc deqe mane. Pê re biaxivin.", "Kesê ku ji GbR derdikeve, eger qaîdeyeke din tune be, mawe sê meh in heta dawiya salê. Ji deynên kevn paşê jî heta pênc salan berpirsiyar e.", "Ez dixwazim di dawiya salê de derkevim."]
+    "zugabe": ["Temaşevan straneke din dixwazin. Doro li qeraxa dikê ye û destê xwe ji we re dihejîne. Bibezin ba wê!", "Kesê ku nû dikeve GbR, ji deynên kevn jî berpirsiyar e. Kesê ku diçe, ji deynên nû ne berpirsiyar e. Li ba Kommanditist, tê hesibandin çi ji para wî hîn kêm e.", "Deynên kevn ên şîrketê hene?"]
