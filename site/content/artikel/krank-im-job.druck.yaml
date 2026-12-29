@@ -1,0 +1,180 @@
+# Worksheet and test of the lesson "Krank im Job"; format: CLAUDE.md, "Worksheets and tests".
+blatt:
+  titel: "Husten in der Geisterbahn"
+  auftakt: "Auch Gespenster werden krank. Helfen Sie dem Team und finden Sie das **Lösungswort**."
+  wissen:
+    - ["Ich melde mich am ersten Tag krank, noch vor der Arbeit.", ja]
+    - ["Ich muss dem Chef sagen, welche Krankheit ich habe.", nein]
+    - ["Mit einer Krankschreibung kann mir niemand kündigen.", nein]
+    - ["Auch im Minijob gibt es Lohn, wenn ich krank bin.", ja]
+    - ["Samstag und Sonntag zählen als Krankheitstage.", ja]
+    - ["Wenn ich krankgeschrieben bin, muss ich im Bett bleiben.", nein]
+    - ["Bin ich früher gesund, darf ich früher wieder arbeiten.", ja]
+    - ["Die Arztpraxis meldet mich in der Firma krank.", nein]
+  rechnen:
+    titel: "Wie viele Tage, wie viele Wochen?"
+    beispiel: {person: cordula, text: "Die Firma zahlt höchstens **6 Wochen**. Danach zahlt die Krankenkasse.", leiste: ["1.", "2.", "3.", "4.", "5.", "6.", "7.", "8.", "9."]}
+    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    plaetze:
+      - person: siegbert
+        text: "Er ist **{} Wochen** krank. So lange zahlt die Krankenkasse: ____"
+        tipp: "Tipp: Die ersten 6 Wochen zahlt die Firma."
+        varianten:
+          - ["8", "2 Wochen", "4 Wochen", "8 Wochen"]
+          - ["9", "3 Wochen", "5 Wochen", "9 Wochen"]
+          - ["10", "4 Wochen", "6 Wochen", "10 Wochen"]
+          - ["11", "5 Wochen", "7 Wochen", "11 Wochen"]
+          - ["13", "7 Wochen", "9 Wochen", "13 Wochen"]
+      - person: rashida
+        text: "10 Tage Urlaub. **{} Tage** davon ist sie krank, mit Attest. So viel Urlaub ist weg: ____"
+        varianten:
+          - ["2", "8 Tage", "10 Tage", "12 Tage"]
+          - ["3", "7 Tage", "10 Tage", "13 Tage"]
+          - ["4", "6 Tage", "10 Tage", "14 Tage"]
+          - ["5", "5 Tage", "10 Tage", "15 Tage"]
+          - ["1", "9 Tage", "10 Tage", "11 Tage"]
+      - person: quang
+        text: "Er war **{}** krank, danach ist er gesund. Die Firma zahlt diese Tage: ____"
+        tipp: "Tipp: Zählen Sie alle Tage, auch Samstag und Sonntag."
+        varianten:
+          - ["von Freitag bis Montag", "4 Kalendertage", "2 Kalendertage", "3 Kalendertage"]
+          - ["von Donnerstag bis Montag", "5 Kalendertage", "3 Kalendertage", "4 Kalendertage"]
+          - ["von Mittwoch bis Montag", "6 Kalendertage", "4 Kalendertage", "5 Kalendertage"]
+          - ["von Montag bis Mittwoch", "3 Kalendertage", "2 Kalendertage", "4 Kalendertage"]
+          - ["von Dienstag bis Montag", "7 Kalendertage", "5 Kalendertage", "6 Kalendertage"]
+  wahl:
+    titel: "Wer zahlt?"
+    anleitung: "Lesen Sie und kreuzen Sie an."
+    optionen: ["die Firma", "die Krankenkasse", "die Unfallversicherung"]
+    plaetze:
+      - person: matteo
+        varianten:
+          - {text: "Er arbeitet seit 2 Jahren hier. Heute hat er Grippe, zum ersten Mal in diesem Jahr.", richtig: 0, warum: "Bis zu 6 Wochen zahlt die Firma."}
+          - {text: "Er arbeitet seit 3 Jahren hier. Er ist schon 7 Wochen krank, immer am Rücken.", richtig: 1, warum: "Ab der 7. Woche gibt es Krankengeld."}
+          - {text: "Er arbeitet erst seit 2 Wochen hier. Jetzt hat er Fieber.", richtig: 1, warum: "In den ersten 4 Wochen zahlt die Firma noch nicht."}
+          - {text: "Er arbeitet seit 6 Monaten hier. Er ist seit 5 Wochen krank.", richtig: 0, warum: "5 Wochen sind weniger als 6."}
+          - {text: "Er fällt bei der Arbeit von der Leiter. Wer bezahlt den Arzt?", richtig: 2, warum: "Es war ein Arbeitsunfall."}
+      - person: berta
+        varianten:
+          - {text: "Ihre kleine Tochter (5 Jahre) hat Fieber. Sie bleibt mit ihr zu Hause.", richtig: 1, warum: "Es gibt Kinderkrankengeld."}
+          - {text: "Sie hat einen Minijob, schon seit einem Jahr. Heute ist sie krank.", richtig: 0, warum: "Auch im Minijob: bis zu 6 Wochen."}
+          - {text: "Auf dem Weg zur Arbeit stürzt sie mit dem Rad. Wer bezahlt den Arzt?", richtig: 2, warum: "Auch der Weg zur Arbeit ist versichert."}
+          - {text: "Sie arbeitet seit 10 Tagen hier. Jetzt hat sie eine Grippe.", richtig: 1, warum: "In den ersten 4 Wochen zahlt die Firma noch nicht."}
+          - {text: "Sie arbeitet in Teilzeit, seit 5 Jahren. Sie ist 2 Wochen krank.", richtig: 0, warum: "Teilzeit und Vollzeit haben das gleiche Recht."}
+      - person: zottel
+        varianten:
+          - {text: "Im März war er 2 Wochen krank. Im Juli hat er eine ganz andere Krankheit.", richtig: 0, warum: "Neue Krankheit, neue 6 Wochen."}
+          - {text: "Er verbrennt sich bei der Arbeit die Hand. Wer bezahlt den Arzt?", richtig: 2, warum: "Es war ein Arbeitsunfall."}
+          - {text: "Er arbeitet seit 4 Jahren hier. Er ist seit gestern krank.", richtig: 0, warum: "Bis zu 6 Wochen zahlt die Firma."}
+          - {text: "Er arbeitet seit 4 Jahren hier. Er ist seit 3 Monaten krank, immer am Knie.", richtig: 1, warum: "Ab der 7. Woche gibt es Krankengeld."}
+          - {text: "Er arbeitet seit 3 Wochen hier. Jetzt liegt er mit Husten im Bett.", richtig: 1, warum: "In den ersten 4 Wochen zahlt die Firma noch nicht."}
+  suche:
+    - ["Nach 6 Wochen bekommen Sie Geld von der Krankenkasse. Wie heißt es?", entgeltfortzahlung, KRANKENGELD]
+    - ["Welche Ärztin oder welcher Arzt hilft nach einem Unfall bei der Arbeit?", anzeigepflicht, DURCHGANGSARZT]
+    - ["Im Alltag sagt man auch so zur Krankschreibung.", nachweispflicht, ATTEST]
+    - ["Wie heißt ein anderes Wort für Lohn oder Gehalt?", warum, ENTGELT]
+    - ["Von welchem Lohn sind 70 Prozent das Krankengeld?", entgeltfortzahlung, BRUTTOLOHN]
+    - ["Das ist trotz Krankheit meistens erlaubt, an der frischen Luft.", verhalten, SPAZIERGANG]
+    - ["Ihr Kind ist krank. Wer schreibt die Bescheinigung?", entgeltfortzahlung, KINDERARZT]
+    - ["Mit Fieber auf die Party: Was kann aus der Firma kommen?", verhalten, ABMAHNUNG]
+  woerter: [BRATWURST, FREIKARTE, KNOBLAUCH, JAHRMARKT, BETTLAKEN]
+  spiel: "Husten in der Geisterbahn"
+  spickzettel:
+    - ["Krankmelden: vor der Arbeit, am", 1, "Tag"]
+    - ["Krankschreibung: länger krank als", 3, "Kalendertage"]
+    - ["Die Firma zahlt bis zu", 6, "Wochen"]
+    - ["Neue Arbeit: Lohn bei Krankheit nach", 4, "Wochen"]
+    - ["Krankengeld vom Bruttolohn:", 70, "Prozent"]
+    - ["Krankschreibung am Telefon: höchstens", 5, "Tage"]
+raetsel:
+  - ["Man ist sehr warm und krank.", FIEBER]
+  - ["Hatschi! Die Nase läuft.", SCHNUPFEN]
+  - ["Hier arbeitet die Ärztin.", PRAXIS]
+  - ["Hier kauft man Medikamente.", APOTHEKE]
+  - ["Es ist kaputt, und man geht mit Gips.", BEIN]
+  - ["Das wünscht man Kranken: Gute …", BESSERUNG]
+  - ["Man fährt weg und arbeitet nicht.", URLAUB]
+  - ["Es klingelt, und man spricht hinein.", TELEFON]
+  - ["Darin schläft man.", BETT]
+  - ["Geld für die Arbeit", LOHN]
+  - ["Der Tag nach dem Sonntag", MONTAG]
+  - ["Warmes Essen, hilft bei Erkältung", SUPPE]
+test:
+  abc:
+    - - ["Ihre Schicht beginnt um 7 Uhr. Um 5 Uhr haben Sie Fieber. Wann melden Sie sich krank?", "vor 7 Uhr", "nach dem Arzt", "am Nachmittag", "Sofort, am ersten Tag vor der Arbeit."]
+      - ["Was müssen Sie der Firma sagen, wenn Sie krank sind?", "wie lange es dauert", "welche Krankheit es ist", "welche Tabletten Sie nehmen", "Dass Sie krank sind und wie lange wahrscheinlich."]
+      - ["Der Chef fragt: „Was haben Sie denn?“ Was dürfen Sie sagen?", "„Das ist privat.“", "„Ich bin gar nicht krank.“", "„Das weiß nur meine Kollegin.“", "Die Krankheit müssen Sie normalerweise nicht nennen."]
+      - ["Sie sind krank. Wer meldet Sie in der Firma krank?", "Sie selbst", "die Praxis", "die Krankenversicherung", "Die Praxis schickt nur die Krankschreibung weiter."]
+      - ["Sie sind auf dem Weg zur Arbeit gestürzt. Was machen Sie?", "sofort Bescheid sagen", "erst nach 3 Tagen anrufen", "nur dem Hausarzt schreiben", "Die Firma muss es sofort wissen, die Unfallversicherung zahlt."]
+    - - ["Sie sind seit Freitag krank, am Montag auch noch. Wann brauchen Sie die Krankschreibung spätestens?", "am Montag", "am Dienstag", "am Mittwoch", "Samstag und Sonntag zählen mit."]
+      - ["Sie sind seit Montag krank, am Donnerstag auch noch. Wann brauchen Sie die Krankschreibung spätestens?", "am Donnerstag", "am Freitag", "am nächsten Montag", "Der Donnerstag ist der 4. Tag."]
+      - ["Sie sind seit Dienstag krank, am Freitag auch noch. Wann brauchen Sie die Krankschreibung spätestens?", "am Freitag", "am Samstag", "am nächsten Dienstag", "Der Freitag ist der 4. Tag."]
+      - ["Im Vertrag steht: Krankschreibung ab dem 1. Tag. Was gilt?", "Das ist erlaubt.", "Das ist immer verboten.", "Das gilt nur für Chefs.", "Die Firma darf sie schon ab dem 1. Tag verlangen."]
+      - ["Ihre Krankschreibung geht bis Mittwoch. Am Donnerstag sind Sie noch krank. Wann gehen Sie spätestens in die Praxis?", "am Donnerstag", "am Freitag", "am nächsten Montag", "Spätestens am nächsten Werktag, sonst gibt es eine Lücke."]
+    - - ["Sie sind 4 Wochen krank und arbeiten schon lange in der Firma. Was bekommen Sie?", "den vollen Lohn", "70 Prozent vom Lohn", "gar kein Geld", "Bis zu 6 Wochen gibt es den vollen Lohn."]
+      - ["Sie sind 8 Wochen krank. Was passiert nach der 6. Woche?", "Es gibt weniger Geld.", "Der Vertrag ist zu Ende.", "Es bleibt alles gleich.", "Krankengeld ist weniger als der normale Lohn."]
+      - ["Im April hatten Sie Grippe. Im August brechen Sie sich den Arm. Wie lange zahlt die Firma jetzt höchstens?", "6 Wochen", "4 Wochen", "gar nicht mehr", "Neue Krankheit, neue 6 Wochen."]
+      - ["Sie haben einen Minijob, schon seit einem Jahr. Wie lange gibt es bei Krankheit Lohn?", "bis zu 6 Wochen", "bis zu 3 Tage", "nur bei Unfällen", "Im Minijob gilt das gleiche Recht."]
+      - ["Sie arbeiten seit einer Woche in der neuen Firma und werden krank. Wer zahlt meistens?", "die Kasse", "die neue Firma", "die alte Firma", "In den ersten 4 Wochen gibt es meistens Krankengeld."]
+    - - ["Sie sind im Urlaub 4 Tage krank. Was brauchen Sie, damit Sie die Tage zurückbekommen?", "ein Attest vom Arzt", "ein Foto vom Bett", "die Hotelrechnung", "Ab dem ersten Krankheitstag brauchen Sie ein Attest."]
+      - ["Sie waren im Urlaub 5 Tage krank, mit Attest. Was passiert mit diesen Tagen?", "Sie bekommen sie zurück.", "Sie sind verloren.", "Der Urlaub wird automatisch länger.", "Krankheitstage zählen nicht als Urlaub."]
+      - ["Sie sind im Ausland und werden krank. Was machen Sie?", "Firma und Kasse schreiben", "bis zur Heimreise warten", "nur zu Hause zum Arzt gehen", "Zum Arzt gehen und sofort Bescheid geben."]
+      - ["Im Urlaub ist nur Ihr Kind krank, Sie nicht. Bekommen Sie Ihre Tage zurück?", "normalerweise nicht", "ja, alle Tage", "ja, die Hälfte", "Nur Ihre eigene Krankheit zählt."]
+      - ["Sie waren im Urlaub krank. Dürfen Sie einfach später zurückkommen?", "nur mit Absprache", "ja, so viele Tage", "ja, bis zu 3 Tage", "Die Tage nehmen Sie später, das besprechen Sie mit der Firma."]
+    - - ["Sie haben Grippe und Fieber. Was dürfen Sie nicht machen?", "auf eine Party gehen", "Medikamente kaufen", "zum Arzt fahren", "Nichts tun, was die Heilung verzögert."]
+      - ["Ihr Rücken tut weh, Sie sind krankgeschrieben. Was ist verboten?", "beim Umzug tragen", "langsam spazieren", "Brot einkaufen", "Schwer tragen schadet dem Rücken."]
+      - ["Sie sind krankgeschrieben und arbeiten abends in der Bar. Was kann passieren?", "Es gibt eine Abmahnung.", "Es gibt mehr Geld.", "Nichts, abends ist frei.", "Wer krank ist, arbeitet auch nicht woanders."]
+      - ["Ihre Krankschreibung geht bis Freitag. Am Mittwoch sind Sie gesund. Was gilt?", "Sie dürfen arbeiten.", "Sie müssen zu Hause bleiben.", "Sie brauchen ein neues Attest.", "Früher wieder arbeiten ist erlaubt."]
+      - ["Was heißt: Sie sollen nichts tun, was die Heilung verzögert?", "Hilft es beim Gesundwerden?", "Bin ich den ganzen Tag im Bett?", "Hat der Chef es erlaubt?", "Entscheidend ist, ob es hilft oder schadet."]
+    - - ["Wie kommt die Krankschreibung heute zur Firma?", "Die Firma holt sie ab.", "Sie schicken ein Foto.", "Der Arzt ruft den Chef an.", "Die Praxis schickt sie an die Kasse, dort holt die Firma sie elektronisch ab."]
+      - ["Sie sind privat versichert. Wie bekommt die Firma Ihre Krankschreibung?", "von Ihnen, auf Papier", "von der Versicherung", "vom Arzt per E-Mail", "Die elektronische gibt es nur für gesetzlich Versicherte."]
+      - ["Die Praxis kennt Sie, und Sie haben nur Schnupfen. Wie lange geht eine Krankschreibung am Telefon höchstens?", "5 Tage", "3 Tage", "10 Tage", "Höchstens 5 Tage, die Praxis entscheidet."]
+      - ["Sie arbeiten als Putzhilfe bei einer Familie im Minijob und sind krank. Was brauchen Sie?", "einen Zettel vom Arzt", "eine App der Kasse", "gar nichts", "Im Privathaushalt gibt es die elektronische nicht."]
+      - ["Was steht nicht auf der Krankschreibung für die Firma?", "die Krankheit", "der letzte Tag", "Ihr Name", "Die Krankheit ist privat."]
+  janein:
+    - - ["Sie sind krankgeschrieben. Kann trotzdem eine Kündigung kommen?", ja, "Krankheit schützt nicht vor einer Kündigung."]
+      - ["Die Kündigung kommt, während Sie krank sind. Haben Sie dann mehr Zeit für die Klage?", nein, "Es bleiben 3 Wochen."]
+      - ["Sie arbeiten Teilzeit. Gibt es auch dann Lohn bei Krankheit?", ja, "Teilzeit und Vollzeit haben das gleiche Recht."]
+      - ["Muss die Firma einen Grund nennen, wenn sie die Krankschreibung ab dem 1. Tag will?", nein, "Einen besonderen Grund braucht sie nicht."]
+      - ["Sie waren in 12 Monaten mehr als 6 Wochen krank. Muss die Firma ein Gespräch anbieten?", ja, "Das Gespräch heißt BEM."]
+    - - ["Sie sind 3 Kalendertage krank und dann gesund. Im Vertrag steht nichts dazu. Brauchen Sie eine Krankschreibung?", nein, "Erst bei mehr als 3 Kalendertagen."]
+      - ["Zählt der Sonntag bei den 3 Kalendertagen mit?", ja, "Alle Tage zählen."]
+      - ["Der Arzt hat die Krankschreibung elektronisch geschickt. Müssen Sie sich trotzdem selbst krankmelden?", ja, "Sofort, und zwar selbst."]
+      - ["Eine Kollegin soll dem Chef sagen, dass Sie krank sind. Ist das sicher genug?", nein, "Vergisst sie es, haben Sie das Problem."]
+      - ["Darf man sich mit einer Nachricht krankmelden, wenn die Firma nichts anderes will?", ja, "Anruf, E-Mail oder Nachricht sind möglich."]
+    - - ["Muss man mit einer Krankschreibung den ganzen Tag im Bett bleiben?", nein, "Es gibt keine strenge Bettruhe."]
+      - ["Sie haben Schnupfen. Dürfen Sie eine halbe Stunde in den Park gehen?", ja, "Frische Luft hilft meistens."]
+      - ["Sie haben Fieber. Ist es gut, trotzdem zu arbeiten?", nein, "Man steckt andere an und macht Fehler."]
+      - ["Der Arm ist gebrochen. Ist ein Besuch im Kino meistens in Ordnung?", ja, "Sitzen schadet dem Arm nicht."]
+      - ["Sie haben starke Rückenschmerzen. Dürfen Sie Möbel tragen?", nein, "Das macht den Rücken noch kränker."]
+    - - ["Sie sind 10 Wochen krank. Bekommen Sie die ganze Zeit gleich viel Geld?", nein, "Ab der 7. Woche gibt es nur noch 70 Prozent vom Brutto."]
+      - ["Sie haben nur einen Minijob und sind 8 Wochen krank. Zahlt die Kasse nach der 6. Woche?", nein, "Lohn von der Firma ja, Krankengeld nein."]
+      - ["Die Firma bietet Ihnen nach langer Krankheit ein Gespräch an. Dürfen Sie Nein sagen?", ja, "Das Gespräch ist freiwillig."]
+      - ["Ihr Kind ist 14 Jahre alt und hat Grippe. Gibt es normalerweise Geld von der Kasse, wenn Sie zu Hause bleiben?", nein, "Das gilt für Kinder unter 12 Jahren."]
+      - ["Sie arbeiten seit einem Jahr hier und sind eine Woche krank. Bekommen Sie den vollen Lohn?", ja, "Bis zu 6 Wochen."]
+  wort:
+    - - ["Wie viele Wochen zahlt die Firma höchstens Ihren Lohn, wenn Sie krank sind?", "6", "sechs", "6 Wochen sind 42 Tage."]
+      - ["Nach wie vielen Wochen in der neuen Firma gibt es Lohn bei Krankheit?", "4", "vier", "Vorher zahlt meistens die Kasse."]
+      - ["Wie viele Tage sind 6 Wochen?", "42", "6 × 7", "6 × 7 = 42."]
+      - ["Nach der 6. Woche zahlt die Kasse. Wie viel Prozent vom Bruttolohn bekommen Sie dann?", "70", "70 %", "Aber höchstens 90 Prozent vom Netto."]
+      - ["Wie viele Wochen gibt es höchstens Geld für dieselbe Krankheit? Die Zeit von der Firma zählt mit.", "78", "—", "78 Wochen in 3 Jahren."]
+    - - ["Sie bekommen Geld von der Kasse, weil Sie lange krank sind. Wie heißt es?", "Krankengeld", "—", "Ab der 7. Woche."]
+      - ["Wie heißt die elektronische Krankschreibung kurz? Drei Buchstaben.", "eAU", "—", "Die Praxis schickt sie direkt an die Kasse."]
+      - ["Wie heißt das Geld von der Kasse, wenn Ihr Kind krank ist?", "Kinderkrankengeld", "—", "Für Kinder unter 12 Jahren."]
+      - ["Welcher Arzt schreibt die Bescheinigung, wenn Ihr kleiner Sohn krank ist?", "Kinderarzt", "Kinderärztin", "Die braucht man für das Geld von der Kasse."]
+      - ["Zu welchem Arzt gehen Sie nach einem Unfall bei der Arbeit?", "Durchgangsarzt", "D-Arzt, Durchgangsärztin", "Die Unfallversicherung zahlt."]
+    - - ["Seit Januar ist Milan 9 Wochen krank, immer am Rücken. Wie viele Wochen zahlt die Kasse?", "3", "drei", "9 minus 6."]
+      - ["Olha ist 12 Wochen krank, immer am Knie. Wie viele Wochen zahlt die Kasse?", "6", "sechs", "12 minus 6."]
+      - ["Jamal ist 10 Wochen krank, immer am Bein. Wie viele Wochen zahlt die Kasse?", "4", "vier", "10 minus 6."]
+      - ["Pilar ist 7 Wochen krank, immer am Arm. Wie viele Wochen zahlt die Kasse?", "1", "—", "7 minus 6."]
+      - ["Emre ist 14 Wochen krank, immer am Fuß. Wie viele Wochen zahlt die Kasse?", "8", "acht", "14 minus 6."]
+    - - ["Sie haben 14 Tage Urlaub geplant und sind 3 davon krank, mit Attest. Wie viele Urlaubstage sind weg?", "11", "elf", "14 minus 3."]
+      - ["Sie haben 10 Tage Urlaub geplant und sind 4 davon krank, mit Attest. Wie viele Urlaubstage sind weg?", "6", "sechs", "10 minus 4."]
+      - ["Sie haben 12 Tage Urlaub geplant und sind 5 davon krank, mit Attest. Wie viele Urlaubstage sind weg?", "7", "sieben", "12 minus 5."]
+      - ["Sie haben 15 Tage Urlaub geplant und sind 2 davon krank, mit Attest. Wie viele Urlaubstage sind weg?", "13", "dreizehn", "15 minus 2."]
+      - ["Sie haben 10 Tage Urlaub geplant und sind 5 davon krank, ohne Attest. Wie viele Urlaubstage sind weg?", "10", "zehn", "Ohne Attest zählen alle Tage als Urlaub."]
+    - - ["Was wünscht man einem kranken Menschen? „Gute …“", "Besserung", "—", "„Gesundheit!“ sagt man beim Niesen."]
+      - ["Sie feiern mit Fieber auf einer Party. Welchen Brief kann die Firma schicken?", "Abmahnung", "—", "Sie dürfen die Heilung nicht verzögern."]
+      - ["In welchem Jahr hat die elektronische Krankschreibung begonnen?", "2023", "—", "Seitdem bringen Sie der Firma keinen Zettel mehr."]
+      - ["Bis zu welchem Geburtstag vom Kind gibt es normalerweise Geld von der Kasse? Bis zum …", "12.", "zwölften", "Für Kinder unter 12 Jahren."]
+      - ["In welchem Papier kann stehen: Krankschreibung ab dem 1. Tag?", "Arbeitsvertrag", "Vertrag", "Schauen Sie dort nach."]

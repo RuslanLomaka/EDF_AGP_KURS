@@ -1,0 +1,181 @@
+# Worksheet and test of the lesson "Abmahnung"; format: CLAUDE.md, "Worksheets and tests".
+blatt:
+  titel: "Gelbe Karte im Stadion"
+  auftakt: "Heute ist das große Finale, aber im Team läuft viel schief. Finden Sie das **Lösungswort**."
+  wissen:
+    - ["Eine Abmahnung ist eine Warnung.", ja]
+    - ["Nach einer Abmahnung ist mein Job sofort weg.", nein]
+    - ["Ich muss eine Abmahnung unterschreiben.", nein]
+    - ["Ich darf meine eigene Sicht aufschreiben.", ja]
+    - ["Vor der Kündigung braucht es immer drei Abmahnungen.", nein]
+    - ["Für eine Grippe darf es keine Abmahnung geben.", ja]
+    - ["Nach einem Jahr wird jede Abmahnung gelöscht.", nein]
+    - ["Ich darf meine Personalakte ansehen.", ja]
+  rechnen:
+    titel: "Wie viele Minuten?"
+    beispiel: {person: wummer, text: "Beginn um 9:00 Uhr, sie kommt um 9:25 Uhr. Zu spät: **25 Minuten**.", leiste: ["9:00 Uhr", "bis", "9:25 Uhr", "=", "25 Minuten"]}
+    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    plaetze:
+      - person: jerome
+        text: "Beginn und Ankunft: **{}**. Zu spät: ____"
+        varianten:
+          - ["7:45 Uhr und 8:20 Uhr", "35 Minuten", "75 Minuten", "25 Minuten"]
+          - ["6:50 Uhr und 7:30 Uhr", "40 Minuten", "80 Minuten", "20 Minuten"]
+          - ["8:40 Uhr und 9:35 Uhr", "55 Minuten", "95 Minuten", "5 Minuten"]
+          - ["5:55 Uhr und 6:40 Uhr", "45 Minuten", "85 Minuten", "15 Minuten"]
+          - ["9:30 Uhr und 10:20 Uhr", "50 Minuten", "90 Minuten", "10 Minuten"]
+      - person: thuy
+        text: "Dreimal zu spät: **{}** Minuten. Zusammen: ____"
+        tipp: "Tipp: Rechnen Sie alles zusammen."
+        varianten:
+          - ["12, 20 und 30", "62 Minuten", "50 Minuten", "32 Minuten"]
+          - ["18, 25 und 40", "83 Minuten", "65 Minuten", "43 Minuten"]
+          - ["11, 15 und 45", "71 Minuten", "60 Minuten", "26 Minuten"]
+          - ["14, 30 und 35", "79 Minuten", "66 Minuten", "44 Minuten"]
+          - ["17, 20 und 50", "87 Minuten", "70 Minuten", "37 Minuten"]
+      - person: ikenna
+        text: "30 Minuten Pause, aber er war weg von **{}**. Zu lang: ____"
+        varianten:
+          - ["12:10 bis 12:58 Uhr", "18 Minuten", "48 Minuten", "28 Minuten"]
+          - ["12:15 bis 13:07 Uhr", "22 Minuten", "52 Minuten", "12 Minuten"]
+          - ["11:50 bis 12:36 Uhr", "16 Minuten", "46 Minuten", "36 Minuten"]
+          - ["13:05 bis 13:59 Uhr", "24 Minuten", "54 Minuten", "14 Minuten"]
+          - ["11:40 bis 12:29 Uhr", "19 Minuten", "49 Minuten", "29 Minuten"]
+  wahl:
+    titel: "Welche Karte passt?"
+    anleitung: "Gelb heißt Abmahnung. Rot heißt: Eine Kündigung ist möglich. Kreuzen Sie an."
+    optionen: ["keine Karte", "Gelb", "Rot"]
+    plaetze:
+      - person: ottmar
+        varianten:
+          - {text: "Er hat Fieber und meldet sich vor der Arbeit krank.", richtig: 0, warum: "Krankheit ist kein Fehler."}
+          - {text: "Er arbeitet zum ersten Mal ohne Schutzhelm, obwohl es Vorschrift ist.", richtig: 1, warum: "Er missachtet Sicherheitsregeln."}
+          - {text: "Er nimmt 2.000 Euro aus der Kasse mit nach Hause.", richtig: 2, warum: "Diebstahl ist sehr schwer, auch ohne Abmahnung."}
+          - {text: "Er macht seine Pause, obwohl viel zu tun ist.", richtig: 0, warum: "Die Pause ist sein gutes Recht."}
+          - {text: "Er bleibt zum ersten Mal einen Tag weg und sagt nichts.", richtig: 1, warum: "Das ist unentschuldigtes Fehlen."}
+      - person: sevda
+        varianten:
+          - {text: "Letzten Monat Abmahnung: zu spät. Heute kommt sie wieder ohne Grund zu spät.", richtig: 2, warum: "Der gleiche Fehler nach der Abmahnung."}
+          - {text: "Letzten Monat Abmahnung: zu spät. Heute surft sie verbotenerweise privat.", richtig: 1, warum: "Ein ganz anderer Fehler, also erst wieder Gelb."}
+          - {text: "Sie macht nach der Arbeit im Verein Musik.", richtig: 0, warum: "Das ist ihre freie Zeit."}
+          - {text: "Sie schlägt einen Kollegen mit der Pfanne.", richtig: 2, warum: "Gewalt ist sehr schwer, auch ohne Abmahnung."}
+          - {text: "Sie kommt zum vierten Mal zu spät. Bisher hat man nur mit ihr geredet.", richtig: 1, warum: "Vor der Kündigung kommt meistens die Abmahnung."}
+      - person: mirjana
+        varianten:
+          - {text: "Sie ist krank, meldet sich aber drei Tage nicht. Das ist das erste Mal.", richtig: 1, warum: "Nicht die Krankheit ist der Fehler, sondern das Schweigen."}
+          - {text: "Sie hat Urlaub. Die Firma hat ihn zugesagt.", richtig: 0, warum: "Sie darf fehlen."}
+          - {text: "Abmahnung im Mai: ohne Schutzschuhe. Im Juni arbeitet sie wieder ohne.", richtig: 2, warum: "Ein ähnlicher Fehler nach der Abmahnung."}
+          - {text: "Die Firma hat das private Surfen verboten. Sie macht es zum ersten Mal.", richtig: 1, warum: "Sie bricht eine Regel."}
+          - {text: "Sie fragt nach ihrem Lohn. Er ist nicht gekommen.", richtig: 0, warum: "Den Lohn darf man verlangen."}
+  suche:
+    - ["Sie schreiben Ihre eigene Sicht auf. Wie heißt der Text?", reaktion, GEGENDARSTELLUNG]
+    - ["In dieser Mappe sammelt die Firma alle Papiere über Sie.", reaktion, PERSONALAKTE]
+    - ["Die rote Karte ist die …", was, KÜNDIGUNG]
+    - ["Wie heißt der wichtigste der drei Teile?", funktionen, WARNFUNKTION]
+    - ["Was fehlt manchen auf dem Kopf, obwohl es Vorschrift ist?", gruende, SCHUTZHELM]
+    - ["Dafür gibt es keine Abmahnung, denn man kann sie nicht steuern.", gruende, KRANKHEIT]
+    - ["Der neue Fehler ist ähnlich wie der alte. Wie nennt man das?", kuendigung, EINSCHLÄGIG]
+    - ["Wer oft zu spät kommt, hat ein Problem mit …", gruende, UNPÜNKTLICHKEIT]
+    - ["Man nimmt weg, was der Firma gehört. Das ist sehr schwer.", gruende, DIEBSTAHL]
+    - ["Er kann Sie beraten und beim Ansehen der Akte begleiten.", reaktion, BETRIEBSRAT]
+    - ["Tuncay hat nicht gefehlt. Er hatte an diesem Tag …", reaktion, URLAUB]
+  woerter: [BRATWURST, FLUTLICHT, NOTIZBUCH, HANDSCHUH, BALLJUNGE]
+  spiel: "Anpfiff!"
+  spickzettel:
+    - ["Eine Abmahnung ist wie die", "gelbe", "Karte"]
+    - ["Sie braucht:", 3, "Teile"]
+    - ["Rot geht meistens erst beim", "ähnlichen", "Fehler"]
+    - ["Meine Sicht kommt in die", "Personalakte", ""]
+    - ["Ohne neue Fehler verliert sie Kraft nach 2 bis", 3, "Jahren"]
+raetsel:
+  - ["Er pfeift und zeigt Karten.", SCHIRI]
+  - ["22 Leute spielen damit.", BALL]
+  - ["Der Ball fliegt hinein.", TOR]
+  - ["Farbe der ersten Karte", GELB]
+  - ["Farbe der zweiten Karte", ROT]
+  - ["Es steht im Umschlag.", BRIEF]
+  - ["Tag, Monat und Jahr", DATUM]
+  - ["Er fährt viele Menschen durch die Stadt.", BUS]
+  - ["Er schützt den Kopf.", HELM]
+  - ["Zeit zum Ausruhen", PAUSE]
+  - ["Man macht ihn, und dann lernt man daraus.", FEHLER]
+  - ["Mehrere Menschen arbeiten zusammen.", TEAM]
+test:
+  abc:
+    - - ["In der Abmahnung steht nur: „Sie sind oft unpünktlich.“ Was fehlt?", "Datum und Uhrzeit", "ein Foto von Ihnen", "der Lohn", "Der Fehler muss genau beschrieben sein."]
+      - ["„Am 4. Mai kamen Sie um 8:40 Uhr statt um 8:00 Uhr.“ Was fehlt in diesem Brief noch?", "die Warnung", "die Uhrzeit", "der Tag", "Es fehlt: Beim nächsten Mal droht die Kündigung."]
+      - ["Welcher Satz ist genau genug für eine Abmahnung?", "„Am 2. Juni kamen Sie um 9 Uhr statt um 8 Uhr.“", "„Sie kommen fast immer zu spät zur Arbeit, das wissen Sie.“", "„Ihre Arbeit gefällt mir in letzter Zeit gar nicht mehr.“", "Datum, Uhrzeit und Fehler stehen darin."]
+      - ["Welcher Satz ist die Warnung?", "„Beim nächsten Mal kündigen wir.“", "„Sie kamen um 9 Uhr.“", "„Wir finden das nicht schön.“", "Man muss wissen, was passieren kann."]
+      - ["Der Chef schreibt: „So geht das nicht weiter!“ Mehr steht nicht im Brief. Was ist das?", "nur Kritik", "eine richtige Abmahnung", "eine Kündigung", "Der genaue Fehler und die Warnung fehlen."]
+    - - ["Paolo hat eine Abmahnung wegen Verspätung. Jetzt macht er schlechte Arbeit. Reicht das für die rote Karte?", "Nein, das ist ein anderer Fehler.", "Ja, ein Fehler ist ein Fehler.", "Ja, nach einer Woche.", "Der neue Fehler muss ähnlich sein."]
+      - ["Ewa hat eine Abmahnung wegen Verspätung. Sie kommt wieder zu spät. Was kann passieren?", "Sie verliert vielleicht den Job.", "Sie bekommt automatisch weniger Lohn.", "Es passiert sicher nichts.", "Der Fehler ist der gleiche."]
+      - ["Am Montag gab es für einen Fehler die Abmahnung. Am Dienstag will der Chef für denselben Fehler kündigen. Geht das?", "In der Regel nicht.", "Ja, das geht immer sofort.", "Ja, mit zwei Briefen.", "Es muss etwas Neues passieren."]
+      - ["Wie viele Abmahnungen braucht es vor der Kündigung mindestens, meistens?", "eine", "drei", "fünf", "Drei ist ein Irrtum."]
+      - ["Ein Kollege schlägt den Chef. Es gab noch nie eine Abmahnung. Was gilt?", "Er kann sofort gehen müssen.", "Er bekommt zuerst drei Abmahnungen.", "Er hat drei Versuche.", "Bei Gewalt geht es auch ohne Abmahnung."]
+    - - ["Sie bekommen eine Abmahnung. Was machen Sie zuerst?", "ruhig bleiben und lesen", "am gleichen Tag kündigen", "den Brief wegwerfen", "Prüfen Sie Datum, Uhrzeit und Vorwurf."]
+      - ["Die Firma möchte eine Unterschrift. Was können Sie dazuschreiben?", "„Empfang bestätigt.“", "„Ich bin an allem schuld.“", "„Ich kündige.“", "Und: „Inhaltlich nicht anerkannt.“"]
+      - ["Der Vorwurf stimmt. Was hilft am meisten?", "den Fehler nicht wiederholen", "den Brief schnell verstecken", "ein paar Tage fehlen", "Die Abmahnung ist eine Chance."]
+      - ["Die Abmahnung ist völlig falsch. Was können Sie verlangen?", "Sie kommt aus der Akte.", "Der Chef verliert seine Stelle.", "Sie bekommen Urlaub.", "Notfalls mit einer Klage."]
+      - ["Wer kann Sie nach einer Abmahnung gut beraten?", "die Gewerkschaft", "die Krankenkasse", "das Finanzamt", "Oder der Betriebsrat."]
+    - - ["Wofür kann es eine Abmahnung geben?", "Man fehlt und sagt nichts.", "Man hat zwei Wochen lang Grippe.", "Man macht Pause.", "Man kann das selbst steuern."]
+      - ["Wofür darf es keine Abmahnung geben?", "für eine Erkältung", "für Arbeiten ohne Helm", "für verbotenes Surfen", "Krankheit kann man nicht steuern."]
+      - ["Eine Kollegin ist krankgeschrieben und tanzt nachts mit Fieber im Club. Was ist möglich?", "eine Abmahnung", "mehr Lohn", "gar nichts", "Das Verhalten ist der Fehler, nicht die Krankheit."]
+      - ["Die Chefin sagt: „In der Liste ist noch ein Fehler.“ Was ist das?", "normale Kritik", "eine Abmahnung", "eine Kündigung", "Es gibt keine Warnung."]
+      - ["Der Lohn kommt nicht. Wer darf hier wen abmahnen?", "Sie die Firma", "die Firma Sie", "die Bank den Chef", "Die Karte gibt es auch andersherum."]
+    - - ["Wie lange gilt eine Abmahnung?", "Es gibt keine feste Frist.", "genau ein Jahr und einen Tag", "genau sechs Monate", "Das Gesetz nennt keine Zeit."]
+      - ["Vier Jahre lang kein neuer Fehler. Was ist mit der alten Abmahnung?", "Sie warnt oft nicht mehr.", "Sie zählt jetzt sogar doppelt.", "Sie wird zur Kündigung.", "Nach etwa 2 bis 3 Jahren verliert sie oft ihre Kraft."]
+      - ["Verschwindet eine alte Abmahnung von allein aus der Akte?", "nein", "ja, nach zwei Jahren", "ja, an Neujahr", "Man muss es verlangen."]
+      - ["Sie sind erst zwei Monate in der Firma. Was gilt meistens?", "Kündigen geht ohne Abmahnung.", "Kündigen geht gar nicht.", "Es braucht drei Abmahnungen.", "In den ersten 6 Monaten gilt das Kündigungsschutzgesetz nicht."]
+      - ["Was ist das Ziel einer Abmahnung?", "Sie bekommen eine Chance.", "Sie bekommen weniger Geld.", "Sie bekommen mehr Arbeit als vorher.", "Verhalten ändern, Job behalten."]
+    - - ["Der Bus fällt aus. Was machen Sie?", "sofort in der Firma anrufen", "erst am Abend etwas sagen", "wieder nach Hause gehen", "Bescheid sagen ist das Wichtigste."]
+      - ["Sie sollen am 9. Juni gefehlt haben. Da hatten Sie Urlaub. Was legen Sie zu Ihrer Antwort?", "die Zusage für den Urlaub", "ein Foto vom Strand", "Ihren Mietvertrag", "Ein Beweis hilft."]
+      - ["Die Uhrzeit in der Abmahnung ist falsch. Was machen Sie?", "die Firma schriftlich informieren", "die Zahl selbst ändern", "eine Stunde früher gehen", "Schreiben Sie auf, was richtig ist."]
+      - ["Der Brief macht Ihnen Angst. Was ist heute nicht klug?", "gleich selbst kündigen", "eine Nacht schlafen", "eine Beratung anrufen", "Ihr Job ist noch da."]
+      - ["Eine Firma ermahnt Sie nur mündlich, aber genau und mit Warnung. Was gilt?", "Auch das kann zählen.", "Das zählt nie.", "Das ist verboten.", "Eine Abmahnung muss nicht auf Papier sein."]
+  janein:
+    - - ["Müssen Sie eine Abmahnung unterschreiben?", nein, "Sie müssen nicht."]
+      - ["Dürfen Sie Ihre Akte in der Firma ansehen?", ja, "Das ist Ihr Recht."]
+      - ["Darf jemand vom Betriebsrat mitkommen, wenn Sie Ihre Akte ansehen?", ja, "Ein Mitglied darf Sie begleiten."]
+      - ["Muss die Firma Ihre schriftliche Antwort in die Akte legen, wenn Sie es verlangen?", ja, "Dann liest man beide Seiten."]
+      - ["Sie sagen nichts gegen die Abmahnung. Haben Sie damit alles verloren?", nein, "Man kann sie auch später noch angreifen."]
+    - - ["Ist mit der Abmahnung Ihr Vertrag zu Ende?", nein, "Ihr Job ist noch da."]
+      - ["Bekommt man wegen einer Abmahnung automatisch weniger Lohn?", nein, "Sie ist nur eine Warnung."]
+      - ["Eine kleine Firma mit 4 Leuten: Geht eine Kündigung mit Frist dort meistens auch ohne Abmahnung?", ja, "Dort gilt das Kündigungsschutzgesetz nicht."]
+      - ["Ist eine Abmahnung schlimmer als eine Kündigung?", nein, "Gelb kommt vor Rot."]
+      - ["Kann ein Diebstahl den Job kosten, auch ohne Abmahnung?", ja, "Er ist ein sehr schwerer Verstoß."]
+    - - ["Der Chef verbietet privates Surfen. Kann es dafür Gelb geben?", ja, "Wenn man es trotzdem macht."]
+      - ["Ihr Kind hat Geburtstag. Dürfen Sie einfach ohne Bescheid zu Hause bleiben?", nein, "Das ist unentschuldigtes Fehlen."]
+      - ["Sie nehmen Ihre erlaubte Pause. Darf es dafür Gelb geben?", nein, "Die Pause ist Ihr Recht."]
+      - ["Sie sind krank, sagen aber nicht Bescheid. Kann es dafür Gelb geben?", ja, "Das fehlende Bescheidsagen ist der Fehler."]
+      - ["Sie sind langsam, weil Sie neu sind. Ist der Satz „zu langsam“ genau genug für eine Abmahnung?", nein, "Er beschreibt keinen genauen Fehler."]
+    - - ["Im Brief steht nichts von einer Kündigung. Ist die Abmahnung dann meistens gültig?", nein, "Alle drei Teile müssen da sein."]
+      - ["Der Brief nennt einen falschen Tag. Lohnt es sich, das zu prüfen?", ja, "Dann ist die Abmahnung oft unwirksam."]
+      - ["Steht im Gesetz, dass eine Abmahnung nach 2 Jahren gelöscht wird?", nein, "Eine feste Frist gibt es nicht."]
+      - ["Kommt eine Klage gegen eine falsche Abmahnung infrage?", ja, "Notfalls ja, vorher beraten lassen."]
+      - ["Ist es manchmal klug, mit dem Angriff auf die Abmahnung zu warten?", ja, "Das sagt Ihnen eine Beratung."]
+  wort:
+    - - ["Beginn um 7:30 Uhr, Ankunft um 8:10 Uhr. Wie viele Minuten zu spät?", "40", "—", "Von 7:30 bis 8:10 Uhr."]
+      - ["Beginn um 6:45 Uhr, Ankunft um 7:20 Uhr. Wie viele Minuten zu spät?", "35", "—", "Von 6:45 bis 7:20 Uhr."]
+      - ["Beginn um 8:50 Uhr, Ankunft um 9:15 Uhr. Wie viele Minuten zu spät?", "25", "—", "Von 8:50 bis 9:15 Uhr."]
+      - ["Beginn um 9:40 Uhr, Ankunft um 10:35 Uhr. Wie viele Minuten zu spät?", "55", "—", "Von 9:40 bis 10:35 Uhr."]
+      - ["Beginn um 5:30 Uhr, Ankunft um 6:15 Uhr. Wie viele Minuten zu spät?", "45", "—", "Von 5:30 bis 6:15 Uhr."]
+    - - ["Wie viele Aufgaben hat eine Abmahnung?", "3", "—", "Beschreiben, kritisieren, warnen."]
+      - ["Welche Farbe hat die Karte für die Abmahnung?", "gelb", "Gelb", "Wie im Sport."]
+      - ["Welche Farbe hat die Karte für die Kündigung?", "rot", "Rot", "Dann ist das Spiel aus."]
+      - ["In den ersten … Monaten gilt das Kündigungsschutzgesetz nicht. Welche Zahl fehlt?", "6", "sechs", "Danach braucht der Chef in größeren Firmen einen Grund."]
+      - ["Mit welchem Sport vergleicht man die Abmahnung?", "Fußball", "—", "Wegen der Karten."]
+    - - ["Wie heißt der Text, in dem Sie Ihre eigene Sicht erklären?", "Gegendarstellung", "—", "Er kommt in die Akte."]
+      - ["Wie heißt die Mappe mit allen Papieren über Sie in der Firma?", "Personalakte", "—", "Sie dürfen sie ansehen."]
+      - ["Eine falsche Abmahnung soll weg, aber die Firma sagt Nein. Was können Sie beim Gericht einreichen?", "Klage", "—", "Lassen Sie sich vorher beraten."]
+      - ["Wie heißt das Wort für: Der neue Fehler ist ähnlich wie der alte?", "einschlägig", "—", "Nur dann passt die alte Abmahnung."]
+      - ["Welche Funktion sagt: „Beim nächsten Mal ist Schluss“?", "Warnfunktion", "—", "Sie ist die wichtigste."]
+    - - ["Beginn um 7:00 Uhr, Ankunft um 7:50 Uhr. So steht es im Brief. Wirklich waren Sie um 7:20 Uhr da. Um wie viele Minuten ist der Brief falsch?", "30", "—", "7:50 minus 7:20 Uhr."]
+      - ["Beginn um 8:00 Uhr, Ankunft um 8:45 Uhr. So steht es im Brief. Wirklich waren Sie um 8:15 Uhr da. Um wie viele Minuten ist der Brief falsch?", "30", "—", "8:45 minus 8:15 Uhr."]
+      - ["Beginn um 6:00 Uhr, Ankunft um 6:55 Uhr. So steht es im Brief. Wirklich waren Sie um 6:05 Uhr da. Um wie viele Minuten ist der Brief falsch?", "50", "—", "6:55 minus 6:05 Uhr."]
+      - ["Beginn um 9:00 Uhr, Ankunft um 9:40 Uhr. So steht es im Brief. Wirklich waren Sie um 9:25 Uhr da. Um wie viele Minuten ist der Brief falsch?", "15", "—", "9:40 minus 9:25 Uhr."]
+      - ["Beginn um 5:00 Uhr, Ankunft um 5:35 Uhr. So steht es im Brief. Wirklich waren Sie um 5:15 Uhr da. Um wie viele Minuten ist der Brief falsch?", "20", "—", "5:35 minus 5:15 Uhr."]
+    - - ["Bescheid sagen: Womit geht es am schnellsten?", "Telefon", "Anruf, Handy", "Rufen Sie sofort an."]
+      - ["Welcher Schutz gehört auf der Baustelle auf den Kopf?", "Schutzhelm", "Helm", "Ohne ihn droht Gelb."]
+      - ["Wie heißt das: Man bleibt weg und sagt niemandem etwas? Unentschuldigtes …", "Fehlen", "—", "Ein typischer Grund für Gelb."]
+      - ["Wer schreibt eine Abmahnung meistens: Arbeitgeber oder Arbeitnehmer?", "Arbeitgeber", "—", "Andersherum geht es aber auch."]
+      - ["Ein anderes Wort für Abmahnung ist … (Sie sagt: Achtung, sonst passiert etwas!)", "Warnung", "—", "Sie ist noch nicht das Ende."]

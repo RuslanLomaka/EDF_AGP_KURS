@@ -12,7 +12,7 @@ For `site/content/artikel/lebenslauf-verbessern.md` and its English version `leb
 
 | German | English | Pages | Purpose |
 |---|---|---|---|
-| `mein-karriereprofil.pdf` | `career-profile-en.pdf` | 2 | the document behind the CV for the learner's AI assistant (no name, no address) |
+| `mein-karriereprofil.pdf` | `career-profile-en.pdf` | 2 | the document behind the CV for the learner's AI assistant |
 | `meine-erfolge.pdf` | `achievements-en.pdf` | 1 | Task A: from duty to achievement |
 | `anzeigen-check.pdf` | `advert-check-en.pdf` | 1 | Task B: must, nice to have, proof, keywords |
 

@@ -201,7 +201,7 @@
           "correct": true
         },
         {
-          "text": "Name, address, phone and date of birth, so the letter is complete",
+          "text": "The adverts of all the companies you want to apply to",
           "correct": false
         },
         {
@@ -209,7 +209,7 @@
           "correct": false
         }
       ],
-      "explanation": "The assistant does not need your contact details. You add them yourself at the end, in your own document.",
+      "explanation": "The profile describes you. You give the assistant the advert separately each time.",
       "sources": [
         {
           "title": "Google: skills in Gemini",

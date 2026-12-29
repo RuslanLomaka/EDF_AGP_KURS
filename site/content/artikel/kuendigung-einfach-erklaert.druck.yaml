@@ -1,0 +1,181 @@
+# Worksheet and test of the lesson "Kündigung einfach erklärt"; format: CLAUDE.md, "Worksheets and tests".
+blatt:
+  titel: "Post vom eiligen Direktor"
+  auftakt: "Im Hotel bekommen alle eine Kündigung. Prüfen Sie die Briefe und finden Sie das **Lösungswort**."
+  wissen:
+    - ["Der Chef ruft: „Sie sind gefeuert!“ Dann ist mein Vertrag zu Ende.", nein]
+    - ["Eine Kündigung per WhatsApp ist ungültig.", ja]
+    - ["Nach der Kündigung arbeite ich meistens noch weiter.", ja]
+    - ["Je länger ich da bin, desto länger ist die Frist vom Chef.", ja]
+    - ["Einen Aufhebungsvertrag muss ich sofort unterschreiben.", nein]
+    - ["In der Probezeit ist die Frist kürzer.", ja]
+    - ["Wer krank ist, kann keine Kündigung bekommen.", nein]
+    - ["Vor Gericht brauche ich sofort eine Anwältin.", nein]
+  rechnen:
+    titel: "Wann ist der letzte Arbeitstag?"
+    beispiel: {person: tilda, text: "Seit 3 Jahren im Hotel: 1 Monat zum Monatsende. Brief am 12. April, letzter Tag: **31. Mai**.", leiste: ["12. April", "+ 1 Monat", "12. Mai", "Monatsende", "31. Mai"]}
+    anleitung: "Der Direktor kündigt. Suchen Sie das Datum. Schreiben Sie den Buchstaben in das Kästchen."
+    plaetze:
+      - person: henning
+        text: "Seit 3 Jahren da (Frist: 1 Monat). Der Brief kommt am **{}**. Letzter Tag: ____"
+        varianten:
+          - ["10. Februar", "31. März", "28. Februar", "10. März"]
+          - ["7. Januar", "28. Februar", "31. Januar", "7. Februar"]
+          - ["20. Februar", "31. März", "28. Februar", "20. März"]
+          - ["4. März", "30. April", "31. März", "4. April"]
+          - ["15. Januar", "28. Februar", "31. Januar", "15. Februar"]
+      - person: wen
+        text: "Seit 9 Jahren da (Frist: 3 Monate). Der Brief kommt am **{}**. Letzter Tag: ____"
+        tipp: "Tipp: Erst 3 Monate zählen, dann bis zum Ende des Monats gehen."
+        varianten:
+          - ["5. Februar", "31. Mai", "5. Mai", "30. Juni"]
+          - ["18. März", "30. Juni", "18. Juni", "31. Juli"]
+          - ["12. April", "31. Juli", "12. Juli", "31. August"]
+          - ["25. Februar", "31. Mai", "25. Mai", "30. Juni"]
+          - ["9. März", "30. Juni", "9. Juni", "31. Juli"]
+      - person: dunja
+        text: "Seit 11 Jahren da (Frist: 4 Monate). Der Brief kommt am **{}**. Letzter Tag: ____"
+        varianten:
+          - ["6. Mai", "30. September", "6. September", "31. Oktober"]
+          - ["14. Juni", "31. Oktober", "14. Oktober", "30. November"]
+          - ["3. Juli", "30. November", "3. November", "31. Dezember"]
+          - ["22. August", "31. Dezember", "22. Dezember", "30. Dezember"]
+          - ["27. Mai", "30. September", "27. September", "31. Oktober"]
+  wahl:
+    titel: "Ist dieser Brief in Ordnung?"
+    anleitung: "Prüfen Sie Form und Frist. Kreuzen Sie an."
+    optionen: ["falsche Form", "Frist zu kurz", "in Ordnung"]
+    plaetze:
+      - person: zeynep
+        varianten:
+          - {text: "Kündigung per E-Mail, die Frist stimmt.", richtig: 0, warum: "Sie muss auf Papier sein, mit Unterschrift."}
+          - {text: "Seit 6 Jahren da. Brief mit Unterschrift, Frist: 2 Wochen.", richtig: 1, warum: "Ab 5 Jahren sind es 2 Monate zum Monatsende."}
+          - {text: "Im 2. Monat der Probezeit. Brief mit Unterschrift, Frist: 2 Wochen.", richtig: 2, warum: "In der Probezeit reichen 2 Wochen."}
+          - {text: "Brief auf Papier, aber ohne Unterschrift.", richtig: 0, warum: "Die Unterschrift mit der Hand fehlt."}
+          - {text: "Seit 3 Jahren da. Brief mit Unterschrift, Frist: 1 Woche.", richtig: 1, warum: "Ab 2 Jahren ist es 1 Monat zum Monatsende."}
+      - person: radek
+        varianten:
+          - {text: "Seit 1 Jahr da. Brief mit Unterschrift, 4 Wochen zum Monatsende.", richtig: 2, warum: "Unter 2 Jahren: 4 Wochen zum 15. oder zum Monatsende."}
+          - {text: "Der Direktor schickt ein Foto vom Brief auf das Handy.", richtig: 0, warum: "Ein Foto ist kein Papier mit Unterschrift."}
+          - {text: "Seit 1 Jahr da. Brief mit Unterschrift, Frist: 5 Tage.", richtig: 1, warum: "Es sind 4 Wochen."}
+          - {text: "Seit 2 Jahren da. Brief mit Unterschrift, 1 Monat zum Monatsende.", richtig: 2, warum: "Ab 2 Jahren: genau diese Frist."}
+          - {text: "Der Direktor sagt am Telefon: „Sie müssen gehen.“", richtig: 0, warum: "Mündlich gilt eine Kündigung nicht."}
+      - person: asha
+        varianten:
+          - {text: "Seit 10 Jahren da. Brief mit Unterschrift, Frist: 1 Monat zum Monatsende.", richtig: 1, warum: "Ab 10 Jahren sind es 4 Monate."}
+          - {text: "Seit 5 Jahren da. Brief mit Unterschrift, 2 Monate zum Monatsende.", richtig: 2, warum: "Ab 5 Jahren: genau diese Frist."}
+          - {text: "Der Direktor schreibt eine SMS mit Datum und Grund.", richtig: 0, warum: "Eine SMS ist ungültig."}
+          - {text: "Seit 8 Jahren da. Brief mit Unterschrift, 3 Monate zum Monatsende.", richtig: 2, warum: "Ab 8 Jahren: genau diese Frist."}
+          - {text: "Seit 15 Jahren da. Brief mit Unterschrift, Frist: 3 Monate zum Monatsende.", richtig: 1, warum: "Ab 15 Jahren sind es 6 Monate."}
+  suche:
+    - ["Sie wollen sich wehren. Wohin gehen Sie innerhalb von 3 Wochen?", achtung, ARBEITSGERICHT]
+    - ["Wer oft zu spät kommt, bekommt meistens zuerst …", gruende, ABMAHNUNG]
+    - ["Beide Seiten beenden den Vertrag zusammen. Wie heißt das Papier?", achtung, AUFHEBUNGSVERTRAG]
+    - ["In dieser ersten Zeit im Job ist die Frist nur 2 Wochen.", fristen, PROBEZEIT]
+    - ["Welches Amt muss oft zustimmen, wenn ein Mensch schwerbehindert ist?", besonderer-schutz, INTEGRATIONSAMT]
+    - ["Wen muss die Firma vor jeder Kündigung anhören, wenn es ihn gibt?", gruende, BETRIEBSRAT]
+    - ["Jemand nimmt in der Firma Geld weg. Dafür gibt es die Kündigung sofort.", arten, DIEBSTAHL]
+    - ["Sie kündigen selbst ohne guten Grund: 12 Wochen kein Geld. Wie heißt das?", achtung, SPERRZEIT]
+    - ["Damit sagt man vor Gericht: Diese Kündigung ist falsch.", achtung, KLAGE]
+    - ["Wie heißt die Zeit zwischen dem Brief und dem letzten Arbeitstag?", fristen, KÜNDIGUNGSFRIST]
+  woerter: [BADEWANNE, FAHRKARTE, POSTKARTE, KROKODILE, MEERBLICK]
+  spiel: "Der eilige Direktor"
+  spickzettel:
+    - ["Agentur für Arbeit: in", 3, "Tagen melden"]
+    - ["Klage beim Gericht: in", 3, "Wochen"]
+    - ["Probezeit, Frist:", 2, "Wochen"]
+    - ["Ab 2 Jahren kündigt der Chef mit", 1, "Monat"]
+    - ["Ab 5 Jahren kündigt der Chef mit", 2, "Monaten"]
+    - ["Ich kündige selbst:", 4, "Wochen Frist"]
+raetsel:
+  - ["Man schreibt ihn und steckt ihn in einen Umschlag.", BRIEF]
+  - ["Darauf schreibt man.", PAPIER]
+  - ["Er leitet die Firma.", CHEF]
+  - ["Tag, Monat und Jahr", DATUM]
+  - ["Geld für die Arbeit", LOHN]
+  - ["Hier wohnen Gäste.", HOTEL]
+  - ["Er kocht das Essen.", KOCH]
+  - ["Ein anderes Wort für Arbeit", STELLE]
+  - ["Der erste Monat im Jahr", JANUAR]
+  - ["Der Monat nach dem Juni", JULI]
+  - ["7 Tage", WOCHE]
+  - ["Sie hilft, wenn man viele Fragen hat.", BERATUNG]
+test:
+  abc:
+    - - ["Bora ist seit 3 Jahren in der Firma. Die Kündigung vom Chef kommt am 8. Mai. Wann ist der letzte Arbeitstag?", "30. Juni", "31. Mai", "8. Juni", "1 Monat zum Monatsende."]
+      - ["Hanna ist seit 4 Jahren in der Firma. Die Kündigung vom Chef kommt am 17. Juni. Wann ist der letzte Arbeitstag?", "31. Juli", "30. Juni", "17. Juli", "1 Monat zum Monatsende."]
+      - ["Mateo ist seit 2 Jahren in der Firma. Die Kündigung vom Chef kommt am 3. September. Wann ist der letzte Arbeitstag?", "31. Oktober", "30. September", "3. Oktober", "1 Monat zum Monatsende."]
+      - ["Selam ist seit 6 Jahren in der Firma. Die Kündigung vom Chef kommt am 11. Januar. Wann ist der letzte Arbeitstag?", "31. März", "11. März", "28. Februar", "2 Monate zum Monatsende."]
+      - ["Vlad ist seit 7 Jahren in der Firma. Die Kündigung vom Chef kommt am 24. August. Wann ist der letzte Arbeitstag?", "31. Oktober", "24. Oktober", "30. September", "2 Monate zum Monatsende."]
+    - - ["Sie bekommen heute eine Kündigung. In 6 Wochen ist der Job zu Ende. Bis wann melden Sie sich bei der Agentur für Arbeit?", "in 3 Tagen", "in 3 Wochen", "am letzten Arbeitstag", "Der Job endet in weniger als 3 Monaten: 3 Tage."]
+      - ["Ihr Job endet in 7 Monaten. Wann melden Sie sich spätestens arbeitsuchend?", "3 Monate vorher", "3 Tage vorher", "am letzten Tag", "Spätestens 3 Monate vor dem Ende."]
+      - ["Sie melden sich zu spät bei der Agentur für Arbeit. Was passiert?", "1 Woche kein Geld", "12 Wochen kein Geld", "gar nichts", "Eine Woche lang gibt es kein Arbeitslosengeld."]
+      - ["Sie haben sich arbeitsuchend gemeldet. Was machen Sie am ersten Tag ohne Job?", "arbeitslos melden", "nichts mehr", "beim Gericht anrufen", "Das sind zwei verschiedene Meldungen."]
+      - ["Der Brief liegt am 2. Mai im Briefkasten. Sie öffnen ihn am 6. Mai. Ab wann zählt die Frist?", "ab dem 2. Mai", "ab dem 6. Mai", "ab dem 1. Juni", "Es zählt, wann der Brief ankommt."]
+    - - ["Eine Abteilung schließt, die Firma braucht die Stelle nicht mehr. Welcher Grund ist das?", "betriebsbedingt", "verhaltensbedingt", "personenbedingt", "Der Grund liegt in der Firma."]
+      - ["Jemand kommt trotz Warnung immer wieder zu spät. Welcher Grund ist das?", "verhaltensbedingt", "personenbedingt", "betriebsbedingt", "Die Person bricht Regeln."]
+      - ["Ein Fahrer kann wegen der Augen nie mehr fahren. Welcher Grund ist das?", "personenbedingt", "verhaltensbedingt", "betriebsbedingt", "Er kann die Arbeit auf Dauer nicht mehr machen."]
+      - ["Es gibt lange keine Aufträge mehr. Zwei Leute müssen gehen. Welcher Grund ist das?", "betriebsbedingt", "personenbedingt", "verhaltensbedingt", "Der Grund liegt in der Firma."]
+      - ["Eine Kollegin beleidigt immer wieder Kunden, trotz Warnung. Welcher Grund ist das?", "verhaltensbedingt", "betriebsbedingt", "personenbedingt", "Die Person bricht Regeln."]
+    - - ["Die Chefin legt einen Aufhebungsvertrag auf den Tisch: „Bitte gleich unterschreiben!“ Was sagen Sie?", "„Ich lasse das prüfen.“", "„Natürlich, sofort.“", "„Schreiben Sie eine SMS.“", "Nichts sofort unterschreiben."]
+      - ["Sie finden Ihren Job schlecht und möchten kündigen. Was machen Sie am besten zuerst?", "eine neue Stelle suchen", "nicht mehr zur Arbeit gehen", "den Chef anschreien", "Sonst gibt es vielleicht 12 Wochen kein Arbeitslosengeld."]
+      - ["Sie kündigen selbst. Wie geben Sie den Brief am besten ab?", "persönlich, mit Bestätigung", "als Foto auf das Handy", "per E-Mail an alle", "Papier, Unterschrift und ein Beweis."]
+      - ["Sie glauben, die Kündigung ist falsch. Was machen Sie?", "in 3 Wochen klagen", "ein Jahr warten", "nur mit Kollegen reden", "Danach gilt sie meistens als gültig."]
+      - ["Der Chef schreit: „Raus, Sie sind entlassen!“ Einen Brief gibt es nicht. Was machen Sie?", "am nächsten Tag kommen", "zu Hause bleiben", "den Vertrag wegwerfen", "Der Vertrag läuft weiter. Sagen Sie, dass Sie arbeiten möchten."]
+    - - ["Welche Person ist besonders vor einer Kündigung geschützt?", "eine schwangere Köchin", "ein neuer Fahrer", "eine Kollegin mit Hund", "Schwangere haben besonderen Schutz."]
+      - ["Wer ist besonders geschützt?", "ein Vater in Elternzeit", "ein Mann mit zwei Jobs", "eine Frau mit 40 Jahren", "In Elternzeit geht es nur in Ausnahmen."]
+      - ["Die Firma will einem schwerbehinderten Mitarbeiter kündigen. Was braucht sie oft vorher?", "ein Ja vom Amt", "ein Ja vom Arzt", "ein Ja von den Kollegen", "Das Integrationsamt muss oft zustimmen."]
+      - ["Eine Auszubildende hat die Probezeit geschafft. Was gilt?", "Sie ist gut geschützt.", "Die Frist ist 2 Tage.", "Sie darf nie gehen.", "Die normale Kündigung mit Frist geht dann nicht mehr."]
+      - ["Was heißt „besonderer Schutz“?", "Die Hürden sind hoch.", "Kündigen geht nie.", "Man bekommt mehr Lohn.", "Es gibt Ausnahmen, aber strenge Regeln."]
+    - - ["Wofür kann man die Kündigung ohne Frist bekommen?", "Diebstahl in der Firma", "einmal zu spät kommen", "eine Grippe", "Es braucht einen wichtigen Grund."]
+      - ["Die Firma zahlt seit Monaten keinen Lohn. Was dürfen Sie vielleicht?", "sofort kündigen", "den Computer verkaufen", "den Chef ersetzen", "Auch das kann ein wichtiger Grund sein."]
+      - ["Der Chef erfährt heute von einem Diebstahl. Wie lange hat er Zeit für die Kündigung ohne Frist?", "2 Wochen", "2 Tage", "2 Monate", "Innerhalb von 2 Wochen."]
+      - ["Sie bekommen die normale Kündigung mit Frist. Was passiert bis zum Ende der Frist?", "Arbeit und Lohn wie immer", "Arbeit ohne Lohn", "der Vertrag ist schon weg", "Der Vertrag läuft bis zum Ende der Frist."]
+      - ["Schlägerei in der Küche: Der Chef will den Kollegen heute noch loswerden. Welche Kündigung ist das?", "die außerordentliche", "die normale mit Frist", "die mündliche", "Gewalt ist ein wichtiger Grund."]
+  janein:
+    - - ["Die Kündigung kommt per E-Mail. Ist sie gültig?", nein, "Sie muss auf Papier sein, mit Unterschrift."]
+      - ["Der Brief ist auf Papier und mit der Hand unterschrieben. Stimmt die Form?", ja, "Genau so muss es sein."]
+      - ["Unter dem Brief steht nur der gedruckte Name. Reicht das?", nein, "Es braucht eine Unterschrift mit der Hand."]
+      - ["Die Kündigung kommt als Sprachnachricht. Ist sie gültig?", nein, "Nur Papier mit Unterschrift zählt."]
+      - ["Sie waren im Urlaub, der Brief lag schon im Briefkasten. Läuft die Frist trotzdem?", ja, "Es zählt, wann er ankommt."]
+    - - ["Sie sind im 3. Monat der Probezeit. Kann der Chef mit 2 Wochen Frist kündigen?", ja, "In der Probezeit reichen 2 Wochen."]
+      - ["Sie haben einen Minijob. Gelten auch für Sie Fristen?", ja, "Auch in Teilzeit und im Minijob."]
+      - ["Sie sind seit 12 Jahren da und kündigen selbst. Ist Ihre Frist nach dem Gesetz 5 Monate?", nein, "Für Sie gelten meistens 4 Wochen."]
+      - ["Darf im Vertrag für Sie eine längere Frist stehen als für den Chef?", nein, "Das ist nicht erlaubt."]
+      - ["Kann im Arbeitsvertrag eine andere Frist stehen als in der Tabelle?", ja, "Auch im Tarifvertrag."]
+    - - ["Im Haus gibt es einen Betriebsrat. Muss der Chef ihn vor der Kündigung anhören?", ja, "Vor jeder Kündigung."]
+      - ["Der Chef nennt einen Grund. Ist die Kündigung damit sicher gültig?", nein, "Auch Form und Frist müssen stimmen."]
+      - ["Firma mit 50 Leuten, Sie sind seit 3 Jahren da. Braucht der Chef einen erlaubten Grund?", ja, "Mehr als 10 Leute und länger als 6 Monate da."]
+      - ["Kleine Firma mit 5 Leuten: Braucht der Chef immer einen dieser Gründe?", nein, "Die Fristen gelten trotzdem."]
+      - ["Einmal 10 Minuten zu spät: Reicht das für eine Kündigung ohne Frist?", nein, "Die Hürde ist hoch."]
+    - - ["Sie sind krank. Kann trotzdem eine Kündigung kommen?", ja, "Krankheit schützt nicht davor."]
+      - ["Nach 5 Wochen möchten Sie gegen die Kündigung klagen. Ist das normalerweise noch rechtzeitig?", nein, "Sie haben 3 Wochen."]
+      - ["Hilft das Gericht, die Klage aufzuschreiben?", ja, "Das macht die Rechtsantragstelle."]
+      - ["Sie unterschreiben einen Aufhebungsvertrag. Ist Klagen danach leicht?", nein, "Es ist dann schwer."]
+      - ["Sie kündigen selbst ohne wichtigen Grund. Bekommen Sie sofort Arbeitslosengeld?", nein, "Oft bis zu 12 Wochen nicht."]
+  wort:
+    - - ["Wie viele Wochen haben Sie Zeit für eine Klage?", "3", "drei", "Ab dem Tag, an dem der Brief ankommt."]
+      - ["Wie viele Wochen Frist gibt es in der Probezeit?", "2", "zwei", "Für beide Seiten."]
+      - ["Sie kündigen selbst. Wie viele Wochen Frist sind normal?", "4", "vier", "Zum 15. oder zum Monatsende."]
+      - ["Wie viele Monate kann die Probezeit höchstens dauern?", "6", "sechs", "Danach gelten die normalen Fristen."]
+      - ["Sie kündigen selbst ohne wichtigen Grund. Wie viele Wochen gibt es vielleicht kein Arbeitslosengeld?", "12", "zwölf", "Das ist die Sperrzeit."]
+    - - ["Seit 9 Jahren da, der Chef kündigt. Wie viele Monate ist die Frist?", "3", "drei", "Ab 8 Jahren: 3 Monate."]
+      - ["Seit 11 Jahren da, der Chef kündigt. Wie viele Monate ist die Frist?", "4", "vier", "Ab 10 Jahren: 4 Monate."]
+      - ["Seit 13 Jahren da, der Chef kündigt. Wie viele Monate ist die Frist?", "5", "fünf", "Ab 12 Jahren: 5 Monate."]
+      - ["Seit 17 Jahren da, der Chef kündigt. Wie viele Monate ist die Frist?", "6", "sechs", "Ab 15 Jahren: 6 Monate."]
+      - ["Seit 22 Jahren da, der Chef kündigt. Wie viele Monate ist die Frist?", "7", "sieben", "Ab 20 Jahren: 7 Monate."]
+    - - ["Was muss mit der Hand unter der Kündigung stehen?", "Unterschrift", "—", "Sonst ist sie ungültig."]
+      - ["Wie heißt die Zeit zwischen dem Brief und dem letzten Arbeitstag?", "Kündigungsfrist", "—", "In dieser Zeit gibt es Lohn."]
+      - ["Wie nennt man eine Kündigung, die sofort gilt?", "fristlos", "—", "Man braucht einen wichtigen Grund."]
+      - ["Wie nennt man die normale Kündigung mit Frist?", "ordentlich", "ordentliche", "Sie arbeiten bis zum Ende der Frist."]
+      - ["Welches Papier beendet den Job, wenn beide Seiten Ja sagen?", "Aufhebungsvertrag", "—", "Erst prüfen lassen, dann unterschreiben."]
+    - - ["Vor welchem Gericht klagen Sie gegen eine Kündigung?", "Arbeitsgericht", "—", "Innerhalb von 3 Wochen."]
+      - ["Wie heißt die letzte Warnung vor der Kündigung?", "Abmahnung", "—", "Wichtig bei Problemen mit dem Verhalten."]
+      - ["Das Team wählt ihn, und er wird vor jeder Kündigung gefragt. Wie heißt er?", "Betriebsrat", "—", "Nicht jede Firma hat einen."]
+      - ["Wie heißt das Geld von der Agentur für Arbeit, wenn man keinen Job hat?", "Arbeitslosengeld", "—", "Dafür muss man sich rechtzeitig melden."]
+      - ["Wie heißt die Zeit, in der Sie nach eigener Kündigung kein Geld bekommen?", "Sperrzeit", "—", "Bis zu 12 Wochen."]
+    - - ["Der Brief kommt am 9. Oktober. Sie sind seit 5 Jahren da, der Chef kündigt. In welchem Monat ist der letzte Arbeitstag?", "Dezember", "—", "2 Monate zum Monatsende: 31. Dezember."]
+      - ["Der Brief kommt am 4. Februar. Sie sind seit 2 Jahren da, der Chef kündigt. In welchem Monat ist der letzte Arbeitstag?", "März", "—", "1 Monat zum Monatsende: 31. März."]
+      - ["Der Brief kommt am 13. April. Sie sind seit 8 Jahren da, der Chef kündigt. In welchem Monat ist der letzte Arbeitstag?", "Juli", "—", "3 Monate zum Monatsende: 31. Juli."]
+      - ["Der Brief kommt am 21. März. Sie sind seit 6 Jahren da, der Chef kündigt. In welchem Monat ist der letzte Arbeitstag?", "Mai", "—", "2 Monate zum Monatsende: 31. Mai."]
+      - ["Der Brief kommt am 16. Juli. Sie sind seit 10 Jahren da, der Chef kündigt. In welchem Monat ist der letzte Arbeitstag?", "November", "—", "4 Monate zum Monatsende: 30. November."]

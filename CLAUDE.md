@@ -69,7 +69,7 @@ deploy/                       compose.yaml + nginx.conf for the web server on th
 
 New lessons follow it from the start; older ones are brought up to it one by one. The date is `STANDARD` in `build.py`. A
 lesson that meets the standard says so with `standard: "2026-12-22"` in its front matter; the build then checks the
-countable parts (marked ✓) and prints how many lessons are done and which is next (in programme order).
+countable parts (marked ✓) and prints how many lessons are done, which is next (in programme order) and the coverage of games, quizzes, help languages and worksheets.
 **When the owner asks for something that every lesson should have:** add it here, change the date here and in `build.py`,
 and raise the example lesson first. All others are then due again by themselves.
 
@@ -85,7 +85,9 @@ and raise the example lesson first. All others are then due again by themselves.
    - every prompt gives level (B1), role or situation, and says what the answer should look like; the AI should admit when it
      does not know something ("Erfinde nichts");
    - name no single AI as the only choice; copying shows links to several;
-   - a warning box: which personal data stays out, and what to check outside the AI (addresses, deadlines, laws);
+   - a warning box: which personal data stays out, and what to check outside the AI (addresses, deadlines, laws). **Exception:** `lebenslauf-verbessern`
+     (German and English) works with the learner's own CV; by the owner's wish one line at the top says "own data, own responsibility", public adverts go
+     in complete, and nothing repeats a warning;
    - the last box names real help without AI (offices, advice centres, associations) with checked links.
 3. **Links ✓:** wherever a text touches the topic of another lesson, a natural sentence leads there ("Mehr dazu in der
    Lektion […]"), at least two; and one or two other lessons get a sentence with a link to this one.
@@ -99,6 +101,7 @@ and raise the example lesson first. All others are then due again by themselves.
 8. **Navigation ✓:** numbered sections (`abschnittsnummern: true`; step lessons have them always).
 9. **Quiz ✓:** about 10 questions, wrong answers that real people believe.
 10. **Printouts** where people write or cut something: PDF, forms also as a Google Docs copy.
+11. **Worksheets and test** to print (see "Worksheets and tests"). The build does not demand them yet; it lists the lessons without one.
 
 Keep what is good: raising a lesson adds and improves, it does not drop facts, sections, anchors (`{#ids}`) or links others
 use.
@@ -488,8 +491,8 @@ How it is written: a ` ```abenteuer ` block holds one line,
 - Simple English. The CV itself stays German: samples and example lines are German (`{lang=de}`, `::: muster`) with the English meaning; the glossary explains German words in English.
 - The labels of the site come from `site/englisch.yaml` (build and `assets/englisch.js`, which translates what other scripts write). `browser.cjs` reports every German label it sees on the English page.
 
-**Worksheets and tests** (`<slug>.druck.yaml` next to an article with a game; so far `arbeitszeit-und-pausen`, a trial: the owner tries it in class
-before other lessons get one). The teacher view links to `/artikel/<slug>/teacher/druck/`: the teacher says how many people are there and prints
+**Worksheets and tests** (`<slug>.druck.yaml` next to a lesson with a game; also next to a step lesson; the owner wants one for every
+lesson). The teacher view links to `…/<slug>/teacher/druck/`: the teacher says how many people are there and prints
 **one document**; the solutions stand on the same page and look like the answer strip.
 - **Made in advance:** the build mixes ten fixed versions; worksheet 3 belongs to test 3 ("Variante 3"). The browser only picks as many as needed (person 11 gets
   number 1 again). Nothing is made on the server, nothing is stored or sent.
@@ -504,7 +507,9 @@ before other lessons get one). The teacher view links to `/artikel/<slug>/teache
 - **Content file:** `blatt` (`wissen`, `rechnen`, `wahl`, `suche`, `woerter`, `spickzettel`), `raetsel` (at least 12 words) and `test`: `abc` (6 places),
   `janein` (4), `wort` (5), with 5 questions per place that ask for the same skill. People are ids from the game. Take new cases, not the
   questions of the online quiz. The comments in the example explain each list.
-- **The build stops** when two tests of 1–5 or 6–10 would share a question, a question gives away another answer, the right answer is
+  `rechnen` need not be numbers: any short result fits ("8 Tage", "Amt für Ausbildung"), different for the three people of a version. `balken` and `zahl` are optional.
+- **While writing:** `.venv/bin/python site/tests/druck_entwurf.py <file>` checks a draft in seconds and names the word answers that other questions give away.
+- **The build stops** when two tests of 1–5 or 6–10 would share a question, a question gives away another answer, a word answer is longer than 19 letters, the right answer is
   too often the longest, the letters do not give the word, or a word is not in the game or in its section. `test_druck.py` works out the numbers of a lesson
   again (add a class for each lesson with numbers), `browser.cjs` prints and looks for pages that are too full.
 - The solutions are hidden like the rest of the teacher view, not secret: for practice, not for graded exams.

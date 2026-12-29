@@ -58,7 +58,7 @@ class Mischen(unittest.TestCase):
         schlecht = copy.deepcopy(d)
         for p in schlecht["test"]["janein"]:  # every question gives away a word
             for f in p:
-                f[0] += " " + " ".join(x[1] for x in schlecht["test"]["wort"][0])
+                f[0] += " " + " ".join(x[1] for platz in schlecht["test"]["wort"] for x in platz)
         with self.assertRaisesRegex(druck.Fehler, "gives away"):
             druck.tests(schlecht)
         schlecht = copy.deepcopy(d)
@@ -106,6 +106,113 @@ class Arbeitszeit(unittest.TestCase):
             self.assertEqual(uhr(m[2]) - int(m[1]) - int(m[3]) / 60, float(f[1].replace(",", ".")), f[0])
         for f in t["wort"][4]:
             self.assertEqual((uhr(f[0]) - 11) % 24, uhr(f[1]), f[0])
+
+
+class Krank(unittest.TestCase):
+    """"Krank im Job": the firm pays 6 weeks, days of illness with a certificate are no leave, more than 3 days need a certificate."""
+    def setUp(self):
+        self.d = druck.lese(SITE / "content" / "artikel" / "krank-im-job.druck.yaml")
+
+    def test_numbers(self):
+        wochen, urlaub, tage = (p["varianten"] for p in self.d["blatt"]["rechnen"]["plaetze"])
+        for a, b, *_ in wochen:
+            self.assertEqual(int(a) - 6, int(b.split()[0]))
+        for a, b, *_ in urlaub:
+            self.assertEqual(10 - int(a), int(b.split()[0]))
+        woche = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"]
+        for a, b, *_ in tage:
+            von, bis = (woche.index(x) for x in re.findall(r"\w+tag|Mittwoch", a))
+            self.assertEqual((bis - von) % 7 + 1, int(b.split()[0]), a)
+        t = self.d["test"]
+        for f in t["abc"][1][:3]:  # the fourth day of illness is the last chance
+            seit = re.search(r"seit (\w+) krank", f[0])[1]
+            self.assertEqual(woche[(woche.index(seit) + 3) % 7], f[1].split()[-1], f[0])
+        for f in t["wort"][2]:
+            self.assertEqual(int(re.search(r"(\d+) Wochen krank", f[0])[1]) - 6, int(f[1]), f[0])
+        for f in t["wort"][3]:
+            alle, krank = (int(x) for x in re.findall(r"\d+", f[0]))
+            self.assertEqual(alle - (krank if "mit Attest" in f[0] else 0), int(f[1]), f[0])
+
+
+class Brutto(unittest.TestCase):
+    """"Brutto und Netto": every sum worked out again."""
+    def setUp(self):
+        self.d = druck.lese(SITE / "content" / "artikel" / "brutto-und-netto.druck.yaml")
+
+    def test_numbers(self):
+        z = lambda s: [int(x.replace(".", "")) for x in re.findall(r"\d[\d.]*", s.rstrip("."))]
+        minus, jahr, woche = (p["varianten"] for p in self.d["blatt"]["rechnen"]["plaetze"])
+        for a, b, *_ in minus:
+            self.assertEqual(z(a)[0] - z(a)[1], z(b)[0], a)
+        for a, b, *_ in jahr:
+            self.assertEqual(z(a)[0], 12 * z(b)[0], a)
+        for a, b, *_ in woche:
+            self.assertEqual(z(a)[0] * 20, z(b)[0], a)
+        t = self.d["test"]
+        for f in t["abc"][0]:
+            self.assertEqual(z(f[0])[0] - z(f[0])[1], z(f[1])[0], f[0])
+        for f in t["abc"][1]:
+            self.assertEqual(z(f[0])[0], z(f[0])[1] * z(f[1])[0], f[0])
+        for f in t["wort"][0]:
+            self.assertEqual(z(f[0])[0] * z(f[0])[1], z(f[1])[0], f[0])
+        for f in t["wort"][4]:
+            self.assertEqual(z(f[0])[0] - z(f[0])[1], z(f[1])[0], f[0])
+
+
+class Kuendigung(unittest.TestCase):
+    """"Kündigung einfach erklärt": the last day of work after § 622 BGB (month by month, always to the end of a month)."""
+    MONATE = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"]
+    STUFEN = ((20, 7), (15, 6), (12, 5), (10, 4), (8, 3), (5, 2), (2, 1))
+
+    def setUp(self):
+        self.d = druck.lese(SITE / "content" / "artikel" / "kuendigung-einfach-erklaert.druck.yaml")
+
+    def frist(self, jahre):
+        return next(m for j, m in self.STUFEN if jahre >= j)
+
+    def ende(self, monat, jahre):
+        m = (self.MONATE.index(monat) + self.frist(jahre)) % 12
+        return f"{(31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31)[m]}. {self.MONATE[m]}"
+
+    def test_dates(self):
+        for p in self.d["blatt"]["rechnen"]["plaetze"]:
+            jahre, frist = (int(x) for x in re.findall(r"\d+", p["text"].replace("{}", ""))[:2])
+            self.assertEqual(self.frist(jahre), frist)
+            for a, b, *_ in p["varianten"]:
+                self.assertEqual(self.ende(a.split()[1], jahre), b, a)
+        t = self.d["test"]
+        for f in t["abc"][0]:
+            m = re.search(r"seit (\d+) Jahren .* am \d+\. (\w+)\.", f[0])
+            self.assertEqual(self.ende(m[2], int(m[1])), f[1], f[0])
+        for f in t["wort"][1]:
+            self.assertEqual(self.frist(int(re.search(r"\d+", f[0])[0])), int(f[1]), f[0])
+        for f in t["wort"][4]:
+            m = re.search(r"am \d+\. (\w+)\. .*seit (\d+) Jahren", f[0])
+            self.assertEqual(self.ende(m[1], int(m[2])).split()[1], f[1], f[0])
+
+
+class Abmahnung(unittest.TestCase):
+    """"Abmahnung": every number of minutes worked out again."""
+    def setUp(self):
+        self.d = druck.lese(SITE / "content" / "artikel" / "abmahnung.druck.yaml")
+
+    @staticmethod
+    def uhr(text):
+        return [int(h) * 60 + int(m) for h, m in re.findall(r"(\d+):(\d\d)", text)]
+
+    def test_minutes(self):
+        spaet, summe, pause = (p["varianten"] for p in self.d["blatt"]["rechnen"]["plaetze"])
+        zahl = lambda s: int(s.split()[0])
+        for a, b, *_ in spaet:
+            self.assertEqual(self.uhr(a)[1] - self.uhr(a)[0], zahl(b), a)
+        for a, b, *_ in summe:
+            self.assertEqual(sum(int(x) for x in re.findall(r"\d+", a)), zahl(b), a)
+        for a, b, *_ in pause:
+            self.assertEqual(self.uhr(a)[1] - self.uhr(a)[0] - 30, zahl(b), a)
+        for f in self.d["test"]["wort"][0]:
+            self.assertEqual(self.uhr(f[0])[1] - self.uhr(f[0])[0], int(f[1]), f[0])
+        for f in self.d["test"]["wort"][3]:
+            self.assertEqual(self.uhr(f[0])[1] - self.uhr(f[0])[2], int(f[1]), f[0])
 
 
 if __name__ == "__main__":

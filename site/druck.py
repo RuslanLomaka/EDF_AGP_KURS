@@ -89,6 +89,8 @@ def verraten(fragen):
 def tests(d):
     plaetze = [(art, list(p)) for art in ARTEN for p in d["test"][art]]
     grund = ""
+    lang = [f[1] for p in d["test"]["wort"] for f in p if len(f[1]) > 19]  # people write it by hand into a small box
+    muss(not lang, f"test, wort: too long for the box (at most 19 letters): {', '.join(lang)}")
     for versuch in range(20000):
         alle = []
         for v in range(ZAHL):
@@ -193,7 +195,7 @@ def blaetter(d):
             moeglich = [(f, a, w, w.index(c) + 1) for f, a, w in b["suche"] if c in w[:7] and all(w != s[2] for s in suche)]
             muss(moeglich, f"suche: no word has the letter {c} among its first 7 letters (solution word {wort})")
             suche.append(r.choice(moeglich))
-        aus.append({"wort": wort, "wissen": wissen, "rechnen": rechnen, "code": dict(sorted(code.items(), key=lambda x: minuten(x[0]))),
+        aus.append({"wort": wort, "wissen": wissen, "rechnen": rechnen, "code": dict(sorted(code.items(), key=lambda x: (minuten(x[0]), x[0].lower()))),
                     "wahl": wahl, "suche": suche})
         gelesen = {}
         for teil, zeichen in zip(KAESTCHEN, ([code[x] for x in richtig], [w["zeichen"][w["richtig"]] for w in wahl], [w[n - 1] for _, _, w, n in suche])):
@@ -241,7 +243,7 @@ def ankreuzen():
 
 def blatt_html(d, x, nr, l):
     b = d["blatt"]
-    name = lambda p: e(l["personen"][p].split()[0] if not l["personen"][p].startswith(("Frau ", "Herr ")) else l["personen"][p])
+    name = lambda p: e(re.match(r"(?:(?:Frau|Herr|Dr\.|Graf|Tante|Onkel|Dona|Käpt’n) )*\S+", l["personen"][p])[0])
     a1 = "<table>" + "".join(f'<tr><td>{e(t)}</td><td class="dr-ja">{ankreuzen()} ja</td><td class="dr-ja">{ankreuzen()} nein</td></tr>' for t, _ in x["wissen"]) + "</table>"
     r = b["rechnen"]
     bsp = r["beispiel"]
@@ -315,7 +317,7 @@ def test_html(fragen, rae, nr, l):
 def loesung_html(d, x, fragen, rae, nr, thema):
     b = d["blatt"]
     zeile = lambda n, t: f"<p><b>{n}</b> {t}</p>"
-    plaene = "".join(zeile(f"3, Zeile {i}:", f'{e(v.get("zahl", ""))} · {e(b["wahl"]["optionen"][v["richtig"]])}. {e(v["warum"])}') for i, v in enumerate(x["wahl"], 1))
+    plaene = "".join(zeile(f"3, Zeile {i}:", f'{e(v["zahl"]) + " · " if v.get("zahl") else ""}{e(b["wahl"]["optionen"][v["richtig"]])}. {e(v["warum"])}') for i, v in enumerate(x["wahl"], 1))
     gruende = "".join(f'<li>{e(f["frage"])} <b>{e(f["richtig"])}</b>. {e(f["warum"])}{" Auch richtig: " + e(f["auch"]) + "." if f.get("auch", "—") != "—" else ""}</li>' for f in fragen)
     return (f'<section class="dr-loesung" data-nr="{nr}"><h3>Variante {nr}: <span class="dr-gross">{x["wort"]}</span></h3>'
             f'<div class="dr-rollen">{streifen(fragen, nr, thema, True)}</div><p class="dr-grund" aria-live="polite">Tippen Sie auf eine Antwort: Dann sehen Sie die Frage und den Grund.</p>'

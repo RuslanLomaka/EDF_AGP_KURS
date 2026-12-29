@@ -89,11 +89,11 @@ const TEXTE = {
   de: {
     profil: {
       titel: 'Mein Karriereprofil', unter: 'Das Dokument für Ihren KI-Assistenten. Es gehört nur Ihnen.',
-      achtung: '<b>Nicht hineinschreiben:</b> Name, Adresse, Telefon, E-Mail, Geburtsdatum, Foto, echte Firmennamen, Krankheiten. Schreiben Sie „ein Hotel mit 80 Zimmern“.',
+      achtung: '<b>Nicht hinein:</b> Krankheiten und Geheimnisse Ihrer alten Firma. Tipp: Schreiben Sie zu jeder Firma, was für eine Firma das ist: „ein Hotel mit 80 Zimmern“.',
       stand: 'Stand (Datum):',
       teile: [
         ['1. Ziel', 'Welche Berufe? Welcher Ort? Wie viele Stunden? Ab wann? Was möchte ich nicht?', 3],
-        ['2. Stationen', 'Das Neueste zuerst: Monat/Jahr – Monat/Jahr, Beruf, Art der Firma', 6],
+        ['2. Stationen', 'Das Neueste zuerst: Monat/Jahr – Monat/Jahr, Beruf, Firma und Art der Firma', 6],
         ['3. Erfolge', 'Mindestens zehn Zeilen: Was? Wie viel? Und dann?', 10],
         ['4. Drei Geschichten', 'Ein Problem. Was habe ich getan? Wie ging es aus?', 8],
         ['5. Kenntnisse', 'Sprachen mit Niveau, Programme, Geräte, Führerschein, Scheine mit Datum', 4],
@@ -119,11 +119,11 @@ const TEXTE = {
   en: {
     profil: {
       titel: 'My career profile', unter: 'The document for your AI assistant. It belongs to you alone.',
-      achtung: '<b>Leave out:</b> name, address, phone, e-mail, date of birth, photo, real company names, illnesses. Write “a hotel with 80 rooms”.',
+      achtung: '<b>Leave out:</b> illnesses and secrets of your old company. Tip: For each company, say what kind of company it is: “a hotel with 80 rooms”.',
       stand: 'Last updated:',
       teile: [
         ['1. Goal', 'Which jobs? Where? How many hours? From when? What do I not want?', 3],
-        ['2. Jobs and courses', 'Newest first: month/year – month/year, job, kind of company', 6],
+        ['2. Jobs and courses', 'Newest first: month/year – month/year, job, company and kind of company', 6],
         ['3. Achievements', 'At least ten lines: What? How much? So what?', 10],
         ['4. Three stories', 'A problem. What did I do? How did it end?', 8],
         ['5. Skills', 'Languages with level, software, machines, driving licence, certificates with date', 4],

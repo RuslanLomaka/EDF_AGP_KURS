@@ -1,0 +1,178 @@
+# Worksheet and test of the lesson "Brutto und Netto"; format: CLAUDE.md, "Worksheets and tests".
+blatt:
+  titel: "Zahltag auf dem Piratenschiff"
+  auftakt: "Heute gibt es Geld! Rechnen Sie für das Team und finden Sie das **Lösungswort**."
+  wissen:
+    - ["Brutto ist mehr als netto.", ja]
+    - ["In der Anzeige steht meistens das Netto.", nein]
+    - ["Die Miete bezahle ich von meinem Netto.", ja]
+    - ["Die Firma zahlt auch Geld für meine Versicherung.", ja]
+    - ["Gleiches Brutto heißt immer gleiches Netto.", nein]
+    - ["Der Mindestlohn ist netto.", nein]
+    - ["Im zweiten Job ist die Lohnsteuer oft hoch.", ja]
+    - ["Kirchensteuer zahlen alle Menschen in Deutschland.", nein]
+  rechnen:
+    titel: "Rechnen Sie das Geld aus."
+    beispiel: {person: gesche, text: "Brutto 2.500 €, Abzüge 700 €. Netto: **1.800 €**.", leiste: ["2.500 €", "minus", "700 €", "=", "1.800 €"]}
+    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    plaetze:
+      - person: jonte
+        text: "Brutto **{}**. Netto: ____"
+        varianten:
+          - ["2.400 €, Abzüge 650 €", "1.750 €", "3.050 €", "1.850 €"]
+          - ["2.900 €, Abzüge 900 €", "2.000 €", "3.800 €", "2.100 €"]
+          - ["2.200 €, Abzüge 550 €", "1.650 €", "2.750 €", "1.750 €"]
+          - ["3.100 €, Abzüge 1.000 €", "2.100 €", "4.100 €", "2.200 €"]
+          - ["2.700 €, Abzüge 800 €", "1.900 €", "3.500 €", "2.000 €"]
+      - person: vroni
+        text: "Im Jahr **{}** brutto, 12 Gehälter. Im Monat: ____"
+        tipp: "Tipp: Teilen Sie durch 12."
+        varianten:
+          - ["30.000 €", "2.500 €", "3.000 €", "2.300 €"]
+          - ["36.000 €", "3.000 €", "3.600 €", "2.700 €"]
+          - ["28.800 €", "2.400 €", "2.880 €", "2.200 €"]
+          - ["33.600 €", "2.800 €", "3.360 €", "2.600 €"]
+          - ["38.400 €", "3.200 €", "3.840 €", "2.950 €"]
+      - person: zoltan
+        text: "**{}** pro Stunde, 20 Stunden pro Woche. Brutto in der Woche: ____"
+        varianten:
+          - ["15 €", "300 €", "600 €", "150 €"]
+          - ["16 €", "320 €", "640 €", "160 €"]
+          - ["17 €", "340 €", "680 €", "170 €"]
+          - ["18 €", "360 €", "720 €", "180 €"]
+          - ["19 €", "380 €", "760 €", "190 €"]
+  wahl:
+    titel: "Brutto, Netto oder Abzug?"
+    anleitung: "Wovon spricht die Person? Kreuzen Sie an."
+    optionen: ["Brutto", "Netto", "Abzug"]
+    plaetze:
+      - person: amadou
+        varianten:
+          - {text: "„Diese Zahl steht in meinem Arbeitsvertrag.“", richtig: 0, warum: "Im Vertrag steht das Brutto."}
+          - {text: "„So viel Geld ist heute auf mein Konto gekommen.“", richtig: 1, warum: "Auf das Konto kommt das Netto."}
+          - {text: "„Das geht jeden Monat an das Finanzamt.“", richtig: 2, warum: "Die Lohnsteuer wird abgezogen."}
+          - {text: "„Diesen Betrag nenne ich im Vorstellungsgespräch.“", richtig: 0, warum: "Den Gehaltswunsch nennt man brutto."}
+          - {text: "„Davon bezahle ich Miete und Essen.“", richtig: 1, warum: "Vom Netto lebt man."}
+      - person: estrela
+        varianten:
+          - {text: "„Mit diesem Geld kann ich machen, was ich will.“", richtig: 1, warum: "Über das Netto entscheiden Sie selbst."}
+          - {text: "„Davon bekomme ich später meine Rente.“", richtig: 2, warum: "Das ist der Beitrag zur Rentenversicherung."}
+          - {text: "„So steht es in der Stellenanzeige: 2.800 €.“", richtig: 0, warum: "In Anzeigen steht fast immer das Brutto."}
+          - {text: "„Ganz unten auf dem Lohnzettel steht: Auszahlung.“", richtig: 1, warum: "Die Auszahlung ist das Netto."}
+          - {text: "„Damit bin ich beim Arzt versichert.“", richtig: 2, warum: "Das ist der Beitrag zur Krankenversicherung."}
+      - person: leif
+        varianten:
+          - {text: "„Ganz oben auf dem Lohnzettel steht die größte Zahl.“", richtig: 0, warum: "Das ist das Gesamtbrutto."}
+          - {text: "„Ich bin in der Kirche. Darum fehlen ein paar Euro.“", richtig: 2, warum: "Das ist die Kirchensteuer."}
+          - {text: "„14,60 € pro Stunde, das ist der Mindestlohn 2027.“", richtig: 0, warum: "Der Mindestlohn ist brutto."}
+          - {text: "„Bei Klasse VI ist das besonders viel.“", richtig: 2, warum: "In Klasse VI ist die Lohnsteuer hoch."}
+          - {text: "„Das Geld ist da! Ich spare 100 Euro davon.“", richtig: 1, warum: "Sparen kann man nur vom Netto."}
+  suche:
+    - ["Wie heißt das Geld, das wirklich auf dem Konto ankommt?", netto, NETTOGEHALT]
+    - ["Nur Mitglieder einer Kirche bezahlen sie.", faktoren, KIRCHENSTEUER]
+    - ["Welche Versicherung bezahlt die Firma ganz allein?", abzuege, UNFALLVERSICHERUNG]
+    - ["Jede Krankenkasse nimmt einen eigenen. Wie heißt er?", faktoren, ZUSATZBEITRAG]
+    - ["Damit rechnet das Finanzamt am Ende des Jahres alles zusammen.", steuerklassen, STEUERERKLÄRUNG]
+    - ["Miete, Essen, Strom, Kleidung: Wie heißen diese Kosten?", netto, LEBENSHALTUNGSKOSTEN]
+    - ["Sie heiraten und möchten andere Steuerklassen. Bei welchem Amt?", steuerklassen, FINANZAMT]
+    - ["Davon bekommt man Geld im Alter. Wie heißt die Versicherung?", abzuege, RENTENVERSICHERUNG]
+  woerter: [KOKOSNUSS, STROHHALM, NUDELHOLZ, GOLDKISTE, MEERBLICK]
+  spiel: "Zahltag auf der Lustigen Lohntüte"
+  spickzettel:
+    - ["Netto: brutto minus alle", "Abzüge", ""]
+    - ["Mein Teil für die Versicherungen: rund", 21, "Prozent"]
+    - ["Jahr zu Monat: geteilt durch", 12, "Gehälter"]
+    - ["Zweiter Job: Steuerklasse", "VI", ""]
+    - ["Mindestlohn ab 1. Januar 2027:", "14,60", "Euro brutto"]
+raetsel:
+  - ["Dort liegt Ihr Geld.", KONTO]
+  - ["Man bezahlt sie jeden Monat für die Wohnung.", MIETE]
+  - ["Geld für den Staat", STEUER]
+  - ["Er gibt Ihnen Arbeit und Lohn.", CHEF]
+  - ["100 davon sind ein Euro.", CENT]
+  - ["Er hat 30 oder 31 Tage.", MONAT]
+  - ["Geld im Alter", RENTE]
+  - ["Hilfe für alte und kranke Menschen", PFLEGE]
+  - ["Man hat zwei Eltern und ist noch klein.", KIND]
+  - ["12 Monate", JAHR]
+  - ["Wer nicht verheiratet ist, ist …", LEDIG]
+  - ["Wer geheiratet hat, ist …", VERHEIRATET]
+test:
+  abc:
+    - - ["Brutto 2.600 €, Abzüge 750 €. Wie viel ist netto?", "1.850 €", "3.350 €", "1.950 €", "2.600 minus 750."]
+      - ["Brutto 3.000 €, Abzüge 950 €. Wie viel ist netto?", "2.050 €", "3.950 €", "2.150 €", "3.000 minus 950."]
+      - ["Brutto 2.300 €, Abzüge 600 €. Wie viel ist netto?", "1.700 €", "2.900 €", "1.800 €", "2.300 minus 600."]
+      - ["Brutto 2.800 €, Abzüge 850 €. Wie viel ist netto?", "1.950 €", "3.650 €", "2.050 €", "2.800 minus 850."]
+      - ["Brutto 3.200 €, Abzüge 1.050 €. Wie viel ist netto?", "2.150 €", "4.250 €", "2.250 €", "3.200 minus 1.050."]
+    - - ["In der Anzeige steht: 27.600 € im Jahr, 12 Gehälter. Wie viel brutto ist das im Monat?", "2.300 €", "2.760 €", "2.100 €", "27.600 geteilt durch 12."]
+      - ["In der Anzeige steht: 32.400 € im Jahr, 12 Gehälter. Wie viel brutto ist das im Monat?", "2.700 €", "3.240 €", "2.500 €", "32.400 geteilt durch 12."]
+      - ["In der Anzeige steht: 34.800 € im Jahr, 12 Gehälter. Wie viel brutto ist das im Monat?", "2.900 €", "3.480 €", "2.700 €", "34.800 geteilt durch 12."]
+      - ["In der Anzeige steht: 31.200 € im Jahr, 12 Gehälter. Wie viel brutto ist das im Monat?", "2.600 €", "3.120 €", "2.400 €", "31.200 geteilt durch 12."]
+      - ["In der Anzeige steht: 39.000 € im Jahr, 13 Gehälter. Wie viel brutto ist das pro Gehalt?", "3.000 €", "3.250 €", "3.900 €", "39.000 geteilt durch 13."]
+    - - ["Mira ist ledig und hat keine Kinder. Welche Steuerklasse hat sie?", "I", "III", "VI", "Klasse I ist für Alleinstehende."]
+      - ["Oleh lebt allein mit seiner Tochter. Welche Steuerklasse passt?", "II", "I", "IV", "Klasse II ist für Alleinerziehende."]
+      - ["Frau und Mann haben gerade geheiratet. Welche Klasse haben normalerweise beide?", "IV", "I", "V", "Nach der Hochzeit normalerweise beide IV."]
+      - ["Kenan hat schon einen Job und fängt einen zweiten an, keinen Minijob. Welche Klasse gilt dort?", "VI", "II", "IV", "Klasse VI ist für den zweiten Job."]
+      - ["Ein Ehepaar wählt III und V. Sie verdient viel mehr als er. Welche Klasse hat sie?", "III", "V", "IV", "Klasse III hat die Person mit dem höheren Einkommen."]
+    - - ["Auf der Abrechnung steht ein Abzug, den Sie nicht kennen. Was machen Sie?", "gleich nachfragen", "ein Jahr warten", "das Geld selbst abheben", "Nach oft nur 3 Monaten ist es zu spät."]
+      - ["Auf der Abrechnung fehlen 10 Überstunden. Was machen Sie zuerst?", "der Firma schreiben", "nicht mehr kommen", "bis Dezember warten", "Kurz und bald schreiben, es gibt oft eine Frist."]
+      - ["Was machen Sie mit alten Abrechnungen?", "alle aufheben", "nach 3 Monaten wegwerfen", "der Firma zurückgeben", "Man braucht sie für Wohnung, Ämter und Rente."]
+      - ["Auf der Abrechnung steht Kirchensteuer. Sie sind in keiner Kirche. Was tun Sie?", "die Firma fragen", "in die Kirche gehen", "einfach bezahlen", "Die Daten müssen stimmen."]
+      - ["Woran sehen Sie, ob das Brutto auf der Abrechnung stimmt?", "am Arbeitsvertrag", "am Konto", "an der Steuer-ID", "Dort steht das vereinbarte Brutto."]
+    - - ["Eine Firma verspricht: „4.000 € netto, sofort, für alle!“ Was denken Sie?", "Das ist verdächtig.", "Das ist sehr ehrlich.", "Das ist der Mindestlohn.", "Die Firma kennt Ihre Steuerklasse noch gar nicht."]
+      - ["Was sagen Sie im Vorstellungsgespräch zum Gehalt?", "die Zahl vor den Abzügen", "die Zahl nach den Abzügen", "die Miete und das Essen", "Den Gehaltswunsch nennt man brutto."]
+      - ["Zwei Jobs, gleiches Brutto. Mit welcher Zahl vergleichen Sie am besten?", "mit dem Geld auf dem Konto", "mit dem Lohn vom Chef", "mit dem Beitrag zur Rente", "Vergleichen Sie, was am Ende übrig bleibt."]
+      - ["Sie möchten wissen, was vom Lohn übrig bleibt. Was hilft im Internet?", "ein kostenloser Rechner", "ein Wörterbuch", "eine Wetterkarte", "Brutto-Netto-Rechner sind kostenlos."]
+      - ["In der Anzeige steht nur „2.900 €“. Was fragen Sie?", "„Ist das vor den Abzügen?“", "„Ist das in Euro?“", "„Ist das mit Kindergeld?“", "Fast immer ist es brutto, Nachfragen ist erlaubt."]
+    - - ["Wer bezahlt die Beiträge für Krankheit und Rente?", "beide Seiten", "nur die Firma", "nur Sie selbst", "Ungefähr jeder die Hälfte."]
+      - ["Sie sind verheiratet, Ihre Frau lebt in Kamerun. Welche Klasse haben Sie meistens?", "Klasse I", "Klasse III", "Klasse IV", "Außerhalb der EU: meistens Klasse I."]
+      - ["Was braucht die Firma am ersten Arbeitstag für die Steuer?", "Ihre Steuer-ID", "Ihren Mietvertrag", "Ihre alten Zeugnisse", "Und das Geburtsdatum."]
+      - ["Sie haben die Steuer-ID nicht gegeben. Was passiert mit dem Lohn?", "Der Abzug ist sehr hoch.", "Sie bekommen gar nichts.", "Es ändert sich nichts.", "Die Firma muss mit Klasse VI rechnen."]
+      - ["Warum kann das Netto im Januar ein bisschen anders sein?", "Beiträge ändern sich.", "Der Monat ist kürzer.", "Die Bank hat zu.", "Am 1. Januar können sich Beiträge und Steuern ändern."]
+  janein:
+    - - ["Sie zahlen Ihre private Haftpflicht selbst. Zieht die Firma sie ab?", nein, "Das bezahlen Sie vom Netto."]
+      - ["Bekommt man eine Abrechnung auch, wenn sie nur digital ist?", ja, "Papier oder digital, beides geht."]
+      - ["Muss die Firma jeden Monat eine neue Abrechnung schicken, auch wenn alles gleich bleibt?", nein, "Nur, wenn sich etwas geändert hat."]
+      - ["Zahlt die Firma für Sie noch mehr als Ihr Brutto?", ja, "Ihr Teil für die Versicherungen kommt dazu."]
+      - ["Zahlt man ohne Kinder ab 23 Jahren etwas mehr für die Pflege?", ja, "Es gibt einen kleinen Zuschlag."]
+    - - ["2.500 € brutto: Bleiben davon ungefähr 1.770 € übrig (Klasse I, keine Kinder)?", ja, "Rund 70 Prozent."]
+      - ["2.500 € brutto, Klasse I: Bekommen Sie 2.500 € auf das Konto?", nein, "Es gibt Abzüge."]
+      - ["Gehen für die Versicherungen ungefähr 21 Prozent vom Brutto weg?", ja, "Etwa ein Fünftel."]
+      - ["Kostet eine Person mit 2.500 € brutto die Firma genau 2.500 €?", nein, "Über 3.000 €, die Firma zahlt auch Beiträge."]
+      - ["Zahlt man mit mehr Lohn auch prozentual mehr Steuern?", ja, "Der Anteil steigt mit dem Einkommen."]
+    - - ["Ist die Kirchensteuer in Bayern und in Hamburg gleich hoch?", nein, "Bayern 8 Prozent, Hamburg 9 Prozent der Lohnsteuer."]
+      - ["Kann ein Wechsel der Krankenkasse ein bisschen mehr Geld bringen?", ja, "Der eigene Beitrag der Kassen ist verschieden."]
+      - ["Hat man nach der Hochzeit automatisch Klasse III und V?", nein, "Normalerweise beide IV, III und V beantragt man."]
+      - ["Kann die Firma Ihnen im Gespräch schon genau das Netto sagen?", nein, "Sie kennt Ihre Steuerklasse noch nicht."]
+      - ["Zahlen Eltern mit zwei kleinen Kindern weniger für die Pflege?", ja, "Ab dem zweiten Kind wird der Beitrag noch kleiner."]
+    - - ["Im Vertrag steht: Nach 3 Monaten kann man kein Geld mehr verlangen. Gibt es solche Fristen oft?", ja, "Darum sofort nachfragen."]
+      - ["Zweiter Job mit Klasse VI: Ist der hohe Abzug ein Fehler?", nein, "Am Ende des Jahres rechnet das Finanzamt alles zusammen."]
+      - ["Sie haben Klasse I und VI. Müssen Sie eine Steuererklärung machen?", ja, "Mit zwei Jobs ist sie Pflicht."]
+      - ["Braucht man für einen Minijob meistens Klasse VI?", nein, "Für Minijobs gibt es eigene Regeln."]
+      - ["Sie haben im Jahr zu viel Steuern bezahlt. Können Sie Geld zurückbekommen?", ja, "Mit der Steuererklärung."]
+  wort:
+    - - ["Sie verdienen 16 € pro Stunde und arbeiten 30 Stunden in der Woche. Wie viel Euro brutto sind das in der Woche?", "480", "—", "16 × 30."]
+      - ["Sie verdienen 15 € pro Stunde und arbeiten 40 Stunden in der Woche. Wie viel Euro brutto sind das in der Woche?", "600", "—", "15 × 40."]
+      - ["Sie verdienen 18 € pro Stunde und arbeiten 25 Stunden in der Woche. Wie viel Euro brutto sind das in der Woche?", "450", "—", "18 × 25."]
+      - ["Sie verdienen 17 € pro Stunde und arbeiten 10 Stunden in der Woche. Wie viel Euro brutto sind das in der Woche?", "170", "—", "17 × 10."]
+      - ["Sie verdienen 20 € pro Stunde und arbeiten 35 Stunden in der Woche. Wie viel Euro brutto sind das in der Woche?", "700", "—", "20 × 35."]
+    - - ["Wie viele Steuerklassen gibt es in Deutschland?", "6", "sechs", "I bis VI."]
+      - ["Wie viel Euro pro Stunde ist der Mindestlohn ab 1. Januar 2027?", "14,60", "—", "2026 waren es 13,90 €."]
+      - ["Wie oft im Jahr gibt es Lohn, wenn in der Anzeige „13 Gehälter“ steht?", "13", "dreizehn", "Zwölfmal normal und einmal extra."]
+      - ["Wie viel Prozent der Lohnsteuer ist die Kirchensteuer in Berlin?", "9", "neun, 9 %", "8 Prozent nur in Bayern und Baden-Württemberg."]
+      - ["Durch welche Zahl teilen Sie ein Jahresgehalt ohne Extra-Zahlung, damit Sie den Monat wissen?", "12", "zwölf", "12 Monate."]
+    - - ["Krankenversicherung: Wie heißt die Abkürzung auf der Abrechnung?", "KV", "—", "Arzt, Krankenhaus, Medikamente."]
+      - ["Rentenversicherung: Wie heißt die Abkürzung auf der Abrechnung?", "RV", "—", "Geld im Alter."]
+      - ["Pflegeversicherung: Wie heißt die Abkürzung auf der Abrechnung?", "PV", "—", "Hilfe, wenn man gepflegt werden muss."]
+      - ["Arbeitslosenversicherung: Wie heißt die Abkürzung auf der Abrechnung?", "AV", "—", "Geld, wenn man den Job verliert."]
+      - ["Unfall auf dem Weg zur Arbeit: Welche Versicherung hilft? Sie steht nicht auf der Abrechnung.", "Unfallversicherung", "—", "Die bezahlt die Firma allein."]
+    - - ["Nach der Hochzeit möchten Sie andere Steuerklassen. Bei welchem Amt?", "Finanzamt", "—", "Beide zusammen beantragen es dort."]
+      - ["Damit rechnen Sie nach dem Jahr alles ab und bekommen vielleicht Geld zurück. Wie heißt es?", "Steuererklärung", "Einkommensteuererklärung", "Mit Klasse I und VI ist sie Pflicht."]
+      - ["Welche Nummer braucht die neue Firma für die Steuer?", "Steuer-ID", "Steueridentifikationsnummer", "Sonst gilt Klasse VI."]
+      - ["Wie heißt der Zettel mit Brutto, Abzügen und Netto?", "Gehaltsabrechnung", "Lohnabrechnung, Lohnzettel", "Prüfen Sie ihn jeden Monat."]
+      - ["Welche Steuer geht jeden Monat von Ihrem Gehalt ab?", "Lohnsteuer", "—", "Sie geht an den Staat."]
+    - - ["Brutto 2.350 €, Netto 1.700 €. Wie viel Euro sind die Abzüge?", "650", "—", "2.350 minus 1.700."]
+      - ["Brutto 2.750 €, Netto 1.900 €. Wie viel Euro sind die Abzüge?", "850", "—", "2.750 minus 1.900."]
+      - ["Brutto 3.150 €, Netto 2.100 €. Wie viel Euro sind die Abzüge?", "1.050", "1050", "3.150 minus 2.100."]
+      - ["Brutto 2.050 €, Netto 1.550 €. Wie viel Euro sind die Abzüge?", "500", "—", "2.050 minus 1.550."]
+      - ["Brutto 2.950 €, Netto 2.000 €. Wie viel Euro sind die Abzüge?", "950", "—", "2.950 minus 2.000."]

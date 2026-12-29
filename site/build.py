@@ -2258,7 +2258,17 @@ def standard_stand(programm):
     seiten = [x for b in programm for x in seiten_von(b)]
     offen = [x for x in seiten if x["standard"] < STANDARD]
     return (f"standard {STANDARD}: {len(seiten) - len(offen)} of {len(seiten)} lessons"
-            + (f"; next: {offen[0]['path'].relative_to(CONTENT.parent.parent)}" if offen else ""))
+            + (f"; next: {offen[0]['path'].relative_to(CONTENT.parent.parent)}" if offen else "") + "\n" + abdeckung(seiten))
+
+
+def abdeckung(seiten):
+    """What the lessons have, in per cent, and which one gets a worksheet next (in programme order)."""
+    ohne = [x["slug"] for x in seiten if not druck_datei(x).is_file()]
+    da = [("game", lambda x: 'class="abenteuer"' in x["body"]), ("quiz", lambda x: x["quiz"]), ("help languages", lambda x: x["hilfe"]),
+          ("worksheets and tests", lambda x: x["slug"] not in ohne)]
+    zahlen = [(name, sum(bool(hat(x)) for x in seiten)) for name, hat in da]
+    return ("coverage: " + ", ".join(f"{name} {n} ({round(100 * n / len(seiten))} %)" for name, n in zahlen)
+            + (f"; no worksheet yet: {', '.join(ohne)}" if ohne else ""))
 
 
 def suchtext(plain):
@@ -2636,7 +2646,7 @@ def write_article(a, lehrer, serie, weiter):
     ordner = a["url"].strip("/")
     if lehrer:
         blatt = ""
-        if not en and (CONTENT / "artikel" / f"{a['slug']}.druck.yaml").is_file():
+        if not en and druck_datei(a).is_file():
             write_druck(a)
             blatt = f'{a["url"]}{LEHRER}/druck/'
         main = lehrer_banner(a["url"], inhalt.count('<div class="notiz">'), blatt) + "\n" + lehrer_links(notizen_anker(main))
@@ -2651,13 +2661,13 @@ def write_article(a, lehrer, serie, weiter):
 
 def write_druck(a):
     """/…/teacher/druck/: worksheets and tests to print, made in advance from <slug>.druck.yaml (druck.py). Only the teacher view links to it."""
-    path = CONTENT / "artikel" / f"{a['slug']}.druck.yaml"
+    path = druck_datei(a)
     spiel = path.with_name(f"{a['slug']}.abenteuer.yaml")
     if not spiel.is_file():
         fail(path, "the worksheet needs the game of the lesson (people, solution words)")
     text = spiel.read_text(encoding="utf-8")
     personen = {p["id"]: p for p in yaml.safe_load(text)["personen"]}
-    abschnitte = {hid: nr for nr, hid, _ in nummeriere(a["body"])[1]} if a["nummern"] else {}
+    abschnitte = {hid: nr for nr, hid, _ in nummeriere(a["body"])[1]} if a.get("nummern", True) else {}  # step lessons are always numbered
     try:
         d = druck.lese(path)
         flach = re.sub(r"[\s\u00ad]+", " ", text).lower()
@@ -2666,7 +2676,7 @@ def write_druck(a):
         for _, hid, w in d["blatt"]["suche"]:
             m = re.search(rf'<h2 id="{re.escape(hid)}">.*?(?=<h2 |$)', a["body"], re.S)
             druck.muss(m and w.lower() in re.sub(r"<[^>]+>|\u00ad", "", m.group(0)).lower(), f"suche: {w} does not stand in the section #{hid}")
-        main = druck.seite(d, {"titel": a["title"].split(":")[0], "bereich": a["programm"]["titel"], "adresse": f"https://{ADRESSE}{a['url']}",
+        main = druck.seite(d, {"titel": re.split(r": | – (?=.{25})", a["title"])[0], "bereich": a["programm"]["titel"], "adresse": f"https://{ADRESSE}{a['url']}",
                                "url": a["url"], "abschnitte": abschnitte, "personen": {k: p["name"] for k, p in personen.items()},
                                "koepfe": {k: p["aussehen"] for k, p in personen.items()}})
     except (druck.Fehler, KeyError, TypeError, ValueError, yaml.YAMLError) as f:
@@ -2855,13 +2865,13 @@ ANGEBOTE = {
     "quiz": ("Quiz", '<circle cx="12" cy="12" r="9"/><path d="M9.6 9.6a2.5 2.5 0 1 1 3.5 2.3c-.8.4-1.1.9-1.1 1.7M12 16.8h.01"/>'),
     "sprachen": ("Hilfe in Ihrer Sprache", '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.400 5.600 12 3z"/>'),
     "englisch": ("Englisch", '<rect x="2" y="5" width="20" height="14" rx="3"/><path d="M10 9H6v6h4M6 12h3.200M13.500 15V9l4.500 6V9"/>'),
-    "dateien": ("Dateien", '<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M12 11.500v6M9.500 15l2.500 2.500 2.500-2.500"/>'),
-    "blatt": ("Arbeitsblätter", '<path d="M7 8V3h10v5M7 17H5a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M7 14h10v7H7z"/>'),
+    "dateien": ("Dateien zum Herunterladen", '<path d="M3 18V6a1.500 1.500 0 0 1 1.500-1.500H9l2 2.500h8.500A1.500 1.500 0 0 1 21 8.500V18a1.500 1.500 0 0 1-1.500 1.500h-15A1.500 1.500 0 0 1 3 18zM12 10v6M9.500 13.700 12 16.200l2.500-2.500"/>'),
+    "blatt": ("Arbeitsblätter zum Drucken", '<path d="M18 11V4.500A1.500 1.500 0 0 0 16.500 3h-11A1.500 1.500 0 0 0 4 4.500v15A1.500 1.500 0 0 0 5.500 21H10M7 8l1.300 1.300L10.500 7M13 8h2M7 14l1.300 1.300 2.200-2.300M13.500 21l.6-2.700 5.400-5.400a1.300 1.300 0 0 1 2 2l-5.400 5.400z"/>'),
 }
 
 
 def druck_datei(x):
-    return CONTENT / "artikel" / f'{x["slug"]}.druck.yaml'
+    return x["path"].with_name(f'{x["slug"]}.druck.yaml')
 
 
 def angebote(x, lehrer=False):
@@ -2872,8 +2882,8 @@ def angebote(x, lehrer=False):
         "quiz": f"Mit Quiz: {n} Fragen online, mit Auswertung und Erklärung." if n else "",
         "sprachen": f"Hilfe in {len(x['hilfe'])} Sprachen: {', '.join(f'\u2068{n}\u2069' for n in x['hilfe_namen'])}." if x["hilfe"] else "",
         "englisch": "Diese Lektion gibt es auch ganz auf Englisch." if x.get("englisch") else "",
-        "dateien": "Mit Vorlagen oder Dateien zum Herunterladen und Ausdrucken." if x["dateien"] else "",
-        "blatt": "Zum Drucken: Arbeitsblätter und Lernkontrolle als PDF, Anzahl frei wählbar, jede Person bekommt eine andere Variante."
+        "dateien": "Dateien zum Herunterladen: Vorlagen und Materialien, die Sie selbst benutzen." if x["dateien"] else "",
+        "blatt": "Arbeitsblätter zum Drucken: mit Lernkontrolle und Lösungen. Sie wählen, für wie viele Personen; es gibt zehn Varianten."
                  if lehrer and druck_datei(x).is_file() else "",
     }
     return {k: v for k, v in da.items() if v}
@@ -3188,7 +3198,11 @@ und halten Sie das Handy hoch.</p>
     if lehrer and 'class="jetzt"' in main:
         skripte = [*skripte, "jetzt.js"]
     if lehrer:
-        main = lehrer_banner(l["url"], body.count('<div class="notiz">')) + "\n" + lehrer_links(notizen_anker(main))
+        blatt = ""
+        if druck_datei(l).is_file():
+            write_druck(l)
+            blatt = f'{l["url"]}{LEHRER}/druck/'
+        main = lehrer_banner(l["url"], body.count('<div class="notiz">'), blatt) + "\n" + lehrer_links(notizen_anker(main))
         write(f"edv-kurs/{l['slug']}/{LEHRER}/index.html",
               layout(f"Lehrkraft: {l['title']}", "lektionen", main, l["kurz"], skripte, noindex=True, farbe=l["programm"]["farbe"]))
     else:

@@ -201,7 +201,7 @@
           "correct": true
         },
         {
-          "text": "Name, Adresse, Telefon und Geburtsdatum, damit der Brief fertig ist",
+          "text": "Die Anzeigen aller Firmen, bei denen Sie sich bewerben möchten",
           "correct": false
         },
         {
@@ -209,7 +209,7 @@
           "correct": false
         }
       ],
-      "explanation": "Kontaktdaten braucht der Assistent nicht. Sie tragen sie am Ende selbst im eigenen Dokument ein.",
+      "explanation": "Das Profil beschreibt Sie. Die Anzeige geben Sie dem Assistenten jedes Mal neu dazu.",
       "sources": [
         {
           "title": "Google: Skills in Gemini",
