@@ -1,0 +1,184 @@
+# Worksheet and test of the lesson "Selbstständig werden"; format: CLAUDE.md, "Worksheets and tests".
+blatt:
+  titel: "Der Olymp macht zu"
+  auftakt: "Die griechischen Götter haben keinen Job mehr. Sie gründen kleine Firmen. Helfen Sie und finden Sie das **Lösungswort**."
+  wissen:
+    - ["Ein Gewerbe muss man anmelden.", ja]
+    - ["Selbstständige bekommen jeden Monat festen Lohn.", nein]
+    - ["Fördergeld beantragt man vor dem Start.", ja]
+    - ["Jede Firma braucht einen Meisterbrief.", nein]
+    - ["Auch eine kleine Firma neben dem Job meldet man an.", ja]
+    - ["Wer krank ist, bekommt als Selbstständiger Geld vom Chef.", nein]
+    - ["Eine Übersetzerin hat meistens einen freien Beruf.", ja]
+    - ["Mit jedem Aufenthaltstitel darf man eine Firma gründen.", nein]
+  rechnen:
+    titel: "Rechnen Sie: Was bleibt übrig?"
+    beispiel: {person: hermes, text: "Kunden zahlen 2.000 Euro. Miete und Material kosten 800 Euro. Es bleiben **1.200 Euro**.", leiste: ["2.000 Euro", "– 800 Euro", "=", "1.200 Euro"]}
+    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    plaetze:
+      - person: apollon
+        text: "Er gibt Musikstunden, eine Stunde kostet 30 Euro. Bei **{}** nimmt er so viel ein: ____"
+        varianten:
+          - ["10 Stunden", "300 Euro", "40 Euro", "330 Euro"]
+          - ["8 Stunden", "240 Euro", "38 Euro", "270 Euro"]
+          - ["12 Stunden", "360 Euro", "42 Euro", "390 Euro"]
+          - ["5 Stunden", "150 Euro", "35 Euro", "180 Euro"]
+          - ["7 Stunden", "210 Euro", "37 Euro", "250 Euro"]
+      - person: hephaistos
+        text: "Im Monat zahlen seine Kunden **{}**. Miete und Material kosten 900 Euro. Es bleiben ____"
+        varianten:
+          - ["2.500 Euro", "1.600 Euro", "3.400 Euro", "2.500 Euro"]
+          - ["3.100 Euro", "2.200 Euro", "4.000 Euro", "3.100 Euro"]
+          - ["1.900 Euro", "1.000 Euro", "2.800 Euro", "1.900 Euro"]
+          - ["2.700 Euro", "1.800 Euro", "3.600 Euro", "2.700 Euro"]
+          - ["3.500 Euro", "2.600 Euro", "4.400 Euro", "3.500 Euro"]
+      - person: persephone
+        text: "Gründungszuschuss: ihr Arbeitslosengeld von **{}** und dazu 300 Euro. Im Monat sind das ____"
+        varianten:
+          - ["1.100 Euro", "1.400 Euro", "800 Euro", "1.130 Euro"]
+          - ["1.200 Euro", "1.500 Euro", "950 Euro", "1.230 Euro"]
+          - ["1.400 Euro", "1.700 Euro", "1.120 Euro", "1.430 Euro"]
+          - ["1.600 Euro", "1.900 Euro", "1.300 Euro", "1.630 Euro"]
+          - ["1.000 Euro", "1.300 Euro", "700 Euro", "1.030 Euro"]
+  wahl:
+    titel: "Gewerbe, freier Beruf oder angestellt?"
+    anleitung: "Was passt zu dieser Person? Kreuzen Sie an."
+    optionen: ["Gewerbe", "freier Beruf", "angestellt"]
+    plaetze:
+      - person: zeus
+        varianten:
+          - {text: "Er eröffnet einen Imbiss.", richtig: 0, warum: "Gastronomie ist ein Gewerbe."}
+          - {text: "Er schreibt als Journalist für mehrere Zeitungen.", richtig: 1, warum: "Journalist ist ein freier Beruf."}
+          - {text: "Er hat einen Chef und bekommt jeden Monat Lohn.", richtig: 2, warum: "Er arbeitet für einen Arbeitgeber."}
+          - {text: "Er verkauft Lampen in einem Online-Shop.", richtig: 0, warum: "Handel ist ein Gewerbe."}
+          - {text: "Er arbeitet als Arzt in eigener Praxis.", richtig: 1, warum: "Das Gesetz nennt Ärzte als freien Beruf."}
+      - person: sisyphos
+        varianten:
+          - {text: "Er übersetzt Briefe für viele Kunden.", richtig: 1, warum: "Übersetzer ist ein freier Beruf."}
+          - {text: "Er hat bezahlten Urlaub und feste Zeiten vom Chef.", richtig: 2, warum: "Das gibt es bei einem Arbeitsvertrag."}
+          - {text: "Er macht Umzüge mit dem eigenen Lkw.", richtig: 0, warum: "Ein Umzugsservice ist ein Gewerbe."}
+          - {text: "Er plant als Architekt Häuser.", richtig: 1, warum: "Architekt ist ein freier Beruf."}
+          - {text: "Seine Firma zahlt einen Teil der Krankenversicherung.", richtig: 2, warum: "Das macht ein Arbeitgeber."}
+      - person: ikarus
+        varianten:
+          - {text: "Er bekommt Lohn, auch wenn keine Kunden kommen.", richtig: 2, warum: "Fester Lohn: Er hat einen Arbeitgeber."}
+          - {text: "Er putzt mit seiner Firma Büros.", richtig: 0, warum: "Ein Reinigungsservice ist ein Gewerbe."}
+          - {text: "Er malt Bilder und verkauft seine Kunst.", richtig: 1, warum: "Kunst ist ein freier Beruf."}
+          - {text: "Er ist krank, und die Firma zahlt weiter.", richtig: 2, warum: "Das gibt es nur mit einem Arbeitgeber."}
+          - {text: "Er hat einen Laden für Fahrräder.", richtig: 0, warum: "Ein Laden ist Handel, also ein Gewerbe."}
+  suche:
+    - ["Wer selbstständig ist, trägt das …", was, RISIKO]
+    - ["Eine eigene Firma beginnen: Existenz…", was, EXISTENZGRÜNDUNG]
+    - ["Laden, Café oder Umzüge: Das ist ein …", gewerbe-oder-freier-beruf, GEWERBE]
+    - ["Sie übersetzt Texte. Das ist ein freier Beruf.", gewerbe-oder-freier-beruf, ÜBERSETZERIN]
+    - ["Freie Berufe melden sich nur dort.", gewerbe-oder-freier-beruf, FINANZAMT]
+    - ["Dort steht, ob man arbeiten darf: im …", aufenthalt, AUFENTHALTSTITEL]
+    - ["Eine Sicherheitsfirma: ein …", erlaubnis, BEWACHUNGSDIENST]
+    - ["Bäcker und Friseure brauchen meistens einen …", handwerk, MEISTERBRIEF]
+    - ["Liste der Handwerkskammer", handwerk, HANDWERKSROLLE]
+    - ["Der Plan für die Firma", schritte, BUSINESSPLAN]
+    - ["Man schreibt sie, und die Kunden bezahlen sie.", schritte, RECHNUNGEN]
+    - ["Kostenlose Hilfe bei der IHK", geld, BERATUNG]
+    - ["Geld von der Agentur für Arbeit für Gründer", geld, GRÜNDUNGSZUSCHUSS]
+    - ["Geld vom Jobcenter für Gründer", geld, EINSTIEGSGELD]
+    - ["Geld von der Bank, man zahlt es zurück.", geld, KREDITE]
+  woerter: [BERATERIN, FEUERWERK, REINIGUNG, STARTGELD, HANDWERKE]
+  spiel: "Der Olymp macht zu"
+  spickzettel:
+    - ["Laden, Café, Handwerk meldet man an beim", "Gewerbeamt", ""]
+    - ["Freie Berufe melden sich beim", "Finanzamt", ""]
+    - ["Geld beantragt man … dem Start", "vor", ""]
+    - ["Gründungszuschuss: zuerst", 6, "Monate"]
+    - ["Plan für die Firma: der", "Businessplan", ""]
+raetsel:
+  - ["Hell und laut, er kommt beim Gewitter.", BLITZ]
+  - ["Er hat Flügel und fliegt.", VOGEL]
+  - ["Groß und schwer, man rollt ihn den Berg hinauf.", STEIN]
+  - ["Dort kauft man ein.", LADEN]
+  - ["Man bezahlt damit.", GELD]
+  - ["Hoch, oben liegt oft Schnee.", BERG]
+  - ["Sie scheint am Tag und ist heiß.", SONNE]
+  - ["Er kauft im Laden ein.", KUNDE]
+  - ["Aus ihr macht man Musik, sie hat Saiten.", GITARRE]
+  - ["Süß, man isst ihn zum Kaffee.", KUCHEN]
+  - ["Man putzt damit den Boden.", BESEN]
+  - ["Man geht hinein und hinaus.", TÜR]
+test:
+  abc:
+    - - ["Was ist bei einer eigenen Firma anders als bei einem Job?", "Ich trage das Risiko.", "Ich habe einen Chef.", "Ich bekomme immer am Ersten meinen Lohn.", "Und ich entscheide selbst."]
+      - ["Tarek ist selbstständiger Maler. Im Februar hat er keine Aufträge. Was passiert?", "Er verdient nichts.", "Der Staat zahlt Lohn.", "Seine Kunden zahlen trotzdem jeden Monat.", "Aber die Miete läuft weiter."]
+      - ["Wer kümmert sich bei Selbstständigen um die Steuern?", "sie selbst", "der Arbeitgeber", "die Kunden, wenn sie die Rechnung zahlen", "Eine Steuerberaterin kann helfen."]
+      - ["Sie haben nur einen Kunden, feste Zeiten und Befehle. Was sind Sie vielleicht?", "in Wahrheit angestellt", "sehr reich", "Chefin von einer großen Firma", "Das ist Scheinselbstständigkeit."]
+      - ["Was ist ein Vorteil von einer eigenen Firma?", "selbst entscheiden", "bezahlter Urlaub", "feste Zeiten und kein Risiko", "Sie sind Ihr eigener Chef."]
+    - - ["Was ist ein Gewerbe?", "ein Friseursalon", "ein Urlaub", "ein Verein mit Freunden aus der Schule", "Auch Läden und Restaurants."]
+      - ["Was ist ein freier Beruf?", "Rechtsanwältin", "Bäcker", "Verkäufer in einem eigenen Laden", "Auch Ärzte und Übersetzer."]
+      - ["Wer entscheidet, ob es ein Gewerbe ist?", "die Ämter", "ich allein", "die Mehrheit von meinen Kunden", "Vor allem das Finanzamt."]
+      - ["Eva hat einen Job und verkauft abends selbst gemachte Taschen online. Was tut sie?", "ein Gewerbe anmelden", "nichts", "warten, bis das Finanzamt anruft", "Auch neben dem Job."]
+      - ["Sie wollen neben dem Job eine Firma gründen. Wo schauen Sie zuerst nach?", "im Arbeitsvertrag", "im Fahrplan", "im Zeugnis von der Grundschule", "Oft muss man die Firma informieren."]
+    - - ["Im Titel steht: „Erwerbstätigkeit erlaubt“. Was dürfen Sie?", "auch eine Firma gründen", "gar nicht arbeiten", "nur als Angestellte arbeiten, sonst nichts", "Angestellt und selbstständig."]
+      - ["Sie sind nicht sicher, ob Sie gründen dürfen. Wen fragen Sie?", "die Ausländerbehörde", "den Vermieter", "einen Freund, der schon eine Firma hat", "Fragen Sie vor der Gründung."]
+      - ["Eine Frau aus Polen möchte in Köln einen Laden öffnen. Was gilt?", "Sie darf das.", "Sie darf das nicht.", "Sie braucht zuerst einen deutschen Pass.", "Sie ist EU-Bürgerin."]
+      - ["Im Titel steht: „Beschäftigung erlaubt“. Was heißt das zuerst?", "Arbeit als Angestellte", "eigene Firma", "Man darf nur ohne Lohn arbeiten.", "Für eine Firma fragt man vorher."]
+      - ["Was kann passieren, wenn man ohne Erlaubnis selbstständig arbeitet?", "Probleme mit dem Aufenthalt", "nichts", "Man bekommt einen Preis von der Stadt.", "Darum vorher fragen."]
+    - - ["Samira will ein Lokal öffnen. Was macht sie zuerst?", "beim Amt fragen", "Miete zahlen", "Gäste einladen und dann weitersehen", "Vielleicht passt der Raum nicht."]
+      - ["Wer braucht meistens einen Meisterbrief?", "eine Friseurin mit Salon", "ein Fotograf", "eine Frau mit einem Laden für Bücher", "Für manche Handwerke ist er Pflicht."]
+      - ["Sie sind Kfz-Mechaniker ohne Meisterbrief. Was ist ein Weg zur eigenen Werkstatt?", "einen Meister einstellen", "heimlich öffnen", "das Schild „Meister“ selbst malen", "Er leitet den Betrieb fachlich."]
+      - ["Omar will eine Sicherheitsfirma gründen. Was braucht er?", "eine Erlaubnis", "einen Hund", "nur eine Jacke und ein Funkgerät", "Und eine Prüfung bei der IHK."]
+      - ["Lina ist Maßschneiderin und will eine Firma. Was gilt?", "Sie braucht keinen Meisterbrief.", "Es ist verboten.", "Sie muss vorher zehn Jahre Lehrling sein.", "Aber sie meldet sich an."]
+    - - ["Was steht in einem Businessplan?", "Kunden, Kosten, Angebot", "mein Lebenslauf", "alle Witze, die ich meinen Kunden erzähle", "Er zeigt, ob die Idee klappt."]
+      - ["Was ist ein guter erster Schritt zur Firma?", "sich beraten lassen", "ein Auto kaufen", "sofort kündigen und einen Laden mieten", "Zum Beispiel bei der IHK."]
+      - ["Drei Läden in Ihrer Straße verkaufen schon das Gleiche. Wo schreiben Sie das auf?", "im Businessplan", "auf der Rechnung", "im Aufenthaltstitel", "Wer bietet das Gleiche an?"]
+      - ["Wo meldet man eine Reinigungsfirma an?", "beim Gewerbeamt", "bei der Polizei", "beim Standesamt, wie eine Hochzeit", "Danach meldet sich das Finanzamt."]
+      - ["Was gehört auch zu einer Firma, wenn sie läuft?", "Buchhaltung", "ein Schwimmbad", "jede Woche ein neuer Name", "Und Steuern und Rechnungen."]
+    - - ["Wer kann den Gründungszuschuss bekommen?", "Leute mit Arbeitslosengeld", "Schüler", "Leute, die schon lange eine Firma haben", "Von der Agentur für Arbeit."]
+      - ["Paul hat vor zwei Monaten gegründet. Jetzt möchte er den Gründungszuschuss. Was ist das Problem?", "Er fragt zu spät.", "Er ist zu jung.", "Er hat zu viele gute Ideen.", "Erst Antrag, dann Start."]
+      - ["Wo stellt man den Antrag für einen KfW-Kredit?", "bei der eigenen Bank", "beim Arzt", "beim Gewerbeamt am Schalter für Ausweise", "Die Hausbank leitet ihn weiter."]
+      - ["Wer hilft Ihnen, wenn Sie Geld vom Jobcenter bekommen und gründen wollen?", "das Jobcenter", "niemand", "nur eine Firma, die Kurse verkauft", "Es gibt Einstiegsgeld."]
+      - ["Wer bestätigt für den Gründungszuschuss, dass die Idee gut ist?", "zum Beispiel die IHK", "meine Mutter", "die ersten drei Kunden im Laden", "Eine fachkundige Stelle."]
+  janein:
+    - - ["Sind Selbstständige ihr eigener Chef?", ja, "Sie entscheiden selbst."]
+      - ["Zahlt jemand den Urlaub von Selbstständigen?", nein, "In dieser Zeit verdienen sie nichts."]
+      - ["Macht eine Rechnung allein jemanden selbstständig?", nein, "Es zählt, wie man wirklich arbeitet."]
+      - ["Kann man angestellt sein und nebenbei eine Firma haben?", ja, "Das heißt Nebengewerbe."]
+      - ["Muss man Geld vom Jobcenter und eine neue Firma dort melden?", ja, "Bevor man anfängt."]
+    - - ["Gibt es Menschen mit Gewerbe und freiem Beruf zugleich?", ja, "Zum Beispiel Kunst und Handel."]
+      - ["Meldet sich ein Arzt mit Praxis beim Gewerbeamt?", nein, "Nur beim Finanzamt."]
+      - ["Dürfen EU-Bürger hier eine Firma gründen?", ja, "Ohne besondere Erlaubnis."]
+      - ["Darf man mit „Erwerbstätigkeit nicht erlaubt“ eine Firma führen?", nein, "Man darf nicht arbeiten."]
+      - ["Ist ein Umzugsservice ein freier Beruf?", nein, "Er ist ein Gewerbe."]
+    - - ["Braucht jedes Handwerk einen Meisterbrief?", nein, "Schuhmacher zum Beispiel nicht."]
+      - ["Kann ein Abschluss aus dem Ausland für das Handwerk zählen?", ja, "Wenn er anerkannt ist."]
+      - ["Soll man zuerst Geräte kaufen und dann nach der Erlaubnis fragen?", nein, "Immer zuerst fragen."]
+      - ["Muss auch eine Firma ohne Meisterpflicht angemeldet werden?", ja, "Anmelden müssen sich alle."]
+      - ["Braucht ein Makler für Wohnungen eine Erlaubnis?", ja, "Bevor er anfängt."]
+    - - ["Bekommt jeder automatisch den Gründungszuschuss?", nein, "Die Agentur entscheidet."]
+      - ["Muss man einen Kredit zurückzahlen?", ja, "Er ist kein Geschenk."]
+      - ["Berät die IHK Menschen, die gründen wollen?", ja, "Auch die Handwerkskammer."]
+      - ["Reicht eine gute Idee ohne Plan für Geld und Kunden?", nein, "Man braucht einen Plan."]
+      - ["Darf die neue Firma beim Gründungszuschuss nur ein Hobby sein?", nein, "Sie muss der Hauptberuf sein."]
+  wort:
+    - - ["Kunden zahlen 1.800 Euro, die Kosten sind 700 Euro. Wie viel Euro bleiben?", "1.100", "1.100 Euro", "1.800 – 700."]
+      - ["Kunden zahlen 2.300 Euro, die Kosten sind 900 Euro. Wie viel Euro bleiben?", "1.400", "1.400 Euro", "2.300 – 900."]
+      - ["Kunden zahlen 3.000 Euro, die Kosten sind 1.300 Euro. Wie viel Euro bleiben?", "1.700", "1.700 Euro", "3.000 – 1.300."]
+      - ["Kunden zahlen 1.500 Euro, die Kosten sind 600 Euro. Wie viel Euro bleiben?", "900", "900 Euro", "1.500 – 600."]
+      - ["Kunden zahlen 2.600 Euro, die Kosten sind 1.100 Euro. Wie viel Euro bleiben?", "1.500", "1.500 Euro", "2.600 – 1.100."]
+    - - ["Eine Stunde Putzen kostet 25 Euro. Wie viel Euro kosten 8 Stunden?", "200", "200 Euro", "25 mal 8."]
+      - ["Eine Stunde Malen kostet 40 Euro. Wie viel Euro kosten 7 Stunden?", "280", "280 Euro", "40 mal 7."]
+      - ["Eine Stunde Reparatur kostet 60 Euro. Wie viel Euro kosten 3 Stunden?", "180", "180 Euro", "60 mal 3."]
+      - ["Eine Stunde Umzug kostet 80 Euro. Wie viel Euro kosten 4 Stunden?", "320", "320 Euro", "80 mal 4."]
+      - ["Eine Stunde Unterricht kostet 35 Euro. Wie viel Euro kosten 10 Stunden?", "350", "350 Euro", "35 mal 10."]
+    - - ["Miete 400 Euro, Material 150 Euro, Telefon 30 Euro. Wie viel Euro Kosten sind das?", "580", "580 Euro", "400 + 150 + 30."]
+      - ["Miete 500 Euro, Material 200 Euro, Telefon 20 Euro. Wie viel Euro Kosten sind das?", "720", "720 Euro", "500 + 200 + 20."]
+      - ["Miete 300 Euro, Material 250 Euro, Telefon 40 Euro. Wie viel Euro Kosten sind das?", "590", "590 Euro", "300 + 250 + 40."]
+      - ["Miete 600 Euro, Material 100 Euro, Telefon 30 Euro. Wie viel Euro Kosten sind das?", "730", "730 Euro", "600 + 100 + 30."]
+      - ["Miete 450 Euro, Material 150 Euro, Telefon 20 Euro. Wie viel Euro Kosten sind das?", "620", "620 Euro", "450 + 150 + 20."]
+    - - ["Zuerst gibt es 6 Monate Gründungszuschuss, dann noch 9 Monate. Wie viele Monate sind das?", "15", "15 Monate", "6 + 9."]
+      - ["Für den Gründungszuschuss braucht man 150 Tage. Ana hat 130. Wie viele Tage fehlen ihr?", "20", "20 Tage", "150 – 130."]
+      - ["Für den Gründungszuschuss braucht man 150 Tage. Ivo hat 95. Wie viele Tage fehlen ihm?", "55", "55 Tage", "150 – 95."]
+      - ["Einstiegsgeld gibt es bis zu 24 Monate. 10 sind vorbei. Wie viele Monate bleiben höchstens?", "14", "14 Monate", "24 – 10."]
+      - ["Einstiegsgeld gibt es bis zu 24 Monate. 6 sind vorbei. Wie viele Monate bleiben höchstens?", "18", "18 Monate", "24 – 6."]
+    - - ["Ein Kunde soll 90 Euro zahlen. Er hat 50 bezahlt. Wie viel Euro fehlen noch?", "40", "40 Euro", "90 – 50."]
+      - ["Ein Kunde soll 240 Euro zahlen. Er hat 110 bezahlt. Wie viel Euro fehlen noch?", "130", "130 Euro", "240 – 110."]
+      - ["Ein Kunde soll 75 Euro zahlen. Er hat 40 bezahlt. Wie viel Euro fehlen noch?", "35", "35 Euro", "75 – 40."]
+      - ["Ein Kunde soll 180 Euro zahlen. Er hat 60 bezahlt. Wie viel Euro fehlen noch?", "120", "120 Euro", "180 – 60."]
+      - ["Ein Kunde soll 310 Euro zahlen. Er hat 250 bezahlt. Wie viel Euro fehlen noch?", "60", "60 Euro", "310 – 250."]

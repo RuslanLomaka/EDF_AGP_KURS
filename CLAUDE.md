@@ -101,7 +101,7 @@ and raise the example lesson first. All others are then due again by themselves.
 8. **Navigation ✓:** numbered sections (`abschnittsnummern: true`; step lessons have them always).
 9. **Quiz ✓:** about 10 questions, wrong answers that real people believe.
 10. **Printouts** where people write or cut something: PDF, forms also as a Google Docs copy.
-11. **Worksheets and test** to print (see "Worksheets and tests"). The build does not demand them yet; it lists the lessons without one.
+11. **Worksheets and test** to print (see "Worksheets and tests"). Every lesson has them; the build lists a new lesson without one.
 
 Keep what is good: raising a lesson adds and improves, it does not drop facts, sections, anchors (`{#ids}`) or links others
 use.
@@ -715,9 +715,7 @@ are cached for one year. The Content-Security-Policy header stays on every respo
 
 ## Open points
 
-- **Until 3 January 2027 (owner's order of 29 December 2026):** every lesson at the standard and with worksheets and tests to print. A scheduled
-  session works on it four times a day.
-- **After that, not before:** look at every page for small visual mistakes (e.g. numbers in circles on the print page that do not sit in the
+- **Next (owner's order of 29 December 2026; every lesson now meets the standard and has worksheets):** look at every page for small visual mistakes (e.g. numbers in circles on the print page that do not sit in the
   middle); replace the quick navigation on phones (up to 18 circles take half of the screen) by a proven modern pattern, not an own invention.
 - The owner still decides whether the programme and employer may be named in public files: the day plan PDF and
   the repository name mention them.

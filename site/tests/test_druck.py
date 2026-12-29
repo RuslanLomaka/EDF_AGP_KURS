@@ -256,6 +256,12 @@ class Lektionen(unittest.TestCase):
         "mutterschutz-und-elternzeit": [lambda n: n - 13, lambda n: n * 0.65, lambda n: n - 5],
         "google-docs": [lambda n: 15 - n, lambda n: 30 - n, lambda n: n - 3],
         "ki-spielplatz": [lambda n: n + 2, lambda n: n * 15, lambda n: n / 2],
+        "ki-im-alltag": [lambda n: n - 80, lambda n: n + 14, lambda n: n - 5],
+        "bildungssystem": [lambda n: n + 3, lambda n: n * 10, lambda n: n * 5],
+        "bildungswege": [lambda n: n * 4, lambda n: n + 3, lambda n: n * 7],
+        "ausbildung-anerkennung-foerderung": [lambda n: n * 150, lambda n: 5 - n, lambda n: n / 2],
+        "selbststaendig-werden": [lambda n: n * 30, lambda n: n - 900, lambda n: n + 300],
+        "allein-oder-zusammen-gruenden": [lambda n: n / 4, lambda n: 5000 - n, lambda n: n],
         "gewerkschaften": [lambda n: n / 100, lambda n: n * 17, lambda n: n * 12],
     }
 

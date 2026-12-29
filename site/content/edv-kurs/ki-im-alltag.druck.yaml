@@ -1,0 +1,187 @@
+# Worksheet and test of the lesson "KI im Alltag"; format: CLAUDE.md, "Worksheets and tests".
+blatt:
+  titel: "Geheimagenten im Waschsalon"
+  auftakt: "Computer Gundula erklärt Briefe. Aber sie erzählt alles weiter und irrt sich. Passen Sie auf und finden Sie das **Lösungswort**."
+  wissen:
+    - ["Eine KI kann einen schweren Brief einfach erklären.", ja]
+    - ["Datum und Frist prüft man selbst im Original.", ja]
+    - ["Ein Foto vom ganzen Brief ist die beste Idee.", nein]
+    - ["Vor der KI entfernt man Namen und Nummern.", ja]
+    - ["Alle KIs geben immer dieselbe Antwort.", nein]
+    - ["Bei der E-Mail zum Arzttermin muss die KI die Krankheit kennen.", nein]
+    - ["Je genauer der Auftrag, desto besser die Antwort.", ja]
+    - ["Was die KI sagt, stimmt immer.", nein]
+  rechnen:
+    titel: "Rechnen Sie: Wie sehr irrt sich Gundula?"
+    beispiel: {person: tibor, text: "Im Brief stehen 60 Euro. Gundula sagt 90 Euro. Das sind **30 Euro** zu viel.", leiste: ["90 Euro", "– 60 Euro", "=", "30 Euro"]}
+    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    plaetze:
+      - person: adaeze
+        text: "Im Brief stehen 80 Euro. Gundula sagt **{}**. Das ist zu viel, und zwar um ____"
+        varianten:
+          - ["180 Euro", "100 Euro", "260 Euro", "80 Euro"]
+          - ["95 Euro", "15 Euro", "175 Euro", "25 Euro"]
+          - ["120 Euro", "40 Euro", "200 Euro", "60 Euro"]
+          - ["108 Euro", "28 Euro", "188 Euro", "38 Euro"]
+          - ["150 Euro", "70 Euro", "230 Euro", "50 Euro"]
+      - person: vasil
+        text: "Sein Brief ist vom **{}**. Er hat zwei Wochen Zeit. Der letzte Tag ist der ____"
+        tipp: "Tipp: Zwei Wochen sind 14 Tage."
+        varianten:
+          - ["4. März", "18. März", "6. März", "11. März"]
+          - ["9. Mai", "23. Mai", "11. Mai", "16. Mai"]
+          - ["12. Juni", "26. Juni", "14. Juni", "19. Juni"]
+          - ["3. April", "17. April", "5. April", "10. April"]
+          - ["8. Juli", "22. Juli", "10. Juli", "15. Juli"]
+      - person: filippa
+        text: "Sie möchte höchstens 5 Sätze. Gundula schreibt **{}**. Zu viel sind ____"
+        varianten:
+          - ["12 Sätze", "7 Sätze", "17 Sätze", "5 Sätze"]
+          - ["16 Sätze", "11 Sätze", "21 Sätze", "5 Sätze"]
+          - ["9 Sätze", "4 Sätze", "14 Sätze", "5 Sätze"]
+          - ["14 Sätze", "9 Sätze", "19 Sätze", "5 Sätze"]
+          - ["11 Sätze", "6 Sätze", "16 Sätze", "5 Sätze"]
+  wahl:
+    titel: "Der schwarze Stift"
+    anleitung: "Der Brief soll zu Gundula. Was machen Sie mit dieser Stelle? Kreuzen Sie an."
+    optionen: ["weglassen", "darf hinein", "Platzhalter"]
+    plaetze:
+      - person: loretta
+        varianten:
+          - {text: "„Kundennummer 4711-88“", richtig: 0, warum: "Die KI braucht die Nummer nicht."}
+          - {text: "„Bitte schicken Sie uns eine Kopie vom Mietvertrag.“", richtig: 1, warum: "Das ist die Aufgabe, nichts Privates."}
+          - {text: "„Sehr geehrte Frau Schaum“ (Die Antwort braucht eine Anrede.)", richtig: 2, warum: "Man schreibt [Name]."}
+          - {text: "„Ihre Kontonummer: DE12 …“", richtig: 0, warum: "Kontodaten bleiben immer draußen."}
+          - {text: "„Der Termin dauert etwa 30 Minuten.“", richtig: 1, warum: "Das ist nichts Privates."}
+      - person: silber
+        varianten:
+          - {text: "„… innerhalb von zwei Wochen“", richtig: 1, warum: "Die Frist ist wichtig und nicht privat."}
+          - {text: "„Turmgasse 9“ (Die Antwort braucht eine Straße.)", richtig: 2, warum: "Man schreibt [Straße]."}
+          - {text: "„geboren am 2. April 1945“", richtig: 0, warum: "Das Geburtsdatum ist privat."}
+          - {text: "„Das Treppenhaus wird am Montag geputzt.“", richtig: 1, warum: "Das ist nichts Privates."}
+          - {text: "„Viele Grüße, Edeltraud Silber“ (Die E-Mail braucht einen Namen.)", richtig: 2, warum: "Man schreibt [Name]."}
+      - person: tibor
+        varianten:
+          - {text: "„Lieber Tibor“ (Die Antwort braucht eine Anrede.)", richtig: 2, warum: "Man schreibt [Name]."}
+          - {text: "„Telefon: 0123 45 67 89“", richtig: 0, warum: "Die KI braucht die Nummer nicht."}
+          - {text: "„Bitte lassen Sie die Tür offen.“", richtig: 1, warum: "Das ist die Aufgabe, nichts Privates."}
+          - {text: "„Lindenweg 4“ (In der Antwort steht später Ihre Adresse.)", richtig: 2, warum: "Man schreibt [Straße]."}
+          - {text: "„Diagnose: Rückenschmerzen“", richtig: 0, warum: "Gesundheit ist sehr privat."}
+  suche:
+    - ["R in R-Z-F-L: Wer soll die KI sein?", prompt, ROLLE]
+    - ["Z in R-Z-F-L: Was soll herauskommen?", prompt, ZIEL]
+    - ["F in R-Z-F-L: Liste, Tabelle oder Text?", prompt, FORMAT]
+    - ["L in R-Z-F-L: 3 Sätze oder 10?", prompt, LÄNGE]
+    - ["Was man der KI gibt: Je genauer der …, desto besser", prompt, AUFTRAG]
+    - ["Der Brief zum Üben kommt von der …", brief, HAUSVERWALTUNG]
+    - ["Bis zu diesem Tag muss man etwas tun.", brief, FRIST]
+    - ["Statt echter Namen schreibt man einen …", brief, PLATZHALTER]
+    - ["Nicht die Erklärung, sondern der echte Brief: das …", brief, ORIGINAL]
+    - ["Bei wichtigen Briefen fragt man auch dort: bei einer …", brief, BERATUNGSSTELLE]
+    - ["Diesen Termin verschiebt man per E-Mail.", email, ARZTTERMIN]
+    - ["Die KI schreibt die E-Mail dreimal anders: drei …", email, VERSIONEN]
+    - ["Der Computer spielt das Gespräch: ein …", gespraech, SIMULATOR]
+    - ["Sie schreiben, die KI liest und …", deutsch, KORRIGIERT]
+    - ["Man glaubt der KI nicht einfach so: nicht …", faktencheck, BLIND]
+    - ["Einfach oder schwer: Sie bestimmen das …", stufen, NIVEAU]
+    - ["Zwei KIs sagen etwas anderes. Das sind …", vergleich, WIDERSPRÜCHE]
+  woerter: [BAUSTEINE, SORTIERER, TURMGASSE, VERMIETER, VERTRAUEN]
+  spiel: "Der Geheimdienst im Waschsalon"
+  spickzettel:
+    - ["R wie", "Rolle", ""]
+    - ["Z wie", "Ziel", ""]
+    - ["F wie", "Format", ""]
+    - ["L wie", "Länge", ""]
+    - ["Daten, Fristen, Beträge prüfe ich im", "Original", ""]
+raetsel:
+  - ["Man legt schmutzige Kleidung hinein.", WASCHKORB]
+  - ["Man trägt sie an den Füßen, oft fehlt eine.", SOCKE]
+  - ["Er arbeitet geheim und trägt einen Hut.", AGENT]
+  - ["Er backt Brot in der Nacht.", BÄCKER]
+  - ["Sie blühen und duften.", BLUMEN]
+  - ["Man öffnet damit eine Tür.", SCHLÜSSEL]
+  - ["Man trägt sie an den Beinen.", HOSE]
+  - ["Es ist sauber, weiß und schäumt.", SEIFE]
+  - ["Er klingelt am Morgen, wenn man noch schläft.", WECKER]
+  - ["Man trägt sie auf der Nase, um besser zu sehen.", BRILLE]
+  - ["Dort wohnt man.", HAUS]
+  - ["Man trocknet sich damit ab.", HANDTUCH]
+test:
+  abc:
+    - - ["Welcher Satz gibt der KI eine Rolle?", "„Du bist Deutschlehrerin.“", "„Höchstens 5 Sätze.“", "„Bitte als Liste mit drei Punkten.“", "Rolle: Wer soll die KI sein?"]
+      - ["Welcher Satz sagt der KI die Länge?", "„Höchstens 5 Sätze.“", "„Du bist Arzt.“", "„Hilf mir bei einer E-Mail an die Schule.“", "Sonst wird der Text oft zu lang."]
+      - ["Welcher Satz sagt der KI das Format?", "„Als kurze Liste.“", "„Du bist mein Chef.“", "„Erkläre mir bitte diesen langen Brief.“", "Format: Wie soll es aussehen?"]
+      - ["Welcher Satz sagt der KI das Ziel?", "„Hilf mir, eine Absage zu schreiben.“", "„Du bist Koch.“", "„In genau drei Sätzen.“", "Ziel: Was soll herauskommen?"]
+      - ["Warum schreibt man einen genauen Prompt?", "Die Antwort passt besser.", "Er sieht schöner aus.", "Die KI wird sonst böse und hört auf.", "Die KI muss nicht raten."]
+    - - ["Wie reparieren Sie den Prompt „Schreib was über Arbeit“?", "Thema und Länge nennen", "ihn lauter sagen", "ihn fünfmal hintereinander schicken", "Rolle, Ziel, Format, Länge."]
+      - ["Sie möchten eine E-Mail an die Schule. Was sagen Sie der KI?", "Thema und Ton", "Name vom Kind", "die Adresse der Schule und meine Telefonnummer", "Private Daten bleiben draußen."]
+      - ["Welcher Prompt ist gut?", "„Erkläre ‚Kaution‘ in 3 einfachen Sätzen.“", "„Kaution?“", "„Sag mir alles, was du auf der Welt weißt.“", "Ziel und Länge sind klar."]
+      - ["Die Antwort passt nicht. Was tun Sie?", "genauer nachfragen", "aufgeben", "den Computer aus- und wieder einschalten", "Sagen Sie, was fehlt."]
+      - ["Die Antwort soll eine Tabelle sein. Was fehlte im Prompt?", "wie sie aussehen soll", "mein Name", "die Marke von meinem Computer", "Das ist das Format."]
+    - - ["Ein echter Brief soll in die KI. Was tun Sie zuerst?", "Private Daten entfernen", "ihn fotografieren", "ihn mit Namen und Adresse abtippen", "Das ist der schwarze Stift."]
+      - ["Die Antwort braucht einen Namen. Was schreiben Sie in die KI?", "[Name]", "meinen echten", "den Namen von meinem Nachbarn", "Den echten trägt man am Ende selbst ein."]
+      - ["Die KI sagt: „Frist 15. Mai.“ Was tun Sie?", "im Brief nachsehen", "es glauben", "bis zum 20. Mai warten", "Die KI kann sich irren."]
+      - ["Welcher Teil vom Brief darf in die KI?", "die Aufgabe", "die Kundennummer", "die Adresse oben links im Brief", "Nur das, was die KI braucht."]
+      - ["Ein Brief vom Gericht ist sehr wichtig. Wen fragen Sie außer der KI?", "eine Beratungsstelle", "niemanden", "eine zweite und eine dritte KI", "Bei wichtigen Briefen hilft ein Mensch."]
+    - - ["Sie verschieben einen Arzttermin mit KI. Was schreiben Sie nicht?", "die Krankheit", "den Tag", "dass die E-Mail höflich sein soll", "Die KI braucht das nicht."]
+      - ["Die KI schreibt drei E-Mails. Wer wählt aus?", "ich", "die KI", "die Person, die die E-Mail bekommt", "Sie wissen, was passt."]
+      - ["Eine E-Mail von der KI klingt zu hart. Was schreiben Sie?", "„Bitte freundlicher.“", "„Falsch!“", "„Schick sie sofort an die Praxis.“", "Die KI kann den Ton ändern."]
+      - ["Was tun Sie, bevor Sie eine E-Mail von der KI abschicken?", "sie lesen und prüfen", "nichts", "sie ungelesen an Freunde schicken", "Es ist Ihre E-Mail."]
+      - ["Sie möchten selbst besser Deutsch schreiben. Was ist am besten?", "selbst schreiben, KI korrigiert", "KI schreibt alles", "gar nicht schreiben, nur noch telefonieren", "So lernt man am meisten."]
+    - - ["Sie üben mit der KI ein Vorstellungsgespräch. Welche Daten nehmen Sie?", "erfundene", "alle echten", "die von einem Freund mit gutem Job", "Es ist nur eine Übung."]
+      - ["Warum ist das Üben mit KI gut?", "Fehler sind nicht schlimm.", "Man bekommt sofort eine Stelle.", "Die KI ruft danach bei der Firma an.", "Man kann es oft wiederholen."]
+      - ["Die KI nennt eine Regel zum Urlaub. Womit vergleichen Sie?", "mit einer sicheren Quelle", "mit meinem Gefühl", "mit dem, was die KI gestern sagte", "Zum Beispiel mit dem Gesetz."]
+      - ["Die KI zeigt eine Quelle mit Link. Was prüfen Sie?", "ob es dort wirklich steht", "ob der Link blau ist", "ob die Seite viele schöne Bilder hat", "Links können falsch sein."]
+      - ["Was ist im Alltag eine sichere Quelle?", "die Seite vom Amt", "ein Chat mit Fremden", "ein Video mit sehr vielen Klicks", "Auch Gesetze und Beratungsstellen."]
+    - - ["Sie verstehen „Tarifvertrag“ nicht. Was sagen Sie der KI?", "„Erkläre es für A2.“", "„Egal.“", "„Schreib den ganzen Vertrag mit meinem Namen.“", "Sie bestimmen das Niveau."]
+      - ["Dieselbe Frage an zwei KIs, zwei Antworten. Was tun Sie?", "vergleichen und prüfen", "die längere glauben", "beide löschen und nie wieder fragen", "Jede KI antwortet anders."]
+      - ["Welche KI ist die einzig richtige?", "keine", "die teuerste", "die mit dem schönsten Namen im Internet", "Vergleichen lohnt sich."]
+      - ["Die KI erklärt ein Wort für Profis. Sie verstehen nichts. Was tun Sie?", "um eine leichte Erklärung bitten", "nicken", "das Wort nie wieder benutzen", "Zum Beispiel: „für ein Kind“."]
+      - ["Die KI soll Sie testen. Was sagen Sie?", "„Mach mir 3 Quizfragen.“", "„Gib mir ein Zeugnis.“", "„Sag mir, dass ich alles weiß.“", "So übt man."]
+  janein:
+    - - ["Muss jeder Prompt alle vier Bausteine haben?", nein, "Aber je genauer, desto besser."]
+      - ["Ist R-Z-F-L eine Hilfe zum Merken?", ja, "Rolle, Ziel, Format, Länge."]
+      - ["Reicht „Schreib was“ als guter Prompt?", nein, "Es fehlt fast alles."]
+      - ["Kann die KI einen Text kürzer machen?", ja, "Sagen Sie, wie kurz."]
+      - ["Darf man der KI sagen: „für ein Kind“?", ja, "Dann wird es einfacher."]
+    - - ["Gehört das Aktenzeichen in die KI?", nein, "Man entfernt es."]
+      - ["Trägt man echte Daten am Ende selbst ein?", ja, "Außerhalb der KI."]
+      - ["Sieht man auf einem Foto vom Brief auch private Daten?", ja, "Darum ist es keine gute Idee."]
+      - ["Darf man die Briefe von anderen Leuten einfach eingeben?", nein, "Auch ihre Daten sind privat."]
+      - ["Übt man im Kurs mit echten Briefen?", nein, "Nur mit erfundenen Beispielen."]
+    - - ["Kann die KI einen Brief in Ihrer Sprache erklären?", ja, "Prüfen Sie trotzdem das Original."]
+      - ["Kann sich die KI bei einem Betrag irren?", ja, "Vergleichen Sie mit dem Brief."]
+      - ["Ist ein Brief vom Jobcenter unwichtig, wenn die KI das sagt?", nein, "Fragen Sie eine Beratungsstelle."]
+      - ["Bezahlt die KI Ihre Rechnung, wenn Sie die Frist vergessen?", nein, "Sie sind selbst verantwortlich."]
+      - ["Sagt man einen Termin vorher ab, wenn man nicht kann?", ja, "Nicht erst danach."]
+    - - ["Lernt man viel, wenn die KI alles allein schreibt?", nein, "Selbst schreiben ist besser."]
+      - ["Kann die KI kleine Übungen zu Ihren Fehlern machen?", ja, "Bitten Sie sie darum."]
+      - ["Muss man im Gespräch mit der KI die echte Adresse nennen?", nein, "Alles ist erfunden."]
+      - ["Kann die KI eine strenge Chefin spielen?", ja, "Geben Sie ihr diese Rolle."]
+      - ["Ist eine KI-Antwort ein Ersatz für eine Rechtsberatung?", nein, "Bei wichtigen Fragen hilft ein Mensch."]
+  wort:
+    - - ["Im Brief stehen 65 Euro, die KI sagt 95 Euro. Um wie viel Euro irrt sie sich?", "30", "30 Euro", "95 – 65."]
+      - ["Im Brief stehen 140 Euro, die KI sagt 190 Euro. Um wie viel Euro irrt sie sich?", "50", "50 Euro", "190 – 140."]
+      - ["Im Brief stehen 72 Euro, die KI sagt 92 Euro. Um wie viel Euro irrt sie sich?", "20", "20 Euro", "92 – 72."]
+      - ["Im Brief stehen 210 Euro, die KI sagt 250 Euro. Um wie viel Euro irrt sie sich?", "40", "40 Euro", "250 – 210."]
+      - ["Im Brief stehen 35 Euro, die KI sagt 95 Euro. Um wie viel Euro irrt sie sich?", "60", "60 Euro", "95 – 35."]
+    - - ["Brief vom 6. Juni: „in zwei Wochen“. Am wievielten Juni ist der letzte Tag?", "20", "20. Juni", "6 + 14."]
+      - ["Brief vom 2. Mai: „in zwei Wochen“. Am wievielten Mai ist der letzte Tag?", "16", "16. Mai", "2 + 14."]
+      - ["Brief vom 11. Oktober: „in zwei Wochen“. Am wievielten Oktober ist der letzte Tag?", "25", "25. Oktober", "11 + 14."]
+      - ["Brief vom 13. Januar: „in zwei Wochen“. Am wievielten Januar ist der letzte Tag?", "27", "27. Januar", "13 + 14."]
+      - ["Brief vom 7. August: „in zwei Wochen“. Am wievielten August ist der letzte Tag?", "21", "21. August", "7 + 14."]
+    - - ["„Du bist Ärztin.“ Welcher Buchstabe aus R-Z-F-L ist das?", "R", "Rolle", "Wer soll die KI sein?"]
+      - ["„Als Tabelle.“ Welcher Buchstabe aus R-Z-F-L ist das?", "F", "Format", "Wie soll es aussehen?"]
+      - ["„In 4 Sätzen.“ Welcher Buchstabe aus R-Z-F-L ist das?", "L", "Länge", "Wie lang?"]
+      - ["„Hilf mir, den Vermieter um eine Reparatur zu bitten.“ Welcher Buchstabe aus R-Z-F-L ist das?", "Z", "Ziel", "Was soll herauskommen?"]
+      - ["„Du bist mein Fahrlehrer.“ Welcher Buchstabe aus R-Z-F-L ist das?", "R", "Rolle", "Wer soll die KI sein?"]
+    - - ["Die KI schreibt 10 Sätze, Sie wollten 6. Wie viele sind zu viel?", "4", "4 Sätze", "10 – 6."]
+      - ["Die KI schreibt 13 Sätze, Sie wollten 5. Wie viele sind zu viel?", "8", "8 Sätze", "13 – 5."]
+      - ["Die KI schreibt 9 Sätze, Sie wollten 4. Wie viele sind zu viel?", "5", "5 Sätze", "9 – 4."]
+      - ["Die KI schreibt 15 Sätze, Sie wollten 6. Wie viele sind zu viel?", "9", "9 Sätze", "15 – 6."]
+      - ["Die KI schreibt 10 Sätze, Sie wollten 3. Wie viele sind zu viel?", "7", "7 Sätze", "10 – 3."]
+    - - ["Im Brief: „Termin um 10:30 Uhr, bitte 10 Minuten früher.“ Um wie viel Uhr sind Sie da?", "10:20", "10.20 Uhr", "10:30 – 10 Minuten."]
+      - ["Im Brief: „Termin um 9:00 Uhr, bitte 15 Minuten früher.“ Um wie viel Uhr sind Sie da?", "8:45", "8.45 Uhr", "9:00 – 15 Minuten."]
+      - ["Im Brief: „Termin um 13:00 Uhr, bitte 10 Minuten früher.“ Um wie viel Uhr sind Sie da?", "12:50", "12.50 Uhr", "13:00 – 10 Minuten."]
+      - ["Im Brief: „Termin um 11:15 Uhr, bitte 10 Minuten früher.“ Um wie viel Uhr sind Sie da?", "11:05", "11.05 Uhr", "11:15 – 10 Minuten."]
+      - ["Im Brief: „Termin um 14:00 Uhr, bitte 20 Minuten früher.“ Um wie viel Uhr sind Sie da?", "13:40", "13.40 Uhr", "14:00 – 20 Minuten."]

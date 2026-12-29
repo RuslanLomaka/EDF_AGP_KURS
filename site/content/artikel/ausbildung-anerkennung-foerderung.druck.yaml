@@ -1,0 +1,185 @@
+# Worksheet and test of the lesson "Ausbildung, Anerkennung und Förderung"; format: CLAUDE.md, "Worksheets and tests".
+# Every autumn: check the minimum pay (764, 902, 1.031 Euro for a start in 2027).
+blatt:
+  titel: "Der Drache und der große Stempel"
+  auftakt: "Der Drache sitzt auf dem Stempel. Nur mit guten Antworten steht er auf. Finden Sie das **Lösungswort**."
+  wissen:
+    - ["In der dualen Ausbildung lernt man an zwei Orten.", ja]
+    - ["Zuerst bezahlt man den Kurs, dann fragt man nach Geld.", nein]
+    - ["Die Beratung zur Anerkennung ist kostenlos.", ja]
+    - ["Arbeit im Ausland zählt nie als Berufserfahrung.", nein]
+    - ["Auch Erwachsene können eine Ausbildung machen.", ja]
+    - ["Man schickt immer das Original vom Zeugnis.", nein]
+    - ["Als Ärztin darf man ohne Anerkennung sofort arbeiten.", nein]
+    - ["Mit viel Erfahrung kann man einen Berufsabschluss nachholen.", ja]
+  rechnen:
+    titel: "Rechnen Sie: Geld und Zeit"
+    beispiel: {person: fritz, text: "Weiterbildungsgeld: 150 Euro pro Monat. In 2 Monaten sind das **300 Euro**.", leiste: ["150 Euro", "mal 2", "=", "300 Euro"]}
+    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    plaetze:
+      - person: kunibert
+        text: "Er bekommt 150 Euro Weiterbildungsgeld im Monat. In **{}** sind das ____"
+        varianten:
+          - ["4 Monaten", "600 Euro", "154 Euro", "450 Euro"]
+          - ["6 Monaten", "900 Euro", "156 Euro", "750 Euro"]
+          - ["8 Monaten", "1.200 Euro", "158 Euro", "1.050 Euro"]
+          - ["10 Monaten", "1.500 Euro", "160 Euro", "1.350 Euro"]
+          - ["3 Monaten", "450 Euro", "153 Euro", "300 Euro"]
+      - person: walburga
+        text: "Sie braucht 5 Jahre Erfahrung für die Prüfung. Sie hat **{}**. Es fehlen noch ____"
+        varianten:
+          - ["2 Jahre", "3 Jahre", "7 Jahre", "2 Jahre"]
+          - ["1 Jahr", "4 Jahre", "6 Jahre", "1 Jahr"]
+          - ["3 Jahre", "2 Jahre", "8 Jahre", "3 Jahre"]
+          - ["4 Jahre", "1 Jahr", "9 Jahre", "4 Jahre"]
+          - ["0 Jahre", "5 Jahre", "10 Jahre", "0 Jahre"]
+      - person: hilde
+        text: "Ihr Meisterkurs hat **{}** gekostet. Aufstiegs-BAföG: Die Hälfte ist geschenkt. Das sind ____"
+        varianten:
+          - ["8.000 Euro", "4.000 Euro", "8.000 Euro", "2.000 Euro"]
+          - ["6.000 Euro", "3.000 Euro", "6.000 Euro", "1.500 Euro"]
+          - ["10.000 Euro", "5.000 Euro", "10.000 Euro", "2.500 Euro"]
+          - ["14.000 Euro", "7.000 Euro", "14.000 Euro", "3.500 Euro"]
+          - ["12.000 Euro", "6.000 Euro", "12.000 Euro", "3.000 Euro"]
+  wahl:
+    titel: "Wer ist zuständig?"
+    anleitung: "Wo fragt die Person? Kreuzen Sie an."
+    optionen: ["Agentur für Arbeit", "Zeugnis-Stelle im Land", "ZAB"]
+    plaetze:
+      - person: wegmann
+        varianten:
+          - {text: "Ein Mann ist arbeitslos und möchte einen Bildungsgutschein.", richtig: 0, warum: "Sie gibt den Bildungsgutschein."}
+          - {text: "Eine Frau hat im Ausland das Abitur gemacht.", richtig: 1, warum: "Für Schulabschlüsse ist das Bundesland zuständig."}
+          - {text: "Eine Frau hat im Ausland Wirtschaft studiert.", richtig: 2, warum: "Sie bewertet Hochschulabschlüsse."}
+          - {text: "Ein Mann ist arbeitslos und braucht eine Umschulung.", richtig: 0, warum: "Sie berät und bezahlt oft."}
+          - {text: "Ein Mann hat 10 Jahre Schule in der Türkei.", richtig: 1, warum: "Für Schulabschlüsse ist das Bundesland zuständig."}
+      - person: walburga
+        varianten:
+          - {text: "Ihr Mann hat einen Bachelor aus der Ukraine.", richtig: 2, warum: "Sie bewertet Hochschulabschlüsse."}
+          - {text: "Sie ist bald arbeitslos und möchte einen Kurs machen.", richtig: 0, warum: "Dort fragt man vor dem Kurs."}
+          - {text: "Ihr Schulzeugnis: Welcher deutsche Schulabschluss ist das?", richtig: 1, warum: "Diese Stelle vergleicht Schulabschlüsse."}
+          - {text: "Ihre Schwester braucht eine Bewertung vom Master.", richtig: 2, warum: "Der Master ist ein Hochschulabschluss."}
+          - {text: "Sie ist arbeitslos: Wer zahlt die Übersetzung vom Zeugnis?", richtig: 0, warum: "Zuerst dort fragen, dann übersetzen lassen."}
+      - person: fritz
+        varianten:
+          - {text: "Seine Cousine hat im Iran die Schule beendet.", richtig: 1, warum: "Für Schulabschlüsse ist das Bundesland zuständig."}
+          - {text: "Sein Onkel hat in Polen Mathematik studiert.", richtig: 2, warum: "Sie bewertet Hochschulabschlüsse."}
+          - {text: "Sein Freund ist arbeitslos und sucht eine neue Richtung im Beruf.", richtig: 0, warum: "Sie berät Erwachsene kostenlos."}
+          - {text: "Seine Tante hat ein Schulzeugnis aus Bulgarien.", richtig: 1, warum: "Diese Stelle vergleicht Schulabschlüsse."}
+          - {text: "Seine Nachbarin hat ein Diplom von einer Universität in Syrien.", richtig: 2, warum: "Sie bewertet Hochschulabschlüsse."}
+  suche:
+    - ["Zwei Orte: Die Ausbildung ist …", ausbildung, DUAL]
+    - ["Dort arbeitet man die meiste Zeit: im …", ausbildung, BETRIEB]
+    - ["Dort lernt man die Theorie: in der …", ausbildung, BERUFSSCHULE]
+    - ["Darin steht jede Woche, was man gelernt hat.", ausbildung, BERICHTSHEFT]
+    - ["Lernende können schon arbeiten: Prüfung ohne Ausbildung", erfahrung, EXTERNENPRÜFUNG]
+    - ["Geld, wenn man die Prüfung besteht", erfahrung, PRÄMIE]
+    - ["Kostenlose Datenbank für Hochschulen", anerkennung, ANABIN]
+    - ["Der Brief mit der Entscheidung", anerkennung, BESCHEID]
+    - ["Fehlen noch Teile, macht man eine …", anerkennung, QUALIFIZIERUNG]
+    - ["Zeugnis in einer anderen Sprache: Man braucht eine …", anerkennung, ÜBERSETZUNG]
+    - ["Ein Kurs wird bezahlt mit einem …", geld, BILDUNGSGUTSCHEIN]
+    - ["Geld vom Staat zum Lernen", geld, BAFÖG]
+    - ["Einen ganz neuen Beruf lernen", geld, UMSCHULUNG]
+    - ["Sie hilft kostenlos bei Kursen, Beruf und Wohnen.", beratung, MIGRATIONSBERATUNG]
+    - ["Amt für Menschen mit Grundsicherungsgeld", beratung, JOBCENTER]
+  woerter: [GUTSCHEIN, SCHMIEDIN, REINIGUNG, LEHRLINGE, FRISEURIN]
+  spiel: "Der Drache und der große Stempel"
+  spickzettel:
+    - ["Zuerst nach Geld fragen, dann den", "Antrag", "stellen"]
+    - ["Eine duale Ausbildung dauert meistens", 3, "Jahre"]
+    - ["Lernorte: Betrieb und", "Berufsschule", ""]
+    - ["Studium aus dem Ausland bewertet die", "ZAB", ""]
+    - ["Die Beratung kostet", 0, "Euro"]
+raetsel:
+  - ["Er spuckt Feuer.", DRACHE]
+  - ["Er trägt eine Rüstung und reitet.", RITTER]
+  - ["Der König trägt sie auf dem Kopf.", KRONE]
+  - ["Dort wohnt der König.", SCHLOSS]
+  - ["Heiß und hell, es brennt.", FEUER]
+  - ["Damit schlägt man Nägel in die Wand.", HAMMER]
+  - ["Man geht darüber, unten ist Wasser.", BRÜCKE]
+  - ["Man würfelt damit.", WÜRFEL]
+  - ["Dort stehen viele Bäume.", WALD]
+  - ["Das Amt drückt ihn auf das Papier.", STEMPEL]
+  - ["Man trägt ihn auf dem Rücken.", RUCKSACK]
+  - ["Klein, rund, süß, man isst ihn zum Tee.", KEKS]
+test:
+  abc:
+    - - ["Wo lernen Sie in einer dualen Ausbildung?", "in der Firma und in der Schule", "nur in der Firma", "an der Universität und danach zu Hause", "An zwei Orten."]
+      - ["Was unterschreiben Sie am Anfang einer Ausbildung?", "einen Vertrag", "ein Zeugnis", "eine Rechnung über den Unterricht", "Mit dem Betrieb."]
+      - ["Was bekommen Sie in der dualen Ausbildung jeden Monat?", "Geld", "ein Zeugnis", "eine Rechnung von der Schule", "Die Ausbildungsvergütung."]
+      - ["Sie haben keinen Schulabschluss. Dürfen Sie eine Ausbildung machen?", "ja", "nein", "nur im Ausland und nur im Sommer", "Viele Betriebe wünschen aber einen."]
+      - ["Was macht man am Ende einer Ausbildung?", "eine Prüfung", "eine Kündigung", "einen neuen Vertrag mit der Schule", "Dann hat man einen Abschluss."]
+    - - ["Sie sind seit 10 Jahren Koch, ohne Abschluss. Was können Sie machen?", "die Externenprüfung", "nichts", "alles vergessen und neu anfangen", "Mit genug Erfahrung."]
+      - ["Zählt Arbeit im Ausland für die Externenprüfung?", "ja", "nein", "nur die Arbeit in Österreich", "Auch sie ist Berufserfahrung."]
+      - ["Wer macht die Prüfung für einen Berufsabschluss?", "die Kammer", "die Volkshochschule", "das Standesamt in der Stadt", "Zum Beispiel IHK oder Handwerkskammer."]
+      - ["Was prüft man beim Validierungsverfahren vor allem?", "was ich praktisch kann", "meinen Pass", "wie schnell ich lange Texte lese", "Und man spricht darüber."]
+      - ["Wie bereitet man sich gut auf die Externenprüfung vor?", "mit einem Kurs", "gar nicht", "mit einem Antrag beim Finanzamt", "Oft bezahlt ihn ein Bildungsgutschein."]
+    - - ["Warum lässt man einen Abschluss anerkennen?", "Firmen verstehen ihn dann.", "Es sieht schön aus.", "Man bekommt dann einen deutschen Pass.", "Man weiß, was er hier wert ist."]
+      - ["Der Bescheid sagt: „teilweise“. Was tun Sie?", "fehlende Teile nachholen", "aufgeben", "den Abschluss noch einmal ganz machen", "Mit einer Qualifizierung."]
+      - ["Welche Papiere schicken Sie an das Amt?", "Kopien", "nur Originale", "ein Foto von mir mit dem Zeugnis", "Das Original bleibt bei Ihnen."]
+      - ["Eine Krankenpflegerin aus dem Ausland möchte hier arbeiten. Was braucht sie zuerst?", "die Anerkennung", "ein Auto", "eine eigene Praxis mit einem Schild", "Der Beruf ist reglementiert."]
+      - ["Sie haben nur zwei Jahre von der Schule beendet, ohne Abschluss. Kann man das anerkennen lassen?", "nein, nur ganze Abschlüsse", "ja, immer", "ja, jedes einzelne Jahr kostet 10 Euro", "Einzelne Jahre zählen hier nicht."]
+    - - ["Welche Reihenfolge ist richtig?", "fragen, Ja abwarten, anfangen", "anfangen, dann fragen", "bezahlen, anfangen, dann das Geld fordern", "So geht kein Geld verloren."]
+      - ["Der Kurs beginnt morgen, der Bildungsgutschein fehlt noch. Was tun Sie?", "zuerst mit dem Amt sprechen", "einfach anfangen", "den Kurs mit einem Kredit bezahlen", "Er muss vor dem Start da sein."]
+      - ["Eine Verkäuferin will Handelsfachwirtin werden. Welches Geld passt?", "Aufstiegs-BAföG", "Kindergeld", "die Ausbildungsvergütung für Lehrlinge", "Es hilft beim Aufstieg im Beruf."]
+      - ["Ein Verkäufer sagt: „Heute unterschreiben, sonst ist der Kurs weg!“ Was tun Sie?", "zuerst Beratung holen", "schnell unterschreiben", "ihm mein Geld in bar mitgeben", "Gute Kurse haben Zeit für Fragen."]
+      - ["Wer das Abitur am Abendgymnasium macht, bekommt vielleicht Geld. Welches?", "BAföG", "Elterngeld", "Geld von der Unfallversicherung", "Man muss es nicht zurückzahlen."]
+    - - ["Sie wissen nicht, welcher Beruf passt. Wohin gehen Sie?", "zur Berufsberatung", "zum Zahnarzt", "zu einer Firma, die viel Geld verlangt", "Bei der Agentur für Arbeit, kostenlos."]
+      - ["Wo finden Sie den deutschen Namen für Ihren Beruf?", "im Anerkennungs-Finder", "im Fahrplan", "auf der Rückseite vom Reisepass", "Er zeigt auch die richtige Stelle."]
+      - ["Sie sind 22 und neu in Deutschland. Wer berät Sie?", "der Jugendmigrationsdienst", "der Rentenberater", "nur die Beratung für alte Menschen", "Er ist für Menschen bis 27."]
+      - ["Was sagen Sie am Anfang in der Beratung?", "was ich gelernt habe und was ich will", "nichts", "dass die anderen Ämter alles falsch machen", "Ein Satz reicht für den Anfang."]
+      - ["Was nehmen Sie zur Beratung mit?", "Zeugnisse und Fragen", "nur gute Laune", "Geld für die Beraterin in einem Umschlag", "Die Beratung kostet nichts."]
+    - - ["Ein Kurs endet mit einem Berufsabschluss. Was bekommen Arbeitslose extra?", "Geld in jedem Monat", "nichts", "eine Wohnung in der Nähe der Schule", "Das Weiterbildungsgeld."]
+      - ["Sie haben Kinder und machen einen Kurs mit Bildungsgutschein. Was kann bezahlt werden?", "die Kinderbetreuung", "neue Möbel", "der Urlaub mit der ganzen Familie", "Auch Fahrkosten."]
+      - ["Warum lohnt sich ein Berufsabschluss?", "bessere Chancen auf Arbeit", "nie mehr lernen", "Man bezahlt danach keine Miete mehr.", "Und oft mehr Lohn."]
+      - ["Eine Bäckerin wird Meisterin. Was darf sie dann zum Beispiel?", "Lehrlinge ausbilden", "Operationen machen", "ihre Steuern selbst festlegen", "Und eine eigene Bäckerei gründen."]
+      - ["Sie sind 52. Gibt es noch Aufstiegs-BAföG?", "ja", "nein", "nur wenn meine Eltern zustimmen", "Es gibt keine Altersgrenze."]
+  janein:
+    - - ["Muss man für die Berufsschule in der dualen Ausbildung viel bezahlen?", nein, "Man bekommt sogar Geld."]
+      - ["Gibt es Ausbildungen, die 2 Jahre dauern?", ja, "Es sind 2 bis 3,5 Jahre."]
+      - ["Verdient man im dritten Jahr mehr als im ersten?", ja, "Die Vergütung steigt."]
+      - ["Zahlen alle Betriebe genau gleich viel?", nein, "Es gibt einen Mindestbetrag, viele zahlen mehr."]
+      - ["Darf man eine Ausbildung nur bis 25 anfangen?", nein, "Auch Erwachsene dürfen."]
+    - - ["Kostet die Beratung zur Anerkennung Geld?", nein, "Sie ist kostenlos."]
+      - ["Darf man den Berufsabschluss mit jedem Pass prüfen lassen?", ja, "Der Pass ist egal."]
+      - ["Darf jeder ohne Anerkennung als Arzt arbeiten?", nein, "Der Beruf ist reglementiert."]
+      - ["Kann das Jobcenter eine Übersetzung bezahlen?", ja, "Zuerst fragen."]
+      - ["Heißt „teilweise anerkannt“: Alles war umsonst?", nein, "Man kann Teile nachholen."]
+    - - ["Soll man vor dem Kurs nach Geld fragen?", ja, "Immer vorher."]
+      - ["Bezahlt die Agentur für Arbeit jeden Kurs auf der Welt?", nein, "Der Kurs muss zugelassen sein."]
+      - ["Läuft das Arbeitslosengeld im Kurs weiter?", ja, "Mit dem Bildungsgutschein."]
+      - ["Muss man beim Aufstiegs-BAföG alles zurückzahlen?", nein, "Ein großer Teil ist geschenkt."]
+      - ["Gibt es Prämien für bestandene Prüfungen?", ja, "Wenn der Kurs zum Berufsabschluss führt."]
+    - - ["Berät die Migrationsberatung auch zum Thema Wohnen?", ja, "Und zu Schule, Beruf und Gesundheit."]
+      - ["Kann man sich auch per Telefon beraten lassen?", ja, "Es gibt eine Hotline."]
+      - ["Braucht man in der Beratung perfektes Deutsch?", nein, "Einfache Sätze reichen."]
+      - ["Soll man einem Kursverkäufer an der Tür sofort glauben?", nein, "Zuerst Beratung holen."]
+      - ["Lohnt es sich, alte Arbeitszeugnisse aufzuheben?", ja, "Sie zeigen Ihre Erfahrung."]
+  wort:
+    - - ["Weiterbildungsgeld: 150 Euro pro Monat. Wie viel Euro sind das in 5 Monaten?", "750", "750 Euro", "150 mal 5."]
+      - ["Weiterbildungsgeld: 150 Euro pro Monat. Wie viel Euro sind das in 12 Monaten?", "1.800", "1.800 Euro", "150 mal 12."]
+      - ["Weiterbildungsgeld: 150 Euro pro Monat. Wie viel Euro sind das in 7 Monaten?", "1.050", "1.050 Euro", "150 mal 7."]
+      - ["Weiterbildungsgeld: 150 Euro pro Monat. Wie viel Euro sind das in 9 Monaten?", "1.350", "1.350 Euro", "150 mal 9."]
+      - ["Weiterbildungsgeld: 150 Euro pro Monat. Wie viel Euro sind das in 20 Monaten?", "3.000", "3.000 Euro", "150 mal 20."]
+    - - ["1. Jahr: 800 Euro. 2. Jahr: 950 Euro. Wie viel Euro mehr sind das im Monat?", "150", "150 Euro", "950 – 800."]
+      - ["1. Jahr: 1.000 Euro. 2. Jahr: 1.080 Euro. Wie viel Euro mehr sind das im Monat?", "80", "80 Euro", "1.080 – 1.000."]
+      - ["1. Jahr: 900 Euro. 2. Jahr: 1.020 Euro. Wie viel Euro mehr sind das im Monat?", "120", "120 Euro", "1.020 – 900."]
+      - ["1. Jahr: 850 Euro. 2. Jahr: 910 Euro. Wie viel Euro mehr sind das im Monat?", "60", "60 Euro", "910 – 850."]
+      - ["1. Jahr: 1.100 Euro. 2. Jahr: 1.190 Euro. Wie viel Euro mehr sind das im Monat?", "90", "90 Euro", "1.190 – 1.100."]
+    - - ["Kinderbetreuung: 160 Euro pro Kind im Monat. Wie viel Euro sind das für 2 Kinder?", "320", "320 Euro", "160 mal 2."]
+      - ["Kinderbetreuung: 160 Euro pro Kind im Monat. Wie viel Euro sind das für 3 Kinder?", "480", "480 Euro", "160 mal 3."]
+      - ["Kinderbetreuung: 160 Euro pro Kind im Monat. Wie viel Euro sind das für 4 Kinder?", "640", "640 Euro", "160 mal 4."]
+      - ["Kinderbetreuung: 160 Euro pro Kind im Monat. Wie viel Euro sind das für 5 Kinder?", "800", "800 Euro", "160 mal 5."]
+      - ["Ein Kind, 160 Euro Betreuung im Monat. Wie viel Euro sind das in 6 Monaten?", "960", "960 Euro", "160 mal 6."]
+    - - ["Beginn der Ausbildung: 2027. Sie dauert 3 Jahre. In welchem Jahr ist sie zu Ende?", "2030", "—", "2027 + 3."]
+      - ["Beginn der Ausbildung: 2028. Sie dauert 3 Jahre. In welchem Jahr ist sie zu Ende?", "2031", "—", "2028 + 3."]
+      - ["Beginn der Ausbildung: 2027. Sie dauert 2 Jahre. In welchem Jahr ist sie zu Ende?", "2029", "—", "2027 + 2."]
+      - ["Beginn der Ausbildung: 2029. Sie dauert 3 Jahre. In welchem Jahr ist sie zu Ende?", "2032", "—", "2029 + 3."]
+      - ["Beginn der Ausbildung: 2026. Sie dauert 2 Jahre. In welchem Jahr ist sie zu Ende?", "2028", "—", "2026 + 2."]
+    - - ["Antrag im Januar, der Bescheid kommt nach 3 Monaten. In welchem Monat?", "April", "im April", "Januar und 3 Monate."]
+      - ["Antrag im Mai, der Bescheid kommt nach 3 Monaten. In welchem Monat?", "August", "im August", "Mai und 3 Monate."]
+      - ["Antrag im Februar, der Bescheid kommt nach 4 Monaten. In welchem Monat?", "Juni", "im Juni", "Februar und 4 Monate."]
+      - ["Antrag im März, der Bescheid kommt nach 4 Monaten. In welchem Monat?", "Juli", "im Juli", "März und 4 Monate."]
+      - ["Antrag im August, der Bescheid kommt nach 3 Monaten. In welchem Monat?", "November", "im November", "August und 3 Monate."]

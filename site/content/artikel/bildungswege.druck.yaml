@@ -1,0 +1,187 @@
+# Worksheet and test of the lesson "Der 1. und 2. Bildungsweg"; format: CLAUDE.md, "Worksheets and tests".
+blatt:
+  titel: "Die Nacht der Zweifel"
+  auftakt: "Viele Menschen holen am Abend einen Schulabschluss nach. Die Zweifel sagen: „Das geht nicht!“ Doch! Finden Sie das **Lösungswort**."
+  wissen:
+    - ["Erwachsene können einen Schulabschluss nachholen.", ja]
+    - ["Auf dem 2. Bildungsweg gibt es kein Abitur.", nein]
+    - ["Es gibt Schulen mit Unterricht am Abend.", ja]
+    - ["Ohne Abitur kann man nie studieren.", nein]
+    - ["An der Volkshochschule darf jeder lernen.", ja]
+    - ["Lehrerin an einer staatlichen Schule wird man ohne Studium im Lehramt genauso.", nein]
+    - ["Das Kolleg ist eine Schule für kleine Kinder.", nein]
+    - ["Manche Prüfungen kann man machen, ohne die Schule zu besuchen.", ja]
+  rechnen:
+    titel: "Rechnen Sie: Zeit zum Lernen"
+    beispiel: {person: timo, text: "Unterricht von 18 bis 21 Uhr, an 2 Abenden pro Woche: **6 Stunden**.", leiste: ["3 Stunden", "mal 2", "=", "6 Stunden"]}
+    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    plaetze:
+      - person: jasmin
+        text: "Abendschule: Sie lernt 4 Stunden an jedem Abend, **{}** pro Woche. Das sind ____"
+        varianten:
+          - ["2 Abende", "8 Stunden", "6 Stunden", "4 Stunden"]
+          - ["3 Abende", "12 Stunden", "7 Stunden", "9 Stunden"]
+          - ["4 Abende", "16 Stunden", "10 Stunden", "13 Stunden"]
+          - ["5 Abende", "20 Stunden", "11 Stunden", "18 Stunden"]
+          - ["1 Abend", "4 Stunden", "5 Stunden", "3 Stunden"]
+      - person: dreher
+        text: "Er ist heute **{}** alt. In 3 Jahren hat er das Abitur. Dann ist er ____"
+        varianten:
+          - ["42 Jahre", "45 Jahre alt", "39 Jahre alt", "42 Jahre alt"]
+          - ["35 Jahre", "38 Jahre alt", "32 Jahre alt", "35 Jahre alt"]
+          - ["50 Jahre", "53 Jahre alt", "47 Jahre alt", "50 Jahre alt"]
+          - ["28 Jahre", "31 Jahre alt", "25 Jahre alt", "28 Jahre alt"]
+          - ["46 Jahre", "49 Jahre alt", "43 Jahre alt", "46 Jahre alt"]
+      - person: kolja
+        text: "Er lernt jeden Tag **{}**, 7 Tage pro Woche. Das sind ____"
+        tipp: "Tipp: Jeden Tag ein bisschen hilft mehr als ein langer Tag."
+        varianten:
+          - ["20 Minuten", "140 Minuten", "27 Minuten", "120 Minuten"]
+          - ["30 Minuten", "210 Minuten", "37 Minuten", "180 Minuten"]
+          - ["10 Minuten", "70 Minuten", "17 Minuten", "60 Minuten"]
+          - ["40 Minuten", "280 Minuten", "47 Minuten", "240 Minuten"]
+          - ["15 Minuten", "105 Minuten", "22 Minuten", "90 Minuten"]
+  wahl:
+    titel: "Welcher Weg passt?"
+    anleitung: "1. Bildungsweg (als Kind), 2. Bildungsweg (später) oder Studium? Kreuzen Sie an."
+    optionen: ["1. Bildungsweg", "2. Bildungsweg", "Studium"]
+    plaetze:
+      - person: krause
+        varianten:
+          - {text: "Ihr Enkel ist 11 und geht aufs Gymnasium.", richtig: 0, warum: "Er geht als Kind ohne Pause zur Schule."}
+          - {text: "Ihre Tochter ist 39 und lernt abends für das Abitur.", richtig: 1, warum: "Sie holt den Abschluss später nach."}
+          - {text: "Ihre Nichte hat Abitur und will Ärztin werden.", richtig: 2, warum: "Medizin lernt man an der Universität."}
+          - {text: "Ihre Enkelin ist 6 und kommt in die Grundschule.", richtig: 0, warum: "Hier beginnt der normale Weg."}
+          - {text: "Ihr Neffe ist 30 und geht jeden Tag ins Kolleg.", richtig: 1, warum: "Das Kolleg ist für Erwachsene."}
+      - person: timo
+        varianten:
+          - {text: "Er ist Bäcker und holt den Ersten Schulabschluss nach.", richtig: 1, warum: "Er ist erwachsen und holt nach."}
+          - {text: "Er wird Bäckermeister und will danach an die Hochschule.", richtig: 2, warum: "Als Meister darf er jedes Fach studieren."}
+          - {text: "Sein Sohn ist in der Klasse 9 der Realschule.", richtig: 0, warum: "Das ist die normale Schulzeit."}
+          - {text: "Er lernt allein und macht nur die Externenprüfung.", richtig: 1, warum: "Auch das ist Nachholen."}
+          - {text: "Seine Frau hat Abitur und lernt an der Uni Informatik.", richtig: 2, warum: "Sie ist schon an der Hochschule."}
+      - person: jasmin
+        varianten:
+          - {text: "Sie hat 5 Jahre gepflegt und will jetzt Pflegewissenschaft lernen.", richtig: 2, warum: "Ausbildung und Erfahrung öffnen die Tür zur Hochschule."}
+          - {text: "Ihre Tochter macht mit 16 den Mittleren Schulabschluss.", richtig: 0, warum: "Das ist die normale Schulzeit."}
+          - {text: "Ihr Mann ist 44 und besucht das Abendgymnasium.", richtig: 1, warum: "Abitur am Abend, neben der Arbeit."}
+          - {text: "Ihr Bruder macht ein Probestudium von einem Jahr.", richtig: 2, warum: "Das ist ein Weg ohne Abitur."}
+          - {text: "Ihr Sohn wechselt nach der Klasse 4 auf die Gesamtschule.", richtig: 0, warum: "Er geht als Kind ohne Pause weiter."}
+  suche:
+    - ["Einen Abschluss später machen heißt …", was, NACHHOLEN]
+    - ["Mit 6 Jahren kommt das Kind in die Schule.", erster, EINSCHULUNG]
+    - ["Diese Schule besuchen alle Kinder zuerst.", erster, GRUNDSCHULE]
+    - ["Mit diesem Abschluss darf man alles studieren.", erster, ABITUR]
+    - ["Hier lernen alle Kinder zusammen.", erster, GESAMTSCHULE]
+    - ["Unterricht nach der Arbeit: in der …", zweiter, ABENDSCHULE]
+    - ["Kurse für alle Erwachsenen, kurz VHS", zweiter, VOLKSHOCHSCHULE]
+    - ["Schule für Erwachsene am Tag", zweiter, KOLLEG]
+    - ["Nur die Prüfung machen, ohne die Schule", zweiter, EXTERNENPRÜFUNG]
+    - ["Geld vom Staat zum Lernen", zweiter, BAFÖG]
+    - ["Am 1. Bildungsweg lernt man am Tag. Am 2. oft am …", vergleich, ABEND]
+    - ["Damit studiert man an der Fachhochschule.", tueren, FACHHOCHSCHULREIFE]
+    - ["Sie darf ohne Abitur jedes Fach studieren.", ohne-abitur, MEISTERIN]
+    - ["Ein Jahr an der Uni zur Probe", ohne-abitur, PROBESTUDIUM]
+    - ["Diese Frau ist 34 und kommt aus der Ukraine.", beispiel, OLENA]
+    - ["Er unterrichtet Erwachsene.", dozent, DOZENT]
+    - ["Studium für Lehrerinnen und Lehrer", dozent, LEHRAMT]
+  woerter: [ABENDKURS, LEHRKRAFT, STUDIEREN, NACHBARIN, LERNKARTE]
+  spiel: "Die Nacht der Zweifel"
+  spickzettel:
+    - ["Als Kind, ohne Pause:", 1, ". Bildungsweg"]
+    - ["Später, als Erwachsener:", 2, ". Bildungsweg"]
+    - ["Damit darf man alles studieren:", "Abitur", ""]
+    - ["Ohne Abitur: Ausbildung und Jahre im Beruf:", 3, "Jahre"]
+    - ["Kurse für alle Erwachsenen:", "VHS", ""]
+raetsel:
+  - ["Sie leuchtet am Schreibtisch.", LAMPE]
+  - ["Schwarz, heiß, viele trinken ihn am Morgen.", KAFFEE]
+  - ["Er fährt, viele Menschen steigen ein.", BUS]
+  - ["In der Nacht liegt man darin.", BETT]
+  - ["Er leuchtet in der Nacht am Himmel.", MOND]
+  - ["Der Bäcker macht es in der Nacht.", BROT]
+  - ["Dort leiht man Bücher.", BIBLIOTHEK]
+  - ["Vor der Klasse steht eine große …", TAFEL]
+  - ["Man sitzt darauf.", STUHL]
+  - ["Großes Instrument, man bläst hinein.", TUBA]
+  - ["Am Ende fragt man, was man kann.", PRÜFUNG]
+  - ["Sie zeigt die Zeit.", UHR]
+test:
+  abc:
+    - - ["Was ist der 2. Bildungsweg?", "Erwachsene holen etwas nach.", "Kinder lernen zweimal.", "der Weg von der Schule zurück nach Hause", "Einen Schulabschluss."]
+      - ["Was ist der 1. Bildungsweg?", "die normale Schulzeit", "ein Kurs für Rentner", "der erste Tag in einer neuen Firma", "Ohne Pause bis zum Abschluss."]
+      - ["Ein Kind geht nach der Klasse 4 weiter zur Schule. Wohin zum Beispiel?", "zur Gesamtschule", "zum Kolleg", "zum Meisterkurs bei der Handwerkskammer", "Das ist eine weiterführende Schule."]
+      - ["Was kommt auf dem 1. Bildungsweg nach dem Schulabschluss?", "Ausbildung, Studium oder Beruf", "die Kita", "noch einmal die Klasse 1 bis 4", "Der Abschluss öffnet diese Türen."]
+      - ["Welcher Abschluss hieß früher oft „Realschulabschluss“?", "der Mittlere", "der Erste", "der Abschluss von der Universität", "Mittlerer Schulabschluss."]
+    - - ["Sie arbeiten am Tag. Welche Schule passt?", "die Abendschule", "das Kolleg", "eine Schule nur am Vormittag", "Unterricht nach der Arbeit."]
+      - ["Sie wollen am Tag lernen und haben Zeit. Sie möchten das Abitur. Was passt?", "das Kolleg", "die Grundschule", "ein Kochkurs am Samstag", "Eine Schule für Erwachsene am Tag."]
+      - ["Sie lernen gern allein. Was können Sie machen?", "die Externenprüfung", "nichts", "das Zeugnis selbst am Computer schreiben", "Nur die Prüfung an einer Schule."]
+      - ["Die VHS heißt „Hochschule“. Braucht man das Abitur?", "nein, jeder darf hin", "ja", "ja, und dazu noch ein Studium", "Das Wort täuscht."]
+      - ["Sie haben einen Schulabschluss aus Ihrem Land. Was tun Sie zuerst?", "ihn anerkennen lassen", "ihn wegwerfen", "in Deutschland mit der Klasse 1 anfangen", "Vielleicht ist er schon genug wert."]
+    - - ["Mit dem Ersten Schulabschluss möchte Ali weiterkommen. Was kann er?", "eine Ausbildung beginnen", "Medizin studieren", "gleich Lehrer am Gymnasium werden", "Diese Tür ist offen."]
+      - ["Pia hat das Abitur. Was darf sie studieren?", "jedes Fach", "gar nichts", "nur Fächer mit Computern und Technik", "Manche Fächer brauchen gute Noten."]
+      - ["Ben hat die Fachhochschulreife. Wo kann er studieren?", "an einer Fachhochschule", "in der Kita", "nirgends, er braucht zuerst das Abitur", "In manchen Ländern auch an der Uni."]
+      - ["Omar hat keinen Schulabschluss. Darf ein Betrieb ihn ausbilden?", "ja", "nein, das ist verboten", "ja, aber nur für einen Tag", "Das Gesetz schreibt keinen vor."]
+      - ["Was meinen Leute mit „Fachabitur“ meistens?", "die Fachhochschulreife", "den Führerschein", "das Abitur mit nur sehr guten Noten", "Offiziell heißt es anders."]
+    - - ["Eine Meisterin möchte studieren. Darf sie?", "ja, jedes Fach", "nein", "ja, aber erst mit 50 Jahren", "Auch ohne Abitur."]
+      - ["Ein Krankenpfleger, 4 Jahre im Beruf, kein Abitur. Was darf er studieren?", "ein passendes Fach", "nichts", "jedes Fach, ohne Prüfung und sofort", "Zum Beispiel Pflegewissenschaft."]
+      - ["Was macht man ohne Abitur oft vor dem Studium?", "eine Prüfung an der Hochschule", "einen Sprachtest für Kinder", "eine Reise durch alle Bundesländer", "Oder ein Probestudium."]
+      - ["Sie wissen nicht, ob Sie ohne Abitur studieren dürfen. Wen fragen Sie?", "die Hochschule", "den Busfahrer", "niemanden, denn es geht sicher nicht", "Die Regeln sind verschieden."]
+      - ["Wie heißt der Weg „Beruf, dann Studium“ manchmal?", "3. Bildungsweg", "0. Bildungsweg", "Bildungsweg für Kinder und Jugendliche", "Mit Erfahrung aus dem Beruf."]
+    - - ["Wo arbeitet eine Dozentin zum Beispiel?", "an der Volkshochschule", "in der Kita", "als Klassenlehrerin in der Grundschule", "Sie unterrichtet Erwachsene."]
+      - ["Was braucht man für Kurse mit Erwachsenen oft?", "Fachwissen und Erfahrung", "gar nichts", "immer einen Doktor von der Universität", "Und man kann gut erklären."]
+      - ["Sie wollen Lehrer an einer staatlichen Schule werden. Was brauchen Sie meistens?", "ein Studium für das Lehramt", "eine laute Stimme", "nur ein Zertifikat aus einem Wochenendkurs", "Hier gelten feste Regeln."]
+      - ["Ein Koch mit 15 Jahren Erfahrung möchte unterrichten. Geht das?", "ja, zum Beispiel in Kursen", "nein, nie", "ja, aber nur Mathe am Gymnasium", "Der Weg geht über den Beruf."]
+      - ["Was lernt man in der Pädagogik?", "gut unterrichten", "Autos reparieren", "wie man Verträge mit Firmen schreibt", "Das hilft im Unterricht."]
+    - - ["Wer bekommt BAföG für die Abendschule? Es ist Geld …", "vom Staat", "von der Bank", "von den Kindern der Schülerin", "Schüler müssen es nicht zurückzahlen."]
+      - ["Eine Freundin sagt: „Mit 40 bist du zu alt für die Schule.“ Was stimmt?", "Man kann auch dann lernen.", "Sie hat recht.", "Ab 30 ist die Schule verboten.", "Der 2. Bildungsweg ist für Erwachsene."]
+      - ["Was ist ein Vorteil von einem höheren Abschluss?", "mehr Türen sind offen", "weniger Steuern", "man muss danach nie wieder arbeiten", "Ausbildung, Studium, bessere Arbeit."]
+      - ["Ihr Schulzeugnis aus dem Ausland: Wer prüft es?", "eine Stelle im Bundesland", "die Polizei", "die Lehrerin von meinem Kind", "Die Zeugnisanerkennungsstelle."]
+      - ["Öffentliche Abendschule: Was zahlt man meistens?", "kein Schulgeld", "500 Euro in der Woche", "die Hälfte vom eigenen Lohn", "Kurse an der VHS kosten oft etwas."]
+  janein:
+    - - ["Ist der 2. Bildungsweg meistens für Erwachsene?", ja, "Oft nach einer Pause."]
+      - ["Sind die nachgeholten Abschlüsse weniger wert?", nein, "Es sind dieselben Abschlüsse."]
+      - ["Kann man neben der Arbeit das Abitur machen?", ja, "Zum Beispiel am Abendgymnasium."]
+      - ["Muss man für den 2. Bildungsweg wieder in die Grundschule?", nein, "Man lernt mit Erwachsenen."]
+      - ["Heißen Abschlüsse in jedem Bundesland genau gleich?", nein, "Viele haben eigene Namen."]
+    - - ["Gibt es an der VHS auch Kurse für einen Schulabschluss?", ja, "Sie bereiten auf die Prüfung vor."]
+      - ["Lernt man am Kolleg nur am Abend?", nein, "Am Kolleg lernt man am Tag."]
+      - ["Muss man bei der Externenprüfung die Schule vorher besuchen?", nein, "Man macht dort nur die Prüfung."]
+      - ["Braucht man für das Abendgymnasium oft eine Ausbildung oder Berufserfahrung?", ja, "Fragen Sie bei der Schule."]
+      - ["Muss man BAföG für die Abendschule später zurückzahlen?", nein, "Schüler müssen das nicht."]
+    - - ["Verlangt das Gesetz für jede Ausbildung einen Schulabschluss?", nein, "Aber viele Betriebe wünschen ihn."]
+      - ["Kann man mit der Ausbildung auch einen Schulabschluss bekommen?", ja, "Meistens den Ersten."]
+      - ["Darf man mit dem Abitur nur an der Fachhochschule studieren?", nein, "Man darf an alle Hochschulen."]
+      - ["Kann ein Abschluss aus dem Ausland in Deutschland gelten?", ja, "Man lässt ihn anerkennen."]
+      - ["Kann man vom Ersten zum Mittleren Schulabschluss weitergehen?", ja, "Auch als Erwachsener."]
+    - - ["Ist ein Dozent immer ein Lehrer an einer staatlichen Schule?", nein, "Er unterrichtet meistens Erwachsene."]
+      - ["Kann man ohne Studium Kurse für Erwachsene geben?", ja, "Mit Wissen und Erfahrung aus dem Beruf."]
+      - ["Gibt es einen offiziellen „Dozentenschein“?", nein, "Aber oft braucht man andere Nachweise."]
+      - ["Ist das Referendariat eine bezahlte Zeit an einer Schule?", ja, "Sie kommt nach dem Lehramtsstudium."]
+      - ["Studieren immer mehr Menschen ohne Abitur?", ja, "Mit Erfahrung aus dem Beruf."]
+  wort:
+    - - ["Unterricht: 3 Stunden an jedem Abend, 4 Abende pro Woche. Wie viele Stunden sind das?", "12", "12 Stunden", "3 mal 4."]
+      - ["Unterricht: 3 Stunden an jedem Abend, 5 Abende pro Woche. Wie viele Stunden sind das?", "15", "15 Stunden", "3 mal 5."]
+      - ["Unterricht: 5 Stunden an jedem Abend, 2 Abende pro Woche. Wie viele Stunden sind das?", "10", "10 Stunden", "5 mal 2."]
+      - ["Unterricht: 4 Stunden an jedem Abend, 4 Abende pro Woche. Wie viele Stunden sind das?", "16", "16 Stunden", "4 mal 4."]
+      - ["Unterricht: 3 Stunden an jedem Abend, 3 Abende pro Woche. Wie viele Stunden sind das?", "9", "9 Stunden", "3 mal 3."]
+    - - ["Sara ist 36 und braucht 3 Jahre bis zum Abitur. Wie alt ist sie dann?", "39", "39 Jahre", "36 + 3."]
+      - ["Paul ist 51 und braucht 3 Jahre bis zum Abitur. Wie alt ist er dann?", "54", "54 Jahre", "51 + 3."]
+      - ["Lina ist 27 und braucht 3 Jahre bis zum Abitur. Wie alt ist sie dann?", "30", "30 Jahre", "27 + 3."]
+      - ["Igor ist 44 und braucht 3 Jahre bis zum Abitur. Wie alt ist er dann?", "47", "47 Jahre", "44 + 3."]
+      - ["Ewa ist 32 und braucht 3 Jahre bis zum Abitur. Wie alt ist sie dann?", "35", "35 Jahre", "32 + 3."]
+    - - ["Ausbildung 3 Jahre, danach 3 Jahre im Beruf. Wie viele Jahre sind das bis zum Studium ohne Abitur?", "6", "6 Jahre", "3 + 3."]
+      - ["Ausbildung 2 Jahre, danach 3 Jahre im Beruf. Wie viele Jahre sind das bis zum Studium ohne Abitur?", "5", "5 Jahre", "2 + 3."]
+      - ["Man lernt 25 Minuten am Tag. Wie viele Minuten sind das in 7 Tagen?", "175", "175 Minuten", "25 mal 7."]
+      - ["Man lernt 50 Minuten am Tag. Wie viele Minuten sind das in 7 Tagen?", "350", "350 Minuten", "50 mal 7."]
+      - ["Man lernt 60 Minuten am Tag. Wie viele Minuten sind das in 7 Tagen?", "420", "420 Minuten", "60 mal 7."]
+    - - ["Feierabend 17:00 Uhr, der Unterricht beginnt um 18:15 Uhr. Wie viele Minuten bleiben für den Weg?", "75", "75 Minuten", "Von 17:00 bis 18:15."]
+      - ["Feierabend 16:30 Uhr, der Unterricht beginnt um 18:00 Uhr. Wie viele Minuten bleiben für den Weg?", "90", "90 Minuten", "Von 16:30 bis 18:00."]
+      - ["Feierabend 17:20 Uhr, der Unterricht beginnt um 18:00 Uhr. Wie viele Minuten bleiben für den Weg?", "40", "40 Minuten", "Von 17:20 bis 18:00."]
+      - ["Feierabend 17:15 Uhr, der Unterricht beginnt um 18:00 Uhr. Wie viele Minuten bleiben für den Weg?", "45", "45 Minuten", "Von 17:15 bis 18:00."]
+      - ["Feierabend 17:10 Uhr, der Unterricht beginnt um 18:00 Uhr. Wie viele Minuten bleiben für den Weg?", "50", "50 Minuten", "Von 17:10 bis 18:00."]
+    - - ["Eine Prüfung hat 60 Punkte. Tim hat 48. Wie viele Punkte fehlen ihm?", "12", "12 Punkte", "60 – 48."]
+      - ["Eine Prüfung hat 80 Punkte. Eva hat 61. Wie viele Punkte fehlen ihr?", "19", "19 Punkte", "80 – 61."]
+      - ["Eine Prüfung hat 50 Punkte. Leo hat 42. Wie viele Punkte fehlen ihm?", "8", "8 Punkte", "50 – 42."]
+      - ["Eine Prüfung hat 100 Punkte. Gina hat 83. Wie viele Punkte fehlen ihr?", "17", "17 Punkte", "100 – 83."]
+      - ["Eine Prüfung hat 70 Punkte. Olaf hat 57. Wie viele Punkte fehlen ihm?", "13", "13 Punkte", "70 – 57."]
