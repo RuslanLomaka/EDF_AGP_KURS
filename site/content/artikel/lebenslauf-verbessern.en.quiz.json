@@ -1,0 +1,245 @@
+{
+  "title": "Improve your CV",
+  "questions": [
+    {
+      "question": "Which line shows an achievement and not just a duty?",
+      "answers": [
+        {
+          "text": "Cleaned 14 rooms per shift, passed every inspection",
+          "correct": true
+        },
+        {
+          "text": "Responsible for cleaning all the rooms on two floors",
+          "correct": false
+        },
+        {
+          "text": "Demanding position in the housekeeping department",
+          "correct": false
+        }
+      ],
+      "explanation": "An amount and a result turn a duty into proof. “Responsible for” only says what you were supposed to do.",
+      "sources": [
+        {
+          "title": "Federal Employment Agency: application guide (German)",
+          "url": "https://www.arbeitsagentur.de/vor-ort/datei/bewerbungskompass_arbeit_ba273273.pdf"
+        }
+      ]
+    },
+    {
+      "question": "You no longer know exactly how many parcels it was per day. What do you write?",
+      "answers": [
+        {
+          "text": "An honest estimate with „rund“ or „etwa“ (about)",
+          "correct": true
+        },
+        {
+          "text": "Nothing at all, because numbers have to be exact",
+          "correct": false
+        },
+        {
+          "text": "The number from your best day, because that is true too",
+          "correct": false
+        }
+      ],
+      "explanation": "Estimates are fine if you mean a normal day and write „rund“. Your best day would be an exaggeration.",
+      "sources": [
+        {
+          "title": "Federal Employment Agency: application guide (German)",
+          "url": "https://www.arbeitsagentur.de/vor-ort/datei/bewerbungskompass_arbeit_ba273273.pdf"
+        }
+      ]
+    },
+    {
+      "question": "What is the best way to explain a gap?",
+      "answers": [
+        {
+          "text": "Name it briefly and show what you can do today",
+          "correct": true
+        },
+        {
+          "text": "Write only the years so that nobody notices the gap",
+          "correct": false
+        },
+        {
+          "text": "Give detailed reasons and add a short apology",
+          "correct": false
+        }
+      ],
+      "explanation": "One calm, honest line is enough. Leaving out the months only makes the reader curious.",
+      "sources": [
+        {
+          "title": "Federal Employment Agency: the CV (German)",
+          "url": "https://www.arbeitsagentur.de/bildung/bewerbung/lebenslauf"
+        }
+      ]
+    },
+    {
+      "question": "The advert says „Staplerschein von Vorteil“ (forklift licence an advantage). What does that mean?",
+      "answers": [
+        {
+          "text": "It is a plus, but not a must.",
+          "correct": true
+        },
+        {
+          "text": "Without the licence there is no point in applying.",
+          "correct": false
+        },
+        {
+          "text": "The company will pay for your forklift licence.",
+          "correct": false
+        }
+      ],
+      "explanation": "„Von Vorteil“ marks a nice-to-have. A must is marked by words such as „erforderlich“ or „zwingend“.",
+      "sources": [
+        {
+          "title": "Federal Employment Agency: application guide (German)",
+          "url": "https://www.arbeitsagentur.de/vor-ort/datei/bewerbungskompass_arbeit_ba273273.pdf"
+        }
+      ]
+    },
+    {
+      "question": "You do not meet every point in an advert. What is right?",
+      "answers": [
+        {
+          "text": "Many HR managers say themselves that adverts ask for too much.",
+          "correct": true
+        },
+        {
+          "text": "An application only makes sense if you really meet every single requirement.",
+          "correct": false
+        },
+        {
+          "text": "You mention missing points only after the trial period.",
+          "correct": false
+        }
+      ],
+      "explanation": "In a 2026 survey, 71 out of 100 said so. But if the law requires something and you do not have it, it will not work yet.",
+      "sources": [
+        {
+          "title": "Stepstone and HTW Berlin, October 2026 (German)",
+          "url": "https://www.onvista.de/news/2026/10-28-anforderungsfalle-bei-der-jobsuche-stellenanzeigen-verlangen-oft-mehr-als-noetig-und-bremsen-bewerbende-aus-0-37-26569283"
+        }
+      ]
+    },
+    {
+      "question": "How do you use keywords correctly?",
+      "answers": [
+        {
+          "text": "Use words from the advert if they are true, with the proof next to them",
+          "correct": true
+        },
+        {
+          "text": "Copy as many words as possible from the advert into one long list",
+          "correct": false
+        },
+        {
+          "text": "Write them all in white on white so that only the computer reads them",
+          "correct": false
+        }
+      ],
+      "explanation": "A word without an example proves nothing. Hidden words get found, and then the trust is gone.",
+      "sources": [
+        {
+          "title": "IT Brief: survey on applicant software",
+          "url": "https://itbrief.co.uk/story/study-reveals-ats-rarely-auto-rejects-cvs-debunks-75-myth"
+        }
+      ]
+    },
+    {
+      "question": "What have studies shown about typing errors in a CV?",
+      "answers": [
+        {
+          "text": "Even two mistakes make an invitation somewhat less likely.",
+          "correct": true
+        },
+        {
+          "text": "They only matter in office jobs where people write a lot.",
+          "correct": false
+        },
+        {
+          "text": "HR staff only start to care after about ten mistakes.",
+          "correct": false
+        }
+      ],
+      "explanation": "In the study, two mistakes cost about 7 percentage points and five about 18. This was also true for jobs with little writing.",
+      "sources": [
+        {
+          "title": "PLOS ONE: spelling mistakes in CVs",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10075394/"
+        }
+      ]
+    },
+    {
+      "question": "Many applications are written by AI today. What makes you stand out?",
+      "answers": [
+        {
+          "text": "Your own numbers, a small story and a real reason",
+          "correct": true
+        },
+        {
+          "text": "Especially smooth sentences with as much modern jargon as possible",
+          "correct": false
+        },
+        {
+          "text": "A hundred applications at once, because quantity wins",
+          "correct": false
+        }
+      ],
+      "explanation": "In a 2026 survey, 41 out of 100 HR managers reject obvious AI texts. An AI cannot invent real examples for you.",
+      "sources": [
+        {
+          "title": "kununu: survey of HR managers 2026 (German)",
+          "url": "https://news.kununu.com/ki-bewerbung-41-prozent-der-personaler-sortieren-direkt-aus/"
+        }
+      ]
+    },
+    {
+      "question": "What belongs in your career profile for the AI assistant?",
+      "answers": [
+        {
+          "text": "Achievements, short stories, your writing style and your limits",
+          "correct": true
+        },
+        {
+          "text": "Name, address, phone and date of birth, so the letter is complete",
+          "correct": false
+        },
+        {
+          "text": "A finished cover letter that suits every company",
+          "correct": false
+        }
+      ],
+      "explanation": "The assistant does not need your contact details. You add them yourself at the end, in your own document.",
+      "sources": [
+        {
+          "title": "Google: skills in Gemini",
+          "url": "https://support.google.com/gemini/answer/17094296?hl=de"
+        }
+      ]
+    },
+    {
+      "question": "Your assistant has drafted a cover letter. What do you do next?",
+      "answers": [
+        {
+          "text": "Check every sentence, change a part yourself and send it yourself",
+          "correct": true
+        },
+        {
+          "text": "Let it send the letter at once, because the AI knows my profile",
+          "correct": false
+        },
+        {
+          "text": "Ask the AI to add a few more good achievements",
+          "correct": false
+        }
+      ],
+      "explanation": "AI makes mistakes and was not there. Your name is under the letter, so you decide.",
+      "sources": [
+        {
+          "title": "Federal Employment Agency: application guide (German)",
+          "url": "https://www.arbeitsagentur.de/vor-ort/datei/bewerbungskompass_arbeit_ba273273.pdf"
+        }
+      ]
+    }
+  ]
+}

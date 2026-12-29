@@ -1,0 +1,346 @@
+# The game "Helden in Zivil" in the lesson lebenslauf-verbessern: superheroes without villains look for normal jobs; a tailor's shop makes CVs to measure.
+# Main kind of play: the tailor's shop (art: schneidern, assets/abenteuer-schneidern.js): sort the lines of an advert, then sew an honest proof onto every demand.
+# All people, firms and powers are invented. Translations of auftrag, merke and satz: lebenslauf-verbessern.sprachen.yaml; the English game: lebenslauf-verbessern.en.abenteuer.yaml.
+titel: "Helden in Zivil"
+einleitung: "In Blitzhausen gibt es seit einem Jahr keine Bösewichte mehr. Der letzte macht jetzt Yoga. Für die Superhelden ist das schlimm: Sie sind arbeitslos. Zum Glück gibt es die Schneiderei Zwirn. Dort bekommt man Anzüge nach Maß und Lebensläufe nach Maß. Heute ist sehr viel los. Und Sie haben das Maßband."
+ende:
+  titel: "Blitzhausen geht wieder zur Arbeit. Manche fliegen."
+  ort: "in Blitzhausen"
+  alle: "Sie haben alles entdeckt. Ihre Superkraft ist: genau hinschauen."
+  spaeter: "Drei Monate später …"
+  epilog:
+    - {szene: trude, gut: "Trude Sturm bringt Pakete, sogar in den zehnten Stock. Sie klingelt am Fenster. Die Kunden haben sich fast daran gewöhnt.", sonst: "Trude Sturm hat im Gespräch gesagt, dass sie die Beste der Welt ist. Jetzt fragt der Chef jeden Tag, ob die Welt auch pünktlich war."}
+    - {szene: igor, gut: "Igor arbeitet im Lager. Niemand hat ihn je gesehen, aber alle wissen: Wenn die Palette schwebt, ist er da.", sonst: "Igor hat eine Stelle gefunden. Leider hat ihn am ersten Tag niemand bemerkt. Er sagt, das Kantinenessen ist gut."}
+    - {szene: lawinia, gut: "Lawinia Firn leitet jetzt die kalte Küche. Ihr Kartoffelsalat ist berühmt. Ihre Lücke ist es auch: Alle wollen die Geschichte vom Gletscher hören.", sonst: "Lawinia Firn hat zwei Jahre Gletscher als „Wellness“ in den Lebenslauf geschrieben. Jetzt bekommt sie Post von Hotels."}
+    - {szene: textomat, gut: "Der Textomat schreibt jetzt nur noch Entwürfe. Unter jedem steht: „Bitte prüfen. Ich war nicht dabei.“", sonst: "Der Textomat hat hundert Firmen geschrieben, dass er sie alle liebt. Elf haben geantwortet. Es ist kompliziert."}
+    - {aufgaben: 3, gut: "Bao hat den Fingerhut an eine Kette gehängt. Er näht seinen ersten Umhang. Für die Taube.", sonst: "Bao sucht seinen Fingerhut immer noch. Er näht so lange mit einem Fahrradhelm auf dem Finger."}
+stufen:
+  - {ab: 0, name: "Knopf-Sucher", text: "Aller Anfang ist schief genäht. Lesen Sie die Abschnitte 2 bis 5 noch einmal und spielen Sie noch eine Runde."}
+  - {ab: 7, name: "Gesellin oder Geselle", text: "Die Nähte halten schon. Achten Sie noch mehr auf die Signalwörter und auf Beweise, die man prüfen kann."}
+  - {ab: 12, name: "Meisterin oder Meister", text: "Sie finden zu jedem Muss einen ehrlichen Beweis. Jetzt ist Ihr eigener Lebenslauf dran."}
+  - {ab: 16, name: "Superkraft: Maßarbeit", text: "Sie lesen Anzeigen schneller, als Trude fliegt. Blitzhausen näht Ihnen einen Umhang. Mit Taschen!"}
+helden:
+  - {name: "Ophelia Brandt", vorname: "Ophelia", anrede: "Frau Brandt", aussehen: {haut: "#f1c6a8", haar: "#9a3412", frisur: dutt, hemd: "#0f766e", hose: "#1f2937"}}
+  - {name: "Cem Aksoy", vorname: "Cem", anrede: "Herr Aksoy", aussehen: {haut: "#dba67c", haar: "#2b1f1a", frisur: kurz, brille: true, hemd: "#b45309", hose: "#1e3a5f"}}
+  - {name: "Wanjiku Maina", vorname: "Wanjiku", anrede: "Frau Maina", aussehen: {haut: "#6b4327", haar: "#17131c", frisur: locken, hemd: "#7c3aed", hose: "#374151"}}
+  - {name: "Radu Popescu", vorname: "Radu", anrede: "Herr Popescu", aussehen: {haut: "#efc3a0", haar: "#6b7280", frisur: glatze, bart: true, hemd: "#2563eb", hose: "#44403c"}}
+team:
+  trude: {name: "Trude Sturm", rolle: "kann fliegen, war lange „Die Bö“", aussehen: {haut: "#f3cdb4", haar: "#d8a441", frisur: lang, hemd: "#1d4ed8", hose: "#1f2937", umhang: "#d92d20", maske: "#1f3f8f"}}
+  igor: {name: "Igor", rolle: "unsichtbar, trägt heute zum Glück Kleidung", aussehen: {haut: "#bcd3e6", haar: "#a5c0d8", frisur: kurz, hemd: "#15803d", hose: "#334155", umhang: "#ffd34d"}}
+  lawinia: {name: "Lawinia Firn", rolle: "kann Eis machen, auch Erdbeereis", aussehen: {haut: "#e8d3cf", haar: "#e6eef7", frisur: dutt, hemd: "#0891b2", hose: "#1e3a5f", umhang: "#8fd0ff", maske: "#164e63"}}
+orte:
+  atelier:
+    titel: "Die Schneiderei Zwirn"
+    wann: "8:30 Uhr, überall Stecknadeln"
+    start: [8, 9]
+    farben: {wand: "#a8576f", mauer: "#4a2433", boden: "#c99a68"}
+    karte:
+      - "##################"
+      - "#WFWWWFWUWFWWWFWN#"
+      - "#ЦЦЦЦ......RRRR..#"
+      - "#................#"
+      - "#..............Б.#"
+      - "#.Б...tttt.......#"
+      - "#.....SSSS.....Б.#"
+      - "#................#"
+      - "#.Б............P.#"
+      - "#................#"
+      - "########D#########"
+  strasse:
+    titel: "Die Heldengasse"
+    wann: "11 Uhr, am Himmel ist kein Verkehr"
+    jahreszeit: fruehling
+    start: [1, 7]
+    farben: {fassade: "#d8a48f"}
+    tiere:
+      - {art: katze, von: [11, 8], bis: [17, 8], name: "Eine Katze", text: "Sie sitzt oft auf Bäumen. Früher kam dann ein Held. Heute klettert sie selbst herunter und ist sehr stolz."}
+    karte:
+      - "XXXXXXXXXXXXXXXXXXXX"
+      - "EfEfEdEfEEEfEdEfEfEE"
+      - "EEEEEdEEEEEEEdEEEEEE"
+      - "pppppppppppppppppppp"
+      - "pLpppppppLppppppppLp"
+      - "pppppppppppppppppppp"
+      - "gggAggggggggggAggggg"
+      - "hhhhhhhhhhhhhhhhhhhh"
+      - "gggggiggggggggggiggg"
+      - "gAggggggAgggggggggAg"
+  kantine:
+    titel: "Die alte Helden-Kantine"
+    wann: "13 Uhr, heute gibt es Suppe für Starke"
+    start: [8, 8]
+    farben: {wand: "#6fa8b8", mauer: "#2f4a57", boden: "#b8c6cc"}
+    karte:
+      - "##################"
+      - "#WWFWWUWWWWFWWNWW#"
+      - "#KKKKQ....cccc..V#"
+      - "#................#"
+      - "#................#"
+      - "#..tt.......tt...#"
+      - "#..SS.......SS...#"
+      - "#................#"
+      - "#.P............O.#"
+      - "########D#########"
+  dach:
+    titel: "Das Dach der Heldenzentrale"
+    wann: "18 Uhr, letzter Termin"
+    licht: abend
+    start: [2, 7]
+    farben: {boden: "#8a8194", fassade: "#6a6078"}
+    karte:
+      - "88888888888888888888"
+      - "88888888888888888888"
+      - "zzzzzzzzzzzzzzzzzzzz"
+      - "______________Ж_____"
+      - "____________________"
+      - "_L_____P_____P____L_"
+      - "____________________"
+      - "____________________"
+      - "_____Ц___________Y__"
+      - "zzzzzzzzzzzzzzzzzzzz"
+personen:
+  - {id: rosalie, name: "Rosalie Zwirn", rolle: "Schneidermeisterin", ort: atelier, steht: [8, 4], treff: [9, 4], blick: rechts, aussehen: {haut: "#eec3a3", haar: "#c9ccd4", frisur: dutt, brille: true, hemd: "#be185d", hose: "#3b2f4a"}, nebenbei: ["„Ein guter Lebenslauf ist wie eine gute Hose“, sagt Rosalie. „Er passt, und nichts rutscht.“", "„Ich habe 1.000 Umhänge genäht“, sagt Rosalie. „Keiner hatte Taschen. Helden denken nie an Taschen.“"]}
+  - {id: bao, name: "Bao", rolle: "Lehrling im ersten Jahr", ort: atelier, steht: [4, 8], treff: [5, 8], blick: rechts, aussehen: {haut: "#efc79f", haar: "#1b1720", frisur: kurz, hemd: "#ffd34d", hose: "#1f4e79"}, nebenbei: ["„Meine Superkraft ist Fadenfinden“, sagt Bao. „Ich habe immer einen auf der Hose.“", "„Gestern habe ich mich selbst an einen Vorhang genäht“, sagt Bao. „Es war ein ruhiger Tag.“"]}
+  - {id: trude, name: "Trude Sturm", rolle: "kann fliegen, war lange „Die Bö“", ort: atelier, steht: [13, 5], treff: [12, 5], blick: links, aussehen: {haut: "#f3cdb4", haar: "#d8a441", frisur: lang, hemd: "#1d4ed8", hose: "#1f2937", umhang: "#d92d20", maske: "#1f3f8f"}, nebenbei: ["„Fliegen ist schön“, sagt Trude. „Nur die Mücken. Immer die Mücken.“", "„Früher habe ich Züge angehalten“, sagt Trude. „Heute halte ich Türen auf. Die Leute sagen öfter Danke.“"]}
+  - {id: kolossal, name: "Captain Kolossal", rolle: "stark, und sagt es auch", ort: strasse, steht: [4, 5], treff: [5, 5], blick: rechts, aussehen: {haut: "#d9a47c", haar: "#2b1f1a", frisur: kurz, bart: true, hemd: "#ffd34d", hose: "#b3261e", umhang: "#7c3aed", maske: "#5b21b6"}, nebenbei: ["„Ich habe die Sonne erfunden“, sagt Captain Kolossal. Dann überlegt er. „Fast.“", "„Wissen Sie, wie viele Sit-ups ich mache?“, fragt Captain Kolossal. „Einen. Aber was für einen!“"]}
+  - {id: mette, name: "Mette Sørensen", rolle: "malt Schilder", ort: strasse, steht: [10, 5], treff: [9, 5], blick: links, aussehen: {haut: "#f6d5bb", haar: "#b45309", frisur: lang, hemd: "#ffffff", hose: "#0f766e"}, nebenbei: ["„Auf diesem Schild fehlt ein Buchstabe“, sagt Mette. „Ich verrate nicht, welcher. Ich suche ihn auch.“", "„Rot heißt Halt, Grün heißt Los“, sagt Mette. „Und Rosa heißt: Ich hatte nur noch Rosa.“"]}
+  - {id: igor, name: "Igor", rolle: "unsichtbar, trägt heute zum Glück Kleidung", ort: strasse, steht: [16, 5], treff: [15, 5], blick: links, aussehen: {haut: "#bcd3e6", haar: "#a5c0d8", frisur: kurz, hemd: "#15803d", hose: "#334155"}, nebenbei: ["„Ich stehe hier seit 20 Minuten“, sagt Igor. „Drei Leute haben mich mit ihrem Regenschirm verwechselt.“", "„Verstecken spielen will niemand mehr mit mir“, sagt Igor traurig."]}
+  - {id: specht, name: "Holger Specht", rolle: "Hausmeister, war „Der Klopfer“", ort: kantine, steht: [4, 4], treff: [5, 4], blick: rechts, aussehen: {haut: "#efc6a4", haar: "#8b929e", frisur: glatze, bart: true, hemd: "#64748b", hose: "#1f2937"}, nebenbei: ["„Früher bin ich durch Wände gegangen“, sagt Herr Specht. „Heute repariere ich sie.“", "„Türen sind eine tolle Erfindung“, sagt Herr Specht. „Das hat mir nur niemand gesagt.“"]}
+  - {id: lawinia, name: "Lawinia Firn", rolle: "kann Eis machen, auch Erdbeereis", ort: kantine, steht: [12, 4], treff: [11, 4], blick: links, aussehen: {haut: "#e8d3cf", haar: "#e6eef7", frisur: dutt, hemd: "#0891b2", hose: "#1e3a5f", umhang: "#8fd0ff", maske: "#164e63"}, nebenbei: ["„Mir ist warm“, sagt Lawinia. Es sind 9 Grad.", "„Meine Suppe wird immer kalt“, sagt Lawinia. „Ich muss nur hinschauen.“"]}
+  - {id: textomat, name: "Der Textomat", rolle: "schreibt alles, sehr schnell", ort: dach, steht: [7, 4], treff: [6, 4], blick: links, aussehen: {wesen: roboter}, nebenbei: ["„Ich bin begeistert, dynamisch und lösungsorientiert“, sagt der Textomat. „Fragen Sie mich bitte nicht, was das heißt.“", "„Ich habe heute 412 Texte geschrieben“, sagt der Textomat. „Es war 412-mal derselbe.“"]}
+  - {id: adjoa, name: "Adjoa Blitz", rolle: "Direktorin, hat immer eine Stoppuhr", ort: dach, steht: [15, 5], treff: [14, 6], blick: links, aussehen: {haut: "#7a4a2e", haar: "#1b1720", frisur: kurz, brille: true, hemd: "#f4f4f8", hose: "#7f1d1d"}, nebenbei: ["„Ich war einmal die schnellste Frau der Stadt“, sagt Frau Blitz. „Jetzt lese ich Bewerbungen. Das ist fast dasselbe.“", "„Mein Mittagessen dauert vier Sekunden“, sagt Frau Blitz. „Das Kauen ist das Problem.“"]}
+nebenaufgaben:
+  - id: fingerhut
+    von: bao
+    titel: "Baos Fingerhut"
+    bitte: "„Mein Fingerhut ist weg!“, ruft Bao. „Ohne ihn näht die Nadel mich. Helfen Sie mir suchen?“"
+    wartet: "„Er ist klein und rund und glänzt“, sagt Bao. „Vielleicht ist er zu den Stoffen gerollt. Er mag Stoffe.“"
+    ding: "Ein glänzender Fingerhut"
+    bild: helm
+    bei: [13, 3]
+    fund: "Vor dem Regal liegt etwas Kleines, das glänzt. Es sieht aus wie ein Helm für eine Maus. Es ist der Fingerhut. Bringen Sie ihn Bao."
+    dank: "„Mein Finger ist gerettet!“, ruft Bao. „Sie sind ein Held. Oder eine Heldin. Umhänge sind im Angebot.“"
+  - id: broetchen
+    von: specht
+    titel: "Das verlorene Brot"
+    bitte: "„Jemand hat mein Pausenbrot genommen“, sagt Herr Specht. „Mit Wurst. Es war das Beste an diesem Tag. Der Tag hatte noch nicht viel.“"
+    wartet: "„Ich war zuletzt bei den Paketen“, sagt Herr Specht. „Es riecht nach Wurst, aber alles riecht hier nach Wurst.“"
+    ding: "Ein Pausenbrot mit Wurst"
+    bild: wurst
+    bei: [14, 8]
+    fund: "Neben den Paketen liegt ein Pausenbrot. Auf dem Papier steht: „Gehört H. S. Auch für Unsichtbare verboten.“ Bringen Sie es Herrn Specht."
+    dank: "„Danke“, sagt Herr Specht mit vollem Mund. „Wenn Sie einmal durch eine Wand müssen: Ich habe den Schlüssel.“"
+  - id: brief
+    von: mette
+    an: adjoa
+    titel: "Post für das Dach"
+    bitte: "„Dieser Brief muss auf das Dach, zu Frau Blitz“, sagt Mette. „Früher ist einfach jemand hochgeflogen. Nehmen Sie ihn bitte mit? Der Aufzug geht auch.“"
+    wartet: "„Frau Blitz ist abends auf dem Dach der Heldenzentrale“, sagt Mette. „Sie erkennen sie an der Stoppuhr.“"
+    ding: "Ein Brief für Frau Blitz"
+    bild: brief
+    dank: "Frau Blitz öffnet den Brief, liest ihn und faltet ihn zusammen. „Zwei Sekunden“, sagt sie. „Schöner Brief.“"
+entdeckungen:
+  - {ort: atelier, bei: [2, 2], name: "Die Stange mit den Kostümen", text: "An einem Umhang hängt ein Zettel: „Bitte nicht in die Waschmaschine. Er wehrt sich.“"}
+  - {ort: atelier, bei: [2, 5], name: "Eine Puppe", text: "Sie trägt einen halben Anzug. Auf dem Schild steht: „Für einen Helden, der nur von rechts kämpft.“"}
+  - {ort: atelier, bei: [16, 1], name: "Das Brett", text: "Dort hängt eine Anzeige: „Bösewicht gesucht, Teilzeit. Eigener Schnurrbart von Vorteil.“"}
+  - {ort: strasse, bei: [14, 6], name: "Ein Baum", text: "Im Baum hängt ein kleines Schild: „Katzenrettung heute geschlossen.“ Die Katze liest es jeden Tag."}
+  - {ort: strasse, bei: [13, 2], name: "Eine alte Tür", text: "Hier war das Geheimversteck der Helden. An der Klingel steht: „Geheimversteck“."}
+  - {ort: kantine, bei: [16, 2], name: "Der Automat", text: "Er verkauft Mut in Dosen. Es ist Limonade. Sie hilft trotzdem."}
+  - {ort: kantine, bei: [14, 1], name: "Der Speiseplan", text: "„Montag: Kraftsuppe. Dienstag: Kraftsuppe. Mittwoch: Der Koch hat keine Kraft mehr.“"}
+  - {ort: dach, bei: [14, 3], name: "Die Antenne", text: "Früher kamen hier Notrufe an. Heute kommt nur noch die Frage, ob man auch Umzüge macht."}
+  - {ort: dach, bei: [17, 8], name: "Der Papierstapel", text: "Das sind 300 Bewerbungen. Auf 200 steht: „Ich bin ein Teamplayer.“ Es sind alles Einzelkämpfer."}
+szenen:
+  - id: erfolg
+    bei: rosalie
+    uhr: "8:30"
+    auftrag: "In der Schneiderei Zwirn steht Rosalie Zwirn zwischen Puppen und Stoffen. Sie hat Stecknadeln im Mund. Gehen Sie zu ihr."
+    text: "„Mmpf“, sagt Rosalie und nimmt die Nadeln heraus. „Sie sind die Aushilfe? Gut. Zuerst eine Probe. Dieser Held schreibt: ‚War zuständig für Rettungen.‘ Welche Zeile sitzt besser?“"
+    antworten:
+      - {punkte: 2, text: "„Rund 30 Rettungen im Jahr, meist in unter 10 Minuten vor Ort.“", wirkung: "Rosalie misst den Satz mit dem Maßband. „Passt“, sagt sie. „Was, wie viel, und was kam heraus. Sie dürfen bleiben.“"}
+      - {punkte: 1, text: "„Habe viele Menschen gerettet.“", wirkung: "„Schon besser“, sagt Rosalie. „Aber viele, das sind für meine Oma drei. Zählen Sie nach!“"}
+      - {punkte: 0, text: "„War sehr verantwortlich zuständig für alle Arten von Rettungen.“", wirkung: "Rosalie zieht an dem Satz. Er wird immer länger und reißt dann in der Mitte. „Zu viel Stoff, zu wenig drin“, sagt sie."}
+    tipp: "Drei Fragen helfen: Was? Wie viel? Und dann? Lesen Sie Abschnitt 2."
+    merke: "Eine Aufgabe sagt, was Sie tun sollten. Ein Erfolg zeigt, was Sie geschafft haben."
+    satz: "Ich habe pro Schicht rund 90 Bestellungen gepackt."
+  - id: trude
+    bei: trude
+    uhr: "9:15"
+    auftrag: "Neben der Tür schwebt eine Frau zehn Zentimeter über dem Boden. Das ist Trude Sturm. Sprechen Sie mit ihr."
+    text: "„Ich möchte Pakete ausliefern“, sagt Trude. „Das kann ich! Aber in meinem Lebenslauf steht nur ‚Geflogen‘. Können Sie das ändern?“"
+    art: schneidern
+    kulisse: atelier
+    wer: trude
+    stelle: "Paketzustellerin (m/w/d) bei Rasch & Söhne"
+    auftakt: "Trude hat eine Anzeige mitgebracht. Lesen Sie zuerst, was die Firma wirklich will. Danach nähen Sie zu jeder Forderung einen ehrlichen Beweis an."
+    bitte: "„Hier ist die Anzeige. Ich habe nur ‚Urlaub‘ gelesen“, sagt Trude. „Danach war ich zu aufgeregt.“"
+    zeilen:
+      - {text: "Führerschein Klasse B erforderlich.", art: muss, grund: "„Erforderlich“ heißt: Ohne das geht es nicht."}
+      - {text: "Erfahrung in der Zustellung ist von Vorteil.", art: kann, grund: "„Von Vorteil“ ist ein Plus, kein Muss."}
+      - {text: "Sie haben gute Ortskenntnisse in Blitzhausen.", art: muss, grund: "„Sie haben …“ beschreibt, was die Firma erwartet."}
+      - {text: "Wir bieten 30 Tage Urlaub.", art: angebot, grund: "Das bekommt Trude. Es gehört nicht in den Lebenslauf."}
+      - {text: "Deutschkenntnisse mindestens A2.", art: muss, grund: "„Mindestens“ nennt die untere Grenze."}
+    teile:
+      - wunsch: "Führerschein Klasse B. Trude hat ihn seit 2015, sie benutzt ihn nur selten."
+        wege: ["Führerschein Klasse B seit 2015, unfallfrei.", "Ich brauche keinen Führerschein, ich kann fliegen.", "Führerschein vorhanden, irgendwo."]
+        darum: "Die Klasse und das Jahr beantworten die Frage der Firma. „Unfallfrei“ ist der Beweis dazu."
+      - wunsch: "Ortskenntnisse. Trude war zwölf Jahre lang jeden Tag über der Stadt unterwegs."
+        wege: ["12 Jahre Einsätze in allen 9 Stadtteilen von Blitzhausen.", "Kenne wirklich jede Straße der Welt.", "Gute Ortskenntnisse."]
+        darum: "Jahre und Stadtteile kann man sich vorstellen. „Gute Ortskenntnisse“ schreibt jeder ab, und die ganze Welt glaubt niemand."
+      - wunsch: "Erfahrung in der Zustellung. Trude hat nie Pakete gebracht. Aber sie hat Medikamente in Krankenhäuser geflogen."
+        wege: ["Rund 200 eilige Medikamente an Kliniken geliefert, alle pünktlich.", "10 Jahre Erfahrung als Paketzustellerin.", "Leider keine Erfahrung in der Zustellung."]
+        darum: "Es ist nicht dasselbe, aber fast. Zeigen Sie das Ähnliche. Falsche Jahre erfinden geht nie, und „leider“ macht Sie kleiner, als Sie sind."
+    fertig: "Trude schaut in den Spiegel und steigt vor Freude einen Meter hoch. „Das bin ja ich!“, ruft sie. Rosalie wirft ihr einen Faden zu und zieht sie wieder herunter."
+    frage: "Trude steht im neuen Anzug da. Wie sieht er aus?"
+    wirkung:
+      - "Der Anzug hat drei Ärmel. „Interessant“, sagt Trude höflich. „Einer ist sicher für die Pakete.“"
+      - "Der Anzug passt, nur ein Knopf fehlt. „Den hat Bao verschluckt“, sagt Rosalie. „Er sagt, nein.“"
+      - "Der Anzug sitzt wie angegossen. Trude fliegt einmal um die Lampe. Rosalie hat extra Taschen genäht."
+    tipp: "Suchen Sie das Signalwort: erforderlich, mindestens, von Vorteil. Lesen Sie Abschnitt 4."
+    merke: "Zu jedem Muss gehört ein Beweis. Fehlt etwas, zeigen Sie, was Sie Ähnliches gemacht haben."
+    satz: "Das habe ich noch nicht gemacht, aber etwas Ähnliches."
+  - id: kolossal
+    bei: kolossal
+    uhr: "11:00"
+    auftrag: "Draußen in der Heldengasse steht Captain Kolossal und zeigt seine Muskeln. Er zeigt sie einer Laterne. Gehen Sie zu ihm."
+    text: "„Ich bewerbe mich in einem Möbelhaus“, sagt der Captain. „Ich habe dort einmal zwei Wochen ausgeholfen. Ich schreibe: ‚Habe das Möbelhaus geleitet.‘ Klingt gut, oder?“"
+    antworten:
+      - {punkte: 2, text: "Schreiben Sie lieber: „2 Wochen Aushilfe, rund 60 Schränke getragen.“", wirkung: "Der Captain zählt an den Fingern. „60 Schränke!“, flüstert er. „Das ist ja wirklich viel. Warum erfinde ich dann etwas?“"}
+      - {punkte: 1, text: "Schreiben Sie nichts darüber. Zwei Wochen sind zu kurz.", wirkung: "„Hm“, sagt der Captain. „Aber 60 Schränke waren es schon.“ Die Laterne nickt. Vielleicht war es der Wind."}
+      - {punkte: 0, text: "Ja. Alle übertreiben ein bisschen.", wirkung: "Im Gespräch fragt die Chefin: „Wie viele Leute hatten Sie im Team?“ Der Captain wird rot. Seine Maske auch."}
+    tipp: "Kann man es im Gespräch erklären? Dann darf es hinein. Lesen Sie Abschnitt 2, „Starke Wörter“."
+    merke: "Nehmen Sie das genaue Wort, nicht das größte. Im Gespräch fragt jemand nach."
+    satz: "Das kann ich Ihnen gern genauer erklären."
+  - id: signal
+    bei: mette
+    uhr: "11:30"
+    auftrag: "Vor einer Leuchttafel steht Mette mit einem Pinsel. Die Tafel ist dunkel. Gehen Sie zu ihr."
+    text: "„Die Jobtafel ist kaputt“, sagt Mette. „Alle Anzeigen sind durcheinander. Welches Signalwort gehört zu welcher Bedeutung? Verbinden Sie die Kabel, dann leuchtet sie wieder.“"
+    art: verbinden
+    frage: "Was bedeutet das Wort in der Anzeige? Verbinden Sie die Kabel."
+    fertig: "Die Tafel leuchtet! Ganz oben steht jetzt: „Held gesucht. Aber einer, der auch fegt.“"
+    paare:
+      - ["zwingend erforderlich", "Ohne das geht es nicht."]
+      - ["idealerweise", "Das wäre schön."]
+      - ["mindestens B1", "Weniger reicht nicht."]
+      - ["Sie erhalten", "Das bekommen Sie."]
+      - ["Bereitschaft zu", "Sie sagen Ja dazu."]
+    wirkung:
+      - "Die Tafel zeigt nur ein Wort: „Aua“. Mette malt es sofort in Rosa an."
+      - "Fast alles leuchtet. Ein Kabel summt ein Lied. Es ist kein gutes Lied."
+      - "Die ganze Gasse ist hell. Drei Helden finden sofort eine Stelle. Einer davon ist Gärtner, seine Superkraft ist Geduld."
+    tipp: "Muss: erforderlich, mindestens, zwingend. Kann: idealerweise, von Vorteil. Lesen Sie die kleine Tabelle in Abschnitt 4."
+    merke: "Ein einziges Wort entscheidet: erforderlich ist ein Muss, idealerweise ist ein Kann."
+    satz: "Ist das eine Voraussetzung oder ein Wunsch?"
+  - id: igor
+    bei: igor
+    uhr: "12:00"
+    auftrag: "Am Ende der Gasse schwebt ein grünes Hemd mit Hose. Das ist Igor. Sprechen Sie mit dem Hemd."
+    text: "„Endlich sieht mich jemand“, sagt Igor. „Ich möchte in ein Lager. Meine Anzeige ist gemein: Nicht überall steht ein klares Wort. Schaffen Sie das?“"
+    art: schneidern
+    kulisse: stadt
+    wer: igor
+    stelle: "Lagermitarbeiter (m/w/d) bei Kistenkönig"
+    auftakt: "Diese Anzeige ist schwerer. Manchmal fehlt das Signalwort, und manchmal steht ein Wunsch an einer Stelle, an der man ein Muss erwartet. Lesen Sie genau."
+    bitte: "„Ich habe die Anzeige dreimal gelesen“, sagt Igor. „Sie hat mich nicht einmal angeschaut.“"
+    zeilen:
+      - {text: "Bereitschaft zur Schichtarbeit.", art: muss, grund: "Kein Signalwort? Dann behandeln Sie es wie ein Muss."}
+      - {text: "Ein Staplerschein ist gern gesehen.", art: kann, grund: "„Gern gesehen“ heißt: schön, aber nicht nötig."}
+      - {text: "Sie arbeiten in einem Team, das zusammenhält.", art: angebot, grund: "Das klingt wie eine Forderung, ist aber Werbung für die Firma."}
+      - {text: "Sorgfältiges Kommissionieren setzen wir voraus.", art: muss, grund: "„Voraussetzen“ ist ein starkes Muss."}
+      - {text: "Wünschenswert: Erfahrung mit dem Handscanner.", art: kann, grund: "„Wünschenswert“ ist ein Wunsch."}
+      - {text: "Zuschläge für die Nachtschicht.", art: angebot, grund: "Das zahlt die Firma Igor."}
+    teile:
+      - wunsch: "Bereitschaft zur Schichtarbeit. Igor hat als Nachtwächter im Museum gearbeitet, im Wechsel mit Frühdiensten."
+        wege: ["3 Jahre im Wechsel Früh- und Nachtdienst, nie gefehlt.", "Schicht ist kein Problem.", "Ich schlafe grundsätzlich nie."]
+        darum: "Drei Jahre Wechsel sind ein Beweis. „Kein Problem“ ist nur ein Versprechen. Und wer nie schläft, macht der Firma Angst."
+      - wunsch: "Sorgfältig kommissionieren. Igor hat im Museum Bilder für Ausstellungen aus dem Archiv geholt, nach langen Listen."
+        wege: ["Bis zu 40 Objekte am Tag nach Liste kommissioniert, kein Stück verwechselt.", "Dinge aus dem Archiv geholt.", "Sorgfältig, genau, zuverlässig, ordentlich."]
+        darum: "Hier ist das Wort aus der Anzeige, und daneben steht der Beweis. Vier schöne Wörter ohne Beispiel beweisen nichts."
+      - wunsch: "Handscanner, wünschenswert. Igor hat einen Tag lang einen benutzt."
+        wege: ["Handscanner: Grundkenntnisse, schnell einzuarbeiten.", "Handscanner: Experte.", "Mit Handscannern habe ich leider kaum Erfahrung."]
+        darum: "„Grundkenntnisse“ ist ehrlich und klingt trotzdem gut. Nach „Experte“ drückt ihm am ersten Tag jemand das Gerät in die Hand."
+    fertig: "Der Anzug steht aufrecht und dreht sich vor dem Schaufenster. „Man sieht mich!“, ruft Igor. Eine Frau erschrickt. Dann klatscht sie."
+    frage: "Igor probiert den Anzug. Was sehen Sie?"
+    wirkung:
+      - "Sie haben den Anzug an den Regenschirm genäht. Igor steht daneben. „Das passiert mir oft“, sagt er."
+      - "Der Anzug ist gut. Nur der Kragen sitzt hinten. Oder vorn. Bei Igor weiß man das nie genau."
+      - "Der Anzug ist perfekt. Igor winkt. Zum ersten Mal seit Jahren winkt jemand zurück."
+    tipp: "„Setzen wir voraus“ ist ein Muss, „gern gesehen“ ein Kann. Ein Team ist ein Angebot. Lesen Sie Abschnitt 4 und 5."
+    merke: "Benutzen Sie das Wort aus der Anzeige, und stellen Sie den Beweis gleich daneben."
+    satz: "Ich habe Grundkenntnisse und lerne schnell."
+  - id: luecke
+    bei: lawinia
+    uhr: "13:00"
+    auftrag: "In der Kantine ist es an einem Tisch sehr kalt. Dort steht Lawinia Firn. Gehen Sie zu ihr."
+    text: "„Ich war zwei Jahre in einem Gletscher eingefroren“, sagt Lawinia leise. „Ein Unfall bei der Arbeit. Seit März bin ich wieder aufgetaut. Aber im Lebenslauf ist ein Loch. Was soll ich machen?“"
+    antworten:
+      - {punkte: 2, text: "Eine kurze Zeile: was war, was Sie jetzt wieder können.", wirkung: "Lawinia atmet aus. Eine kleine Schneeflocke fällt auf den Tisch. „Nur eine Zeile“, sagt sie. „Das schaffe ich.“"}
+      - {punkte: 1, text: "Nichts schreiben und im Gespräch alles erklären.", wirkung: "„Und wenn mich niemand einlädt, weil da ein Loch ist?“, fragt Lawinia. Gute Frage. Es wird etwas kälter."}
+      - {punkte: 0, text: "Verlängern Sie einfach die alte Stelle um zwei Jahre.", wirkung: "Der ganze Tisch friert ein. „Und dann rufen sie dort an“, sagt Lawinia. Ihre Suppe ist jetzt ein Eis am Stiel."}
+    tipp: "Kurz, ehrlich, ruhig. Und danach zeigen, was heute ist. Lesen Sie Abschnitt 3."
+    merke: "Eine Lücke braucht eine ehrliche Zeile, keine Entschuldigung und kein falsches Datum."
+    satz: "Das ist abgeschlossen, und ich bin wieder voll einsatzfähig."
+  - id: lawinia
+    bei: lawinia
+    uhr: "13:30"
+    auftrag: "Rosalie hat Ihnen das Maßband nachgebracht. Lawinia möchte jetzt ihre Anprobe. Sprechen Sie noch einmal mit ihr."
+    text: "„Ich möchte in der kalten Küche arbeiten“, sagt Lawinia. „Salate, Platten, Desserts. Aber wer nimmt eine Köchin aus dem Eis?“ Das wird Ihre schwerste Anprobe."
+    art: schneidern
+    kulisse: kueche
+    wer: lawinia
+    stelle: "Köchin für die kalte Küche (m/w/d), Hotel Morgenrot"
+    auftakt: "Drei Forderungen, ein Wunsch und eine Lücke. Und Vorsicht: Bei dieser Anzeige klingt manches Angebot wie eine Forderung."
+    bitte: "„Bitte nicht zu nah kommen“, sagt Lawinia. „Beim letzten Maßnehmen ist das Maßband gebrochen.“"
+    zeilen:
+      - {text: "Abgeschlossene Ausbildung als Köchin oder mehrjährige Erfahrung.", art: muss, grund: "Das Wort „oder“ ist wichtig: Eines von beiden reicht."}
+      - {text: "Sie wachsen mit uns.", art: angebot, grund: "Die Firma verspricht etwas. Niemand misst Lawinia."}
+      - {text: "Kenntnisse in Hygiene (HACCP) sind unerlässlich.", art: muss, grund: "„Unerlässlich“ heißt: Ohne das geht es nicht."}
+      - {text: "Englischkenntnisse sind ein Plus.", art: kann, grund: "„Ein Plus“ ist ein Kann."}
+      - {text: "Arbeit auch am Wochenende.", art: muss, grund: "Kein Signalwort, also wie ein Muss. Wer am Wochenende nie kann, passt nicht."}
+      - {text: "Freie Verpflegung im Dienst.", art: angebot, grund: "Lawinia darf umsonst essen. Schön, aber kein Thema für den Lebenslauf."}
+    teile:
+      - wunsch: "Ausbildung oder Erfahrung. Lawinia hat keine Ausbildung. Sie hat acht Jahre in der Kantine der Helden gekocht."
+        wege: ["8 Jahre Kantinenküche: täglich 120 Essen, kalte Platten für bis zu 300 Gäste.", "Ausbildung als Köchin (fast).", "8 Jahre in der Küche geholfen."]
+        darum: "Die Anzeige sagt „oder“. Acht Jahre mit Mengen erfüllen das Muss ganz. „Fast“ ist keine Ausbildung, und „geholfen“ macht acht Jahre klein."
+      - wunsch: "Hygiene. Lawinia hat im Mai eine neue Schulung gemacht."
+        wege: ["Hygieneschulung nach HACCP, 05/2026.", "Bei mir ist alles sauber.", "HACCP, HACCP, HACCP."]
+        darum: "Name der Schulung und Datum kann man prüfen. Ein Schlüsselwort dreimal schreiben hilft nicht."
+      - wunsch: "Die Lücke: März 2024 bis März 2026 im Gletscher. Ein Arbeitsunfall, vollständig überstanden."
+        wege: ["03/2024 – 03/2026: Auszeit nach einem Unfall, vollständig genesen, seitdem Hygieneschulung.", "2024 – 2026: leider zwei Jahre verloren, tut mir leid.", "2024 – 2026: private Gründe, bitte nicht fragen."]
+        darum: "Was war, dass es vorbei ist, und was sie seitdem gemacht hat. Mehr muss die Firma nicht wissen. Eine Entschuldigung braucht niemand."
+      - wunsch: "Das Kurzprofil ganz oben. Was liest die Chefin zuerst?"
+        wege: ["Köchin für kalte Küche, 8 Jahre Erfahrung, bis zu 300 Gäste, sofort verfügbar.", "Motivierte, dynamische Teamplayerin mit Leidenschaft.", "Auf der Suche nach einer Firma, die mir eine Chance gibt."]
+        darum: "Beruf, Erfahrung, größter Beweis, Startdatum. Die anderen zwei könnten von jedem Menschen sein, und die letzte bittet nur."
+    fertig: "Lawinia sieht sich im großen Topf gespiegelt. Sie lächelt. An der Decke tauen die Eiszapfen. Herr Specht holt einen Eimer und weint ein bisschen. Er sagt, das ist die Zwiebel."
+    frage: "Der Anzug ist fertig. Lawinia zieht ihn an."
+    wirkung:
+      - "Der Anzug ist sofort gefroren. Man kann ihn hinstellen. „Praktisch“, sagt Lawinia tapfer. „Er braucht keinen Bügel.“"
+      - "Der Anzug passt gut. Nur die Lücke sieht man noch, am linken Ärmel. Rosalie näht einen Stern darüber."
+      - "Der Anzug glitzert ein wenig. Das Hotel ruft noch am selben Tag an. Lawinia geht ans Telefon. Es friert nur ganz kurz."
+    tipp: "Achten Sie auf „oder“, auf „unerlässlich“ und auf die ruhige Zeile für die Lücke. Lesen Sie Abschnitt 3, 4 und 6."
+    merke: "Eine Lücke steht neben acht starken Jahren. Zeigen Sie zuerst die Jahre."
+    satz: "Ich habe acht Jahre Erfahrung in der Küche."
+  - id: textomat
+    bei: textomat
+    uhr: "18:00"
+    auftrag: "Auf dem Dach blinkt ein Roboter. Er druckt ein Blatt nach dem anderen. Gehen Sie zu ihm, bevor der Wind es tut."
+    text: "„Guten Tag! Ich bin der Textomat!“, ruft der Roboter. „Ich schreibe Ihr Anschreiben in einer Sekunde und schicke es sofort an hundert Firmen. Es beginnt so: ‚Mit großer Begeisterung …‘ Einverstanden?“"
+    antworten:
+      - {punkte: 2, text: "Nur einen Entwurf, bitte. Ich gebe Ihnen mein Profil und prüfe alles.", wirkung: "Der Textomat wird ganz still. „Ein Profil?“, fragt er. „Mit echten Dingen? Das hat mir noch nie jemand gegeben.“ Er druckt ein gutes Blatt."}
+      - {punkte: 1, text: "Ich schreibe lieber alles allein. KI ist mir zu gefährlich.", wirkung: "„Das geht natürlich“, sagt der Textomat traurig. „Aber ich hätte wenigstens die Kommas gefunden.“"}
+      - {punkte: 0, text: "Super! Schicken Sie es an hundert Firmen.", wirkung: "Es macht pling, hundertmal. In hundert Büros steht jetzt: „Sehr geehrte [Name hier]“. Die erste Absage kommt nach vier Sekunden."}
+    tipp: "Die KI entwirft, Sie liefern die Beweise, prüfen und senden selbst. Lesen Sie die Abschnitte 9 und 10."
+    merke: "Eine KI war nicht dabei. Echte Beispiele kann sie nur von Ihnen bekommen."
+    satz: "Das ist ein Entwurf. Ich prüfe ihn noch."
+  - id: sekunden
+    bei: adjoa
+    uhr: "18:30"
+    auftrag: "Am Rand vom Dach steht Direktorin Adjoa Blitz mit einer Stoppuhr. Vor ihr liegen 300 Bewerbungen. Gehen Sie zu ihr. Jetzt geht es um Ihren eigenen Lebenslauf."
+    text: "„Sie haben heute die halbe Stadt eingekleidet“, sagt Frau Blitz. „Ich brauche jemanden wie Sie. Aber ich lese schnell.“ Sie drückt auf die Stoppuhr. „Was steht bei Ihnen ganz oben auf Seite 1?“"
+    antworten:
+      - {punkte: 2, text: "Drei Zeilen: mein Beruf, mein stärkster Beweis, passend zu Ihrer Anzeige.", wirkung: "Klick. „Neun Sekunden“, sagt Frau Blitz, „und ich weiß alles Wichtige. Wann können Sie anfangen?“ Trude fliegt vorbei und jubelt."}
+      - {punkte: 1, text: "Meine Kontaktdaten und dann alle Stellen, die neueste zuerst.", wirkung: "„Ordentlich“, sagt Frau Blitz. „Aber warum gerade Sie? Das musste ich selbst suchen.“ Sie sucht nicht gern."}
+      - {punkte: 0, text: "Meine Grundschule und meine Hobbys. Das ist persönlicher.", wirkung: "Klick. „43 Sekunden“, sagt Frau Blitz. „Ich weiß jetzt, dass Sie gern schwimmen. Suchen wir einen Fisch?“"}
+    tipp: "Das Wichtigste muss oben stehen: ein Kurzprofil, das zur Stelle passt. Lesen Sie die Abschnitte 1 und 6."
+    merke: "Die ersten Sekunden gehören dem oberen Drittel von Seite 1. Dort steht Ihr stärkster Beweis."
+    satz: "Zu Ihrer Stelle passt besonders gut, dass ich schon neue Kollegen eingearbeitet habe."

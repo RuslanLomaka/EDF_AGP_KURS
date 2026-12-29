@@ -271,6 +271,7 @@
     const haut2 = schatten(a.haut, 0.86), hemd2 = schatten(a.hemd, 0.8), haar2 = schatten(a.haar, 0.78);
     const seite = richtung === 'links' || richtung === 'rechts';
     const l = schritt === 1 ? 1 : 0, r = schritt === 2 ? 1 : 0;
+    if (a.umhang && richtung !== 'oben') { if (seite) { p(10, 12, 5, 9, a.umhang); p(12, 13, 3 + l, 9, schatten(a.umhang, 0.8)); } else { p(1, 12, 14, 10, a.umhang); p(1, 20, 14, 2, schatten(a.umhang, 0.8)); } }  // cape
     // legs and shoes
     if (seite) {
       p(5 - l + r, 19, 3, 4, a.hose);
@@ -298,9 +299,11 @@
       p(12, 17 + l, 2, 1, a.haut);
       if (richtung === 'unten' && a.jacke) { p(7, 12, 2, 7, '#f4f4f8'); p(7, 13, 2, 3, a.jacke); }
     }
+    if (a.umhang && richtung === 'oben') { p(2, 12, 12, 10, a.umhang); p(5, 13, 1, 9, schatten(a.umhang, 0.8)); p(10, 13, 1, 9, schatten(a.umhang, 0.8)); }
     // head
     p(3, 3, 10, 9, a.haut);
     p(4, 12, 8, 1, haut2);
+    if (a.maske && richtung !== 'oben') p(3, 6, seite ? 8 : 10, 3, a.maske);
     const auge = (x) => { p(x, 7, 1, 2, DUNKEL); };
     if (richtung === 'unten') {
       auge(5); auge(10);
@@ -372,11 +375,13 @@
     const haut2 = schatten(a.haut, 0.86), haut3 = schatten(a.haut, 0.7), haar2 = schatten(a.haar, 0.78), haar3 = schatten(a.haar, 1.3);
     if (a.frisur === 'lang') { p(9, 12, 30, 32, haar2); }
     if (a.frisur === 'locken') { p(6, 9, 36, 22, haar2); p(8, 6, 32, 28, haar2); }
+    if (a.umhang) { p(3, 38, 42, 10, a.umhang); p(3, 38, 42, 2, schatten(a.umhang, 1.2)); }
     p(7, 40, 34, 8, a.hemd); p(10, 38, 28, 3, a.hemd); p(7, 45, 34, 3, schatten(a.hemd, 0.85));
     p(20, 33, 8, 7, haut2);
     if (a.jacke) { p(20, 39, 8, 9, '#f4f4f8'); p(23, 40, 3, 8, a.jacke); }
     p(13, 11, 22, 23, a.haut); p(12, 14, 24, 16, a.haut); p(15, 34, 18, 2, a.haut); p(17, 35, 14, 1, haut2);
     if (a.frisur !== 'tuch') { p(10, 20, 2, 6, haut2); p(36, 20, 2, 6, haut2); }
+    if (a.maske) p(12, 17, 24, 9, a.maske);
     const y = 20;
     [17, 27].forEach((x, i) => {
       p(x, y, 5, 4, '#ffffff');
@@ -854,6 +859,12 @@
           for (let k = 0; k < 28; k++) { const v = (k + 0.5) / 28, h = Math.round(9 * Math.sqrt(Math.max(0, 1 - ((v - 0.58) / (v < 0.58 ? 0.58 : 0.42)) ** 2))); if (!h) continue; const f = k < 7 ? '#ffd34d' : k < 10 ? '#ffffff' : k < 16 ? '#ec6ba6' : k < 19 ? '#ffffff' : '#2f9ec4'; p(8 - h, -13 + k, h * 2, 1, f); p(8 - h, -13 + k, Math.max(1, h >> 2), 1, 'rgba(255,255,255,0.45)'); p(8 + h - Math.max(1, h >> 1), -13 + k, Math.max(1, h >> 1), 1, 'rgba(36,28,51,0.12)'); }
           [[1, 0], [6, 1], [11, 0]].forEach(([a, c2]) => { p(a + 1, c2 - 1, 3, 3, '#ffffff'); p(a + 2, c2, 1, 1, '#ffd34d'); });
           });
+        } else if (z === 'Б') {  // tailor's dummy with a half-finished suit
+          const f = ['#2563eb', '#d92d20', '#7c3aed', '#15803d'][(x * 3 + y) % 4];
+          p(3, 14, 10, 2, 'rgba(36,28,51,0.25)'); p(7, 8, 2, 7, '#7b4a2a'); p(4, 14, 8, 1, '#7b4a2a'); p(4, -5, 8, 13, '#e6d3b0'); p(3, -4, 10, 6, '#e6d3b0'); p(8, -5, 4, 13, f); p(12, -4, 1, 6, f); p(6, -8, 4, 3, '#c9a06a'); p(7, -9, 2, 1, '#7b4a2a'); p(4, 6, 4, 1, '#ffffff'); p(5, -1, 1, 1, '#d92d20'); p(6, 2, 1, 1, '#d92d20'); p(8, -4, 1, 11, schatten(f, 0.75));
+        } else if (z === 'Ц') {  // a rail with superhero costumes
+          p(0, -7, 16, 1, '#8791a8'); if (an(x - 1, y) !== 'Ц') p(0, -7, 1, 23, '#565c6e'); if (an(x + 1, y) !== 'Ц') p(15, -7, 1, 23, '#565c6e');
+          [0, 1, 2].forEach(i => { const f = ['#d92d20', '#2563eb', '#ffd34d', '#22c55e', '#7c3aed', '#ec6ba6', '#e8762c'][(x * 3 + i + y) % 7], q = 1 + i * 5; p(q + 1, -6, 1, 2, '#3e4354'); p(q, -4, 4, 14 + (i % 2) * 2, f); p(q + 3, -3, 1, 13, schatten(f, 0.72)); p(q + 1, 0, 2, 2, '#ffffff'); });
         } else if (z === 'Σ') {  // a paper lantern on a pole
           p(7, -6, 2, 21, '#7b4a2a'); p(5, 14, 6, 2, '#5a3d27'); p(7, -20, 2, 3, '#5a3d27'); oval(g, X + 7.5, Y - 11, 7, 7, '#f2a93b'); oval(g, X + 7.5, Y - 11, 5, 6, '#ffd34d'); p(4, -13, 2, 2, '#7a4a10'); p(9, -13, 2, 2, '#7a4a10'); p(5, -9, 5, 1, '#7a4a10'); p(2, -18, 12, 1, '#d92d20'); p(2, -5, 12, 1, '#d92d20');
         } else if (z === 'Ψ') {  // maypole with a wreath and ribbons
@@ -993,6 +1004,7 @@
     const roh = (x, y, b, hh, f) => { g.fillStyle = f; g.fillRect(x + 1, y + 1, b, hh); };
     const p = (x, y, b, hh, f) => roh(x, y + dy, b, hh, f);
     const hose2 = schatten(a.hose, 0.82), hemd = a.jacke || a.hemd, hemd2 = schatten(hemd, 0.8);
+    if (a.umhang) for (let y = 22; y < 47; y++) roh(3 + Math.round((47 - y) * 0.18), y + (hocke ? 6 : krumm ? 2 : 0), 12, 1, y % 9 < 2 ? schatten(a.umhang, 0.82) : a.umhang);  // cape
     // legs
     if (hocke) { roh(9, 43, 9, 5, hose2); roh(14, 42, 11, 5, a.hose); roh(21, 45, 4, 6, a.hose); roh(10, 47, 4, 4, hose2); roh(9, 50, 7, 2, DUNKEL); roh(21, 50, 7, 2, DUNKEL); }
     else { roh(11, 36, 4, 15, hose2); roh(17, 36, 4, 15, a.hose); roh(10, 50, 6, 2, DUNKEL); roh(17, 50, 6, 2, DUNKEL); }
@@ -1012,6 +1024,7 @@
     }
     if (a.bart) { q(10, 17, 13, 4, a.haar); q(15, 17, 7, 2, a.haut); }
     // eyes: white with a pupil that shows where one looks
+    if (a.maske) q(9, 9, 14, 7, a.maske);
     const [ax, ay] = { an: [2, 1], boden: [1, 2], weg: [0, 1], starr: [2, 1] }[h.blick] || [1, 1], gross = h.blick === 'starr' ? 1 : 0;
     [13, 18].forEach(x => {
       q(x, 11 - gross, 4, 4 + gross, '#ffffff');

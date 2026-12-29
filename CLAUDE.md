@@ -30,6 +30,7 @@ site/
   programm.yaml               the one order of the site: areas, must-know / good-to-know, upcoming topics
   content/artikel/*.quiz.json  one quiz per article (Quiz Forger JSON format)
   content/artikel/*.abenteuer.yaml   map, people and scenes of a game (see "The game")
+  content/artikel/<slug>.en.*  English version of a lesson, so far one (see "English version"); englisch.yaml holds the labels
   content/artikel/*.sprachen.yaml    translations of one article (see "Tips and help languages")
   woerter.yaml                help languages, translated glossary words and button labels, shared by all pages
   assets/                     style.css, suche.js (search over all lessons), lektion.js (lesson steps, quick
@@ -52,7 +53,7 @@ materials/vorstellungsgespraech/  printouts of the article on job interviews; ge
 materials/feedback/           forms of the article on feedback; generator/erstellen.cjs rebuilds them
 materials/small-talk/         cards of the article on small talk; generator/erstellen.cjs rebuilds them
 materials/bildungssystem/     form of the lesson on the education system; generator/erstellen.cjs rebuilds it
-materials/lebenslauf/         worksheet and template of the lesson on the CV; generator/erstellen.cjs rebuilds them
+materials/lebenslauf/         forms of the two lessons on the CV (partly also in English); generator/erstellen.cjs rebuilds them
 materials/arbeitsvertrag/     forms of the lesson on contract and payslip; generator/erstellen.cjs rebuilds them
 materials/behoerdenbriefe/    forms of the lesson on official letters; generator/erstellen.cjs rebuilds them
 materials/feste/              forms of the lesson on feasts and holidays; generator/erstellen.cjs rebuilds them (new year: see its README)
@@ -318,7 +319,9 @@ runs it, `abenteuer-bilder.js` draws, `abenteuer-spiele.js` holds the tasks betw
   `feste-und-traditionen` (medium to hard: the year is a sea, feasts are islands and a storm has broken the bridges between holiday and weekend; three bridges of leave, each harder, catch the
   legal holidays, choose the presents, wire the greetings, seven talks, side quests, epilogue),
   `ki-im-alltag` (medium to hard: retired secret agents under a launderette help the neighbours with their letters; three letters, each harder, are blacked out for a computer from 1962 that keeps
-  no secrets and makes mistakes, wires the prompt code, four talks, side quests, epilogue).
+  no secrets and makes mistakes, wires the prompt code, four talks, side quests, epilogue),
+  `lebenslauf-verbessern` (hard: superheroes without villains look for normal jobs; the learner works in a tailor's shop that makes CVs to measure; three fittings, each harder, wire the signal
+  words, five talks, side quests, epilogue).
 
 How it is written: a ` ```abenteuer ` block holds one line,
 `datei: <slug>.abenteuer.yaml`; the file next to the article holds the content, `abenteuer_html` in `build.py` checks it.
@@ -423,6 +426,10 @@ How it is written: a ` ```abenteuer ` block holds one line,
   blacks out the private ones, no more and no less. Then the computer (`rechner`, from `team`) says `frage` and gives its `antwort` (3 to 7 sentences: `text`, `grund`, `falsch: true`), which is compared with the
   letter; last `dann` (`frage`, three `wege`, the right one first, `darum`): what to do now. `auftakt`, `fertig`: texts; `kulisse`: salon, keller, dach. One mistake still gives two points, two or three
   give one. Rules are tested in `assets/schwaerzen.test.js`. Map tiles: `Θ` washing machine, `Ж` dish antenna.
+- `art: schneidern` (`abenteuer-schneidern.js`): a CV made to measure. `wer` (from `team`) says `bitte` and brings an advert (`stelle`, 5 to 8 `zeilen`: `text`, `art`: muss, kann or angebot, `grund`), which the learner
+  sorts; then every one of the 2 to 4 `teile` (`wunsch`, three `wege`, the right one first, `darum`) gets the line for the CV that is honest and proves something. `auftakt`, `fertig`: texts; `kulisse`: atelier, stadt,
+  kueche. One mistake still gives two points, two or three give one. Rules are tested in `assets/schneidern.test.js`. Map tiles: `Б` tailor's dummy, `Ц` rail with costumes; `umhang` and `maske` (colours) in `aussehen`
+  make a superhero.
 - `ende.enden`: several endings (`titel`, `text`, `tipp`, `szene` + `punkte`, `geholfen` = side quests); the first that fits is shown,
   the last one has no condition.
 - `nebenaufgaben`: side quests (blue "?" over a person): somebody who is not the person of the scene asks for help, a thing is found or carried, thanks.
@@ -452,6 +459,12 @@ How it is written: a ` ```abenteuer ` block holds one line,
 - `site/woerter.yaml` holds what all pages share, `<slug>.sprachen.yaml` the rest (`kurz`, `plus`, `spiel` per
   language). The build stops when a translation is missing, and writes one `hilfe-<code>.json` per language, loaded only
   when chosen. Translations are written in advance, never fetched from a service; the page says a computer made them.
+
+**English version** (`<slug>.en.md`; the owner wants it for `lebenslauf-verbessern` only, so do not make more unasked). It appears at `/artikel/<slug>/en/` with its own quiz (`<slug>.en.quiz.json`), game
+(`<slug>.en.abenteuer.yaml`) and teacher view; a link under the title leads from one language to the other.
+- **Change both together:** the build stops when sections (`{#ids}`), pictures, prompts, exercises or notes of the two do not match.
+- Simple English. The CV itself stays German: samples and example lines are German (`{lang=de}`, `::: muster`) with the English meaning; the glossary explains German words in English.
+- The labels of the site come from `site/englisch.yaml` (build and `assets/englisch.js`, which translates what other scripts write). `browser.cjs` reports every German label it sees on the English page.
 
 **Animations.** Content below the first screen slides in, quiz answers pop or shake, steps in order exercises glide to
 their new place (arrows, dragging, "Neu mischen"), and top results get confetti.

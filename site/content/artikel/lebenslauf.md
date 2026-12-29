@@ -274,6 +274,8 @@ Schicken Sie nicht überall denselben Lebenslauf hin. Sie müssen aber auch nich
 4. **Kürzen Sie den Rest.** Für eine Stelle im Lager sind fünf Zeilen über das Café zu viel, eine reicht.
 5. **Ändern Sie das Kurzprofil:** Was suchen Sie, und was bringen Sie genau für diese Stelle mit?
 
+Ihr Lebenslauf ist fertig, aber niemand antwortet? In der Lektion [Lebenslauf verbessern](/artikel/lebenslauf-verbessern/) machen Sie aus Aufgaben Erfolge und lesen Anzeigen wie ein Profi. Diese Lektion gibt es auch auf Englisch.
+
 ### Ehrlich bleiben {#ehrlich}
 
 Weglassen dürfen Sie vieles, **erfinden** dürfen Sie nichts. Wer zum Beispiel einen Abschluss erfindet, **täuscht** die Firma. Dann kann sie den **Arbeitsvertrag** [**Ar**·beits·ver·trag]{.aussprache} beenden, auch wenn es erst nach Jahren herauskommt. Das steht im Bürgerlichen Gesetzbuch (Paragraf 123).

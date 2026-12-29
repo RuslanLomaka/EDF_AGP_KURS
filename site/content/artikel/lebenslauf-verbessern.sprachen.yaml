@@ -1,0 +1,242 @@
+# Translations of lebenslauf-verbessern.md, made by computer. The German text is the original. (The full English version is lebenslauf-verbessern.en.md.)
+# kurz: one line per point of "Kurz gesagt". plus: the tips with a star. spiel: per scene of the game [task, rule, phrase].
+uk:
+  kurz:
+    - "Обов’язки кажуть, що Ви мали робити. Досягнення показують, що Вам вдалося. Пишіть: що зробили? Скільки? З яким результатом?"
+    - "Прогалина отримує один короткий чесний рядок. Потім покажіть, що Ви вмієте сьогодні."
+    - "Читайте кожне оголошення двома кольорами: обов’язкове (Muss) і бажане (Kann). На кожне обов’язкове потрібен доказ у резюме."
+    - "Використовуйте слова з оголошення, але тільки якщо вони правдиві."
+    - "Збережіть одне довге головне резюме (Master). З нього приблизно за 20 хвилин робиться версія для кожної вакансії."
+    - "Гладенькі тексти від ШІ сьогодні мають усі. Вирізняється справжнє: Ваші числа, Ваші історії, Ваша причина."
+    - "Маючи кар’єрний профіль у Google Drive, помічник зі ШІ може порівняти кожне оголошення й підготувати чернетку супровідного листа або e-mail. Перевіряєте й надсилаєте Ви самі."
+  plus:
+    t-sekunden: "Це було невелике дослідження, тож число — не закон. Але напрямок зрозумілий: перший перегляд дуже швидкий."
+    t-google: "Ласло Бок пояснив свою формулу 2014 року: чого Ви досягли, з чого це видно і як Ви це зробили? Вона підходить і для офісу, і для кухні."
+    t-rund: "Рахуйте так: скільки було у звичайний день? Не в найкращий і не в той, коли зламався ліфт."
+    t-privat: "На співбесіді досить спокійного речення: це був приватний час, він завершений, і я радію роботі. Потім розкажіть про вакансію."
+    t-einhorn: "Шукаємо: 22 роки, 15 років досвіду, шість мов, витривалість вантажівки. Таких людей немає. Зрештою беруть когось такого, як Ви."
+    t-weiss: "Програма часто просто робить із цього чорний текст. І тоді шефиня наприкінці резюме тридцять разів читає слово «керівник команди»."
+    t-master: "Назвіть файл, наприклад, Lebenslauf_MASTER. Тоді Ви не надішлете його випадково. Кожна нова версія отримує назву вакансії."
+    t-baecker: "Його сусіди можуть це підтвердити. Будильник дзвонив о 2-й ночі, і дзвонив голосно."
+    t-ohne: "Це не доводить, що ШІ шкодить. Можливо, люди без ШІ просто витратили більше часу або шукали інші вакансії. Але видно: сам по собі ШІ нічого не поліпшує."
+  spiel:
+    start: ["У Бліцгаузені вже рік немає лиходіїв. Супергерої безробітні. У кравецькій майстерні Цвірн шиють костюми на замовлення і резюме на замовлення. Сьогодні сантиметр у Вас."]
+    "erfolg": ["У майстерні між манекенами стоїть Розалі Цвірн зі шпильками в роті. Підійдіть до неї.", "Обов’язок каже, що Ви мали робити. Досягнення показує, що Вам вдалося.", "За зміну я пакував / пакувала близько 90 замовлень."]
+    "trude": ["Біля дверей на десять сантиметрів над підлогою ширяє Труде Штурм. Поговоріть із нею.", "На кожну обов’язкову вимогу потрібен доказ. Якщо чогось бракує, покажіть щось подібне.", "Цього я ще не робив / не робила, але робив / робила щось подібне."]
+    "kolossal": ["На вулиці героїв Капітан Колосаль показує м’язи ліхтарю. Підійдіть до нього.", "Беріть точне слово, а не найбільше. На співбесіді про це запитають.", "Я охоче поясню Вам це докладніше."]
+    "signal": ["Метте стоїть із пензлем перед темним табло. Підійдіть до неї.", "Одне слово вирішує: erforderlich — обов’язково, idealerweise — бажано.", "Це обов’язкова умова чи побажання?"]
+    "igor": ["У кінці вулиці ширяє зелена сорочка зі штанами. Це Ігор. Поговоріть із сорочкою.", "Візьміть слово з оголошення й одразу поруч поставте доказ.", "Я маю базові знання і швидко вчуся."]
+    "luecke": ["У їдальні біля одного столу дуже холодно. Там стоїть Лавінія Фірн. Підійдіть до неї.", "Прогалині потрібен один чесний рядок, а не вибачення й не фальшива дата.", "Це завершено, і я знову повністю готовий / готова до роботи."]
+    "lawinia": ["Лавінія хоче свою примірку. Поговоріть із нею ще раз.", "Прогалина стоїть поруч із вісьмома сильними роками. Спершу покажіть роки.", "Я маю вісім років досвіду роботи на кухні."]
+    "textomat": ["На даху блимає робот і друкує аркуш за аркушем. Підійдіть до нього.", "ШІ там не було. Справжні приклади він може отримати тільки від Вас.", "Це чернетка. Я її ще перевірю."]
+    "sekunden": ["На краю даху стоїть директорка Аджоа Бліц із секундоміром. Тепер ідеться про Ваше власне резюме.", "Перші секунди належать верхній третині першої сторінки. Там має бути Ваш найсильніший доказ.", "До Вашої вакансії особливо пасує те, що я вже вводив / вводила в роботу нових колег."]
+ar:
+  kurz:
+    - "المهام تقول ما كان عليك فعله، والإنجازات تُظهر ما حققته. اكتب: ماذا فعلت؟ كم؟ وبأي نتيجة؟"
+    - "الفجوة الزمنية تحتاج إلى سطر قصير وصادق. ثم أظهر ما تستطيعه اليوم."
+    - "اقرأ كل إعلان وظيفة بلونين: ضروري (Muss) ومستحسن (Kann). لكل شرط ضروري تحتاج إلى دليل في سيرتك الذاتية."
+    - "استخدم كلمات الإعلان، ولكن فقط إذا كانت صحيحة."
+    - "احفظ سيرة ذاتية طويلة رئيسية (Master). منها تصنع نسخة مناسبة لكل وظيفة في نحو 20 دقيقة."
+    - "النصوص المصقولة من الذكاء الاصطناعي عند الجميع اليوم. ما يلفت النظر هو الحقيقي: أرقامك وقصصك وسببك."
+    - "بملف مهني في Google Drive يستطيع مساعد ذكي أن يقارن كل إعلان ويكتب مسودة لرسالة التقديم أو البريد. أنت من يراجع ويرسل."
+  plus:
+    t-sekunden: "كانت دراسة صغيرة، فالرقم ليس قانونًا. لكن الاتجاه واضح: النظرة الأولى سريعة."
+    t-google: "شرح لازلو بوك صيغته عام 2014: ماذا حققت؟ كيف يُرى ذلك؟ وكيف فعلته؟ وهي تناسب المكتب كما تناسب المطبخ."
+    t-rund: "احسب هكذا: كم كان العدد في يوم عادي؟ ليس في أفضل يوم، ولا في اليوم الذي تعطّل فيه المصعد."
+    t-privat: "في المقابلة تكفي جملة هادئة: كانت فترة خاصة وانتهت، وأنا متحمس للعمل. ثم تحدّث عن الوظيفة."
+    t-einhorn: "مطلوب: عمر 22 سنة، خبرة 15 سنة، ست لغات، وقوة تحمّل شاحنة. لا يوجد أشخاص كهؤلاء. في النهاية يوظفون شخصًا مثلك."
+    t-weiss: "كثيرًا ما يحوّله البرنامج إلى نص أسود عادي. فتقرأ المديرة في آخر سيرتك كلمة «قائد فريق» ثلاثين مرة."
+    t-master: "سمِّ الملف مثلًا Lebenslauf_MASTER، فلا ترسله بالخطأ. وكل نسخة جديدة تأخذ اسم الوظيفة."
+    t-baecker: "جيرانه يؤكدون ذلك. كان المنبّه يرن في الثانية ليلًا، وكان صوته عاليًا."
+    t-ohne: "هذا لا يثبت أن الذكاء الاصطناعي يضر. ربما أخذ الآخرون وقتًا أطول أو بحثوا عن وظائف أخرى. لكنه يبيّن أن الذكاء الاصطناعي وحده لا يحسّن شيئًا."
+  spiel:
+    start: ["في مدينة بليتسهاوزن لم يعد هناك أشرار منذ سنة، فأصبح الأبطال الخارقون بلا عمل. في مخيطة تسفيرن تُصنع البدلات والسير الذاتية على المقاس. واليوم شريط القياس معك."]
+    "erfolg": ["في المخيطة تقف روزالي تسفيرن بين الدمى وفي فمها دبابيس. اذهب إليها.", "المهمة تقول ما كان عليك فعله، والإنجاز يُظهر ما حققته.", "كنت أجهّز نحو 90 طلبًا في كل وردية."]
+    "trude": ["قرب الباب تطفو ترودي شتورم عشرة سنتيمترات فوق الأرض. تحدّث معها.", "لكل شرط ضروري دليل. وإذا نقص شيء، أظهر شيئًا مشابهًا فعلته.", "لم أفعل هذا بعد، لكنني فعلت شيئًا مشابهًا."]
+    "kolossal": ["في شارع الأبطال يعرض الكابتن كولوسال عضلاته على عمود إنارة. اذهب إليه.", "اختر الكلمة الدقيقة لا الأكبر، فسوف يُسأل عنها في المقابلة.", "يسعدني أن أشرح لكم ذلك بتفصيل أكثر."]
+    "signal": ["تقف ميتّه ومعها فرشاة أمام لوحة مضيئة مطفأة. اذهب إليها.", "كلمة واحدة تحسم: erforderlich ضروري، وidealerweise مستحسن.", "هل هذا شرط أم رغبة؟"]
+    "igor": ["في آخر الشارع يطفو قميص أخضر مع بنطال. هذا إيغور. تحدّث مع القميص.", "استخدم كلمة الإعلان وضع الدليل بجانبها مباشرة.", "لديّ معرفة أساسية وأتعلم بسرعة."]
+    "luecke": ["في المقصف طاولة باردة جدًا، وعندها تقف لافينيا فيرن. اذهب إليها.", "الفجوة تحتاج إلى سطر صادق، لا إلى اعتذار ولا إلى تاريخ مزيف.", "لقد انتهى ذلك، وأنا قادر على العمل بشكل كامل من جديد."]
+    "lawinia": ["تريد لافينيا الآن القياس. تحدّث معها مرة أخرى.", "الفجوة تقف بجانب ثماني سنوات قوية. أظهر السنوات أولًا.", "لديّ خبرة ثماني سنوات في المطبخ."]
+    "textomat": ["على السطح روبوت يومض ويطبع ورقة بعد ورقة. اذهب إليه.", "الذكاء الاصطناعي لم يكن حاضرًا. الأمثلة الحقيقية تأتي منك فقط.", "هذه مسودة، وسأراجعها."]
+    "sekunden": ["على حافة السطح تقف المديرة أدجوا بليتس ومعها ساعة توقيت. الآن الأمر يتعلق بسيرتك أنت.", "الثواني الأولى للثلث الأعلى من الصفحة الأولى. هناك يقف أقوى دليل لديك.", "ما يناسب وظيفتكم خصوصًا أنني درّبت زملاء جددًا من قبل."]
+fa:
+  kurz:
+    - "وظیفه می‌گوید چه باید می‌کردید. دستاورد نشان می‌دهد چه از پسش برآمدید. بنویسید: چه کردم؟ چقدر؟ با چه نتیجه‌ای؟"
+    - "برای وقفه یک سطر کوتاه و صادقانه کافی است. بعد نشان دهید امروز چه می‌توانید."
+    - "هر آگهی کار را با دو رنگ بخوانید: الزامی (Muss) و ترجیحی (Kann). برای هر مورد الزامی یک مدرک در رزومه لازم است."
+    - "از واژه‌های آگهی استفاده کنید، ولی فقط اگر درست باشند."
+    - "یک رزومهٔ بلند اصلی (Master) ذخیره کنید. از آن در حدود ۲۰ دقیقه برای هر شغل نسخهٔ مناسب می‌سازید."
+    - "متن صاف و بی‌نقص هوش مصنوعی را امروز همه دارند. چیز واقعی به چشم می‌آید: عددهای شما، داستان‌های شما، دلیل شما."
+    - "با یک پروفایل شغلی در Google Drive، دستیار هوش مصنوعی می‌تواند هر آگهی را مقایسه کند و پیش‌نویس نامه یا ایمیل بنویسد. بررسی و ارسال با خود شماست."
+  plus:
+    t-sekunden: "پژوهش کوچکی بود، پس این عدد قانون نیست. ولی جهت روشن است: نگاه اول سریع است."
+    t-google: "لاسلو باک فرمولش را در ۲۰۱۴ توضیح داد: به چه رسیدید، از کجا پیداست و چطور انجامش دادید؟ برای دفتر و آشپزخانه یک‌جور جواب می‌دهد."
+    t-rund: "این‌طور حساب کنید: در یک روز معمولی چند تا بود؟ نه بهترین روز، و نه روزی که آسانسور خراب بود."
+    t-privat: "در مصاحبه یک جملهٔ آرام کافی است: زمانی شخصی بود، تمام شده و من برای کار خوشحالم. بعد دربارهٔ شغل حرف بزنید."
+    t-einhorn: "جویای: ۲۲ ساله، ۱۵ سال سابقه، شش زبان، مقاوم مثل کامیون. چنین آدمی وجود ندارد. آخرش کسی مثل شما استخدام می‌شود."
+    t-weiss: "برنامه اغلب آن را به متن سیاه تبدیل می‌کند. آن وقت رئیس در پایان رزومه سی بار می‌خواند «سرپرست تیم»."
+    t-master: "نام فایل را مثلاً Lebenslauf_MASTER بگذارید تا اشتباهی نفرستید. هر نسخهٔ تازه نام همان شغل را می‌گیرد."
+    t-baecker: "همسایه‌هایش تأیید می‌کنند. ساعت زنگ‌دار ۲ شب زنگ می‌زد، بلند هم می‌زد."
+    t-ohne: "این ثابت نمی‌کند که هوش مصنوعی ضرر دارد. شاید دیگران وقت بیشتری گذاشتند یا شغل دیگری می‌خواستند. ولی نشان می‌دهد هوش مصنوعی به‌تنهایی چیزی را بهتر نمی‌کند."
+  spiel:
+    start: ["در بلیتس‌هاوزن یک سال است آدم بدی نیست و ابرقهرمان‌ها بیکارند. در خیاطی تسویرن کت‌وشلوار و رزومه را به اندازه می‌دوزند. امروز متر دست شماست."]
+    "erfolg": ["در خیاطی، روزالی تسویرن با سنجاق در دهان میان مانکن‌ها ایستاده است. پیش او بروید.", "وظیفه می‌گوید چه باید می‌کردید. دستاورد نشان می‌دهد چه کرده‌اید.", "در هر شیفت حدود ۹۰ سفارش بسته‌بندی کردم."]
+    "trude": ["کنار در، ترودِ شتورم ده سانتی‌متر بالاتر از زمین شناور است. با او حرف بزنید.", "برای هر مورد الزامی مدرکی لازم است. اگر چیزی کم است، کار مشابهی را نشان دهید.", "این کار را هنوز نکرده‌ام، ولی کار مشابهی کرده‌ام."]
+    "kolossal": ["در کوچهٔ قهرمان‌ها کاپیتان کولوسال عضله‌هایش را به تیر چراغ نشان می‌دهد. پیش او بروید.", "واژهٔ دقیق را بردارید، نه بزرگ‌ترین را. در مصاحبه می‌پرسند.", "با کمال میل دقیق‌تر برایتان توضیح می‌دهم."]
+    "signal": ["مته با قلم‌مو جلوی تابلویی خاموش ایستاده است. پیش او بروید.", "یک واژه تعیین می‌کند: erforderlich الزامی است، idealerweise ترجیحی.", "این شرط است یا خواسته؟"]
+    "igor": ["ته کوچه پیراهن سبزی با شلوار شناور است. این ایگور است. با پیراهن حرف بزنید.", "واژهٔ آگهی را به کار ببرید و مدرک را همان‌جا کنارش بگذارید.", "دانش پایه دارم و زود یاد می‌گیرم."]
+    "luecke": ["در غذاخوری کنار یک میز خیلی سرد است. لاوینیا فیرن آنجا ایستاده. پیش او بروید.", "وقفه یک سطر صادقانه می‌خواهد، نه عذرخواهی و نه تاریخ نادرست.", "این موضوع تمام شده و من دوباره کاملاً آمادهٔ کارم."]
+    "lawinia": ["حالا نوبت پرو لباس لاوینیا است. دوباره با او حرف بزنید.", "وقفه کنار هشت سال قوی ایستاده است. اول سال‌ها را نشان دهید.", "هشت سال سابقهٔ کار در آشپزخانه دارم."]
+    "textomat": ["روی پشت‌بام رباتی چشمک می‌زند و برگه پشت برگه چاپ می‌کند. پیش او بروید.", "هوش مصنوعی آنجا نبوده. نمونه‌های واقعی را فقط از شما می‌گیرد.", "این پیش‌نویس است. هنوز بررسی‌اش می‌کنم."]
+    "sekunden": ["لب پشت‌بام مدیر، آجوا بلیتس، با کرنومتر ایستاده است. حالا نوبت رزومهٔ خود شماست.", "ثانیه‌های اول مال یک‌سوم بالای صفحهٔ اول است. قوی‌ترین مدرک شما آنجاست.", "برای این شغل به‌ویژه این مناسب است که من پیش‌تر همکاران تازه را آموزش داده‌ام."]
+tr:
+  kurz:
+    - "Görevler ne yapmanız gerektiğini söyler. Başarılar neyi başardığınızı gösterir. Şöyle yazın: Ne yaptım? Ne kadar? Hangi sonuçla?"
+    - "Boşluk için kısa ve dürüst bir satır yeter. Sonra bugün neler yapabildiğinizi gösterin."
+    - "Her iş ilanını iki renkle okuyun: şart (Muss) ve tercih (Kann). Her şart için özgeçmişte bir kanıt gerekir."
+    - "İlandaki kelimeleri kullanın, ama yalnızca doğruysa."
+    - "Uzun bir ana özgeçmiş (Master) kaydedin. Ondan her iş için yaklaşık 20 dakikada uygun bir sürüm çıkarırsınız."
+    - "Pürüzsüz yapay zekâ metinleri bugün herkeste var. Gerçek olan dikkat çeker: sayılarınız, hikâyeleriniz, nedeniniz."
+    - "Google Drive’daki bir kariyer profiliyle yapay zekâ asistanı her ilanı karşılaştırıp ön yazı veya e-posta taslağı yazabilir. Kontrol eden ve gönderen sizsiniz."
+  plus:
+    t-sekunden: "Küçük bir araştırmaydı, yani bu sayı kural değil. Ama yön belli: ilk bakış hızlı geçer."
+    t-google: "Laszlo Bock formülünü 2014’te anlattı: Neyi başardınız, bu nereden belli ve nasıl yaptınız? Ofise de mutfağa da uyar."
+    t-rund: "Şöyle hesaplayın: Normal bir günde kaç taneydi? En iyi günde değil, asansörün bozuk olduğu günde de değil."
+    t-privat: "Görüşmede sakin bir cümle yeter: Özel bir dönemdi, bitti ve işe başlamayı istiyorum. Sonra işten söz edin."
+    t-einhorn: "Aranıyor: 22 yaşında, 15 yıl deneyimli, altı dilli, kamyon kadar dayanıklı. Böyle biri yok. Sonunda sizin gibi biri işe alınır."
+    t-weiss: "Program bunu çoğu zaman düz siyah yazıya çevirir. Patron da özgeçmişin sonunda otuz kez «takım lideri» okur."
+    t-master: "Dosyaya örneğin Lebenslauf_MASTER adını verin, yanlışlıkla göndermezsiniz. Her yeni sürüm işin adını alır."
+    t-baecker: "Komşuları bunu doğrulayabilir. Alarm gece 2’de çalardı ve sesi yüksekti."
+    t-ohne: "Bu, yapay zekânın zararlı olduğunu kanıtlamaz. Belki diğerleri daha çok zaman ayırdı ya da başka işler aradı. Ama şunu gösterir: yapay zekâ tek başına hiçbir şeyi iyileştirmez."
+  spiel:
+    start: ["Blitzhausen’de bir yıldır kötü adam yok. Süper kahramanlar işsiz. Zwirn terzihanesinde ölçüye göre takım elbise ve özgeçmiş dikilir. Bugün mezura sizde."]
+    "erfolg": ["Terzihanede Rosalie Zwirn ağzında iğnelerle mankenlerin arasında duruyor. Yanına gidin.", "Görev, ne yapmanız gerektiğini söyler. Başarı, neyi başardığınızı gösterir.", "Vardiya başına yaklaşık 90 sipariş paketledim."]
+    "trude": ["Kapının yanında Trude Sturm yerden on santim yukarıda süzülüyor. Onunla konuşun.", "Her şarta bir kanıt gerekir. Bir şey eksikse benzer bir işinizi gösterin.", "Bunu henüz yapmadım, ama benzer bir şey yaptım."]
+    "kolossal": ["Kahramanlar Sokağı’nda Kaptan Kolossal kaslarını bir lambaya gösteriyor. Yanına gidin.", "En büyük kelimeyi değil, doğru kelimeyi seçin. Görüşmede sorulur.", "Bunu size memnuniyetle daha ayrıntılı anlatırım."]
+    "signal": ["Mette elinde fırçayla karanlık bir panonun önünde duruyor. Yanına gidin.", "Tek bir kelime belirler: erforderlich şarttır, idealerweise tercihtir.", "Bu bir şart mı, yoksa bir istek mi?"]
+    "igor": ["Sokağın sonunda yeşil bir gömlek ve pantolon süzülüyor. Bu Igor. Gömlekle konuşun.", "İlandaki kelimeyi kullanın ve kanıtı hemen yanına koyun.", "Temel bilgim var ve hızlı öğrenirim."]
+    "luecke": ["Kantinde bir masanın yanı çok soğuk. Orada Lawinia Firn duruyor. Yanına gidin.", "Boşluk için dürüst bir satır gerekir, özür ya da yanlış tarih değil.", "Bu dönem bitti ve yeniden tam olarak çalışabilirim."]
+    "lawinia": ["Lawinia şimdi prova istiyor. Onunla bir daha konuşun.", "Boşluk sekiz güçlü yılın yanında durur. Önce yılları gösterin.", "Mutfakta sekiz yıllık deneyimim var."]
+    "textomat": ["Çatıda bir robot yanıp sönüyor ve durmadan kâğıt basıyor. Yanına gidin.", "Yapay zekâ orada değildi. Gerçek örnekleri ancak sizden alabilir.", "Bu bir taslak. Daha kontrol edeceğim."]
+    "sekunden": ["Çatının kenarında Müdür Adjoa Blitz kronometreyle duruyor. Şimdi sıra sizin özgeçmişinizde.", "İlk saniyeler birinci sayfanın üst üçte birine aittir. En güçlü kanıtınız orada durur.", "Yeni iş arkadaşlarını işe alıştırmış olmam pozisyonunuza özellikle uyuyor."]
+bg:
+  kurz:
+    - "Задачите казват какво е трябвало да правите. Постиженията показват какво сте успели. Пишете: какво направих? Колко? С какъв резултат?"
+    - "Празнината получава един кратък, честен ред. После покажете какво можете днес."
+    - "Четете всяка обява с два цвята: задължително (Muss) и желателно (Kann). За всяко задължително трябва доказателство в автобиографията."
+    - "Използвайте думите от обявата, но само ако са верни."
+    - "Запазете една дълга основна автобиография (Master). От нея за около 20 минути правите подходяща версия за всяко място."
+    - "Гладки текстове от ИИ днес имат всички. Прави впечатление истинското: Вашите числа, Вашите истории, Вашата причина."
+    - "С кариерен профил в Google Drive ИИ асистент може да сравни всяка обява и да подготви чернова на мотивационно писмо или имейл. Проверявате и изпращате Вие."
+  plus:
+    t-sekunden: "Проучването беше малко, така че числото не е закон. Но посоката е ясна: първият преглед е бърз."
+    t-google: "Ласло Бок обясни формулата си през 2014 г.: какво постигнахте, по какво личи и как го направихте? Важи за офис и за кухня."
+    t-rund: "Смятайте така: колко бяха в нормален ден? Не в най-добрия и не в деня, в който асансьорът беше развален."
+    t-privat: "На интервюто стига едно спокойно изречение: беше личен период, приключи и се радвам на работата. После говорете за мястото."
+    t-einhorn: "Търси се: на 22 години, с 15 години опит, шест езика, издръжлив като камион. Такива хора няма. Накрая назначават някой като Вас."
+    t-weiss: "Програмата често го превръща просто в черен текст. И шефката прочита в края трийсет пъти „ръководител на екип“."
+    t-master: "Наречете файла например Lebenslauf_MASTER. Така няма да го изпратите по погрешка. Всяка нова версия получава името на мястото."
+    t-baecker: "Съседите му могат да потвърдят. Будилникът звънеше в 2 през нощта, и то силно."
+    t-ohne: "Това не доказва, че ИИ вреди. Може би хората без ИИ са отделили повече време или са търсили други места. Но показва: сам по себе си ИИ не подобрява нищо."
+  spiel:
+    start: ["В Блицхаузен от година няма злодеи. Супергероите са безработни. В шивашкото ателие „Цвирн“ правят костюми по мярка и автобиографии по мярка. Днес метърът е у Вас."]
+    "erfolg": ["В ателието между манекените стои Розали Цвирн с карфици в устата. Отидете при нея.", "Задачата казва какво е трябвало да правите. Постижението показва какво сте успели.", "На смяна опаковах около 90 поръчки."]
+    "trude": ["До вратата Труде Щурм се носи на десет сантиметра над пода. Говорете с нея.", "За всяко задължително има доказателство. Ако нещо липсва, покажете нещо подобно.", "Това още не съм правил / правила, но съм правил / правила нещо подобно."]
+    "kolossal": ["На улицата на героите Капитан Колосал показва мускулите си на една лампа. Отидете при него.", "Вземете точната дума, не най-голямата. На интервюто ще попитат.", "С удоволствие ще Ви го обясня по-подробно."]
+    "signal": ["Мете стои с четка пред тъмно светещо табло. Отидете при нея.", "Една дума решава: erforderlich е задължително, idealerweise е желателно.", "Това условие ли е или пожелание?"]
+    "igor": ["В края на улицата се носи зелена риза с панталон. Това е Игор. Говорете с ризата.", "Използвайте думата от обявата и сложете доказателството точно до нея.", "Имам основни познания и уча бързо."]
+    "luecke": ["В столовата до една маса е много студено. Там стои Лавиния Фирн. Отидете при нея.", "Празнината има нужда от един честен ред, не от извинение и не от грешна дата.", "Това приключи и отново съм напълно на разположение за работа."]
+    "lawinia": ["Лавиния иска своята проба. Говорете с нея още веднъж.", "Празнината стои до осем силни години. Първо покажете годините.", "Имам осем години опит в кухнята."]
+    "textomat": ["На покрива мига робот и печата лист след лист. Отидете при него.", "ИИ не е бил там. Истински примери може да получи само от Вас.", "Това е чернова. Още ще я проверя."]
+    "sekunden": ["На ръба на покрива стои директорката Аджоа Блиц с хронометър. Сега става дума за Вашата автобиография.", "Първите секунди са за горната третина на страница 1. Там стои най-силното Ви доказателство.", "За Вашето място особено подхожда, че вече съм въвеждал / въвеждала нови колеги."]
+ro:
+  kurz:
+    - "Sarcinile spun ce trebuia să faceți. Realizările arată ce ați reușit. Scrieți: ce am făcut? Cât? Cu ce rezultat?"
+    - "O pauză primește un rând scurt și sincer. Apoi arătați ce puteți face astăzi."
+    - "Citiți fiecare anunț cu două culori: obligatoriu (Muss) și de dorit (Kann). Pentru fiecare cerință obligatorie aveți nevoie de o dovadă în CV."
+    - "Folosiți cuvintele din anunț, dar numai dacă sunt adevărate."
+    - "Păstrați un CV lung, principal (Master). Din el faceți în circa 20 de minute o versiune potrivită pentru fiecare post."
+    - "Texte netede scrise de IA are astăzi toată lumea. Iese în evidență ce e adevărat: cifrele, poveștile și motivul dumneavoastră."
+    - "Cu un profil profesional în Google Drive, un asistent IA poate compara fiecare anunț și poate schița scrisoarea sau e-mailul. Dumneavoastră verificați și trimiteți."
+  plus:
+    t-sekunden: "A fost un studiu mic, deci cifra nu e lege. Dar direcția e clară: prima privire e rapidă."
+    t-google: "Laszlo Bock și-a explicat formula în 2014: ce ați reușit, după ce se vede și cum ați făcut? Merge la birou la fel ca în bucătărie."
+    t-rund: "Calculați așa: câte erau într-o zi normală? Nu în cea mai bună zi și nici în ziua în care liftul era stricat."
+    t-privat: "La interviu ajunge o propoziție calmă: a fost o perioadă personală, s-a încheiat și mă bucur de muncă. Apoi vorbiți despre post."
+    t-einhorn: "Căutăm: 22 de ani, 15 ani de experiență, șase limbi, rezistent ca un camion. Astfel de oameni nu există. La final e angajat cineva ca dumneavoastră."
+    t-weiss: "Programul îl transformă adesea în text negru obișnuit. Atunci șefa citește la sfârșit de treizeci de ori „șef de echipă”."
+    t-master: "Numiți fișierul, de exemplu, Lebenslauf_MASTER. Așa nu îl trimiteți din greșeală. Fiecare versiune nouă primește numele postului."
+    t-baecker: "Vecinii lui pot confirma. Ceasul suna la 2 noaptea și suna tare."
+    t-ohne: "Asta nu dovedește că IA strică. Poate că oamenii fără IA și-au luat mai mult timp sau au căutat alte posturi. Dar arată că IA singură nu îmbunătățește nimic."
+  spiel:
+    start: ["În Blitzhausen nu mai sunt răufăcători de un an. Supereroii sunt șomeri. La croitoria Zwirn se fac costume pe măsură și CV-uri pe măsură. Astăzi centimetrul e la dumneavoastră."]
+    "erfolg": ["În croitorie, Rosalie Zwirn stă între manechine cu ace în gură. Mergeți la ea.", "O sarcină spune ce trebuia să faceți. O realizare arată ce ați reușit.", "Am împachetat circa 90 de comenzi pe tură."]
+    "trude": ["Lângă ușă, Trude Sturm plutește la zece centimetri de podea. Vorbiți cu ea.", "Fiecare cerință obligatorie are nevoie de o dovadă. Dacă lipsește ceva, arătați ceva asemănător.", "Asta nu am făcut încă, dar am făcut ceva asemănător."]
+    "kolossal": ["Pe strada eroilor, Căpitanul Kolossal își arată mușchii unui felinar. Mergeți la el.", "Luați cuvântul exact, nu pe cel mai mare. La interviu întreabă cineva.", "Vă explic cu plăcere mai exact."]
+    "signal": ["Mette stă cu o pensulă în fața unui panou stins. Mergeți la ea.", "Un singur cuvânt decide: erforderlich e obligatoriu, idealerweise e de dorit.", "Este o condiție sau o dorință?"]
+    "igor": ["La capătul străzii plutește o cămașă verde cu pantaloni. Este Igor. Vorbiți cu cămașa.", "Folosiți cuvântul din anunț și puneți dovada chiar lângă el.", "Am cunoștințe de bază și învăț repede."]
+    "luecke": ["La cantină, lângă o masă e foarte frig. Acolo stă Lawinia Firn. Mergeți la ea.", "O pauză are nevoie de un rând sincer, nu de scuze și nici de o dată falsă.", "S-a încheiat și sunt din nou pe deplin apt / aptă de muncă."]
+    "lawinia": ["Lawinia vrea acum proba ei. Vorbiți din nou cu ea.", "Pauza stă lângă opt ani puternici. Arătați mai întâi anii.", "Am opt ani de experiență în bucătărie."]
+    "textomat": ["Pe acoperiș clipește un robot care tipărește foaie după foaie. Mergeți la el.", "IA nu a fost acolo. Exemple adevărate poate primi doar de la dumneavoastră.", "Este o schiță. O mai verific."]
+    "sekunden": ["La marginea acoperișului stă directoarea Adjoa Blitz cu un cronometru. Acum e vorba de CV-ul dumneavoastră.", "Primele secunde aparțin treimii de sus a paginii 1. Acolo stă cea mai puternică dovadă.", "Pentru postul dumneavoastră se potrivește mai ales că am instruit deja colegi noi."]
+pl:
+  kurz:
+    - "Obowiązki mówią, co miał Pan / miała Pani robić. Osiągnięcia pokazują, co się udało. Proszę pisać: co zrobiłem / zrobiłam? Ile? Z jakim wynikiem?"
+    - "Luka dostaje jedną krótką, szczerą linijkę. Potem proszę pokazać, co umie Pan / Pani dziś."
+    - "Każde ogłoszenie proszę czytać w dwóch kolorach: konieczne (Muss) i mile widziane (Kann). Na każde konieczne potrzebny jest dowód w CV."
+    - "Proszę używać słów z ogłoszenia, ale tylko prawdziwych."
+    - "Proszę zapisać jedno długie główne CV (Master). Z niego w około 20 minut powstaje wersja na każde stanowisko."
+    - "Gładkie teksty od AI mają dziś wszyscy. Wyróżnia się to, co prawdziwe: Pana / Pani liczby, historie i powód."
+    - "Z profilem zawodowym na Dysku Google asystent AI może porównać każde ogłoszenie i przygotować szkic listu lub e-maila. Sprawdza i wysyła Pan / Pani."
+  plus:
+    t-sekunden: "To było małe badanie, więc liczba nie jest prawem. Ale kierunek jest jasny: pierwsze spojrzenie jest szybkie."
+    t-google: "Laszlo Bock wyjaśnił swój wzór w 2014 roku: co się udało, po czym to widać i jak to zrobiono? Pasuje do biura tak samo jak do kuchni."
+    t-rund: "Proszę liczyć tak: ile było w zwykły dzień? Nie w najlepszy i nie w ten, gdy winda była zepsuta."
+    t-privat: "Na rozmowie wystarczy spokojne zdanie: to był prywatny czas, jest zakończony i cieszę się na pracę. Potem proszę mówić o stanowisku."
+    t-einhorn: "Szukamy: 22 lata, 15 lat doświadczenia, sześć języków, wytrzymałość ciężarówki. Takich ludzi nie ma. Na końcu zatrudniają kogoś takiego jak Pan / Pani."
+    t-weiss: "Program często robi z tego zwykły czarny tekst. I szefowa czyta na końcu trzydzieści razy „kierownik zespołu”."
+    t-master: "Plik można nazwać na przykład Lebenslauf_MASTER. Wtedy nie wyśle się go przez pomyłkę. Każda nowa wersja dostaje nazwę stanowiska."
+    t-baecker: "Sąsiedzi mogą to potwierdzić. Budzik dzwonił o 2 w nocy, i to głośno."
+    t-ohne: "To nie dowodzi, że AI szkodzi. Może ludzie bez AI poświęcili więcej czasu albo szukali innych stanowisk. Ale widać: samo AI niczego nie poprawia."
+  spiel:
+    start: ["W Blitzhausen od roku nie ma złoczyńców. Superbohaterowie są bezrobotni. W pracowni krawieckiej Zwirn szyje się garnitury na miarę i CV na miarę. Dziś centymetr ma Pan / Pani."]
+    "erfolg": ["W pracowni między manekinami stoi Rosalie Zwirn ze szpilkami w ustach. Proszę do niej podejść.", "Obowiązek mówi, co trzeba było robić. Osiągnięcie pokazuje, co się udało.", "Na zmianę pakowałem / pakowałam około 90 zamówień."]
+    "trude": ["Przy drzwiach Trude Sturm unosi się dziesięć centymetrów nad podłogą. Proszę z nią porozmawiać.", "Na każde konieczne wymaganie potrzebny jest dowód. Jeśli czegoś brak, proszę pokazać coś podobnego.", "Tego jeszcze nie robiłem / robiłam, ale robiłem / robiłam coś podobnego."]
+    "kolossal": ["Na ulicy bohaterów Kapitan Kolossal pokazuje mięśnie latarni. Proszę do niego podejść.", "Proszę wybrać dokładne słowo, nie największe. Na rozmowie ktoś zapyta.", "Chętnie wyjaśnię to Państwu dokładniej."]
+    "signal": ["Mette stoi z pędzlem przed ciemną tablicą. Proszę do niej podejść.", "Jedno słowo decyduje: erforderlich to konieczne, idealerweise to mile widziane.", "Czy to warunek, czy życzenie?"]
+    "igor": ["Na końcu ulicy unosi się zielona koszula ze spodniami. To Igor. Proszę porozmawiać z koszulą.", "Proszę użyć słowa z ogłoszenia i postawić dowód tuż obok.", "Mam podstawową wiedzę i szybko się uczę."]
+    "luecke": ["W stołówce przy jednym stole jest bardzo zimno. Stoi tam Lawinia Firn. Proszę do niej podejść.", "Luka potrzebuje jednej szczerej linijki, nie przeprosin i nie fałszywej daty.", "To jest zakończone i jestem znów w pełni zdolny / zdolna do pracy."]
+    "lawinia": ["Lawinia chce teraz swojej przymiarki. Proszę porozmawiać z nią jeszcze raz.", "Luka stoi obok ośmiu mocnych lat. Najpierw proszę pokazać lata.", "Mam osiem lat doświadczenia w kuchni."]
+    "textomat": ["Na dachu miga robot i drukuje kartkę za kartką. Proszę do niego podejść.", "AI przy tym nie było. Prawdziwe przykłady może dostać tylko od Pana / Pani.", "To jest szkic. Jeszcze go sprawdzę."]
+    "sekunden": ["Na skraju dachu stoi dyrektorka Adjoa Blitz ze stoperem. Teraz chodzi o Pana / Pani własne CV.", "Pierwsze sekundy należą do górnej części strony 1. Tam stoi najmocniejszy dowód.", "Do Państwa stanowiska szczególnie pasuje to, że wdrażałem / wdrażałam już nowych kolegów."]
+ku:
+  kurz:
+    - "Erk dibêjin we çi divê bikira. Serkeftin nîşan didin ku we çi bi ser xistiye. Binivîsin: Min çi kir? Çiqas? Bi çi encamê?"
+    - "Ji bo valahiyê rêzek kurt û rast bes e. Paşê nîşan bidin ku hûn îro çi dikarin."
+    - "Her îlana kar bi du rengan bixwînin: pêwîst (Muss) û bijarte (Kann). Ji bo her tiştê pêwîst di CV'yê de delîlek divê."
+    - "Peyvên îlanê bi kar bînin, lê tenê heke rast bin."
+    - "CV'yeke dirêj a sereke (Master) tomar bikin. Ji wê di 20 deqeyan de ji bo her karî guhertoyek çêdibe."
+    - "Nivîsên lûs ên zekaya çêkirî îro li ba her kesî hene. Tiştê rast balê dikişîne: hejmarên we, çîrokên we, sedema we."
+    - "Bi profîlek karîyerê di Google Drive de alîkarê zekaya çêkirî dikare her îlanê bide ber hev û reşnivîsa nameyê an e-nameyê binivîse. Hûn bi xwe kontrol dikin û dişînin."
+  plus:
+    t-sekunden: "Lêkolîneke biçûk bû, loma ev hejmar ne qanûn e. Lê rê zelal e: nihêrîna yekem zû ye."
+    t-google: "Laszlo Bock di 2014'an de formula xwe rave kir: We çi bi dest xist, ev ji ku xuya dike û we çawa kir? Ji bo buro û metbexê jî dibe."
+    t-rund: "Wisa bihesibînin: Di rojeke asayî de çend bûn? Ne di roja herî baş de, û ne di roja ku asansor xera bû de."
+    t-privat: "Di hevpeyvînê de hevokeke aram bes e: Demeke taybet bû, qediya û ez bi kar kêfxweş im. Paşê behsa kar bikin."
+    t-einhorn: "Tê xwestin: 22 salî, 15 sal tecrube, şeş ziman, wek kamyonê xurt. Mirovên wisa tune ne. Di dawiyê de yekî wek we tê girtin."
+    t-weiss: "Bername gelek caran wê dike nivîsa reş. Wê demê serokê di dawiya CV'yê de sî caran dixwîne «serokê tîmê»."
+    t-master: "Navê dosyayê mînak bikin Lebenslauf_MASTER. Wê demê hûn bi şaşî naşînin. Her guhertoya nû navê kar digire."
+    t-baecker: "Cîranên wî dikarin piştrast bikin. Saeta zengilî di 2'yê şevê de lê dida, û bi deng lê dida."
+    t-ohne: "Ev îspat nake ku zekaya çêkirî zirarê dide. Dibe ku kesên din bêtir dem dan an li karên din geriyan. Lê nîşan dide: zekaya çêkirî bi tena serê xwe tiştekî baştir nake."
+  spiel:
+    start: ["Li Blitzhausenê ev salek e kesên xerab nemane. Superleheng bêkar in. Li dirûnxaneya Zwirn cil û CV li gor pîvanê tên çêkirin. Îro metre di destê we de ye."]
+    "erfolg": ["Li dirûnxaneyê Rosalie Zwirn bi derziyan di devê xwe de di nav mankenan de ye. Herin ba wê.", "Erk dibêje we çi divê bikira. Serkeftin nîşan dide we çi bi ser xistiye.", "Min di her şîftê de nêzîkî 90 sîparîş pakêt kirin."]
+    "trude": ["Li ber derî Trude Sturm deh santîmetre li ser erdê difire. Pê re biaxivin.", "Ji bo her tiştê pêwîst delîlek divê. Heke tiştek kêm be, karekî wekhev nîşan bidin.", "Min ev hê nekiriye, lê min tiştekî wekhev kiriye."]
+    "kolossal": ["Li kolana lehengan Kaptan Kolossal masûlkeyên xwe nîşanî lambeyekê dide. Herin ba wî.", "Peyva rast hilbijêrin, ne ya herî mezin. Di hevpeyvînê de tê pirsîn.", "Ez bi kêfxweşî ji we re hûrtir rave dikim."]
+    "signal": ["Mette bi firçeyekê li ber tabloyeke tarî ye. Herin ba wê.", "Peyvek biryarê dide: erforderlich pêwîst e, idealerweise bijarte ye.", "Ev merc e an daxwaz e?"]
+    "igor": ["Li dawiya kolanê kirasekî kesk bi pantolon difire. Ev Igor e. Bi kiras re biaxivin.", "Peyva îlanê bi kar bînin û delîlê li kêleka wê deynin.", "Zanîna min a bingehîn heye û ez zû fêr dibim."]
+    "luecke": ["Li kantînê li ber maseyekê pir sar e. Lawinia Firn li wir e. Herin ba wê.", "Valahî rêzek rast dixwaze, ne lêborîn û ne dîrokeke şaş.", "Ev qediya û ez dîsa bi tevahî dikarim kar bikim."]
+    "lawinia": ["Lawinia niha pîvana xwe dixwaze. Careke din pê re biaxivin.", "Valahî li kêleka heşt salên xurt e. Pêşî salan nîşan bidin.", "Tecrubeya min a heşt salan di metbexê de heye."]
+    "textomat": ["Li ser ban robotek diçirûse û kaxez li pey kaxezê çap dike. Herin ba wî.", "Zekaya çêkirî ne li wir bû. Mînakên rast tenê ji we digire.", "Ev reşnivîs e. Ez ê hê kontrol bikim."]
+    "sekunden": ["Li qeraxa ban midûre Adjoa Blitz bi kronometreyê ye. Niha dor a CV'ya we ye.", "Çirkeyên pêşîn ên beşa jorîn a rûpela 1'ê ne. Delîla we ya herî xurt li wir e.", "Bi taybetî li karê we tê ku min berê hevkarên nû fêrî kar kirine."]

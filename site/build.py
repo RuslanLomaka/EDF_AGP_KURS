@@ -11,6 +11,7 @@ The build stops with "ERROR in <file>: <reason>" on any content mistake and chec
 in the finished site. Needs: pandoc, PyYAML.
 """
 import calendar
+import functools
 import hashlib
 import html
 import itertools
@@ -343,12 +344,13 @@ def karten_html(path, d):
 # Airport of the storks: Ω nest with eggs on a roof, ¥ windsock, ¢ trolley with suitcases.
 # Workshop in winter: [ and ] back and front of a sleigh (side by side), ^ fir tree with candles.
 # Stone Age: % cliff, ? mouth of a cave, ! wall inside the cave with paintings, = tent of hides, + campfire with a pot, & skull of a mammoth, @ boulder.
+# Tailor's shop of the superheroes: Б tailor's dummy, Ц rail with costumes.
 # Launderette of the secret service: Θ washing machine, Ж dish antenna on the roof.
 # Allotment garden: Γ garden gnome, Φ sunflower, Π giant pumpkin, Λ beans on poles.
 # Sea of the calendar: Ξ giant painted egg, Σ paper lantern on a pole (shines), Ψ maypole with ribbons.
 BEGEHBAR = ".,:_*pgDhvao9()"
 WESEN = ("drache", "geist", "irrlicht", "roboter", "yeti", "papagei", "schnecke", "ameise", "grille", "wespe", "marienkaefer", "muecke", "krake", "hai", "krabbe", "storch", "eule", "besen", "kannengeist", "zwerg", "maulwurf", "hase", "gans", "rechner")
-KACHELN = set(BEGEHBAR + "s#WFUwTcMStKQBRPCHbALkeGyEfdZXzjimr~NlxVquIJnYO0123456789%?!=+&@$/|[]^<>{};-Δ§£¦¤°ψƒµø¶Ω¥¢ΓΦΠΛΞΣΨΘЖ")
+KACHELN = set(BEGEHBAR + "s#WFUwTcMStKQBRPCHbALkeGyEfdZXzjimr~NlxVquIJnYO0123456789%?!=+&@$/|[]^<>{};-Δ§£¦¤°ψƒµø¶Ω¥¢ΓΦΠΛΞΣΨΘЖБЦ")
 REGIE = {"blick": {"an", "boden", "weg", "starr"}, "gesicht": {"laecheln", "ernst", "breit", "genervt"}, "haltung": {"aufrecht", "krumm", "hocke", "beugen"},
          "haende": {"offen", "geben", "tasche", "arme", "handy", "schulter", "zeigen"}, "abstand": {"arm", "nah", "weit"},
          "stimme": {"ruhig", "laut", "leise"}}  # settings of an actor; words and drawings: abenteuer-regie.js, pose() in abenteuer-bilder.js
@@ -910,7 +912,28 @@ def aufgabe_pruefen(s, wo, txt, ort, fail, gemeinsam=None):
             txt(t, f"{wo}: dann: 'frage', 'darum' and 'wege'")
         return [f"{team[s['wer']]['name']}: {s['bitte']}", "Schwarz: " + " / ".join(q["text"] for q in teile if q.get("weg")), "Bleibt lesbar: " + " ".join(q["text"] for q in teile if not q.get("weg")),
                 *(f"{'Falsch' if q.get('falsch') else 'Stimmt'}: „{q['text'].rstrip('.')}“ {q['grund']}" for q in antwort), f"{dann['frage']} – {dann['wege'][0]} {dann['darum']}", s["fertig"]]
-    fail(f"{wo}: unknown 'art' (sammeln, fangen, verbinden, verteidigen, wuerfeln, akte, programm, graben, regie, abrechnen, kasse, schicht, pfiff, sitzung, brief, tarif, kochen, freigeben, wunsch, bruecke, schwaerzen)")
+    if s["art"] == "schneidern":  # a CV made to measure: sort the lines of an advert, then sew an honest proof onto every demand (abenteuer-schneidern.js)
+        team = gemeinsam or {}
+        if s.get("kulisse") not in ("atelier", "stadt", "kueche"):
+            fail(f"{wo}: 'kulisse' must be atelier, stadt or kueche")
+        if s.get("wer") not in team or "wesen" in team[s["wer"]]["aussehen"]:
+            fail(f"{wo}: 'wer' must be one of {', '.join(team)}, and a human being")
+        for key in ("auftakt", "bitte", "stelle", "fertig"):
+            txt(s.get(key), f"{wo}: '{key}'")
+        zeilen, teile = paarliste("zeilen", 5, 8), paarliste("teile", 2, 4)
+        for q in zeilen:
+            for key in ("text", "grund"):
+                txt(q.get(key), f"{wo}: zeilen: '{key}'")
+        if {q.get("art") for q in zeilen} != {"muss", "kann", "angebot"}:
+            fail(f"{wo}: 'zeilen': 'art' is muss, kann or angebot, and each of them must occur")
+        for q in teile:
+            if not isinstance(q.get("wege"), list) or len(q["wege"]) != 3:
+                fail(f"{wo}: 'teile' need 'wunsch', 'darum' and three 'wege', the best one first")
+            for t in (q.get("wunsch"), q.get("darum"), *q["wege"]):
+                txt(t, f"{wo}: teile: 'wunsch', 'darum' and 'wege'")
+        return [f"{team[s['wer']]['name']}: {s['bitte']}", f"{s['stelle']}: " + " / ".join(f"{q['text'].rstrip('.')} ({ {'muss': 'Muss', 'kann': 'Kann', 'angebot': 'Angebot'}[q['art']]})" for q in zeilen),
+                *(f"{q['wunsch']} – „{q['wege'][0].rstrip('.')}“ {q['darum']}" for q in teile), s["fertig"]]
+    fail(f"{wo}: unknown 'art' (sammeln, fangen, verbinden, verteidigen, wuerfeln, akte, programm, graben, regie, abrechnen, kasse, schicht, pfiff, sitzung, brief, tarif, kochen, freigeben, wunsch, bruecke, schwaerzen, schneidern)")
 
 
 def abenteuer_html(path, block, vorleser=None):
@@ -919,7 +942,7 @@ def abenteuer_html(path, block, vorleser=None):
     person: 3 answers, worth 2 (very good), 1 (all right) and 0 points, each with a reaction ("wirkung"). "tipp" helps after a
     weak answer, "merke" explains the rule, "satz" is the phrase the learner collects. Scenes follow each other unless "weiter"
     (scene or answer) names another scene; "ende" ends the game. Without JavaScript the whole story can be read as text."""
-    m = re.fullmatch(r"datei:\s*([a-z0-9-]+\.abenteuer\.yaml)", block)
+    m = re.fullmatch(r"datei:\s*([a-z0-9-]+(?:\.en)?\.abenteuer\.yaml)", block)
     if not m:
         fail(path, "abenteuer: the block holds one line, 'datei: <slug>.abenteuer.yaml'")
     quelle = path.parent / m.group(1)
@@ -1014,6 +1037,8 @@ def abenteuer_html(path, block, vorleser=None):
         if not isinstance(a, dict) or a.get("frisur") not in FRISUREN \
                 or not all(re.fullmatch(r"#[0-9a-f]{6}", str(a.get(k, ""))) for k in ("haut", "haar", "hemd", "hose")):
             fail(quelle, f"{wo}: 'aussehen' needs frisur ({', '.join(sorted(FRISUREN))}) and the colours haut, haar, hemd, hose as #rrggbb")
+        if not all(re.fullmatch(r"#[0-9a-f]{6}", str(a.get(k, "#d92d20"))) for k in ("umhang", "maske")):
+            fail(quelle, f"{wo}: 'umhang' (cape) and 'maske' are colours as #rrggbb")
     for h in liste("helden", 2, 6):
         for key in ("name", "vorname", "anrede"):
             txt(h.get(key), f"helden: '{key}'")
@@ -1072,7 +1097,7 @@ def abenteuer_html(path, block, vorleser=None):
                 fail(quelle, f"{wo}: 'partner' (and 'spielt', if somebody else than the learner acts) must be one of {', '.join(personen)}")
             if s["art"] == "abrechnen" and (s.get("kasse") not in personen or s.get("wer", s["kasse"]) not in personen):
                 fail(quelle, f"{wo}: 'kasse' (who pays) and 'wer' (whose money it is, if not the learner's) must be one of {', '.join(personen)}")
-            s["lesen"] = aufgabe_pruefen(s, wo, txt, lambda o, w, frei: ort(o, w, frei, hier), lambda t: fail(quelle, t), d.get({"wuerfeln": "wuerfel", "kasse": "kasse", "pfiff": "team", "sitzung": "team", "tarif": "team", "kochen": "team", "freigeben": "team", "wunsch": "team", "schwaerzen": "team"}.get(s["art"], "verteidigung")))
+            s["lesen"] = aufgabe_pruefen(s, wo, txt, lambda o, w, frei: ort(o, w, frei, hier), lambda t: fail(quelle, t), d.get({"wuerfeln": "wuerfel", "kasse": "kasse", "pfiff": "team", "sitzung": "team", "tarif": "team", "kochen": "team", "freigeben": "team", "wunsch": "team", "schwaerzen": "team", "schneidern": "team"}.get(s["art"], "verteidigung")))
             if not isinstance(s.get("wirkung"), list) or len(s["wirkung"]) != 3 or not all(isinstance(t, str) and t.strip() for t in s["wirkung"]):
                 fail(quelle, f"{wo}: 'wirkung' needs three reactions: for 0, 1 and 2 points")
         antworten = s.get("antworten") if "art" not in s else [{"punkte": 2 - n, "text": "–", "wirkung": s["wirkung"][2 - n]} for n in range(3)]
@@ -1746,7 +1771,8 @@ def write(rel, content):
     out.write_text(content, encoding="utf-8")
 
 
-def layout(title, active, main, description="", scripts=(), noindex=False, farbe=None):
+def layout(title, active, main, description="", scripts=(), noindex=False, farbe=None, sprache="de", andere=None):
+    """andere: {language: address} when the page exists in two languages (link rel="alternate")."""
     current = ' aria-current="page"'
     links = "".join(f'<a href="{href}"{current if key == active else ""}>{label}</a>' for key, href, label in NAV)
     full_title = BRAND if title == BRAND else f"{title} – {BRAND}"
@@ -1781,18 +1807,23 @@ def layout(title, active, main, description="", scripts=(), noindex=False, farbe
                    *(["abenteuer-freigeben.js"] if "&quot;art&quot;:&quot;freigeben&quot;" in main else []),
                    *(["abenteuer-wunsch.js"] if "&quot;art&quot;:&quot;wunsch&quot;" in main else []),
                    *(["abenteuer-schwaerzen.js"] if "&quot;art&quot;:&quot;schwaerzen&quot;" in main else []),
+                   *(["abenteuer-schneidern.js"] if "&quot;art&quot;:&quot;schneidern&quot;" in main else []),
                    *(["abenteuer-kochen.js"] if "&quot;art&quot;:&quot;kochen&quot;" in main else []),
                    *(["abenteuer-tarif.js"] if "&quot;art&quot;:&quot;tarif&quot;" in main else []),
                    *(["abenteuer-sitzung.js"] if "&quot;art&quot;:&quot;sitzung&quot;" in main else []), "abenteuer.js")
     script_tags = "".join(f'<script src="{asset(s)}"></script>'
                           for s in ("kern.js", "hinweis.js", "animation.js", *scripts))
-    return f"""<!doctype html>
-<html lang="de">
+    # first in the list: it has to watch the page before the other scripts write their German labels
+    if sprache == "en":
+        script_tags = f'<script src="{asset("englisch.js")}"></script>' + script_tags
+    alternativ = "".join(f'<link rel="alternate" hreflang="{c}" href="{u}">' for c, u in (andere or {}).items())
+    seite = f"""<!doctype html>
+<html lang="{sprache}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(full_title)}</title>
-<meta name="description" content="{esc(description)}">{'<meta name="robots" content="noindex, nofollow">' if noindex else ''}
+<meta name="description" content="{esc(description)}">{'<meta name="robots" content="noindex, nofollow">' if noindex else ''}{alternativ}
 <link rel="stylesheet" href="{asset('style.css')}">
 </head>
 <body>
@@ -1810,6 +1841,111 @@ def layout(title, active, main, description="", scripts=(), noindex=False, farbe
 </body>
 </html>
 """
+    return auf_englisch(seite) if sprache == "en" else seite
+
+
+# ---------------------------------------------------------------- the English version of a lesson
+
+# A lesson may have a full English version: <slug>.en.md with <slug>.en.quiz.json (and <slug>.en.abenteuer.yaml), built at
+# /artikel/<slug>/en/. Texts are written by hand; the labels of the page and of the scripts come from site/englisch.yaml:
+# the build translates what stands in the HTML, englisch.js what the scripts write later. Parts with lang="de" stay German.
+@functools.lru_cache(maxsize=1)
+def load_englisch():
+    path = SITE / "englisch.yaml"
+    if not path.is_file():
+        return {"texte": {}, "muster": [], "teile": []}
+    try:
+        d = yaml.safe_load(path.read_text(encoding="utf-8"))
+    except yaml.YAMLError as e:
+        fail(path, f"not valid YAML: {e}")
+    if not isinstance(d, dict) or not isinstance(d.get("texte"), dict) or not isinstance(d.get("muster"), list) \
+            or not all(isinstance(k, str) and isinstance(v, str) for k, v in d["texte"].items()) \
+            or not all(isinstance(m, list) and len(m) == 2 and all(isinstance(x, str) for x in m) for m in d["muster"] + (d.get("teile") or [])):
+        fail(path, "needs 'texte' (German: English) and 'muster' and 'teile' (lists of [pattern, English with $1])")
+    return d
+
+
+def englisch(text):
+    """The English label for a German one, or the text itself. Same rules as in englisch.js."""
+    kern = text.strip()
+    d = load_englisch()
+    neu = d["texte"].get(kern)
+    if neu is None:
+        for muster, ersatz in d["muster"]:
+            m = re.fullmatch(muster, kern, re.S)
+            if m:
+                neu = re.sub(r"\$(\d)", lambda x: m.group(int(x.group(1))) or "", ersatz)
+                break
+    if neu is None:
+        for muster, ersatz in d.get("teile") or []:
+            text = re.sub(muster, lambda x: re.sub(r"\$(\d)", lambda y: x.group(int(y.group(1))) or "", ersatz), text)
+        return text
+    return text.replace(kern, neu, 1)
+
+
+def auf_englisch(seite):
+    """Translates the labels of a finished page: text and the attributes aria-label, title and placeholder. Skips scripts and lang="de"."""
+    offen, teile = [], []  # open elements: (name, is German)
+    for t in re.split(r"(<script\b.*?</script>|<!--.*?-->|<[^>]+>)", seite, flags=re.S):
+        if t.startswith("<script") or t.startswith("<!"):
+            teile.append(t)
+            continue
+        deutsch = bool(offen) and offen[-1][1]
+        if t.startswith("</"):
+            name = t[2:-1].strip().lower()
+            while offen and offen.pop()[0] != name:
+                pass
+        elif t.startswith("<"):
+            name = re.match(r"<([a-zA-Z0-9]+)", t).group(1).lower()
+            lang = re.search(r'\slang="([a-z]+)"', t)
+            deutsch = lang.group(1) == "de" if lang else deutsch
+            if not deutsch:
+                t = re.sub(r'(\s(?:aria-label|title|placeholder)=")([^"]*)"',
+                           lambda m: m.group(1) + esc(englisch(html.unescape(m.group(2)))) + '"', t)
+            if name not in LEERE_ELEMENTE and not t.endswith("/>"):
+                offen.append((name, deutsch))
+        elif t.strip() and not deutsch:
+            t = html.escape(englisch(html.unescape(t)), quote=False)
+        teile.append(t)
+    woerterbuch = json.dumps({k: load_englisch()[k] for k in ("texte", "muster")}, ensure_ascii=False).replace("<", "\\u003c")
+    return "".join(teile).replace('<script src=', f'<script id="englisch" type="application/json">{woerterbuch}</script>\n<script src=', 1)
+
+
+LEERE_ELEMENTE = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
+
+
+def englische_fassung(a, vorleser):
+    """<slug>.en.md next to an article: its full English version, or None. Same sections (#ids), pictures and prompts as the German one."""
+    path = a["path"].with_name(f"{a['slug']}.en.md")
+    if not path.is_file():
+        return None
+    meta, body = read_source(path)
+    if meta.get("slug") != a["slug"]:
+        fail(path, f"slug must be '{a['slug']}', like in the German lesson")
+    en = {**a, "path": path, "title": text(path, meta, "title"), "kurz": text(path, meta, "kurz"), "quelle": text(path, meta, "quelle"),
+          "dateien": download_list(path, meta, "dateien"), "url": f"{a['url']}en/", "worttipps": False, "sprachwahl": "", "hilfe": {},
+          "englisch": None, "sprache": "en"}
+    body, fertig = uebungen(path, body, None)  # no recorded voice: the recordings are German
+    body, voll = split_notizen(path, body)
+    for feld, quelltext in (("body", body), ("body_lehrer", voll)):
+        h = pandoc(path, quelltext, "html5")
+        check_body(path, h)
+        # the glossary teaches German words: the word and its example are German, the explanation is English
+        h = add_vorlesen(h, vorleser).replace("<dt>", '<dt lang="de">')
+        h = re.sub(r"<dd>.*?</dd>", lambda m: m.group(0).replace("<em>", '<em lang="de">'), h, flags=re.S)
+        h = h.replace('<div class="muster">', '<div class="muster" lang="de">')  # sample documents are German, a translation stands below
+        en[feld] = uebungen_einsetzen(h, fertig)
+    marken = lambda h: re.findall(r'<h[23] id="([^"]+)"', h)
+    if marken(en["body"]) != marken(a["body"]):
+        fehlt = [i for i in marken(a["body"]) if i not in marken(en["body"])]
+        fail(path, "the English version needs the same sections (#ids) in the same order as the German one; "
+             + (f"missing: {', '.join(fehlt)}" if fehlt else "the order differs or there are extra ones"))
+    for art in ('class="prompt"', 'class="uebung"', 'class="notiz"', 'class="bild"', 'class="abenteuer"'):
+        da, soll = en["body_lehrer"].count(art), a["body_lehrer"].count(art)
+        if da != soll:
+            fail(path, f"the English version has {da} times {art}, the German one {soll} times")
+    en["quiz"] = load_quiz(path.with_name(f"{a['slug']}.en.quiz.json"))
+    return en
 
 
 # The same promises appear in the dialog (every visit) and on /hinweis/. They must stay true:
@@ -2106,12 +2242,16 @@ def _load_one_article(path, themen, vorleser, woerter):
     a["text"] = suchtext(plain)
     a["minuten"] = max(1, math.ceil(len(a["text"].split()) / 100))
     a["quiz"] = load_quiz(path.with_name(f"{a['slug']}.quiz.json"))
+    a["sprache"], a["englisch"] = "de", englische_fassung(a, vorleser)
     return a
 
 
 def load_articles(themen, vorleser):
     woerter = load_woerter()
-    paths = sorted((CONTENT / "artikel").glob("*.md"))
+    paths = sorted(p for p in (CONTENT / "artikel").glob("*.md") if not p.name.endswith(".en.md"))
+    for p in (CONTENT / "artikel").glob("*.en.md"):
+        if not p.with_name(p.name.replace(".en.md", ".md")).is_file():
+            fail(p, "an English version needs its German lesson")
     workers = min(8, max(1, len(paths)))
     articles = []
     with ThreadPoolExecutor(max_workers=workers) as pool:
@@ -2289,6 +2429,9 @@ def build_article_pages(articles):
                           f'<a href="{teile[0]["url"]}">Zurück zu Teil 1</a></p>')
         for lehrer in (False, True):
             write_article(a, lehrer, serie, weiter)
+            if a["englisch"]:
+                a["englisch"]["programm"] = a["programm"]
+                write_article(a["englisch"], lehrer, "", "")
     bilder = CONTENT / "artikel" / "bilder"
     if bilder.is_dir():
         shutil.copytree(bilder, DIST / "artikel" / "bilder")
@@ -2352,10 +2495,27 @@ def write_article(a, lehrer, serie, weiter):
               '<span class="fs-titel"></span></p></div>') if a["nummern"] else ""
     chips = "".join(f'<li><a href="/artikel/?q={quote(k)}">{esc(k)}</a></li>' for k in a["stichwoerter"])
     stand = a["datum"][:4] if a["datum"] else str(date.today().year)
+    en = a["sprache"] == "en"
+    wechsel, andere = "", None  # a lesson in two languages: a link under the title, and one for search engines
+    if en or a["englisch"]:
+        deutsch = a["url"].removesuffix("en/")
+        ziel = (deutsch if en else f"{deutsch}en/") + (f"{LEHRER}/" if lehrer else "")
+        wechsel = (f'<p class="sprachlink"><a href="{ziel}" lang="{"de" if en else "en"}" hreflang="{"de" if en else "en"}">'
+                   f'{"Diese Lektion auf Deutsch" if en else "This lesson in English"}</a></p>')
+        andere = None if lehrer else {"de": deutsch, "en": f"{deutsch}en/"}
     meta_line = " · ".join(x for x in [f"ca. {a['minuten']} Min. Lesezeit", datum_kurz(a["datum"])] if x)
+    # the lists of other lessons are German: the English version ends with a link back instead
+    schluss = wechsel if en else f"""{passt_dazu(a)}
+{f'<h2>Stichwörter</h2><ul class="chips">{chips}</ul>' if chips else ''}
+{mehr_im_bereich(a)}
+{nachbarn(a)}"""
+    grundlage = (f"Basis: {esc(a['quelle'])}. Written in our own words, as of {stand}, without guarantee. This is not legal advice." if en else
+                 f"Grundlage: {esc(a['quelle'])}. Der Inhalt ist in eigenen Worten erklärt. Kästen mit „Ergänzung“ enthalten zusätzliche "
+                 f"Informationen (Stand {stand}, ohne Gewähr). Keine Rechtsberatung.")
     main = f"""<p class="crumbs">{krumen(a)}</p>
 <h1>{esc(a['title'])}</h1>
 <p class="meta">{meta_line}</p>
+{wechsel}
 {serie}
 {leiste}
 {a["sprachwahl"]}
@@ -2368,21 +2528,19 @@ def write_article(a, lehrer, serie, weiter):
 {quiz_section(a['quiz'], quiz_nr)}
 {quellen}
 {weiter}
-{passt_dazu(a)}
-{f'<h2>Stichwörter</h2><ul class="chips">{chips}</ul>' if chips else ''}
-{mehr_im_bereich(a)}
-{nachbarn(a)}
-<p class="quelle">Grundlage: {esc(a['quelle'])}. Der Inhalt ist in eigenen Worten erklärt. Kästen mit „Ergänzung“ enthalten zusätzliche Informationen (Stand {stand}, ohne Gewähr). Keine Rechtsberatung.</p>"""
+{schluss}
+<p class="quelle">{grundlage}</p>"""
     skripte = ["quiz.js", "vorlesen.js"]
+    ordner = a["url"].strip("/")
     if lehrer:
         main = lehrer_banner(a["url"], inhalt.count('<div class="notiz">')) + "\n" + lehrer_links(main)
-        write(f"artikel/{a['slug']}/{LEHRER}/index.html", layout(f"Lehrkraft: {a['title']}", "lektionen", main, a["kurz"],
-                                                           skripte, noindex=True, farbe=a["programm"]["farbe"]))
+        write(f"{ordner}/{LEHRER}/index.html", layout(f"Lehrkraft: {a['title']}", "lektionen", main, a["kurz"], skripte, noindex=True,
+                                                      farbe=a["programm"]["farbe"], sprache=a["sprache"]))
     else:
         for code, daten in a["hilfe"].items():
-            write(f"artikel/{a['slug']}/hilfe-{code}.json", daten)
-        write(f"artikel/{a['slug']}/index.html", layout(a["title"], "lektionen", main, a["kurz"], skripte,
-                                                        farbe=a["programm"]["farbe"]))
+            write(f"{ordner}/hilfe-{code}.json", daten)
+        write(f"{ordner}/index.html", layout(a["title"], "lektionen", main, a["kurz"], skripte, farbe=a["programm"]["farbe"],
+                                             sprache=a["sprache"], andere=andere))
 
 
 def newest_first(articles):
@@ -2555,7 +2713,8 @@ def merkmale(x):
     """The small line under a title in the list: what to expect."""
     dauer = re.sub(r" *\(.*\)", "", x["dauer"]) if x["fortschritt"] else f"ca. {x['minuten']} Min. lesen"
     teil = f"Teil {x['teil']} von {len(x['serie_teile'])}" if x["serie"] else ""
-    return " · ".join(esc(t) for t in (teil, dauer, "mit Spiel" if 'class="abenteuer"' in x["body"] else "") if t)
+    return " · ".join(esc(t) for t in (teil, dauer, "mit Spiel" if 'class="abenteuer"' in x["body"] else "",
+                                            "auch auf Englisch" if x.get("englisch") else "") if t)
 
 
 def bereich_chips(bereiche, seite=""):
@@ -2685,8 +2844,8 @@ def lesson_meta(lesson):
 
 
 def copy_download(seite, src):
-    """seite: a lesson, or an article ('bereich': 'artikel'); files land in <bereich>/<slug>/dateien/."""
-    dest = DIST / seite.get("bereich", "edv-kurs") / seite["slug"] / "dateien" / src.name
+    """seite: a lesson, or an article ('bereich': 'artikel'); files land in <bereich>/<slug>/dateien/ (English version: <slug>/en/dateien/)."""
+    dest = DIST / seite.get("bereich", "edv-kurs") / seite["slug"] / ("en" if seite.get("sprache") == "en" else "") / "dateien" / src.name
     dest.parent.mkdir(parents=True, exist_ok=True)
     shutil.copy(src, dest)
     return dest

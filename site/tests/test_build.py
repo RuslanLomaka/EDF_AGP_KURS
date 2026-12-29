@@ -104,7 +104,7 @@ class SyntheticSite:
         # minimal assets the layout may reference
         for name in ("style.css", "kern.js", "hinweis.js", "animation.js", "quiz.js", "lektion.js",
                      "vorlesen.js", "stand.js", "suche.js", "uebung.js", "kopieren.js", "abschnitte.js", "karten.js",
-                     "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer-programm.js", "abenteuer-graben.js", "abenteuer-regie.js", "abenteuer-abrechnen.js", "abenteuer-kasse.js", "abenteuer-schicht.js", "abenteuer-pfiff.js", "abenteuer-sitzung.js", "abenteuer-tarif.js", "abenteuer-kochen.js", "abenteuer-freigeben.js", "abenteuer-wunsch.js", "abenteuer-schwaerzen.js", "abenteuer-brief.js", "abenteuer-bruecke.js", "abenteuer.js", "uhr.js", "worttipps.js"):
+                     "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer-programm.js", "abenteuer-graben.js", "abenteuer-regie.js", "abenteuer-abrechnen.js", "abenteuer-kasse.js", "abenteuer-schicht.js", "abenteuer-pfiff.js", "abenteuer-sitzung.js", "abenteuer-tarif.js", "abenteuer-kochen.js", "abenteuer-freigeben.js", "abenteuer-wunsch.js", "abenteuer-schwaerzen.js", "abenteuer-schneidern.js", "abenteuer-brief.js", "abenteuer-bruecke.js", "abenteuer.js", "uhr.js", "worttipps.js", "englisch.js"):
             write(self.site / "assets" / name, "/* test */\n")
         write(self.site / "themen.yaml", "- Arbeit & Geld\n- Arbeitsrecht\n- Selbstständigkeit\n")
         write(self.site / "betreiber.yaml",
@@ -128,7 +128,7 @@ class SyntheticSite:
     def programm(self, eintraege=None):
         """Writes programm.yaml: every page of the mini site, or exactly the given YAML list lines."""
         if eintraege is None:
-            eintraege = [p.stem for p in sorted(self.artikel.glob("*.md")) + sorted(self.kurs.glob("*.md"))] or ["bald: Thema"]
+            eintraege = [p.stem for p in sorted(self.artikel.glob("*.md")) + sorted(self.kurs.glob("*.md")) if not p.stem.endswith(".en")] or ["bald: Thema"]
         zeilen = "".join(f"    - {e}\n" for e in eintraege)
         write(self.site / "programm.yaml",
               f"- id: alles\n  titel: Alles\n  kurz: Alle Seiten\n  symbol: haus\n  wissen:\n{zeilen}")
@@ -1146,6 +1146,53 @@ karten:
             self.assertNotEqual(r.returncode, 0, anders)
             self.assertIn("runde", r.stderr + r.stdout)
             self.site.cleanup()
+
+    def test_74_game_with_a_tailors_shop(self):
+        zeile = lambda text, art: dict(text=text, art=art, grund="Darum.")
+        runde = dict(id="runde", art="schneidern", bei="uwe", uhr="23:00", auftrag="Los.", text="Hm.", tipp="Tipp", merke="Merke", satz="Satz", frage="Fertig.", wirkung=["a", "b", "c"], kulisse="atelier",
+                     wer="ida", auftakt="Auf.", bitte="Bitte.", stelle="Fahrerin bei Rasch", fertig="Aus.",
+                     zeilen=[zeile("Führerschein erforderlich", "muss"), zeile("Deutsch mindestens B1", "muss"), zeile("Englisch von Vorteil", "kann"), zeile("30 Tage Urlaub", "angebot"), zeile("Kaffee", "angebot")],
+                     teile=[dict(wunsch="Fahren", wege=["5 Jahre unfallfrei.", "Gefahren.", "Beste der Welt."], darum="Zahl."), dict(wunsch="Deutsch", wege=["Deutsch B1.", "Gut.", "Perfekt."], darum="Niveau.")])
+        aus = {**self.SPIEL["helden"][0]["aussehen"], "umhang": "#d92d20", "maske": "#2563eb"}
+        team = {"ida": dict(name="Ida", rolle="Heldin", aussehen=aus), "tier": dict(name="Tier", rolle="Eule", aussehen={"wesen": "eule"})}
+        self.spiel(szenen=[self.SPIEL["szenen"][0], runde], team=team)
+        self.site.build(True)
+        html = self.seite("artikel/demo-artikel")
+        self.assertIn("abenteuer-schneidern.js", html)
+        for t in ("Fahrerin bei Rasch: Führerschein erforderlich (Muss)", "Fahren – „5 Jahre unfallfrei“ Zahl."):
+            self.assertIn(t, html[html.index("ab-textfassung"):])
+        self.site.cleanup()
+        for anders in (dict(kulisse="mond"), dict(wer="tier"), dict(zeilen=[zeile("Alles", "muss")] * 5), dict(teile=[dict(wunsch="Fahren", wege=["Eins."], darum=".")] * 2)):
+            self.spiel(szenen=[self.SPIEL["szenen"][0], {**runde, **anders}], team=team)
+            r = self.site.build(False)
+            self.assertNotEqual(r.returncode, 0, anders)
+            self.assertIn("runde", r.stderr + r.stdout)
+            self.site.cleanup()
+
+    def test_75_english_version(self):
+        def bau(erwartet=True, en=lambda s: s):
+            self.site = SyntheticSite()
+            self.site.add_article()
+            self.site.add_lesson()
+            text = good_article().replace("Demo Artikel", "Demo in English").replace("Ein Testwort.", "A test word. *Ein Beispiel.*")
+            write(self.site.artikel / "demo-artikel.en.md", en(text))
+            write(self.site.artikel / "demo-artikel.en.quiz.json", quiz("English quiz"))
+            write(self.site.site / "englisch.yaml", json.dumps({"texte": {"Quellen": "Sources", "Inhalt": "Contents"}, "muster": [[r"(\d+) Karten", "$1 cards"]], "teile": []}))
+            return self.site.build(erwartet)
+        bau()
+        en, de = self.seite("artikel/demo-artikel/en"), self.seite("artikel/demo-artikel")
+        self.assertIn('<html lang="en"', en)
+        self.assertIn("Demo in English", en)
+        self.assertIn("English quiz", en)
+        self.assertIn('<em lang="de">Ein Beispiel.', en)
+        self.assertIn('href="/artikel/demo-artikel/en/"', de)
+        self.assertIn('href="/artikel/demo-artikel/"', en)
+        self.assertNotIn("/teacher/", en)
+        self.assertIn('<nav class="toc" aria-label="Contents"', en)
+        self.assertTrue((self.site.site / "dist/artikel/demo-artikel/en/teacher/index.html").is_file())
+        self.site.cleanup()
+        r = bau(False, lambda s: s.replace("{#eins}", "{#anders}"))  # another section than in the German lesson
+        self.assertIn("same sections", r.stderr + r.stdout)
 
     def tipps(self, woerter=None, sprachen=None):
         self.site = SyntheticSite()
