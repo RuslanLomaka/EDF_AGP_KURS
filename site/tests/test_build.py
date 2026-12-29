@@ -102,7 +102,7 @@ class SyntheticSite:
         self.content = self.site / "content"
         (self.site / "assets").mkdir(parents=True)
         # minimal assets the layout may reference
-        for name in ("style.css", "kern.js", "hinweis.js", "animation.js", "quiz.js", "lektion.js",
+        for name in ("style.css", "tor.js", "kern.js", "hinweis.js", "animation.js", "quiz.js", "lektion.js",
                      "vorlesen.js", "stand.js", "suche.js", "uebung.js", "kopieren.js", "abschnitte.js", "karten.js",
                      "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer-programm.js", "abenteuer-graben.js", "abenteuer-regie.js", "abenteuer-abrechnen.js", "abenteuer-kasse.js", "abenteuer-schicht.js", "abenteuer-pfiff.js", "abenteuer-sitzung.js", "abenteuer-tarif.js", "abenteuer-kochen.js", "abenteuer-freigeben.js", "abenteuer-wunsch.js", "abenteuer-schwaerzen.js", "abenteuer-schneidern.js", "abenteuer-laufzettel.js", "abenteuer-brief.js", "abenteuer-bruecke.js", "abenteuer.js", "uhr.js", "worttipps.js", "englisch.js"):
             write(self.site / "assets" / name, "/* test */\n")
@@ -110,6 +110,7 @@ class SyntheticSite:
         write(self.site / "betreiber.yaml",
               'name: "Test Person"\nstrasse: "Teststraße 1"\nort: "12345 Teststadt"\n'
               'email: "test@example.com"\nwebsites:\n  - "https://example.com"\n')
+        write(self.site / "lehrkraft.yaml", 'salz: "AAAA"\nrunden: 600000\npruef: "BBBB"\n')
         # use the real build.py via copy so fail() paths stay consistent
         shutil.copy2(BUILD, self.site / "build.py")
         # copy nothing else from real site except we run real BUILD with KURS_SITE
@@ -278,6 +279,19 @@ class BuildTests(unittest.TestCase):
         self.assertNotIn('class="notiz"', pub)
         self.assertIn('class="notiz"', tea)
         self.assertIn("Geheim", tea)
+        # the door: only teacher pages have it, and the button at the top leads to the first note
+        self.assertIn('<body class="zu">', tea)
+        self.assertIn('data-pruef="BBBB"', tea)
+        self.assertIn('<div class="notiz" id="notizen">', tea)
+        self.assertNotIn('id="tor"', pub)
+
+    def test_14b_missing_password_fails(self):
+        self.site = SyntheticSite()
+        self.site.add_article()
+        self.site.add_lesson()
+        (self.site.site / "lehrkraft.yaml").unlink()
+        r = self.site.build(False)
+        self.assertIn("passwort.py", r.stderr or r.stdout)
 
     def test_15_public_notiz_leak_caught(self):
         # If body somehow kept a notiz class without using ::: notiz strip — we inject after build is hard;

@@ -336,9 +336,23 @@ h3 { font-size: 1.1rem; letter-spacing: -0.01em; margin: 1.7rem 0 0.5rem; }
 .ergaenzung::before { content: "Ergänzung"; color: var(--muted); }
 .notiz::before { content: "Für die Lehrkraft"; color: var(--notiz-line); }
 .notiz li { margin: 0.25rem 0; }
-.lehrer-druck { margin: 0.9rem 0 1.2rem; padding: 0.8rem 1.1rem; border: 1.5px solid var(--ton-rand); border-radius: var(--r); background: var(--ton-soft); }
-.lehrer-druck a { display: inline-flex; align-items: center; min-height: 2.75rem; font-size: 1.15rem; font-weight: 800; }
-.lehrer-banner { background: var(--notiz-bg); border: 1px solid var(--notiz-line); border-radius: 12px; padding: 0.5rem 0.8rem; font-size: 0.9rem; margin: 0 0 1rem; }
+.lehrer-banner { background: var(--notiz-bg); border: 1px solid var(--notiz-line); border-radius: 12px; padding: 0.6rem 0.9rem; font-size: 0.9rem; margin: 0 0 1rem; }
+.lehrer-banner p { margin: 0.3rem 0; }
+.lehrer-knoepfe { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.lehrer-knoepfe:empty { display: none; }
+.lehrer-knoepfe .knopf { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0.4rem 1.1rem; border: 1.5px solid var(--ton); border-radius: var(--r); background: var(--card); color: var(--ton); font-size: 1rem; font-weight: 750; text-decoration: none; }
+#notizen { scroll-margin-top: 5rem; }
+
+/* the door of the teacher view (tor.js): nothing behind it shows until the password is right */
+body.zu > main, body.zu > .hinweis-dialog { display: none; }
+.tor { display: grid; gap: 0.7rem; max-width: 24rem; margin: 12vh auto; padding: 1.4rem 1.5rem; border: 1px solid var(--line); border-radius: var(--r); background: var(--card); box-shadow: var(--shadow); }
+.tor :is(h1, p) { margin: 0; }
+.tor h1 { font-size: 1.5rem; }
+.tor label { font-weight: 700; }
+.tor input:not([hidden]) { min-height: 2.9rem; padding: 0.4rem 0.8rem; border: 1.5px solid var(--line); border-radius: 10px; background: var(--bg); color: inherit; font: inherit; }
+.tor button { min-height: 2.9rem; border: 0; border-radius: 10px; background: #4338ca; color: #fff; font: inherit; font-weight: 750; cursor: pointer; }
+.tor button:disabled { opacity: 0.6; }
+.tor [role="status"] { min-height: 1.5em; font-weight: 650; }
 
 /* Tables: rounded card, tinted head */
 table { width: 100%; border-collapse: separate; border-spacing: 0; margin: 1rem 0; font-size: 0.96rem; background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; box-shadow: var(--shadow); }

@@ -64,7 +64,7 @@ SYMBOLE = {  # icons of the programme areas (site/programm.yaml, 'symbol')
     "hut": SVG.format('<path d="M12 5 2 10l10 5 10-5z"/><path d="M6 12.2V17c3.5 2.4 8.5 2.4 12 0v-4.8M22 10v5"/>'),
     "laden": SVG.format('<path d="M4.5 11v9h15v-9"/><path d="M3 10.5 5 4h14l2 6.5z"/><path d="M10 20v-5h4v5"/>'),
 }
-LEHRER = "teacher"  # /<page>/teacher/: the same page with the teacher's notes; linked from nowhere on the site
+LEHRER = "teacher"  # /<page>/teacher/: the same page with the teacher's notes; behind a password, linked from nowhere on the site
 SLUG = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
 DATUM = re.compile(r"\d{4}-\d{2}-\d{2}")
 DATEINAME = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]*")
@@ -1797,7 +1797,8 @@ def write(rel, content):
 
 
 def layout(title, active, main, description="", scripts=(), noindex=False, farbe=None, sprache="de", andere=None, stile=()):
-    """andere: {language: address} when the page exists in two languages (link rel="alternate")."""
+    """noindex: a page of the teacher view, so it also gets the door with the password.
+    andere: {language: address} when the page exists in two languages (link rel="alternate")."""
     current = ' aria-current="page"'
     links = "".join(f'<a href="{href}"{current if key == active else ""}>{label}</a>' for key, href, label in NAV)
     full_title = BRAND if title == BRAND else f"{title} – {BRAND}"
@@ -1838,7 +1839,7 @@ def layout(title, active, main, description="", scripts=(), noindex=False, farbe
                    *(["abenteuer-tarif.js"] if "&quot;art&quot;:&quot;tarif&quot;" in main else []),
                    *(["abenteuer-sitzung.js"] if "&quot;art&quot;:&quot;sitzung&quot;" in main else []), "abenteuer.js")
     script_tags = "".join(f'<script src="{asset(s)}"></script>'
-                          for s in ("kern.js", "hinweis.js", "animation.js", *scripts))
+                          for s in ("tor.js", "kern.js", "hinweis.js", "animation.js", *scripts))
     # first in the list: it has to watch the page before the other scripts write their German labels
     if sprache == "en":
         script_tags = f'<script src="{asset("englisch.js")}"></script>' + script_tags
@@ -1852,12 +1853,13 @@ def layout(title, active, main, description="", scripts=(), noindex=False, farbe
 <meta name="description" content="{esc(description)}">{'<meta name="robots" content="noindex, nofollow">' if noindex else ''}{alternativ}
 <link rel="stylesheet" href="{asset('style.css')}">{"".join(f'<link rel="stylesheet" href="{asset(s)}">' for s in stile)}
 </head>
-<body>
+<body{' class="zu"' if noindex else ""}>
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
 <header class="site-header">
   <a class="brand" href="/">{BRAND}</a>
   <nav aria-label="Hauptmenü">{links}</nav>
 </header>
+{tor_html() if noindex else ""}
 <main id="inhalt"{f' style="--t:{farbe}"' if farbe else ''}>
 {main}
 </main>
@@ -1987,6 +1989,32 @@ HINWEIS_PUNKTE = [
     "Die Website enthält keine persönlichen oder vertraulichen Daten über Menschen, Firmen oder andere "
     "Organisationen. Namen in Beispielen sind erfunden.",
 ]
+TOR = {}  # salt, rounds and hash of the teacher's password (site/lehrkraft.yaml, written by passwort.py)
+
+
+def load_tor():
+    path = SITE / "lehrkraft.yaml"
+    try:
+        d = yaml.safe_load(path.read_text(encoding="utf-8"))
+        ok = isinstance(d, dict) and set(d) == {"salz", "runden", "pruef"} and isinstance(d["runden"], int) and d["runden"] >= 100_000 \
+            and all(re.fullmatch(r"[A-Za-z0-9+/]+=*", str(d[k])) for k in ("salz", "pruef"))
+    except (OSError, yaml.YAMLError):
+        ok = False
+    if not ok:
+        fail(path, "missing or damaged: password of the teacher view; set one with python3 site/passwort.py")
+    return d
+
+
+def tor_html():
+    """The door in front of every teacher page (assets/tor.js). CSS hides the page behind it until it is open."""
+    return (f'<form id="tor" class="tor" data-salz="{TOR["salz"]}" data-runden="{TOR["runden"]}" data-pruef="{TOR["pruef"]}">\n'
+            '<h1>Für Lehrkräfte</h1>\n<p>Diese Seite ist mit einem Passwort geschützt.</p>\n'
+            '<input type="text" autocomplete="username" value="Lehrkraft" hidden>\n'
+            '<label for="tor-wort">Passwort</label>\n<input id="tor-wort" type="password" autocomplete="current-password" required>\n'
+            '<button type="submit">Öffnen</button>\n<p role="status"></p>\n'
+            '<noscript><p>Zum Öffnen braucht diese Seite JavaScript.</p></noscript>\n<p><a href="/">Zur Startseite</a></p>\n</form>')
+
+
 HINWEIS_DIALOG = """<dialog id="hinweis-dialog" class="hinweis-dialog" aria-label="Hinweis zu dieser Website" tabindex="-1">
 <p><strong>Hinweis:</strong> Diese Website ist nur zum Lesen und Lernen da. Kein Konto, keine Cookies, kein Tracking.
 <a href="/hinweis/">Mehr dazu</a></p>
@@ -2067,15 +2095,16 @@ def build_rechtliches(b):
 <h2>1. Verantwortlicher</h2>
 <p>{anschrift}<br>{kontakt}</p>
 <h2>2. Das Wichtigste in Kürze</h2>
-<p>Diese Website ist ein reines Leseangebot. Es gibt keine Konten, keine Formulare, keine Cookies von uns, kein Tracking und keine Analyse-Werkzeuge. Wir selbst erheben und speichern keine personenbezogenen Daten.</p>
+<p>Diese Website ist ein reines Leseangebot. Es gibt keine Konten, keine Formulare, die etwas an uns senden, keine Cookies von uns, kein Tracking und keine Analyse-Werkzeuge. Wir selbst erheben und speichern keine personenbezogenen Daten.</p>
 {auslieferung}
 <h2>5. Speicherung in Ihrem Browser</h2>
-<p>Drei kleine Angaben werden nur in Ihrem Browser gespeichert. Wir bekommen diese Einträge nicht:</p>
+<p>Vier kleine Angaben werden nur in Ihrem Browser gespeichert. Wir bekommen diese Einträge nicht:</p>
 <ul>
 <li><strong>Fortschritt in Lektionen</strong> (welche Schritte Sie abgehakt, welche Übungen Sie gelöst und welche Abschnitte Sie als erledigt markiert haben, dazu
 die Zahl der erledigten Aufgaben für die Übersicht auf der Startseite) im „Local Storage“ Ihres Browsers. Sie können ihn auf der Lektionsseite mit „Fortschritt zurücksetzen“ oder in den Einstellungen Ihres Browsers löschen.</li>
 <li><strong>Ob Sie den kurzen Hinweis heute schon gesehen haben</strong>: nur das heutige Datum, im „Local Storage“. An einem neuen Tag erscheint der Hinweis einmal wieder.</li>
 <li><strong>Ihre Hilfssprache</strong>, wenn Sie auf einer Seite eine auswählen: nur das Kürzel der Sprache (zum Beispiel „uk“), im „Local Storage“. Mit „nur Deutsch“ löschen Sie die Auswahl. Die Übersetzungen lädt Ihr Browser als Datei von dieser Website, nicht von einem Übersetzungsdienst.</li>
+<li><strong>Nur für Lehrkräfte:</strong> Wer das Passwort für die Seiten der Lehrkraft richtig eingibt, muss es nicht auf jeder Seite wiederholen. Das merkt sich der „Session Storage“ Ihres Browsers, bis Sie den Tab schließen. Ihr Browser prüft das Passwort selbst; es wird nicht gespeichert und nicht an uns gesendet.</li>
 </ul>
 <p>Diese Speicherung ist für die Funktionen, die Sie selbst nutzen, unbedingt erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG). Suche, Quiz und Spiele speichern nichts.</p>
 <h2>6. Vorlesen</h2>
@@ -2124,6 +2153,7 @@ def build_hinweis():
 <li><strong>Fortschritt in Lektionen:</strong> Haken, gelöste Übungen und erledigte Abschnitte werden nur auf Ihrem Gerät gespeichert (im Speicher Ihres Browsers). Sie können ihn mit „Fortschritt zurücksetzen“ oder über die Einstellungen Ihres Browsers löschen.</li>
 <li><strong>Der kurze Hinweis unten auf der Seite:</strong> Ihr Browser merkt sich nur das heutige Datum, damit der Hinweis einmal am Tag erscheint.</li>
 <li><strong>Ihre Hilfssprache:</strong> Wählen Sie auf einer Seite eine Sprache für Übersetzungen, merkt sich Ihr Browser diese Auswahl. Mit „nur Deutsch“ löschen Sie sie.</li>
+<li><strong>Passwort für Lehrkräfte:</strong> Ihr Browser prüft es selbst und merkt sich bis zum Schließen des Tabs nur, dass es richtig war. Das Passwort wird nicht gespeichert und nicht gesendet.</li>
 <li><strong>Suche, Quiz und Spiele:</strong> Es wird nichts gespeichert.</li>
 </ul>
 <h2>Technik</h2>
@@ -2474,14 +2504,23 @@ def lehrer_links(main):
     return re.sub(r'href="(/(?:artikel|edv-kurs)/[a-z0-9-]+/)(#[^"]*)?"', ziel, main)
 
 
-def lehrer_banner(page_url, notizen):
+def lehrer_banner(page_url, notizen, druck_url=""):
+    """The card at the top of a teacher page: what it holds, the way to the notes and to the sheets to print."""
     zahl = anzahl(notizen, "Notiz", "Notizen") if notizen else "noch keine Notizen"
-    return (f'<p class="lehrer-banner"><strong>Ansicht für die Lehrkraft</strong> · {zahl} · nirgends verlinkt '
-            f'· <a href="{page_url}">Ansicht der Teilnehmenden</a> · <a href="/{LEHRER}/">Alle Seiten</a><br>'
-            f'<strong>Ohne Beamer:</strong> Sagen Sie die Nummer des Abschnitts („Wir sind bei 5“) – alle tippen sie an und '
+    plan = '<a class="knopf" href="#notizen">Notizen und Ablauf lesen</a>' if notizen else ""
+    blatt = f'<a class="knopf" href="{druck_url}">Arbeitsblätter und Lernkontrolle drucken</a>' if druck_url else ""
+    return (f'<div class="lehrer-banner"><p><strong>Ansicht für die Lehrkraft</strong> · {zahl} '
+            f'· <a href="{page_url}">Ansicht der Teilnehmenden</a> · <a href="/{LEHRER}/">Alle Seiten</a></p>'
+            f'<p class="lehrer-knoepfe">{blatt}{plan}</p>'
+            f'<p><strong>Ohne Beamer:</strong> Sagen Sie die Nummer des Abschnitts („Wir sind bei 5“) – alle tippen sie an und '
             f'sehen dasselbe Bild auf ihrem Gerät. „Alle schauen auf die 1“ heißt: Sagen Sie „Schauen Sie im Bild auf die 1“.<br>'
             f'<strong>Hilfe-Ampel:</strong> „Wer fertig ist oder Hilfe braucht: Ampel antippen und das Handy hochhalten.“ '
-            f'Grün = fertig, Rot = Hilfe, die große Zahl ist der Abschnitt.</p>')
+            f'Grün = fertig, Rot = Hilfe, die große Zahl ist der Abschnitt.</p></div>')
+
+
+def notizen_anker(main):
+    """The first note, usually the plan, is where the button at the top leads."""
+    return main.replace('<div class="notiz">', '<div class="notiz" id="notizen">', 1)
 
 
 def write_article(a, lehrer, serie, weiter):
@@ -2559,12 +2598,11 @@ def write_article(a, lehrer, serie, weiter):
     skripte = ["quiz.js", "vorlesen.js"]
     ordner = a["url"].strip("/")
     if lehrer:
-        drucken = ""
+        blatt = ""
         if not en and (CONTENT / "artikel" / f"{a['slug']}.druck.yaml").is_file():
             write_druck(a)
-            drucken = (f'<p class="lehrer-druck"><a href="{a["url"]}{LEHRER}/druck/">Arbeitsblätter und Test drucken</a><br>'
-                       'Sie sagen, wie viele Personen da sind. Alles kommt in einem Dokument, die Lösungen stehen daneben.</p>')
-        main = lehrer_banner(a["url"], inhalt.count('<div class="notiz">')) + "\n" + drucken + lehrer_links(main)
+            blatt = f'{a["url"]}{LEHRER}/druck/'
+        main = lehrer_banner(a["url"], inhalt.count('<div class="notiz">'), blatt) + "\n" + lehrer_links(notizen_anker(main))
         write(f"{ordner}/{LEHRER}/index.html", layout(f"Lehrkraft: {a['title']}", "lektionen", main, a["kurz"], skripte, noindex=True,
                                                       farbe=a["programm"]["farbe"], sprache=a["sprache"]))
     else:
@@ -2597,7 +2635,7 @@ def write_druck(a):
     except (druck.Fehler, KeyError, TypeError, ValueError, yaml.YAMLError) as f:
         fail(path, f"{type(f).__name__ + ': ' if not isinstance(f, druck.Fehler) else ''}{f}")
     write(f"{a['url'].strip('/')}/{LEHRER}/druck/index.html",
-          layout(f"Drucken: {a['title']}", "lektionen", main, "Arbeitsblätter und Tests für die Lehrkraft.", ["abenteuer-bilder.js", "druck.js"],
+          layout(f"Drucken: {a['title']}", "lektionen", main, "Arbeitsblätter und Lernkontrollen für die Lehrkraft.", ["abenteuer-bilder.js", "druck.js"],
                  noindex=True, farbe=a["programm"]["farbe"], stile=["druck.css"]))
 
 
@@ -3066,7 +3104,7 @@ und halten Sie das Handy hoch.</p>
     if lehrer and 'class="jetzt"' in main:
         skripte = [*skripte, "jetzt.js"]
     if lehrer:
-        main = lehrer_banner(l["url"], body.count('<div class="notiz">')) + "\n" + lehrer_links(main)
+        main = lehrer_banner(l["url"], body.count('<div class="notiz">')) + "\n" + lehrer_links(notizen_anker(main))
         write(f"edv-kurs/{l['slug']}/{LEHRER}/index.html",
               layout(f"Lehrkraft: {l['title']}", "lektionen", main, l["kurz"], skripte, noindex=True, farbe=l["programm"]["farbe"]))
     else:
@@ -3079,14 +3117,14 @@ def build_lehrer_index(programm):
     """/teacher/: every page that has a teacher view. Like those pages, it is linked from nowhere."""
     def zeile(x):
         n = x["body_lehrer"].count('<div class="notiz">')
-        blatt = f' · <a href="{x["url"]}{LEHRER}/druck/">Arbeitsblätter und Test</a>' if (CONTENT / "artikel" / f'{x["slug"]}.druck.yaml').is_file() else ""
+        blatt = f' · <a href="{x["url"]}{LEHRER}/druck/">Arbeitsblätter und Lernkontrolle drucken</a>' if (CONTENT / "artikel" / f'{x["slug"]}.druck.yaml').is_file() else ""
         return (f'<li><a href="{x["url"]}{LEHRER}/">{esc(x["title"])}</a> '
                 f'<span class="meta">{anzahl(n, "Notiz", "Notizen") if n else "noch keine Notizen"}{blatt}</span></li>')
     listen = "".join(f'<h2>{esc(b["titel"])}</h2><ul class="liste">{"".join(map(zeile, seiten_von(b)))}</ul>\n' for b in programm if seiten_von(b))
-    main = f"""<p class="lehrer-banner"><strong>Ansicht für die Lehrkraft</strong> · nirgends verlinkt</p>
+    main = f"""<p class="lehrer-banner"><strong>Ansicht für die Lehrkraft</strong></p>
 <h1>Seiten mit Notizen für die Lehrkraft</h1>
-<p>Hängen Sie an die Adresse einer Lektion <strong>{LEHRER}/</strong> an, zum Beispiel
-<code>/edv-kurs/google-docs/{LEHRER}/</code>. Die Notizen stehen in den lila Kästen.</p>
+<p>Der kurze Weg hierher: Tippen Sie auf einer Lektion <strong>fünfmal schnell unten auf die dunkle Fußzeile</strong>, neben die Links. Dann
+öffnet sich diese Lektion mit Ihren Notizen (lila Kästen) und, wenn es sie gibt, mit den Blättern zum Drucken.</p>
 {listen}"""
     write(f"{LEHRER}/index.html", layout("Lehrkraft", "", main, "Notizen für die Lehrkraft.", noindex=True))
 
@@ -3221,7 +3259,8 @@ def main():
     shutil.copytree(SITE / "assets", DIST / "assets", ignore=shutil.ignore_patterns("*.test.js"))
     for f in (SITE / "assets").iterdir():
         ASSET_VERSION[f.name] = hashlib.sha256(f.read_bytes()).hexdigest()[:8]
-    global BETREIBER
+    global BETREIBER, TOR
+    TOR = load_tor()
     BETREIBER = load_betreiber()
     themen = load_themen()
     vorleser = Vorleser()

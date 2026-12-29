@@ -276,21 +276,21 @@ def blatt_html(d, x, nr, l):
           f'<p class="dr-klein dr-mitte">Kein Wort? Dann ist noch ein Fehler im Blatt. Fertig? Suchen Sie das Wort im Spiel „{e(b["spiel"])}“!</p>')
     a6 = "".join(f'<div class="dr-spick"><span>{e(v)}</span><i></i><em>{e(n)}</em></div>' for v, _, n in b["spickzettel"]) + '<div class="dr-platz">Platz für eigene Wörter</div>'
     rechts = f'<div class="dr-qr">{l["qr"]}Zur Lektion</div>'
-    return (f'<section class="dr-seite">{kopf(b["titel"], fett(b["auftakt"]), [l["bereich"], f"Arbeitsblatt {nr}"], rechts, True)}'
+    return (f'<section class="dr-seite">{kopf(b["titel"], fett(b["auftakt"]), [l["bereich"], "Arbeitsblatt", f"Variante {nr}"], rechts, True)}'
             f'{kasten(1, "Was glauben Sie?", "3 Min. · ohne Handy", a1)}{kasten(2, r["titel"], "8 Min.", a2)}{kasten(3, w["titel"], "8 Min.", a3)}'
             f'<p class="dr-fuss"><span>{e(l["adresse"])}</span><span>Seite 1 von 2 · bitte wenden</span></p></section>'
             f'<section class="dr-seite">{kasten(4, "Finden Sie das Wort in der Lektion.", "7 Min. · mit Handy", a4)}{kasten(5, "Das Lösungswort", "", a5, "dr-blau")}'
-            f'{kasten(6, "Mein Spickzettel", "im Test erlaubt", a6, "dr-behalten")}'
-            f'<p class="dr-fuss"><span>Diesen Zettel dürfen Sie im Test benutzen. Behalten Sie ihn!</span><span>Arbeitsblatt {nr} · Seite 2 von 2</span></p></section>')
+            f'{kasten(6, "Mein Spickzettel", "in der Lernkontrolle erlaubt", a6, "dr-behalten")}'
+            f'<p class="dr-fuss"><span>Diesen Zettel dürfen Sie in der Lernkontrolle benutzen. Behalten Sie ihn!</span><span>Arbeitsblatt, Variante {nr} · Seite 2 von 2</span></p></section>')
 
 
-def streifen(fragen, nr, loesung=False):
+def streifen(fragen, nr, thema, loesung=False):
     def zelle(f):
         t = f["loesung"] if loesung else ""
         art = ' role="button" tabindex="0"' if loesung else ""
         return f'<div data-n="{f["nr"]}"{art}{" class=eng" if len(t) > 13 else ""}><small>{f["nr"]}</small>{e(t)}</div>'
     oben = "<b>Lösung</b>" if loesung else "Name:<i></i>Punkte: ____ / 15"
-    return (f'<div class="dr-streifen"><p class="dr-oben"><span class="dr-version">Test {nr}</span>{oben}</p>'
+    return (f'<div class="dr-streifen"><span class="dr-thema">{e(thema)}</span><p class="dr-oben"><span class="dr-version">Variante {nr}</span>{oben}</p>'
             f'<div class="dr-reihe">{"".join(map(zelle, fragen[:6]))}<span></span>{"".join(map(zelle, fragen[6:10]))}</div>'
             f'<div class="dr-worte">{"".join(map(zelle, fragen[10:]))}</div></div>')
 
@@ -306,20 +306,20 @@ def test_html(fragen, rae, nr, l):
     gitter = "".join("<tr>" + "".join(f"<td>{c}</td>" for c in z) + "</tr>" for z in rae["gitter"])
     worte = "".join(f'<li>{e(h)}<br><span class="dr-luecke dr-hoch" style="min-width:52mm">&nbsp;</span> <span class="dr-klein">{len(w)} Buchstaben</span></li>' for h, w in rae["worte"])
     unter = "10 Minuten. Mit Arbeitsblatt, ohne Handy. Schreiben Sie alle Antworten <b>unten in den Streifen</b>."
-    return (f'<section class="dr-seite dr-test">{kopf(l["titel"], unter, [l["bereich"], f"Test {nr}"])}<div class="dr-fragen">{aus}</div>'
-            f'<p class="dr-schnitt"><span>✂ Nur diesen Streifen abgeben</span></p>{streifen(fragen, nr)}</section>'
+    return (f'<section class="dr-seite dr-test">{kopf(l["titel"], unter, [l["bereich"], "Lernkontrolle", f"Variante {nr}"])}<div class="dr-fragen">{aus}</div>'
+            f'<p class="dr-schnitt"><span>✂ Nur diesen Streifen abgeben</span></p>{streifen(fragen, nr, l["titel"])}</section>'
             f'<section class="dr-seite">{kopf("Schon fertig? Ein Rätsel!", "Im Gitter sind 8 Wörter. Suchen Sie von links nach rechts und von oben nach unten.", [l["bereich"], "Für Schnelle"])}'
             f'<table class="dr-gitter">{gitter}</table><ol class="dr-raetsel">{worte}</ol></section>')
 
 
-def loesung_html(d, x, fragen, rae, nr):
+def loesung_html(d, x, fragen, rae, nr, thema):
     b = d["blatt"]
     zeile = lambda n, t: f"<p><b>{n}</b> {t}</p>"
     plaene = "".join(zeile(f"3, Zeile {i}:", f'{e(v.get("zahl", ""))} · {e(b["wahl"]["optionen"][v["richtig"]])}. {e(v["warum"])}') for i, v in enumerate(x["wahl"], 1))
     gruende = "".join(f'<li>{e(f["frage"])} <b>{e(f["richtig"])}</b>. {e(f["warum"])}{" Auch richtig: " + e(f["auch"]) + "." if f.get("auch", "—") != "—" else ""}</li>' for f in fragen)
-    return (f'<section class="dr-loesung" data-nr="{nr}"><h3>Person {nr}: <span class="dr-gross">{x["wort"]}</span></h3>'
-            f'<div class="dr-rollen">{streifen(fragen, nr, True)}</div><p class="dr-grund" aria-live="polite">Tippen Sie auf eine Antwort: Dann sehen Sie die Frage und den Grund.</p>'
-            f'<ol class="dr-gruende" hidden>{gruende}</ol><details><summary>Arbeitsblatt {nr} und Rätsel: alle Antworten</summary>'
+    return (f'<section class="dr-loesung" data-nr="{nr}"><h3>Variante {nr}: <span class="dr-gross">{x["wort"]}</span></h3>'
+            f'<div class="dr-rollen">{streifen(fragen, nr, thema, True)}</div><p class="dr-grund" aria-live="polite">Tippen Sie auf eine Antwort: Dann sehen Sie die Frage und den Grund.</p>'
+            f'<ol class="dr-gruende" hidden>{gruende}</ol><details><summary>Arbeitsblatt und Rätsel: alle Antworten</summary>'
             f'{zeile("1:", " · ".join(a for _, a in x["wissen"]))}{zeile("2:", " · ".join(e(v[1]) for v in x["rechnen"]))}{plaene}'
             f'{zeile("4:", " · ".join(w for _, _, w, _ in x["suche"]))}{zeile("6:", " · ".join(str(s[1]) for s in b["spickzettel"]))}'
             f'{zeile("Rätsel:", " · ".join(w for _, w in rae["worte"]))}</details></section>')
@@ -335,12 +335,12 @@ def seite(d, lektion):
     bl, te = blaetter(d), tests(d)
     ra = [raetsel(d, v, f) for v, f in enumerate(te)]
     nummern = range(1, ZAHL + 1)
-    loesungen = "".join(loesung_html(d, x, f, r, n) for n, x, f, r in zip(nummern, bl, te, ra))
+    loesungen = "".join(loesung_html(d, x, f, r, n, l["titel"]) for n, x, f, r in zip(nummern, bl, te, ra))
     seiten = "".join(f'<div data-art="blatt" data-nr="{n}">{blatt_html(d, x, n, l)}</div>' for n, x in zip(nummern, bl))
     seiten += "".join(f'<div data-art="test" data-nr="{n}">{test_html(f, r, n, l)}</div>' for n, f, r in zip(nummern, te, ra))
     koepfe = {p: lektion["koepfe"][p] for p in sorted(unbekannt)}
-    return f"""<p class="lehrer-banner"><strong>Ansicht für die Lehrkraft</strong> · nirgends verlinkt · <a href="{l['url']}teacher/">Zurück zur Lektion</a></p>
-<h1>Blätter und Test drucken</h1>
+    return f"""<p class="lehrer-banner"><strong>Ansicht für die Lehrkraft</strong> · <a href="{l['url']}teacher/">Zurück zur Lektion</a></p>
+<h1>Arbeitsblätter und Lernkontrolle drucken</h1>
 <p class="meta">{e(l['titel'])}</p>
 <section class="dr-karte" id="dr-start">
 <p class="dr-zahl"><label for="dr-n">Heute sind da:</label> <button type="button" id="dr-weniger" aria-label="eine Person weniger">−</button><input id="dr-n" type="number" inputmode="numeric" min="1" max="30" value="5"><button type="button" id="dr-mehr" aria-label="eine Person mehr">+</button> Personen</p>
@@ -351,10 +351,10 @@ def seite(d, lektion):
 </section>
 <h2>So geht es</h2>
 <ol>
-<li><strong>Austeilen:</strong> Zuerst kommen alle Arbeitsblätter aus dem Drucker, dann alle Tests. Person 3 bekommt Arbeitsblatt 3 und später Test 3.</li>
+<li><strong>Austeilen:</strong> Zuerst kommen alle Arbeitsblätter aus dem Drucker, dann alle Lernkontrollen. Person 3 bekommt beide Male Variante 3.</li>
 <li><strong>Arbeitsblatt (etwa 30 Minuten):</strong> Aufgabe 1 ohne Handy, dann mit der Lektion weiter. Nachbarn dürfen sich helfen, ihre Zahlen sind verschieden.</li>
 <li><strong>Schnelle Kontrolle:</strong> Lesen Sie nur das Lösungswort. Stimmt es, stimmen die Aufgaben 2 bis 4.</li>
-<li><strong>Test (etwa 10 Minuten):</strong> Handy weg, Arbeitsblatt auf den Tisch. Wer den Spickzettel ausgefüllt hat, hat es leichter. Wer fertig ist, schneidet den Streifen ab und löst das Rätsel auf der Rückseite.</li>
+<li><strong>Lernkontrolle (etwa 10 Minuten):</strong> Handy weg, Arbeitsblatt auf den Tisch. Wer den Spickzettel ausgefüllt hat, hat es leichter. Wer fertig ist, schneidet den Streifen ab und löst das Rätsel auf der Rückseite.</li>
 <li><strong>Vergleichen:</strong> Legen Sie den Streifen neben die Lösung hier. Schreibfehler sind egal, wenn man das Wort versteht.</li>
 </ol>
 <h2>Lösungen für heute</h2>

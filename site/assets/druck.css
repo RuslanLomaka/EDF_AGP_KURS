@@ -88,7 +88,8 @@
 .dr-frage li::marker { font-weight: 800; }
 .dr-seite .dr-schnitt { position: relative; height: 0; margin: auto -13mm 0; border-top: 1.5px dashed var(--fg); }
 .dr-schnitt span { position: absolute; left: 13mm; top: -2.7mm; padding: 0 2mm; background: #fff; font-size: 8.5pt; color: var(--muted); }
-.dr-streifen { width: 184mm; padding-top: 5mm; }
+.dr-streifen { position: relative; width: 184mm; padding-top: 5mm; }
+.dr-thema { position: absolute; right: 0; top: 1.2mm; font-size: 8pt; line-height: 1.2; color: var(--muted); }
 .dr-streifen .dr-oben { display: flex; align-items: flex-end; gap: 4mm; margin: 0; font-weight: 600; }
 .dr-version { padding: 1mm 3.5mm; border-radius: 2mm; background: var(--ton); color: #fff; font-size: 12pt; font-weight: 800; }
 .dr-reihe { display: grid; grid-template-columns: repeat(6, 1fr) 2.5mm repeat(4, 1.25fr); gap: 1.6mm; margin-top: 2.6mm; }

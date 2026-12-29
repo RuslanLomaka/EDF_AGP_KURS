@@ -30,6 +30,15 @@ texte:
   "Vorlesen stoppen": "Stop reading"
   # teacher view
   "Ansicht für die Lehrkraft": "Teacher view"
+  "Notizen und Ablauf lesen": "Read the notes and the plan"
+  "Für Lehrkräfte": "For teachers"
+  "Diese Seite ist mit einem Passwort geschützt.": "This page is protected with a password."
+  "Passwort": "Password"
+  "Öffnen": "Open"
+  "Zum Öffnen braucht diese Seite JavaScript.": "This page needs JavaScript to open."
+  "Zur Startseite": "To the start page"
+  "Einen Moment …": "One moment …"
+  "Das Passwort stimmt nicht.": "The password is not right."
   "Ansicht der Teilnehmenden": "Learners’ view"
   "Alle Seiten": "All pages"
   "Ohne Beamer:": "Without a projector:"
@@ -166,7 +175,7 @@ muster:
   - ['(\d+) Vorlagen', '$1 Templates']
   - ['(\d+) Quellen', '$1 Sources']
   - ['Lehrkraft: (.+)', 'Teacher: $1']
-  - ['· (\d+) Notizen · nirgends verlinkt ·', '· $1 notes · not linked anywhere ·']
+  - ['· (\d+) Notizen ·', '· $1 notes ·']
   - ['ca\. (\d+) Min\. Lesezeit · (.+)', 'about $1 min. reading time · $2']
   - ['Abschnitt (\d+): Wie geht es Ihnen\?', 'Section $1: How are you doing?']
   - ['Fertig bei Abschnitt (\d+)\. Tippen zum Schließen\.', 'Finished with section $1. Tap to close.']

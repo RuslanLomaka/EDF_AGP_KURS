@@ -32,6 +32,7 @@
     g.drawImage(bilder[wer], 0, 0, c.width, c.height);
   }
   function lege() {
+    if (document.body.classList.contains('zu')) return;  // the door of the teacher view is still closed
     if (gelegt === n) return;
     papierstapel.textContent = '';
     stapel(n).forEach(({ art, nr }) => papierstapel.append(...[...vorrat.querySelector('[data-art="' + art + '"][data-nr="' + nr + '"]').children].map(s => s.cloneNode(true))));
@@ -42,7 +43,7 @@
     const p = papier(n);
     loesungen.forEach(l => { l.hidden = Number(l.dataset.nr) > n; });
     id('dr-papier').textContent = (n === 1 ? '1 Person' : n + ' Personen') + ': ' + p.seiten + ' Seiten auf ' + p.blatt + ' Blatt Papier. Jede Person bekommt 2 Blätter.'
-      + (n > VERSIONEN ? ' Ab Person 11 kommen die Versionen noch einmal: Person 11 hat die Blätter mit Nummer 1. Setzen Sie die beiden weit auseinander.' : '');
+      + (n > VERSIONEN ? ' Ab Person 11 kommen die Varianten noch einmal: Person 11 hat wieder Variante 1. Setzen Sie die beiden weit auseinander.' : '');
   }
   function setze(x) { n = anzahl(x); feld.value = n; zeige(); }
   id('dr-weniger').addEventListener('click', () => setze(n - 1));

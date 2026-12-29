@@ -33,13 +33,14 @@ site/
   content/artikel/<slug>.en.*  English version of a lesson, so far one (see "English version"); englisch.yaml holds the labels
   content/artikel/*.druck.yaml       worksheet and test of a lesson to print (see "Worksheets and tests")
   content/artikel/*.sprachen.yaml    translations of one article (see "Tips and help languages")
+  lehrkraft.yaml              password of the teacher view as a salted hash; passwort.py sets a new one
   woerter.yaml                help languages, translated glossary words and button labels, shared by all pages
   assets/                     style.css, suche.js (search over all lessons), lektion.js (lesson steps, quick
                               navigation), kopieren.js (copy buttons of prompt/vorlage boxes), abschnitte.js
                               (room for the number bar, section shown in numbered articles, Tafelansicht),
                               karten.js (card decks), quiz.js (quizzes and tests), uebung.js (exercises),
                               animation.js (slide-in and confetti), hinweis.js (short privacy notice once a day),
-                              vorlesen.js (reading aloud), stand.js ("Weiter bei"), jetzt.js (teacher "Jetzt" bar),
+                              vorlesen.js (reading aloud), stand.js ("Weiter bei"), tor.js (password of the teacher view), jetzt.js (teacher "Jetzt" bar),
                               stillepost.js (Stille Post start in `ki-spielplatz`), abenteuer*.js (the game), uhr.js (setting a
                               clock), worttipps.js (tips on words, help language), druck.js + druck.css (print page of the teacher)
   build.py                    builds everything into site/dist/ (git-ignored) and checks it
@@ -161,8 +162,13 @@ central word list). Breadcrumbs: "Alle Lektionen › <area>". Footer: also Suche
 - **Teacher view:** `<page>/teacher/` for every lesson and article, plus an overview at `/teacher/`. It is the same
   page with the teacher's notes (purple boxes) and a banner; links to other pages stay in the teacher view.
   - **Never link to it** from any public page or document. It is `noindex`.
-  - It is hidden, not protected: anyone who knows the URL, or reads this public repository, can open it. So notes
-    contain only teaching hints, nothing confidential.
+  - **The way in** (`tor.js`): five quick taps on the footer, beside the links, lead to the teacher view of the open lesson (from
+    other pages to `/teacher/`). Every teacher page asks for the password, once per browser tab. Do not mention the taps on public pages.
+  - **Password:** `python3 site/passwort.py` sets a new one, then build and push. `site/lehrkraft.yaml` holds only a salt and a slow
+    hash. The password itself never goes into the repository; only the owner has it.
+  - The door stops curious learners, it is no real protection: the page is hidden by the browser, and this repository is public. So
+    notes contain only teaching hints, nothing confidential.
+  - The card at the top leads to the notes and, where a lesson has them, to the sheets to print.
   - Notes are `::: notiz` boxes in the Markdown (no other boxes inside). The build removes them from the normal page
     and from the search index.
 
@@ -476,8 +482,10 @@ How it is written: a ` ```abenteuer ` block holds one line,
 **Worksheets and tests** (`<slug>.druck.yaml` next to an article with a game; so far `arbeitszeit-und-pausen`, a trial: the owner tries it in class
 before other lessons get one). The teacher view links to `/artikel/<slug>/teacher/druck/`: the teacher says how many people are there and prints
 **one document**; the solutions stand on the same page and look like the answer strip.
-- **Made in advance:** the build mixes ten fixed versions; worksheet 3 belongs to test 3. The browser only picks as many as needed (person 11 gets
+- **Made in advance:** the build mixes ten fixed versions; worksheet 3 belongs to test 3 ("Variante 3"). The browser only picks as many as needed (person 11 gets
   number 1 again). Nothing is made on the server, nothing is stored or sent.
+- **Words on the paper:** the test is called "Lernkontrolle", its versions "Variante n" (never "Test"). The strip shows the topic in small print,
+  so the teacher knows later what it belongs to.
 - **Paper:** 2, 4 or 6 full pages per person, never an odd number and never an empty page, so double-sided printing is always right. Now 4:
   worksheet (2 pages) and test (1 page + puzzle on its back; the last 70 mm behind the strip stay free). All worksheets first, then all tests.
 - **Questions:** very simple language, little text per page. A/B/C, yes/no, or one word, phrase or number; never an open text (people let an AI
@@ -664,7 +672,8 @@ The owner's Raspberry Pi serves the site behind a Cloudflare Tunnel (route `edv.
 The notice (dialog + `/hinweis/`, text in `HINWEIS_PUNKTE` in `build.py`) promises:
 - no accounts, forms, cookies, tracking, analytics, e-mails or external scripts;
 - inputs stay in the browser: lesson progress (ticks, solved exercises, sections marked done, and its summary for the
-  start page), the date the notice was last seen and the chosen help language, in `localStorage`;
+  start page), the date the notice was last seen and the chosen help language, in `localStorage`; for teachers, until the tab is closed, that the
+  password was right, in `sessionStorage`;
 - no access logs on the server (`access_log off` in `deploy/nginx.conf`);
 - only public information, no legal advice, no personal or confidential data about real people or companies.
 

@@ -1,0 +1,4 @@
+# Password of the teacher view, only as a salted hash. Change it with: python3 site/passwort.py
+salz: "D5drBPBUjlIFPfnqc5A+nw=="
+runden: 600000
+pruef: "FX/rx/WykpcnI3j7Vsnkj9QQs256F2V4i2xyQqMFoZg="

@@ -1,6 +1,7 @@
 // Uses the built site (site/dist) like a learner and stops with exit code 1 when something is broken. Needs Playwright
 // with Chromium. Run: node site/tests/browser.cjs            (site/pruefen.sh does this and everything else)
 //   1. every page on a phone and on the board: no JavaScript errors, nothing wider than the phone screen
+//      the door of the teacher view: hidden way in, wrong and right password
 //      print pages of the teacher: 4 pages per person in one document, nothing too full or cut off
 //   2. every exercise can be solved; every prompt is copied with the filled-in gaps
 //   3. tips on words: every help language loads, a tip opens
@@ -10,7 +11,7 @@
 //   5. the way to a lesson: start page -> area -> lesson -> back; the search and its filter; "Weitermachen"
 const { chromium } = require('playwright');
 const { spiele: spieleSpiel } = require('./spiel.cjs');
-const fs = require('fs'), http = require('http'), path = require('path');
+const crypto = require('crypto'), fs = require('fs'), http = require('http'), path = require('path');
 const ROOT = path.join(__dirname, '..', 'dist');
 const TYP = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.json': 'application/json', '.mp3': 'audio/mpeg' };
 const PHONE = { viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true, reducedMotion: 'reduce' };
@@ -85,7 +86,13 @@ async function verteilt(liste, n, tu) {  // n pages at the same time
     if (await zu.isVisible().catch(() => false)) await zu.click();
     return p;
   };
-  const kontext = async (art, mehr = {}) => b.newContext({ ...art, ...mehr });
+  // the tests come in with an open door: they know only the hash of the password, like the page itself
+  const pruef = (seiten.map(s => /data-pruef="([^"]+)"/.exec(s.html)).find(Boolean) || [])[1];
+  const kontext = async (art, mehr = {}) => {
+    const c = await b.newContext({ ...art, ...mehr });
+    if (!mehr.zu) await c.addInitScript(x => { try { sessionStorage.setItem('lehrkraft-offen', x); } catch (e) { /* about:blank */ } }, pruef);
+    return c;
+  };
 
   // 1. every page, two sizes
   const phone = await kontext(PHONE), tafel = await kontext(TAFEL);
@@ -98,6 +105,30 @@ async function verteilt(liste, n, tu) {  // n pages at the same time
     if (!s.url.includes('/teacher/') && /href="[^"]*\/teacher\//.test(s.html)) fehler.push(s.url + ' links to the teacher view');
   });
   console.log(seiten.length + ' pages on phone and board');
+
+  // 1a. the door of the teacher view: hidden way in, closed without the password, open for the whole tab with it
+  const tuer = seiten.find(s => s.url.startsWith('/artikel/') && s.url.endsWith('/teacher/') && !s.url.includes('/en/'));
+  if (tuer) {
+    const c = await kontext(PHONE, { zu: true }), salz = crypto.randomBytes(16).toString('base64');
+    const probe = crypto.pbkdf2Sync('nur ein Versuch', Buffer.from(salz, 'base64'), 100000, 32, 'sha256').toString('base64');
+    await c.route('**/teacher/**', async r => {
+      const a = await r.fetch();
+      await r.fulfill({ response: a, body: (await a.text()).replace(/data-salz="[^"]*" data-runden="\d+" data-pruef="[^"]*"/g, `data-salz="${salz}" data-runden="100000" data-pruef="${probe}"`) });
+    });
+    const p = await auf(c, tuer.url.replace('teacher/', ''));
+    for (let i = 0; i < 5; i++) await p.locator('.site-footer').click({ position: { x: 5, y: 5 }, delay: 5 });
+    await p.waitForURL('**' + tuer.url, { timeout: 5000 }).catch(() => fehler.push('five taps on the footer do not lead to the teacher view'));
+    const zu = () => p.locator('main').isHidden();
+    if (!await zu()) fehler.push(tuer.url + ' is open without the password');
+    await p.fill('#tor-wort', 'falsch'); await p.click('#tor button');
+    await p.getByText('Das Passwort stimmt nicht.').waitFor({ timeout: 5000 }).catch(() => fehler.push('the door does not say that the password is wrong'));
+    if (!await zu()) fehler.push(tuer.url + ' opens with a wrong password');
+    await p.fill('#tor-wort', 'nur ein Versuch'); await p.click('#tor button');
+    await p.locator('main').waitFor({ timeout: 5000 }).catch(() => fehler.push(tuer.url + ' does not open with the password'));
+    await p.goto(basis + '/teacher/');
+    if (await zu()) fehler.push('the door is closed again on the next page');
+    await c.close();
+  }
 
   // 1b. print pages of the teacher: one document, whole sheets, nothing cut off, the picture of a sheet is drawn
   let druckseiten = 0;
