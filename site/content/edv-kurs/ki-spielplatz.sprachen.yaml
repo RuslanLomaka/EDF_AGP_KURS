@@ -1,0 +1,186 @@
+# Translations of ki-spielplatz.md, made by computer. The German text is the original.
+# kurz: one line per point of "Kurz gesagt". plus: the tips with a star. spiel: per scene of the game [task, rule, phrase].
+uk:
+  kurz:
+    - "Цей урок — ігровий день: короткі, божевільні завдання зі штучним інтелектом (ШІ), кожне приблизно на 15 хвилин. Ви працюєте вдвох, а потім усі голосують: що найсмішніше?"
+    - "ШІ робить те, що ви йому кажете. Тому кажіть точно: завдання, роль, тон і довжина."
+    - "Не треба починати спочатку: у тому самому чаті ви покращуєте відповідь одним коротким реченням."
+    - "ШІ може щось вигадати і при цьому звучати дуже впевнено. Завжди перевіряйте важливі відповіді."
+    - "Особисті дані не пишемо, також і дані інших людей."
+  plus:
+    t-programm: "ШІ прочитав дуже багато текстів. Коли він пише, то обчислює: яке слово найкраще підходить наступним? Тому він звучить так добре, навіть якщо щось неправильно."
+    t-temporaer: "«Тимчасовий» означає: лише на короткий час. У Gemini такий чат не видно в історії, і його не використовують для навчання ШІ. Особистим даним там усе одно не місце."
+    t-loeschen: "Не все. Наприклад, у Gemini люди читають частину чатів, щоб покращити ШІ. Ці чати зберігаються до трьох років, навіть якщо ви видалите свою історію."
+    t-gefuehl: "Холодильник насправді не ображений. Він лише вдає. Тож можете спокійно змусити його почекати."
+    t-link: "Чи справді є така сторінка? Чи написано там те, що каже ШІ? Коли йдеться про гроші, здоров'я чи право, завжди дивіться на офіційній сторінці."
+  spiel:
+    start: ["У садовому товаристві «Abendsonne» сьогодні літнє свято, а нічого не готово. Але в будиночку 7 стоїть старий термос, і в ньому живе дух. Він виконує кожне бажання, причому зовсім точно. У цьому й проблема. Допоможіть людям правильно загадувати бажання."]
+    kanne: ["На садовій доріжці стоїть пані Петерсен зі складаним метром. Вона дуже нервує. Підійдіть до неї.", "Неточне завдання дає неточний результат. Скажіть: що, для кого і якої довжини.", "Мені потрібен короткий текст для наших гостей."]
+    einladung: ["У будиночку 7 пан Дампф ширяє над своїм термосом. Пані Петерсен потрібне її перше бажання. Поговоріть з ним.", "У хороший промпт входять: завдання, важливі факти, тон і довжина. Ім'я та адресу не пишемо.", "Напиши, будь ласка, не більше чотирьох речень, привітно і просто."]
+    ausweis: ["У пана Дампфа раптом у руці бланк. Він дуже довгий. Запитайте, чого він хоче.", "Особисті дані не пишемо, також і дані інших. Вигадані приклади дозволені.", "Я краще не буду цього вказувати."]
+    gedicht: ["Пан Демір стоїть біля свого найбільшого гарбуза і тримає порожню картку. Йому потрібне бажання. Підійдіть до нього.", "Роль робить відповідь кращою. Хвороби інших людей ніколи не пишемо в ШІ.", "Ти поет. Напиши рівно чотири рядки."]
+    worte: ["Біля ставка професор Ердман визирає зі свого горбка. Він теж хоче поговорити з духом, але не розуміє слів.", "Не треба починати спочатку. Коротким реченням у тому самому чаті ви змінюєте роль, тон або довжину.", "Коротше, будь ласка, і простими словами."]
+    gesetz: ["Екберт, садовий гном, випускає з рук вудку. Він тремтить. Запитайте, що сталося.", "ШІ може вигадувати джерела. Перевірте в іншому місці, чи таке джерело справді існує.", "Де я можу сам(а) це прочитати?"]
+    programm: ["На галявині товариства вже горить вогонь для гриля. Янніс шукає програму на сьогоднішній вечір. Її немає. Допоможіть йому.", "Гарна таблиця теж може бути неправильною. Порівняйте кожен рядок із тим, що ви знаєте напевно.", "Зроби з цього, будь ласка, таблицю з часом і програмою."]
+    deckel: ["Свято закінчилося, лампи ще світяться. Пані Петерсен іде до вас із плакатом у руці.", "ШІ допомагає, але відповідаєте ви. Прочитайте кожен текст ще раз, перш ніж його побачать інші.", "ШІ допоміг, а перевірив(-ла) я сам(а)."]
+ar:
+  kurz:
+    - "هذا الدرس يوم للعب: مهام قصيرة ومجنونة مع الذكاء الاصطناعي، كل واحدة نحو 15 دقيقة. تعملون اثنين اثنين، ثم يصوّت الجميع: ما الأكثر إضحاكًا؟"
+    - "الذكاء الاصطناعي يفعل ما تقولونه له. لذلك قولوا بدقة: المهمة والدور والنبرة والطول."
+    - "لا داعي للبدء من جديد: في المحادثة نفسها تحسّنون الجواب بجملة قصيرة."
+    - "قد يخترع الذكاء الاصطناعي أشياء ويبدو واثقًا تمامًا. تحققوا دائمًا من الأجوبة المهمة."
+    - "البيانات الشخصية تبقى خارجًا، وكذلك بيانات الآخرين."
+  plus:
+    t-programm: "قرأ الذكاء الاصطناعي نصوصًا كثيرة جدًا. وعندما يكتب يحسب: ما الكلمة الأنسب بعد هذه؟ لذلك يبدو كلامه جيدًا حتى لو كان فيه خطأ."
+    t-temporaer: "«مؤقت» يعني: لوقت قصير فقط. في Gemini لا تظهر هذه المحادثة في السجل ولا تُستخدم لتدريب الذكاء الاصطناعي. ومع ذلك لا مكان فيها للبيانات الشخصية."
+    t-loeschen: "ليس كل شيء. في Gemini مثلًا يقرأ أشخاص جزءًا من المحادثات لتحسين الذكاء الاصطناعي. تبقى هذه المحادثات محفوظة حتى ثلاث سنوات، حتى لو حذفتم السجل."
+    t-gefuehl: "الثلاجة ليست منزعجة حقًا. إنها تتظاهر فقط. يمكنكم إذن أن تتركوها تنتظر بكل راحة."
+    t-link: "هل الصفحة موجودة حقًا؟ وهل مكتوب فيها ما يقوله الذكاء الاصطناعي؟ في أمور المال والصحة والقانون انظروا دائمًا في صفحة رسمية."
+  spiel:
+    start: ["اليوم حفلة الصيف في جمعية الحدائق «Abendsonne»، ولا شيء جاهز. لكن في الكوخ رقم 7 يوجد ترمس قديم يسكن فيه جنّي. يحقق كل أمنية، وبدقة تامة. وهذه هي المشكلة. ساعدوا الناس على التمني بشكل صحيح."]
+    kanne: ["على طريق الحدائق تقف السيدة بيترسن ومعها متر قابل للطي. تبدو متوترة جدًا. اذهبوا إليها.", "الطلب غير الدقيق يعطي نتيجة غير دقيقة. قولوا: ماذا، ولمن، وكم الطول.", "أحتاج نصًا قصيرًا لضيوفنا."]
+    einladung: ["في الكوخ رقم 7 يطفو السيد دامبف فوق ترمسه. تحتاج السيدة بيترسن إلى أمنيتها الأولى. تحدثوا معه.", "في الطلب الجيد: المهمة والحقائق المهمة والنبرة والطول. الاسم والعنوان يبقيان خارجًا.", "اكتب من فضلك أربع جمل على الأكثر، بلطف وبساطة."]
+    ausweis: ["فجأة صار في يد السيد دامبف استمارة طويلة جدًا. اسألوه ماذا يريد.", "البيانات الشخصية تبقى خارجًا، وبيانات الآخرين أيضًا. الأمثلة المخترعة مسموحة.", "أفضّل ألا أذكر ذلك."]
+    gedicht: ["يقف السيد ديمير بجانب أكبر قرعة لديه ويحمل بطاقة فارغة. يحتاج إلى أمنية. اذهبوا إليه.", "الدور يجعل الجواب أفضل. أمراض الآخرين لا تُكتب أبدًا في الذكاء الاصطناعي.", "أنت شاعر. اكتب أربعة أسطر بالضبط."]
+    worte: ["عند البركة ينظر البروفيسور إردمان من تلّته. يريد أيضًا أن يتحدث مع الجنّي، لكنه لا يفهم الكلمات.", "لا داعي للبدء من جديد. بجملة قصيرة في المحادثة نفسها تغيّرون الدور أو النبرة أو الطول.", "أقصر من فضلك، وبكلمات بسيطة."]
+    gesetz: ["إكبرت، قزم الحديقة، أسقط صنارته. إنه يرتجف. اسألوه ماذا حدث.", "قد يخترع الذكاء الاصطناعي مصادر. تحققوا في مكان آخر هل المصدر موجود حقًا.", "أين يمكنني أن أقرأ ذلك بنفسي؟"]
+    programm: ["على مرج الجمعية تشتعل نار الشواء. يبحث يانيس عن برنامج هذا المساء. لا يوجد برنامج. ساعدوه.", "حتى الجدول الجميل قد يكون خطأ. قارنوا كل سطر بما تعرفونه بالتأكيد.", "اجعل من هذا جدولًا فيه الوقت والبرنامج من فضلك."]
+    deckel: ["انتهت الحفلة والمصابيح ما زالت مضيئة. تأتي السيدة بيترسن نحوكم وفي يدها ملصق.", "الذكاء الاصطناعي يساعد، لكن المسؤولية عليكم. اقرؤوا كل نص مرة أخرى قبل أن يراه الآخرون.", "ساعدني الذكاء الاصطناعي، وراجعت النص بنفسي."]
+fa:
+  kurz:
+    - "این درس یک روز بازی است: تمرین‌های کوتاه و عجیب با هوش مصنوعی، هر کدام حدود ۱۵ دقیقه. دو نفری کار می‌کنید و همه رأی می‌دهند: کدام از همه خنده‌دارتر است؟"
+    - "هوش مصنوعی کاری را می‌کند که شما می‌گویید. پس دقیق بگویید: کار، نقش، لحن و طول متن."
+    - "لازم نیست از اول شروع کنید: در همان گفتگو با یک جملهٔ کوتاه پاسخ را بهتر می‌کنید."
+    - "هوش مصنوعی ممکن است چیزی را از خودش بسازد و کاملاً مطمئن به نظر برسد. پاسخ‌های مهم را همیشه بررسی کنید."
+    - "اطلاعات شخصی را ننویسید، اطلاعات دیگران را هم همین‌طور."
+  plus:
+    t-programm: "هوش مصنوعی متن‌های بسیار زیادی خوانده است. هنگام نوشتن حساب می‌کند: کدام کلمه بهتر از همه به دنبال این می‌آید؟ برای همین خوب به نظر می‌رسد، حتی وقتی چیزی درست نیست."
+    t-temporaer: "«موقت» یعنی فقط برای مدت کوتاه. در Gemini چنین گفتگویی در تاریخچه نمی‌آید و برای آموزش هوش مصنوعی استفاده نمی‌شود. با این حال اطلاعات شخصی جایش آنجا نیست."
+    t-loeschen: "نه همه چیز را. مثلاً در Gemini آدم‌ها بخشی از گفتگوها را می‌خوانند تا هوش مصنوعی بهتر شود. این گفتگوها تا سه سال نگه داشته می‌شوند، حتی اگر تاریخچه را پاک کنید."
+    t-gefuehl: "یخچال واقعاً دلخور نیست. فقط ادا درمی‌آورد. پس با خیال راحت بگذارید منتظر بماند."
+    t-link: "این صفحه واقعاً وجود دارد؟ همان چیزی آنجا نوشته شده که هوش مصنوعی می‌گوید؟ دربارهٔ پول، سلامت و قانون همیشه در یک صفحهٔ رسمی نگاه کنید."
+  spiel:
+    start: ["امروز در انجمن باغچه‌های «Abendsonne» جشن تابستانی است و هیچ چیز آماده نیست. اما در کلبهٔ ۷ یک فلاسک قدیمی هست که غولی در آن زندگی می‌کند. او هر آرزویی را برآورده می‌کند، آن هم کاملاً دقیق. مشکل همین است. به آدم‌ها کمک کنید درست آرزو کنند."]
+    kanne: ["در راه باغ خانم پترسن با یک متر تاشو ایستاده است. خیلی نگران به نظر می‌رسد. پیش او بروید.", "درخواست نامشخص نتیجهٔ نامشخص می‌دهد. بگویید: چه چیزی، برای چه کسی و چقدر.", "یک متن کوتاه برای مهمان‌هایمان لازم دارم."]
+    einladung: ["در کلبهٔ ۷ آقای دامپف بالای فلاسک خود شناور است. خانم پترسن اولین آرزویش را لازم دارد. با او حرف بزنید.", "در یک درخواست خوب این‌ها هست: کار، اطلاعات مهم، لحن و طول. نام و نشانی را ننویسید.", "لطفاً حداکثر چهار جمله بنویس، دوستانه و ساده."]
+    ausweis: ["ناگهان یک فرم خیلی بلند در دست آقای دامپف است. بپرسید چه می‌خواهد.", "اطلاعات شخصی را ننویسید، اطلاعات دیگران را هم. مثال‌های ساختگی مجازند.", "ترجیح می‌دهم این را نگویم."]
+    gedicht: ["آقای دمیر کنار بزرگ‌ترین کدویش ایستاده و یک کارت خالی در دست دارد. او یک آرزو لازم دارد. پیش او بروید.", "نقش، پاسخ را بهتر می‌کند. بیماری دیگران را هرگز در هوش مصنوعی ننویسید.", "تو شاعر هستی. دقیقاً چهار خط بنویس."]
+    worte: ["کنار برکه پروفسور اردمان از تپه‌اش بیرون را نگاه می‌کند. او هم می‌خواهد با غول حرف بزند، اما کلمه‌ها را نمی‌فهمد.", "لازم نیست از اول شروع کنید. با یک جملهٔ کوتاه در همان گفتگو نقش، لحن یا طول را تغییر می‌دهید.", "کوتاه‌تر، لطفاً، و با کلمه‌های ساده."]
+    gesetz: ["اکبرت، کوتولهٔ باغ، چوب ماهیگیری‌اش را می‌اندازد. می‌لرزد. بپرسید چه شده است.", "هوش مصنوعی ممکن است منبع بسازد. در جای دیگری بررسی کنید که آن منبع واقعاً وجود دارد یا نه.", "کجا می‌توانم خودم این را بخوانم؟"]
+    programm: ["روی چمن انجمن آتش کباب روشن است. یانیس دنبال برنامهٔ امشب می‌گردد. برنامه‌ای نیست. به او کمک کنید.", "یک جدول قشنگ هم ممکن است غلط باشد. هر خط را با چیزی که مطمئن می‌دانید مقایسه کنید.", "لطفاً از این یک جدول با ساعت و برنامه درست کن."]
+    deckel: ["جشن تمام شده و چراغ‌ها هنوز روشن‌اند. خانم پترسن با یک پوستر در دست به طرف شما می‌آید.", "هوش مصنوعی کمک می‌کند، اما مسئول شما هستید. هر متن را یک بار دیگر بخوانید، پیش از آن که دیگران ببینند.", "هوش مصنوعی کمک کرده، ولی خودم آن را بررسی کرده‌ام."]
+tr:
+  kurz:
+    - "Bu ders bir oyun günü: yapay zekâ ile kısa, çılgın görevler, her biri yaklaşık 15 dakika. İkişer kişi çalışırsınız ve herkes oy verir: En komik hangisi?"
+    - "Yapay zekâ ona ne derseniz onu yapar. Bu yüzden tam olarak söyleyin: görev, rol, üslup ve uzunluk."
+    - "Baştan başlamanıza gerek yok: Aynı sohbette kısa bir cümleyle cevabı iyileştirirsiniz."
+    - "Yapay zekâ bir şeyler uydurabilir ve bunu çok emin bir şekilde söyler. Önemli cevapları her zaman kontrol edin."
+    - "Kişisel bilgiler yazılmaz, başkalarının bilgileri de yazılmaz."
+  plus:
+    t-programm: "Yapay zekâ çok fazla metin okudu. Yazarken şunu hesaplar: Sıradaki en uygun kelime hangisi? Bu yüzden bir şey yanlış olsa bile kulağa çok iyi gelir."
+    t-temporaer: "«Geçici» demek: sadece kısa süre için. Gemini'de böyle bir sohbet geçmişte görünmez ve yapay zekâyı eğitmek için kullanılmaz. Kişisel bilgiler yine de oraya yazılmaz."
+    t-loeschen: "Hepsini değil. Örneğin Gemini'de yapay zekâyı iyileştirmek için sohbetlerin bir kısmını insanlar okur. Bu sohbetler, geçmişinizi silseniz bile üç yıla kadar saklanır."
+    t-gefuehl: "Buzdolabı aslında küsmedi. Sadece öyle yapıyor. Yani onu rahatça bekletebilirsiniz."
+    t-link: "Bu sayfa gerçekten var mı? Orada yapay zekânın söylediği yazıyor mu? Para, sağlık ve hukuk konularında her zaman resmî bir sayfaya bakın."
+  spiel:
+    start: ["«Abendsonne» bahçe derneğinde bugün yaz şenliği var ve hiçbir şey hazır değil. Ama 7 numaralı kulübede eski bir termos duruyor. İçinde bir cin yaşıyor. Her dileği yerine getiriyor, hem de tam söylendiği gibi. Sorun da bu. İnsanlara doğru dilek dilemeleri için yardım edin."]
+    kanne: ["Bahçe yolunda Bayan Petersen elinde katlanır metreyle duruyor. Çok gergin görünüyor. Yanına gidin.", "Belirsiz bir görev belirsiz bir sonuç verir. Söyleyin: ne, kimin için ve ne kadar uzun.", "Misafirlerimiz için kısa bir metne ihtiyacım var."]
+    einladung: ["7 numaralı kulübede Bay Dampf termosunun üzerinde süzülüyor. Bayan Petersen'in ilk dileğine ihtiyacı var. Onunla konuşun.", "İyi bir komutta şunlar olur: görev, önemli bilgiler, üslup ve uzunluk. Ad ve adres yazılmaz.", "Lütfen en fazla dört cümle yaz, dostça ve basit."]
+    ausweis: ["Bay Dampf'ın elinde birden bir form belirdi. Çok uzun. Ne istediğini sorun.", "Kişisel bilgiler yazılmaz, başkalarınınki de. Uydurma örnekler serbesttir.", "Bunu belirtmek istemiyorum."]
+    gedicht: ["Bay Demir en büyük kabağının yanında duruyor ve elinde boş bir kart tutuyor. Bir dileğe ihtiyacı var. Yanına gidin.", "Rol vermek cevabı iyileştirir. Başka insanların hastalıkları asla yapay zekâya yazılmaz.", "Sen şairsin. Tam dört satır yaz."]
+    worte: ["Göletin kenarında Profesör Erdmann tepeciğinden bakıyor. O da cinle konuşmak istiyor ama kelimeleri anlamıyor.", "Baştan başlamanıza gerek yok. Aynı sohbette kısa bir cümleyle rolü, üslubu ya da uzunluğu değiştirirsiniz.", "Daha kısa lütfen ve basit kelimelerle."]
+    gesetz: ["Bahçe cücesi Eckbert oltasını düşürüyor. Titriyor. Ne olduğunu sorun.", "Yapay zekâ kaynak uydurabilir. Kaynağın gerçekten var olup olmadığını başka bir yerde kontrol edin.", "Bunu kendim nerede okuyabilirim?"]
+    programm: ["Derneğin çayırında mangal ateşi yanıyor. Jannis bu akşamın programını arıyor. Program yok. Ona yardım edin.", "Güzel bir tablo da yanlış olabilir. Her satırı kesin bildiğiniz şeylerle karşılaştırın.", "Bundan lütfen saatli bir program tablosu yap."]
+    deckel: ["Şenlik bitti, lambalar hâlâ yanıyor. Bayan Petersen elinde bir afişle size doğru geliyor.", "Yapay zekâ yardım eder ama sorumlu sizsiniz. Başkaları görmeden önce her metni bir kez daha okuyun.", "Yapay zekâ yardım etti, ama kendim kontrol ettim."]
+bg:
+  kurz:
+    - "Този урок е ден за игра: кратки, щури задачи с изкуствен интелект (ИИ), всяка около 15 минути. Работите по двама и всички гласуват: кое е най-смешно?"
+    - "ИИ прави това, което му кажете. Затова кажете точно: задача, роля, тон и дължина."
+    - "Не е нужно да започвате отначало: в същия чат подобрявате отговора с едно кратко изречение."
+    - "ИИ може да си измисля и при това да звучи напълно сигурно. Винаги проверявайте важните отговори."
+    - "Личните данни остават навън, също и данните на други хора."
+  plus:
+    t-programm: "ИИ е прочел много, много текстове. Когато пише, изчислява: коя дума подхожда най-добре след тази? Затова звучи толкова добре, дори когато нещо не е вярно."
+    t-temporaer: "„Временен“ значи: само за кратко. При Gemini такъв чат не се вижда в историята и не се използва за обучение на ИИ. Въпреки това личните данни нямат място там."
+    t-loeschen: "Не всичко. При Gemini например хора четат част от чатовете, за да подобрят ИИ. Тези чатове се пазят до три години, дори ако изтриете историята си."
+    t-gefuehl: "Хладилникът не е обиден наистина. Само се преструва. Спокойно можете да го оставите да чака."
+    t-link: "Има ли наистина такава страница? Пише ли там това, което казва ИИ? За пари, здраве и право винаги гледайте на официална страница."
+  spiel:
+    start: ["В градинското дружество „Abendsonne“ днес е лятното празненство, а нищо не е готово. Но в къщичка 7 има стар термос. В него живее дух. Той изпълнява всяко желание, и то съвсем точно. Точно това е проблемът. Помогнете на хората да си пожелават правилно."]
+    kanne: ["На градинската алея стои госпожа Петерсен със сгъваем метър. Изглежда много притеснена. Отидете при нея.", "Неточна задача дава неточен резултат. Кажете: какво, за кого и колко дълго.", "Трябва ми кратък текст за нашите гости."]
+    einladung: ["В къщичка 7 господин Дампф се носи над своя термос. Госпожа Петерсен има нужда от първото си желание. Говорете с него.", "В добрия промпт влизат: задача, важни факти, тон и дължина. Името и адресът остават навън.", "Напиши, моля, най-много четири изречения, любезно и просто."]
+    ausweis: ["Господин Дампф изведнъж държи формуляр. Много е дълъг. Попитайте го какво иска.", "Личните данни остават навън, също и тези на другите. Измислени примери са разрешени.", "Предпочитам да не посочвам това."]
+    gedicht: ["Господин Демир стои до най-голямата си тиква и държи празна картичка. Трябва му желание. Отидете при него.", "Ролята прави отговора по-добър. Болестите на други хора никога не се пишат в ИИ.", "Ти си поет. Напиши точно четири реда."]
+    worte: ["До езерцето професор Ердман наднича от своята купчина пръст. И той иска да говори с духа, но не разбира думите.", "Не е нужно да започвате отначало. С кратко изречение в същия чат променяте ролята, тона или дължината.", "По-кратко, моля, и с прости думи."]
+    gesetz: ["Екберт, градинското джудже, изпуска въдицата си. Той трепери. Попитайте какво се е случило.", "ИИ може да измисля източници. Проверете на друго място дали източникът наистина съществува.", "Къде мога сам(а) да прочета това?"]
+    programm: ["На поляната на дружеството огънят за скарата вече гори. Янис търси програмата за тази вечер. Няма такава. Помогнете му.", "И красивата таблица може да е грешна. Сравнете всеки ред с това, което знаете със сигурност.", "Направи от това таблица с час и програма, моля."]
+    deckel: ["Празненството свърши, лампите още светят. Госпожа Петерсен идва към вас с плакат в ръка.", "ИИ помага, но отговорни сте вие. Прочетете всеки текст още веднъж, преди да го видят другите.", "ИИ помогна, но аз сам(а) го проверих."]
+ro:
+  kurz:
+    - "Această lecție este o zi de joacă: sarcini scurte și trăsnite cu o inteligență artificială (IA), fiecare de aproximativ 15 minute. Lucrați câte doi și votează toți: ce este cel mai amuzant?"
+    - "O IA face ce îi spuneți. De aceea spuneți exact: sarcina, rolul, tonul și lungimea."
+    - "Nu trebuie să o luați de la capăt: în același chat îmbunătățiți răspunsul cu o propoziție scurtă."
+    - "O IA poate să inventeze lucruri și să pară foarte sigură. Verificați mereu răspunsurile importante."
+    - "Datele personale rămân afară, și cele ale altor oameni."
+  plus:
+    t-programm: "IA a citit foarte multe texte. Când scrie, calculează: ce cuvânt se potrivește cel mai bine în continuare? De aceea sună atât de bine, chiar și când ceva nu este corect."
+    t-temporaer: "„Temporar” înseamnă: doar pentru scurt timp. La Gemini, un astfel de chat nu apare în istoric și nu este folosit pentru antrenarea IA. Datele personale tot nu au ce căuta acolo."
+    t-loeschen: "Nu tot. La Gemini, de exemplu, oameni citesc o parte din chaturi ca să îmbunătățească IA. Aceste chaturi rămân salvate până la trei ani, chiar dacă vă ștergeți istoricul."
+    t-gefuehl: "Frigiderul nu este supărat cu adevărat. Doar se preface. Puteți deci să-l lăsați liniștiți să aștepte."
+    t-link: "Există cu adevărat pagina? Scrie acolo ce spune IA? Pentru bani, sănătate și drept, uitați-vă mereu pe o pagină oficială."
+  spiel:
+    start: ["La asociația de grădini „Abendsonne” este astăzi petrecerea de vară și nimic nu este gata. Dar în căsuța 7 se află un termos vechi. În el locuiește un duh. El îndeplinește orice dorință, și anume exact cum o spui. Asta este problema. Ajutați oamenii să-și pună dorințele corect."]
+    kanne: ["Pe aleea grădinilor stă doamna Petersen cu un metru pliabil. Pare foarte agitată. Mergeți la ea.", "O sarcină neclară dă un rezultat neclar. Spuneți: ce, pentru cine și cât de lung.", "Am nevoie de un text scurt pentru oaspeții noștri."]
+    einladung: ["În căsuța 7, domnul Dampf plutește deasupra termosului său. Doamna Petersen are nevoie de prima ei dorință. Vorbiți cu el.", "Într-un prompt bun intră: sarcina, faptele importante, tonul și lungimea. Numele și adresa rămân afară.", "Scrie, te rog, cel mult patru propoziții, prietenos și simplu."]
+    ausweis: ["Domnul Dampf are dintr-odată un formular în mână. Este foarte lung. Întrebați ce vrea.", "Datele personale rămân afară, și cele ale altora. Exemplele inventate sunt permise.", "Prefer să nu spun asta."]
+    gedicht: ["Domnul Demir stă lângă cel mai mare dovleac al său și ține o cartelă goală. Are nevoie de o dorință. Mergeți la el.", "Un rol face răspunsul mai bun. Bolile altor oameni nu se scriu niciodată într-o IA.", "Ești poet. Scrie exact patru versuri."]
+    worte: ["Lângă iaz, profesorul Erdmann se uită din mușuroiul său. Vrea și el să vorbească cu duhul, dar nu înțelege cuvintele.", "Nu trebuie să o luați de la capăt. Cu o propoziție scurtă în același chat schimbați rolul, tonul sau lungimea.", "Mai scurt, te rog, și cu cuvinte simple."]
+    gesetz: ["Eckbert, piticul de grădină, își scapă undița. Tremură. Întrebați ce s-a întâmplat.", "O IA poate inventa surse. Verificați în alt loc dacă sursa există cu adevărat.", "Unde pot citi asta personal?"]
+    programm: ["Pe pajiștea asociației arde deja focul pentru grătar. Jannis caută programul pentru diseară. Nu există. Ajutați-l.", "Și un tabel frumos poate fi greșit. Comparați fiecare rând cu ceea ce știți sigur.", "Fă din asta, te rog, un tabel cu ora și programul."]
+    deckel: ["Petrecerea s-a terminat, lămpile încă luminează. Doamna Petersen vine spre dumneavoastră cu un afiș în mână.", "IA ajută, dar responsabilitatea este a dumneavoastră. Citiți fiecare text încă o dată înainte să-l vadă alții.", "IA m-a ajutat, dar am verificat personal."]
+pl:
+  kurz:
+    - "Ta lekcja to dzień zabawy: krótkie, zwariowane zadania ze sztuczną inteligencją (SI), każde na około 15 minut. Pracują Państwo w parach i wszyscy głosują: co jest najśmieszniejsze?"
+    - "SI robi to, co się jej powie. Dlatego proszę mówić dokładnie: zadanie, rola, ton i długość."
+    - "Nie trzeba zaczynać od nowa: w tym samym czacie poprawiają Państwo odpowiedź jednym krótkim zdaniem."
+    - "SI może zmyślać i brzmi przy tym bardzo pewnie. Ważne odpowiedzi trzeba zawsze sprawdzać."
+    - "Dane osobowe zostają na zewnątrz, także dane innych ludzi."
+  plus:
+    t-programm: "SI przeczytała bardzo dużo tekstów. Gdy pisze, oblicza: które słowo najlepiej pasuje jako następne? Dlatego brzmi tak dobrze, nawet jeśli coś się nie zgadza."
+    t-temporaer: "„Tymczasowy” znaczy: tylko na krótko. W Gemini takiego czatu nie widać w historii i nie służy on do trenowania SI. Mimo to dane osobowe nie powinny się tam znaleźć."
+    t-loeschen: "Nie wszystko. W Gemini na przykład ludzie czytają część czatów, żeby ulepszyć SI. Te czaty są przechowywane do trzech lat, nawet jeśli usuną Państwo swoją historię."
+    t-gefuehl: "Lodówka nie jest naprawdę obrażona. Tylko udaje. Mogą więc Państwo spokojnie kazać jej czekać."
+    t-link: "Czy ta strona naprawdę istnieje? Czy jest tam to, co mówi SI? Gdy chodzi o pieniądze, zdrowie i prawo, zawsze trzeba zajrzeć na oficjalną stronę."
+  spiel:
+    start: ["W ogródkach działkowych „Abendsonne” jest dziś letni festyn, a nic nie jest gotowe. Ale w altance nr 7 stoi stary termos. Mieszka w nim duch. Spełnia każde życzenie, i to zupełnie dokładnie. Na tym polega problem. Proszę pomóc ludziom dobrze wypowiadać życzenia."]
+    kanne: ["Na ścieżce stoi pani Petersen z calówką. Wygląda na bardzo zdenerwowaną. Proszę do niej podejść.", "Niedokładne polecenie daje niedokładny wynik. Proszę powiedzieć: co, dla kogo i jak długie.", "Potrzebuję krótkiego tekstu dla naszych gości."]
+    einladung: ["W altance nr 7 pan Dampf unosi się nad swoim termosem. Pani Petersen potrzebuje pierwszego życzenia. Proszę z nim porozmawiać.", "W dobrym poleceniu są: zadanie, ważne fakty, ton i długość. Nazwisko i adres zostają na zewnątrz.", "Napisz, proszę, najwyżej cztery zdania, miło i prosto."]
+    ausweis: ["Pan Dampf nagle trzyma w ręku formularz. Jest bardzo długi. Proszę zapytać, czego chce.", "Dane osobowe zostają na zewnątrz, także dane innych. Wymyślone przykłady są dozwolone.", "Wolę tego nie podawać."]
+    gedicht: ["Pan Demir stoi obok swojej największej dyni i trzyma pustą kartę. Potrzebuje życzenia. Proszę do niego podejść.", "Rola poprawia odpowiedź. Chorób innych ludzi nigdy nie wpisujemy do SI.", "Jesteś poetą. Napisz dokładnie cztery wersy."]
+    worte: ["Nad stawem profesor Erdmann wygląda ze swojego kopca. On też chce porozmawiać z duchem, ale nie rozumie słów.", "Nie trzeba zaczynać od nowa. Krótkim zdaniem w tym samym czacie zmieniają Państwo rolę, ton lub długość.", "Krócej, proszę, i prostymi słowami."]
+    gesetz: ["Eckbert, krasnal ogrodowy, upuszcza wędkę. Drży. Proszę zapytać, co się stało.", "SI może zmyślać źródła. Proszę sprawdzić w innym miejscu, czy to źródło naprawdę istnieje.", "Gdzie mogę to samodzielnie przeczytać?"]
+    programm: ["Na łące pali się już ogień pod grillem. Jannis szuka programu na dzisiejszy wieczór. Nie ma żadnego. Proszę mu pomóc.", "Ładna tabela też może być błędna. Proszę porównać każdy wiersz z tym, co Państwo wiedzą na pewno.", "Zrób z tego, proszę, tabelę z godziną i programem."]
+    deckel: ["Festyn się skończył, lampy jeszcze świecą. Pani Petersen idzie do Państwa z plakatem w ręku.", "SI pomaga, ale odpowiadają Państwo sami. Proszę przeczytać każdy tekst jeszcze raz, zanim zobaczą go inni.", "SI pomogła, ale sprawdziłem(-am) to sam(a)."]
+ku:
+  kurz:
+    - "Ev ders rojeke lîstikê ye: erkên kurt û dîn bi zîrekiya çêkirî (AI) re, her yek nêzîkî 15 deqeyan. Hûn du bi du dixebitin û hemû deng didin: ya herî pêkenok kîjan e?"
+    - "AI tiştê ku hûn jê re dibêjin dike. Ji ber vê yekê rast bibêjin: erk, rol, awaz û dirêjî."
+    - "Ne hewce ye hûn ji nû ve dest pê bikin: di heman sohbetê de hûn bersivê bi hevokeke kurt baştir dikin."
+    - "AI dikare tiştan ji ber xwe derxe û pir bi bawerî xuya bike. Bersivên girîng her tim kontrol bikin."
+    - "Daneyên kesane li derve dimînin, yên kesên din jî."
+  plus:
+    t-programm: "AI gelek nivîs xwendine. Dema dinivîse, hesab dike: piştî vê kîjan peyv herî baş li hev tê? Ji ber vê yekê ew qas xweş xuya dike, tevî ku tiştek ne rast be."
+    t-temporaer: "«Demkî» tê wateya: tenê ji bo demeke kurt. Li Gemini sohbeteke wisa di dîrokê de xuya nabe û ji bo perwerdekirina AI nayê bikaranîn. Dîsa jî daneyên kesane nakevin wir."
+    t-loeschen: "Ne her tişt. Mînak li Gemini mirov beşek ji sohbetan dixwînin da ku AI baştir bikin. Ev sohbet heta sê salan têne parastin, tevî ku hûn dîroka xwe jê bibin."
+    t-gefuehl: "Sarinc bi rastî ne xeyidî ye. Ew tenê wisa dike. Yanî hûn dikarin bi dilrehetî wê li bendê bihêlin."
+    t-link: "Ev rûpel bi rastî heye? Tiştê ku AI dibêje li wir nivîsandî ye? Ji bo pere, tenduristî û hiqûqê her tim li rûpeleke fermî binêrin."
+  spiel:
+    start: ["Li komeleya baxçeyan «Abendsonne» îro şahiya havînê ye û tiştek ne amade ye. Lê di holika 7an de termoseke kevn heye. Di hundirê wê de cinek dijî. Ew her daxwazê pêk tîne, û bi temamî wek ku tê gotin. Pirsgirêk jî ev e. Alîkariya mirovan bikin ku rast daxwaz bikin."]
+    kanne: ["Li ser rêya baxçeyan xanim Petersen bi metreyekê radiweste. Ew pir bi stres xuya dike. Herin cem wê.", "Erkeke nediyar encameke nediyar dide. Bibêjin: çi, ji bo kê û çiqas dirêj.", "Ji bo mêvanên me nivîseke kurt ji min re pêwîst e."]
+    einladung: ["Di holika 7an de birêz Dampf li ser termosa xwe difire. Xanim Petersen daxwaza xwe ya yekem dixwaze. Pê re biaxivin.", "Di prompteke baş de ev hene: erk, agahiyên girîng, awaz û dirêjî. Nav û navnîşan li derve dimînin.", "Ji kerema xwe herî zêde çar hevokan binivîse, dostane û hêsan."]
+    ausweis: ["Di destê birêz Dampf de ji nişka ve formek heye. Ew pir dirêj e. Bipirsin ka ew çi dixwaze.", "Daneyên kesane li derve dimînin, yên kesên din jî. Mînakên çêkirî destûrdayî ne.", "Ez naxwazim vê bibêjim."]
+    gedicht: ["Birêz Demir li cem kundirê xwe yê herî mezin radiweste û karteke vala di destê wî de ye. Daxwazek jê re pêwîst e. Herin cem wî.", "Rolek bersivê baştir dike. Nexweşiyên kesên din tu carî nakevin AI.", "Tu helbestvan î. Tam çar rêzan binivîse."]
+    worte: ["Li ber golê profesor Erdmann ji girikê xwe dinêre. Ew jî dixwaze bi cin re biaxive, lê peyvan fêm nake.", "Ne hewce ye hûn ji nû ve dest pê bikin. Bi hevokeke kurt di heman sohbetê de hûn rol, awaz an dirêjiyê diguherînin.", "Kurttir, ji kerema xwe, û bi peyvên hêsan."]
+    gesetz: ["Eckbert, cûceyê baxçe, şivika xwe ya masîgiriyê dixe erdê. Ew dilerize. Bipirsin ka çi bûye.", "AI dikare çavkaniyan ji ber xwe derxe. Li cihekî din kontrol bikin ka çavkanî bi rastî heye.", "Ez bi xwe dikarim vê li ku bixwînim?"]
+    programm: ["Li mêrga komeleyê agirê biraştinê jixwe pê ketiye. Jannis li bernameya êvarê digere. Bername tune ye. Alîkariya wî bikin.", "Tabloyeke xweşik jî dikare şaş be. Her rêzê bi tiştê ku hûn bi ewlehî dizanin re bidin ber hev.", "Ji kerema xwe ji vê tabloyekê bi saet û bernameyê çêke."]
+    deckel: ["Şahî qediya, çira hîn vêketî ne. Xanim Petersen bi posterekê di destê xwe de tê cem we.", "AI alîkarî dike, lê berpirsyar hûn in. Berî ku kesên din bibînin, her nivîsê careke din bixwînin.", "AI alîkarî kir, lê min bi xwe kontrol kir."]

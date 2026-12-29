@@ -183,7 +183,7 @@ Ist diese Nachricht ein seriöses Jobangebot? Nenne alle Warnzeichen als Liste u
 
 Vergleichen Sie die Liste der KI mit den 6 Warnzeichen aus Abschnitt 2. Hat die KI etwas vergessen?
 
-**Das lernen Sie:** Die KI kann beim Prüfen helfen. Aber **Sie** entscheiden – mit den Warnzeichen.
+**Das lernen Sie:** Die KI kann beim Prüfen helfen. Aber **Sie** entscheiden – mit den Warnzeichen. Warum eine KI manchmal Dinge erfindet, zeigt die [Lügen-Falle im KI-Spielplatz](/edv-kurs/ki-spielplatz/#luegen-falle).
 
 ::: profi
 Fragen Sie die KI: „Schreibe mir eine Antwort, mit der ich höflich ablehne und keine Daten verrate.“ Würden Sie überhaupt antworten? (Tipp: Oft ist **gar nicht antworten** am besten.)

@@ -257,6 +257,21 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
       }
       await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
     },
+    /** One wish without its first good sentence, then the right wish; finds everything the genie made up. */
+    wunsch: async s => {
+      await feld.locator('.ab-aufklappen').click();
+      const gut = s.saetze.flatMap((q, i) => (q.art === 'gut' ? [i] : []));
+      for (const i of gut.slice(1)) await feld.locator('.ab-satz-' + i).click();
+      await feld.locator('.ab-aussprechen').click();
+      await feld.locator('.ab-naechste').click();
+      await feld.locator('.ab-satz-' + gut[0]).click();
+      await feld.locator('.ab-aussprechen').click();
+      await feld.locator('.ab-naechste').click();
+      for (const [i, q] of s.antwort.entries()) if (q.falsch) await feld.locator('.ab-behauptung-' + i).click();
+      await feld.locator('.ab-vergleichen').click();
+      await feld.locator('.ab-naechste').click();
+      await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
+    },
     /** Marks what is too hot, one wrong thing into the pot, the right ear. */
     kochen: async s => {
       await feld.locator('.ab-anheizen').click();

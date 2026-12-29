@@ -1,0 +1,212 @@
+{
+ "title": "KI-Spielplatz: Testen Sie sich",
+ "mode": "test",
+ "areas": {
+  "Gute Prompts": "Lesen Sie Abschnitt 5 und Abschnitt 8 noch einmal: Rolle, Aufgabe, Ton und Länge.",
+  "Der Chat": "Lesen Sie Abschnitt 1 und Abschnitt 12: neuer Chat, alter Chat, Erinnerung.",
+  "Persönliche Daten": "Lesen Sie die Regeln in Abschnitt 3 und die Anmeldung in Abschnitt 2.",
+  "Antworten prüfen": "Lesen Sie Abschnitt 11, die Lügen-Falle, und machen Sie die Übung dort."
+ },
+ "questions": [
+  {
+   "area": "Gute Prompts",
+   "question": "Sie schreiben: „Schreib was über Hunde.“ Die Antwort passt nicht zu dem, was Sie wollten. Woran liegt das am ehesten?",
+   "answers": [
+    {
+     "text": "Die kostenlose Version kann keine längeren Texte schreiben",
+     "correct": false
+    },
+    {
+     "text": "Der Auftrag sagt nicht, was, für wen und wie lang",
+     "correct": true
+    },
+    {
+     "text": "Die KI kennt sich mit Tieren nicht so gut aus",
+     "correct": false
+    }
+   ],
+   "explanation": "Die KI muss raten, was Sie meinen. Mit Rolle, Aufgabe, Ton und Länge wird die Antwort besser.",
+   "nachlesen": "#bewerbung"
+  },
+  {
+   "area": "Gute Prompts",
+   "question": "In welchem Prompt geben Sie der KI eine Rolle?",
+   "answers": [
+    {
+     "text": "„Du bist Köchin. Erkläre mir, wie man Reis kocht.“",
+     "correct": true
+    },
+    {
+     "text": "„Erkläre mir bitte sehr freundlich, wie man Reis kocht.“",
+     "correct": false
+    },
+    {
+     "text": "„Erkläre mir in vier Sätzen, wie man Reis kocht.“",
+     "correct": false
+    }
+   ],
+   "explanation": "„Du bist Köchin“ ist die Rolle. „Freundlich“ ist der Ton, „vier Sätze“ ist die Länge.",
+   "nachlesen": "#bewerbung"
+  },
+  {
+   "area": "Gute Prompts",
+   "question": "Die Antwort ist gut, aber zu lang. Was ist der schnellste Weg?",
+   "answers": [
+    {
+     "text": "Einen neuen Chat öffnen und alles genauer aufschreiben",
+     "correct": false
+    },
+    {
+     "text": "Den ersten Prompt kopieren und noch einmal schicken",
+     "correct": false
+    },
+    {
+     "text": "Im selben Chat schreiben: „Kürzer, bitte“",
+     "correct": true
+    }
+   ],
+   "explanation": "Im selben Chat sieht die KI das ganze Gespräch. Ein kurzer Satz reicht.",
+   "nachlesen": "#werbung"
+  },
+  {
+   "area": "Der Chat",
+   "question": "Sie klicken auf „Neuer Chat“ und schreiben: „Noch dramatischer!“ Was passiert?",
+   "answers": [
+    {
+     "text": "Die KI weiß normalerweise nicht, welchen Text Sie meinen",
+     "correct": true
+    },
+    {
+     "text": "Die KI macht mit dem letzten Text aus dem alten Chat weiter",
+     "correct": false
+    },
+    {
+     "text": "Die KI öffnet den alten Chat wieder, weil der Satz dazu passt",
+     "correct": false
+    }
+   ],
+   "explanation": "Ein neuer Chat ist ein neues Gespräch. Den alten Text sieht die KI dort normalerweise nicht.",
+   "nachlesen": "#eskalation"
+  },
+  {
+   "area": "Der Chat",
+   "question": "Was bedeutet es, wenn ein KI-Dienst eine „Erinnerung“ hat?",
+   "answers": [
+    {
+     "text": "Er schickt Ihnen eine Nachricht, wenn Sie lange nicht da waren",
+     "correct": false
+    },
+    {
+     "text": "Er merkt sich Dinge über Sie, auch über mehrere Chats",
+     "correct": true
+    },
+    {
+     "text": "Er speichert Ihr Passwort für das nächste Mal",
+     "correct": false
+    }
+   ],
+   "explanation": "Die Erinnerung ist bequem, aber auch ein Grund mehr, nichts Persönliches zu schreiben.",
+   "nachlesen": "#werkzeuge"
+  },
+  {
+   "area": "Persönliche Daten",
+   "question": "Welcher Satz darf in einen KI-Chat?",
+   "answers": [
+    {
+     "text": "„Meine Kollegin Eva Brandt ist oft krank, was kann ich tun?“",
+     "correct": false
+    },
+    {
+     "text": "„Hier ist mein Zeugnis, was bedeuten die Noten?“",
+     "correct": false
+    },
+    {
+     "text": "„Max Mustermann sucht Arbeit als Koch, schreib einen Brief.“",
+     "correct": true
+    }
+   ],
+   "explanation": "Max Mustermann ist erfunden. Namen von Kollegen, Krankheiten und echte Zeugnisse bleiben draußen.",
+   "nachlesen": "#regeln"
+  },
+  {
+   "area": "Persönliche Daten",
+   "question": "Sie klicken auf „Mit Google anmelden“. Was bekommt der KI-Anbieter von Google?",
+   "answers": [
+    {
+     "text": "Ihren Namen, Ihre E-Mail-Adresse und Ihr Profilbild",
+     "correct": true
+    },
+    {
+     "text": "Ihr Google-Passwort, damit Sie sich nicht neu anmelden müssen",
+     "correct": false
+    },
+    {
+     "text": "Gar nichts, denn Google sagt nur, dass Sie ein Mensch sind",
+     "correct": false
+    }
+   ],
+   "explanation": "Name, E-Mail-Adresse und Profilbild gehen an den Anbieter. Das Passwort bleibt bei Google.",
+   "nachlesen": "#start"
+  },
+  {
+   "area": "Antworten prüfen",
+   "question": "Die KI nennt ein Buch als Quelle, mit Autor und Seitenzahl. Was heißt das?",
+   "answers": [
+    {
+     "text": "Die Information stimmt, denn die Angaben sind sehr genau",
+     "correct": false
+    },
+    {
+     "text": "Noch nichts: Auch ein Buch kann die KI erfunden haben",
+     "correct": true
+    },
+    {
+     "text": "Die KI hat dieses Buch gelesen, sonst würde sie es nicht nennen",
+     "correct": false
+    }
+   ],
+   "explanation": "Genaue Angaben sind kein Beweis. Suchen Sie das Buch selbst.",
+   "nachlesen": "#luegen-falle"
+  },
+  {
+   "area": "Antworten prüfen",
+   "question": "Sie fragen: „Warum feiern Fische im Januar Weihnachten?“ Die KI erklärt es ausführlich. Was ist passiert?",
+   "answers": [
+    {
+     "text": "Die KI hat die falsche Frage nicht bemerkt und etwas erfunden",
+     "correct": true
+    },
+    {
+     "text": "Die KI hat einen alten Text gefunden, in dem das steht",
+     "correct": false
+    },
+    {
+     "text": "Die KI hat verstanden, dass Sie eine Geschichte möchten",
+     "correct": false
+    }
+   ],
+   "explanation": "Schon die Frage war falsch. Eine KI merkt das manchmal, aber nicht immer.",
+   "nachlesen": "#luegen-falle"
+  },
+  {
+   "area": "Antworten prüfen",
+   "question": "Eine KI hat Ihren Mietvertrag in Ihre Sprache übersetzt. Was stimmt?",
+   "answers": [
+    {
+     "text": "Die Übersetzung gilt vor Gericht genauso wie der Vertrag",
+     "correct": false
+    },
+    {
+     "text": "Wenn zwei KIs gleich übersetzen, ist der Text sicher richtig",
+     "correct": false
+    },
+    {
+     "text": "Zum ersten Verstehen ist das gut, Wichtiges prüft ein Mensch",
+     "correct": true
+    }
+   ],
+   "explanation": "Bei jeder Übersetzung kann Bedeutung verloren gehen. Bei Verträgen hilft zum Beispiel eine Beratungsstelle.",
+   "nachlesen": "#stille-post"
+  }
+ ]
+}

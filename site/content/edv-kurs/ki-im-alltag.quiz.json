@@ -193,7 +193,7 @@
    "question": "Was passiert, wenn Sie bei ChatGPT oder Claude auf „Mit Google anmelden“ klicken?",
    "answers": [
     {
-     "text": "Der Anbieter bekommt von Google Ihren Namen und Ihre E-Mail-Adresse.",
+     "text": "Der Anbieter bekommt von Google Ihren Namen, Ihre E-Mail-Adresse und Ihr Profilbild.",
      "correct": true
     },
     {

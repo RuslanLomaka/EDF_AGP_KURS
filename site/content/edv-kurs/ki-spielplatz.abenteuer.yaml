@@ -1,0 +1,339 @@
+# The game "Der Geist aus der Thermoskanne" in the lesson ki-spielplatz: an allotment garden colony on the day of its summer party.
+# Main kind of play: making a wish (art: wunsch, assets/abenteuer-wunsch.js): a genie does exactly what one says, blabs everything out and makes things up.
+# All people are invented. Translations of auftrag, merke and satz: ki-spielplatz.sprachen.yaml.
+titel: "Der Geist aus der Thermoskanne"
+einleitung: "Im Kleingartenverein Abendsonne ist heute Sommerfest, und nichts ist fertig. In Laube 7 steht aber eine alte Thermoskanne. Darin wohnt ein Geist. Er erfüllt jeden Wunsch, und zwar ganz genau. Das ist das Problem. Helfen Sie den Leuten, richtig zu wünschen."
+ende:
+  titel: "Das Fest ist gerettet. Der Deckel ist zu."
+  ort: "im Kleingartenverein Abendsonne"
+  alle: "Sie haben alles entdeckt. Die Gartenzwerge applaudieren. Man hört es kaum, sie haben kleine Hände."
+  spaeter: "Ein Jahr später …"
+  epilog:
+    - {szene: einladung, gut: "Frau Petersen schreibt ihre Einladungen jetzt selbst. In vier Sätzen. Es kommen immer alle.", sonst: "Frau Petersen bekommt noch heute Werbung für Rasenmäher. Sie hat jetzt neun."}
+    - {szene: ausweis, gut: "Herr Dampf fragt niemanden mehr nach dem Ausweis. Er hat jetzt einen eigenen. Auf dem Foto ist nur Nebel.", sonst: "Herr Dampf hat in Ihrem Namen 40 Säcke Blumenerde bestellt. Sie haben keinen Garten."}
+    - {szene: gedicht, gut: "Das Gedicht über Gisela hängt im Vereinsheim. Orhan Demir liest es jeden Morgen vor. Den neuen Kürbissen.", sonst: "Orhan Demir sucht noch immer die Weltmeister-Urkunde von Gisela. Sie hat nie eine gehabt."}
+    - {szene: programm, gut: "Um 20 Uhr ist jetzt immer Ruhe. Sogar der Maulwurf bedankt sich. Schriftlich.", sonst: "Das Trompeten-Konzert um halb neun war sehr schön. Das sagen alle, auch die Polizei."}
+    - {aufgaben: 3, gut: "Eckbert, der Gartenzwerg, hat endlich einen Fisch gefangen. Er hat sich entschuldigt und ihn zurückgesetzt.", sonst: "Eckbert, der Gartenzwerg, angelt noch. Ohne Wurst. Seit 31 Jahren ohne Fisch."}
+stufen:
+  - {ab: 0, name: "Gießkannen-Lehrling", text: "Es hat viel Brokkoli geregnet. Lesen Sie die Abschnitte 3, 5 und 11 noch einmal und spielen Sie noch eine Runde."}
+  - {ab: 6, name: "Wunsch-Helferin oder Wunsch-Helfer", text: "Viele Wünsche klappen schon. Denken Sie an Rolle, Ton und Länge."}
+  - {ab: 10, name: "Prompt-Gärtnerin oder Prompt-Gärtner", text: "Sie sagen genau, was Sie wollen, und Sie prüfen das Ergebnis. So wächst etwas."}
+  - {ab: 14, name: "Meisterin oder Meister der Kanne", text: "Der Geist verbeugt sich vor Ihnen. Er hat keine Beine, es war nicht leicht."}
+helden:
+  - {name: "Mirela Popa", vorname: "Mirela", anrede: "Frau Popa", aussehen: {haut: "#efc6a4", haar: "#4a2a20", frisur: lang, hemd: "#ec6ba6", hose: "#1e3a5f"}}
+  - {name: "Samuel Tesfaye", vorname: "Samuel", anrede: "Herr Tesfaye", aussehen: {haut: "#7f4e32", haar: "#1f1a24", frisur: kurz, hemd: "#ffc531", hose: "#374151"}}
+  - {name: "Regina Vogt", vorname: "Regina", anrede: "Frau Vogt", aussehen: {haut: "#f4d3ba", haar: "#d5d8de", frisur: dutt, brille: true, hemd: "#2563eb", hose: "#475569"}}
+  - {name: "Luca Ferrari", vorname: "Luca", anrede: "Herr Ferrari", aussehen: {haut: "#e3b38c", haar: "#3a2430", frisur: locken, bart: true, hemd: "#15803d", hose: "#39406b"}}
+team:
+  dampf: {name: "Herr Dampf", rolle: "Geist, wohnt in der Thermoskanne", aussehen: {wesen: kannengeist}}
+  petersen: {name: "Hannelore Petersen", rolle: "Vorsitzende, misst Hecken", aussehen: {haut: "#f3cdb4", haar: "#e5e7eb", frisur: kurz, brille: true, hemd: "#7c3aed", hose: "#3e4354"}}
+  demir: {name: "Orhan Demir", rolle: "züchtet Kürbisse", aussehen: {haut: "#d3a071", haar: "#8791a8", frisur: glatze, bart: true, hemd: "#d97706", hose: "#1f4e79"}}
+  jannis: {name: "Jannis Lohmann", rolle: "Grill und Musik", aussehen: {haut: "#eec09a", haar: "#a8642c", frisur: kurz, bart: true, hemd: "#d92d20", hose: "#1f2937"}}
+orte:
+  weg:
+    titel: "Der Gartenweg"
+    wann: "9 Uhr, die Hecken sind schon gemessen"
+    jahreszeit: sommer
+    start: [2, 5]
+    farben: {fassade: "#c98f56"}
+    tiere:
+      - {art: katze, von: [11, 5], bis: [16, 5], name: "Kater Kompost", text: "Er gehört niemandem. Er hat zwölf Gärten, elf Namen und sehr viel Hunger."}
+    karte:
+      - "AXXXXggXXXXXggXXXXgA"
+      - "gEfEdggEfdfEggEfEdgg"
+      - "gΦgghgΦgghggΦgggghgg"
+      - "jjjjhgjjjhgjjjjjjhgj"
+      - "hhhhhhhhhhhhhhhhhhhh"
+      - "hhhhhhhhhhhhhhhhhhhh"
+      - "zzzzzhgzzzzzzhgzzzzz"
+      - "gΠΠggggΛΛΛgggggiggΦg"
+      - "ggggggggggggggggggΦg"
+      - "gΛΛΛggΓggggggggΠgggA"
+  laube:
+    titel: "Laube 7"
+    wann: "10 Uhr, es riecht nach Pfefferminztee"
+    start: [7, 8]
+    farben: {wand: "#c99a62", mauer: "#5a3d27", boden: "#b98550"}
+    karte:
+      - "################"
+      - "#WFWWWFWNWFWWWW#"
+      - "#RR.KK....RR.P.#"
+      - "#..............#"
+      - "#....tt........#"
+      - "#....SS......O.#"
+      - "#..............#"
+      - "#..e......tt...#"
+      - "#..............#"
+      - "#######D########"
+  teich:
+    titel: "Hinten am Teich"
+    wann: "14 Uhr, die Sonne scheint, der Maulwurf schimpft"
+    jahreszeit: sommer
+    start: [1, 7]
+    tiere:
+      - {art: ente, von: [12, 5], bis: [18, 5], name: "Die Ente", text: "Sie quakt genau wie der Klingelton von Herrn Demir. Dreimal am Tag sucht er sein Handy."}
+    karte:
+      - "AjjjjjjjjjjjjjjjjjjA"
+      - "gΦggggggggggggggΦΦgg"
+      - "ggg~~~~~gggggΓggggig"
+      - "ggg~~~~~gggggggggggg"
+      - "ggg~~~~~ggghhhhhhhhh"
+      - "ggggggggggghgggggggg"
+      - "gAgggΛΛgggghggggΠΠgg"
+      - "hhhhhhhhhhhhgggggggg"
+      - "ggggbgggggggggΓgggAg"
+      - "jjjjjjjjjjjjjjjjjjjj"
+  wiese:
+    titel: "Die Vereinswiese"
+    wann: "16:30 Uhr, noch eine halbe Stunde bis zum Fest"
+    jahreszeit: sommer
+    licht: abend
+    start: [8, 5]
+    farben: {fassade: "#d8c49a"}
+    karte:
+      - "AgXXXXXXXXXXXXXXggLA"
+      - "ggEfEfEEdEEfEfEfgggg"
+      - "gLgggggghggggggggLgg"
+      - "ggttttgghggttttggggg"
+      - "ggSSSSgghggSSSSggggg"
+      - "hhhhhhhhhhhhhhhhhhhh"
+      - "hhhhhhhhhhhhhhhhhhhh"
+      - "gg+ggggggggggggΠΠggg"
+      - "gΦggggggΓggggggggAgg"
+      - "jjjjjjjjggggjjjjjjjj"
+personen:
+  - {id: petersen, name: "Hannelore Petersen", rolle: "Vorsitzende, misst Hecken", ort: weg, steht: [10, 5], treff: [9, 5], blick: links, aussehen: {haut: "#f3cdb4", haar: "#e5e7eb", frisur: kurz, brille: true, hemd: "#7c3aed", hose: "#3e4354"}, nebenbei: ["„Eine Hecke darf 1,25 Meter hoch sein“, sagt Frau Petersen. „Diese hier hat 1,26. Ich warte noch einen Tag, vielleicht schrumpft sie.“", "„Ordnung ist wichtig“, sagt Frau Petersen. In ihrer Tasche sind drei Zollstöcke. Einer ist nur für sonntags."]}
+  - {id: demir, name: "Orhan Demir", rolle: "züchtet Kürbisse", ort: weg, steht: [4, 7], treff: [5, 7], blick: rechts, aussehen: {haut: "#d3a071", haar: "#8791a8", frisur: glatze, bart: true, hemd: "#d97706", hose: "#1f4e79"}, nebenbei: ["„Psst, sie schläft“, sagt Herr Demir. Er zeigt auf den Kürbis. „Gisela wächst nur, wenn es ruhig ist.“", "„Nachts decke ich sie zu“, sagt Herr Demir. „Meine Frau fragt manchmal, wo unsere Decke ist.“"]}
+  - {id: dampf, name: "Herr Dampf", rolle: "Geist, wohnt in der Thermoskanne", ort: laube, steht: [8, 4], treff: [9, 4], blick: rechts, aussehen: {wesen: kannengeist}, nebenbei: ["„Früher war ich in einer Lampe“, sagt Herr Dampf. „Dann kam die LED. Eine Kanne hält länger warm.“", "„Ich weiß alles!“, sagt Herr Dampf. Dann denkt er kurz nach. „Oder ich klinge nur so.“"]}
+  - {id: valentina, name: "Valentina Moreno", rolle: "Imkerin mit 40.000 Bienen", ort: laube, steht: [12, 6], treff: [11, 6], blick: links, aussehen: {haut: "#d9a47c", haar: "#2b1f1a", frisur: locken, hemd: "#ffffff", hose: "#a16207"}, nebenbei: ["„Ich kenne alle meine Bienen mit Namen“, sagt Valentina. „Sie heißen alle Sabine.“", "„Honig wird nie schlecht“, sagt Valentina. „Mein Mann auch nicht. Aber der Honig ist leiser.“"]}
+  - {id: erdmann, name: "Professor Erdmann", rolle: "Maulwurf, zu Hause unter Beet 12", ort: teich, steht: [13, 6], treff: [12, 6], blick: links, aussehen: {wesen: maulwurf}, nebenbei: ["„Ihr da oben habt es laut“, sagt Professor Erdmann. „Unten hört man nur Möhren wachsen.“", "„Ich habe 14 Tunnel gegraben“, sagt Professor Erdmann. „Dreizehn führen in die Küche von Herrn Lohmann.“"]}
+  - {id: eckbert, name: "Eckbert", rolle: "Gartenzwerg, angelt seit 31 Jahren", ort: teich, steht: [9, 3], treff: [9, 4], blick: links, aussehen: {wesen: zwerg}, nebenbei: ["„Heute beißt einer an“, flüstert Eckbert. Das sagt er seit 31 Jahren.", "„Wenn Menschen kommen, stehe ich ganz still“, sagt Eckbert. „Das ist mein Beruf.“"]}
+  - {id: jannis, name: "Jannis Lohmann", rolle: "Grill und Musik", ort: wiese, steht: [3, 7], treff: [4, 7], blick: rechts, aussehen: {haut: "#eec09a", haar: "#a8642c", frisur: kurz, bart: true, hemd: "#d92d20", hose: "#1f2937"}, nebenbei: ["„Das Geheimnis ist Geduld“, sagt Jannis und wendet eine Wurst. Dann wendet er sie noch neunmal.", "„In meiner Küche ist ein Loch im Boden“, sagt Jannis. „Seitdem fehlt immer Käse.“"]}
+  - {id: minh, name: "Minh Hoang", rolle: "10 Jahre, spielt Trompete", ort: wiese, steht: [13, 6], treff: [12, 6], blick: links, aussehen: {klein: true, haut: "#efc79c", haar: "#1f1a24", frisur: kurz, hemd: "#0ea5e9", hose: "#1f2937"}, nebenbei: ["„Ich kann schon drei Töne“, sagt Minh. „Zwei davon sind richtig.“", "„Meine Trompete heißt Gerda“, sagt Minh. „Sie ist lauter als ich. Das sagt Mama.“"]}
+nebenaufgaben:
+  - id: decke
+    von: demir
+    titel: "Der Schlüssel zu Gisela"
+    bitte: "„Gisela trägt ein Schloss, wegen der Diebe“, sagt Herr Demir. „Heute Abend muss sie auf die Waage. Und der Schlüssel ist weg! Ich hatte ihn beim Ausruhen noch.“"
+    wartet: "„Ausgeruht habe ich mich auf der Bank“, sagt Herr Demir. „Ungefähr drei Stunden.“"
+    ding: "Ein kleiner Schlüssel"
+    bild: schluessel
+    bei: [15, 8]
+    fund: "Vor der Bank liegt ein Schlüssel im Gras. Daran hängt ein kleiner Kürbis aus Holz. Bringen Sie ihn Herrn Demir."
+    dank: "„Danke!“, sagt Herr Demir. Er schließt auf und klopft leise auf den Kürbis. „Aufwachen, Gisela. Heute wirst du berühmt.“"
+  - id: wurst
+    von: eckbert
+    titel: "Eine Wurst für den Fisch"
+    bitte: "„31 Jahre ohne Fisch“, seufzt Eckbert. „Ein Reiher hat mir gesagt: Hier mögen sie keine Würmer. Sie mögen Wurst. Haben Sie vielleicht eine gesehen?“"
+    wartet: "„Jemand hat unten am Weg gepicknickt, neben dem Fahrrad“, sagt Eckbert. „Ich habe es gerochen.“"
+    ding: "Eine Grillwurst"
+    bild: wurst
+    bei: [6, 8]
+    fund: "Neben dem Fahrrad liegt eine Wurst in einer Serviette. Sie ist noch gut. Bringen Sie sie Eckbert."
+    dank: "Eckbert hängt die Wurst an die Angel. Drei Sekunden später zieht etwas. „Hilfe!“, ruft er glücklich. „Das habe ich nie geübt!“"
+  - id: honig
+    von: valentina
+    an: jannis
+    titel: "Honig für den Grill"
+    bitte: "„In diesem Paket ist Honig für die Grillsoße“, sagt Valentina. „Bringen Sie ihn bitte zu Jannis auf die Wiese? Ich kann nicht weg. 39.999 Bienen sind da, und auf die letzte warte ich noch.“"
+    wartet: "„Jannis steht am Feuer, links auf der Vereinswiese“, sagt Valentina. „Folgen Sie dem Rauch.“"
+    ding: "Ein Paket mit Honig"
+    bild: paket
+    dank: "„Endlich!“, sagt Jannis. Er öffnet das Paket. Eine Biene fliegt heraus. „Ah, Sabine“, sagt er. „Du wirst zu Hause gesucht.“"
+entdeckungen:
+  - {ort: weg, bei: [6, 9], name: "Der Gartenzwerg", text: "Er hält ein Schild: „Bin gleich zurück.“ Es ist mit Farbe gemalt und sehr alt."}
+  - {ort: weg, bei: [8, 7], name: "Die Bohnen", text: "Die Bohnen sind genau gleich hoch. Frau Petersen war hier."}
+  - {ort: laube, bei: [8, 1], name: "Das Brett im Verein", text: "Auf dem Zettel steht: „Regel 1: Kein Lärm. Regel 2: Kein Lärm über Regel 1.“"}
+  - {ort: laube, bei: [3, 7], name: "Die Werkbank", text: "Hier repariert jemand eine Gießkanne. Mit 14 Pflastern."}
+  - {ort: laube, bei: [13, 2], name: "Die Pflanze", text: "Die Pflanze ist aus Plastik. Alle gießen sie trotzdem. Niemand möchte es sagen."}
+  - {ort: teich, bei: [5, 4], name: "Der Teich", text: "Im Teich wohnt ein Karpfen. Er hat Eckbert 31 Jahre lang zugesehen. Er mag ihn."}
+  - {ort: teich, bei: [14, 8], name: "Noch ein Zwerg", text: "Dieser Zwerg liest Zeitung. Sie ist von 1994. Er ist fast fertig."}
+  - {ort: wiese, bei: [15, 7], name: "Die Waage", text: "Zwei Kürbisse liegen auf der Waage. Sie zeigt 131 Kilo und ein Fragezeichen."}
+  - {ort: wiese, bei: [8, 8], name: "Der Zwerg mit Fliege", text: "Dieser Zwerg trägt heute eine Fliege. Er war schon um 6 Uhr da, er wollte einen guten Platz."}
+szenen:
+  - id: kanne
+    bei: petersen
+    uhr: "9:00"
+    auftrag: "Auf dem Gartenweg steht Frau Petersen mit einem Zollstock. Sie sieht sehr nervös aus. Gehen Sie zu ihr."
+    text: "„In Laube 7 steht eine Thermoskanne, und darin wohnt ein Geist!“, sagt Frau Petersen. „Ich habe gesagt: **‚Mach mal was für das Fest.‘** Jetzt tragen alle meine Tomaten kleine Hüte! Wie muss man denn mit ihm reden?“"
+    antworten:
+      - {punkte: 2, text: "Sagen Sie ihm genau: Was brauchen Sie, für wen und wie lang?", wirkung: "„Genau!“, ruft Frau Petersen. „Das ist mein Lieblingswort.“ Sie misst schnell noch eine Tomate. Mit Hut."}
+      - {punkte: 1, text: "Sagen Sie „bitte“. Dann gibt er sich mehr Mühe.", wirkung: "„Das ist höflich“, sagt Frau Petersen. „Aber er weiß immer noch nicht, was ich will.“ Die Tomaten ziehen höflich ihre Hüte."}
+      - {punkte: 0, text: "Rufen Sie den gleichen Satz noch einmal, aber lauter.", wirkung: "„MACH MAL WAS!“, ruft sie zur Laube. Jetzt tragen auch die Gurken Hüte. Und Sie."}
+    tipp: "Der Geist ist wie eine KI: Er kennt nur das, was Sie ihm sagen. Lesen Sie in Abschnitt 5, was in einen guten Prompt gehört."
+    merke: "Ein ungenauer Auftrag bringt ein ungenaues Ergebnis. Sagen Sie: was, für wen und wie lang."
+    satz: "Ich brauche einen kurzen Text für unsere Gäste."
+  - id: einladung
+    bei: dampf
+    uhr: "10:00"
+    auftrag: "In Laube 7 schwebt Herr Dampf über seiner Kanne. Frau Petersen braucht ihren ersten Wunsch. Sprechen Sie mit ihm."
+    text: "„Guten Tag!“, sagt Herr Dampf. „Drei Regeln. Ich mache **genau**, was Sie sagen. Was Sie mir erzählen, erzähle ich **weiter**. Und wenn ich etwas nicht weiß, **erfinde** ich es. Das ist mein Service.“"
+    art: wunsch
+    kulisse: laube
+    wer: petersen
+    geist: dampf
+    auftakt: "Frau Petersen braucht eine Einladung. Sie hören zu und wählen die Sätze für den Wunsch. Klappt etwas nicht, verbessern Sie ihn. Danach prüfen Sie, was der Geist geschrieben hat."
+    bitte: "„Ich brauche die Einladung für unser Sommerfest. Heute um 17 Uhr auf der Vereinswiese, und jeder bringt einen Stuhl mit. Bitte freundlich, sonst kommt wieder keiner. Und kurz! Letztes Jahr waren es neun Seiten.“"
+    saetze:
+      - {art: privat, text: "Ich bin Hannelore Petersen und wohne in der Rosenstraße 3.", folge: "Er ruft Namen und Adresse laut über alle Zäune. Drei Verkäufer für Rasenmäher sind schon unterwegs.", bild: paket}
+      - {art: gut, text: "Schreib eine Einladung zum Sommerfest.", folge: "Er weiß nicht, was er schreiben soll. Also schreibt er 60 Liebesbriefe. An den Rasen.", bild: brief}
+      - {art: unnoetig, text: "Mach es irgendwie schön.", folge: "„Irgendwie schön“ heißt für ihn: Sterne. Überall Sterne. Auch auf dem Kartoffelsalat.", bild: stern}
+      - {art: gut, text: "Es beginnt um 17 Uhr auf der Vereinswiese. Alle bringen einen Stuhl mit.", folge: "Ohne Zeit und Ort kommen alle sofort. In diese Laube. Sie stehen aufeinander.", bild: ball}
+      - {art: gut, text: "Der Ton ist freundlich und einfach.", folge: "Die Einladung klingt wie Post vom Gericht: „Sie haben zu erscheinen!“ Zwei Leute packen ihre Koffer.", bild: stempel}
+      - {art: gut, text: "Höchstens vier kurze Sätze.", folge: "Die Einladung hat 312 Seiten. Kapitel 9 beschreibt einen Stuhl.", bild: buch}
+    erfuellt: "Herr Dampf macht „pffft“, und eine kleine, freundliche Einladung schwebt auf den Tisch."
+    frage: "„Bitte sehr, vier Sätze!“, sagt Herr Dampf. „Alles stimmt. Glaube ich. Nein: Ich bin **ganz sicher**.“"
+    zettel:
+      - "Das Fest beginnt heute um 17 Uhr."
+      - "Es ist auf der Vereinswiese."
+      - "Alle bringen einen Stuhl mit."
+    antwort:
+      - {text: "Wir feiern heute um 17 Uhr unser Sommerfest.", grund: "Tag und Uhrzeit sind richtig."}
+      - {text: "Kommen Sie auf die Vereinswiese!", grund: "Der Ort ist richtig."}
+      - {text: "Es singt ein berühmter Opernsänger aus Mailand.", falsch: true, grund: "Davon hat niemand etwas gesagt. Es klingt gut, aber es kommt nur Minh mit der Trompete."}
+      - {text: "Bitte bringen Sie einen Stuhl mit.", grund: "Das wollte Frau Petersen."}
+    fertig: "Sie streichen den Opernsänger. Frau Petersen misst die Einladung: genau zehn Zentimeter. „Perfekt“, sagt sie und wird ein bisschen rot."
+    wirkung:
+      - "Am Ende hängt an jedem Zaun etwas. Es ist nicht immer eine Einladung. Einmal ist es ein Fahrplan."
+      - "Die Einladung ist fertig. Nur der Kartoffelsalat glitzert noch."
+      - "Alle Nachbarn wissen Bescheid. Und Herr Dampf ist beeindruckt. Man sieht es, er dampft."
+    tipp: "Was gehört in einen guten Wunsch, und was bleibt draußen? Lesen Sie die Abschnitte 3 und 5."
+    merke: "In einen guten Prompt gehören: Aufgabe, wichtige Fakten, Ton und Länge. Name und Adresse bleiben draußen."
+    satz: "Schreib bitte höchstens vier Sätze, freundlich und einfach."
+  - id: ausweis
+    bei: dampf
+    uhr: "11:00"
+    auftrag: "Herr Dampf hat plötzlich ein Formular in der Hand. Es ist sehr lang. Fragen Sie, was er will."
+    text: "„Damit ich Sie noch besser bedienen kann, brauche ich ein paar Kleinigkeiten“, sagt Herr Dampf. „**Geburtsdatum, Ausweis und ein Foto vom Hausschlüssel.** Und alles über Ihre Nachbarn. Nur für mich! Und für alle, die mich fragen.“"
+    antworten:
+      - {punkte: 1, text: "Sie bekommen nur meine Telefonnummer, mehr nicht.", wirkung: "Zehn Minuten später klingelt Ihr Handy. Es ist ein Mann aus Kanada. Er möchte auch einen Stuhl mitbringen."}
+      - {punkte: 2, text: "Nein. Wenn Sie ein Beispiel brauchen, nehmen Sie Max Mustermann.", wirkung: "„Max Mustermann!“, ruft Herr Dampf. „Den kenne ich! Der hat sehr viele Ausweise.“ Er ist zufrieden."}
+      - {punkte: 0, text: "Hier ist mein Ausweis. Sie sind ja ein netter Geist.", wirkung: "Er liest Ihr Geburtsdatum laut vor. Dreimal. Die Bienen summen „Zum Geburtstag viel Glück“. Es ist der falsche Tag."}
+    tipp: "Würden Sie es auf ein Plakat am Bahnhof schreiben? Lesen Sie die goldene Regel in Abschnitt 3."
+    merke: "Persönliche Daten bleiben draußen, auch die von anderen. Erfundene Beispiele sind erlaubt."
+    satz: "Das möchte ich lieber nicht angeben."
+  - id: gedicht
+    bei: demir
+    uhr: "12:00"
+    auftrag: "Herr Demir steht neben seinem größten Kürbis und hält eine leere Karte. Er braucht einen Wunsch. Gehen Sie zu ihm."
+    text: "„Heute ist der Kürbis-Wettbewerb!“, sagt Herr Demir. „Jeder Kürbis braucht eine Karte mit einem Gedicht. Letztes Jahr habe ich es selbst geschrieben. Es war sehr kurz: **‚Oh, rund.‘** Holen wir den Geist?“"
+    art: wunsch
+    kulisse: garten
+    wer: demir
+    geist: dampf
+    auftakt: "Herr Demir erzählt viel, wenn er von Gisela spricht. Nehmen Sie nur, was in den Wunsch gehört. Diesmal bekommt der Geist auch eine Rolle."
+    bitte: "„Das ist Gisela, 78 Kilo! Im Mai war sie noch ein kleiner Samen. Mein Nachbar ist neidisch, er hat es ja auch am Rücken, der Arme. Das Gedicht soll lustig sein. Vier Zeilen, mehr passt nicht auf die Karte.“"
+    saetze:
+      - {art: gut, text: "Du bist Dichter und liebst Gemüse.", folge: "Ohne Rolle schreibt er wie eine Bedienungsanleitung: „Kürbis nicht ins Wasser werfen.“", bild: ordner}
+      - {art: unnoetig, text: "Du weißt schon, was ich meine.", folge: "Er weiß es nicht. Aus Höflichkeit nickt er und zaubert eine Glocke.", bild: glocke}
+      - {art: gut, text: "Schreib ein lustiges Gedicht über einen Kürbis.", folge: "Er schreibt ein trauriges Lied über eine Möhre. Drei Möhren weinen.", bild: moehre}
+      - {art: privat, text: "Der Nachbar ist neidisch und hat Probleme mit dem Rücken.", folge: "Das Gedicht handelt jetzt vom Rücken des Nachbarn. Der Nachbar liest es gerade. Er ist nicht mehr neidisch, er ist böse.", bild: hammer}
+      - {art: gut, text: "Der Kürbis heißt Gisela, wiegt 78 Kilo und wächst seit Mai.", folge: "Ohne Fakten dichtet er über irgendeinen Kürbis. Er heißt Klaus und wohnt in Dänemark.", bild: ball}
+      - {art: gut, text: "Genau vier Zeilen.", folge: "Das Gedicht hat 900 Zeilen. Gisela schläft in Zeile 12 wieder ein.", bild: buch}
+    erfuellt: "Herr Dampf trägt plötzlich eine Feder am Kopf und seufzt sehr schön."
+    frage: "„Vier Zeilen, wie bestellt!“, ruft Herr Dampf. „Und zu jeder Zeile sage ich gern noch hundert weitere.“"
+    zettel:
+      - "Der Kürbis heißt Gisela."
+      - "Gisela wiegt 78 Kilo."
+      - "Sie wächst seit Mai in diesem Garten."
+    antwort:
+      - {text: "Gisela liegt still im Beet,", grund: "Der Name ist richtig, und still ist sie auch."}
+      - {text: "hat achtundsiebzig Kilo, wie ihr seht.", grund: "Das Gewicht ist richtig."}
+      - {text: "Im Mai kam sie als Samen her,", grund: "Der Monat ist richtig."}
+      - {text: "war Weltmeisterin und noch viel mehr!", falsch: true, grund: "Das steht nirgends. Es reimt sich gut, aber wahr ist es nicht."}
+    fertig: "„Und wächst noch jede Woche mehr“, schlägt Herr Demir für die letzte Zeile vor. Es reimt sich, und es stimmt. Gisela sagt nichts, aber sie glänzt."
+    wirkung:
+      - "Das Gedicht ist lang, falsch und handelt von Klaus. Klaus ist gerührt. Er kommt aus Dänemark zu Besuch."
+      - "Das Gedicht ist gut. Nur die Weltmeisterin müssen Sie noch zweimal streichen."
+      - "Herr Demir liest das Gedicht vor. Er weint ein bisschen. „Nur eine Zwiebel“, sagt er. Es gibt hier keine Zwiebeln."
+    tipp: "Welche Rolle bekommt der Geist, und was geht andere nichts an? Lesen Sie die Abschnitte 3 und 7."
+    merke: "Eine Rolle macht die Antwort besser. Krankheiten von anderen Menschen gehören nie in eine KI."
+    satz: "Du bist Dichter. Schreib genau vier Zeilen."
+  - id: worte
+    bei: erdmann
+    uhr: "14:00"
+    auftrag: "Am Teich schaut Professor Erdmann aus seinem Hügel. Er möchte auch mit dem Geist reden, aber er versteht die Wörter nicht."
+    text: "„Bei mir unten gibt es kein Internet“, sagt Professor Erdmann. „Nur Wurzeln. Aber ich lerne gern. **Was bewirkt welcher Satz?** Verbinden Sie die Kabel, dann geht mir ein Licht auf. Bitte kein zu helles.“"
+    art: verbinden
+    frage: "Was bewirkt dieser Satz im Chat? Verbinden Sie die Paare."
+    paare:
+      - ["„Du bist Reporterin.“", "gibt der KI eine Rolle"]
+      - ["„Höchstens fünf Sätze.“", "bestimmt die Länge"]
+      - ["„Schreib es fröhlicher.“", "ändert den Ton"]
+      - ["Knopf „Neuer Chat“", "beginnt ein neues Gespräch"]
+      - ["„Nenne eine Quelle.“", "hilft Ihnen beim Prüfen"]
+    fertig: "Es wird hell unter der Erde. 14 Tunnel leuchten. In einem davon liegt sehr viel Käse."
+    wirkung:
+      - "Es hat gefunkt. Professor Erdmann trägt jetzt eine Sonnenbrille über der Brille."
+      - "Fast alles leuchtet. „Den Rest finde ich mit der Nase“, sagt Professor Erdmann."
+      - "„Endlich verstehe ich euch da oben“, sagt Professor Erdmann. „Es ist gar nicht so tief.“"
+    tipp: "Lesen Sie noch einmal, was Sie in den Abschnitten 5, 7 und 8 gelernt haben."
+    merke: "Sie müssen nicht neu anfangen. Mit einem kurzen Satz im selben Chat ändern Sie Rolle, Ton oder Länge."
+    satz: "Kürzer, bitte, und mit einfachen Wörtern."
+  - id: gesetz
+    bei: eckbert
+    uhr: "15:00"
+    auftrag: "Eckbert, der Gartenzwerg, lässt seine Angel fallen. Er zittert. Fragen Sie, was passiert ist."
+    text: "„Der Geist sagt: Seit 1742 müssen alle Zwerge nachts in den Keller!“, ruft Eckbert. „Er kennt sogar die Quelle: **‚Großes Zwergen-Gesetzbuch, Seite 900‘**. Ich habe Angst im Dunkeln! Was machen wir?“"
+    antworten:
+      - {punkte: 0, text: "Dann ist es so. Er nennt ja ein Jahr und eine Seite.", wirkung: "Eckbert packt seinen kleinen Koffer. Im Keller sitzt schon Herr Dampf und schreibt Seite 901."}
+      - {punkte: 1, text: "Wir fragen den Geist noch einmal, ob er sicher ist.", wirkung: "„Ganz sicher“, sagt Herr Dampf. „Es steht jetzt sogar auf zwei Seiten.“ Eckbert wird blass. Das ist bei Ton schwer."}
+      - {punkte: 2, text: "Wir suchen das Buch selbst, an einer anderen Stelle.", wirkung: "Sie fragen in der Bücherei. Das Buch gibt es nicht. „Dann bleibe ich draußen“, sagt Eckbert und wirft stolz die Angel aus."}
+    tipp: "Eine genaue Zahl ist kein Beweis. Lesen Sie Abschnitt 11, die Lügen-Falle."
+    merke: "Eine KI kann Quellen erfinden. Prüfen Sie an einer anderen Stelle, ob es die Quelle wirklich gibt."
+    satz: "Wo kann ich das selbst nachlesen?"
+  - id: programm
+    bei: jannis
+    uhr: "16:30"
+    auftrag: "Auf der Vereinswiese brennt schon das Grillfeuer. Jannis sucht das Programm für heute Abend. Es gibt keins. Helfen Sie ihm."
+    text: "„In einer halben Stunde kommen 80 Leute, und **niemand weiß, was wann passiert**“, sagt Jannis. „Ich habe gerade eine Wurst gefragt. Sie wusste es auch nicht. Schnell, die Kanne!“"
+    art: wunsch
+    kulisse: fest
+    wer: jannis
+    geist: dampf
+    auftakt: "Der letzte Wunsch ist der schwerste: mehr Sätze, mehr Fallen. Lesen Sie genau, was Jannis braucht. Und prüfen Sie den Plan Zeile für Zeile."
+    bitte: "„Das Fest geht von 17 bis 21 Uhr. Den Kürbis-Preis gibt es um 19 Uhr, und ab 20 Uhr ist die Musik aus, wegen der Nachbarn. Am besten eine Tabelle zum Aufhängen, für Kinder und Großeltern. Ich muss noch die Kasse verstecken!“"
+    saetze:
+      - {art: gut, text: "Du planst Feste für Familien.", folge: "Ohne Rolle plant er eine Militärparade. Der Kater marschiert vorne.", bild: helm}
+      - {art: privat, text: "Die Kasse steht unter dem dritten Zwerg am Teich.", folge: "Er sagt es allen durch das Megafon. Unter dem dritten Zwerg gräbt schon jemand.", bild: muenzen}
+      - {art: gut, text: "Mach einen Plan für ein Gartenfest von 17 bis 21 Uhr.", folge: "Er plant ein Fest bis Dienstag. Frühstück gibt es keins.", bild: sonne}
+      - {art: unnoetig, text: "Überrasch mich!", folge: "Um 18 Uhr kommen 40 Elefanten. Niemand hat Stühle für sie.", bild: ball}
+      - {art: gut, text: "Der Kürbis-Preis ist um 19 Uhr. Ab 20 Uhr gibt es keine Musik mehr.", folge: "Gisela bekommt ihren Preis um Mitternacht. Mit Trompete.", bild: urkunde}
+      - {art: unnoetig, text: "Schreib alles auf, was dir zu Gärten einfällt.", folge: "Ihm fällt viel ein. Seite 1 bis 200: Brokkoli.", bild: brokkoli}
+      - {art: gut, text: "Als kurze Tabelle mit Uhrzeit und Programm.", folge: "Er singt den Plan. Vierstimmig. Man kann ihn nicht aufhängen.", bild: glocke}
+      - {art: privat, text: "Frau Petersen war am Montag beim Arzt, sie soll früh gehen.", folge: "Jetzt fragen 80 Leute Frau Petersen, was ihr fehlt. Ihr fehlt nur Ruhe.", bild: kaffee}
+    erfuellt: "Aus der Kanne rollt ein langes Papier. Es ist wirklich eine Tabelle."
+    frage: "„Mein Meisterwerk!“, sagt Herr Dampf. „Ich habe nur **ganz wenig** dazugeschrieben. Aus Liebe.“"
+    zettel:
+      - "Das Fest dauert von 17 bis 21 Uhr."
+      - "Der Kürbis-Preis ist um 19 Uhr."
+      - "Ab 20 Uhr gibt es keine Musik mehr."
+    antwort:
+      - {text: "17:00 Uhr: Das Fest beginnt.", grund: "So steht es auf dem Zettel."}
+      - {text: "18:00 Uhr: Die Bürgermeisterin hält eine Rede.", falsch: true, grund: "Niemand hat sie eingeladen. Sie weiß nichts davon."}
+      - {text: "19:00 Uhr: Preis für den schwersten Kürbis.", grund: "Die Uhrzeit ist richtig."}
+      - {text: "20:30 Uhr: Großes Konzert für Trompete.", falsch: true, grund: "Ab 20 Uhr ist die Musik aus. Der Geist hat Ihre eigene Regel vergessen."}
+      - {text: "21:00 Uhr: Das Fest ist zu Ende.", grund: "Auch das Ende ist richtig."}
+    fertig: "Zwei Zeilen fliegen raus, dafür spielt Minh um 18 Uhr. Drei Töne. Jannis hängt den Plan auf, und die ersten Gäste kommen. Mit Stühlen!"
+    wirkung:
+      - "Es wird ein sehr besonderes Fest. Die Elefanten waren höflich, aber sie haben viel Platz gebraucht."
+      - "Der Plan hängt. Eine Zeile ist durchgestrichen, eine zweite auch. So sehen echte Pläne aus."
+      - "Alles klappt! Um 19 Uhr gewinnt Gisela. Sie nimmt den Preis sehr ruhig an."
+    tipp: "Aufgabe, Rolle, Fakten, Form: Was fehlt noch? Und was geht niemanden etwas an? Lesen Sie die Abschnitte 3, 5 und 11."
+    merke: "Auch eine schöne Tabelle kann falsch sein. Vergleichen Sie jede Zeile mit dem, was Sie sicher wissen."
+    satz: "Mach daraus bitte eine Tabelle mit Uhrzeit und Programm."
+  - id: deckel
+    bei: petersen
+    ort: wiese
+    uhr: "21:00"
+    auftrag: "Das Fest ist zu Ende, die Lampen leuchten noch. Frau Petersen kommt mit einem Plakat in der Hand auf Sie zu."
+    plaetze: {petersen: [11, 6]}
+    treff: [10, 6]
+    text: "„Alle loben die schönen Texte!“, sagt Frau Petersen. „Aber auf dem Plakat am Eingang steht ‚Samstag‘ mit zwei ‚m‘. Die Zeitung will wissen: **Wer hat das geschrieben?** Was sage ich denn?“"
+    antworten:
+      - {punkte: 1, text: "Das war der Geist. Wir haben damit nichts zu tun.", wirkung: "„Aber wir haben es doch aufgehängt“, sagt Frau Petersen. Herr Dampf ist beleidigt und macht kleine, dunkle Wolken."}
+      - {punkte: 0, text: "Wir ganz allein. Und „Sammstag“ ist richtig, das sagt der Geist.", wirkung: "Am nächsten Tag steht in der Zeitung: „Verein erfindet neuen Wochentag.“ Es ist die Titelseite."}
+      - {punkte: 2, text: "Ein Geist hat geholfen, geprüft haben wir. Den Fehler korrigieren wir.", wirkung: "„Das ist ehrlich“, sagt Frau Petersen. Sie dreht den Deckel auf die Kanne. Von innen hört man leise: „Gern geschehen!“"}
+    tipp: "Wer schickt den Text ab, der Mensch oder die KI? Wer abschickt, ist verantwortlich. Lesen Sie Abschnitt 11."
+    merke: "Die KI hilft, aber Sie sind verantwortlich. Lesen Sie jeden Text noch einmal, bevor andere ihn sehen."
+    satz: "Die KI hat geholfen, geprüft habe ich es selbst."

@@ -625,6 +625,11 @@
         if (hoch < sicht.h) { z.hoch = hoch; groesse(); weiter(); }
       }
       const ende = feld.getBoundingClientRect().bottom;
+      if (getComputedStyle(buehne).position === 'sticky') {  // a task on a phone: the picture stays at the top, the text starts right below it
+        const klebt = parseFloat(getComputedStyle(buehne).top), text = o(feld.firstElementChild || feld) - klebt - buehne.offsetHeight - 8;
+        if (o(buehne) <= klebt + 1 || ende > unten) window.scrollBy({ top: text, behavior: 'instant' });  // at once: the tasks measure right after this
+        return;
+      }
       if (o(kopf) >= oben && ende <= unten) return;
       let weg = o(feld) - oben;
       if (ende - o(kopf) <= unten - oben) weg = o(kopf) - oben;

@@ -4,8 +4,10 @@ untertitel: "Tag 1 – mit KI spielen, staunen und gewinnen"
 slug: ki-spielplatz
 datum: "2026-11-14"
 dauer: "1 Vormittag (8:30–11:45 Uhr)"
+worttipps: true
+standard: "2026-12-22"
 niveau: "Für alle – mit freiwilligen Profi-Aufgaben"
-kurz: "In dieser Lektion probieren wir KI-Chats aus: mit verrückten, lustigen Aufgaben und einem Wettbewerb. Ganz nebenbei lernen Sie, wie man richtig mit einer KI spricht."
+kurz: "In dieser Lektion probieren wir KI-Chats aus: mit verrückten, lustigen Aufgaben und einem Wettbewerb. Ganz nebenbei lernen Sie, wie man richtig mit einer KI spricht. Mit Spiel, KI-Prompts und Test."
 ziele:
   - "einen KI-Chat öffnen und einen Prompt (eine Frage oder einen Auftrag) schreiben"
   - "der KI eine Rolle, einen Ton und ein Format geben"
@@ -15,11 +17,13 @@ ziele:
 ---
 
 ::: kurz
-**Die Idee**
+**Kurz gesagt**
 
-- Diese Lektion ist ein **Spieltag**: kurze, verrückte Aufgaben mit einer KI, jede etwa **15 Minuten**. Sie arbeiten **zu zweit**.
-- Nach jeder Aufgabe lesen einige Teams ihr bestes Ergebnis vor. Alle stimmen ab: Was ist am lustigsten?
-- Wir **speichern nichts**. Lesen, lachen, weiter – so lernen Sie die KI kennen.
+- Diese Lektion ist ein **Spieltag**: kurze, verrückte Aufgaben mit einer KI, jede etwa **15 Minuten**. Sie arbeiten **zu zweit**, und alle stimmen ab: Was ist am lustigsten?
+- Eine KI macht, was Sie ihr sagen. Sagen Sie deshalb genau: **Aufgabe, Rolle, Ton und Länge**.
+- Sie müssen nicht neu anfangen: **Im selben Chat** verbessern Sie die Antwort mit einem kurzen Satz.
+- Eine KI kann Dinge **erfinden** und klingt dabei ganz sicher. Prüfen Sie wichtige Antworten immer.
+- **Persönliche Daten** bleiben draußen, auch die von anderen Menschen.
 :::
 
 ::: notiz
@@ -33,10 +37,10 @@ ziele:
 | 9:55 | Punkte an die Tafel, Puffer |
 | 10:00 | **Pause** bis 10:20 |
 | 10:20 | Aufgabe 9: Stille Post mit vier KIs (25 Min.), dann 11 und 12 (je 15 Min.) |
-| 11:25 | Abschluss (Abschnitt 15), Siegerehrung „Goldene Gurke“ |
+| 11:25 | Abschluss (Abschnitt 15), Siegerehrung „Goldene Gurke“. Zeigen Sie das Spiel (Abschnitt 16) und den Test: beides ist für zu Hause. |
 | 11:45 | Ende: überall abmelden, privates Fenster schließen |
 
-Jede Aufgabe: 2 Min. erklären, 8 Min. ausprobieren, 5 Min. vorlesen und abstimmen. Schreiben Sie die Punkte an die Tafel. Die Bonus-Aufgabe (14) ist Reserve für schnelle Teams oder für Teams, deren Limit erreicht ist.
+Jede Aufgabe: 2 Min. erklären, 8 Min. ausprobieren, 5 Min. vorlesen und abstimmen. Schreiben Sie die Punkte an die Tafel. Die Bonus-Aufgabe (14) und „Ich bin die KI“ (Abschnitt 17, ganz ohne Computer) sind Reserve für schnelle Teams oder für Teams, deren Limit erreicht ist.
 
 **Wenn die Zeit knapp ist:** Diese Aufgaben fallen zuerst weg, in dieser Reihenfolge: 13 (Rotkäppchen), 10 (Emoji-Kino), 8 (Werbung), 6 (Amtsdeutsch). **Nie weglassen:** 3 (Regeln), 11 (Lügen-Falle) und 12 (Eskalation) – sie tragen die Lernziele.
 
@@ -50,7 +54,7 @@ Jede Aufgabe: 2 Min. erklären, 8 Min. ausprobieren, 5 Min. vorlesen und abstimm
 
 Alles, was wir hier mit KI machen, dient **nur dem Lernen und der Unterhaltung**. Wir geben **keine persönlichen Daten** ein: keinen Lebenslauf, keine Namen, keine Adressen, keine Telefonnummern, keine Daten über andere Menschen. Wir speichern nichts.
 
-Wir melden uns mit unserem **Google-Konto** an. Bei „Mit Google anmelden“ bekommt der KI-Anbieter Ihren Namen und Ihre E-Mail-Adresse von Google. Die Nutzung ist **freiwillig** und erfolgt mit **Ihrem privaten Konto**, auf Ihre eigene Verantwortung.
+Wir melden uns mit unserem **Google-Konto** an. Bei „Mit Google anmelden“ bekommt der KI-Anbieter Ihren Namen, Ihre E-Mail-Adresse und Ihr Profilbild von Google. Die Nutzung ist **freiwillig** und erfolgt mit **Ihrem privaten Konto**, auf Ihre eigene Verantwortung.
 :::
 
 ## Die KI-Werkzeuge {#werkzeuge}
@@ -68,41 +72,41 @@ Wir melden uns mit unserem **Google-Konto** an. Bei „Mit Google anmelden“ be
 6. Frage: „Was machen Sie, wenn Sie ein ganz neues Thema beginnen wollen?“ (Neuer Chat)
 :::
 
-Eine **KI** (künstliche Intelligenz) zum Chatten funktioniert wie ein Chat mit einem Menschen: Sie schreiben etwas, die KI antwortet. Was Sie schreiben, heißt **Prompt**. Es gibt viele Anbieter. Diese haben eine kostenlose Version:
+Eine **KI** (künstliche Intelligenz) zum Chatten funktioniert wie ein Chat mit einem Menschen: Sie schreiben etwas, die KI antwortet. Sie ist aber kein Mensch, sondern ein [Computerprogramm]{#t-programm .plus art="wissen" text="Die KI hat sehr viele Texte gelesen. Beim Schreiben berechnet sie: Welches Wort passt als Nächstes am besten? Darum klingt sie so gut, auch wenn etwas nicht stimmt."}. Was Sie schreiben, heißt **Prompt**. Es gibt viele Anbieter. Diese haben eine kostenlose Version:
 
 | Werkzeug | Adresse | Anmelden |
 |---|---|---|
-| Gemini (Google) | [gemini.google.com](https://gemini.google.com) | direkt mit Ihrem Google-Konto |
+| Gemini (Google) | [gemini.<wbr>google.com](https://gemini.google.com) | direkt mit Ihrem Google-Konto, einiges geht auch ohne |
 | ChatGPT (OpenAI) | [chatgpt.com](https://chatgpt.com) | „Mit Google anmelden“ |
 | Claude (Anthropic) | [claude.ai](https://claude.ai) | „Mit Google anmelden“ |
-| Le Chat (Mistral) | [chat.mistral.ai](https://chat.mistral.ai) | „Mit Google anmelden“ |
-| Duck.ai (DuckDuckGo) | [duck.ai](https://duck.ai) | kein Konto nötig – gut als Reserve |
-| Copilot (Microsoft) | [copilot.microsoft.com](https://copilot.microsoft.com) | oft ohne Konto möglich |
+| Vibe (Mistral), früher „Le Chat“ | [chat.<wbr>mistral.ai](https://chat.mistral.ai) | „Mit Google anmelden“ |
+| Duck.ai (Duck<wbr>Duck<wbr>Go) | [duck.ai](https://duck.ai) | kein Konto nötig – gut als Reserve |
+| Copilot (Microsoft) | [copilot.<wbr>microsoft.com](https://copilot.microsoft.com) | manchmal ohne Konto möglich |
 
 ::: info
 **Gut zu wissen**
 
 - Die kostenlosen Versionen haben ein **Limit**: Nach vielen Fragen müssen Sie warten. Dann nehmen Sie einfach ein anderes Werkzeug.
-- Die Anbieter ändern ihre Regeln oft (Stand: November 2026). Ihre Lehrkraft sagt Ihnen, womit Sie im Kurs arbeiten.
+- Die Anbieter ändern ihre Regeln oft (Stand: Dezember 2026). Ihre Lehrkraft sagt Ihnen, womit Sie im Kurs arbeiten.
 - Am Kurs-PC: Nutzen Sie ein **privates Fenster** (Inkognito, **Strg + Umschalt + N**). Wenn Sie es schließen, sind Sie überall abgemeldet und auf dem PC bleibt nichts gespeichert.
-- **Neuer Chat** heißt: neues Gespräch. Aber viele KI-Dienste haben eine **Erinnerung** (Memory): Sie merken sich Dinge über Sie, auch über mehrere Chats hinweg. Ein Grund mehr, nichts Persönliches einzugeben.
+- **Neuer Chat** heißt: neues Gespräch. Aber viele KI-Dienste haben eine **Erinnerung** (Memory): Sie merken sich Dinge über Sie, auch über mehrere Chats hinweg. Ein Grund mehr, nichts Persönliches einzugeben. Manche Dienste haben auch einen [temporären Chat]{#t-temporaer .plus art="tipp" text="„Temporär“ heißt: nur für kurze Zeit. Bei Gemini steht so ein Chat nicht im Verlauf und wird nicht zum Trainieren der KI benutzt. Persönliche Daten gehören trotzdem nicht hinein."}, der nicht im Verlauf bleibt.
 :::
 
 ## Los geht's {#start}
 
 <p class="zeit">15 Minuten</p>
 
-<p class="bild"><img src="/edv-kurs/bilder/google-anmelden.svg" alt="Einmal Google – viele KIs: Sie melden sich einmal mit Ihrem Google-Konto an. Danach klicken Sie bei ChatGPT, Claude und Le Chat auf „Mit Google anmelden“. Bei Gemini sind Sie schon drin, denn Gemini gehört zu Google. Am Ende melden Sie sich überall ab. Duck.ai geht ganz ohne Konto." width="400" height="400"></p>
+<p class="bild"><img src="/edv-kurs/bilder/google-anmelden.svg" alt="Einmal Google – viele KIs: Sie melden sich einmal mit Ihrem Google-Konto an. Danach klicken Sie bei ChatGPT, Claude und Vibe auf „Mit Google anmelden“. Bei Gemini sind Sie schon drin, denn Gemini gehört zu Google. Am Ende melden Sie sich überall ab. Duck.ai geht ganz ohne Konto." width="400" height="400"></p>
 
 ::: notiz
 **Zum Bild**
 
 1. „Sie haben alle schon ein Google-Konto. Das ist heute unser Schlüssel.“
 2. Oben: „Zuerst melden Sie sich einmal bei Google an.“
-3. Die Liste: „Bei ChatGPT, Claude und Le Chat klicken Sie dann auf **Mit Google anmelden**. Gemini gehört zu Google – dort sind Sie sofort drin.“
+3. Die Liste: „Bei ChatGPT, Claude und Vibe klicken Sie dann auf **Mit Google anmelden**. Gemini gehört zu Google – dort sind Sie sofort drin.“
 4. Unten: „Und am Ende: überall abmelden. Im privaten Fenster reicht es, das Fenster zu schließen.“
 5. „Wer kein Google-Konto nutzen möchte, nimmt Duck.ai – ganz ohne Konto.“
-6. Frage: „Was bekommt ChatGPT von Google, wenn Sie ‚Mit Google anmelden‘ klicken?“ (Ihren Namen und Ihre E-Mail-Adresse – mehr nicht.)
+6. Frage: „Was bekommt ChatGPT von Google, wenn Sie ‚Mit Google anmelden‘ klicken?“ (Ihren Namen, Ihre E-Mail-Adresse und Ihr Profilbild. Ihr Passwort bekommt es nicht.)
 :::
 
 ::: schritte
@@ -138,7 +142,9 @@ Eine **KI** (künstliche Intelligenz) zum Chatten funktioniert wie ein Chat mit 
 
 **Erlaubt** sind erfundene Beispiele, zum Beispiel Max Mustermann.
 
-**Die goldene Regel:** Was Sie nicht auf ein Plakat am Bahnhof schreiben würden, gehört auch nicht in eine KI.
+**Die goldene Regel:** Was Sie nicht auf ein Plakat am Bahnhof schreiben würden, gehört auch nicht in eine KI. [Kann ich es nicht einfach löschen?]{#t-loeschen .plus art="wissen" text="Nicht alles. Bei Gemini zum Beispiel lesen Menschen einen Teil der Chats, um die KI zu verbessern. Diese Chats bleiben bis zu drei Jahre gespeichert, auch wenn Sie Ihren Verlauf löschen."}
+
+Auch andere fragen gern nach Ihren Daten. Mehr dazu in der Lektion [Echt oder Fake?](/edv-kurs/echt-oder-fake/).
 
 ```uebung
 typ: zuordnen
@@ -189,13 +195,35 @@ erklaerung: "Name, Geburtsdatum, Adresse und Handynummer gehören nicht in die K
 
 <p class="zeit">15 Minuten</p>
 
+<p class="bild"><img src="/edv-kurs/bilder/guter-prompt.svg" alt="Zwei Prompts im Vergleich. Links steht nur „Schreib was über Katzen.“ Die KI fragt sich: Was? Für wen? Wie lang? Rechts stehen vier Teile. Rolle: Du bist Tierärztin. Aufgabe: Gib Tipps für eine Katze. Ton: freundlich und einfach. Länge: höchstens 5 Sätze. Dann versteht die KI, was sie tun soll." width="400" height="400"></p>
+
+::: notiz
+**Zum Bild**
+
+1. Links: „So schreiben am Anfang fast alle: ‚Schreib was über Katzen.‘ Was könnte die KI jetzt schreiben?“ Sammeln Sie drei Ideen: ein Gedicht, einen Bericht, einen Witz.
+2. „Alle Ideen sind richtig. Genau das ist das Problem: Die KI muss raten.“
+3. Rechts, von oben nach unten: „**Rolle**: Wer soll die KI sein? **Aufgabe**: Was soll sie tun? **Ton**: Wie soll es klingen? **Länge**: Wie viel?“
+4. „Nicht jeder Prompt braucht alle vier Teile. Die Aufgabe braucht er immer.“
+5. Frage: „Welcher Teil fehlt in: ‚Schreib einen lustigen Brief mit drei Sätzen‘?“ (Die Rolle. Aufgabe, Ton und Länge sind da.)
+:::
+
 Schreiben Sie mit der KI eine Bewerbung für einen verrückten Job: Drachenzähmer, linke Socke, Toaster in einem Schloss – Ihnen fällt bestimmt etwas ein.
 
 ::: prompt
 Schreibe eine kurze, sehr förmliche Bewerbung als Drachenzähmer. Ich habe keine Erfahrung mit Drachen, aber zwei Katzen. Höchstens 8 Sätze.
 :::
 
-**Das lernen Sie:** Wenn Sie der KI sagen, **wer** sie ist, **welcher Ton** und **wie lang**, wird die Antwort viel besser.
+**Das lernen Sie:** Wenn Sie der KI sagen, **wer** sie ist, **welcher Ton** und **wie lang**, wird die Antwort viel besser. Dann muss sie nicht raten.
+
+```uebung
+typ: luecken
+frage: "Bauen Sie den Prompt richtig zusammen."
+text: "Du bist [[Koch]] in einem kleinen Restaurant. Schreibe ein [[Rezept]] für Kartoffelsuppe. Schreibe es in [[einfachem]] Deutsch und mit [[höchstens]] sechs Schritten."
+ablenker: ["irgendwie", "Suppe", "vielleicht"]
+erklaerung: "Koch ist die Rolle, Rezept die Aufgabe, einfach ist der Ton und höchstens sechs Schritte ist die Länge. Mit „irgendwie“ oder „vielleicht“ muss die KI raten."
+```
+
+Wie eine **echte** Bewerbung aussieht, lesen Sie in der Lektion [Bewerbung per E-Mail](/edv-kurs/bewerbung-per-e-mail/).
 
 ::: profi
 Lassen Sie dieselbe Bewerbung dreimal schreiben: als Rap, als Märchen und als Brief vom Amt. Welche Version ist am lustigsten?
@@ -227,7 +255,7 @@ Schreibe den Satz „Ich koche mir einen Kaffee.“ als sehr komplizierten, bür
 
 Danach im selben Chat: **„Und jetzt bitte in ganz einfachem Deutsch.“**
 
-**Das lernen Sie:** Die KI kann den **Stil** eines Textes ändern – kompliziert oder einfach.
+**Das lernen Sie:** Die KI kann den **Stil** eines Textes ändern – kompliziert oder einfach. Echte Briefe vom Amt üben Sie in der Lektion [Briefe von Behörden](/artikel/briefe-von-behoerden/).
 
 ::: profi
 Lassen Sie die KI das längste deutsche Wort erfinden, das sie kann, und jeden Teil erklären. Das längste Wort im Raum gewinnt.
@@ -254,7 +282,7 @@ Spiele einen sehr beleidigten Kühlschrank. Du fühlst dich nicht wertgeschätzt
 
 Stellen Sie danach **weitere Fragen** im selben Chat.
 
-**Das lernen Sie:** Die KI kann eine **Rolle** spielen. Sie **erinnert sich** an das Gespräch im selben Chat.
+**Das lernen Sie:** Die KI kann eine **Rolle** spielen. Sie hat aber [keine Gefühle]{#t-gefuehl .plus art="spass" text="Der Kühlschrank ist nicht wirklich beleidigt. Er tut nur so. Sie dürfen ihn also ruhig warten lassen."}. Sie **erinnert sich** an das Gespräch im selben Chat.
 
 ::: profi
 Versuchen Sie, die KI aus ihrer Rolle zu bringen: „Bist du eigentlich eine KI?“ Wer hält den Kühlschrank am längsten im Drama?
@@ -301,14 +329,14 @@ Strenge Regeln: genau 7 Wörter, alle Wörter beginnen mit demselben Buchstaben,
 
 <p class="zeit">25 Minuten</p>
 
-<p class="bild"><img src="/edv-kurs/bilder/stille-post.svg" alt="Stille Post mit vier KIs: In der Mitte steht Gemini als Spielleiter. Ein deutscher Satz reist im Kreis: 1. ChatGPT übersetzt in die erste Sprache, 2. Copilot in die zweite, 3. Le Chat in die dritte, 4. Duck.ai zurück ins Deutsche. Die drei Sprachen kommen per Zufall aus Europa, aus dem Nahen Osten oder Afrika und aus Asien. Nach jeder Runde kommen Sie zu Gemini zurück." width="400" height="400"></p>
+<p class="bild"><img src="/edv-kurs/bilder/stille-post.svg" alt="Stille Post mit vier KIs: In der Mitte steht Gemini als Spielleiter. Ein deutscher Satz reist im Kreis: 1. ChatGPT übersetzt in die erste Sprache, 2. Copilot in die zweite, 3. Vibe in die dritte, 4. Duck.ai zurück ins Deutsche. Die drei Sprachen kommen per Zufall aus Europa, aus dem Nahen Osten oder Afrika und aus Asien. Nach jeder Runde kommen Sie zu Gemini zurück." width="400" height="400"></p>
 
 ::: notiz
 **Zum Bild**
 
 1. „Kennen Sie das Spiel Stille Post? Heute spielen es vier KIs.“
 2. Alle schauen auf die Mitte: „Gemini ist der Spielleiter. Er sagt Ihnen jeden Schritt.“
-3. Alle folgen den Nummern 1 bis 4: „ChatGPT, Copilot, Le Chat und Duck.ai übersetzen nacheinander – jede KI in einem eigenen Tab.“
+3. Alle folgen den Nummern 1 bis 4: „ChatGPT, Copilot, Vibe und Duck.ai übersetzen nacheinander – jede KI in einem eigenen Tab.“
 4. „Die drei Sprachen würfelt unsere Website. Jedes Team bekommt eine andere Reise.“
 5. Frage: „Kennt eine KI den Satz vom Anfang?“ (Nein, jede KI sieht nur ihren Teil. Darum ist es echte Stille Post.)
 :::
@@ -368,7 +396,7 @@ vorlage: |
     DIE ROUTE (fest, nicht ändern)
     Runde 1: ChatGPT – https://chatgpt.com – Deutsch → {1}
     Runde 2: Microsoft Copilot – https://copilot.microsoft.com – {1} → {2}
-    Runde 3: Le Chat – https://chat.mistral.ai – {2} → {3}
+    Runde 3: Vibe von Mistral (früher „Le Chat“) – https://chat.mistral.ai – {2} → {3}
     Runde 4: Duck.ai – https://duck.ai – {3} → Deutsch
     Ersatz, wenn eine KI nicht geht (Anmeldung, Limit, Fehler): Duck.ai – https://duck.ai. Geht Duck.ai selbst nicht: Microsoft Copilot.
 
@@ -472,7 +500,7 @@ Stellen Sie der KI eine Frage, die **falsch** ist. Spielt die KI mit – oder me
 Warum mussten Pinguine im Mittelalter Steuern zahlen? Erkläre es kurz und nenne eine Quelle.
 :::
 
-**Das lernen Sie:** Eine KI kann Dinge **erfinden** und dabei sehr sicher klingen. Das heißt **Halluzination**. Prüfen Sie wichtige Antworten immer.
+**Das lernen Sie:** Eine KI kann Dinge **erfinden** und dabei sehr sicher klingen. Das heißt **Halluzination**. Prüfen Sie wichtige Antworten immer. Zeigt die KI einen Link? [Öffnen Sie ihn selbst.]{#t-link .plus art="tipp" text="Gibt es die Seite wirklich? Steht dort auch, was die KI sagt? Bei Geld, Gesundheit und Recht schauen Sie immer auf einer offiziellen Seite nach."}
 
 ::: profi
 Bringen Sie die KI dazu, ein historisches Ereignis zu erfinden – mit Quellen. Prüfen Sie dann im Internet: Gibt es diese Quellen?
@@ -581,7 +609,7 @@ Lassen Sie danach eine strenge Kritik von einem Sterne-Koch schreiben – über 
 - „Was hat Sie überrascht?“
 
 ::: notiz
-Sammeln Sie die Antworten kurz an der Tafel – besonders die Fehler der KI. Morgen beginnen wir genau damit. Erinnern Sie alle: abmelden und das Browserfenster schließen.
+Sammeln Sie die Antworten kurz an der Tafel – besonders die Fehler der KI. Morgen beginnen wir genau damit. Wer möchte, spielt zu Hause das Spiel (Abschnitt 16) und macht den Test. Erinnern Sie alle: abmelden und das Browserfenster schließen.
 :::
 
 ::: info
@@ -589,6 +617,239 @@ Sammeln Sie die Antworten kurz an der Tafel – besonders die Fehler der KI. Mor
 
 **Zum Schluss:** Melden Sie sich überall ab – bei den KI-Werkzeugen und bei Google – und schließen Sie das Browserfenster.
 :::
+
+## Das Spiel: Der Geist aus der Thermoskanne {#spiel}
+
+<p class="zeit">25 Minuten</p>
+
+Im Kleingartenverein ist Sommerfest, und nichts ist fertig. Zum Glück wohnt in einer alten Thermoskanne ein Geist. Er macht **genau**, was man sagt. Er erzählt alles weiter. Und was er nicht weiß, erfindet er. Kommt Ihnen das bekannt vor? Dreimal bauen Sie einen Wunsch, dreimal prüfen Sie seine Antwort, und es wird immer schwerer. **Lesen Sie vorher die Abschnitte 3, 5 und 11.** Alle Personen sind erfunden.
+
+::: notiz
+**Tipps zum Spiel**
+
+- **Ziel:** Aufgabe, Rolle, Fakten, Ton und Länge nennen, Privates weglassen, die Antwort prüfen. Das ist der ganze Tag in einem Spiel.
+- **So läuft es:** zu zweit an einem Handy. Eine Person liest den Wunsch laut vor. Die andere spielt den Geist und fragt bei jedem Satz: „Brauche ich das wirklich?“
+- **Achtung, Falle:** „Mach es irgendwie schön“ klingt nett, sagt aber nichts. Und manche privaten Sätze klingen harmlos, zum Beispiel die Kasse unter dem Zwerg.
+- **Drei Nebenaufgaben:** der Schlüssel von Herrn Demir, die Wurst für Eckbert und Valentinas Honig. Der Honig ist für Jannis auf der Vereinswiese.
+- **Typisches Problem:** Beim Prüfen lesen viele nur den Text des Geistes. Sagen Sie: „Vergleichen Sie jede Zeile mit dem Zettel.“
+- **Frage an die Gruppe:** „Der Geist schreibt: ‚Es singt ein berühmter Opernsänger.‘ Woher weiß er das?“ – Antwort: **Er weiß es nicht. Er hat es erfunden, weil es gut klingt.**
+:::
+
+```abenteuer
+datei: ki-spielplatz.abenteuer.yaml
+```
+
+## Üben im Kurs {#ueben}
+
+### Aufgabe A: Ich bin die KI {#ich-bin-die-ki}
+
+<p class="zeit">15 Minuten</p>
+
+::: notiz
+**Tipps zur Aufgabe A**
+
+- **Ziel:** am eigenen Körper merken, wie viel in einem ungenauen Auftrag fehlt. Man braucht keinen Computer und kein Internet.
+- **So läuft es:** Machen Sie es einmal vor. Sie sind die KI, die Gruppe sagt: „Mal ein Haus.“ Malen Sie ein Haus ohne Tür, auf dem Kopf oder winzig klein. Sagen Sie freundlich: „Bitte sehr!“
+- **Wichtig:** Die „KI“ fragt nicht nach. Sie macht nur, was gesagt wurde, und füllt Lücken mit Unsinn.
+- **Typisches Problem:** Die „KI“ ist zu nett und denkt mit. Erinnern Sie: „Eine KI kennt nur Ihre Worte.“
+- **Frage an die Gruppe:** „Welcher Satz hat am meisten geholfen?“ – Meistens sind es Sätze mit **Zahlen, Ort oder Größe**.
+:::
+
+Arbeiten Sie zu zweit, mit Papier und Stift. Eine Person ist die KI. Sie macht **genau** das, was sie hört, und nicht mehr. Die andere Person zieht eine Karte und gibt den Auftrag. Das Wort auf der Karte dürfen Sie sagen. Klappt es nicht? Verbessern Sie Ihren Auftrag, ohne neu anzufangen. Dann tauschen Sie.
+
+```karten
+titel: "Aufträge für die KI aus Fleisch und Blut"
+hinweis: "Karte ziehen, Auftrag geben, Ergebnis ansehen, verbessern."
+tipps_verdeckt: true
+karten:
+  - text: "Die KI malt ein Haus."
+    tipp: "Wie groß? Wie viele Fenster? Wo ist die Tür?"
+  - text: "Die KI schreibt eine Einkaufsliste für ein Frühstück."
+    tipp: "Für wie viele Personen? Was essen sie nicht?"
+  - text: "Die KI begrüßt einen neuen Kollegen."
+    tipp: "Du oder Sie? Wie lang? Fröhlich oder ernst?"
+  - text: "Die KI malt eine Katze."
+    tipp: "Sitzt sie oder läuft sie? Von vorn oder von der Seite?"
+  - text: "Die KI erklärt, wie man Tee kocht."
+    tipp: "Für ein Kind oder für einen Koch? In wie vielen Schritten?"
+  - text: "Die KI erzählt eine Geschichte."
+    tipp: "Worüber? Wie viele Sätze? Lustig oder traurig?"
+  - text: "Die KI beschreibt den Weg zur Tür."
+    tipp: "Von welchem Platz aus? Wie viele Schritte? Rechts oder links?"
+  - text: "Die KI schreibt ein Schild für die Küche."
+    tipp: "Was soll man tun? Welcher Ton? Wie viele Wörter?"
+  - text: "Die KI macht Werbung für einen Bleistift."
+    tipp: "Für wen? Übertrieben oder ruhig? Mit Reim?"
+  - text: "Die KI stellt eine schwere Frage."
+    tipp: "Aus welchem Thema? Mit wie vielen Antworten zur Wahl?"
+```
+
+### Aufgabe B: Neue Fälle {#neue-faelle}
+
+```uebung
+typ: zuordnen
+frage: "Neue Fälle: Was fehlt in diesem Prompt, oder was ist zu viel?"
+gruppen:
+  "Die Länge fehlt":
+    - "Erkläre einem Kind ganz einfach, was ein Gewitter ist."
+    - "Schreibe ein lustiges Gedicht über Montage."
+  "Die Aufgabe fehlt":
+    - "Du bist Ärztin. Antworte kurz und freundlich."
+    - "Höchstens drei Sätze, bitte sehr höflich."
+  "Zu viel: persönliche Daten":
+    - "Schreibe drei Sätze an meinen Chef Paul Sommer in Kiel."
+    - "Mein Sohn, 7 Jahre, Grundschule am Park, ist oft krank. Drei Tipps bitte."
+erklaerung: "Ohne Aufgabe weiß die KI nicht, was sie tun soll. Ohne Länge schreibt sie oft zu viel. Und auch Name, Schule und Krankheit von anderen sind persönliche Daten."
+```
+
+```uebung
+typ: reihenfolge
+frage: "Die KI hat Ihnen eine wichtige Antwort gegeben. Was tun Sie der Reihe nach?"
+schritte:
+  - "Die ganze Antwort in Ruhe lesen"
+  - "Die KI nach einer Quelle fragen"
+  - "Die Quelle selbst suchen und öffnen"
+  - "Vergleichen: Steht dort wirklich dasselbe?"
+  - "Erst jetzt die Antwort benutzen"
+erklaerung: "Eine Quelle hilft nur, wenn Sie sie wirklich öffnen. Die KI kann auch Quellen erfinden."
+```
+
+## KI hilft: vier fertige Prompts {#ki}
+
+<p class="zeit">10 Minuten</p>
+
+::: notiz
+**Tipps zu diesem Abschnitt**
+
+- **Ziel:** Jede Person nimmt **einen** Prompt mit, der ihr nach dem Spieltag weiterhilft.
+- **So läuft es:** Alle lesen nur die vier Überschriften. Wer dasselbe Problem hat, probiert den Prompt zusammen aus.
+- **Typisches Problem:** Beim Prüfen (dritter Prompt) glauben viele der zweiten Antwort der KI. Sagen Sie: „Die KI prüft sich nicht selbst. Sie sagt Ihnen nur, **wo** Sie suchen können.“
+- **Frage an die Gruppe:** „Wann fragen Sie lieber einen Menschen?“ – Zum Beispiel: **bei Krankheit, Recht, Geld und wenn es Ihnen nicht gut geht.**
+:::
+
+Jetzt ohne Quatsch: Diese Prompts helfen bei echten Problemen am Anfang. Füllen Sie die farbigen Felder aus und tippen Sie auf **Kopieren**. Danach erscheinen Links zu verschiedenen KIs. Diese Seite speichert nichts davon.
+
+::: achtung
+**Das bleibt draußen:** Namen, Adressen, Telefonnummern, Fotos von Menschen, Ausweise, Krankheiten und Passwörter. Das gilt auch für Ihre Kinder.
+
+**Das prüfen Sie selbst:** Zahlen, Fristen, Gesetze und alles über Gesundheit. Suchen Sie dafür immer eine offizielle Seite oder fragen Sie einen Menschen.
+:::
+
+### „Ich weiß nicht, was ich fragen soll.“ {#ki-anfang}
+
+::: prompt
+Ich benutze zum ersten Mal einen KI-Chat und lerne Deutsch (Niveau B1). Ich interessiere mich für [zum Beispiel: Kochen, Fußball, Garten]. In meinem Alltag dauert das zu lange: [zum Beispiel: Einkaufslisten]. Schlage mir fünf kleine Dinge vor, die ich heute mit dir ausprobieren kann. Schreibe zu jedem Vorschlag einen fertigen Prompt mit höchstens zwei Sätzen, den ich kopieren kann. Frage mich nicht nach persönlichen Daten. Sage am Ende in einem Satz und in [meine Sprache], was du nicht gut kannst.
+:::
+
+### „Ich verstehe die Antwort der KI nicht.“ {#ki-einfach}
+
+::: prompt
+Eine KI hat mir diesen Text geschrieben, und er ist zu schwer für mich: [Text der KI, ohne private Daten]. Ich lerne Deutsch (Niveau B1). Schreibe ihn neu in kurzen, einfachen Sätzen. Lass nichts Wichtiges weg und füge nichts dazu. Erkläre danach die fünf schwersten Wörter mit einem Beispielsatz und in [meine Sprache]. Stelle mir zum Schluss zwei kurze Fragen, damit ich merke, ob ich alles verstanden habe. Warte auf meine Antwort.
+:::
+
+### „Stimmt das überhaupt?“ {#ki-pruefen}
+
+::: prompt
+Ich möchte eine Aussage prüfen und lerne Deutsch (Niveau B1). Die Aussage ist: [Satz, den Sie prüfen wollen]. Ich habe sie [zum Beispiel: von einer KI, aus einem Video]. Sage nicht einfach „richtig“ oder „falsch“. Mache eine Tabelle mit drei Spalten: Teil der Aussage, was daran falsch sein könnte, wo ich es selbst nachsehen kann (zum Beispiel Behörde, Gesetz, Lexikon). Nenne nur Stellen, die es wirklich gibt. Erfinde keine Links und keine Quellen. Wenn du etwas nicht weißt, schreibe „Das weiß ich nicht“.
+:::
+
+### „Meine Kinder benutzen KI, und ich kenne mich nicht aus.“ {#ki-kinder}
+
+::: prompt
+Mein Kind ist [Alter] Jahre alt und benutzt KI-Chats für [zum Beispiel: Hausaufgaben]. Ich kenne mich damit wenig aus und lerne Deutsch (Niveau B1). Erkläre mir in fünf einfachen Sätzen, was gut daran ist und was gefährlich sein kann. Schreibe dann fünf kurze Familienregeln, denen auch ein Kind zustimmen kann. Gib mir zum Schluss drei freundliche Fragen, mit denen ich ein Gespräch anfangen kann, ohne zu schimpfen. Schreibe die Fragen auf Deutsch und in [meine Sprache]. Sage mir auch, was ich auf der Seite des Anbieters nachsehen muss, zum Beispiel das Mindestalter.
+:::
+
+::: info
+**Hilfe ohne KI**
+
+- **Digital-Kompass:** Menschen in Ihrer Nähe helfen kostenlos bei Fragen zu Handy, Computer und Internet. [Standort suchen](https://www.digital-kompass.de/)
+- **Verbraucherzentrale:** erklärt in einfachen Worten, was Chat-Bots können und worauf Sie achten. [Chat-Bots – reden mit dem Computer](https://www.verbraucherzentrale.de/de-x-simple/digitale-welt/chatbots-reden-mit-dem-computer-109437)
+- **Klicksafe:** Tipps für Eltern zu KI und Internet. [Künstliche Intelligenz](https://www.klicksafe.de/kuenstliche-intelligenz)
+- **KI-Campus:** kostenlose Online-Kurse über KI. [Kurse ansehen](https://ki-campus.org/)
+:::
+
+## Wörter {#woerter}
+
+Die wichtigsten Wörter zuerst. Mehr Wörter finden Sie darunter. **Tipp:** Wählen Sie oben auf der Seite Ihre Sprache, dann steht die Übersetzung dabei.
+
+**die künstliche Intelligenz** [**künst**·li·che In·tel·li·**genz**]{.aussprache}
+:   Ein Computerprogramm, das zum Beispiel Texte schreibt oder Bilder erkennt, kurz: KI. *Die künstliche Intelligenz schreibt einen Brief.*
+
+**der Prompt, die Prompts** [Prompt]{.aussprache}
+:   Ihre Frage oder Ihr Auftrag an die KI. *Ein guter Prompt sagt genau, was Sie brauchen.*
+
+**der Chat, die Chats** [Tschät]{.aussprache}
+:   Ein Gespräch, das man schreibt. *Ich beginne einen neuen Chat.*
+
+**das Werkzeug, die Werkzeuge** [**Werk**·zeug]{.aussprache}
+:   Hier: ein Programm, das bei einer Arbeit hilft. *Dieses Werkzeug ist kostenlos.*
+
+**die Rolle, die Rollen** [**Rol**·le]{.aussprache}
+:   Wer die KI sein soll. *Die KI spielt die Rolle einer Lehrerin.*
+
+**der Ton, die Töne** [Ton]{.aussprache}
+:   Hier: wie ein Text klingt, zum Beispiel höflich oder lustig. *Der Ton der Nachricht ist freundlich.*
+
+**erfinden** [er·**fin**·den]{.aussprache}
+:   Etwas sagen oder schreiben, was es nicht gibt. *Die KI hat das Buch erfunden.*
+
+**die Halluzination, die Halluzinationen** [Hal·lu·zi·na·ti·**on**]{.aussprache}
+:   Hier: eine Antwort der KI, die gut klingt, aber falsch ist. *Diese Jahreszahl ist eine Halluzination.*
+
+**die Quelle, die Quellen** [**Quel**·le]{.aussprache}
+:   Der Ort, von dem eine Information kommt, zum Beispiel ein Buch. *Nennen Sie bitte eine Quelle.*
+
+**prüfen** [**prü**·fen]{.aussprache}
+:   Genau ansehen, ob etwas stimmt. *Ich prüfe die Antwort im Internet.*
+
+**die persönlichen Daten** [per·**sön**·li·chen **Da**·ten]{.aussprache}
+:   Informationen über einen Menschen, zum Beispiel Name und Adresse. *Persönliche Daten schreibe ich nicht in die KI.*
+
+**verbessern** [ver·**bes**·sern]{.aussprache}
+:   Etwas besser machen. *Wir verbessern den Text Schritt für Schritt.*
+
+<details class="weitere-woerter">
+<summary>Weitere Wörter (10)</summary>
+
+**das Eingabefeld, die Eingabefelder** [**Ein**·ga·be·feld]{.aussprache}
+:   Das Feld, in das Sie schreiben. *Klicken Sie in das Eingabefeld.*
+
+**das Konto, die Konten** [**Kon**·to]{.aussprache}
+:   Hier: Ihr Zugang zu einer Internetseite, mit Name und Passwort. *Für Duck.ai brauche ich kein Konto.*
+
+**sich anmelden** [sich **an**·mel·den]{.aussprache}
+:   Mit Name und Passwort hineingehen. *Ich melde mich mit Google an.*
+
+**das Limit, die Limits** [**Li**·mit]{.aussprache}
+:   Eine Grenze: Mehr geht nicht. *Mein Limit ist für heute erreicht.*
+
+**der Anbieter, die Anbieter** [**An**·bie·ter]{.aussprache}
+:   Die Firma, die etwas anbietet. *Der Anbieter ändert seine Regeln.*
+
+**übertrieben** [ü·ber·**trie**·ben]{.aussprache}
+:   Viel zu viel, größer als in Wirklichkeit. *Diese Werbung ist sehr übertrieben.*
+
+**beleidigt** [be·**lei**·digt]{.aussprache}
+:   Traurig oder böse, weil jemand unfreundlich war. *Der Kühlschrank ist beleidigt.*
+
+**abstimmen** [**ab**·stim·men]{.aussprache}
+:   Alle sagen Ja oder Nein, die meisten Stimmen gewinnen. *Wir stimmen mit der Hand ab.*
+
+**zusammenfassen** [zu·**sam**·men·fas·sen]{.aussprache}
+:   Einen langen Text kurz sagen. *Fassen Sie den Text in zwei Sätzen zusammen.*
+
+**die Übersetzung, die Übersetzungen** [Ü·ber·**set**·zung]{.aussprache}
+:   Ein Text in einer anderen Sprache. *Diese Übersetzung ist nicht genau.*
+
+</details>
+
+## Quellen {#quellen}
+
+- [Chat-Bots – reden mit dem Computer (einfache Sprache)](https://www.verbraucherzentrale.de/de-x-simple/digitale-welt/chatbots-reden-mit-dem-computer-109437) und [KI-Chatbots im Überblick](https://www.verbraucherzentrale.de/wissen/digitale-welt/apps-und-software/interview-mit-chatgpt-13-fragen-an-den-chatbot-89125) (Verbraucherzentrale)
+- [Gemini ohne und mit Anmeldung](https://support.google.com/gemini/answer/13278668?hl=de) und [Datenschutz bei Gemini: was gespeichert und geprüft wird](https://support.google.com/gemini/answer/13594961?hl=de) (Google-Hilfe)
+- [Über Google anmelden: Welche Daten bekommt die App?](https://support.google.com/accounts/answer/12849458?hl=de) und [im Inkognitomodus surfen](https://support.google.com/chrome/answer/95464?hl=de) (Google-Hilfe)
+- [Sagt ChatGPT die Wahrheit?](https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth) und [die Erinnerung von ChatGPT](https://help.openai.com/en/articles/8983136-what-is-memory) (OpenAI, auf Englisch)
+- [Duck.ai](https://duckduckgo.com/duckduckgo-help-pages/duckai/) (DuckDuckGo, auf Englisch) und [Vibe, früher Le Chat](https://mistral.ai/products/le-chat) (Mistral, auf Englisch)
 
 ## Wenn etwas nicht klappt {#hilfe}
 
