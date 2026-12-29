@@ -72,7 +72,7 @@ Wichtig: Im Kurs werden **keine echten Unterlagen** hochgeladen. Wir üben mit d
 - **An:** die E-Mail-Adresse aus der Stellenanzeige. Kopieren Sie sie, dann gibt es keinen Tippfehler. Das Zeichen [**@**]{#t-at .plus art="wissen" text="Man spricht es „ät“. Viele Menschen in Deutschland sagen auch „Klammeraffe“. Sie finden es auf der Tastatur mit Alt Gr + Q."} muss dabei sein.
 - **Betreff:** „Bewerbung als …“ und die Kennziffer der Stelle, wenn es eine gibt.
 - **Text:** eine Anrede mit Namen, 3 bis 5 kurze Sätze, ein Gruß und Ihre Kontaktdaten: Name, Telefonnummer und Adresse. Das ausführliche Anschreiben steckt im PDF. Wie Sie gute eigene Sätze dafür finden, steht in der Lektion [Bewerbung auf Knopfdruck](/edv-kurs/bewerbung-auf-knopfdruck/#eigener-text).
-- **Anhang:** **ein** PDF mit Anschreiben, [Lebenslauf](/artikel/lebenslauf/) und Zeugnissen, höchstens **5 MB** groß.
+- **Anhang:** **ein** PDF mit Anschreiben, [Lebenslauf](/artikel/lebenslauf/) und Zeugnissen, höchstens **5 MB** groß. Wie Sie einen Assistenten bauen, der aus Ihrem Profil Entwürfe für E-Mail und Anschreiben macht, zeigt die Lektion [Lebenslauf verbessern](/artikel/lebenslauf-verbessern/#assistent).
 - **Ihre Absender-Adresse:** am besten [Vorname.Nachname@…]{#t-name .plus art="tipp" text="Ihr Name ist schon vergeben? Versuchen Sie einen Punkt, den Nachnamen zuerst oder den Beruf dahinter. Ihr Geburtsjahr brauchen Sie nicht: Das geht die Firma am Anfang nichts an."} – keine Spitznamen.
 
 ::: info

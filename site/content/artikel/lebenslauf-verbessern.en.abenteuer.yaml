@@ -1,0 +1,345 @@
+# English version of lebenslauf-verbessern.abenteuer.yaml: same places, people and points, only the texts are English. Change both together.
+# All people, firms and powers are invented.
+titel: "Heroes in Plain Clothes"
+einleitung: "There have been no villains in Blitzhausen for a year. The last one teaches yoga now. That is bad for the superheroes: they are out of work. Luckily there is Zwirn’s tailor’s shop. It makes suits to measure and CVs to measure. Today it is very busy. And you have the tape measure."
+ende:
+  titel: "Blitzhausen goes back to work. Some of it flies."
+  ort: "in Blitzhausen"
+  alle: "You have discovered everything. Your superpower is looking closely."
+  spaeter: "Three months later …"
+  epilog:
+    - {szene: trude, gut: "Trude Sturm delivers parcels, even to the tenth floor. She rings at the window. The customers have almost got used to it.", sonst: "Trude Sturm said in the interview that she is the best in the world. Now her boss asks every day if the world was on time, too."}
+    - {szene: igor, gut: "Igor works in the warehouse. Nobody has ever seen him, but everyone knows: when the pallet floats, he is there.", sonst: "Igor found a job. Sadly, nobody noticed him on the first day. He says the canteen food is good."}
+    - {szene: lawinia, gut: "Lawinia Firn now runs the cold kitchen. Her potato salad is famous. So is her gap: everyone wants to hear the story of the glacier.", sonst: "Lawinia Firn called her two years in the glacier “wellness” in her CV. Now she gets letters from hotels."}
+    - {szene: textomat, gut: "The Textomat only writes drafts now. Under each one it says: “Please check. I was not there.”", sonst: "The Textomat wrote to a hundred companies that it loves them all. Eleven have answered. It is complicated."}
+    - {aufgaben: 3, gut: "Bao has put the thimble on a chain. He is sewing his first cape. It is for the pigeon.", sonst: "Bao is still looking for his thimble. Until he finds it, he sews with a bicycle helmet on his finger."}
+stufen:
+  - {ab: 0, name: "Button Finder", text: "Every beginning is sewn a little crooked. Read sections 2 to 5 again and play another round."}
+  - {ab: 7, name: "Journeyman Tailor", text: "Your seams already hold. Watch the signal words even more, and look for proof that one can check."}
+  - {ab: 12, name: "Master Tailor", text: "You find honest proof for every must. Now it is the turn of your own CV."}
+  - {ab: 16, name: "Superpower: Made to Measure", text: "You read adverts faster than Trude flies. Blitzhausen is sewing you a cape. With pockets!"}
+helden:
+  - {name: "Ophelia Brandt", vorname: "Ophelia", anrede: "Ms Brandt", aussehen: {haut: "#f1c6a8", haar: "#9a3412", frisur: dutt, hemd: "#0f766e", hose: "#1f2937"}}
+  - {name: "Cem Aksoy", vorname: "Cem", anrede: "Mr Aksoy", aussehen: {haut: "#dba67c", haar: "#2b1f1a", frisur: kurz, brille: true, hemd: "#b45309", hose: "#1e3a5f"}}
+  - {name: "Wanjiku Maina", vorname: "Wanjiku", anrede: "Ms Maina", aussehen: {haut: "#6b4327", haar: "#17131c", frisur: locken, hemd: "#7c3aed", hose: "#374151"}}
+  - {name: "Radu Popescu", vorname: "Radu", anrede: "Mr Popescu", aussehen: {haut: "#efc3a0", haar: "#6b7280", frisur: glatze, bart: true, hemd: "#2563eb", hose: "#44403c"}}
+team:
+  trude: {name: "Trude Sturm", rolle: "can fly, was “The Gust” for years", aussehen: {haut: "#f3cdb4", haar: "#d8a441", frisur: lang, hemd: "#1d4ed8", hose: "#1f2937", umhang: "#d92d20", maske: "#1f3f8f"}}
+  igor: {name: "Igor", rolle: "invisible, luckily wearing clothes today", aussehen: {haut: "#bcd3e6", haar: "#a5c0d8", frisur: kurz, hemd: "#15803d", hose: "#334155", umhang: "#ffd34d"}}
+  lawinia: {name: "Lawinia Firn", rolle: "can make ice, strawberry ice cream too", aussehen: {haut: "#e8d3cf", haar: "#e6eef7", frisur: dutt, hemd: "#0891b2", hose: "#1e3a5f", umhang: "#8fd0ff", maske: "#164e63"}}
+orte:
+  atelier:
+    titel: "Zwirn’s Tailor’s Shop"
+    wann: "8:30, pins everywhere"
+    start: [8, 9]
+    farben: {wand: "#a8576f", mauer: "#4a2433", boden: "#c99a68"}
+    karte:
+      - "##################"
+      - "#WFWWWFWUWFWWWFWN#"
+      - "#ЦЦЦЦ......RRRR..#"
+      - "#................#"
+      - "#..............Б.#"
+      - "#.Б...tttt.......#"
+      - "#.....SSSS.....Б.#"
+      - "#................#"
+      - "#.Б............P.#"
+      - "#................#"
+      - "########D#########"
+  strasse:
+    titel: "Hero Lane"
+    wann: "11:00, no traffic in the sky"
+    jahreszeit: fruehling
+    start: [1, 7]
+    farben: {fassade: "#d8a48f"}
+    tiere:
+      - {art: katze, von: [11, 8], bis: [17, 8], name: "A cat", text: "She often sits in trees. In the past a hero came. Today she climbs down by herself and is very proud."}
+    karte:
+      - "XXXXXXXXXXXXXXXXXXXX"
+      - "EfEfEdEfEEEfEdEfEfEE"
+      - "EEEEEdEEEEEEEdEEEEEE"
+      - "pppppppppppppppppppp"
+      - "pLpppppppLppppppppLp"
+      - "pppppppppppppppppppp"
+      - "gggAggggggggggAggggg"
+      - "hhhhhhhhhhhhhhhhhhhh"
+      - "gggggiggggggggggiggg"
+      - "gAggggggAgggggggggAg"
+  kantine:
+    titel: "The Old Heroes’ Canteen"
+    wann: "13:00, today there is soup for the strong"
+    start: [8, 8]
+    farben: {wand: "#6fa8b8", mauer: "#2f4a57", boden: "#b8c6cc"}
+    karte:
+      - "##################"
+      - "#WWFWWUWWWWFWWNWW#"
+      - "#KKKKQ....cccc..V#"
+      - "#................#"
+      - "#................#"
+      - "#..tt.......tt...#"
+      - "#..SS.......SS...#"
+      - "#................#"
+      - "#.P............O.#"
+      - "########D#########"
+  dach:
+    titel: "The Roof of the Heroes’ Headquarters"
+    wann: "18:00, last appointment"
+    licht: abend
+    start: [2, 7]
+    farben: {boden: "#8a8194", fassade: "#6a6078"}
+    karte:
+      - "88888888888888888888"
+      - "88888888888888888888"
+      - "zzzzzzzzzzzzzzzzzzzz"
+      - "______________Ж_____"
+      - "____________________"
+      - "_L_____P_____P____L_"
+      - "____________________"
+      - "____________________"
+      - "_____Ц___________Y__"
+      - "zzzzzzzzzzzzzzzzzzzz"
+personen:
+  - {id: rosalie, name: "Rosalie Zwirn", rolle: "master tailor", ort: atelier, steht: [8, 4], treff: [9, 4], blick: rechts, aussehen: {haut: "#eec3a3", haar: "#c9ccd4", frisur: dutt, brille: true, hemd: "#be185d", hose: "#3b2f4a"}, nebenbei: ["“A good CV is like a good pair of trousers,” says Rosalie. “It fits, and nothing slips.”", "“I have sewn 1,000 capes,” says Rosalie. “None of them had pockets. Heroes never think of pockets.”"]}
+  - {id: bao, name: "Bao", rolle: "apprentice, first year", ort: atelier, steht: [4, 8], treff: [5, 8], blick: rechts, aussehen: {haut: "#efc79f", haar: "#1b1720", frisur: kurz, hemd: "#ffd34d", hose: "#1f4e79"}, nebenbei: ["“My superpower is finding threads,” says Bao. “There is always one on my trousers.”", "“Yesterday I sewed myself to a curtain,” says Bao. “It was a quiet day.”"]}
+  - {id: trude, name: "Trude Sturm", rolle: "can fly, was “The Gust” for years", ort: atelier, steht: [13, 5], treff: [12, 5], blick: links, aussehen: {haut: "#f3cdb4", haar: "#d8a441", frisur: lang, hemd: "#1d4ed8", hose: "#1f2937", umhang: "#d92d20", maske: "#1f3f8f"}, nebenbei: ["“Flying is lovely,” says Trude. “It’s just the flies. Always the flies.”", "“I used to stop trains,” says Trude. “Now I hold doors open. People say thank you more often.”"]}
+  - {id: kolossal, name: "Captain Kolossal", rolle: "strong, and says so", ort: strasse, steht: [4, 5], treff: [5, 5], blick: rechts, aussehen: {haut: "#d9a47c", haar: "#2b1f1a", frisur: kurz, bart: true, hemd: "#ffd34d", hose: "#b3261e", umhang: "#7c3aed", maske: "#5b21b6"}, nebenbei: ["“I invented the sun,” says Captain Kolossal. Then he thinks. “Almost.”", "“Do you know how many sit-ups I do?” asks Captain Kolossal. “One. But what a sit-up!”"]}
+  - {id: mette, name: "Mette Sørensen", rolle: "paints signs", ort: strasse, steht: [10, 5], treff: [9, 5], blick: links, aussehen: {haut: "#f6d5bb", haar: "#b45309", frisur: lang, hemd: "#ffffff", hose: "#0f766e"}, nebenbei: ["“There is a letter missing on this sign,” says Mette. “I won’t say which one. I am looking for it, too.”", "“Red means stop, green means go,” says Mette. “And pink means I only had pink left.”"]}
+  - {id: igor, name: "Igor", rolle: "invisible, luckily wearing clothes today", ort: strasse, steht: [16, 5], treff: [15, 5], blick: links, aussehen: {haut: "#bcd3e6", haar: "#a5c0d8", frisur: kurz, hemd: "#15803d", hose: "#334155"}, nebenbei: ["“I have been standing here for 20 minutes,” says Igor. “Three people have mistaken me for their umbrella.”", "“Nobody wants to play hide-and-seek with me any more,” says Igor sadly."]}
+  - {id: specht, name: "Holger Specht", rolle: "caretaker, was “The Knocker”", ort: kantine, steht: [4, 4], treff: [5, 4], blick: rechts, aussehen: {haut: "#efc6a4", haar: "#8b929e", frisur: glatze, bart: true, hemd: "#64748b", hose: "#1f2937"}, nebenbei: ["“I used to walk through walls,” says Mr Specht. “Now I repair them.”", "“Doors are a great invention,” says Mr Specht. “It’s just that nobody told me.”"]}
+  - {id: lawinia, name: "Lawinia Firn", rolle: "can make ice, strawberry ice cream too", ort: kantine, steht: [12, 4], treff: [11, 4], blick: links, aussehen: {haut: "#e8d3cf", haar: "#e6eef7", frisur: dutt, hemd: "#0891b2", hose: "#1e3a5f", umhang: "#8fd0ff", maske: "#164e63"}, nebenbei: ["“I’m warm,” says Lawinia. It is 9 degrees.", "“My soup always gets cold,” says Lawinia. “I only have to look at it.”"]}
+  - {id: textomat, name: "The Textomat", rolle: "writes everything, very fast", ort: dach, steht: [7, 4], treff: [6, 4], blick: links, aussehen: {wesen: roboter}, nebenbei: ["“I am enthusiastic, dynamic and solution-oriented,” says the Textomat. “Please do not ask me what that means.”", "“I have written 412 texts today,” says the Textomat. “It was the same one 412 times.”"]}
+  - {id: adjoa, name: "Adjoa Blitz", rolle: "director, always has a stopwatch", ort: dach, steht: [15, 5], treff: [14, 6], blick: links, aussehen: {haut: "#7a4a2e", haar: "#1b1720", frisur: kurz, brille: true, hemd: "#f4f4f8", hose: "#7f1d1d"}, nebenbei: ["“I used to be the fastest woman in town,” says Ms Blitz. “Now I read applications. It is almost the same.”", "“My lunch takes four seconds,” says Ms Blitz. “The chewing is the problem.”"]}
+nebenaufgaben:
+  - id: fingerhut
+    von: bao
+    titel: "Bao’s thimble"
+    bitte: "“My thimble is gone!” cries Bao. “Without it, the needle sews me. Will you help me look?”"
+    wartet: "“It is small and round and shiny,” says Bao. “Maybe it rolled over to the fabrics. It likes fabrics.”"
+    ding: "A shiny thimble"
+    bild: helm
+    bei: [13, 3]
+    fund: "Something small and shiny is lying in front of the shelf. It looks like a helmet for a mouse. It is the thimble. Take it to Bao."
+    dank: "“My finger is saved!” cries Bao. “You are a hero. Capes are on special offer.”"
+  - id: broetchen
+    von: specht
+    titel: "The lost sandwich"
+    bitte: "“Somebody took my sandwich,” says Mr Specht. “With sausage. It was the best thing about today. The day did not have much yet.”"
+    wartet: "“I was last over by the parcels,” says Mr Specht. “It smells of sausage there, but everything here smells of sausage.”"
+    ding: "A sausage sandwich"
+    bild: wurst
+    bei: [14, 8]
+    fund: "There is a sandwich next to the parcels. On the paper it says: “Property of H. S. Off limits, also for invisible people.” Take it to Mr Specht."
+    dank: "“Thank you,” says Mr Specht with his mouth full. “If you ever need to get through a wall: I have the key.”"
+  - id: brief
+    von: mette
+    an: adjoa
+    titel: "Post for the roof"
+    bitte: "“This letter has to go up to the roof, to Ms Blitz,” says Mette. “In the past somebody just flew up. Could you take it with you? The lift works, too.”"
+    wartet: "“Ms Blitz is on the roof of the heroes’ headquarters in the evening,” says Mette. “You will know her by the stopwatch.”"
+    ding: "A letter for Ms Blitz"
+    bild: brief
+    dank: "Ms Blitz opens the letter, reads it and folds it up. “Two seconds,” she says. “Lovely letter.”"
+entdeckungen:
+  - {ort: atelier, bei: [2, 2], name: "The rail with the costumes", text: "There is a note on one of the capes: “Please do not put in the washing machine. It fights back.”"}
+  - {ort: atelier, bei: [2, 5], name: "A tailor’s dummy", text: "It is wearing half a suit. The sign says: “For a hero who only fights from the right.”"}
+  - {ort: atelier, bei: [16, 1], name: "The board", text: "There is an advert on it: “Villain wanted, part-time. Own moustache an advantage.”"}
+  - {ort: strasse, bei: [14, 6], name: "A tree", text: "A small sign hangs in the tree: “Cat rescue closed today.” The cat reads it every day."}
+  - {ort: strasse, bei: [13, 2], name: "An old door", text: "This was the heroes’ secret hideout. The doorbell says: “Secret hideout”."}
+  - {ort: kantine, bei: [16, 2], name: "The vending machine", text: "It sells courage in cans. It is lemonade. It helps anyway."}
+  - {ort: kantine, bei: [14, 1], name: "The menu", text: "“Monday: power soup. Tuesday: power soup. Wednesday: the cook has no power left.”"}
+  - {ort: dach, bei: [14, 3], name: "The aerial", text: "Emergency calls used to arrive here. Now people only ask if the heroes also help with moving house."}
+  - {ort: dach, bei: [17, 8], name: "The pile of paper", text: "These are 300 applications. 200 of them say: “I am a team player.” They all fight alone."}
+szenen:
+  - id: erfolg
+    bei: rosalie
+    uhr: "8:30"
+    auftrag: "Rosalie Zwirn is standing between dummies and fabrics in her tailor’s shop. She has pins in her mouth. Go to her."
+    text: "“Mmpf,” says Rosalie and takes out the pins. “You are the temp? Good. First a test. This hero writes: ‘Was responsible for rescues.’ Which line fits better?”"
+    antworten:
+      - {punkte: 2, text: "“About 30 rescues a year, mostly on site in under 10 minutes.”", wirkung: "Rosalie measures the sentence with her tape. “It fits,” she says. “What, how much, and what came of it. You may stay.”"}
+      - {punkte: 1, text: "“Rescued many people.”", wirkung: "“Better,” says Rosalie. “But for my grandma, many means three. Count again!”"}
+      - {punkte: 0, text: "“Was very responsibly in charge of all kinds of rescues.”", wirkung: "Rosalie pulls at the sentence. It gets longer and longer and then tears in the middle. “Too much fabric, nothing in it,” she says."}
+    tipp: "Three questions help: What? How much? And then? Read section 2."
+    merke: "A duty says what you were supposed to do. An achievement shows what you got done."
+    satz: "I packed around 90 orders per shift."
+  - id: trude
+    bei: trude
+    uhr: "9:15"
+    auftrag: "Next to the door a woman is floating ten centimetres above the floor. This is Trude Sturm. Talk to her."
+    text: "“I want to deliver parcels,” says Trude. “I can do that! But my CV only says ‘Flew’. Can you change that?”"
+    art: schneidern
+    kulisse: atelier
+    wer: trude
+    stelle: "Parcel courier (m/f/d) at Rasch & Söhne"
+    auftakt: "Trude has brought an advert. First read what the company really wants. Then sew an honest proof onto every demand."
+    bitte: "“Here is the advert. I only read ‘holiday’,” says Trude. “After that I was too excited.”"
+    zeilen:
+      - {text: "Driving licence class B required (erforderlich).", art: muss, grund: "“Required” means: it does not work without it."}
+      - {text: "Experience in delivery is an advantage (von Vorteil).", art: kann, grund: "“An advantage” is a plus, not a must."}
+      - {text: "You have (Sie haben) good local knowledge of Blitzhausen.", art: muss, grund: "“You have …” describes what the company expects."}
+      - {text: "We offer (Wir bieten) 30 days of holiday.", art: angebot, grund: "Trude gets this. It does not belong in the CV."}
+      - {text: "German at least (mindestens) A2.", art: muss, grund: "“At least” names the lower limit."}
+    teile:
+      - wunsch: "Driving licence class B. Trude has had it since 2015 and rarely uses it."
+        wege: ["Driving licence class B since 2015, no accidents.", "I don’t need a driving licence, I can fly.", "Driving licence available, somewhere."]
+        darum: "The class and the year answer the company’s question. “No accidents” is the proof."
+      - wunsch: "Local knowledge. Trude was above the city every day for twelve years."
+        wege: ["12 years of missions in all 9 districts of Blitzhausen.", "Know really every street in the world.", "Good local knowledge."]
+        darum: "One can picture years and districts. Everyone copies “good local knowledge”, and nobody believes the whole world."
+      - wunsch: "Experience in delivery. Trude has never brought parcels. But she has flown medicine to hospitals."
+        wege: ["Delivered around 200 urgent medicines to hospitals, all on time.", "10 years of experience as a parcel courier.", "Unfortunately no experience in delivery."]
+        darum: "It is not the same, but almost. Show what is similar. Inventing years is never all right, and “unfortunately” makes you smaller than you are."
+    fertig: "Trude looks into the mirror and rises a metre with joy. “That’s me!” she cries. Rosalie throws her a thread and pulls her down again."
+    frage: "Trude is standing there in her new suit. What does it look like?"
+    wirkung:
+      - "The suit has three sleeves. “Interesting,” says Trude politely. “One of them must be for the parcels.”"
+      - "The suit fits, only one button is missing. “Bao swallowed it,” says Rosalie. “He says no.”"
+      - "The suit fits like a glove. Trude flies once around the lamp. Rosalie has added extra pockets."
+    tipp: "Look for the signal word: required, at least, an advantage. Read section 4."
+    merke: "Every must needs proof. If something is missing, show what similar things you have done."
+    satz: "I have not done that yet, but something similar."
+  - id: kolossal
+    bei: kolossal
+    uhr: "11:00"
+    auftrag: "Outside in Hero Lane, Captain Kolossal is showing off his muscles. He is showing them to a street lamp. Go to him."
+    text: "“I’m applying to a furniture store,” says the Captain. “I once helped out there for two weeks. I’ll write: ‘Managed the furniture store.’ Sounds good, doesn’t it?”"
+    antworten:
+      - {punkte: 2, text: "Better write: “2 weeks as a temp, carried around 60 wardrobes.”", wirkung: "The Captain counts on his fingers. “60 wardrobes!” he whispers. “That really is a lot. So why am I making things up?”"}
+      - {punkte: 1, text: "Write nothing about it. Two weeks are too short.", wirkung: "“Hm,” says the Captain. “But it was 60 wardrobes.” The street lamp nods. Maybe it was the wind."}
+      - {punkte: 0, text: "Yes. Everyone exaggerates a little.", wirkung: "In the interview the boss asks: “How many people were in your team?” The Captain turns red. So does his mask."}
+    tipp: "Can you explain it in an interview? Then it may go in. Read section 2, “Strong words”."
+    merke: "Take the exact word, not the biggest one. Somebody will ask in the interview."
+    satz: "I am happy to explain that in more detail."
+  - id: signal
+    bei: mette
+    uhr: "11:30"
+    auftrag: "Mette is standing in front of a light board with a brush. The board is dark. Go to her."
+    text: "“The job board is broken,” says Mette. “All the adverts are mixed up. Which signal word goes with which meaning? Connect the cables, then it will light up again.”"
+    art: verbinden
+    frage: "What does the word in the advert mean? Connect the cables."
+    fertig: "The board lights up! At the top it now says: “Hero wanted. But one who also sweeps.”"
+    paare:
+      - ["zwingend erforderlich", "It does not work without it."]
+      - ["idealerweise", "That would be nice."]
+      - ["mindestens B1", "Less is not enough."]
+      - ["Sie erhalten", "This is what you get."]
+      - ["Bereitschaft zu", "You say yes to it."]
+    wirkung:
+      - "The board shows only one word: “Ouch”. Mette paints it pink at once."
+      - "Almost everything lights up. One cable is humming a song. It is not a good song."
+      - "The whole lane is bright. Three heroes find a job at once. One of them is a gardener, his superpower is patience."
+    tipp: "Must: erforderlich, mindestens, zwingend. Nice to have: idealerweise, von Vorteil. Read the small table in section 4."
+    merke: "A single word decides: erforderlich is a must, idealerweise is nice to have."
+    satz: "Is that a requirement or a wish?"
+  - id: igor
+    bei: igor
+    uhr: "12:00"
+    auftrag: "At the end of the lane a green shirt with trousers is floating. This is Igor. Talk to the shirt."
+    text: "“Somebody sees me at last,” says Igor. “I want to work in a warehouse. My advert is mean: there isn’t a clear word everywhere. Can you do it?”"
+    art: schneidern
+    kulisse: stadt
+    wer: igor
+    stelle: "Warehouse worker (m/f/d) at Kistenkönig"
+    auftakt: "This advert is harder. Sometimes the signal word is missing, and sometimes a wish stands where you expect a must. Read closely."
+    bitte: "“I have read the advert three times,” says Igor. “It did not even look at me.”"
+    zeilen:
+      - {text: "Willing to work shifts.", art: muss, grund: "No signal word? Then treat it like a must."}
+      - {text: "A forklift licence is welcome (gern gesehen).", art: kann, grund: "“Welcome” means: nice, but not necessary."}
+      - {text: "You will work in a team that sticks together.", art: angebot, grund: "It sounds like a demand, but it is advertising for the company."}
+      - {text: "We take careful order picking for granted (setzen wir voraus).", art: muss, grund: "“Setzen wir voraus” is a strong must."}
+      - {text: "Desirable (wünschenswert): experience with a hand scanner.", art: kann, grund: "“Desirable” is a wish."}
+      - {text: "Extra pay for night shifts.", art: angebot, grund: "The company pays this to Igor."}
+    teile:
+      - wunsch: "Willing to work shifts. Igor was a night guard at a museum, alternating with early shifts."
+        wege: ["3 years of alternating early and night shifts, never absent.", "Shifts are no problem.", "As a rule, I never sleep."]
+        darum: "Three years of changing shifts are proof. “No problem” is only a promise. And somebody who never sleeps frightens the company."
+      - wunsch: "Careful order picking. At the museum, Igor fetched pictures for exhibitions from the archive, working from long lists."
+        wege: ["Picked up to 40 objects a day from a list, never mixed up a single one.", "Fetched things from the archive.", "Careful, exact, reliable, tidy."]
+        darum: "Here is the word from the advert, and the proof stands next to it. Four nice words without an example prove nothing."
+      - wunsch: "Hand scanner, desirable. Igor used one for a day."
+        wege: ["Hand scanner: basic knowledge, quick to train.", "Hand scanner: expert.", "Unfortunately I have hardly any experience with hand scanners."]
+        darum: "“Basic knowledge” is honest and still sounds good. After “expert”, somebody will hand him the scanner on his first day."
+    fertig: "The suit stands upright and turns in front of the shop window. “People can see me!” cries Igor. A woman gets a fright. Then she claps."
+    frage: "Igor tries on the suit. What do you see?"
+    wirkung:
+      - "You have sewn the suit onto the umbrella. Igor is standing next to it. “That happens to me a lot,” he says."
+      - "The suit is good. Only the collar is at the back. Or at the front. With Igor one never quite knows."
+      - "The suit is perfect. Igor waves. For the first time in years, somebody waves back."
+    tipp: "“Setzen wir voraus” is a must, “gern gesehen” is nice to have. A team is an offer. Read sections 4 and 5."
+    merke: "Use the word from the advert and put the proof right next to it."
+    satz: "I have basic knowledge and I learn fast."
+  - id: luecke
+    bei: lawinia
+    uhr: "13:00"
+    auftrag: "In the canteen it is very cold at one of the tables. Lawinia Firn is standing there. Go to her."
+    text: "“I was frozen in a glacier for two years,” says Lawinia quietly. “An accident at work. I have been thawed out since March. But there is a hole in my CV. What should I do?”"
+    antworten:
+      - {punkte: 2, text: "One short line: what it was, and what you can do again now.", wirkung: "Lawinia breathes out. A small snowflake falls on the table. “Only one line,” she says. “I can manage that.”"}
+      - {punkte: 1, text: "Write nothing and explain everything in the interview.", wirkung: "“And what if nobody invites me because there is a hole?” asks Lawinia. Good question. It gets a little colder."}
+      - {punkte: 0, text: "Just make the old job two years longer.", wirkung: "The whole table freezes. “And then somebody calls them,” says Lawinia. Her soup is an ice lolly now."}
+    tipp: "Short, honest, calm. And then show what is true today. Read section 3."
+    merke: "A gap needs one honest line, no apology and no false date."
+    satz: "That is over, and I am fully fit for work again."
+  - id: lawinia
+    bei: lawinia
+    uhr: "13:30"
+    auftrag: "Rosalie has sent the tape measure after you. Lawinia wants her fitting now. Talk to her once more."
+    text: "“I want to work in the cold kitchen,” says Lawinia. “Salads, platters, desserts. But who will take a cook out of the ice?” This will be your hardest fitting."
+    art: schneidern
+    kulisse: kueche
+    wer: lawinia
+    stelle: "Cook for the cold kitchen (m/f/d), Hotel Morgenrot"
+    auftakt: "Three demands, one wish and a gap. And careful: in this advert, some offers sound like demands."
+    bitte: "“Please don’t come too close,” says Lawinia. “At the last fitting the tape measure snapped.”"
+    zeilen:
+      - {text: "Completed training as a cook or several years of experience.", art: muss, grund: "The word “or” is important: one of the two is enough."}
+      - {text: "You will grow with us.", art: angebot, grund: "The company promises something. Nobody is measuring Lawinia."}
+      - {text: "Knowledge of hygiene (HACCP) is indispensable (unerlässlich).", art: muss, grund: "“Indispensable” means: it does not work without it."}
+      - {text: "Knowledge of English is a plus.", art: kann, grund: "“A plus” is nice to have."}
+      - {text: "Work at weekends, too.", art: muss, grund: "No signal word, so treat it like a must. If you can never work at weekends, you do not fit."}
+      - {text: "Free meals on duty.", art: angebot, grund: "Lawinia may eat for free. Nice, but not a topic for the CV."}
+    teile:
+      - wunsch: "Training or experience. Lawinia has no training. She cooked in the heroes’ canteen for eight years."
+        wege: ["8 years in a canteen kitchen: 120 meals a day, cold platters for up to 300 guests.", "Trained as a cook (almost).", "Helped in the kitchen for 8 years."]
+        darum: "The advert says “or”. Eight years with amounts meet the must completely. “Almost” is not training, and “helped” makes eight years small."
+      - wunsch: "Hygiene. Lawinia did a new training course in May."
+        wege: ["Hygiene training to HACCP standard, 05/2026.", "Everything is clean where I work.", "HACCP, HACCP, HACCP."]
+        darum: "One can check the name of the course and the date. Writing a keyword three times does not help."
+      - wunsch: "The gap: March 2024 to March 2026 in the glacier. An accident at work, fully recovered."
+        wege: ["03/2024 – 03/2026: break after an accident, fully recovered, hygiene training since then.", "2024 – 2026: unfortunately lost two years, I am sorry.", "2024 – 2026: private reasons, please do not ask."]
+        darum: "What it was, that it is over, and what she has done since then. The company does not need to know more. Nobody needs an apology."
+      - wunsch: "The profile at the very top. What does the boss read first?"
+        wege: ["Cook for cold dishes, 8 years of experience, up to 300 guests, available now.", "Motivated, dynamic team player with passion.", "Looking for a company that will give me a chance."]
+        darum: "Job, experience, biggest proof, starting date. The other two could be about anyone, and the last one only begs."
+    fertig: "Lawinia sees her reflection in the big pot. She smiles. The icicles on the ceiling melt. Mr Specht fetches a bucket and cries a little. He says it is the onion."
+    frage: "The suit is finished. Lawinia puts it on."
+    wirkung:
+      - "The suit froze at once. You can stand it in a corner. “Practical,” says Lawinia bravely. “It doesn’t need a hanger.”"
+      - "The suit fits well. You can still see the gap, on the left sleeve. Rosalie sews a star over it."
+      - "The suit sparkles a little. The hotel calls on the same day. Lawinia answers the phone. It freezes only for a moment."
+    tipp: "Watch out for “or”, for “indispensable” and for the calm line about the gap. Read sections 3, 4 and 6."
+    merke: "A gap stands next to eight strong years. Show the years first."
+    satz: "I have eight years of experience in the kitchen."
+  - id: textomat
+    bei: textomat
+    uhr: "18:00"
+    auftrag: "A robot is blinking on the roof. It prints one sheet after the other. Go to it before the wind does."
+    text: "“Good day! I am the Textomat!” cries the robot. “I will write your cover letter in one second and send it to a hundred companies at once. It begins like this: ‘With great enthusiasm …’ Agreed?”"
+    antworten:
+      - {punkte: 2, text: "Only a draft, please. I will give you my profile and check everything.", wirkung: "The Textomat goes quiet. “A profile?” it asks. “With real things in it? Nobody has ever given me that.” It prints a good sheet."}
+      - {punkte: 1, text: "I would rather write everything alone. AI is too dangerous for me.", wirkung: "“That is possible, of course,” says the Textomat sadly. “But I would at least have found the commas.”"}
+      - {punkte: 0, text: "Great! Send it to a hundred companies.", wirkung: "It goes ping, a hundred times. In a hundred offices it now says: “Dear [name here]”. The first rejection arrives after four seconds."}
+    tipp: "The AI drafts. You bring the proof, check it and send it yourself. Read sections 9 and 10."
+    merke: "An AI was not there. It can only get real examples from you."
+    satz: "This is a draft. I will still check it."
+  - id: sekunden
+    bei: adjoa
+    uhr: "18:30"
+    auftrag: "At the edge of the roof stands Director Adjoa Blitz with a stopwatch. There are 300 applications in front of her. Go to her. Now it is about your own CV."
+    text: "“You have dressed half the city today,” says Ms Blitz. “I need someone like you. But I read fast.” She presses the stopwatch. “What stands at the very top of your page 1?”"
+    antworten:
+      - {punkte: 2, text: "Three lines: my job and my strongest proof, matching your advert.", wirkung: "Click. “Nine seconds,” says Ms Blitz, “and I know everything important. When can you start?” Trude flies past and cheers."}
+      - {punkte: 1, text: "My contact details and then all my jobs, the latest one first.", wirkung: "“Tidy,” says Ms Blitz. “But why you? I had to look for that myself.” She does not like looking."}
+      - {punkte: 0, text: "My primary school and my hobbies. That is more personal.", wirkung: "Click. “43 seconds,” says Ms Blitz. “Now I know that you like swimming. Are we looking for a fish?”"}
+    tipp: "The most important thing has to stand at the top: a profile that fits the job. Read sections 1 and 6."
+    merke: "The first seconds belong to the top third of page 1. That is where your strongest proof stands."
+    satz: "What fits your job especially well: I have already trained new colleagues."

@@ -5,6 +5,7 @@
 //   3. tips on words: every help language loads, a tip opens
 //   4. every game (spiel.cjs): with the best answers, all discoveries and side quests; with "wrong first, then right" on a
 //      phone; and once with all movement (walking, traffic, falling things)
+//      an English version (<html lang="en">) is watched all the time: no German label may appear outside lang="de"
 //   5. the way to a lesson: start page -> area -> lesson -> back; the search and its filter; "Weitermachen"
 const { chromium } = require('playwright');
 const { spiele: spieleSpiel } = require('./spiel.cjs');
@@ -33,6 +34,8 @@ const seiten = [];
     else if (f === 'index.html') seiten.push({ url: ('/' + path.relative(ROOT, d) + '/').replace('//', '/'), html: fs.readFileSync(p, 'utf8') });
   }
 })(ROOT);
+const nur = process.env.NUR;  // NUR=lebenslauf node site/tests/browser.cjs: only pages with this in the address
+if (nur) seiten.splice(0, seiten.length, ...seiten.filter(s => s.url.includes(nur)));
 const oeffentlich = seiten.filter(s => !s.url.includes('/teacher/'));
 
 async function verteilt(liste, n, tu) {  // n pages at the same time
@@ -44,8 +47,32 @@ async function verteilt(liste, n, tu) {  // n pages at the same time
   await new Promise(ok => server.listen(0, '127.0.0.1', ok));
   const basis = 'http://127.0.0.1:' + server.address().port;
   const b = await chromium.launch();
+  const deutsch = new Set();
+  // runs on English versions: collects every text the page shows that looks German (and has no English word in it)
+  const wache = () => {
+    if (!location.pathname.includes('/en/')) return;
+    const DE = /[äöüß„]|\b(Sie|Ihre?|Ihnen|und|oder|nicht|noch|Noch|von|zu|mit|ist|Weiter|Karten?|Uhr|Lektion|Abschnitt|Punkte|Muss|Kann|Angebot|Gefunden|Geholfen|Entdeckt|Richtig|Falsch|Kopieren|Kapitel|Zum|Los|Nochmal|Die|Der|Das|als|lesen|Alle|alle|Neu|Jetzt|Tippen|Schritt|Frage|Antwort|Sehr|Das|geht|kommt|gut)\b/;
+    const EN = /\b(the|a|an|is|are|of|to|and|you|your|my|by|at|in|with|for|this|must|nice|offer|like|not|as|English|Agency)\b/i;
+    const pruefe = (e, t) => { t = (t || '').replace(/\s+/g, ' ').trim(); if (t && DE.test(t) && !EN.test(t) && e && !e.closest('[lang="de"], script, style, .ab-klemme')) window.meldeDeutsch(t); };
+    const sieh = k => {
+      if (k.nodeType === 3) { pruefe(k.parentElement, k.nodeValue); return; }
+      if (k.nodeType !== 1) return;
+      const g = document.createTreeWalker(k, NodeFilter.SHOW_TEXT);
+      while (g.nextNode()) pruefe(g.currentNode.parentElement, g.currentNode.nodeValue);
+      [k, ...k.querySelectorAll('[aria-label], [title]')].forEach(e => ['aria-label', 'title'].forEach(n => pruefe(e, e.getAttribute(n))));
+    };
+    document.addEventListener('DOMContentLoaded', () => {  // after the page's own observer, which translates first
+      sieh(document.body);
+      new MutationObserver(l => l.forEach(m => { if (m.type === 'attributes') pruefe(m.target, m.target.getAttribute(m.attributeName)); else if (m.type === 'characterData') sieh(m.target); else m.addedNodes.forEach(sieh); }))
+        .observe(document.body, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ['aria-label', 'title'] });
+    });
+  };
   const auf = async (kontext, url) => {
     const p = await kontext.newPage();
+    if (url.includes('/en/')) {
+      await p.exposeFunction('meldeDeutsch', t => { if (!deutsch.has(t)) { deutsch.add(t); fehler.push(url + ' shows a German label (add it to site/englisch.yaml): ' + t.slice(0, 120)); } });
+      await p.addInitScript(wache);
+    }
     p.on('pageerror', e => fehler.push(url + ' JavaScript: ' + e.message));
     p.on('console', m => { if (m.type() === 'error') fehler.push(url + ' ' + m.text()); });
     p.on('request', r => { if (!r.url().startsWith(basis) && !r.url().startsWith('data:')) fehler.push(url + ' loads from another server: ' + r.url()); });
@@ -92,7 +119,7 @@ async function verteilt(liste, n, tu) {  // n pages at the same time
         ue.querySelectorAll('.ue-wort[data-z="1"]').forEach(w => { if (!g.has(w.dataset.g)) { g.add(w.dataset.g); klick(w); } });
       }
       klick(ue.querySelector('.ue-pruefen'));
-      return /alles richtig/i.test(ue.textContent) ? '' : 'exercise ' + (nr + 1) + ' (' + ue.dataset.typ + ') cannot be solved';
+      return /alles richtig|all correct/i.test(ue.textContent) ? '' : 'exercise ' + (nr + 1) + ' (' + ue.dataset.typ + ') cannot be solved';
     }));
     uebungen += offen.length;
     offen.filter(Boolean).forEach(o => fehler.push(s.url + ' ' + o));
@@ -145,7 +172,7 @@ async function verteilt(liste, n, tu) {  // n pages at the same time
 
   // 3. tips and help languages
   const mitTipps = oeffentlich.filter(s => s.html.includes('id="hilfe-sprache"'));
-  await Promise.all([finden(), verteilt(mitTipps, 3, async s => {
+  await Promise.all([nur || finden(), verteilt(mitTipps, 3, async s => {
     const c = await kontext(PC), p = await auf(c, s.url);
     const w = p.locator('.wort').first();
     await w.scrollIntoViewIfNeeded(); await w.hover();

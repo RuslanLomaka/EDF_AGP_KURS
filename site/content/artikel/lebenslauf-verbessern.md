@@ -628,7 +628,7 @@ Hier ist eine neue Stellenanzeige: [Text der Anzeige]. Vergleiche sie mit meinem
 **Das kommt heraus.** So sieht die E-Mail von Yusuf Kaplan an Nordkist aus, nachdem er drei Fragen beantwortet und den Entwurf verbessert hat:
 
 ::: muster
-**Betreff:** Bewerbung als Lagermitarbeiter in Vollzeit
+Betreff: Bewerbung als Lagermitarbeiter in Vollzeit
 
 Sehr geehrte Frau Albers,
 
@@ -744,7 +744,7 @@ karten:
 - **Frage an die Gruppe:** „Wer hat etwas gefunden, das noch nie in seinem Lebenslauf stand?“
 :::
 
-1. Nehmen Sie das Arbeitsblatt **„Meine Erfolge“** ([auf Papier](#ausdrucken)) oder ein leeres Blatt. Schreiben Sie fünf Aufgaben von Ihrer wichtigsten Arbeit auf.
+1. Nehmen Sie das Arbeitsblatt **„Meine Erfolge“** ([zum Blatt](#ausdrucken)) oder ein leeres Blatt. Schreiben Sie fünf Aufgaben von Ihrer wichtigsten Arbeit auf.
 2. Zu zweit: Eine Person fragt zu jeder Aufgabe **„Wie viel?“** und **„Und dann?“**. Sie schreibt die Antworten auf. Dann tauschen Sie.
 3. Machen Sie aus den drei besten Antworten **drei Zeilen**. Jede beginnt mit einem genauen Wort und hat höchstens zwölf Wörter.
 4. Lesen Sie Ihre stärkste Zeile laut vor. Die Gruppe sagt nur: „Das glaube ich“ oder „Erzähl mehr“.
@@ -770,7 +770,7 @@ Schreiben Sie eine Zeile über ein **Problem**, das Sie gelöst haben: Was war s
 
 1. Suchen Sie eine **echte Anzeige**, die Sie interessiert, zum Beispiel in der [Jobsuche der Bundesagentur für Arbeit](https://www.arbeitsagentur.de/jobsuche/).
 2. Markieren Sie: Aufgaben blau, **Muss** rot, **Kann** gelb.
-3. Schreiben Sie die Muss-Punkte auf das Blatt **„Anzeigen-Check“** ([auf Papier](#ausdrucken)), und daneben Ihren **Beweis**.
+3. Schreiben Sie die Muss-Punkte auf das Blatt **„Anzeigen-Check“** ([zum Blatt](#ausdrucken)), und daneben Ihren **Beweis**.
 4. Notieren Sie **fünf Schlüsselwörter**. Welche stehen schon in Ihrem Lebenslauf?
 5. Zu zweit: Würde die andere Person sich bewerben? Warum?
 

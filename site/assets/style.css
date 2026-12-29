@@ -147,6 +147,9 @@ h3 { font-size: 1.1rem; letter-spacing: -0.01em; margin: 1.7rem 0 0.5rem; }
 .crumbs a { color: var(--muted); }
 .crumbs a:last-child { display: inline-block; text-decoration: none; font-weight: 700; font-size: 0.8rem; padding: 0.1rem 0.6rem; border-radius: 999px; background: var(--ton-soft); color: var(--ton); }
 .meta { margin-bottom: 1.2rem; }
+.sprachlink { margin: -0.4rem 0 1.2rem; }
+.sprachlink a { display: inline-block; min-height: 44px; padding: 0.6rem 1rem; border: 1px solid var(--ton); border-radius: 999px; color: var(--ton); font-weight: 700; text-decoration: none; }
+.sprachlink a:hover { background: var(--ton-soft); }
 .lead { font-size: 1.1rem; color: var(--muted); margin: 0.4rem 0 1rem; }
 .untertitel { font-size: 1.12rem; color: var(--muted); margin: 0 0 0.3rem; }
 .hinweis { color: var(--muted); font-size: 0.92rem; }
@@ -1424,3 +1427,12 @@ button.ab-tag:disabled { color: #857c66; background: #e2dac5; text-decoration: l
 .feiertagsland tbody th { hyphens: auto; }
 .feiertagsland th small { font-weight: 400; color: var(--muted); }
 .feiertagsland .feiertagszahl { margin: 0.5rem 0 0.2rem; }
+
+/* English version of a lesson: the words that stand in this file */
+.notiz:lang(en)::before { content: "For the teacher"; }
+.prompt:lang(en)::before { content: "Example prompt"; }
+.vorlage:lang(en)::before { content: "Text to copy"; }
+.profi:lang(en)::before { content: "★ For experts: optional"; }
+.ue-pool:lang(en):empty::before { content: "All cards placed. Now check!"; }
+.karten-titel:lang(en)::before { content: "Cards"; }
+.ab-titel:lang(en)::before { content: "Game"; }

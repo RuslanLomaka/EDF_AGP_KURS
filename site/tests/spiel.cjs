@@ -5,12 +5,19 @@ const T = t => t.replace(/\s+/g, ' ').trim();
 exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, fehler = [], vorher = async () => {}, nachher = async () => {} } = {}) => {
   const held = d.helden[nr], fuell = t => T(t.replace(/\{(name|vorname|anrede)\}/g, (_, k) => held[k]));
   const feld = p.locator('.ab-feld');
+  // the buttons of an English version (site/englisch.yaml, as in assets/englisch.js)
+  const en = await p.evaluate(() => { const e = document.getElementById('englisch'); return e && JSON.parse(e.textContent); });
+  const W = t => {
+    if (!en) return t;
+    const r = en.muster.map(([m, e]) => [new RegExp('^(?:' + m + ')$', 's').exec(t), e]).find(x => x[0]);
+    return en.texte[t] || (r ? r[1].replace(/\$(\d)/g, (_, n) => r[0][n]) : t);
+  };
   const mitte = ([x, y]) => p.evaluate(([x, y]) => {  // where a tile of the map is on the screen (whole map visible)
     const r = document.querySelector('.ab-welt').getBoundingClientRect(), s = window.kursSpiel.sicht();
     return [r.left + (x + 0.5 - s.x) * r.width / s.b, r.top + (y + 0.5 - s.y) * r.height / s.h];
   }, [x, y]);
   const tippe = async o => { const [x, y] = await mitte(o); await p.mouse.move(x, y); await p.waitForTimeout(60); await p.mouse.click(x, y); };
-  const weiterspielen = () => p.getByRole('button', { name: 'Weiterspielen' }).click();
+  const weiterspielen = () => p.getByRole('button', { name: W('Weiterspielen') }).click();
   const helfen = d.nebenaufgaben || [];
 
   const gefunden = new Set(), geholfen = new Set();
@@ -27,18 +34,18 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
       if (wer(q.von).ort === ort && q.von !== bei && !geholfen.has(q.id)) {
         geholfen.add(q.id);
         await tippe(wer(q.von).steht);
-        await p.getByRole('button', { name: 'Ich helfe gern!' }).click({ timeout: 12000 });
+        await p.getByRole('button', { name: W('Ich helfe gern!') }).click({ timeout: 12000 });
         await weiterspielen();
         if (q.bei) {
           await tippe(q.bei);
-          await p.getByText('Gefunden: ' + q.ding).waitFor({ timeout: 9000 });
+          await p.getByText(W('Gefunden: ' + q.ding)).waitFor({ timeout: 9000 });
           await weiterspielen();
         }
       }
       if (wer(q.an).ort === ort && q.an !== bei && geholfen.has(q.id) && !geholfen.has(q.id + '!')) {
         geholfen.add(q.id + '!');
         await tippe(wer(q.an).steht);
-        await p.getByText('Geholfen! ' + q.titel).waitFor({ timeout: 9000 });
+        await p.getByText(W('🤝 Geholfen! ' + q.titel)).waitFor({ timeout: 9000 });
         await weiterspielen();
       }
     }
@@ -117,7 +124,7 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
       for (const z of s.zeilen.filter(x => x.spur)) await feld.locator('.ab-zeile').nth(s.zeilen.indexOf(z)).click();
       for (let i = 0; i < s.zeit; i++) await feld.locator('.ab-weg-pruefen:enabled').first().click();
       await feld.locator(s.echt ? '.ab-stempel-echt' : '.ab-stempel-fake').click();
-      await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
+      await feld.getByRole('button', { name: W('Zum Ergebnis') }).click();
     },
     /** First a wrong program (a trap at the start), then the repaired one. */
     programm: async s => {
@@ -127,7 +134,7 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
       await feld.locator('.ab-reparieren').click({ timeout: 6000 });
       for (let i = 0; i < s.schritte.length; i++) await nimm(i);
       await feld.locator('.ab-start').click();
-      await feld.getByRole('button', { name: 'Zum Ergebnis' }).click({ timeout: 9000 });
+      await feld.getByRole('button', { name: W('Zum Ergebnis') }).click({ timeout: 9000 });
     },
     /** Puts every find where it belongs, taps the gap and fills it honestly. */
     graben: async s => {
@@ -143,7 +150,7 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
         await feld.locator('.ab-spalt').nth(s.funde.findIndex(f => !f.zeit.endsWith('heute') && monat(f.zeit.split(' – ')[1]) + 1 === monat(von)) - 1).click();
         await feld.locator('.ab-antwort').filter({ hasText: s.luecke.wege.find(x => x.gut).text }).click();
       }
-      await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
+      await feld.getByRole('button', { name: W('Zum Ergebnis') }).click();
     },
     /** Directs once with one mistake, then everything right. */
     regie: async s => {
@@ -155,7 +162,7 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
       await feld.locator('.ab-nochmal').click({ timeout: 6000 });
       await stelle(erster, erster.gut);
       await feld.locator('.ab-los').click();
-      await feld.getByRole('button', { name: 'Zum Ergebnis' }).click({ timeout: 6000 });
+      await feld.getByRole('button', { name: W('Zum Ergebnis') }).click({ timeout: 6000 });
     },
     /** Decides every line with one mistake, tries a wrong way first where one mistake is still free, then the right one. */
     abrechnen: async s => {
@@ -167,7 +174,7 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
       if (await feld.locator('.ab-posten.daneben').count() !== 1) throw new Error('payday: exactly one line should be marked as wrong');
       await feld.getByRole('button', { name: 'Und jetzt?' }).click();
       await feld.locator('.ab-antwort').filter({ hasText: s.wege.find(x => x.gut).text }).click();
-      await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
+      await feld.getByRole('button', { name: W('Zum Ergebnis') }).click();
     },
     /** Taps one wrong line first (one mistake is allowed), then finds every line, the last day and the right way. */
     brief: async s => {
@@ -206,7 +213,7 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
       }
       await feld.getByRole('button', { name: 'Über die Brücke gehen' }).click();
       await feld.locator('.ab-antwort').filter({ hasText: fuell(s.zusatz.wege.find(x => x.gut).text) }).click();
-      await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
+      await feld.getByRole('button', { name: W('Zum Ergebnis') }).click();
     },
     /** Checks a wrong plan once, then sets the wheels to one that follows the law (the first of all possible ones). */
     schicht: async s => {
@@ -224,7 +231,7 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
       await drehe('b', min(s.beginn), soll.beginn);
       for (const [i, p] of s.pausen.entries()) { await drehe('a' + i, min(p.ab), soll.pausen[i].ab); await drehe('l' + i, p.lang, soll.pausen[i].lang); }
       await feld.locator('.ab-planpruefen').click();
-      await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
+      await feld.getByRole('button', { name: W('Zum Ergebnis') }).click();
     },
     /** Pays the right people, makes one mistake on purpose, and knows what is left. */
     kasse: async s => {
@@ -235,7 +242,7 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
       }
       const netto = s.kommt.reduce((n, k) => n - (k.recht ? k.betrag : 0), s.lohn);
       await feld.locator('.ab-summe').filter({ hasText: String(netto).replace(/(\d{3})$/, '.$1') }).click();
-      await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
+      await feld.getByRole('button', { name: W('Zum Ergebnis') }).click();
     },
     /** Decides every case with one mistake (the first), and always takes the exact sentence. */
     pfiff: async s => {
@@ -247,7 +254,7 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
         await feld.locator('.ab-satzwahl').filter({ hasText: f.saetze[0] }).click();
         await feld.locator('.ab-naechste').click();
       }
-      await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
+      await feld.getByRole('button', { name: W('Zum Ergebnis') }).click();
     },
     /** Chairs the meeting with one mistake (the step of the ladder), and the right answer everywhere else. */
     sitzung: async s => {
@@ -260,7 +267,7 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
       }
       await feld.locator('.ab-satzwahl').filter({ hasText: s.beschluss[0] }).click();
       await feld.locator('.ab-naechste').click();
-      await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
+      await feld.getByRole('button', { name: W('Zum Ergebnis') }).click();
     },
     /** Gives every guest the right role, except the first one, then finds the good version. */
     freigeben: async s => {
@@ -273,7 +280,7 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
         await feld.locator('.ab-version').nth(s.zurueck.versionen.findIndex(v => v.gut)).click();
         await feld.locator('.ab-naechste').click();
       }
-      await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
+      await feld.getByRole('button', { name: W('Zum Ergebnis') }).click();
     },
     /** Forgets to black out the first private part, then finds every mistake of the computer and takes the right way. */
     schwaerzen: async s => {
@@ -286,7 +293,7 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
       await feld.locator('.ab-vergleichen').click();
       await feld.locator('.ab-naechste').click();
       await feld.locator('.ab-weg').filter({ hasText: s.dann.wege[0] }).click();
-      await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
+      await feld.getByRole('button', { name: W('Zum Ergebnis') }).click();
     },
     /** Sorts the first line of the advert wrongly, then chooses the best proof for every demand. */
     schneidern: async s => {
@@ -298,7 +305,7 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
         await feld.locator('.ab-weg').filter({ hasText: q.wege[0] }).click();
         await feld.locator('.ab-naechste').click();
       }
-      await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
+      await feld.getByRole('button', { name: W('Zum Ergebnis') }).click();
     },
     /** One wish without its first good sentence, then the right wish; finds everything the genie made up. */
     wunsch: async s => {
@@ -313,7 +320,7 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
       for (const [i, q] of s.antwort.entries()) if (q.falsch) await feld.locator('.ab-behauptung-' + i).click();
       await feld.locator('.ab-vergleichen').click();
       await feld.locator('.ab-naechste').click();
-      await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
+      await feld.getByRole('button', { name: W('Zum Ergebnis') }).click();
     },
     /** Marks what is too hot, one wrong thing into the pot, the right ear. */
     kochen: async s => {
@@ -326,7 +333,7 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
         await feld.locator('.ab-naechste').click();
       }
       await feld.locator('.ab-ohr-' + s.ohr.was).click();
-      await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
+      await feld.getByRole('button', { name: W('Zum Ergebnis') }).click();
     },
     /** One wrong answer (the first question), then the package that works. */
     tarif: async s => {
@@ -337,7 +344,7 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
       }
       for (const [i, n] of s.paket.entries()) await feld.locator('.ab-thema-' + i + '-' + n).click();
       await feld.locator('.ab-anbieten').click();
-      await feld.getByRole('button', { name: 'Zum Ergebnis' }).click();
+      await feld.getByRole('button', { name: W('Zum Ergebnis') }).click();
     },
     verbinden: async s => {
       for (const [a, b] of s.paare) {
@@ -353,7 +360,7 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
     const s = d.szenen.find(x => x.id === id);
     await vorher(p, s, d);
     if (entdecke) await umsehen(s.ort, s.bei);
-    const an = s.art ? feld.getByRole('button', { name: 'Los geht’s!' }) : p.locator('.ab-antwort').first();
+    const an = s.art ? feld.getByRole('button', { name: W('Los geht’s!') }) : p.locator('.ab-antwort').first();
     await feld.locator('.ab-knopf').first().click();
     for (let i = 0; i < 200 && !(await an.isVisible()); i++) {  // on the way: cross the lanes, as often as it takes
       const los = feld.getByRole('button', { name: 'Jetzt losgehen!' });
@@ -371,14 +378,14 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
         const a = s.antworten.find(x => x.punkte === punkte);
         const alle = await p.locator('.ab-antwort > span:last-child').allTextContents();
         await p.locator('.ab-antwort').nth(alle.findIndex(x => T(x) === fuell(a.text))).click();
-        if (punkte !== reihe[reihe.length - 1]) await p.getByRole('button', { name: 'Noch einmal antworten' }).click();
+        if (punkte !== reihe[reihe.length - 1]) await p.getByRole('button', { name: W('Noch einmal antworten') }).click();
         else id = a.weiter || s.weiter;
       }
     }
     await nachher(p, s, d);
     id = id || (d.szenen[d.szenen.indexOf(s) + 1] || { id: 'ende' }).id;
-    await p.locator('.ab-steuer .ab-knopf', { hasText: 'Weiter' }).last().click();
+    await p.locator('.ab-steuer .ab-knopf', { hasText: W('Weiter') }).last().click();
   }
   await p.locator('.ab-ergebnis').waitFor({ timeout: 4000 });
-  if (entdecke && helfen.length && !(await p.locator('.ab-zahl[title^="Geholfen: ' + helfen.length + '/"]').count())) fehler.push('game: not every side quest could be finished');
+  if (entdecke && helfen.length && !(await p.locator('.ab-zahl[title="' + W('Geholfen: ' + helfen.length + '/' + helfen.length) + '"]').count())) fehler.push('game: not every side quest could be finished');
 };

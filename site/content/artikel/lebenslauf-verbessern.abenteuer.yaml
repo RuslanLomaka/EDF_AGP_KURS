@@ -154,7 +154,7 @@ szenen:
     bei: rosalie
     uhr: "8:30"
     auftrag: "In der Schneiderei Zwirn steht Rosalie Zwirn zwischen Puppen und Stoffen. Sie hat Stecknadeln im Mund. Gehen Sie zu ihr."
-    text: "„Mmpf“, sagt Rosalie und nimmt die Nadeln heraus. „Sie sind die Aushilfe? Gut. Zuerst eine Probe. Dieser Held schreibt: ‚War zuständig für Rettungen.‘ **Welche Zeile sitzt besser?**“"
+    text: "„Mmpf“, sagt Rosalie und nimmt die Nadeln heraus. „Sie sind die Aushilfe? Gut. Zuerst eine Probe. Dieser Held schreibt: ‚War zuständig für Rettungen.‘ Welche Zeile sitzt besser?“"
     antworten:
       - {punkte: 2, text: "„Rund 30 Rettungen im Jahr, meist in unter 10 Minuten vor Ort.“", wirkung: "Rosalie misst den Satz mit dem Maßband. „Passt“, sagt sie. „Was, wie viel, und was kam heraus. Sie dürfen bleiben.“"}
       - {punkte: 1, text: "„Habe viele Menschen gerettet.“", wirkung: "„Schon besser“, sagt Rosalie. „Aber viele, das sind für meine Oma drei. Zählen Sie nach!“"}
@@ -166,7 +166,7 @@ szenen:
     bei: trude
     uhr: "9:15"
     auftrag: "Neben der Tür schwebt eine Frau zehn Zentimeter über dem Boden. Das ist Trude Sturm. Sprechen Sie mit ihr."
-    text: "„Ich möchte Pakete ausliefern“, sagt Trude. „Das kann ich! Aber in meinem Lebenslauf steht nur ‚Geflogen‘. **Können Sie das ändern?**“"
+    text: "„Ich möchte Pakete ausliefern“, sagt Trude. „Das kann ich! Aber in meinem Lebenslauf steht nur ‚Geflogen‘. Können Sie das ändern?“"
     art: schneidern
     kulisse: atelier
     wer: trude
@@ -180,13 +180,13 @@ szenen:
       - {text: "Wir bieten 30 Tage Urlaub.", art: angebot, grund: "Das bekommt Trude. Es gehört nicht in den Lebenslauf."}
       - {text: "Deutschkenntnisse mindestens A2.", art: muss, grund: "„Mindestens“ nennt die untere Grenze."}
     teile:
-      - wunsch: "**Führerschein Klasse B.** Trude hat ihn seit 2015, sie benutzt ihn nur selten."
+      - wunsch: "Führerschein Klasse B. Trude hat ihn seit 2015, sie benutzt ihn nur selten."
         wege: ["Führerschein Klasse B seit 2015, unfallfrei.", "Ich brauche keinen Führerschein, ich kann fliegen.", "Führerschein vorhanden, irgendwo."]
         darum: "Die Klasse und das Jahr beantworten die Frage der Firma. „Unfallfrei“ ist der Beweis dazu."
-      - wunsch: "**Ortskenntnisse.** Trude war zwölf Jahre lang jeden Tag über der Stadt unterwegs."
+      - wunsch: "Ortskenntnisse. Trude war zwölf Jahre lang jeden Tag über der Stadt unterwegs."
         wege: ["12 Jahre Einsätze in allen 9 Stadtteilen von Blitzhausen.", "Kenne wirklich jede Straße der Welt.", "Gute Ortskenntnisse."]
         darum: "Jahre und Stadtteile kann man sich vorstellen. „Gute Ortskenntnisse“ schreibt jeder ab, und die ganze Welt glaubt niemand."
-      - wunsch: "**Erfahrung in der Zustellung.** Trude hat nie Pakete gebracht. Aber sie hat Medikamente in Krankenhäuser geflogen."
+      - wunsch: "Erfahrung in der Zustellung. Trude hat nie Pakete gebracht. Aber sie hat Medikamente in Krankenhäuser geflogen."
         wege: ["Rund 200 eilige Medikamente an Kliniken geliefert, alle pünktlich.", "10 Jahre Erfahrung als Paketzustellerin.", "Leider keine Erfahrung in der Zustellung."]
         darum: "Es ist nicht dasselbe, aber fast. Zeigen Sie das Ähnliche. Falsche Jahre erfinden geht nie, und „leider“ macht Sie kleiner, als Sie sind."
     fertig: "Trude schaut in den Spiegel und steigt vor Freude einen Meter hoch. „Das bin ja ich!“, ruft sie. Rosalie wirft ihr einen Faden zu und zieht sie wieder herunter."
@@ -202,7 +202,7 @@ szenen:
     bei: kolossal
     uhr: "11:00"
     auftrag: "Draußen in der Heldengasse steht Captain Kolossal und zeigt seine Muskeln. Er zeigt sie einer Laterne. Gehen Sie zu ihm."
-    text: "„Ich bewerbe mich in einem Möbelhaus“, sagt der Captain. „Ich habe dort einmal zwei Wochen ausgeholfen. Ich schreibe: ‚Habe das Möbelhaus geleitet.‘ **Klingt gut, oder?**“"
+    text: "„Ich bewerbe mich in einem Möbelhaus“, sagt der Captain. „Ich habe dort einmal zwei Wochen ausgeholfen. Ich schreibe: ‚Habe das Möbelhaus geleitet.‘ Klingt gut, oder?“"
     antworten:
       - {punkte: 2, text: "Schreiben Sie lieber: „2 Wochen Aushilfe, rund 60 Schränke getragen.“", wirkung: "Der Captain zählt an den Fingern. „60 Schränke!“, flüstert er. „Das ist ja wirklich viel. Warum erfinde ich dann etwas?“"}
       - {punkte: 1, text: "Schreiben Sie nichts darüber. Zwei Wochen sind zu kurz.", wirkung: "„Hm“, sagt der Captain. „Aber 60 Schränke waren es schon.“ Die Laterne nickt. Vielleicht war es der Wind."}
@@ -214,7 +214,7 @@ szenen:
     bei: mette
     uhr: "11:30"
     auftrag: "Vor einer Leuchttafel steht Mette mit einem Pinsel. Die Tafel ist dunkel. Gehen Sie zu ihr."
-    text: "„Die Jobtafel ist kaputt“, sagt Mette. „Alle Anzeigen sind durcheinander. **Welches Signalwort gehört zu welcher Bedeutung?** Verbinden Sie die Kabel, dann leuchtet sie wieder.“"
+    text: "„Die Jobtafel ist kaputt“, sagt Mette. „Alle Anzeigen sind durcheinander. Welches Signalwort gehört zu welcher Bedeutung? Verbinden Sie die Kabel, dann leuchtet sie wieder.“"
     art: verbinden
     frage: "Was bedeutet das Wort in der Anzeige? Verbinden Sie die Kabel."
     fertig: "Die Tafel leuchtet! Ganz oben steht jetzt: „Held gesucht. Aber einer, der auch fegt.“"
@@ -235,7 +235,7 @@ szenen:
     bei: igor
     uhr: "12:00"
     auftrag: "Am Ende der Gasse schwebt ein grünes Hemd mit Hose. Das ist Igor. Sprechen Sie mit dem Hemd."
-    text: "„Endlich sieht mich jemand“, sagt Igor. „Ich möchte in ein Lager. Meine Anzeige ist gemein: **Nicht überall steht ein klares Wort.** Schaffen Sie das?“"
+    text: "„Endlich sieht mich jemand“, sagt Igor. „Ich möchte in ein Lager. Meine Anzeige ist gemein: Nicht überall steht ein klares Wort. Schaffen Sie das?“"
     art: schneidern
     kulisse: stadt
     wer: igor
@@ -250,13 +250,13 @@ szenen:
       - {text: "Wünschenswert: Erfahrung mit dem Handscanner.", art: kann, grund: "„Wünschenswert“ ist ein Wunsch."}
       - {text: "Zuschläge für die Nachtschicht.", art: angebot, grund: "Das zahlt die Firma Igor."}
     teile:
-      - wunsch: "**Bereitschaft zur Schichtarbeit.** Igor hat als Nachtwächter im Museum gearbeitet, im Wechsel mit Frühdiensten."
+      - wunsch: "Bereitschaft zur Schichtarbeit. Igor hat als Nachtwächter im Museum gearbeitet, im Wechsel mit Frühdiensten."
         wege: ["3 Jahre im Wechsel Früh- und Nachtdienst, nie gefehlt.", "Schicht ist kein Problem.", "Ich schlafe grundsätzlich nie."]
         darum: "Drei Jahre Wechsel sind ein Beweis. „Kein Problem“ ist nur ein Versprechen. Und wer nie schläft, macht der Firma Angst."
-      - wunsch: "**Sorgfältig kommissionieren.** Igor hat im Museum Bilder für Ausstellungen aus dem Archiv geholt, nach langen Listen."
+      - wunsch: "Sorgfältig kommissionieren. Igor hat im Museum Bilder für Ausstellungen aus dem Archiv geholt, nach langen Listen."
         wege: ["Bis zu 40 Objekte am Tag nach Liste kommissioniert, kein Stück verwechselt.", "Dinge aus dem Archiv geholt.", "Sorgfältig, genau, zuverlässig, ordentlich."]
         darum: "Hier ist das Wort aus der Anzeige, und daneben steht der Beweis. Vier schöne Wörter ohne Beispiel beweisen nichts."
-      - wunsch: "**Handscanner, wünschenswert.** Igor hat einen Tag lang einen benutzt."
+      - wunsch: "Handscanner, wünschenswert. Igor hat einen Tag lang einen benutzt."
         wege: ["Handscanner: Grundkenntnisse, schnell einzuarbeiten.", "Handscanner: Experte.", "Mit Handscannern habe ich leider kaum Erfahrung."]
         darum: "„Grundkenntnisse“ ist ehrlich und klingt trotzdem gut. Nach „Experte“ drückt ihm am ersten Tag jemand das Gerät in die Hand."
     fertig: "Der Anzug steht aufrecht und dreht sich vor dem Schaufenster. „Man sieht mich!“, ruft Igor. Eine Frau erschrickt. Dann klatscht sie."
@@ -272,7 +272,7 @@ szenen:
     bei: lawinia
     uhr: "13:00"
     auftrag: "In der Kantine ist es an einem Tisch sehr kalt. Dort steht Lawinia Firn. Gehen Sie zu ihr."
-    text: "„Ich war zwei Jahre in einem Gletscher eingefroren“, sagt Lawinia leise. „Ein Unfall bei der Arbeit. Seit März bin ich wieder aufgetaut. Aber im Lebenslauf ist ein Loch. **Was soll ich machen?**“"
+    text: "„Ich war zwei Jahre in einem Gletscher eingefroren“, sagt Lawinia leise. „Ein Unfall bei der Arbeit. Seit März bin ich wieder aufgetaut. Aber im Lebenslauf ist ein Loch. Was soll ich machen?“"
     antworten:
       - {punkte: 2, text: "Eine kurze Zeile: was war, was Sie jetzt wieder können.", wirkung: "Lawinia atmet aus. Eine kleine Schneeflocke fällt auf den Tisch. „Nur eine Zeile“, sagt sie. „Das schaffe ich.“"}
       - {punkte: 1, text: "Nichts schreiben und im Gespräch alles erklären.", wirkung: "„Und wenn mich niemand einlädt, weil da ein Loch ist?“, fragt Lawinia. Gute Frage. Es wird etwas kälter."}
@@ -284,7 +284,7 @@ szenen:
     bei: lawinia
     uhr: "13:30"
     auftrag: "Rosalie hat Ihnen das Maßband nachgebracht. Lawinia möchte jetzt ihre Anprobe. Sprechen Sie noch einmal mit ihr."
-    text: "„Ich möchte in der kalten Küche arbeiten“, sagt Lawinia. „Salate, Platten, Desserts. **Aber wer nimmt eine Köchin aus dem Eis?**“ Das wird Ihre schwerste Anprobe."
+    text: "„Ich möchte in der kalten Küche arbeiten“, sagt Lawinia. „Salate, Platten, Desserts. Aber wer nimmt eine Köchin aus dem Eis?“ Das wird Ihre schwerste Anprobe."
     art: schneidern
     kulisse: kueche
     wer: lawinia
@@ -299,16 +299,16 @@ szenen:
       - {text: "Arbeit auch am Wochenende.", art: muss, grund: "Kein Signalwort, also wie ein Muss. Wer am Wochenende nie kann, passt nicht."}
       - {text: "Freie Verpflegung im Dienst.", art: angebot, grund: "Lawinia darf umsonst essen. Schön, aber kein Thema für den Lebenslauf."}
     teile:
-      - wunsch: "**Ausbildung oder Erfahrung.** Lawinia hat keine Ausbildung. Sie hat acht Jahre in der Kantine der Helden gekocht."
+      - wunsch: "Ausbildung oder Erfahrung. Lawinia hat keine Ausbildung. Sie hat acht Jahre in der Kantine der Helden gekocht."
         wege: ["8 Jahre Kantinenküche: täglich 120 Essen, kalte Platten für bis zu 300 Gäste.", "Ausbildung als Köchin (fast).", "8 Jahre in der Küche geholfen."]
         darum: "Die Anzeige sagt „oder“. Acht Jahre mit Mengen erfüllen das Muss ganz. „Fast“ ist keine Ausbildung, und „geholfen“ macht acht Jahre klein."
-      - wunsch: "**Hygiene.** Lawinia hat im Mai eine neue Schulung gemacht."
+      - wunsch: "Hygiene. Lawinia hat im Mai eine neue Schulung gemacht."
         wege: ["Hygieneschulung nach HACCP, 05/2026.", "Bei mir ist alles sauber.", "HACCP, HACCP, HACCP."]
         darum: "Name der Schulung und Datum kann man prüfen. Ein Schlüsselwort dreimal schreiben hilft nicht."
-      - wunsch: "**Die Lücke:** März 2024 bis März 2026 im Gletscher. Ein Arbeitsunfall, vollständig überstanden."
+      - wunsch: "Die Lücke: März 2024 bis März 2026 im Gletscher. Ein Arbeitsunfall, vollständig überstanden."
         wege: ["03/2024 – 03/2026: Auszeit nach einem Unfall, vollständig genesen, seitdem Hygieneschulung.", "2024 – 2026: leider zwei Jahre verloren, tut mir leid.", "2024 – 2026: private Gründe, bitte nicht fragen."]
         darum: "Was war, dass es vorbei ist, und was sie seitdem gemacht hat. Mehr muss die Firma nicht wissen. Eine Entschuldigung braucht niemand."
-      - wunsch: "**Das Kurzprofil ganz oben.** Was liest die Chefin zuerst?"
+      - wunsch: "Das Kurzprofil ganz oben. Was liest die Chefin zuerst?"
         wege: ["Köchin für kalte Küche, 8 Jahre Erfahrung, bis zu 300 Gäste, sofort verfügbar.", "Motivierte, dynamische Teamplayerin mit Leidenschaft.", "Auf der Suche nach einer Firma, die mir eine Chance gibt."]
         darum: "Beruf, Erfahrung, größter Beweis, Startdatum. Die anderen zwei könnten von jedem Menschen sein, und die letzte bittet nur."
     fertig: "Lawinia sieht sich im großen Topf gespiegelt. Sie lächelt. An der Decke tauen die Eiszapfen. Herr Specht holt einen Eimer und weint ein bisschen. Er sagt, das ist die Zwiebel."
@@ -324,7 +324,7 @@ szenen:
     bei: textomat
     uhr: "18:00"
     auftrag: "Auf dem Dach blinkt ein Roboter. Er druckt ein Blatt nach dem anderen. Gehen Sie zu ihm, bevor der Wind es tut."
-    text: "„Guten Tag! Ich bin der Textomat!“, ruft der Roboter. „Ich schreibe Ihr Anschreiben in einer Sekunde und schicke es sofort an hundert Firmen. Es beginnt so: ‚Mit großer Begeisterung …‘ **Einverstanden?**“"
+    text: "„Guten Tag! Ich bin der Textomat!“, ruft der Roboter. „Ich schreibe Ihr Anschreiben in einer Sekunde und schicke es sofort an hundert Firmen. Es beginnt so: ‚Mit großer Begeisterung …‘ Einverstanden?“"
     antworten:
       - {punkte: 2, text: "Nur einen Entwurf, bitte. Ich gebe Ihnen mein Profil und prüfe alles.", wirkung: "Der Textomat wird ganz still. „Ein Profil?“, fragt er. „Mit echten Dingen? Das hat mir noch nie jemand gegeben.“ Er druckt ein gutes Blatt."}
       - {punkte: 1, text: "Ich schreibe lieber alles allein. KI ist mir zu gefährlich.", wirkung: "„Das geht natürlich“, sagt der Textomat traurig. „Aber ich hätte wenigstens die Kommas gefunden.“"}
@@ -336,7 +336,7 @@ szenen:
     bei: adjoa
     uhr: "18:30"
     auftrag: "Am Rand vom Dach steht Direktorin Adjoa Blitz mit einer Stoppuhr. Vor ihr liegen 300 Bewerbungen. Gehen Sie zu ihr. Jetzt geht es um Ihren eigenen Lebenslauf."
-    text: "„Sie haben heute die halbe Stadt eingekleidet“, sagt Frau Blitz. „Ich brauche jemanden wie Sie. Aber ich lese schnell.“ Sie drückt auf die Stoppuhr. „**Was steht bei Ihnen ganz oben auf Seite 1?**“"
+    text: "„Sie haben heute die halbe Stadt eingekleidet“, sagt Frau Blitz. „Ich brauche jemanden wie Sie. Aber ich lese schnell.“ Sie drückt auf die Stoppuhr. „Was steht bei Ihnen ganz oben auf Seite 1?“"
     antworten:
       - {punkte: 2, text: "Drei Zeilen: mein Beruf, mein stärkster Beweis, passend zu Ihrer Anzeige.", wirkung: "Klick. „Neun Sekunden“, sagt Frau Blitz, „und ich weiß alles Wichtige. Wann können Sie anfangen?“ Trude fliegt vorbei und jubelt."}
       - {punkte: 1, text: "Meine Kontaktdaten und dann alle Stellen, die neueste zuerst.", wirkung: "„Ordentlich“, sagt Frau Blitz. „Aber warum gerade Sie? Das musste ich selbst suchen.“ Sie sucht nicht gern."}
