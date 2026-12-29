@@ -1,0 +1,202 @@
+# Translations of pflichten-als-unternehmer.md, made by computer. The German text is the original.
+# kurz: one line per point of "Kurz gesagt". plus: the tips with a star. spiel: per scene of the game [task, rule, phrase].
+uk:
+  kurz:
+    - "Бухгалтерія: малі фірми роблять простий розрахунок прибутку (EÜR). GmbH, UG та великим фірмам потрібен баланс (Bilanz)."
+    - "Зберігання: рахунки й чеки 8 років, книги обліку та річні звіти 10 років."
+    - "Податки: регулярно відкладайте гроші – на Einkommensteuer, Gewerbesteuer та Umsatzsteuer. Податкова декларація – до 31 липня."
+    - "Рахунки мають містити певні дані. Електронні рахунки Ви маєте вміти приймати з 2025 року."
+    - "Працівники: реєстрація в медичній касі, мінімальна зарплата (з 2027 року 14,60 євро за годину) та інші обов’язки."
+  plus:
+    t-quittung: "Багато чеків надруковано на термопапері. За кілька місяців напис зникає. Одразу зробіть чітке фото або скан. Запитайте податкового консультанта, чи треба все одно зберігати папір."
+    t-urlaub: "«Але ж на пляжі я думав про фірму!» Це вже багато хто пробував. Податкова теж ходить у відпустку і знає різницю."
+    t-grundfreibetrag: "Думка така: гроші, конче потрібні для життя, мають бути без податку. Для подружжя, яке платить податки разом, діє подвійна сума."
+    t-steuerkonto: "Багато самозайнятих у день оплати одразу переказують 25–35 відсотків прибутку на другий рахунок. Скільки треба саме Вам, може порахувати податковий консультант."
+    t-nummer: "Кожен номер буває лише один раз. Зручно: рік і число, наприклад 2027-001, 2027-002, 2027-003. Тоді Ви швидко знайдете кожен рахунок."
+  spiel:
+    start: ["На полі біля Кляйн-Крьоґена приземлився космічний корабель. Інопланетяни привітні й заснували фірму: мийку для літаючих тарілок. Усе зареєстровано. Є лише одна проблема: на їхній планеті папір – це солодощі. Вони їдять усі чеки! Відтепер бухгалтерія – це Ви. Міцно тримайте папку."]
+    "beleg": ["Перед кораблем стоїть зелена істота і щось жує. З її рота стирчить шматок паперу. Поговоріть із Бліпом.", "Рахунки, чеки та виписки з рахунку – це документи (Belege). Їх зберігають 8 років.", "Чи можна мені, будь ласка, чек на це?"]
+    "aufheben": ["Вітер розніс папери по полю. Селянин Енно вже тримає свій капелюх. Підійдіть до нього.", "У папку фірми йдуть усі доходи й витрати фірми. Приватні покупки туди не належать.", "Це витрата фірми."]
+    "gewinn": ["Бліп поставив перед кораблем стіл. На ньому каса за перший місяць. Багато хто хоче грошей. Підійдіть до Бліпа.", "Прибуток = доходи мінус витрати фірми. Відпустка, приватна їжа та штрафи прибутку не зменшують.", "Це приватне чи для фірми?"]
+    "form": ["У кораблі все блимає. Ліворуч рожева інопланетянка рахує на пальцях ніг. Підійдіть до бабусі Квапп.", "Малі одноосібні фірми та вільні професії роблять EÜR. GmbH та UG завжди потрібен баланс.", "Чи достатньо для моєї фірми EÜR?"]
+    "rechnung": ["Праворуч стоїть синій інопланетянин і тисне всі кнопки. Зі стелі падають слова. Допоможіть Токові.", "У рахунку мають бути: обидва імені й адреси, податковий номер, дата, номер рахунку, що і коли, сума й податок.", "Чи можете Ви надіслати мені рахунок з усіма даними?"]
+    "erechnung": ["Посеред корабля стоїть листоноша й чекає на підпис. Поговоріть із Сельмою Айдин.", "PDF – це не електронний рахунок. Електронні рахунки від інших фірм Ви маєте вміти приймати вже зараз.", "Це електронний рахунок чи просто PDF?"]
+    "steuern": ["Бабуся Квапп дістала з шафи велику банку з грошима. Перед нею знову черга. Підійдіть до неї ще раз.", "З кожного доходу відкладайте гроші на податки. Umsatzsteuer належить не Вам, а податковій.", "Коли наступний авансовий платіж?"]
+    "fristen": ["Ток вбудував земний календар у бортовий комп’ютер. Тепер у кораблі немає світла. Підійдіть до нього.", "Рахунки й чеки 8 років, книги 10 років, ділові листи 6 років. Податкова декларація до 31 липня.", "До якого числа я маю подати податкову декларацію?"]
+    "jule": ["Перед мийкою стоїть молода жінка з відром. Вона хоче тут працювати. Поговоріть із Юле Петерсен.", "Мінімальна зарплата з 2027 року: 14,60 євро за годину. Вам потрібен Betriebsnummer, і кожного працівника Ви реєструєте в медичній касі.", "Я вже зареєстрований у медичній касі?"]
+    "zahltag": ["Кінець місяця. Податкова консультантка чекає з товстою папкою біля останньої тарілки. Підійдіть до пані Ахтерберґ.", "Працівниця коштує більше, ніж її зарплата брутто: додаються частка фірми в соціальному страхуванні та страхування від нещасних випадків.", "Скільки насправді коштує мені працівниця на місяць?"]
+ar:
+  kurz:
+    - "المحاسبة: الشركات الصغيرة تُعدّ حسابًا بسيطًا للأرباح (EÜR). أما GmbH وUG والشركات الكبيرة فتحتاج إلى ميزانية (Bilanz)."
+    - "الحفظ: الفواتير والإيصالات 8 سنوات، والدفاتر والحسابات السنوية 10 سنوات."
+    - "الضرائب: ضع مالًا جانبًا بانتظام – لـ Einkommensteuer وGewerbesteuer وUmsatzsteuer. الإقرار الضريبي حتى 31 تموز/يوليو."
+    - "الفواتير تحتاج إلى بيانات محددة. ومنذ 2025 يجب أن تستطيع استقبال الفواتير الإلكترونية."
+    - "الموظفون: التسجيل لدى صندوق التأمين الصحي، والحد الأدنى للأجر (من 2027: 14,60 يورو في الساعة) وواجبات أخرى."
+  plus:
+    t-quittung: "كثير من الإيصالات مطبوع على ورق حراري. بعد بضعة أشهر تختفي الكتابة. التقط فورًا صورة واضحة أو امسحها ضوئيًا. واسأل مستشارك الضريبي هل يجب الاحتفاظ بالورق أيضًا."
+    t-urlaub: "«لكنني فكرت في الشركة على الشاطئ!» جرّب كثيرون ذلك. دائرة الضرائب أيضًا تأخذ إجازة وتعرف الفرق."
+    t-grundfreibetrag: "الفكرة: المال الضروري جدًا للعيش يبقى بلا ضريبة. وللأزواج الذين يدفعون الضرائب معًا يسري ضعف المبلغ."
+    t-steuerkonto: "كثير من أصحاب العمل الحر يحوّلون يوم الدفع فورًا من 25 إلى 35 بالمئة من الربح إلى حساب ثانٍ. وكم يناسبك أنت، يمكن أن يحسبه مستشار ضريبي."
+    t-nummer: "كل رقم يوجد مرة واحدة فقط. الشائع: السنة ثم عدد، مثل 2027-001 و2027-002 و2027-003. هكذا تجد كل فاتورة بسرعة."
+  spiel:
+    start: ["هبطت سفينة فضاء في حقل قرب كلاين كروغن. الفضائيون لطفاء وأسسوا شركة: مغسلة للصحون الطائرة. كل شيء مسجّل. هناك مشكلة واحدة: الورق على كوكبهم حلوى. إنهم يأكلون كل الإيصالات! من اليوم أنت قسم المحاسبة. أمسك الملف جيدًا."]
+    "beleg": ["أمام سفينة الفضاء كائن أخضر يمضغ. تخرج من فمه قطعة ورق. تحدث مع بليب.", "الفواتير والإيصالات وكشوف الحساب مستندات. تحتفظ بها 8 سنوات.", "هل يمكنني الحصول على إيصال لهذا من فضلك؟"]
+    "aufheben": ["نثرت الريح الأوراق في الحقل. المزارع إنّو يمسك قبعته. اذهب إليه.", "في ملف الشركة توضع كل إيرادات الشركة ومصروفاتها. المشتريات الخاصة لا مكان لها هناك.", "هذه مصروفات للشركة."]
+    "gewinn": ["نصب بليب طاولة أمام السفينة، وعليها صندوق الشهر الأول. كثيرون يريدون مالًا. اذهب إلى بليب.", "الربح = الإيرادات ناقص مصروفات الشركة. الإجازة والطعام الخاص والغرامات لا تقلل الربح.", "هل هذا خاص أم للشركة؟"]
+    "form": ["كل شيء يومض في السفينة. على اليسار فضائية وردية تحسب بأصابع قدميها. اذهب إلى الجدة كواب.", "الشركات الفردية الصغيرة والمهن الحرة تُعدّ EÜR. أما GmbH وUG فتحتاج دائمًا إلى ميزانية.", "هل تكفي EÜR لشركتي؟"]
+    "rechnung": ["على اليمين فضائي أزرق يضغط كل الأزرار. تسقط كلمات من السقف. ساعد توك.", "على الفاتورة: الاسمان والعنوانان، الرقم الضريبي، التاريخ، رقم الفاتورة، ماذا ومتى، المبلغ والضريبة.", "هل يمكنكم أن ترسلوا لي فاتورة بكل البيانات من فضلكم؟"]
+    "erechnung": ["في وسط السفينة ساعية البريد تنتظر توقيعًا. تحدث مع سلمى أيدن.", "ملف PDF ليس فاتورة إلكترونية. ويجب أن تستطيع الآن استقبال الفواتير الإلكترونية من الشركات الأخرى.", "هل هذه فاتورة إلكترونية أم مجرد PDF؟"]
+    "steuern": ["أخرجت الجدة كواب من الخزانة مرطبانًا كبيرًا مليئًا بالمال. وأمامه طابور من جديد. اذهب إليها مرة أخرى.", "ضع من كل دخل مالًا جانبًا للضرائب. ضريبة المبيعات ليست لك، بل لدائرة الضرائب.", "متى موعد الدفعة المقدمة التالية؟"]
+    "fristen": ["ركّب توك تقويم الأرض في حاسوب السفينة. الآن انطفأ الضوء. اذهب إليه.", "الفواتير والإيصالات 8 سنوات، الدفاتر 10 سنوات، الرسائل التجارية 6 سنوات. الإقرار الضريبي حتى 31 تموز/يوليو.", "حتى متى يجب أن أقدّم الإقرار الضريبي؟"]
+    "jule": ["أمام المغسلة شابة معها دلو. تريد أن تعمل هنا. تحدث مع يوله بيترسن.", "الحد الأدنى للأجر من 2027: 14,60 يورو في الساعة. تحتاج إلى Betriebsnummer وتسجّل كل موظف لدى صندوق التأمين الصحي.", "هل أنا مسجّل الآن لدى صندوق التأمين الصحي؟"]
+    "zahltag": ["نهاية الشهر. المستشارة الضريبية تنتظر مع الملف السميك بجانب آخر صحن طائر. اذهب إلى السيدة أختربرغ.", "الموظفة تكلّف أكثر من أجرها الإجمالي: تضاف حصة الشركة في التأمين الاجتماعي والتأمين ضد الحوادث.", "كم تكلّفني الموظفة فعلًا في الشهر؟"]
+fa:
+  kurz:
+    - "حسابداری: شرکت‌های کوچک یک محاسبهٔ سادهٔ سود (EÜR) انجام می‌دهند. GmbH، UG و شرکت‌های بزرگ ترازنامه (Bilanz) لازم دارند."
+    - "نگهداری: صورت‌حساب‌ها و رسیدها ۸ سال، دفترها و حساب‌های سالانه ۱۰ سال."
+    - "مالیات: مرتب پول کنار بگذارید – برای Einkommensteuer، Gewerbesteuer و Umsatzsteuer. اظهارنامهٔ مالیاتی تا ۳۱ ژوئیه."
+    - "صورت‌حساب باید اطلاعات معینی داشته باشد. از ۲۰۲۵ باید بتوانید صورت‌حساب الکترونیکی دریافت کنید."
+    - "کارکنان: ثبت در بیمهٔ درمانی، حداقل دستمزد (از ۲۰۲۷: ساعتی ۱۴٫۶۰ یورو) و وظایف دیگر."
+  plus:
+    t-quittung: "خیلی از رسیدها روی کاغذ حرارتی چاپ شده‌اند. بعد از چند ماه نوشته پاک می‌شود. فوراً یک عکس یا اسکن خوانا بگیرید. از مشاور مالیاتی بپرسید که آیا کاغذ را هم باید نگه دارید."
+    t-urlaub: "«ولی من در ساحل به شرکت فکر کردم!» خیلی‌ها این را امتحان کرده‌اند. ادارهٔ مالیات هم مرخصی می‌رود و فرقش را می‌داند."
+    t-grundfreibetrag: "فکرش این است: پولی که برای زندگی واقعاً لازم است، باید بدون مالیات بماند. برای زن و شوهری که با هم مالیات می‌دهند، مبلغ دو برابر است."
+    t-steuerkonto: "خیلی از خویش‌فرمایان همان روز پرداخت ۲۵ تا ۳۵ درصد سود را به حساب دوم می‌فرستند. اینکه برای شما چقدر درست است، مشاور مالیاتی می‌تواند حساب کند."
+    t-nummer: "هر شماره فقط یک بار وجود دارد. رایج است: سال و عدد، مثلاً 2027-001، 2027-002، 2027-003. آن وقت هر صورت‌حساب را زود پیدا می‌کنید."
+  spiel:
+    start: ["در مزرعه‌ای نزدیک کلاین کروگن سفینه‌ای فرود آمده است. فضایی‌ها مهربان‌اند و شرکتی ساخته‌اند: شست‌وشوی بشقاب‌پرنده. همه چیز ثبت شده است. فقط یک مشکل هست: در سیارهٔ آن‌ها کاغذ شیرینی است. همهٔ رسیدها را می‌خورند! از امروز حسابداری با شماست. پوشه را محکم بگیرید."]
+    "beleg": ["جلوی سفینه موجودی سبز ایستاده و می‌جود. تکه‌ای کاغذ از دهانش بیرون است. با بلیپ حرف بزنید.", "صورت‌حساب، رسید و گردش حساب مدرک هستند. آن‌ها را ۸ سال نگه می‌دارید.", "می‌شود لطفاً برای این یک رسید بگیرم؟"]
+    "aufheben": ["باد کاغذها را در مزرعه پخش کرده است. انوی کشاورز کلاهش را گرفته. پیش او بروید.", "همهٔ درآمدها و هزینه‌های شرکت در پوشهٔ شرکت می‌رود. خریدهای شخصی آنجا جا ندارد.", "این هزینهٔ شرکت است."]
+    "gewinn": ["بلیپ جلوی سفینه میزی گذاشته است. صندوق ماه اول روی آن است. خیلی‌ها پول می‌خواهند. پیش بلیپ بروید.", "سود = درآمد منهای هزینه‌های شرکت. سفر، غذای شخصی و جریمه سود را کمتر نمی‌کند.", "این شخصی است یا برای شرکت؟"]
+    "form": ["در سفینه همه چیز چشمک می‌زند. سمت چپ یک فضایی صورتی با انگشت پا حساب می‌کند. پیش مادربزرگ کواپ بروید.", "شرکت‌های کوچک یک‌نفره و مشاغل آزاد EÜR انجام می‌دهند. GmbH و UG همیشه ترازنامه لازم دارند.", "برای شرکت من EÜR کافی است؟"]
+    "rechnung": ["سمت راست یک فضایی آبی همهٔ دکمه‌ها را فشار می‌دهد. از سقف واژه می‌ریزد. به توک کمک کنید.", "روی صورت‌حساب: هر دو نام و نشانی، شمارهٔ مالیاتی، تاریخ، شمارهٔ صورت‌حساب، چه و کی، مبلغ و مالیات.", "می‌شود لطفاً صورت‌حسابی با همهٔ اطلاعات برایم بفرستید؟"]
+    "erechnung": ["وسط سفینه پستچی ایستاده و منتظر امضاست. با سلما آیدین حرف بزنید.", "PDF صورت‌حساب الکترونیکی نیست. همین حالا هم باید بتوانید از شرکت‌های دیگر صورت‌حساب الکترونیکی بگیرید.", "این صورت‌حساب الکترونیکی است یا فقط PDF؟"]
+    "steuern": ["مادربزرگ کواپ شیشهٔ بزرگی پر از پول از کمد آورده است. باز جلوی آن صف است. دوباره پیش او بروید.", "از هر درآمدی برای مالیات پول کنار بگذارید. مالیات بر فروش مال شما نیست، مال ادارهٔ مالیات است.", "پیش‌پرداخت بعدی کی است؟"]
+    "fristen": ["توک تقویم زمین را در کامپیوتر سفینه گذاشته است. حالا چراغ‌ها خاموش است. پیش او بروید.", "صورت‌حساب و رسید ۸ سال، دفترها ۱۰ سال، نامه‌های کاری ۶ سال. اظهارنامهٔ مالیاتی تا ۳۱ ژوئیه.", "تا کی باید اظهارنامهٔ مالیاتی را بدهم؟"]
+    "jule": ["جلوی کارواش زن جوانی با سطل ایستاده است. می‌خواهد اینجا کار کند. با یوله پترزن حرف بزنید.", "حداقل دستمزد از ۲۰۲۷: ساعتی ۱۴٫۶۰ یورو. به Betriebsnummer نیاز دارید و هر کارمند را در بیمهٔ درمانی ثبت می‌کنید.", "من در بیمهٔ درمانی ثبت شده‌ام؟"]
+    "zahltag": ["آخر ماه است. مشاور مالیاتی با پوشهٔ کلفت کنار آخرین بشقاب‌پرنده منتظر است. پیش خانم آختربرگ بروید.", "یک کارمند بیشتر از دستمزد ناخالصش هزینه دارد: سهم شرکت در بیمهٔ اجتماعی و بیمهٔ حوادث اضافه می‌شود.", "یک کارمند واقعاً در ماه چقدر برایم هزینه دارد؟"]
+tr:
+  kurz:
+    - "Muhasebe: Küçük şirketler basit bir kâr hesabı (EÜR) yapar. GmbH, UG ve büyük şirketler bilanço (Bilanz) hazırlar."
+    - "Saklama: faturalar ve fişler 8 yıl, defterler ve yıl sonu hesapları 10 yıl."
+    - "Vergiler: Düzenli olarak para ayırın – Einkommensteuer, Gewerbesteuer ve Umsatzsteuer için. Vergi beyannamesi 31 Temmuz’a kadar."
+    - "Faturalarda belirli bilgiler olmalıdır. E-faturaları 2025’ten beri alabilmeniz gerekir."
+    - "Çalışanlar: sağlık sigortasına kayıt, asgari ücret (2027’den itibaren saatte 14,60 euro) ve başka yükümlülükler."
+  plus:
+    t-quittung: "Birçok fiş termal kâğıda basılır. Birkaç ay sonra yazı silinir. Hemen okunaklı bir fotoğraf çekin veya tarayın. Kâğıdı da saklamanız gerekip gerekmediğini mali müşavirinize sorun."
+    t-urlaub: "“Ama plajda şirketi düşündüm!” Bunu çok kişi denedi. Vergi dairesi de izne çıkar ve farkı bilir."
+    t-grundfreibetrag: "Düşünce şu: Yaşamak için mutlaka gereken para vergisiz kalsın. Vergiyi birlikte ödeyen evli çiftler için iki katı geçerlidir."
+    t-steuerkonto: "Birçok serbest çalışan ödeme günü kârın yüzde 25–35’ini hemen ikinci bir hesaba aktarır. Sizin için doğru oranı bir mali müşavir hesaplayabilir."
+    t-nummer: "Her numara yalnızca bir kez vardır. Yaygın olan: yıl ve sayı, örneğin 2027-001, 2027-002, 2027-003. Böylece her faturayı çabuk bulursunuz."
+  spiel:
+    start: ["Klein Krögen yakınında bir tarlaya uzay gemisi indi. Uzaylılar dost canlısı ve bir şirket kurdular: uçan daireler için yıkama istasyonu. Her şey kayıtlı. Tek bir sorun var: Onların gezegeninde kâğıt şekerlemedir. Bütün fişleri yiyorlar! Bugünden itibaren muhasebe sizsiniz. Klasörü sıkı tutun."]
+    "beleg": ["Uzay gemisinin önünde yeşil bir yaratık bir şey çiğniyor. Ağzından bir kâğıt parçası sarkıyor. Blip ile konuşun.", "Faturalar, fişler ve hesap özetleri belgedir. Onları 8 yıl saklarsınız.", "Bunun için bir fiş alabilir miyim?"]
+    "aufheben": ["Rüzgâr kâğıtları tarlaya savurdu. Çiftçi Enno şapkasını tutuyor. Yanına gidin.", "Şirketin klasörüne şirketin bütün gelirleri ve giderleri girer. Özel alışverişler oraya ait değildir.", "Bu, şirketin gideri."]
+    "gewinn": ["Blip geminin önüne bir masa kurdu. Üstünde ilk ayın kasası var. Birçok kişi para istiyor. Blip’in yanına gidin.", "Kâr = gelirler eksi şirketin giderleri. Tatil, özel yemek ve para cezası kârı azaltmaz.", "Bu özel mi, şirket için mi?"]
+    "form": ["Gemide her şey yanıp sönüyor. Solda pembe bir uzaylı ayak parmaklarıyla hesap yapıyor. Quapp Nine’nin yanına gidin.", "Küçük şahıs işletmeleri ve serbest meslekler EÜR yapar. GmbH ve UG her zaman bilanço hazırlar.", "Benim şirketim için EÜR yeterli mi?"]
+    "rechnung": ["Sağda mavi bir uzaylı bütün düğmelere basıyor. Tavandan kelimeler düşüyor. Tock’a yardım edin.", "Faturada olmalı: iki tarafın adı ve adresi, vergi numarası, tarih, fatura numarası, ne ve ne zaman, tutar ve vergi.", "Bana bütün bilgilerin olduğu bir fatura gönderebilir misiniz?"]
+    "erechnung": ["Geminin ortasında postacı bir imza bekliyor. Selma Aydın ile konuşun.", "PDF, e-fatura değildir. Başka şirketlerin e-faturalarını şimdiden alabilmeniz gerekir.", "Bu bir e-fatura mı, yoksa yalnızca PDF mi?"]
+    "steuern": ["Quapp Nine dolaptan para dolu büyük bir kavanoz çıkardı. Önünde yine kuyruk var. Bir daha yanına gidin.", "Her gelirden vergi için para ayırın. KDV sizin değil, vergi dairesinindir.", "Bir sonraki peşin ödeme ne zaman?"]
+    "fristen": ["Tock dünya takvimini gemi bilgisayarına taktı. Şimdi gemide ışık yok. Yanına gidin.", "Faturalar ve fişler 8 yıl, defterler 10 yıl, iş mektupları 6 yıl. Vergi beyannamesi 31 Temmuz’a kadar.", "Vergi beyannamesini ne zamana kadar vermeliyim?"]
+    "jule": ["Yıkama istasyonunun önünde kovalı genç bir kadın duruyor. Burada çalışmak istiyor. Jule Petersen ile konuşun.", "2027’den itibaren asgari ücret: saatte 14,60 euro. Betriebsnummer gerekir ve her çalışanı sağlık sigortasına bildirirsiniz.", "Sağlık sigortasına kaydım yapıldı mı?"]
+    "zahltag": ["Ay sonu. Mali müşavir kalın klasörle son dairenin yanında bekliyor. Bayan Achterberg’in yanına gidin.", "Bir çalışan brüt ücretinden daha pahalıdır: Şirketin sosyal sigorta payı ve kaza sigortası eklenir.", "Bir çalışan bana ayda gerçekten kaça mal olur?"]
+bg:
+  kurz:
+    - "Счетоводство: малките фирми правят проста сметка на печалбата (EÜR). GmbH, UG и големите фирми трябва да правят баланс (Bilanz)."
+    - "Съхранение: фактури и касови бележки 8 години, книги и годишни отчети 10 години."
+    - "Данъци: редовно заделяйте пари – за Einkommensteuer, Gewerbesteuer и Umsatzsteuer. Данъчна декларация до 31 юли."
+    - "Във фактурите трябва да има определени данни. От 2025 г. трябва да можете да получавате електронни фактури."
+    - "Служители: регистрация в здравната каса, минимална заплата (от 2027 г. 14,60 евро на час) и други задължения."
+  plus:
+    t-quittung: "Много касови бележки са на термохартия. След няколко месеца текстът изчезва. Веднага направете четлива снимка или скан. Попитайте данъчния си консултант дали да пазите и хартията."
+    t-urlaub: "„Но аз мислех за фирмата на плажа!“ Мнозина са опитвали. И в данъчната служба ходят в отпуск и знаят разликата."
+    t-grundfreibetrag: "Идеята: парите, които са абсолютно нужни за живот, да останат без данък. За съпрузи, които плащат данъци заедно, важи двойната сума."
+    t-steuerkonto: "Много самонаети още в деня на плащането превеждат 25 до 35 процента от печалбата в друга сметка. Колко е правилно за Вас, може да изчисли данъчен консултант."
+    t-nummer: "Всеки номер съществува само веднъж. Често се пише: година и число, например 2027-001, 2027-002, 2027-003. Така бързо намирате всяка фактура."
+  spiel:
+    start: ["На едно поле край Клайн Крьоген кацна космически кораб. Извънземните са дружелюбни и основаха фирма: автомивка за летящи чинии. Всичко е регистрирано. Има само един проблем: на тяхната планета хартията е сладкиш. Те изяждат всички бележки! От днес счетоводството сте Вие. Дръжте здраво папката."]
+    "beleg": ["Пред кораба стои зелено същество и дъвче. От устата му се подава парче хартия. Говорете с Блип.", "Фактурите, касовите бележки и извлеченията от сметка са документи. Пазите ги 8 години.", "Може ли да получа касова бележка за това?"]
+    "aufheben": ["Вятърът разпиля листове по полето. Фермерът Ено вече си държи шапката. Отидете при него.", "В папката на фирмата влизат всички приходи и разходи на фирмата. Личните покупки не са за там.", "Това е разход на фирмата."]
+    "gewinn": ["Блип сложи маса пред кораба. На нея е касата от първия месец. Много хора искат пари. Отидете при Блип.", "Печалба = приходи минус разходи на фирмата. Почивка, лична храна и глоби не намаляват печалбата.", "Това лично ли е, или е за фирмата?"]
+    "form": ["В кораба всичко мига. Вляво розова извънземна смята с пръстите на краката. Отидете при баба Квап.", "Малките еднолични фирми и свободните професии правят EÜR. GmbH и UG винаги правят баланс.", "Достатъчна ли е EÜR за моята фирма?"]
+    "rechnung": ["Вдясно син извънземен натиска всички копчета. От тавана падат думи. Помогнете на Ток.", "Във фактурата има: двете имена и адреси, данъчен номер, дата, номер на фактурата, какво и кога, сума и данък.", "Може ли да ми изпратите фактура с всички данни?"]
+    "erechnung": ["По средата на кораба пощальонката чака подпис. Говорете със Селма Айдън.", "PDF не е електронна фактура. Електронни фактури от други фирми трябва да можете да получавате още сега.", "Това електронна фактура ли е, или само PDF?"]
+    "steuern": ["Баба Квап извади от шкафа голям буркан с пари. Пред него пак има опашка. Отидете отново при нея.", "От всеки приход заделяйте пари за данъци. ДДС не е Ваш, а на данъчната служба.", "Кога е следващото авансово плащане?"]
+    "fristen": ["Ток вгради земния календар в бордовия компютър. Сега в кораба няма светлина. Отидете при него.", "Фактури и бележки 8 години, книги 10 години, търговски писма 6 години. Данъчна декларация до 31 юли.", "До кога трябва да подам данъчната декларация?"]
+    "jule": ["Пред автомивката стои млада жена с кофа. Иска да работи тук. Говорете с Юле Петерсен.", "Минимална заплата от 2027 г.: 14,60 евро на час. Трябва Ви Betriebsnummer и регистрирате всеки служител в здравната каса.", "Регистриран ли съм вече в здравната каса?"]
+    "zahltag": ["Краят на месеца е. Данъчната консултантка чака с дебелата папка до последната чиния. Отидете при госпожа Ахтерберг.", "Една служителка струва повече от брутната си заплата: добавят се делът на фирмата за социално осигуряване и застраховката за злополуки.", "Колко ми струва наистина една служителка на месец?"]
+ro:
+  kurz:
+    - "Contabilitate: firmele mici fac un calcul simplu al profitului (EÜR). GmbH, UG și firmele mari au nevoie de un bilanț (Bilanz)."
+    - "Păstrare: facturile și chitanțele 8 ani, registrele și conturile anuale 10 ani."
+    - "Impozite: puneți regulat bani deoparte – pentru Einkommensteuer, Gewerbesteuer și Umsatzsteuer. Declarația fiscală până la 31 iulie."
+    - "Facturile trebuie să conțină anumite date. Din 2025 trebuie să puteți primi facturi electronice."
+    - "Angajați: înscrierea la casa de sănătate, salariul minim (din 2027: 14,60 euro pe oră) și alte obligații."
+  plus:
+    t-quittung: "Multe bonuri sunt tipărite pe hârtie termică. După câteva luni scrisul dispare. Faceți imediat o poză clară sau o scanare. Întrebați consultantul fiscal dacă trebuie să păstrați și hârtia."
+    t-urlaub: "„Dar pe plajă m-am gândit la firmă!” Mulți au încercat deja. Și fiscul pleacă în concediu și știe diferența."
+    t-grundfreibetrag: "Ideea: banii de care ai neapărat nevoie ca să trăiești să rămână fără impozit. Pentru soții care plătesc impozitul împreună, suma este dublă."
+    t-steuerkonto: "Mulți independenți transferă chiar în ziua plății 25–35 la sută din profit într-un al doilea cont. Cât e potrivit pentru dumneavoastră poate calcula un consultant fiscal."
+    t-nummer: "Fiecare număr există o singură dată. Se folosește des: anul și un număr, de exemplu 2027-001, 2027-002, 2027-003. Așa găsiți repede orice factură."
+  spiel:
+    start: ["Într-un câmp de lângă Klein Krögen a aterizat o navă spațială. Extratereștrii sunt prietenoși și au înființat o firmă: o spălătorie pentru farfurii zburătoare. Totul este înregistrat. Există o singură problemă: pe planeta lor hârtia este un dulce. Mănâncă toate chitanțele! De azi, contabilitatea sunteți dumneavoastră. Țineți bine dosarul."]
+    "beleg": ["În fața navei, o ființă verde mestecă. Din gură îi iese o bucată de hârtie. Vorbiți cu Blip.", "Facturile, chitanțele și extrasele de cont sunt documente. Le păstrați 8 ani.", "Îmi puteți da, vă rog, o chitanță pentru asta?"]
+    "aufheben": ["Vântul a împrăștiat hârtii pe câmp. Fermierul Enno își ține deja pălăria. Mergeți la el.", "În dosarul firmei intră toate veniturile și cheltuielile firmei. Cumpărăturile private nu au ce căuta acolo.", "Aceasta este o cheltuială a firmei."]
+    "gewinn": ["Blip a pus o masă în fața navei. Pe ea este casa de bani din prima lună. Mulți vor bani. Mergeți la Blip.", "Profit = venituri minus cheltuielile firmei. Concediul, mâncarea privată și amenzile nu micșorează profitul.", "Asta este privat sau pentru firmă?"]
+    "form": ["În navă totul clipește. În stânga, o extraterestră roz socotește cu degetele de la picioare. Mergeți la bunica Quapp.", "Firmele individuale mici și profesiile liberale fac EÜR. GmbH și UG au nevoie întotdeauna de bilanț.", "Este suficientă EÜR pentru firma mea?"]
+    "rechnung": ["În dreapta, un extraterestru albastru apasă toate butoanele. Din tavan cad cuvinte. Ajutați-l pe Tock.", "Pe factură trebuie să fie: ambele nume și adrese, numărul fiscal, data, numărul facturii, ce și când, suma și taxa.", "Îmi puteți trimite, vă rog, o factură cu toate datele?"]
+    "erechnung": ["În mijlocul navei, poștărița așteaptă o semnătură. Vorbiți cu Selma Aydın.", "Un PDF nu este o factură electronică. Facturile electronice de la alte firme trebuie să le puteți primi deja acum.", "Aceasta este o factură electronică sau doar un PDF?"]
+    "steuern": ["Bunica Quapp a scos din dulap un borcan mare plin cu bani. În fața lui e iar coadă. Mergeți din nou la ea.", "Din fiecare încasare puneți bani deoparte pentru impozite. TVA nu vă aparține, ci fiscului.", "Când este următoarea plată în avans?"]
+    "fristen": ["Tock a montat calendarul Pământului în calculatorul de bord. Acum în navă nu mai e lumină. Mergeți la el.", "Facturi și chitanțe 8 ani, registre 10 ani, scrisori comerciale 6 ani. Declarația fiscală până la 31 iulie.", "Până când trebuie să depun declarația fiscală?"]
+    "jule": ["În fața spălătoriei stă o tânără cu o găleată. Vrea să lucreze aici. Vorbiți cu Jule Petersen.", "Salariul minim din 2027: 14,60 euro pe oră. Aveți nevoie de un Betriebsnummer și înscrieți fiecare angajat la casa de sănătate.", "Sunt deja înscris la casa de sănătate?"]
+    "zahltag": ["Este sfârșitul lunii. Consultanta fiscală așteaptă cu dosarul gros lângă ultima farfurie. Mergeți la doamna Achterberg.", "O angajată costă mai mult decât salariul ei brut: se adaugă partea firmei la asigurările sociale și asigurarea de accidente.", "Cât mă costă de fapt o angajată pe lună?"]
+pl:
+  kurz:
+    - "Księgowość: małe firmy robią proste obliczenie zysku (EÜR). GmbH, UG i duże firmy potrzebują bilansu (Bilanz)."
+    - "Przechowywanie: rachunki i dowody zakupu 8 lat, księgi i sprawozdania roczne 10 lat."
+    - "Podatki: proszę regularnie odkładać pieniądze – na Einkommensteuer, Gewerbesteuer i Umsatzsteuer. Zeznanie podatkowe do 31 lipca."
+    - "Faktury muszą zawierać określone dane. Od 2025 roku trzeba móc odbierać e-faktury."
+    - "Pracownicy: zgłoszenie w kasie chorych, płaca minimalna (od 2027: 14,60 euro za godzinę) i inne obowiązki."
+  plus:
+    t-quittung: "Wiele paragonów jest na papierze termicznym. Po kilku miesiącach druk znika. Proszę od razu zrobić czytelne zdjęcie lub skan. Doradca podatkowy powie, czy trzeba zachować też papier."
+    t-urlaub: "„Ale na plaży myślałem o firmie!” Wielu już próbowało. Urząd skarbowy też jeździ na urlop i zna różnicę."
+    t-grundfreibetrag: "Pomysł jest taki: pieniądze konieczne do życia mają być wolne od podatku. Dla małżeństw, które rozliczają się razem, kwota jest podwójna."
+    t-steuerkonto: "Wielu samozatrudnionych w dniu zapłaty od razu przelewa 25–35 procent zysku na drugie konto. Ile będzie dobre w Państwa przypadku, może policzyć doradca podatkowy."
+    t-nummer: "Każdy numer występuje tylko raz. Popularne: rok i liczba, na przykład 2027-001, 2027-002, 2027-003. Wtedy szybko znajdą Państwo każdą fakturę."
+  spiel:
+    start: ["Na polu koło Klein Krögen wylądował statek kosmiczny. Kosmici są mili i założyli firmę: myjnię dla latających talerzy. Wszystko jest zgłoszone. Jest tylko jeden problem: na ich planecie papier to słodycze. Zjadają wszystkie paragony! Od dziś księgowość to Państwo. Proszę mocno trzymać segregator."]
+    "beleg": ["Przed statkiem stoi zielona istota i coś żuje. Z ust wystaje jej kawałek papieru. Proszę porozmawiać z Blipem.", "Rachunki, paragony i wyciągi z konta to dowody księgowe. Przechowuje się je 8 lat.", "Czy mogę prosić o paragon?"]
+    "aufheben": ["Wiatr rozwiał papiery po polu. Rolnik Enno trzyma już kapelusz. Proszę do niego podejść.", "Do segregatora firmy idą wszystkie przychody i wydatki firmy. Prywatne zakupy tam nie należą.", "To jest wydatek firmy."]
+    "gewinn": ["Blip ustawił przed statkiem stół. Stoi na nim kasa z pierwszego miesiąca. Wiele osób chce pieniędzy. Proszę podejść do Blipa.", "Zysk = przychody minus wydatki firmy. Urlop, prywatne jedzenie i mandaty nie zmniejszają zysku.", "Czy to jest prywatne, czy dla firmy?"]
+    "form": ["Na statku wszystko miga. Po lewej różowa kosmitka liczy na palcach u nóg. Proszę podejść do babci Quapp.", "Małe firmy jednoosobowe i wolne zawody robią EÜR. GmbH i UG zawsze potrzebują bilansu.", "Czy dla mojej firmy wystarczy EÜR?"]
+    "rechnung": ["Po prawej niebieski kosmita naciska wszystkie guziki. Z sufitu spadają słowa. Proszę pomóc Tockowi.", "Na fakturze muszą być: obie nazwy i adresy, numer podatkowy, data, numer faktury, co i kiedy, kwota i podatek.", "Czy mogą mi Państwo przysłać fakturę ze wszystkimi danymi?"]
+    "erechnung": ["Na środku statku listonoszka czeka na podpis. Proszę porozmawiać z Selmą Aydın.", "PDF to nie e-faktura. E-faktury od innych firm trzeba móc odbierać już teraz.", "Czy to jest e-faktura, czy tylko PDF?"]
+    "steuern": ["Babcia Quapp wyjęła z szafy wielki słoik pełen pieniędzy. Przed nim znów jest kolejka. Proszę jeszcze raz do niej podejść.", "Z każdego wpływu proszę odkładać pieniądze na podatki. VAT nie należy do Państwa, tylko do urzędu skarbowego.", "Kiedy jest następna zaliczka?"]
+    "fristen": ["Tock wbudował ziemski kalendarz w komputer pokładowy. Teraz na statku nie ma światła. Proszę do niego podejść.", "Rachunki i dowody 8 lat, księgi 10 lat, listy handlowe 6 lat. Zeznanie podatkowe do 31 lipca.", "Do kiedy muszę złożyć zeznanie podatkowe?"]
+    "jule": ["Przed myjnią stoi młoda kobieta z wiadrem. Chce tu pracować. Proszę porozmawiać z Jule Petersen.", "Płaca minimalna od 2027: 14,60 euro za godzinę. Potrzebny jest Betriebsnummer, a każdego pracownika zgłasza się w kasie chorych.", "Czy jestem już zgłoszony w kasie chorych?"]
+    "zahltag": ["Koniec miesiąca. Doradczyni podatkowa czeka z grubym segregatorem obok ostatniego talerza. Proszę podejść do pani Achterberg.", "Pracownica kosztuje więcej niż jej płaca brutto: dochodzą składki firmy na ubezpieczenia społeczne i ubezpieczenie wypadkowe.", "Ile naprawdę kosztuje mnie pracownica w miesiącu?"]
+ku:
+  kurz:
+    - "Hesabdarî: Şîrketên biçûk hesabekî hêsan ê qezencê (EÜR) çêdikin. Ji GmbH, UG û şîrketên mezin re bîlanço (Bilanz) lazim e."
+    - "Parastin: fatûre û meqbûz 8 sal, defter û hesabên salane 10 sal."
+    - "Bac: Bi rêkûpêk pere bidin aliyekî – ji bo Einkommensteuer, Gewerbesteuer û Umsatzsteuer. Beyannameya bacê heta 31ê Tîrmehê."
+    - "Divê li ser fatûreyan hin agahî hebin. Ji 2025an ve divê hûn bikaribin fatûreyên elektronîk bistînin."
+    - "Karmend: tomarkirin li sîgorteya tenduristiyê, mûçeya herî kêm (ji 2027an: saetê 14,60 euro) û erkên din."
+  plus:
+    t-quittung: "Gelek meqbûz li ser kaxezê termal têne çapkirin. Piştî çend mehan nivîs winda dibe. Di cih de wêneyekî zelal bikişînin an skan bikin. Ji şêwirmendê bacê bipirsin gelo divê hûn kaxezê jî biparêzin."
+    t-urlaub: "“Lê min li ber deryayê li şîrketê fikirî!” Gelekan ev ceribandiye. Daîreya bacê jî diçe betlaneyê û cudahiyê dizane."
+    t-grundfreibetrag: "Fikir ev e: Pereyê ku ji bo jiyanê mutleq lazim e, bila bê bac bimîne. Ji bo zewicandiyên ku bi hev re bacê didin, du qat e."
+    t-steuerkonto: "Gelek kesên serbixwe roja ku pere tê di cih de ji sedî 25 heta 35ê qezencê dişînin hesabekî duyem. Ji bo we çiqas rast e, şêwirmendê bacê dikare hesab bike."
+    t-nummer: "Her hejmar tenê carekê heye. Pir caran: sal û hejmar, mînak 2027-001, 2027-002, 2027-003. Wê demê hûn her fatûreyê zû dibînin."
+  spiel:
+    start: ["Li zeviyekê nêzîkî Klein Krögenê keştiyeke fezayê daket. Biyaniyên fezayê dostane ne û şîrketek ava kirine: şuştingeh ji bo sêniyên firok. Her tişt tomarkirî ye. Tenê pirsgirêkek heye: Li gerstêrka wan kaxez şîranî ye. Ew hemû meqbûzan dixwin! Ji îro ve hesabdarî hûn in. Dosyayê zexm bigirin."]
+    "beleg": ["Li ber keştiyê heyberek kesk tiştekî dicû. Ji devê wî perçeyek kaxez derdikeve. Bi Blip re biaxivin.", "Fatûre, meqbûz û derxistina hesabê belge ne. Hûn wan 8 salan diparêzin.", "Ji kerema xwe ez dikarim ji bo vê meqbûzekê bistînim?"]
+    "aufheben": ["Bayê kaxez li zeviyê belav kirine. Cotkar Enno kumê xwe digire. Herin cem wî.", "Hemû dahat û lêçûnên şîrketê dikevin dosyaya şîrketê. Kirînên taybet ne yên wir in.", "Ev lêçûna şîrketê ye."]
+    "gewinn": ["Blip li ber keştiyê maseyek danî. Li ser wê kaseya meha yekem heye. Gelek kes pere dixwazin. Herin cem Blip.", "Qezenc = dahat kêm lêçûnên şîrketê. Betlane, xwarina taybet û cezayên pereyan qezencê kêm nakin.", "Ev taybet e an ji bo şîrketê ye?"]
+    "form": ["Di keştiyê de her tişt dibiriqe. Li çepê biyaniyeke pembe bi tiliyên lingên xwe dihesibîne. Herin cem dapîra Quapp.", "Şîrketên yekkesî yên biçûk û pîşeyên azad EÜR çêdikin. Ji GmbH û UG re her dem bîlanço lazim e.", "Ji bo şîrketa min EÜR bes e?"]
+    "rechnung": ["Li rastê biyaniyekî şîn pê li hemû bişkokan dike. Ji banî peyv dikevin. Alîkariya Tock bikin.", "Li ser fatûreyê: her du nav û navnîşan, hejmara bacê, dîrok, hejmara fatûreyê, çi û kengî, mîqdar û bac.", "Hûn dikarin fatûreyeke bi hemû agahiyan ji min re bişînin?"]
+    "erechnung": ["Di nava keştiyê de postevan li benda îmzeyekê ye. Bi Selma Aydın re biaxivin.", "PDF ne fatûreya elektronîk e. Divê hûn ji niha ve bikaribin fatûreyên elektronîk ji şîrketên din bistînin.", "Ev fatûreya elektronîk e an tenê PDF e?"]
+    "steuern": ["Dapîra Quapp ji dolabê şûşeyeke mezin a tijî pere derxist. Li ber wê dîsa rêz heye. Careke din herin cem wê.", "Ji her dahatê ji bo bacê pere bidin aliyekî. KDV ne ya we ye, ya daîreya bacê ye.", "Pêşdayîna din kengî ye?"]
+    "fristen": ["Tock salnameya Erdê xist komputera keştiyê. Niha di keştiyê de ronahî tune. Herin cem wî.", "Fatûre û meqbûz 8 sal, defter 10 sal, nameyên karsaziyê 6 sal. Beyannameya bacê heta 31ê Tîrmehê.", "Divê ez beyannameya bacê heta kengî bidim?"]
+    "jule": ["Li ber şuştingehê jineke ciwan bi satilekê radiweste. Dixwaze li vir bixebite. Bi Jule Petersen re biaxivin.", "Mûçeya herî kêm ji 2027an: saetê 14,60 euro. Ji we re Betriebsnummer lazim e û hûn her karmendî li sîgorteya tenduristiyê tomar dikin.", "Ez li sîgorteya tenduristiyê tomarkirî me?"]
+    "zahltag": ["Dawiya mehê ye. Şêwirmenda bacê bi dosyaya qalind li kêleka sêniya dawî disekine. Herin cem xanim Achterberg.", "Karmendek ji mûçeya xwe ya brut bêtir lêçûn e: para şîrketê ji sîgorteya civakî û sîgorteya qezayan lê zêde dibin.", "Karmendek bi rastî mehê bi çiqasî li min dikeve?"]

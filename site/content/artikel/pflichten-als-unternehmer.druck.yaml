@@ -1,0 +1,183 @@
+# Worksheet and test of the lesson "Pflichten als Unternehmer"; format: CLAUDE.md, "Worksheets and tests".
+blatt:
+  titel: "Die Waschanlage aus dem Weltraum"
+  auftakt: "Außerirdische haben eine Firma gegründet. Machen Sie die Buchhaltung und finden Sie das **Lösungswort**."
+  wissen:
+    - ["Quittungen für die Firma hebt man auf.", ja]
+    - ["Einnahmen minus Ausgaben ist der Gewinn.", ja]
+    - ["Privater Urlaub ist eine Ausgabe der Firma.", nein]
+    - ["Eine GmbH braucht eine Bilanz.", ja]
+    - ["Ein PDF ist eine E-Rechnung.", nein]
+    - ["Freie Berufe zahlen Gewerbesteuer.", nein]
+    - ["Die Umsatzsteuer der Kunden darf man behalten.", nein]
+    - ["Neue Mitarbeiter meldet man bei der Krankenkasse an.", ja]
+  rechnen:
+    titel: "Rechnen Sie."
+    beispiel: {person: enno, text: "Er nimmt 900 Euro ein und gibt 300 Euro aus. Gewinn: **600 Euro**.", leiste: ["900 Euro", "– 300 Euro", "=", "600 Euro"]}
+    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    plaetze:
+      - person: blip
+        text: "Einnahmen im Monat: 4.000 Euro. Ausgaben der Firma: **{}**. Gewinn: ____"
+        varianten:
+          - ["1.500 Euro", "2.500 Euro", "5.500 Euro", "3.500 Euro"]
+          - ["1.200 Euro", "2.800 Euro", "5.200 Euro", "3.800 Euro"]
+          - ["2.300 Euro", "1.700 Euro", "6.300 Euro", "2.700 Euro"]
+          - ["900 Euro", "3.100 Euro", "4.900 Euro", "3.900 Euro"]
+          - ["2.600 Euro", "1.400 Euro", "6.600 Euro", "2.400 Euro"]
+      - person: quapp
+        text: "Umsatzsteuer von Kunden: **{}**. Vorsteuer beim Einkaufen: 100 Euro. An das Finanzamt: ____"
+        tipp: "Tipp: Die Vorsteuer zieht man ab."
+        varianten:
+          - ["950 Euro", "850 Euro", "1.050 Euro", "950 Euro"]
+          - ["570 Euro", "470 Euro", "670 Euro", "570 Euro"]
+          - ["380 Euro", "280 Euro", "480 Euro", "380 Euro"]
+          - ["760 Euro", "660 Euro", "860 Euro", "760 Euro"]
+          - ["190 Euro", "90 Euro", "290 Euro", "190 Euro"]
+      - person: jule
+        text: "Sie arbeitet **{}** für 14,60 Euro pro Stunde. Ihr Bruttolohn: ____"
+        varianten:
+          - ["10 Stunden", "146 Euro", "139 Euro", "156 Euro"]
+          - ["20 Stunden", "292 Euro", "278 Euro", "302 Euro"]
+          - ["100 Stunden", "1.460 Euro", "1.390 Euro", "1.560 Euro"]
+          - ["50 Stunden", "730 Euro", "695 Euro", "780 Euro"]
+          - ["30 Stunden", "438 Euro", "417 Euro", "453 Euro"]
+  wahl:
+    titel: "Was machen Sie mit diesem Papier?"
+    anleitung: "Private Papiere gehören nicht in den Ordner der Firma. Kreuzen Sie an."
+    optionen: ["8 Jahre aufheben", "10 Jahre aufheben", "nicht in den Ordner"]
+    plaetze:
+      - person: blip
+        varianten:
+          - {text: "Er hat die Rechnung für neue Seife im Mund.", richtig: 0, warum: "Eine Rechnung hebt man 8 Jahre auf."}
+          - {text: "Er hat eine Quittung: Pizza für seine Party zu Hause.", richtig: 2, warum: "Die Party ist privat."}
+          - {text: "Er hat eine Quittung für einen Eimer in der Waschanlage.", richtig: 0, warum: "Das ist ein Beleg der Firma."}
+          - {text: "Er findet einen Prospekt für Gummistiefel.", richtig: 2, warum: "Werbung ist kein Beleg."}
+          - {text: "Er möchte den Jahresabschluss der Firma essen.", richtig: 1, warum: "Jahresabschlüsse hebt man 10 Jahre auf."}
+      - person: tock
+        varianten:
+          - {text: "Er druckt den Jahresabschluss aus.", richtig: 1, warum: "Jahresabschlüsse: 10 Jahre."}
+          - {text: "Er schreibt eine Rechnung an eine Kundin. Was macht er mit der Kopie?", richtig: 0, warum: "Auch eigene Rechnungen: 8 Jahre."}
+          - {text: "Er druckt das Rezept für seine Suppe.", richtig: 2, warum: "Das Rezept ist privat."}
+          - {text: "Er bekommt den Kontoauszug vom Firmenkonto.", richtig: 0, warum: "Ein Kontoauszug ist ein Beleg."}
+          - {text: "Er hat eine Rechnung für das neue Schild der Firma.", richtig: 0, warum: "Rechnungen: 8 Jahre."}
+      - person: quapp
+        varianten:
+          - {text: "Sie bezahlt privat eine Reise zum Mond.", richtig: 2, warum: "Die Reise ist privat."}
+          - {text: "Sie führt das Buch mit allen Einnahmen und Ausgaben.", richtig: 1, warum: "Bücher: 10 Jahre."}
+          - {text: "Sie hat das Buch vom letzten Jahr fertig geschrieben.", richtig: 1, warum: "Bücher: 10 Jahre."}
+          - {text: "Sie bekommt den Jahresabschluss von der Steuerberaterin.", richtig: 1, warum: "Jahresabschlüsse: 10 Jahre."}
+          - {text: "Sie kauft Schuhe für ihre fünf Füße.", richtig: 2, warum: "Schuhe für sich selbst sind privat."}
+  suche:
+    - ["Welches kleine Geschäft hat Mirela?", buchhaltung, SCHNEIDEREI]
+    - ["Einen Kassenzettel nennt man auch so (viele).", buchhaltung, QUITTUNGEN]
+    - ["Er hilft bei der Bilanz und bei den Steuern.", buchhaltung, STEUERBERATER]
+    - ["Freie Tage: keine Ausgabe der Firma", buchhaltung, URLAUB]
+    - ["So viel Geld im Jahr ist ganz ohne Einkommensteuer. Wie heißt es?", steuern, GRUNDFREIBETRAG]
+    - ["Wie oft schickt man die Umsatzsteuer-Voranmeldung meistens? Alle drei Monate, also …", steuern, VIERTELJÄHRLICH]
+    - ["An wen geht die Gewerbesteuer?", steuern, GEMEINDE]
+    - ["Wer bekommt im Beispiel die Rechnung? Hotel …", rechnungen, ABENDROT]
+    - ["Was hat Mirela für das Hotel gekürzt?", rechnungen, VORHÄNGE]
+    - ["Das braucht jede Website einer Firma.", weitere-pflichten, IMPRESSUM]
+    - ["Eine kleine Arbeit bis 633 Euro im Monat", mitarbeiter, MINIJOB]
+    - ["Von der Agentur für Arbeit braucht man eine …", mitarbeiter, BETRIEBSNUMMER]
+  woerter: [EINKAUFEN, VERMIETER, EINNAHMEN, POSTBOTIN, ANMELDUNG]
+  spiel: "Bitte nicht essen!"
+  spickzettel:
+    - ["Rechnungen und Belege aufheben:", 8, "Jahre"]
+    - ["Bücher und Jahresabschlüsse:", 10, "Jahre"]
+    - ["Geschäftsbriefe:", 6, "Jahre"]
+    - ["Steuererklärung bis zum", 31, "Juli"]
+    - ["Mindestlohn ab 2027:", "14,60", "Euro"]
+    - ["Freibetrag Gewerbesteuer:", "24.500", "Euro"]
+raetsel:
+  - ["Darin sammelt man Papiere.", ORDNER]
+  - ["Damit wäscht man sich die Hände.", SEIFE]
+  - ["Dort liegt das Geld im Laden.", KASSE]
+  - ["Er scheint in der Nacht.", MOND]
+  - ["Geld für die Arbeit", LOHN]
+  - ["Geld für die Wohnung, jeden Monat", MIETE]
+  - ["Er arbeitet auf dem Feld.", BAUER]
+  - ["Aus Papier, mit Geschichten zum Lesen", BUCH]
+  - ["Darin trägt man Wasser zum Putzen.", EIMER]
+  - ["Freie Tage am Meer", URLAUB]
+  - ["Sie bringt Briefe und Pakete.", POST]
+  - ["Er zeigt Tage und Monate.", KALENDER]
+test:
+  abc:
+    - - ["Eine Tischlerin kauft Holz für einen Auftrag. Was ist das?", "eine Ausgabe der Firma", "eine private Ausgabe", "eine Einnahme der Firma", "Sie braucht das Holz für die Arbeit."]
+      - ["Ein Kioskbesitzer kauft Eis für seine Kinder zu Hause. Was ist das?", "eine private Ausgabe", "eine Ausgabe der Firma", "eine Steuer", "Es ist nicht für den Kiosk."]
+      - ["Ein Fahrer bekommt ein Bußgeld, weil er bei Rot gefahren ist. Was gilt?", "Es senkt den Gewinn nicht.", "Es ist eine Ausgabe der Firma.", "Der Kunde muss es bezahlen.", "Bußgelder zählen nicht als Ausgabe der Firma."]
+      - ["Eine Gärtnerin bezahlt Werbung im Internet. Was ist das?", "eine Ausgabe der Firma", "eine private Ausgabe", "eine Strafe", "Werbung ist für die Firma."]
+      - ["Eine Kundin bezahlt im Laden 40 Euro. Was ist das für den Laden?", "eine Einnahme", "eine Ausgabe", "eine Vorauszahlung", "Die Firma bekommt Geld."]
+    - - ["Ein kleiner Blumenladen gehört einer Person. Er macht 60.000 Euro Umsatz. Was reicht?", "eine EÜR", "eine Bilanz mit Notar", "gar keine Buchhaltung", "Kleine Einzelunternehmen dürfen die einfache Rechnung machen."]
+      - ["Eine kleine UG macht 10.000 Euro Umsatz. Was braucht sie?", "eine Bilanz", "nur eine EÜR", "nur Kontoauszüge", "Eine UG braucht sie immer."]
+      - ["Ein freier Übersetzer möchte seinen Gewinn ausrechnen. Was macht er?", "eine EÜR", "eine Bilanz, das ist Pflicht", "nichts, das macht das Finanzamt", "Freie Berufe dürfen es einfach machen."]
+      - ["Ein Einzelunternehmen macht 900.000 Euro Umsatz mit einem Gewerbe. Was kommt auf die Firma zu?", "doppelte Buchführung", "keine Steuer mehr", "eine neue Betriebsnummer in jedem Monat", "Es liegt über der Grenze von 800.000 Euro."]
+      - ["Wer sagt einem Einzelunternehmen, dass es jetzt eine Bilanz braucht?", "das Finanzamt", "der Vermieter", "die Krankenkasse", "Es prüft Umsatz und Gewinn."]
+    - - ["Wer zahlt Körperschaftsteuer?", "eine GmbH", "eine freie Lehrerin", "ein Kiosk mit einem Besitzer", "Diese Steuer ist für GmbH, UG und AG."]
+      - ["Eine freie Künstlerin fragt: Welche Steuer zahle ich nicht?", "die Gewerbesteuer", "die Einkommensteuer", "alle Steuern", "Freie Berufe sind kein Gewerbe."]
+      - ["Ein Einzelunternehmen macht 15.000 Euro Gewinn. Wie viel Gewerbesteuer zahlt es?", "keine", "15 Prozent", "24.500 Euro", "Der Gewinn liegt unter dem Freibetrag."]
+      - ["Ein Kunde zahlt 119 Euro. 19 Euro davon sind Umsatzsteuer. Wem gehören sie?", "dem Finanzamt", "der Firma", "dem Kunden", "Die Firma gibt sie nur weiter."]
+      - ["Worauf zahlt eine Einzelunternehmerin Einkommensteuer?", "auf ihren Gewinn", "auf ihren Umsatz", "auf ihre Miete", "Zuerst zieht man die Ausgaben ab."]
+    - - ["Was darf auf einer Rechnung nicht fehlen?", "das Datum", "der Geburtstag des Kunden", "ein Foto der Ware", "Es ist eine Pflichtangabe."]
+      - ["Rechnung Nummer 2027-008 ist fertig. Welche Nummer hat die nächste?", "2027-009", "wieder 2027-008", "irgendeine Nummer", "Jede Nummer gibt es nur einmal."]
+      - ["Eine Kleinunternehmerin schreibt eine Rechnung. Was macht sie bei der Umsatzsteuer?", "Sie schreibt einen Hinweis.", "Sie berechnet 19 Prozent.", "Sie berechnet 7 Prozent.", "Sie sagt, dass sie keine Umsatzsteuer berechnet."]
+      - ["Auf einer Rechnung steht nur „Arbeit: 300 Euro“. Was fehlt zum Beispiel?", "was genau und wann", "der Beruf der Kundin", "die Zahl der Mitarbeiter", "Man muss sehen, wofür man zahlt."]
+      - ["Wo trägt man die eigene Steuernummer ein?", "auf der Rechnung", "auf dem Ausweis", "an der Tür des Ladens", "Oder man nimmt die USt-IdNr."]
+    - - ["Was ist eine E-Rechnung?", "eine Datei, die ein Computer lesen kann", "jede E-Mail mit einem Preis", "ein Foto von einer Rechnung", "Sie hat ein eigenes Format."]
+      - ["Ein Großhändler schickt einem kleinen Laden eine E-Rechnung. Was gilt?", "Der Laden muss sie annehmen können.", "Der Laden darf Papier verlangen.", "Der Laden muss nicht zahlen.", "Das ist seit 2025 Pflicht."]
+      - ["Ein Maler schickt seine Rechnung als PDF. Was ist das?", "eine normale Rechnung, keine E-Rechnung", "eine E-Rechnung", "eine Mahnung", "Ein PDF hat nicht das besondere Format."]
+      - ["Eine Privatperson lässt ihr Fahrrad reparieren. Braucht sie eine E-Rechnung?", "nein, nur Firmen untereinander", "ja, ab 10 Euro", "ja, immer", "Es geht um Rechnungen zwischen Firmen."]
+      - ["Was reicht, um E-Rechnungen zu bekommen?", "ein E-Mail-Postfach", "ein Fax", "ein eigener Server", "Man muss sie empfangen können."]
+    - - ["Vor der ersten Mitarbeiterin: Was braucht die Firma von der Agentur für Arbeit?", "eine Betriebsnummer", "eine Bilanz", "einen Kredit", "Sie ist kostenlos."]
+      - ["Wo meldet eine Firma einen neuen Mitarbeiter an?", "bei seiner Krankenkasse", "beim Notar", "bei seiner Bank", "Die Krankenkasse informiert die anderen."]
+      - ["Wer bezahlt die Unfallversicherung für Mitarbeiter?", "die Firma allein", "der Mitarbeiter allein", "beide zur Hälfte", "Sie wird nicht vom Lohn abgezogen."]
+      - ["Eine Mitarbeiterin verdient 1.000 Euro brutto. Was zahlt die Firma insgesamt?", "mehr als 1.000 Euro", "genau 1.000 Euro", "weniger als 1.000 Euro", "Der Anteil der Firma kommt dazu."]
+      - ["Ein Mitarbeiter ist seit einem Jahr in der Firma und jetzt drei Tage krank. Bekommt er Lohn?", "ja, wie immer", "nein, erst nach 6 Wochen", "nur die Hälfte", "Bis zu 6 Wochen zahlt die Firma weiter."]
+  janein:
+    - - ["Eine Rechnung ist 5 Jahre alt. Darf die Firma sie wegwerfen?", nein, "Sie muss 8 Jahre bleiben."]
+      - ["Ein Buch mit allen Ausgaben ist 9 Jahre alt. Darf es weg?", nein, "Bücher bleiben 10 Jahre."]
+      - ["Eine Quittung aus dem Jahr 2010 liegt noch im Ordner. Darf sie 2027 weg?", ja, "Die 8 Jahre sind lange vorbei."]
+      - ["Muss man auch Kontoauszüge der Firma aufheben?", ja, "Auch sie sind Belege."]
+      - ["Darf man einen Beleg wegwerfen, wenn die Steuererklärung fertig ist?", nein, "Man braucht ihn noch Jahre."]
+    - - ["Das Finanzamt verlangt oft schon im laufenden Jahr Geld. Stimmt das?", ja, "Das sind Vorauszahlungen."]
+      - ["Ist es klug, im ersten Jahr alles Geld privat auszugeben?", nein, "Später kommt die Rechnung vom Finanzamt."]
+      - ["Kann eine Firma die Vorsteuer von der Umsatzsteuer abziehen?", ja, "Sie hat sie beim Einkaufen schon bezahlt."]
+      - ["Können Kleinunternehmer die Vorsteuer abziehen?", nein, "Sie berechnen auch keine Umsatzsteuer."]
+      - ["Hat man mit einem Steuerberater mehr Zeit für die Steuererklärung?", ja, "Dann gilt eine spätere Frist."]
+    - - ["Braucht die Website einer kleinen Firma ein Impressum?", ja, "Alle sollen sehen, wem sie gehört."]
+      - ["Zahlen Gründer mit kleinem Gewinn am Anfang immer einen IHK-Beitrag?", nein, "In den ersten Jahren oft nicht."]
+      - ["Ist man mit einem Gewerbe Mitglied der IHK oder der Handwerkskammer?", ja, "Das passiert automatisch."]
+      - ["Kann man die Kosten für eine Steuerberaterin vom Gewinn abziehen?", ja, "Das ist eine Ausgabe der Firma."]
+      - ["Ist die eigene Einkommensteuer eine Ausgabe der Firma?", nein, "Sie ist privat."]
+    - - ["Eine Firma zahlt im April 2027 14 Euro pro Stunde. Ist das erlaubt?", nein, "Der Mindestlohn ist 14,60 Euro."]
+      - ["Eine Firma zahlt im Mai 2027 15 Euro pro Stunde. Ist das erlaubt?", ja, "Mehr als der Mindestlohn ist immer erlaubt."]
+      - ["Jemand verdient 2027 im Monat 600 Euro. Kann das ein Minijob sein?", ja, "Die Grenze ist 633 Euro."]
+      - ["Jemand verdient 2027 jeden Monat 800 Euro. Ist das ein Minijob?", nein, "Die Grenze ist 633 Euro."]
+      - ["Darf eine Firma jeden einstellen, ohne den Aufenthaltstitel zu prüfen?", nein, "Bei Menschen aus Nicht-EU-Ländern muss sie prüfen."]
+  wort:
+    - - ["Einnahmen: 5.000 Euro. Ausgaben: 3.200 Euro. Wie viel Euro Gewinn?", "1.800", "1.800 Euro", "5.000 – 3.200."]
+      - ["Einnahmen: 7.000 Euro. Ausgaben: 2.500 Euro. Wie viel Euro Gewinn?", "4.500", "4.500 Euro", "7.000 – 2.500."]
+      - ["Einnahmen: 3.600 Euro. Ausgaben: 1.400 Euro. Wie viel Euro Gewinn?", "2.200", "2.200 Euro", "3.600 – 1.400."]
+      - ["Einnahmen: 6.000 Euro. Ausgaben: 4.700 Euro. Wie viel Euro Gewinn?", "1.300", "1.300 Euro", "6.000 – 4.700."]
+      - ["Einnahmen: 8.000 Euro. Ausgaben: 4.900 Euro. Wie viel Euro Gewinn?", "3.100", "3.100 Euro", "8.000 – 4.900."]
+    - - ["Ihre Arbeit kostet 100 Euro ohne Steuer. Dazu kommen 19 Prozent. Wie viel Euro zahlt der Kunde?", "119", "119 Euro", "100 + 19."]
+      - ["Ihre Arbeit kostet 200 Euro ohne Steuer. Dazu kommen 19 Prozent. Wie viel Euro zahlt der Kunde?", "238", "238 Euro", "200 + 38."]
+      - ["Ihre Arbeit kostet 300 Euro ohne Steuer. Dazu kommen 19 Prozent. Wie viel Euro zahlt der Kunde?", "357", "357 Euro", "300 + 57."]
+      - ["Ihre Arbeit kostet 400 Euro ohne Steuer. Dazu kommen 19 Prozent. Wie viel Euro zahlt der Kunde?", "476", "476 Euro", "400 + 76."]
+      - ["Ihre Arbeit kostet 1.000 Euro ohne Steuer. Dazu kommen 19 Prozent. Wie viel Euro zahlt der Kunde?", "1.190", "1.190 Euro", "1.000 + 190."]
+    - - ["Sie bekommen 480 Euro Umsatzsteuer von Kunden. Beim Einkaufen haben Sie 80 Euro bezahlt. Wie viel Euro bekommt das Finanzamt?", "400", "400 Euro", "480 – 80."]
+      - ["Sie bekommen 950 Euro Umsatzsteuer von Kunden. Beim Einkaufen haben Sie 250 Euro bezahlt. Wie viel Euro bekommt das Finanzamt?", "700", "700 Euro", "950 – 250."]
+      - ["Sie bekommen 620 Euro Umsatzsteuer von Kunden. Beim Einkaufen haben Sie 120 Euro bezahlt. Wie viel Euro bekommt das Finanzamt?", "500", "500 Euro", "620 – 120."]
+      - ["Sie bekommen 330 Euro Umsatzsteuer von Kunden. Beim Einkaufen haben Sie 30 Euro bezahlt. Wie viel Euro bekommt das Finanzamt?", "300", "300 Euro", "330 – 30."]
+      - ["Sie bekommen 890 Euro Umsatzsteuer von Kunden. Beim Einkaufen haben Sie 90 Euro bezahlt. Wie viel Euro bekommt das Finanzamt?", "800", "800 Euro", "890 – 90."]
+    - - ["Die Steuererklärung für 2027 machen Sie allein. In welchem Monat ist 2028 der letzte Tag?", "Juli", "im Juli", "Bis zum 31. Juli."]
+      - ["Die erste Vorauszahlung für die Einkommensteuer im Jahr: In welchem Monat ist sie?", "März", "im März", "Am 10. März."]
+      - ["Die letzte Vorauszahlung für die Einkommensteuer im Jahr: In welchem Monat ist sie?", "Dezember", "im Dezember", "Am 10. Dezember."]
+      - ["Die Umsatzsteuer-Voranmeldung für April bis Juni: In welchem Monat ist der letzte Tag?", "Juli", "im Juli", "Bis zum 10. Juli."]
+      - ["Nach der Vorauszahlung im Juni: In welchem Monat kommt die nächste für die Einkommensteuer?", "September", "im September", "Am 10. September."]
+    - - ["Jemand arbeitet 2027 40 Stunden zum Mindestlohn von 14,60 Euro. Wie viel Euro brutto sind das?", "584", "584 Euro", "40 mal 14,60."]
+      - ["Jemand arbeitet 2027 5 Stunden zum Mindestlohn von 14,60 Euro. Wie viel Euro brutto sind das?", "73", "73 Euro", "5 mal 14,60."]
+      - ["Jemand arbeitet 2027 60 Stunden zum Mindestlohn von 14,60 Euro. Wie viel Euro brutto sind das?", "876", "876 Euro", "60 mal 14,60."]
+      - ["Jemand arbeitet 2027 15 Stunden zum Mindestlohn von 14,60 Euro. Wie viel Euro brutto sind das?", "219", "219 Euro", "15 mal 14,60."]
+      - ["Jemand arbeitet 2027 200 Stunden zum Mindestlohn von 14,60 Euro. Wie viel Euro brutto sind das?", "2.920", "2.920 Euro", "200 mal 14,60."]

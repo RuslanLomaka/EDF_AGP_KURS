@@ -1,0 +1,355 @@
+# The game "Bitte nicht essen!" in the lesson pflichten-als-unternehmer (```abenteuer block): aliens open a car wash for flying saucers and eat paper.
+# Main kind of play: "art: kasse" (assets/abenteuer-kasse.js) with own words: who gets money from the takings? What is left?
+# All people are invented; the amounts follow the rules of the lesson (minimum wage 2027, 19 percent VAT).
+# Translations of auftrag, merke and satz are in pflichten-als-unternehmer.sprachen.yaml under the same scene ids.
+titel: "Bitte nicht essen!"
+einleitung: "In einem Feld bei Klein Krögen ist ein Raumschiff gelandet. Die Außerirdischen sind freundlich und haben eine Firma gegründet: eine Waschanlage für fliegende Untertassen. Alles ist angemeldet. Es gibt nur ein Problem: Auf ihrem Planeten ist Papier eine Süßigkeit. Sie essen alle Belege! Sie sind ab heute die Buchhaltung. Halten Sie den Ordner gut fest."
+ende:
+  titel: "Alle Belege sind noch da. Fast alle."
+  ort: "in Klein Krögen"
+  alle: "Sie haben alles entdeckt. Die Außerirdischen nennen Sie jetzt „das Wesen, das alles aufhebt“."
+  spaeter: "Acht Jahre später …"
+  epilog:
+    - {szene: aufheben, gut: "Der erste Ordner darf jetzt weg. Es gab ein Fest. Blip hat ihn mit Senf gegessen.", sonst: "Das Finanzamt hat nach Belegen gefragt. Blip hat gesagt, sie waren lecker. Das war keine gute Antwort."}
+    - {szene: steuern, gut: "Auf dem Steuerkonto liegt immer genug Geld. Das Finanzamt schickt der Waschanlage jedes Jahr eine Karte zu Weihnachten.", sonst: "Im zweiten Jahr kam eine große Rechnung vom Finanzamt. Oma Quapp hat ihr Zweit-Raumschiff verkauft."}
+    - {szene: zahltag, gut: "Jule ist jetzt Chefin der Abteilung Glanz. Sie bekommt pünktlich Lohn und einmal im Jahr eine Reise zum Mond.", sonst: "Jule prüft ihre Abrechnung seitdem selbst. Zweimal. Blip hat viel von ihr gelernt."}
+    - {szene: erechnung, gut: "Die E-Rechnungen kommen alle pünktlich an. Tock mag sie nicht. Man kann sie nicht essen.", sonst: "Tock hat noch lange PDFs geschickt. Heute kann er es richtig. Es war ein langer Weg, auch für seinen Drucker."}
+    - {aufgaben: 3, gut: "Und Bauer Enno? Sein Feld ist berühmt. Er verkauft Kaffee an Touristen und schreibt perfekte Rechnungen."}
+stufen:
+  - {ab: 0, name: "Papierfresser", text: "Einige Belege sind verschwunden. Lesen Sie die Abschnitte 1 bis 5, dann klappt es besser."}
+  - {ab: 8, name: "Ordnerträger", text: "Der Ordner ist schon ziemlich dick. Achten Sie noch genauer auf die Steuern."}
+  - {ab: 13, name: "Buchhaltung der Galaxis", text: "Einnahmen, Ausgaben, Fristen: Sie haben den Überblick, hier und auf drei Monden."}
+  - {ab: 17, name: "Legende von Klein Krögen", text: "Kein Beleg fehlt, kein Cent ist verschwunden. Man spricht über Sie. Mit sechs Zungen."}
+helden:
+  - {name: "Samar Haddad", vorname: "Samar", anrede: "Frau Haddad", aussehen: {haut: "#dcab82", haar: "#2a1c22", frisur: tuch, hemd: "#7c3aed", hose: "#334155"}}
+  - {name: "Tomasz Nowak", vorname: "Tomasz", anrede: "Herr Nowak", aussehen: {haut: "#f3cdb4", haar: "#6b4a2c", frisur: kurz, bart: true, hemd: "#ea580c", hose: "#374151"}}
+  - {name: "Grace Owusu", vorname: "Grace", anrede: "Frau Owusu", aussehen: {haut: "#6f452c", haar: "#17131c", frisur: dutt, brille: true, hemd: "#fbbf24", hose: "#1f2937"}}
+  - {name: "Malte Jürgens", vorname: "Malte", anrede: "Herr Jürgens", aussehen: {haut: "#f6d5bb", haar: "#d8b46a", frisur: locken, hemd: "#0891b2", hose: "#4b5563"}}
+kasse:
+  worte: {behaelter: "In der Kasse", muenzen: "Euro", karte: "Notizen zu", oeffnen: "Kasse öffnen", schliessen: "Kasse schließen", zu: "Die Kasse ist zu.", noch: "Wie viel bleibt übrig?", ab: "das zahlt die Firma", vorher: "in der Kasse", weg: "bezahlt", rest: "übrig"}
+  boten:
+    enno: {name: "Enno Harms, Bauer und Vermieter", aussehen: {haut: "#eebf9d", haar: "#9ca3af", frisur: glatze, bart: true, hemd: "#b91c1c", hose: "#1e3a8a"}}
+    seife: {name: "Frau Schaum, Großhandel für Seife", aussehen: {haut: "#8d5a3a", haar: "#1f1a24", frisur: locken, hemd: "#38bdf8", hose: "#1f2937", jacke: "#ffffff"}}
+    reise: {name: "Reisebüro Milchstraße", aussehen: {haut: "#f1c9a5", haar: "#db2777", frisur: lang, hemd: "#facc15", hose: "#7c3aed"}}
+    versicherung: {name: "Herr Sicher, Betriebshaftpflicht", aussehen: {haut: "#d9a982", haar: "#3a2430", frisur: kurz, brille: true, hemd: "#ffffff", hose: "#1e293b", jacke: "#1d4ed8"}}
+    polizei: {name: "Hauptkommissarin Brandt", aussehen: {haut: "#f4dcc6", haar: "#a16207", frisur: dutt, hemd: "#1e3a8a", hose: "#172554"}}
+    pizza: {name: "Pizzeria Vesuv", aussehen: {haut: "#e2b48c", haar: "#17131c", frisur: kurz, bart: true, hemd: "#dc2626", hose: "#f3f4f6", jacke: "#ffffff"}}
+    laden: {name: "Werkzeugladen Kowalke", aussehen: {haut: "#f0cda0", haar: "#4b5563", frisur: kurz, hemd: "#15803d", hose: "#3f3f46"}}
+    finanzamt: {name: "Frau Pohl vom Finanzamt", aussehen: {haut: "#7a4b30", haar: "#1b1720", frisur: dutt, brille: true, hemd: "#ffffff", hose: "#1f2937", jacke: "#475569"}}
+    stadt: {name: "Herr Lütt von der Gemeinde", aussehen: {haut: "#f6d5bb", haar: "#c2410c", frisur: glatze, bart: true, hemd: "#4d7c0f", hose: "#374151"}}
+    krankenkasse: {name: "Frau Demir, Krankenkasse", aussehen: {haut: "#dcab82", haar: "#4a2c1d", frisur: lang, hemd: "#0e7490", hose: "#1f2937"}}
+    register: {name: "„Zentrales Firmen-Register“", aussehen: {haut: "#f3cdb4", haar: "#111827", frisur: kurz, brille: true, hemd: "#9ca3af", hose: "#111827", jacke: "#111827"}}
+    jule: {name: "Jule Petersen, Mitarbeiterin", aussehen: {haut: "#f1c9a5", haar: "#b5702c", frisur: locken, hemd: "#ec6ba6", hose: "#1d4ed8"}}
+    vermieter: {name: "Jules Vermieter", aussehen: {haut: "#eec3a0", haar: "#e5e7eb", frisur: kurz, hemd: "#a16207", hose: "#4b5563"}}
+    agentur: {name: "Mann mit einem Schild „Betriebsnummern“", aussehen: {haut: "#efc4a2", haar: "#1f2937", frisur: glatze, hemd: "#dc2626", hose: "#111827", jacke: "#7f1d1d"}}
+    bg: {name: "Frau Adeyemi, Berufsgenossenschaft", aussehen: {haut: "#5f3a26", haar: "#17131c", frisur: tuch, hemd: "#f97316", hose: "#334155"}}
+    steuerberatung: {name: "Rosalind Achterberg, Steuerberaterin", aussehen: {haut: "#f4dcc6", haar: "#6b7280", frisur: lang, brille: true, hemd: "#7f1d1d", hose: "#1f2937"}}
+orte:
+  feld:
+    titel: "Das Feld von Bauer Enno"
+    wann: "8 Uhr, im Weizen ist ein sehr runder Kreis"
+    jahreszeit: sommer
+    start: [10, 9]
+    karte:
+      - "AgAggAgggAggAgggAggAgA"
+      - "gЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫg"
+      - "gЫЫЫЫЫЫggggЛggЫЫЫЫЫЫЫg"
+      - "gЫЫЫЫggggggggggggЫЫЫЫg"
+      - "gЫЫЫggggЫЫggggЫggggЫЫg"
+      - "gЫЫggggЫЫЫЫggЫЫggggЫЫg"
+      - "gЫЫЫggggЫЫggggЫgggЫЫЫg"
+      - "gЫЫЫЫggggggggggggЫЫЫЫg"
+      - "gЫЫЫЫЫЫggggggЫЫЫЫЫЫЫЫg"
+      - "gЫЫЫЫЫЫЫЫgggЫЫЫЫЫЫЫЫЫg"
+      - "ggggggggggggggggggggig"
+    tiere: [{art: hund, von: [4, 10], bis: [16, 10], name: "Ein Hund", text: "Er heißt Anker und gehört Bauer Enno. Er bellt das Raumschiff an. Das Raumschiff bellt zurück."}]
+  schiff:
+    titel: "Im Raumschiff"
+    wann: "11 Uhr, das Büro ist auch die Küche"
+    licht: abend
+    start: [10, 9]
+    farben: {mauer: "#1e293b", wand: "#5eead4", boden: "#94a3b8"}
+    karte:
+      - "######################"
+      - "#WWNWWIWWWUWWWWIWWNWW#"
+      - "#ЯЯ................ЯЯ#"
+      - "#....................#"
+      - "#......tt............#"
+      - "#....................#"
+      - "#.............MM.....#"
+      - "#Y...................#"
+      - "#....................#"
+      - "#O.................YP#"
+      - "##########DD##########"
+  waschanlage:
+    titel: "Die Waschanlage „Sternenglanz“"
+    wann: "15 Uhr, die Schlange reicht bis zum Mond"
+    jahreszeit: sommer
+    start: [10, 9]
+    karte:
+      - "gAgggAggggAgggAgggAgAg"
+      - "XXXXXXXXgggggggggggggg"
+      - "EEFEEFEEggggggЛggggggg"
+      - "EEEddEEEgggggggggggggg"
+      - "hhhhhhhhhhhhhhhhhhhhhh"
+      - "hhhhhhhhhhhhhhhhhhhhhh"
+      - "hhhhhhhhhhhhhhhhhhhhhh"
+      - "gggЯgggggggggggggggggg"
+      - "gggggggggggggggg~~~~gg"
+      - "gAggggggggggggggg~~ggg"
+      - "gggggggggggggggggggggg"
+personen:
+  - {id: blip, name: "Blip", rolle: "vom Planeten Quast, Chef der Waschanlage", ort: feld, steht: [12, 7], treff: [11, 7], blick: links, aussehen: {wesen: alien, farbe: "#7ed957"}, nebenbei: ["„Quittungen schmecken nach Zitrone“, sagt Blip. „Alte Quittungen schmecken nach Käse. Sehr alte sind verboten.“", "„Wir haben den Kreis im Feld nicht gemacht“, sagt Blip. „Wir haben nur sehr schlecht geparkt.“"]}
+  - {id: enno, name: "Enno Harms", rolle: "Bauer, ihm gehört das Feld", ort: feld, steht: [6, 4], treff: [6, 5], blick: rechts, aussehen: {haut: "#eebf9d", haar: "#9ca3af", frisur: glatze, bart: true, hemd: "#b91c1c", hose: "#1e3a8a"}, nebenbei: ["„Moin“, sagt Enno. „Erst wollte ich die Polizei rufen. Dann haben sie Miete bezahlt.“", "„Meine Kühe finden die gut“, sagt Enno. „Die Kühe finden sonst niemanden gut.“"]}
+  - {id: quapp, name: "Oma Quapp", rolle: "712 Jahre alt, macht seit 600 Jahren Buchhaltung im Kopf", ort: schiff, steht: [4, 5], treff: [5, 5], blick: rechts, aussehen: {wesen: alien, farbe: "#f08ab8"}, nebenbei: ["„Bei uns zählt man mit den Füßen“, sagt Oma Quapp. „Darum ist unsere höchste Zahl elf.“", "„Ich habe drei Weltkriege verpasst“, sagt Oma Quapp. „Ich war nur kurz beim Bäcker.“"]}
+  - {id: tock, name: "Tock", rolle: "Bordcomputer-Techniker, liebt Knöpfe", ort: schiff, steht: [15, 5], treff: [14, 5], blick: links, aussehen: {wesen: alien, farbe: "#6db7f2"}, nebenbei: ["„Dieser Knopf macht Kaffee“, sagt Tock. „Dieser Knopf macht ein schwarzes Loch. Oder war es umgekehrt?“", "„Euer Internet ist süß“, sagt Tock. „So klein.“"]}
+  - {id: selma, name: "Selma Aydın", rolle: "Postbotin, wundert sich über nichts mehr", ort: schiff, steht: [10, 7], treff: [9, 7], blick: links, aussehen: {haut: "#e2b48c", haar: "#3a2430", frisur: dutt, hemd: "#facc15", hose: "#1e3a8a", jacke: "#facc15"}, nebenbei: ["„Adresse: Feld, drittes Raumschiff links“, liest Selma vor. „Es gibt nur eins. Aber ich habe es gefunden.“", "„Letzte Woche haben sie meine ganze Werbung gegessen“, sagt Selma. „Endlich mag sie jemand.“"]}
+  - {id: jule, name: "Jule Petersen", rolle: "möchte in der Waschanlage arbeiten", ort: waschanlage, steht: [6, 6], treff: [7, 6], blick: rechts, aussehen: {haut: "#f1c9a5", haar: "#b5702c", frisur: locken, hemd: "#ec6ba6", hose: "#1d4ed8"}, nebenbei: ["„Meine Mutter hat gesagt: Such dir etwas mit Zukunft“, sagt Jule. „Das hier kommt aus der Zukunft. Glaube ich.“", "„Untertassen wäscht man immer rechts herum“, sagt Jule. „Links herum werden sie schwindelig.“"]}
+  - {id: achterberg, name: "Rosalind Achterberg", rolle: "Steuerberaterin, sehr gute Nerven", ort: waschanlage, steht: [14, 6], treff: [13, 6], blick: links, aussehen: {haut: "#f4dcc6", haar: "#6b7280", frisur: lang, brille: true, hemd: "#7f1d1d", hose: "#1f2937"}, nebenbei: ["„Ich hatte schon Kunden, die ihre Belege in der Badewanne lagern“, sagt Frau Achterberg. „Essen ist neu.“", "„‚Entfernung zum Büro: vier Lichtjahre‘“, liest Frau Achterberg. „Das wird eine interessante Steuererklärung.“"]}
+nebenaufgaben:
+  - id: kuh
+    von: enno
+    titel: "Die Glocke von Berta"
+    bitte: "„Meine Kuh Berta hat ihre Glocke verloren“, sagt Enno. „Seit das Schiff da ist, tanzt sie. Dabei ist es passiert. Schauen Sie bitte rechts am Rand vom Kreis.“"
+    wartet: "„Die Glocke liegt rechts im Kreis“, sagt Enno. „Berta tanzt immer rechts herum.“"
+    ding: "Bertas Glocke"
+    bild: glocke
+    bei: [17, 5]
+    fund: "Die Glocke spielt leise eine Melodie. Das hat sie vorher nicht gemacht. Bringen Sie sie Enno."
+    dank: "„Klingt nach Weltraum“, sagt Enno. „Berta wird begeistert sein.“ Aus dem Stall kommt ein sehr tiefes Muh."
+  - id: keks
+    von: selma
+    an: quapp
+    titel: "Ein Paket für Oma Quapp"
+    bitte: "„Ein Paket für Quapp“, sagt Selma. „Absender: ein Papierladen. Inhalt: 500 Blatt, liniert. Können Sie es ihr geben? Mich möchte sie immer füttern.“"
+    wartet: "„Oma Quapp steht links bei den Knöpfen“, sagt Selma. „Sagen Sie Nein, wenn sie Ihnen Suppe anbietet.“"
+    ding: "Das Paket mit Papier"
+    bild: paket
+    dank: "„Liniert!“, ruft Oma Quapp. „Das ist mit Streifen! Wie Speck!“ Sie bietet Ihnen Suppe an. Sie sagen Nein."
+  - id: schwamm
+    von: jule
+    titel: "Der verschwundene Handschuh"
+    bitte: "„Mein Waschhandschuh ist weggeflogen“, sagt Jule. „Eine Untertasse ist gestartet, bevor ich fertig war. Er liegt bestimmt am Teich.“"
+    wartet: "„Schauen Sie links vom Teich“, sagt Jule. „Der Handschuh ist weich und ein bisschen magnetisch.“"
+    ding: "Der Waschhandschuh"
+    bild: handschuh
+    bei: [14, 9]
+    fund: "Der Handschuh schwebt einen Zentimeter über dem Gras. Bringen Sie ihn Jule."
+    dank: "„Super!“, sagt Jule. „Jetzt kann ich die Untertasse zu Ende waschen. Sie hat nur links geglänzt.“"
+entdeckungen:
+  - {ort: feld, bei: [11, 2], name: "Das Raumschiff", text: "Am Fenster klebt eine Umweltplakette. Sie ist grün. Das Schiff fliegt mit Limonade."}
+  - {ort: feld, bei: [20, 10], name: "Eine Bank am Feld", text: "Ein Schild: „Raumschiff gucken: 2 Euro. Mit Kaffee: 4 Euro. Quittung auf Wunsch. E. Harms.“"}
+  - {ort: schiff, bei: [2, 2], name: "Das Steuerpult", text: "Es gibt 300 Knöpfe. Auf einem steht: „Steuer“. Tock hat ihn gedrückt. Das Schiff ist nach links geflogen."}
+  - {ort: schiff, bei: [10, 1], name: "Eine Uhr", text: "Sie zeigt die Zeit auf Quast. Dort ist es gerade Dienstag. Schon seit 40 Jahren."}
+  - {ort: schiff, bei: [1, 7], name: "Ein Stapel Papier", text: "Auf dem Zettel oben steht: „Vorratskammer. Nicht vor dem Abendessen!“ Ein Blatt hat eine Bissstelle."}
+  - {ort: waschanlage, bei: [3, 3], name: "Die Tür vom Büro", text: "An der Tür hängt ein Schild: „Unser Impressum finden Sie auf der Website. Wir finden Sie überall.“ Es ist nett gemeint."}
+  - {ort: waschanlage, bei: [14, 2], name: "Eine nasse Untertasse", text: "Preisliste: „Kleine Untertasse 40 Euro. Große Untertasse 90 Euro. Tasse kostenlos.“"}
+  - {ort: waschanlage, bei: [17, 8], name: "Der Teich", text: "Das Waschwasser läuft hier nicht hinein, sagt Jule. Trotzdem haben die Enten seit gestern einen Akzent."}
+szenen:
+  - id: beleg
+    bei: blip
+    uhr: "8:00"
+    auftrag: "Vor dem Raumschiff steht ein grünes Wesen und kaut. Aus seinem Mund schaut ein Stück Papier. Sprechen Sie mit Blip."
+    text: "„Hallo, Buchhaltung!“, sagt Blip. „Wir haben gestern Seife gekauft, für die Waschanlage. Der Mensch im Laden hat mir diesen kleinen Zettel geschenkt. Sehr freundlich! Schmeckt nach Zitrone. Was macht ihr mit solchen Zetteln?“"
+    antworten:
+      - {punkte: 1, text: "Aufheben bis zur Steuererklärung, dann weg damit.", wirkung: "Blip legt den Zettel in den Kühlschrank. Für später. Aber nach der Steuererklärung ist es noch zu früh für den Papierkorb. Und für den Mund."}
+      - {punkte: 0, text: "Guten Appetit! Wichtig ist nur, was auf dem Konto steht.", wirkung: "Blip isst den ganzen Ordner. „Danke“, sagt er. Jetzt kann niemand mehr beweisen, dass Sie Seife gekauft haben. Die Seife schweigt."}
+      - {punkte: 2, text: "Halt! Das ist ein Beleg. Den heben wir 8 Jahre auf.", wirkung: "Blip zieht den Zettel langsam aus dem Mund. „Acht Jahre?“, fragt er. „Dann ist er ja reif!“ Man kann den Betrag noch lesen."}
+    tipp: "Eine Quittung ist ein Beleg. Wie lange bleibt sie im Ordner? Schauen Sie in Abschnitt 1."
+    merke: "Rechnungen, Quittungen und Kontoauszüge sind Belege. Sie heben sie 8 Jahre auf."
+    satz: "Kann ich dafür bitte eine Quittung bekommen?"
+  - id: aufheben
+    bei: enno
+    uhr: "9:00"
+    art: sammeln
+    auftrag: "Der Wind hat Papiere über das Feld geweht. Bauer Enno hält schon seinen Hut fest. Gehen Sie zu ihm."
+    text: "„Da fliegt eure Buchhaltung“, sagt Enno. „Ihr müsst schneller sein als das grüne Männchen. Aber packt nicht jeden Mist in den Ordner. Private Sachen gehören da nicht rein.“"
+    frage: "Was gehört in den Ordner der Firma? Gehen Sie zu den Papieren im Feld."
+    wahl: "Kommt das in den Ordner der Firma?"
+    ja: "In den Ordner"
+    nein: "Nicht in den Ordner"
+    tasche: "Im Ordner"
+    dinge:
+      - {bild: brief, name: "Rechnung für 40 Liter Seife", bei: [6, 3], gut: true, text: "Die Firma hat sie gekauft und bezahlt. Das ist eine Ausgabe, also ein Beleg."}
+      - {bild: paket, name: "Prospekt: „Jetzt neu! Gummistiefel!“", bei: [14, 3], text: "Das ist Werbung. Die darf Blip essen. Er wartet schon."}
+      - {bild: urkunde, name: "Kontoauszug vom Firmenkonto", bei: [5, 6], gut: true, text: "Er zeigt, was die Firma bekommen und bezahlt hat. Kontoauszüge gehören zu den Belegen."}
+      - {bild: wurst, name: "Kassenzettel: Pizza für Blips Geburtstag zu Hause", bei: [16, 6], text: "Lecker, aber privat. Private Einkäufe sind keine Ausgaben der Firma."}
+      - {bild: buch, name: "Kopie der Rechnung an eine Kundin", bei: [11, 8], gut: true, text: "Auch eigene Rechnungen hebt man auf. Sie zeigen die Einnahmen."}
+      - {bild: ball, name: "Zeichnung von Berta, der Kuh", bei: [10, 4], text: "Ein schönes Bild. Berta sieht darauf sehr klug aus. Aber das Finanzamt braucht es nicht."}
+    wirkung:
+      - "Im Ordner liegen jetzt eine Kuh, eine Pizza und viel Luft. Blip hat den Rest aufgeräumt. Auf seine Art."
+      - "„Fast“, sagt Enno und nimmt etwas aus dem Ordner. „Das hier ist kein Beleg. Das ist nur Papier.“"
+      - "„Sauber“, sagt Enno. Das ist das längste Lob, das er in diesem Jahr gesagt hat."
+    tipp: "Fragen Sie bei jedem Papier: Hat die Firma dafür Geld bezahlt oder bekommen? Lesen Sie Abschnitt 1."
+    merke: "In den Ordner der Firma gehören alle Einnahmen und Ausgaben der Firma. Private Einkäufe gehören nicht dazu."
+    satz: "Das ist eine Ausgabe der Firma."
+  - id: gewinn
+    bei: blip
+    person: blip
+    uhr: "10:00"
+    art: kasse
+    kulisse: feld
+    auftrag: "Blip hat vor dem Schiff einen Tisch aufgebaut. Darauf steht die Kasse vom ersten Monat. Viele Leute wollen Geld. Gehen Sie zu Blip."
+    text: "„4.000 Euro Einnahmen in einem Monat!“, ruft Blip. „Und wie viel davon ist jetzt Gewinn? Alle wollen etwas haben. Bezahlen Sie nur, was eine Ausgabe der Firma ist. Den Rest bezahle ich privat, aus meiner eigenen Tasche. Ich habe elf Taschen.“"
+    frage: "Einnahmen minus Ausgaben ist Gewinn. Was ist eine Ausgabe der Firma?"
+    lohn: 4000
+    zettel: ["Waschanlage „Sternenglanz“, Einzelunternehmen", "erster Monat", "Einnahmen: 4.000 Euro", "privat: großer Hunger, viel Fernweh"]
+    kommt:
+      - {wer: enno, was: "Miete für den Platz der Waschanlage", betrag: 800, recht: true, sagt: "„Moin. 800 Euro, wie besprochen. Der Kreis im Weizen kostet nichts, den fotografieren jetzt alle.“", darum: "Ohne Platz keine Waschanlage. Die Miete für die Firma ist eine Ausgabe der Firma."}
+      - {wer: reise, was: "Zwei Wochen Urlaub am Meer", betrag: 900, recht: false, sagt: "„Herr Blip hat Urlaub gebucht. Der Chef muss sich doch für die Firma erholen!“", darum: "Urlaub ist privat, auch für Chefs. Er senkt den Gewinn nicht."}
+      - {wer: seife, was: "Seife und Wachs für die Waschanlage", betrag: 350, recht: true, sagt: "„Eine Tonne Schaum, Duft: Sternenstaub. 350 Euro, hier ist die Rechnung. Bitte nicht essen.“", darum: "Material für die Arbeit ist eine Ausgabe der Firma."}
+      - {wer: laden, was: "Ein Hochdruckreiniger", betrag: 450, recht: true, sagt: "„Der hier putzt sogar Kometen. 450 Euro. Garantie gibt es nur auf diesem Planeten.“", darum: "Werkzeug für die Firma ist eine Ausgabe der Firma."}
+      - {wer: polizei, was: "Bußgeld für falsches Parken", betrag: 55, recht: false, sagt: "„Ihr Raumschiff stand vor der Feuerwehr. 55 Euro. Und es hat geblinkt.“", darum: "Bezahlen muss Blip das. Aber ein Bußgeld darf den Gewinn nicht kleiner machen."}
+      - {wer: versicherung, was: "Betriebshaftpflicht", betrag: 60, recht: true, sagt: "„Letzte Woche ist eine Untertasse vom Haken gefallen. Gut, dass Sie mich haben. 60 Euro.“", darum: "Eine Versicherung für die Firma ist eine Ausgabe der Firma."}
+      - {wer: pizza, was: "Pizza für Blip zu Hause, elf Stück", betrag: 95, recht: false, sagt: "„Elf Pizzen! Auch die Kartons hat er bestellt. Extra Kartons. 95 Euro.“", darum: "Das eigene Essen zu Hause ist privat."}
+    falsch: [2245, 1290]
+    fertig: "Blip staunt. „2.340 Euro Gewinn! Und der Urlaub?“ – „Den bezahlen Sie von Ihrem eigenen Geld“, sagen Sie. Blip sucht in Tasche sieben."
+    wirkung:
+      - "Die Firma hat jetzt Urlaub, Pizza und ein Bußgeld bezahlt. „Eine tolle Firma“, sagt Blip. Das Finanzamt sieht das anders."
+      - "Fast alles stimmt. Eine Pizza ist in die Buchhaltung gerutscht. Man sieht es am Käse."
+      - "„Einnahmen minus Ausgaben“, wiederholt Blip feierlich. „Auf Quast heißt das: Wumm minus Plopp.“"
+    tipp: "Fragen Sie immer: Ist das für die Firma oder für Blip privat? Lesen Sie Abschnitt 1."
+    merke: "Gewinn = Einnahmen minus Ausgaben der Firma. Urlaub, privates Essen und Bußgelder machen den Gewinn nicht kleiner."
+    satz: "Ist das privat oder für die Firma?"
+  - id: form
+    bei: quapp
+    uhr: "11:00"
+    auftrag: "Im Raumschiff blinkt alles. Links rechnet eine rosa Außerirdische mit den Füßen. Gehen Sie zu Oma Quapp."
+    text: "„Ein Mensch hat mir von einer Bilanz erzählt“, sagt Oma Quapp. „Mit doppelter Buchführung! Ich habe aber nur elf Zehen. Unsere Waschanlage ist ein Einzelunternehmen, mit etwa 48.000 Euro Umsatz und 28.000 Euro Gewinn im Jahr. Muss ich das wirklich machen?“"
+    antworten:
+      - {punkte: 2, text: "Nein. Für die kleine Firma reicht eine EÜR.", wirkung: "Oma Quapp zieht erleichtert ihre Schuhe an. Alle fünf. „Einnahmen minus Ausgaben, das kann ich im Schlaf“, sagt sie. Sie schläft ein und rechnet weiter."}
+      - {punkte: 1, text: "Vielleicht. Das entscheiden Sie am besten jedes Jahr neu.", wirkung: "Oma Quapp würfelt. So geht es nicht: Bei kleinen Firmen reicht die EÜR, erst über den Grenzen kommt die Bilanz. Eine Bilanz darf sie aber freiwillig machen."}
+      - {punkte: 0, text: "Ja, jede Firma in Deutschland braucht eine Bilanz.", wirkung: "Oma Quapp leiht sich die Füße der ganzen Mannschaft. Es wird eine sehr lange Nacht. Und eine sehr unnötige Bilanz."}
+    tipp: "Schauen Sie auf die Rechtsform und die Grenzen: 800.000 Euro Umsatz, 80.000 Euro Gewinn. Das steht in Abschnitt 1."
+    merke: "Kleine Einzelunternehmen und freie Berufe machen eine EÜR. GmbH und UG brauchen immer eine Bilanz."
+    satz: "Reicht für meine Firma eine EÜR?"
+  - id: rechnung
+    bei: tock
+    uhr: "12:00"
+    art: fangen
+    auftrag: "Rechts steht ein blauer Außerirdischer und drückt alle Knöpfe. Aus der Decke fallen Wörter. Helfen Sie Tock."
+    text: "„Ich schreibe unsere erste Rechnung!“, ruft Tock. „An die Firma Komet und Söhne. Der Drucker hat gefragt, was darauf stehen soll. Ich habe ‚alles‘ gesagt. Jetzt fällt alles herunter. Fangen Sie nur, was auf eine Rechnung gehört!“"
+    frage: "Fangen Sie nur, was auf eine Rechnung an eine andere Firma gehört."
+    bild: ordner
+    faellt:
+      - {text: "das Datum", gut: true}
+      - {text: "Rechnungsnummer", gut: true}
+      - {text: "Name des Kunden", gut: true}
+      - {text: "unsere Anschrift", gut: true}
+      - {text: "Steuernummer", gut: true}
+      - {text: "Steuersatz 19 %", gut: true}
+      - {text: "Betrag netto", gut: true}
+      - {text: "Tag der Leistung", gut: true}
+      - {text: "mein Geburtstag"}
+      - {text: "unser Gewinn"}
+      - {text: "PIN der Bank"}
+      - {text: "Name der Kuh"}
+      - {text: "Ausweisnummer"}
+      - {text: "Suppenrezept"}
+    wirkung:
+      - "Die Firma Komet und Söhne bekommt ein Suppenrezept und die PIN der Bank. Sie bedankt sich sehr. Tock ändert schnell die PIN."
+      - "Fast perfekt. Nur eine Angabe war zu viel oder zu wenig. Der Drucker seufzt."
+      - "„Diese Rechnung ist schöner als ein Sonnenuntergang“, sagt Tock. „Und wir haben zwei Sonnen.“"
+    tipp: "Wer, an wen, wann, was, wie viel und welche Steuer? Lesen Sie Abschnitt 3."
+    merke: "Auf eine Rechnung gehören: beide Namen und Anschriften, Steuernummer, Datum, Rechnungsnummer, was und wann, Betrag und Steuer."
+    satz: "Können Sie mir bitte eine Rechnung mit allen Angaben schicken?"
+  - id: erechnung
+    bei: selma
+    uhr: "13:00"
+    auftrag: "In der Mitte vom Raumschiff steht die Postbotin und wartet auf eine Unterschrift. Sprechen Sie mit Selma Aydın."
+    text: "„Ich verstehe das nicht“, sagt Selma. „Tock schickt seine Rechnung als PDF, mit einer E-Mail. Er sagt, das ist eine E-Rechnung, weil ein E davor steht. Ich bin nur die Post. Aber stimmt das?“"
+    antworten:
+      - {punkte: 0, text: "Ja, alles aus dem Computer ist eine E-Rechnung.", wirkung: "Tock freut sich und schickt auch sein Suppenrezept als E-Suppe. Der Kunde kann beides nicht einlesen."}
+      - {punkte: 1, text: "Nein, eine E-Rechnung muss man ausdrucken.", wirkung: "Tock druckt. Blip isst. Tock druckt noch einmal. Das Nein war richtig, aber der Grund nicht: Auf Papier ist es erst recht keine E-Rechnung."}
+      - {punkte: 2, text: "Nein. Eine E-Rechnung hat ein eigenes Format, das ein Computer lesen kann.", wirkung: "„Dann ist ein PDF nur ein Foto vom Papier“, sagt Selma. Tock drückt einen neuen Knopf. Der Computer vom Kunden sagt: „Danke, ich habe alles verstanden.“"}
+    tipp: "Schauen Sie in Abschnitt 3 beim Teil über die E-Rechnung nach."
+    merke: "Ein PDF ist keine E-Rechnung. E-Rechnungen von anderen Firmen müssen Sie schon jetzt empfangen können."
+    satz: "Ist das eine E-Rechnung oder nur ein PDF?"
+  - id: steuern
+    bei: quapp
+    person: quapp
+    uhr: "14:00"
+    art: kasse
+    kulisse: ufo
+    auftrag: "Oma Quapp hat ein großes Einmachglas voller Geld aus dem Schrank geholt. Davor steht schon wieder eine Schlange. Gehen Sie noch einmal zu ihr."
+    text: "„Drei gute Monate!“, sagt Oma Quapp. „5.950 Euro von der Firma Komet und Söhne. Davon sind 5.000 für das Waschen und 950 Umsatzsteuer. Ich möchte sofort ein neues Raumschiff kaufen. Oder kommt da noch jemand?“ Es klopft. Es kommt noch jemand."
+    frage: "Wer bekommt jetzt wirklich Geld? Lesen Sie zuerst die Notizen."
+    lohn: 5950
+    zettel: ["Einzelunternehmen, keine Kleinunternehmerin", "erwarteter Gewinn im ganzen Jahr: 20.000 Euro", "Umsatzsteuer von Kunden: 950 Euro", "Umsatzsteuer, die wir selbst beim Einkaufen bezahlt haben: 150 Euro", "Brief vom Finanzamt: Einkommensteuer, Vorauszahlung am 10. Juni, 400 Euro"]
+    kommt:
+      - {wer: finanzamt, was: "Umsatzsteuer für drei Monate", betrag: 800, recht: true, sagt: "„Guten Tag. 950 Euro haben Sie von Kunden bekommen, 150 haben Sie selbst bezahlt. Das macht 800 für uns.“", darum: "Die Umsatzsteuer der Kunden gehört dem Finanzamt. Was die Firma selbst bezahlt hat, zieht man vorher ab."}
+      - {wer: stadt, was: "Gewerbesteuer", betrag: 300, recht: false, sagt: "„Lütt von der Gemeinde. Ein Gewerbe zahlt Gewerbesteuer, das weiß doch jedes Kind! 300 Euro.“", darum: "20.000 Euro Gewinn liegen unter dem Freibetrag von 24.500 Euro. Einzelunternehmen zahlen dann keine Gewerbesteuer."}
+      - {wer: finanzamt, was: "Vorauszahlung Einkommensteuer, 10. Juni", betrag: 400, recht: true, sagt: "„Ich noch einmal. Heute ist der 10. Juni. Sie haben einen Brief von uns bekommen. Haben Sie ihn … noch?“", darum: "Das Finanzamt hat die Vorauszahlung im Brief festgelegt. Sie ist am 10. Juni fällig."}
+      - {wer: register, was: "Eintrag im „Zentralen Firmen-Register“", betrag: 398, recht: false, sagt: "„Letzte Mahnung! 398 Euro, sofort und in bar! Fragen kosten extra.“", darum: "Das ist ein teures Angebot, das wie ein Amt aussieht. Oma Quapp hat nichts bestellt."}
+      - {wer: krankenkasse, was: "Beitrag zur Krankenversicherung", betrag: 270, recht: true, sagt: "„Der Beitrag für diesen Monat, bitte. Und nein, fünf Füße kosten nicht extra.“", darum: "Selbstständige bezahlen ihre Krankenversicherung selbst. Sie ist Pflicht."}
+      - {wer: finanzamt, was: "Körperschaftsteuer", betrag: 500, recht: false, sagt: "„Jetzt noch die Körperschaftsteuer. Das ist … Moment. Welche Rechtsform haben Sie?“", darum: "Körperschaftsteuer zahlen nur Firmen wie GmbH, UG und AG. Die Waschanlage ist ein Einzelunternehmen."}
+    falsch: [5150, 3980]
+    fertig: "„4.480 Euro“, sagt Oma Quapp. „Und davon lege ich noch etwas für die nächste Steuer zur Seite.“ Sie schreibt auf das Glas: NICHT ESSEN. NICHT AUSGEBEN."
+    wirkung:
+      - "Das Glas ist fast leer, und die falschen Leute sind sehr zufrieden. „Auf Quast fressen wir solche Besucher“, sagt Oma Quapp. Sie macht einen Witz. Hoffentlich."
+      - "„Fast, mein Kind“, sagt Oma Quapp. Sie holt ein bisschen Geld zurück. Der Mann vom Firmen-Register hat noch nie jemanden so schnell laufen sehen. Mit fünf Füßen."
+      - "„Sie sind kein Mensch, Sie sind ein Taschenrechner“, sagt Oma Quapp. Auf Quast ist das ein Heiratsantrag. Sie lehnen höflich ab."
+    tipp: "Welche Steuern passen zu einem Einzelunternehmen mit 20.000 Euro Gewinn? Lesen Sie Abschnitt 2."
+    merke: "Legen Sie von jeder Einnahme Geld für Steuern zur Seite. Die Umsatzsteuer gehört nicht Ihnen, sondern dem Finanzamt."
+    satz: "Wann ist die nächste Vorauszahlung fällig?"
+  - id: fristen
+    bei: tock
+    uhr: "14:30"
+    art: verbinden
+    auftrag: "Tock hat den Kalender der Erde in den Bordcomputer eingebaut. Jetzt ist im Schiff das Licht aus. Gehen Sie zu ihm."
+    text: "„Unser Kalender kennt nur Dienstag“, sagt Tock. „Darum vergesse ich eure Zahlen immer. Verbinden Sie bitte die Kabel, dann merkt sich der Computer alles. Das rote Kabel ist übrigens eine Nudel.“"
+    frage: "Welche Zeit gehört wozu? Verbinden Sie die Paare."
+    paare:
+      - ["6 Jahre", "E-Mails mit Kunden über einen Auftrag"]
+      - ["8 Jahre", "Rechnungen und Quittungen"]
+      - ["10 Jahre", "Bücher und Jahresabschlüsse"]
+      - ["31. Juli", "Steuererklärung für das letzte Jahr"]
+      - ["10. Tag nach dem Zeitraum", "Umsatzsteuer-Voranmeldung"]
+    fertig: "Das Licht geht an. Der Bordcomputer sagt: „Heute ist Dienstag. Und in Klein Krögen ist der 10. Juni.“"
+    wirkung:
+      - "Der Computer möchte die Steuererklärung jetzt zehn Jahre lang abgeben. Jeden Dienstag."
+      - "Fast alle Kabel stimmen. Eins war die Nudel."
+      - "„Der Computer hat gelernt!“, ruft Tock. „Er möchte jetzt auch Steuerberater werden.“"
+    tipp: "Aufbewahren: Abschnitt 1. Steuern: Abschnitt 2. Suchen Sie die Zahlen."
+    merke: "Rechnungen und Belege 8 Jahre, Bücher 10 Jahre, Geschäftsbriefe 6 Jahre. Steuererklärung bis 31. Juli."
+    satz: "Bis wann muss ich die Steuererklärung abgeben?"
+  - id: jule
+    bei: jule
+    uhr: "15:00"
+    auftrag: "Vor der Waschanlage steht eine junge Frau mit einem Eimer. Sie will hier arbeiten. Sprechen Sie mit Jule Petersen."
+    text: "„Ich möchte bei Ihnen anfangen, zum Mindestlohn“, sagt Jule. „Blip hat gesagt: ‚Super, du bekommst 13,90 Euro und einen Laserstrahl.‘ Den Strahl nehme ich. Aber stimmt der Rest? Wir haben 2027.“"
+    antworten:
+      - {punkte: 1, text: "Der Lohn ist zu niedrig. Aber anmelden müssen wir Sie erst nach der Probezeit.", wirkung: "Der erste Satz stimmt: Ab 2027 sind es 14,60 Euro. Aber die Anmeldung kommt gleich zum Start, nicht erst nach der Probezeit. Jule legt den Eimer noch nicht hin."}
+      - {punkte: 2, text: "Nein, es sind 14,60 Euro. Und wir melden Sie bei Ihrer Krankenkasse an.", wirkung: "„Das klingt nach einer richtigen Firma“, sagt Jule. Blip beantragt schon die Betriebsnummer. Er hat das Formular fast nicht probiert."}
+      - {punkte: 0, text: "Ja, 13,90 Euro reichen. Sie bekommen ja auch einen Laserstrahl.", wirkung: "Jule richtet den Strahl auf Ihren Taschenrechner. Er zeigt jetzt 14,60. Ein Laserstrahl ist kein Lohn."}
+    tipp: "Wie hoch ist der Mindestlohn ab 2027, und wo meldet man Mitarbeiter an? Lesen Sie Abschnitt 5."
+    merke: "Mindestlohn ab 2027: 14,60 Euro pro Stunde. Sie brauchen eine Betriebsnummer und melden jeden Mitarbeiter bei der Krankenkasse an."
+    satz: "Bin ich schon bei der Krankenkasse angemeldet?"
+  - id: zahltag
+    bei: achterberg
+    person: jule
+    uhr: "17:00"
+    art: kasse
+    kulisse: waschanlage
+    auftrag: "Es ist Monatsende. Die Steuerberaterin wartet mit dem dicken Ordner neben der letzten Untertasse. Gehen Sie zu Frau Achterberg."
+    text: "„Der erste Monat mit einer Mitarbeiterin“, sagt Frau Achterberg. „Das ist die Prüfung für Fortgeschrittene. In der Kasse sind 6.000 Euro. Wer bekommt Geld von der Firma und wer nicht? Und lassen Sie Blip nicht an die Abrechnung. Er schaut schon so.“"
+    frage: "Was muss die Firma für ihre Mitarbeiterin bezahlen? Lesen Sie zuerst die Notizen."
+    lohn: 6000
+    zettel: ["seit drei Monaten in der Firma", "14,60 Euro pro Stunde", "in diesem Monat: 90 Stunden gearbeitet", "und 10 Stunden krank, mit Attest", "wohnt zur Miete in Klein Krögen"]
+    kommt:
+      - {wer: jule, was: "Lohn für 90 Stunden Arbeit", betrag: 1314, recht: true, sagt: "„90 Stunden und 212 Untertassen. Eine hat geniest.“", darum: "90 mal 14,60 Euro sind 1.314 Euro. Das ist der Bruttolohn für die Arbeit."}
+      - {wer: jule, was: "Lohn für 10 Stunden, in denen sie krank war", betrag: 146, recht: true, sagt: "„Ich war krank, wegen der Untertasse, die geniest hat. Bekomme ich dafür auch Lohn?“", darum: "Wer länger als vier Wochen in der Firma ist, bekommt bei Krankheit weiter Lohn, bis zu 6 Wochen."}
+      - {wer: vermieter, was: "Jules Miete für die Wohnung", betrag: 480, recht: false, sagt: "„Jule arbeitet hier, also bezahlt die Firma. Logisch, oder? 480 Euro.“", darum: "Ihre Wohnung bezahlt Jule selbst, von ihrem Lohn."}
+      - {wer: krankenkasse, was: "Sozialversicherung, Anteil der Firma", betrag: 310, recht: true, sagt: "„Kranken-, Pflege-, Renten- und Arbeitslosenversicherung. Das ist der Anteil der Firma, ungefähr 310 Euro.“", darum: "Die Firma zahlt einen eigenen Anteil, zusätzlich zum Bruttolohn. Das Geld geht an die Krankenkasse, sie verteilt es."}
+      - {wer: agentur, was: "Gebühr für die Betriebsnummer", betrag: 75, recht: false, sagt: "„Ohne Gebühr keine Nummer! 75 Euro. Das Schild habe ich selbst gemalt.“", darum: "Die Betriebsnummer kommt von der Bundesagentur für Arbeit und kostet nichts."}
+      - {wer: bg, was: "Unfallversicherung für Jule", betrag: 30, recht: true, sagt: "„Berufsgenossenschaft. Hier ist der Boden nass, und alles schwebt. Gut, dass Sie versichert sind.“", darum: "Die Unfallversicherung für Mitarbeiter zahlt die Firma allein."}
+      - {wer: steuerberatung, was: "Rechnung für die Lohnabrechnung", betrag: 180, recht: true, sagt: "„Und das hier ist meine Rechnung. Eine normale. Ohne Zuschlag für Bissspuren.“", darum: "Die Steuerberatung für die Firma ist eine Ausgabe der Firma."}
+    falsch: [4166, 3945]
+    fertig: "„4.020 Euro“, sagt Frau Achterberg und nickt. „Jules Lohn war 1.460 Euro. Die Firma hat aber fast 2.000 Euro bezahlt. Das vergessen viele Gründer.“"
+    wirkung:
+      - "Jules Vermieter bekommt Geld, Jule nicht. Jule legt den Eimer auf Blips Kopf. Er passt."
+      - "„Bestanden, mit einem kleinen Fleck“, sagt Frau Achterberg. Der Fleck ist auf dem Ordner. Er kommt von Blip."
+      - "„Fehlerfrei“, sagt Frau Achterberg. Sie nimmt die Brille ab und putzt sie. „Das hatte ich zuletzt 1998.“"
+    tipp: "Die Firma zahlt mehr als den Bruttolohn. Lesen Sie Abschnitt 5 und die Notizen zu Jule."
+    merke: "Eine Mitarbeiterin kostet mehr als ihren Bruttolohn: Dazu kommen der Anteil der Firma an der Sozialversicherung und die Unfallversicherung."
+    satz: "Was kostet mich eine Mitarbeiterin wirklich im Monat?"

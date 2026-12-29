@@ -31,6 +31,15 @@
   /** Filled ellipse with hard pixel edges. */
   const oval = (g, cx, cy, rx, ry, f) => { g.fillStyle = f; for (let y = Math.ceil(cy - ry); y <= cy + ry; y++) { const b = rx * Math.sqrt(Math.max(0, 1 - ((y - cy) / ry) ** 2)); g.fillRect(Math.round(cx - b), y, Math.max(1, Math.round(2 * b)), 1); } };
   const WESEN = {
+    // an alien in any colour with a big head and eyes on stalks, 20 × 29
+    alien: [20, 29, (g, p, schritt, f = '#7ed957') => {
+      const d = schatten(f, 0.7);
+      p(4, 0, 1, 6, d); p(15, 0, 1, 6, d); [[3, 0], [14, 0]].forEach(([x, y]) => { p(x, y, 3, 3, '#ffffff'); p(x + 1, y + 1, 1, 1, DUNKEL); });
+      oval(g, 9.5, 10, 8, 6, f); p(4, 6, 5, 2, 'rgba(255,255,255,0.3)');
+      p(5, 8, 4, 5, DUNKEL); p(11, 8, 4, 5, DUNKEL); p(5, 8, 2, 2, '#ffffff'); p(11, 8, 2, 2, '#ffffff'); p(8, 14, 4, 1, d);
+      p(6, 16, 8, 8, '#e8edf5'); p(6, 16, 8, 1, '#aeb9cc'); p(9, 18, 2, 2, '#ec6ba6'); p(3, 17, 3, 5, f); p(14, 17, 3, 5, f); p(2, 21, 3, 2, d); p(15, 21, 3, 2, d);
+      p(6, 24, 3, 4, f); p(11, 24, 3, 4, f); p(4, 27, 5, 2, d); p(11, 27, 5, 2, d);
+    }],
     // a shaggy monster from under the bed in any colour; the colour also decides whether it has one, two or three eyes, 24 × 30
     monster: [24, 30, (g, p, schritt, f = '#4fae5b') => {
       const d = schatten(f, 0.72), n = 1 + parseInt(f.slice(1, 3), 16) % 3;
@@ -894,6 +903,18 @@
           for (let k = 0; k < 28; k++) { const v = (k + 0.5) / 28, h = Math.round(9 * Math.sqrt(Math.max(0, 1 - ((v - 0.58) / (v < 0.58 ? 0.58 : 0.42)) ** 2))); if (!h) continue; const f = k < 7 ? '#ffd34d' : k < 10 ? '#ffffff' : k < 16 ? '#ec6ba6' : k < 19 ? '#ffffff' : '#2f9ec4'; p(8 - h, -13 + k, h * 2, 1, f); p(8 - h, -13 + k, Math.max(1, h >> 2), 1, 'rgba(255,255,255,0.45)'); p(8 + h - Math.max(1, h >> 1), -13 + k, Math.max(1, h >> 1), 1, 'rgba(36,28,51,0.12)'); }
           [[1, 0], [6, 1], [11, 0]].forEach(([a, c2]) => { p(a + 1, c2 - 1, 3, 3, '#ffffff'); p(a + 2, c2, 1, 1, '#ffd34d'); });
           });
+        } else if (z === 'Ы') {  // ripe wheat
+          p(0, 0, 16, 16, '#d9ab3e'); for (let k = 0; k < 8; k++) { const h2 = (k * 5 + x * 3 + y * 7) % 5; p(k * 2, h2, 1, 16 - h2, k % 2 ? '#c08c28' : '#edc864'); p(k * 2, h2 - 1, 1, 3, '#f7e08e'); }
+          if (an(x, y + 1) !== 'Ы') p(0, 14, 16, 2, '#9a6d1e');
+        } else if (z === 'Л') {  // a flying saucer on three legs, five tiles wide
+          breit.push(() => {
+          p(-24, 13, 64, 3, 'rgba(36,28,51,0.22)'); [-14, 7, 28].forEach(a => { p(a, 4, 2, 11, '#64748b'); p(a - 2, 14, 6, 2, '#475569'); });
+          oval(g, X + 8, Y - 12, 15, 13, '#8ff0dc'); oval(g, X + 4, Y - 16, 5, 5, '#d5fff6'); oval(g, X + 8, Y - 1, 33, 8, '#94a3b8'); oval(g, X + 8, Y - 3, 31, 5, '#cbd5e1');
+          [-18, -7, 5, 17, 28].forEach((a, i) => p(a, 1, 4, 3, ['#ffd34d', '#ec6ba6'][i % 2]));
+          });
+        } else if (z === 'Я') {  // a desk full of buttons with a lever
+          p(0, 2, 16, 13, '#475569'); p(0, 2, 16, 2, '#94a3b8'); p(1, -6, 14, 8, '#0f172a'); p(2, -5, 12, 6, '#134e4a'); p(3, -3, 3, 1, '#5eead4'); p(6, -2, 4, 1, '#5eead4'); p(10, -4, 3, 1, '#5eead4');
+          [[2, 6, '#f87171'], [6, 6, '#facc15'], [10, 6, '#4ade80'], [2, 10, '#60a5fa'], [6, 10, '#f87171']].forEach(([a, c2, f]) => p(a, c2, 3, 2, f)); p(12, 7, 1, 5, '#e2e8f0'); p(11, 5, 3, 3, '#d92d20');
         } else if (z === 'Ъ') {  // a tower of giant building blocks
           [[1, 5, '#2563eb', 'A'], [3, -5, '#ffd34d', 'B'], [2, -15, '#d92d20', 'C']].forEach(([a, c2, f, b]) => { p(a, c2, 11, 10, f); p(a, c2, 11, 1, 'rgba(255,255,255,0.45)'); p(a + 10, c2, 1, 10, 'rgba(36,28,51,0.25)'); p(a + 2, c2 + 2, 7, 6, '#fffdf2');
             const s = b === 'A' ? ['010', '101', '111', '101'] : b === 'B' ? ['110', '111', '101', '110'] : ['111', '100', '100', '111']; s.forEach((r, j) => [...r].forEach((k, i) => k === '1' && p(a + 4 + i, c2 + 3 + j, 1, 1, f))); });

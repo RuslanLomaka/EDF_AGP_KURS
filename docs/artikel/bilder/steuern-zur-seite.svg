@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" font-family="Arial, sans-serif">
+<rect width="400" height="400" fill="#ffffff"/>
+<text x="200" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">Ein Kunde zahlt 1.190 Euro</text>
+<rect x="42" y="50" width="96" height="16" rx="5" fill="#94a3b8"/>
+<rect x="30" y="68" width="120" height="310" rx="18" fill="#f8fafc" stroke="#94a3b8" stroke-width="4"/>
+<g stroke="#ffffff" stroke-width="2">
+<path d="M34 86h112v62H34z" fill="#dc2626"/><path d="M34 148h112v88H34z" fill="#f2b632"/><path d="M34 236h112v68H34z" fill="#2563eb"/><path d="M34 304h112v56q0 14-14 14H48q-14 0-14-14z" fill="#15803d"/>
+</g>
+<g font-size="17" font-weight="bold" text-anchor="middle"><text x="90" y="123" fill="#ffffff">190 €</text></g>
+<g font-size="17" font-weight="bold" fill="#1f2937"><text x="168" y="110">Umsatzsteuer</text><text x="168" y="185">Ausgaben der Firma</text><text x="168" y="264">Zur Seite legen</text><text x="168" y="332">Für Sie privat</text></g>
+<g font-size="15" fill="#475569"><text x="168" y="131">gehört dem Finanzamt</text><text x="168" y="206">Miete, Material, Werkzeug</text><text x="168" y="285">Einkommensteuer, Krankenkasse</text><text x="168" y="353">erst das, was übrig bleibt</text></g>
+</svg>

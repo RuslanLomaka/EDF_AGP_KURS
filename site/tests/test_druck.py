@@ -274,6 +274,22 @@ class Lektionen(unittest.TestCase):
         for f in t["wort"][4]:
             self.assertEqual(z(f[0])[0] + 21, int(f[1]), f[0])
 
+    def test_pflichten_als_unternehmer(self):
+        z = self.z
+        (gewinn, steuer, lohn), t = self.lies("pflichten-als-unternehmer")
+        for a, b, *_ in gewinn:
+            self.assertEqual(4000 - z(a)[0], z(b)[0], a)
+        for a, b, *_ in steuer:
+            self.assertEqual(z(a)[0] - 100, z(b)[0], a)
+        for a, b, *_ in lohn:
+            self.assertAlmostEqual(z(a)[0] * 14.6, z(b)[0], msg=a)
+        for f in t["wort"][0] + t["wort"][2]:
+            self.assertEqual(z(f[0])[0] - z(f[0])[1], z(f[1])[0], f[0])
+        for f in t["wort"][1]:
+            self.assertEqual(z(f[0])[0] * 119, z(f[1])[0] * 100, f[0])
+        for f in t["wort"][4]:
+            self.assertAlmostEqual(z(f[0])[1] * 14.6, z(f[1])[0], msg=f[0])
+
     def test_firma_anmelden(self):
         z = self.z
         monate = "Januar Februar März April Mai Juni Juli August September Oktober November Dezember".split()

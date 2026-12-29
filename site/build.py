@@ -351,11 +351,13 @@ def karten_html(path, d):
 # Allotment garden: Γ garden gnome, Φ sunflower, Π giant pumpkin, Λ beans on poles.
 # Mount Olympus: Д amphora, Ю marble statue.
 # Music festival: Э tower of loudspeakers, Ф drum kit, Ш tour bus (three or more side by side).
+# Nursery: Ъ tower of building blocks, Й giant slipper. Aliens: Ы ripe wheat, Л flying saucer (needs two free tiles left and right), Я desk full of buttons.
 # Castle of the vampires: Ч coffin, И tomatoes on a stake.
 # Sea of the calendar: Ξ giant painted egg, Σ paper lantern on a pole (shines), Ψ maypole with ribbons.
 BEGEHBAR = ".,:_*pgDhvao9()"
-WESEN = ("drache", "geist", "irrlicht", "roboter", "yeti", "papagei", "schnecke", "ameise", "grille", "wespe", "marienkaefer", "muecke", "krake", "hai", "krabbe", "storch", "eule", "besen", "kannengeist", "zwerg", "maulwurf", "hase", "gans", "rechner", "fledermaus", "monster")
-KACHELN = set(BEGEHBAR + "s#WFUwTcMStKQBRPCHbALkeGyEfdZXzjimr~NlxVquIJnYO0123456789%?!=+&@$/|[]^<>{};-Δ§£¦¤°ψƒµø¶Ω¥¢ΓΦΠΛΞΣΨΘЖБЦДЮЭФШЧИЪЙ")
+WESEN = ("drache", "geist", "irrlicht", "roboter", "yeti", "papagei", "schnecke", "ameise", "grille", "wespe", "marienkaefer", "muecke", "krake", "hai", "krabbe", "storch", "eule", "besen", "kannengeist", "zwerg", "maulwurf", "hase", "gans", "rechner", "fledermaus", "monster", "alien")
+KASSENWORTE = {"behaelter", "muenzen", "karte", "oeffnen", "schliessen", "zu", "noch", "ab", "vorher", "weg", "rest"}  # own words of "art: kasse"
+KACHELN = set(BEGEHBAR + "s#WFUwTcMStKQBRPCHbALkeGyEfdZXzjimr~NlxVquIJnYO0123456789%?!=+&@$/|[]^<>{};-Δ§£¦¤°ψƒµø¶Ω¥¢ΓΦΠΛΞΣΨΘЖБЦДЮЭФШЧИЪЙЫЛЯ")
 REGIE = {"blick": {"an", "boden", "weg", "starr"}, "gesicht": {"laecheln", "ernst", "breit", "genervt"}, "haltung": {"aufrecht", "krumm", "hocke", "beugen"},
          "haende": {"offen", "geben", "tasche", "arme", "handy", "schulter", "zeigen"}, "abstand": {"arm", "nah", "weit"},
          "stimme": {"ruhig", "laut", "leise"}}  # settings of an actor; words and drawings: abenteuer-regie.js, pose() in abenteuer-bilder.js
@@ -560,8 +562,8 @@ def aufgabe_pruefen(s, wo, txt, ort, fail, gemeinsam=None):
         return [f"{q['text']} ({q['betrag']:+d}): {'zählt' if q['gut'] else 'zählt nicht'}. {q['grund']}".replace("(-", "(−") for q in s["posten"]] \
             + [f"Im Beutel: {beutel} {s['waehrung']}. Richtig: {soll} {s['waehrung']}.", f"{gut['text']} – {gut['darum']}"]
     if s["art"] == "kasse":  # pay day: who may take money from the gross pay? what is left is the net pay
-        if s.get("kulisse") not in ("kajuete", "insel", "deck"):
-            fail(f"{wo}: 'kulisse' must be kajuete, insel or deck")
+        if s.get("kulisse") not in ("kajuete", "insel", "deck", "feld", "ufo", "waschanlage"):
+            fail(f"{wo}: 'kulisse' must be kajuete, insel, deck, feld, ufo or waschanlage")
         if not isinstance(s.get("lohn"), int) or not 500 <= s["lohn"] <= 9000:
             fail(f"{wo}: 'lohn' must be a whole number from 500 to 9000")
         for t in (s.get("fertig"), *paarliste("zettel", 2, 6)):
@@ -578,8 +580,10 @@ def aufgabe_pruefen(s, wo, txt, ort, fail, gemeinsam=None):
         if netto <= 0 or not isinstance(s.get("falsch"), list) or len(s["falsch"]) != 2 or len({netto, *s["falsch"]}) != 3 or not all(isinstance(n, int) for n in s["falsch"]):
             fail(f"{wo}: 'falsch' needs two other numbers than the right rest ({netto})")
         punkt = lambda n: f"{n:,}".replace(",", ".")
-        return [f"{k['was']}: {punkt(k['betrag'])}. {'Wird abgezogen' if k['recht'] else 'Wird nicht abgezogen'}. {k['darum']}" for k in s["kommt"]] \
-            + [f"Es bleiben {punkt(netto)} von {punkt(s['lohn'])} Münzen. {s['fertig']}"]
+        worte = (gemeinsam or {}).get("worte")
+        ja, nein, muenzen = ("Ja, das wird bezahlt", "Nein", worte["muenzen"]) if worte else ("Wird abgezogen", "Wird nicht abgezogen", "Münzen")
+        return [f"{k['was']}: {punkt(k['betrag'])}. {ja if k['recht'] else nein}. {k['darum']}" for k in s["kommt"]] \
+            + [f"Es bleiben {punkt(netto)} von {punkt(s['lohn'])} {muenzen}. {s['fertig']}"]
     if s["art"] == "pfiff":  # referee at work: no card, a warning or dismissal possible? the same rules as karte() in abenteuer-pfiff.js
         if s.get("kulisse") not in ("rasen", "kabine", "flutlicht"):
             fail(f"{wo}: 'kulisse' must be rasen, kabine or flutlicht")
@@ -1119,9 +1123,9 @@ def abenteuer_html(path, block, vorleser=None):
         if isinstance(a, dict) and "wesen" in a:
             if a["wesen"] not in WESEN:
                 fail(quelle, f"{wo}: 'wesen' must be one of {', '.join(WESEN)}")
-            if a["wesen"] == "monster":
-                if not re.fullmatch(r"#[0-9a-f]{6}", str(a.get("farbe", "#4fae5b"))):
-                    fail(quelle, f"{wo}: 'farbe' of a monster is a colour as #rrggbb")
+            if a["wesen"] in ("monster", "alien"):
+                if not re.fullmatch(r"#[0-9a-f]{6}", str(a.get("farbe", "#000000"))):
+                    fail(quelle, f"{wo}: 'farbe' of a monster or alien is a colour as #rrggbb")
                 return
             if a.get("farbe", "weiss") not in ("weiss", "rosa"):
                 fail(quelle, f"{wo}: 'farbe' of a ghost can be weiss or rosa")
@@ -1140,6 +1144,9 @@ def abenteuer_html(path, block, vorleser=None):
         aussehen(h.get("aussehen"), h["name"])
         if "wuerfel" in d and (not isinstance(h.get("kraft"), dict) or set(h["kraft"]) != set(KRAEFTE) or sum(h["kraft"].values()) != 6):
             fail(quelle, f"{h['name']}: 'kraft' needs {', '.join(KRAEFTE)}, together 6 points")
+    worte = (d.get("kasse") or {}).get("worte")
+    if worte is not None and (not isinstance(worte, dict) or set(worte) != KASSENWORTE or not all(isinstance(x, str) for x in worte.values())):
+        fail(quelle, f"kasse: 'worte' needs texts for {', '.join(sorted(KASSENWORTE))}")
     for bid, b in ((d.get("kasse") or {}).get("boten") or {}).items():
         txt(b.get("name"), f"kasse: boten: {bid}: 'name'")
         aussehen(b.get("aussehen"), f"kasse: boten: {bid}")

@@ -342,7 +342,9 @@ runs it, `abenteuer-bilder.js` draws, `abenteuer-spiele.js` holds the tasks betw
   `gmbh-ug-ag` (hard: vampires who only drink tomato juice found companies because they are afraid of debts that last forever; a bat brings the post, three rounds with three coffins, each harder: who must pay, who
   decides; wire the labels, catch the yearly duties, five talks, side quests, epilogue),
   `firma-anmelden` (hard: monsters whom no child fears any more start firms; the learner checks three forms at night, under the bed, in the wardrobe and in the attic, each harder and one of them
-  right as it is, packs the bag for the office, wires the offices, six talks, side quests, epilogue).
+  right as it is, packs the bag for the office, wires the offices, six talks, side quests, epilogue),
+  `pflichten-als-unternehmer` (hard: aliens open a car wash for flying saucers and eat every receipt; the learner is the bookkeeper: three tills, each harder, sorts papers, catches what an invoice needs,
+  wires the deadlines, four talks, side quests, epilogue).
 
 How it is written: a ` ```abenteuer ` block holds one line,
 `datei: <slug>.abenteuer.yaml`; the file next to the article holds the content, `abenteuer_html` in `build.py` checks it.
@@ -389,7 +391,7 @@ How it is written: a ` ```abenteuer ` block holds one line,
 - `art: kasse` (`abenteuer-kasse.js`): pay day. A chest holds the gross pay (`lohn`) of `person` (without it the chosen figure), `zettel` lists 2 to 6
   facts about them. The 5 to 10 people in `kommt` want money one after the other (`wer`, `was`, `betrag`, `sagt`, `recht` true or false, `darum`);
   the learner pays or refuses, and at the end says what is left (`falsch`: two wrong numbers; `fertig`: the last text). `kulisse`: kajuete, insel,
-  deck. `kasse: boten` at the top of the file holds name and looks of the people who come. The page never hints who cheats. One mistake still
+  deck, feld, ufo, waschanlage. `kasse: boten` at the top of the file holds name and looks of the people who come; `kasse: worte` (optional, all of `KASSENWORTE`) turns the chest into a till with other words (income, costs, profit). The page never hints who cheats. One mistake still
   gives two points, two or three give one. Rules are tested in `assets/kasse.test.js`.
 - `art: schicht` (`abenteuer-schicht.js`): a shift plan. The learner moves `beginn` and one or two `pausen` (`ab`, `lang`) of `person` in steps of 15
   minutes until the plan follows the law: 11 hours after `gestern`, breaks long enough for `arbeit` (4 to 10 hours), in the middle, never more than 6
@@ -463,7 +465,7 @@ How it is written: a ` ```abenteuer ` block holds one line,
   letter, `sagt`, `fach` 0 to 2, `darum`; every coffin must occur) go into the right one, `zettel` (up to 6 facts) stands beside them. Optional `rechnung` (`frage`, three `wege`, the right one first, `darum`) at the end. `frage`,
   `auftakt`, `fertig`: texts; `kulisse`: keller, garten, saal. One mistake still gives two points, two or three give one. Rules are tested in `assets/gruft.test.js`. Map tiles: `Ч` coffin, `И` tomatoes on a stake; `wesen` also
   has a `fledermaus`; `schal` (a colour) in `aussehen` is a scarf.
-- Pictures for a nursery: `wesen: monster` with `farbe` (any colour; it also decides about one, two or three eyes); map tiles `Ъ` tower of building blocks, `Й` giant slipper.
+- Pictures for a nursery: `wesen: monster` with `farbe` (any colour; it also decides about one, two or three eyes); map tiles `Ъ` tower of building blocks, `Й` giant slipper. Aliens: `wesen: alien` with `farbe`; tiles `Ы` ripe wheat, `Л` flying saucer (two free tiles on each side), `Я` desk full of buttons.
 - `ende.enden`: several endings (`titel`, `text`, `tipp`, `szene` + `punkte`, `geholfen` = side quests); the first that fits is shown,
   the last one has no condition.
 - `nebenaufgaben`: side quests (blue "?" over a person): somebody who is not the person of the scene asks for help, a thing is found or carried, thanks.

@@ -1009,6 +1009,16 @@ karten:
         for t in ("Handy: 30. Wird nicht abgezogen. Darum.", "Es bleiben 2.020 von 2.500 Münzen."):
             self.assertIn(t, html[html.index("ab-textfassung"):])
         self.site.cleanup()
+        worte = dict(behaelter="In der Kasse", muenzen="Euro", karte="Notizen zu", oeffnen="Kasse öffnen", schliessen="Kasse schließen", zu="Zu.", noch="Wie viel?", ab="das zahlt die Firma", vorher="Einnahmen", weg="Ausgaben", rest="Gewinn")
+        self.spiel(szenen=[self.SPIEL["szenen"][0], {**tag, "kulisse": "ufo"}], kasse={**kasse, "worte": worte})
+        self.site.build(True)
+        self.assertIn("Handy: 30. Nein. Darum.", self.seite("artikel/demo-artikel"))
+        self.assertIn("Es bleiben 2.020 von 2.500 Euro.", self.seite("artikel/demo-artikel"))
+        self.site.cleanup()
+        self.spiel(szenen=[self.SPIEL["szenen"][0], tag], kasse={**kasse, "worte": {"muenzen": "Euro"}})
+        r = self.site.build(False)
+        self.assertIn("'worte' needs texts for", r.stderr + r.stdout)
+        self.site.cleanup()
         for anders, fehler in ((dict(kulisse="mond"), "'kulisse' must be"), (dict(falsch=[2500, 2020]), "than the right rest (2020)"), (dict(kommt=[{**kommt[0], "wer": "niemand"}, *kommt[1:]]), "needs wer (amt)"),
                                (dict(kommt=[{**k, "recht": True} for k in kommt]), "people who may not")):
             self.spiel(szenen=[self.SPIEL["szenen"][0], {**tag, **anders}], kasse=kasse)
