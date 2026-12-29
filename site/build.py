@@ -2505,8 +2505,18 @@ def schnellnav(eintraege):
                     f'<span class="titel">{esc(titel)}</span></a></li>' for marke, hid, titel in eintraege)
     ampel = ('<button type="button" class="ampel-knopf" aria-haspopup="dialog" hidden>'
              '<span class="ampel-icon" aria-hidden="true"><i></i><i></i><i></i></span><span class="ampel-text">Hilfe-Ampel</span></button>')
-    return (f'<nav class="schnellnav" aria-label="Abschnitte">{ampel}<p class="schnellnav-titel">Abschnitte</p>'
-            f'<ol>{items}</ol></nav>')
+    # on phones and tablets: one slim bar (back, section on the screen, next); a tap on the section opens the list
+    # above the bar. On wide screens the list stands beside the text, in the Tafelansicht all numbers are at the bottom.
+    pfeil = lambda art, text: (f'<button type="button" class="sn-pfeil sn-{art}" aria-label="{text}">'
+                               f'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M{"15 5l-7 7 7 7" if art == "vor" else "9 5l7 7-7 7"}"/></svg></button>')
+    zahl = sum(1 for e in eintraege if e[0] != "?")
+    leiste = (f'<div class="sn-leiste" data-zahl="{zahl}">{pfeil("vor", "Vorheriger Abschnitt")}'
+              '<button type="button" class="sn-jetzt" aria-expanded="false" aria-controls="sn-blatt"><span class="nr"></span>'
+              '<span class="sn-text"><span class="sn-titel"></span><span class="sn-klein"><span class="sn-ort"></span><span class="sn-stand"></span></span></span>'
+              '<svg class="sn-auf" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 15l7-7 7 7"/></svg></button>'
+              f'{pfeil("nach", "Nächster Abschnitt")}</div>')
+    return (f'<nav class="schnellnav" aria-label="Abschnitte">{ampel}<div class="sn-blatt" id="sn-blatt"><p class="schnellnav-titel">Abschnitte</p>'
+            f'<ol>{items}</ol></div>{leiste}</nav>')
 
 
 def quiz_section(quiz, nummer=None):
@@ -2601,7 +2611,7 @@ def lehrer_banner(page_url, notizen, druck_url=""):
     return (f'<div class="lehrer-banner"><p><strong>Ansicht für die Lehrkraft</strong> · {zahl} '
             f'· <a href="{page_url}">Ansicht der Teilnehmenden</a> · <a href="/{LEHRER}/">Alle Seiten</a></p>'
             f'<p class="lehrer-knoepfe">{blatt}{plan}</p>'
-            f'<p><strong>Ohne Beamer:</strong> Sagen Sie die Nummer des Abschnitts („Wir sind bei 5“) – alle tippen sie an und '
+            f'<p><strong>Ohne Beamer:</strong> Sagen Sie die Nummer des Abschnitts („Wir sind bei 5“) – alle tippen unten auf die Leiste, dann auf die 5, und '
             f'sehen dasselbe Bild auf ihrem Gerät. „Alle schauen auf die 1“ heißt: Sagen Sie „Schauen Sie im Bild auf die 1“.<br>'
             f'<strong>Hilfe-Ampel:</strong> „Wer fertig ist oder Hilfe braucht: Ampel antippen und das Handy hochhalten.“ '
             f'Grün = fertig, Rot = Hilfe, die große Zahl ist der Abschnitt.</p></div>')

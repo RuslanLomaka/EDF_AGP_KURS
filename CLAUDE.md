@@ -136,17 +136,18 @@ central word list). Breadcrumbs: "Alle Lektionen › <area>". Footer: also Suche
 - `/edv-kurs/<slug>/`: lesson with downloads (ZIP + single files), checkable steps (progress in the visitor's
   browser), help, self-test, files for teachers.
   - The build numbers every section (h2) of a lesson; help gets "?".
-  - A quick navigation shows these numbers: a bar at the bottom on phones, a list left of the text on wide screens.
-    The class says "we are at 7" and everyone taps 7.
+  - A quick navigation shows these numbers (`schnellnav` in `build.py`, `abschnitte.js`): on phones and tablets one slim bar at the bottom
+    (back, section on the screen, next; a tap on the section opens the list of all sections above the bar, like in reading apps), on wide
+    screens a list left of the text. The class says "we are at 7": everyone taps the bar, then 7.
   - Write no numbers or "Teil n" into lesson headings. In the text, refer to sections as "Abschnitt n".
   - **Progress per section** (`lektion.js`, kept in the visitor's browser) counts:
     - ticked steps;
     - solved exercises;
     - the evaluated test;
     - for sections with none of these, a "✓ Geschafft – weiter zu n" button (marks the section, jumps on).
-  - A one-line legend explains the rings. On phones the bar at the top is one thin row (≤ 8 % of the screen).
+  - A one-line legend explains the rings. On phones and tablets there is no bar at the top (only "Jetzt" for teachers).
   - A summary (tasks done, next open section) is kept as `lektion-stand:<slug>` for the start page and the list.
-  - The bar at the top shows the section on screen and the whole lesson. Each number in the quick navigation gets a
+  - On wide screens the bar at the top shows the section on screen and the whole lesson. Each number in the quick navigation gets a
     ring that turns green with ✓ when its section is done.
 - `/artikel/`: "Suche" over all lessons (title, keywords, summary, full text; umlaut-insensitive; full texts load from
   `suchindex.json` on the first search) with a filter by area. Without a word: all lessons by the day they were added (latest
@@ -513,11 +514,13 @@ lesson). The teacher view links to `…/<slug>/teacher/druck/`: the teacher says
   worksheet (2 pages) and test (1 page + puzzle on its back; the last 70 mm behind the strip stay free). All worksheets first, then all tests.
 - **Questions:** very simple language, little text per page. A/B/C, yes/no, or one word, phrase or number; never an open text (people let an AI
   write it). All answers of the test go into the strip at the bottom, the only part that is handed in. No theory: the QR code leads to the lesson.
-- **Worksheet:** 1 what do you think (no phone), 2 calculate, 3 check, 4 find words in the lesson; 2 to 4 give the letters of a nine-letter
+- **Worksheet:** 1 what do you think (no phone), 2 decide or work out, 3 check, 4 find words in the lesson; 2 to 4 give the letters of a nine-letter
   word that appears in the game; 6 a cheat sheet that is allowed in the test. So the worksheet is worth doing, and one look at the word checks it.
 - **Content file:** `blatt` (`wissen`, `rechnen`, `wahl`, `suche`, `woerter`, `spickzettel`), `raetsel` (at least 12 words) and `test`: `abc` (6 places),
   `janein` (4), `wort` (5), with 5 questions per place that ask for the same skill. People are ids from the game. Take new cases, not the
   questions of the online quiz. The comments in the example explain each list.
+  **Adults, not pupils** (owner's wish): task 2 is never plain arithmetic. People decide or judge something real on the topic (example: `echt-oder-fake`); numbers only where the rule
+  itself is the point (deadlines, notice periods).
   `rechnen` need not be numbers: any short result fits ("8 Tage", "Amt für Ausbildung"), different for the three people of a version. `balken` and `zahl` are optional.
 - **While writing:** `.venv/bin/python site/tests/druck_entwurf.py <file>` checks a draft in seconds and names the word answers that other questions give away.
 - **The build stops** when two tests of 1–5 or 6–10 would share a question, a question gives away another answer, a word answer is longer than 19 letters, the right answer is
@@ -601,7 +604,7 @@ front matter.
 - Keep each part short for B1 readers: about 10 glossary words, 5 own questions, 10 quiz questions; split a big
   topic into a series instead of writing one long article (unless the owner asks for one article).
 - **Numbered sections in an article:** `abschnittsnummern: true` in the front matter gives the article the
-  numbers and quick navigation of lessons (bar at the bottom on phones, list on the left on wide screens, the
+  numbers and quick navigation of lessons (slim bar at the bottom on phones, on wide screens a list on the left and the
   section on screen in a slim bar at the top), without progress rings or Hilfe-Ampel. All sections are numbered in
   reading order: the text (with Wörter and Fragen zum Text), then Vorlagen, Quiz, Quellen. Use it for long articles
   that are taught in class ("Wir sind bei 6"). Example: `vorstellungsgespraech.md`.
@@ -716,6 +719,6 @@ are cached for one year. The Content-Security-Policy header stays on every respo
 ## Open points
 
 - **Next (owner's order of 29 December 2026; every lesson now meets the standard and has worksheets):** look at every page for small visual mistakes (e.g. numbers in circles on the print page that do not sit in the
-  middle); replace the quick navigation on phones (up to 18 circles take half of the screen) by a proven modern pattern, not an own invention.
+  middle).
 - The owner still decides whether the programme and employer may be named in public files: the day plan PDF and
   the repository name mention them.

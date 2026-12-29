@@ -12,34 +12,34 @@ blatt:
     - ["Für einen neuen Job muss man zuerst Geld bezahlen.", nein]
     - ["Eine kleine Firma steht vielleicht nicht im Handelsregister.", ja]
   rechnen:
-    titel: "Rechnen Sie: Wie viel Lohn pro Stunde verspricht die Nachricht?"
-    beispiel: {person: olsen, text: "Angebot: 200 Euro für 10 Stunden. Das sind **20 Euro** pro Stunde.", leiste: ["200 Euro", "geteilt durch 10", "=", "20 Euro"]}
-    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen. Klingt der Lohn zu gut?"
+    titel: "Entscheiden Sie: Was ist jetzt der richtige Schritt?"
+    beispiel: {person: olsen, text: "Eine „Firma“ will vorher 50 Euro. Sein Schritt: **nicht zahlen**.", leiste: ["Geld vor dem Job?", "Warnzeichen", "=", "nicht zahlen"]}
+    anleitung: "Suchen Sie den besten Schritt. Schreiben Sie den Buchstaben in das Kästchen."
     plaetze:
-      - person: arjun
-        text: "Angebot im Chat: **{}**, nur „Päckchen annehmen“. Pro Stunde: ____"
+      - person: arjun  # before he answers
+        text: "{}"
         varianten:
-          - ["3.000 Euro für 40 Stunden", "75 Euro", "60 Euro", "120 Euro"]
-          - ["2.400 Euro für 20 Stunden", "120 Euro", "48 Euro", "100 Euro"]
-          - ["1.800 Euro für 20 Stunden", "90 Euro", "36 Euro", "80 Euro"]
-          - ["4.000 Euro für 50 Stunden", "80 Euro", "200 Euro", "90 Euro"]
-          - ["2.100 Euro für 30 Stunden", "70 Euro", "63 Euro", "90 Euro"]
-      - person: mila
-        text: "Angebot im Chat: **{}**, „App testen“. Pro Stunde: ____"
+          - ["Er möchte mit der Firma telefonieren. Eine Nummer steht nur im Chat.", "Nummer auf der Website suchen", "Nummer im Chat anrufen", "Ausweisfoto schicken"]
+          - ["Die Website sieht schön aus. Er weiß aber nicht: Wer ist die Firma, und wo ist sie?", "Impressum lesen", "Passwort schicken", "Nummer im Chat anrufen"]
+          - ["Eine Nachricht nennt die „Nordmeer Logistik GmbH“. Gibt es diese GmbH wirklich?", "im Handelsregister suchen", "Nummer im Chat anrufen", "Konto eröffnen"]
+          - ["Ein Bekannter bittet ihn: „Darf mein Cousin Geld über dein Konto schicken?“", "freundlich Nein sagen", "Konto eröffnen", "Geld abheben"]
+          - ["Ein Unbekannter schreibt: „400 Euro am Tag für Likes! Hast du Interesse?“", "nicht antworten", "Ausweisfoto schicken", "Konto eröffnen"]
+      - person: mila  # after a mistake
+        text: "{}"
         varianten:
-          - ["150 Euro für 3 Stunden", "50 Euro", "45 Euro", "30 Euro"]
-          - ["220 Euro für 4 Stunden", "55 Euro", "44 Euro", "88 Euro"]
-          - ["130 Euro für 2 Stunden", "65 Euro", "26 Euro", "75 Euro"]
-          - ["340 Euro für 4 Stunden", "85 Euro", "34 Euro", "68 Euro"]
-          - ["190 Euro für 2 Stunden", "95 Euro", "38 Euro", "85 Euro"]
-      - person: sari
-        text: "Anzeige der Reederei: **{}** im Büro. Pro Stunde: ____"
+          - ["Es ist Sonntag, 2 Uhr nachts. Sie merkt: Fremde haben die Daten von ihrer Karte.", "116 116 anrufen", "alles löschen", "Geld zurückschicken"]
+          - ["Auf ihrem Konto liegen seit heute 900 Euro von Unbekannten.", "Bank anrufen", "Geld zurückschicken", "Geld abheben"]
+          - ["Es war Betrug. Morgen geht sie zur Polizei und braucht Beweise aus dem Chat.", "Screenshots machen", "alles löschen", "Passwort schicken"]
+          - ["Fremde haben ihren Ausweis. Hat jemand mit ihrem Namen Verträge gemacht?", "bei der Schufa fragen", "alles löschen", "Geld zurückschicken"]
+          - ["Ein Brief der Polizei: Sie wird wegen Geldwäsche beschuldigt.", "zum Rechtsanwalt gehen", "Geld abheben", "alles löschen"]
+      - person: sari  # everything is in order: no fear of real offers
+        text: "{}"
         varianten:
-          - ["640 Euro für 40 Stunden", "16 Euro", "14 Euro", "24 Euro"]
-          - ["340 Euro für 20 Stunden", "17 Euro", "15 Euro", "34 Euro"]
-          - ["540 Euro für 30 Stunden", "18 Euro", "20 Euro", "27 Euro"]
-          - ["190 Euro für 10 Stunden", "19 Euro", "21 Euro", "29 Euro"]
-          - ["320 Euro für 20 Stunden", "16 Euro", "12 Euro", "32 Euro"]
+          - ["Die Stelle steht auf der Website der Reederei. Der Lohn ist normal, das Büro hat am Telefon Ja gesagt.", "bewerben", "Geld abheben", "Passwort schicken"]
+          - ["Der Arbeitsvertrag ist unterschrieben. Das Büro braucht für den Lohn ihre Steuer-ID.", "Steuer-ID geben", "Passwort schicken", "alles löschen"]
+          - ["Sie sitzt im Büro der Firma. Die Chefin muss wissen, ob sie in Deutschland arbeiten darf.", "Aufenthaltstitel zeigen", "Ausweisfoto schicken", "Geld zurückschicken"]
+          - ["Eine geprüfte Firma schreibt: „Kommen Sie am Montag um 10 Uhr in unser Büro.“", "Termin zusagen", "Ausweisfoto schicken", "Konto eröffnen"]
+          - ["Eine geprüfte Firma möchte mehr über ihre Erfahrung und ihre Schule wissen.", "Lebenslauf schicken", "Passwort schicken", "Nummer im Chat anrufen"]
   wahl:
     titel: "Was ist hier los?"
     anleitung: "Welches Warnzeichen sehen Sie? Kreuzen Sie an."
@@ -153,21 +153,21 @@ test:
       - ["Muss man sich schämen, wenn man auf Betrüger reingefallen ist?", nein, "Das passiert auch klugen Menschen."]
       - ["Kann man in vielen Bundesländern online eine Anzeige machen?", ja, "Dafür gibt es die Onlinewache."]
   wort:
-    - - ["Eine Nachricht verspricht 600 Euro für 6 Stunden. Wie viel Euro pro Stunde sind das?", "100", "100 Euro", "600 geteilt durch 6."]
-      - ["Eine Nachricht verspricht 800 Euro für 10 Stunden. Wie viel Euro pro Stunde sind das?", "80", "80 Euro", "800 geteilt durch 10."]
-      - ["Eine Nachricht verspricht 450 Euro für 5 Stunden. Wie viel Euro pro Stunde sind das?", "90", "90 Euro", "450 geteilt durch 5."]
-      - ["Eine Nachricht verspricht 280 Euro für 4 Stunden. Wie viel Euro pro Stunde sind das?", "70", "70 Euro", "280 geteilt durch 4."]
-      - ["Eine Nachricht verspricht 240 Euro für 2 Stunden. Wie viel Euro pro Stunde sind das?", "120", "120 Euro", "240 geteilt durch 2."]
+    - - ["„Bürohilfe, 15 Euro pro Stunde, Beginn im Mai, Kontakt nur über Telegram.“ Welches Wort ist das Warnzeichen?", "Telegram", "nur über Telegram", "Echte Firmen haben auch E-Mail und Telefon."]
+      - ["„Fahrer gesucht, Firma in Kiel, 16 Euro pro Stunde, vorher 30 Euro Gebühr.“ Welches Wort ist das Warnzeichen?", "Gebühr", "30 Euro Gebühr", "Für einen Job zahlt man nicht."]
+      - ["„Café am Markt, Kellnerin in Teilzeit. Mailen Sie uns vor dem Gespräch ein Ausweisfoto.“ Welches Wort ist das Warnzeichen?", "Ausweisfoto", "das Ausweisfoto", "Den Ausweis zeigt man vor Ort."]
+      - ["„Nebenjob zu Hause, 15 Euro pro Stunde, nette Kollegen. Zuerst machen Sie bei einer Bank ein Testkonto auf.“ Welches Wort ist das Warnzeichen?", "Testkonto", "das Testkonto", "Es ist ein echtes Konto auf Ihren Namen."]
+      - ["„Kasse im Supermarkt, Teilzeit, Gespräch im Laden. Schicken Sie uns Ihre PIN.“ Welches Wort ist das Warnzeichen?", "PIN", "die PIN", "Die PIN sagt man niemandem."]
     - - ["Sie bekommen 2.000 Euro von Fremden und schicken 1.800 Euro weiter. Die Bank holt 2.000 Euro zurück. Wie viel Euro fehlen Ihnen?", "1.800", "1.800 Euro", "Das weitergeschickte Geld ist weg."]
       - ["Sie bekommen 1.500 Euro von Fremden und schicken 1.400 Euro weiter. Die Bank holt 1.500 Euro zurück. Wie viel Euro fehlen Ihnen?", "1.400", "1.400 Euro", "Das weitergeschickte Geld ist weg."]
       - ["Sie bekommen 900 Euro von Fremden und schicken 850 Euro weiter. Die Bank holt 900 Euro zurück. Wie viel Euro fehlen Ihnen?", "850", "850 Euro", "Das weitergeschickte Geld ist weg."]
       - ["Sie bekommen 3.000 Euro von Fremden und schicken 2.700 Euro weiter. Die Bank holt 3.000 Euro zurück. Wie viel Euro fehlen Ihnen?", "2.700", "2.700 Euro", "Das weitergeschickte Geld ist weg."]
       - ["Sie bekommen 1.000 Euro von Fremden und schicken 950 Euro weiter. Die Bank holt 1.000 Euro zurück. Wie viel Euro fehlen Ihnen?", "950", "950 Euro", "Das weitergeschickte Geld ist weg."]
-    - - ["Man zahlt 60 Euro „Gebühr“ und bekommt keinen Job. Drei Leute im Haus machen das. Wie viel Euro haben die Betrüger?", "180", "180 Euro", "3 mal 60."]
-      - ["Man zahlt 40 Euro „Gebühr“ und bekommt keinen Job. Fünf Leute im Haus machen das. Wie viel Euro haben die Betrüger?", "200", "200 Euro", "5 mal 40."]
-      - ["Man zahlt 70 Euro „Gebühr“ und bekommt keinen Job. Vier Leute im Haus machen das. Wie viel Euro haben die Betrüger?", "280", "280 Euro", "4 mal 70."]
-      - ["Man zahlt 55 Euro „Gebühr“ und bekommt keinen Job. Zwei Leute im Haus machen das. Wie viel Euro haben die Betrüger?", "110", "110 Euro", "2 mal 55."]
-      - ["Man zahlt 90 Euro „Gebühr“ und bekommt keinen Job. Drei Leute im Haus machen das. Wie viel Euro haben die Betrüger?", "270", "270 Euro", "3 mal 90."]
+    - - ["Ein Formular für die Bewerbung fragt nach: Name, Telefon, Schule, IBAN. Was lassen Sie vor dem Vertrag leer?", "IBAN", "die IBAN", "Die Firma braucht sie erst für den Lohn."]
+      - ["Ein Formular für die Bewerbung fragt nach: Name, Beruf, Sprachen, Steuer-ID. Was lassen Sie vor dem Vertrag leer?", "Steuer-ID", "die Steuer-ID", "Die Firma braucht sie erst für den Lohn."]
+      - ["Ein Formular für die Bewerbung fragt nach: Name, E-Mail, Führerschein, TAN. Was lassen Sie immer leer?", "TAN", "die TAN", "Mit einer TAN kann man Geld überweisen."]
+      - ["Ein Formular für die Bewerbung fragt nach: Name, Wohnort, Erfahrung, Kreditkarte. Was lassen Sie immer leer?", "Kreditkarte", "die Kreditkarte", "Für eine Bewerbung braucht man keine Karte."]
+      - ["Ein Formular für die Bewerbung fragt nach: Name, E-Mail, Ausbildung, Ausweisnummer. Was lassen Sie vor dem Vertrag leer?", "Ausweisnummer", "die Ausweisnummer", "Den Ausweis zeigt man vor Ort."]
     - - ["Welche Nummer sperrt Karten? 116 …", "116", "116 116", "Rund um die Uhr."]
       - ["Wie nennt man eine Frau, die andere betrügt?", "Betrügerin", "die Betrügerin", "Ein Mann ist ein Betrüger."]
       - ["Wie heißt das Gegenteil von „echt“ auf Englisch? Echt oder … (4 Buchstaben)", "Fake", "der Fake", "Auf Deutsch: falsch."]

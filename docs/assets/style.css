@@ -731,31 +731,52 @@ button.ampel-zu { min-height: 3rem; font-size: 1rem; background: transparent; bo
 .ampel-wort { font-size: clamp(2rem, 10vw, 4rem); font-weight: 900; }
 .ampel-tipp { font-size: 1rem; opacity: 0.85; }
 html.ampel-offen { overflow: hidden; }
+.sn-leiste { display: none; }
+.sn-pfeil svg, .sn-auf { width: 1.4rem; height: 1.4rem; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+/* phones and tablets: one slim bar at the bottom – back, the section on the screen, next. A tap on the section opens the list above it */
 @media (max-width: 79.99rem) {
-  .schnellnav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; background: var(--card); border-top: 1px solid var(--line);
-    box-shadow: 0 -4px 16px rgb(0 0 0 / 0.08); padding: 0.35rem 0.4rem calc(0.35rem + env(safe-area-inset-bottom)); }
-  .schnellnav-titel { display: none; }
-  .schnellnav:has(.ampel-knopf:not([hidden])) { display: flex; align-items: flex-start; gap: 0.35rem; }
-  .schnellnav ol { flex: 1; min-width: 0; }
+  html:not(.tafel) .schnellnav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; display: flex; align-items: center; justify-content: center; gap: 0.35rem;
+    background: var(--card); border-top: 1px solid var(--line); box-shadow: 0 -4px 16px rgb(0 0 0 / 0.08); padding: 0.35rem 0.5rem calc(0.35rem + env(safe-area-inset-bottom)); }
   .ampel-knopf { flex: none; justify-content: center; width: 2.75rem; min-height: 2.75rem; padding: 0; background: #1f2433; border-color: #1f2433; }
   .ampel-knopf .ampel-icon { padding: 0; gap: 3px; }
   .ampel-knopf .ampel-icon i { width: 9px; height: 9px; }
   .ampel-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-  /* All section numbers visible: grid instead of a sideways scroll strip */
-  .schnellnav ol { display: grid; grid-template-columns: repeat(auto-fill, minmax(2.75rem, 1fr)); gap: 0.3rem; max-width: 46rem; margin: 0 auto; }
-  .schnellnav a { display: grid; place-items: center; min-height: 2.75rem; }
-  .schnellnav .titel { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-  .schnellnav .nr { min-width: 2.75rem; height: 2.75rem; font-size: 1.05rem; background: var(--ton-soft); color: var(--ton); }
-  .schnellnav a[aria-current="true"] .nr { background: var(--ton); color: var(--card); }
-  @media (min-width: 50rem) { .schnellnav ol { display: flex; flex-wrap: wrap; justify-content: center; max-width: 56rem; } }  /* tablets: up to 18 numbers in one row */
+  html:not(.tafel) .sn-leiste { display: flex; align-items: center; gap: 0.35rem; flex: 1; min-width: 0; max-width: 40rem; }
+  .sn-leiste button { font: inherit; color: var(--fg); background: none; border: 0; border-radius: 12px; min-height: 2.75rem; cursor: pointer; }
+  .sn-leiste .sn-pfeil { flex: none; display: grid; place-items: center; width: 2.75rem; padding: 0; color: var(--ton); background: var(--ton-soft); }
+  .sn-leiste .sn-pfeil:disabled { opacity: 0.35; cursor: default; }
+  .sn-leiste .sn-jetzt { --p: 0; flex: 1; min-width: 0; display: flex; align-items: center; gap: 0.55rem; padding: 0.15rem 0.5rem; text-align: left; }
+  .sn-jetzt .nr { flex: none; display: inline-grid; place-items: center; width: 2.4rem; height: 2.4rem; border-radius: 50%; font-size: 1rem; font-weight: 800; line-height: 1; padding: 0; color: var(--card) !important;
+    background: radial-gradient(closest-side, var(--ton) 80%, transparent 82% 100%), conic-gradient(var(--ok) calc(var(--p) * 1%), var(--line) 0) !important; }
+  .sn-jetzt.fertig .nr { background: var(--ok) !important; }
+  .sn-text { flex: 1; min-width: 0; display: grid; line-height: 1.25; }
+  .sn-titel, .sn-klein { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .sn-titel { font-weight: 700; font-size: 0.95rem; }
+  .sn-klein { font-size: 0.8rem; color: var(--muted); }
+  .sn-ort:not(:empty) + .sn-stand:not(:empty)::before { content: " · "; }
+  @media (max-width: 30rem) { .sn-ort:has(+ .sn-stand:not(:empty)) { display: none; } }  /* no room for both */
+  .sn-auf { flex: none; color: var(--muted); transition: transform 0.2s ease; }
+  .offen .sn-auf { transform: rotate(180deg); }
+  html:not(.tafel) .sn-blatt { position: absolute; left: 0; right: 0; bottom: 100%; max-width: 42rem; max-height: min(70vh, 40rem); margin: 0 auto; padding: 0.8rem 0.6rem 0.6rem; overflow-y: auto; overscroll-behavior: contain;
+    background: var(--card); border: 1px solid var(--line); border-bottom: 0; border-radius: 20px 20px 0 0; visibility: hidden; opacity: 0; transform: translateY(1rem); transition: opacity 0.18s ease, transform 0.18s ease, visibility 0s 0.18s; }
+  html:not(.tafel) .offen .sn-blatt { visibility: visible; opacity: 1; transform: none; transition: opacity 0.18s ease, transform 0.18s ease; }
+  html:not(.tafel) .schnellnav.offen::before { content: ""; position: absolute; left: 0; right: 0; bottom: 100%; height: 100vh; background: rgb(13 16 32 / 0.45); }
+  html:not(.tafel) .schnellnav-titel { padding: 0 0.6rem; }
+  html:not(.tafel) .schnellnav a { display: flex; align-items: center; gap: 0.7rem; min-height: 2.9rem; padding: 0.25rem 0.6rem; border-radius: 12px; line-height: 1.3; }
+  html:not(.tafel) .schnellnav a[aria-current="true"] { background: var(--ton-soft); font-weight: 700; }
+  html:not(.tafel) .schnellnav ol .nr { flex: none; min-width: 2.2rem; height: 2.2rem; padding: 0; }
+  body:has(.schnellnav.offen) .hinweis-dialog { visibility: hidden; }
+  html:not(.tafel) .fortschritt:not(:has(.jetzt)) { display: none; }  /* the bar at the bottom says the same */
+  html:not(.tafel) .fortschritt:has(.jetzt) > :not(.jetzt) { display: none; }
+  html:not(.tafel):has(.schnellnav):not(:has(.jetzt)) { scroll-padding-top: 1rem; }
   body:has(.schnellnav) { padding-bottom: calc(var(--schnellnav-h, 5rem) + 0.5rem); }
   html:has(.schnellnav) { scroll-padding-bottom: calc(var(--schnellnav-h, 5rem) + 0.8rem); }
   body:has(.schnellnav) .hinweis-dialog { bottom: calc(var(--schnellnav-h, 5rem) + 0.6rem); }
 }
-@media (max-width: 30rem) {
-  /* 15 or 16 sections: eight in a row, so that the bar needs two rows on a phone, not three */
-  .schnellnav:not(:has(.ampel-knopf:not([hidden]))) ol:has(li:nth-child(15)):not(:has(li:nth-child(17))) { grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 0.25rem 0.1rem; }
-  .schnellnav:not(:has(.ampel-knopf:not([hidden]))) ol:has(li:nth-child(15)):not(:has(li:nth-child(17))) .nr { min-width: 0; width: 100%; max-width: 2.75rem; padding: 0; }
+@media (max-width: 79.99rem) and (scripting: none) {  /* without JavaScript: a plain list in the text */
+  html:not(.tafel) .schnellnav { position: static; display: block; border: 1px solid var(--line); border-radius: var(--r); box-shadow: none; }
+  html:not(.tafel) .sn-leiste { display: none; }
+  html:not(.tafel) .sn-blatt { position: static; max-height: none; border: 0; visibility: visible; opacity: 1; transform: none; }
 }
 @media (min-width: 80rem) {
   html:not(.tafel) .schnellnav { position: fixed; top: 5.5rem; left: max(1rem, calc(50% - 23rem - 15rem)); width: 13.5rem; max-height: calc(100vh - 7rem); overflow-y: auto; }
@@ -957,23 +978,22 @@ html.tafel { font-size: 125%; }
 .tafel-knopf:hover, .tafel-knopf:focus-visible { border-color: var(--ton); }
 .tafel-knopf::before { content: ""; width: 1.1rem; height: 0.8rem; border: 2px solid currentColor; border-radius: 2px; }
 @media (max-width: 47.99rem) { .tafel-knopf { display: none; } }
-@media (min-width: 80rem) {
-  html.tafel .schnellnav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; background: var(--card); border-top: 1px solid var(--line);
-    box-shadow: 0 -4px 16px rgb(0 0 0 / 0.08); padding: 0.35rem 0.4rem calc(0.35rem + env(safe-area-inset-bottom)); }
-  html.tafel .schnellnav-titel { display: none; }
-  html.tafel .schnellnav:has(.ampel-knopf:not([hidden])) { display: flex; align-items: flex-start; gap: 0.35rem; }
-  html.tafel .schnellnav ol { flex: 1; min-width: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(2.75rem, 1fr)); gap: 0.3rem;
-    max-width: 46rem; margin: 0 auto; }
-  html.tafel .ampel-knopf { flex: none; justify-content: center; width: 2.75rem; min-height: 2.75rem; padding: 0; background: #1f2433; border-color: #1f2433; }
-  html.tafel .ampel-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-  html.tafel .schnellnav a { display: grid; place-items: center; min-height: 2.75rem; }
-  html.tafel .schnellnav .titel { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-  html.tafel .schnellnav .nr { min-width: 2.75rem; height: 2.75rem; font-size: 1.05rem; background: var(--ton-soft); color: var(--ton); }
-  html.tafel .schnellnav a[aria-current="true"] .nr { background: var(--ton); color: var(--card); }
-  html.tafel body:has(.schnellnav) { padding-bottom: calc(var(--schnellnav-h, 5rem) + 0.5rem); }
-  html.tafel:has(.schnellnav) { scroll-padding-bottom: calc(var(--schnellnav-h, 5rem) + 0.8rem); }
-  html.tafel body:has(.schnellnav) .hinweis-dialog { bottom: calc(var(--schnellnav-h, 5rem) + 0.6rem); }
-}
+html.tafel .schnellnav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; background: var(--card); border-top: 1px solid var(--line);
+  box-shadow: 0 -4px 16px rgb(0 0 0 / 0.08); padding: 0.35rem 0.4rem calc(0.35rem + env(safe-area-inset-bottom)); }
+html.tafel .schnellnav-titel { display: none; }
+html.tafel .schnellnav:has(.ampel-knopf:not([hidden])) { display: flex; align-items: flex-start; gap: 0.35rem; }
+html.tafel .sn-blatt { flex: 1; min-width: 0; }
+html.tafel .schnellnav ol { display: grid; grid-template-columns: repeat(auto-fill, minmax(2.75rem, 1fr)); gap: 0.3rem;
+  max-width: 46rem; margin: 0 auto; }
+html.tafel .ampel-knopf { flex: none; justify-content: center; width: 2.75rem; min-height: 2.75rem; padding: 0; background: #1f2433; border-color: #1f2433; }
+html.tafel .ampel-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+html.tafel .schnellnav a { display: grid; place-items: center; min-height: 2.75rem; }
+html.tafel .schnellnav .titel { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+html.tafel .schnellnav .nr { min-width: 2.75rem; height: 2.75rem; font-size: 1.05rem; background: var(--ton-soft); color: var(--ton); }
+html.tafel .schnellnav a[aria-current="true"] .nr { background: var(--ton); color: var(--card); }
+html.tafel body:has(.schnellnav) { padding-bottom: calc(var(--schnellnav-h, 5rem) + 0.5rem); }
+html.tafel:has(.schnellnav) { scroll-padding-bottom: calc(var(--schnellnav-h, 5rem) + 0.8rem); }
+html.tafel body:has(.schnellnav) .hinweis-dialog { bottom: calc(var(--schnellnav-h, 5rem) + 0.6rem); }
 
 /* Card decks (```karten): one big card at a time, for a phone or the touch board */
 .karten { display: flow-root; margin: 1.4rem 0; padding: 1rem 1.1rem; border-radius: var(--r); border: 1.5px solid var(--ton-rand);

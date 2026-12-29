@@ -244,7 +244,6 @@ class Lektionen(unittest.TestCase):
 
     # one check per task 2 of a worksheet: numbers of the given text -> number of the result
     RECHNEN = {
-        "echt-oder-fake": [lambda e, s: e / s] * 3,
         "lebenslauf": [None, lambda _, von, __, bis: bis - von + 1, None],
         "lebenslauf-verbessern": [lambda n: n * 8, lambda n: n / 10, lambda von, bis: bis - von + 1],
         "bewerbung-auf-knopfdruck": [lambda n: n * 30, lambda n: n - 1, lambda n: n * 3],

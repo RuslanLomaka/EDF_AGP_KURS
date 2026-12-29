@@ -9,6 +9,8 @@ texte:
   "Arbeit finden": "Finding work"
   "Inhalt": "Contents"
   "Abschnitte": "Sections"
+  "Vorheriger Abschnitt": "Previous section"
+  "Nächster Abschnitt": "Next section"
   "Vorlagen": "Templates"
   "Quellen": "Sources"
   "Suche": "Search"
@@ -42,7 +44,7 @@ texte:
   "Ansicht der Teilnehmenden": "Learners’ view"
   "Alle Seiten": "All pages"
   "Ohne Beamer:": "Without a projector:"
-  "Sagen Sie die Nummer des Abschnitts („Wir sind bei 5“) – alle tippen sie an und sehen dasselbe Bild auf ihrem Gerät. „Alle schauen auf die 1“ heißt: Sagen Sie „Schauen Sie im Bild auf die 1“.": "Say the number of the section (“We are at 5”), then everyone taps it and sees the same picture on their own device. “Everyone look at the 1” means: say “Look at the 1 in the picture”."
+  "Sagen Sie die Nummer des Abschnitts („Wir sind bei 5“) – alle tippen unten auf die Leiste, dann auf die 5, und sehen dasselbe Bild auf ihrem Gerät. „Alle schauen auf die 1“ heißt: Sagen Sie „Schauen Sie im Bild auf die 1“.": "Say the number of the section (“We are at 5”), then everyone taps the bar at the bottom, then the 5, and sees the same picture on their own device. “Everyone look at the 1” means: say “Look at the 1 in the picture”."
   "Hilfe-Ampel:": "Traffic light:"
   "„Wer fertig ist oder Hilfe braucht: Ampel antippen und das Handy hochhalten.“ Grün = fertig, Rot = Hilfe, die große Zahl ist der Abschnitt.": "“If you are finished or need help: tap the traffic light and hold up your phone.” Green = finished, red = help, the big number is the section."
   "Hilfe-Ampel": "Traffic light"
@@ -172,6 +174,7 @@ texte:
   "Nächste Naht": "Next seam"
   "Welche Zeile kommt in den Lebenslauf?": "Which line goes into the CV?"
 muster:
+  - ['Abschnitt (\d+) von (\d+)', 'Section $1 of $2']
   - ['(\d+) Vorlagen', '$1 Templates']
   - ['(\d+) Quellen', '$1 Sources']
   - ['Lehrkraft: (.+)', 'Teacher: $1']

@@ -141,6 +141,7 @@
       link.style.setProperty('--p', Math.round(100 * s.fertig / s.n));
       link.classList.toggle('fertig', s.fertig === s.n);
       link.title = a.titel + ' – ' + s.fertig + ' von ' + s.n + ' erledigt';
+      link.dataset.stand = s.fertig + ' von ' + s.n + (s.n === 1 ? ' Aufgabe' : ' Aufgaben') + (s.fertig === s.n ? ' ✓' : '');
     });
     const s = stand(aktiv);
     fsNr.textContent = aktiv.nr;
@@ -176,12 +177,6 @@
     links.forEach(l => {
       if (l.hash.slice(1) !== aktiv.id) { l.removeAttribute('aria-current'); return; }
       l.setAttribute('aria-current', 'true');
-      const liste = nav.querySelector('ol');
-      if (liste.scrollWidth > liste.clientWidth) {  // phone bar: keep the active number in view
-        const li = l.parentElement;
-        const ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches;
-        liste.scrollTo({ left: li.offsetLeft - liste.offsetLeft - (liste.clientWidth - li.offsetWidth) / 2, behavior: ruhig ? 'auto' : 'smooth' });
-      }
     });
     anzeigen();
   };

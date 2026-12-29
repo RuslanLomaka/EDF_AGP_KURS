@@ -65,7 +65,7 @@
 .dr-leiste .rand { background: var(--ton); color: #fff; font-weight: 700; }
 .dr-seite .dr-luft { margin-top: 2mm; }
 .dr-code { display: flex; flex-wrap: wrap; gap: 1.5mm; margin-top: 1.8mm; }
-.dr-code span { flex: 1; padding: 0.6mm 0; border: 1.2px solid var(--line); border-radius: 2mm; font-size: 10pt; text-align: center; white-space: nowrap; }
+.dr-code span { flex: 1; padding: 0.6mm 1.5mm; border: 1.2px solid var(--line); border-radius: 2mm; font-size: 10pt; text-align: center; white-space: nowrap; }
 .dr-balken { position: relative; height: 6.6mm; border-bottom: 1.2px solid var(--fg); }
 .dr-balken b { position: absolute; top: 0.8mm; height: 5mm; border: 1.2px solid var(--ton); border-radius: 1mm; background: var(--ton-rand); font-size: 8pt; line-height: 4.6mm; text-align: center; }
 .dr-balken b.pause { background: #fff; border: 1.2px dashed var(--fg); }

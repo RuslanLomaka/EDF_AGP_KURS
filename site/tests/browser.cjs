@@ -106,6 +106,22 @@ async function verteilt(liste, n, tu) {  // n pages at the same time
   });
   console.log(seiten.length + ' pages on phone and board');
 
+  // 1. the quick navigation on a phone: one slim bar, the list opens with a tap, back and next go one section
+  await verteilt(oeffentlich.filter(s => s.html.includes('class="schnellnav"')), 5, async s => {
+    const p = await auf(phone, s.url), steht = async nr => p.waitForFunction(n => document.querySelector('.sn-jetzt .nr').textContent === n, nr, { timeout: 6000 })
+      .catch(() => fehler.push(s.url + ': the bar does not go to section ' + nr));
+    const hoch = await p.evaluate(() => document.querySelector('.schnellnav').offsetHeight);
+    if (hoch > 75) fehler.push(s.url + ': the bar at the bottom is ' + hoch + ' px high');
+    await p.click('.sn-jetzt');
+    await p.locator('.sn-blatt a').nth(2).click();
+    await steht('3');
+    if (await p.locator('.sn-blatt').isVisible()) fehler.push(s.url + ': the list of sections stays open');
+    await p.waitForTimeout(950);  // after that, back and next count from the section on the screen again
+    await p.click('.sn-nach'); await steht('4');
+    await p.click('.sn-vor'); await steht('3');
+    await p.close();
+  });
+
   // 1a. the door of the teacher view: hidden way in, closed without the password, open for the whole tab with it
   const tuer = seiten.find(s => s.url.startsWith('/artikel/') && s.url.endsWith('/teacher/') && !s.url.includes('/en/'));
   if (tuer) {
