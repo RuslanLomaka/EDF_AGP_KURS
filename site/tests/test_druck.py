@@ -274,6 +274,24 @@ class Lektionen(unittest.TestCase):
         for f in t["wort"][4]:
             self.assertEqual(z(f[0])[0] + 21, int(f[1]), f[0])
 
+    def test_firma_anmelden(self):
+        z = self.z
+        monate = "Januar Februar März April Mai Juni Juli August September Oktober November Dezember".split()
+        plus = lambda tag, n: f"{tag.split()[0]} {monate[(monate.index(tag.split()[1]) + n) % 12]}"
+        (finanzamt, umsatz, rente), t = self.lies("firma-anmelden")
+        for a, b, *_ in finanzamt:
+            self.assertEqual(plus(a, 1), b, a)
+        for a, b, *_ in rente:
+            self.assertEqual(plus(a, 3), b, a)
+        for a, b, *_ in umsatz + [(f[0].split(" ein.")[0], f[1]) for f in t["wort"][3]]:
+            self.assertEqual(z(a)[0] * 12, z(b)[0], a)
+        for f in t["wort"][0]:
+            self.assertEqual(z(f[0])[0] - z(f[0])[1], z(f[1])[0], f[0])
+        for f, n in [(f, 1) for f in t["wort"][1]] + [(f, 3) for f in t["wort"][4]]:
+            ziel = plus(re.search(r"\d+\. \w+", f[0])[0], n)
+            self.assertEqual(ziel, f[1], f[0])
+            self.assertEqual(f"{ziel.split()[0]}{monate.index(ziel.split()[1]) + 1}.", f[2], f[0])
+
     def test_betriebsrat(self):
         z = self.z
         (ja, woche, schutz), t = self.lies("betriebsrat")

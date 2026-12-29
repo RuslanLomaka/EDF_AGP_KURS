@@ -340,7 +340,9 @@ runs it, `abenteuer-bilder.js` draws, `abenteuer-spiele.js` holds the tasks betw
   `allein-oder-zusammen-gruenden` (hard: an old rock band plays again after 40 years and learns that it is a GbR; three rounds at the mixing desk, each harder: who gets how much profit, who can be asked for how much
   debt, catch what belongs in the contract, wire the bus, four talks, side quests, epilogue),
   `gmbh-ug-ag` (hard: vampires who only drink tomato juice found companies because they are afraid of debts that last forever; a bat brings the post, three rounds with three coffins, each harder: who must pay, who
-  decides; wire the labels, catch the yearly duties, five talks, side quests, epilogue).
+  decides; wire the labels, catch the yearly duties, five talks, side quests, epilogue),
+  `firma-anmelden` (hard: monsters whom no child fears any more start firms; the learner checks three forms at night, under the bed, in the wardrobe and in the attic, each harder and one of them
+  right as it is, packs the bag for the office, wires the offices, six talks, side quests, epilogue).
 
 How it is written: a ` ```abenteuer ` block holds one line,
 `datei: <slug>.abenteuer.yaml`; the file next to the article holds the content, `abenteuer_html` in `build.py` checks it.
@@ -461,6 +463,7 @@ How it is written: a ` ```abenteuer ` block holds one line,
   letter, `sagt`, `fach` 0 to 2, `darum`; every coffin must occur) go into the right one, `zettel` (up to 6 facts) stands beside them. Optional `rechnung` (`frage`, three `wege`, the right one first, `darum`) at the end. `frage`,
   `auftakt`, `fertig`: texts; `kulisse`: keller, garten, saal. One mistake still gives two points, two or three give one. Rules are tested in `assets/gruft.test.js`. Map tiles: `Ч` coffin, `И` tomatoes on a stake; `wesen` also
   has a `fledermaus`; `schal` (a colour) in `aussehen` is a scarf.
+- Pictures for a nursery: `wesen: monster` with `farbe` (any colour; it also decides about one, two or three eyes); map tiles `Ъ` tower of building blocks, `Й` giant slipper.
 - `ende.enden`: several endings (`titel`, `text`, `tipp`, `szene` + `punkte`, `geholfen` = side quests); the first that fits is shown,
   the last one has no condition.
 - `nebenaufgaben`: side quests (blue "?" over a person): somebody who is not the person of the scene asks for help, a thing is found or carried, thanks.

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" font-family="Arial, sans-serif">
+<rect width="400" height="400" fill="#ffffff"/>
+<text x="200" y="32" text-anchor="middle" font-size="21" font-weight="bold" fill="#1f2937">Ein Beispiel: Start am 1. Juni</text>
+<path d="M112 72V356" stroke="#c7d2fe" stroke-width="6"/>
+<g stroke="#ffffff" stroke-width="3"><circle cx="112" cy="74" r="12" fill="#d97706"/><circle cx="112" cy="144" r="16" fill="#15803d"/><circle cx="112" cy="214" r="12" fill="#4f46e5"/><circle cx="112" cy="284" r="12" fill="#4f46e5"/><circle cx="112" cy="354" r="12" fill="#4f46e5"/></g>
+<g font-size="17" font-weight="bold" text-anchor="end">
+<text x="88" y="80" fill="#b45309">vorher</text><text x="88" y="150" fill="#15803d">1. Juni</text><text x="88" y="220" fill="#4338ca">8. Juni</text><text x="88" y="290" fill="#4338ca">1. Juli</text><text x="88" y="360" fill="#4338ca">1. Sept.</text>
+</g>
+<g font-size="17" font-weight="bold" fill="#1f2937">
+<text x="140" y="70">Geld und Erlaubnis</text><text x="140" y="140">Gewerbe anmelden</text><text x="140" y="210">Berufsgenossenschaft</text><text x="140" y="280">Finanzamt</text><text x="140" y="350">Arbeitslosenversicherung</text>
+</g>
+<g font-size="15" fill="#475569">
+<text x="140" y="91">Zuschuss, Kredit, Handwerksrolle</text><text x="140" y="161">und die Krankenkasse informieren</text><text x="140" y="231">in 1 Woche</text><text x="140" y="301">in 1 Monat, über ELSTER</text><text x="140" y="371">in 3 Monaten, eventuell auch Rente</text>
+</g>
+</svg>

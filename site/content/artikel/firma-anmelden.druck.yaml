@@ -1,0 +1,185 @@
+# Worksheet and test of the lesson "Anmelden"; format: CLAUDE.md, "Worksheets and tests".
+blatt:
+  titel: "Monster melden sich an"
+  auftakt: "Drei Monster machen sich selbstständig. Helfen Sie ihnen und finden Sie das **Lösungswort**."
+  wissen:
+    - ["Ein Gewerbe meldet man an, wenn man anfängt.", ja]
+    - ["Ohne Gewinn muss man kein Gewerbe anmelden.", nein]
+    - ["Den Fragebogen schickt das Gewerbeamt für mich an das Finanzamt.", nein]
+    - ["Eine freie Übersetzerin geht nicht zum Gewerbeamt.", ja]
+    - ["Selbstständige brauchen keine Krankenversicherung.", nein]
+    - ["Kleinunternehmer müssen keine Umsatzsteuer berechnen.", ja]
+    - ["Jeder kleine Laden muss ins Handelsregister.", nein]
+    - ["Selbstständige können eine Arbeitslosenversicherung beantragen.", ja]
+  rechnen:
+    titel: "Rechnen Sie."
+    beispiel: {person: oskar, text: "Start am 1. Juni. Die Berufsgenossenschaft hat 1 Woche: bis zum **8. Juni**.", leiste: ["1. Juni", "+ 7 Tage", "=", "8. Juni"]}
+    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    plaetze:
+      - person: zottel
+        text: "Sein Laden startet am **{}**. Der Fragebogen muss zum Finanzamt, spätestens am: ____"
+        varianten:
+          - ["1. Juni", "1. Juli", "8. Juni", "1. September"]
+          - ["15. März", "15. April", "22. März", "15. Juni"]
+          - ["10. August", "10. September", "17. August", "10. November"]
+          - ["5. Oktober", "5. November", "12. Oktober", "5. Januar"]
+          - ["20. April", "20. Mai", "27. April", "20. Juli"]
+      - person: knirsch
+        text: "Er verkauft Socken für **{}** im Monat. Sein Umsatz im ganzen Jahr: ____"
+        tipp: "Tipp: Ein Jahr hat 12 Monate."
+        varianten:
+          - ["2.000 Euro", "24.000 Euro", "20.000 Euro", "12.000 Euro"]
+          - ["1.500 Euro", "18.000 Euro", "15.000 Euro", "9.000 Euro"]
+          - ["3.000 Euro", "36.000 Euro", "30.000 Euro", "18.000 Euro"]
+          - ["1.000 Euro", "12.000 Euro", "10.000 Euro", "6.000 Euro"]
+          - ["2.500 Euro", "30.000 Euro", "25.000 Euro", "15.000 Euro"]
+      - person: murmel
+        text: "Er ist ab dem **{}** Lehrer, selbstständig und ohne Mitarbeiter. Meldung bei der Rentenversicherung bis: ____"
+        varianten:
+          - ["1. Februar", "1. Mai", "1. März", "8. Februar"]
+          - ["10. Januar", "10. April", "10. Februar", "17. Januar"]
+          - ["5. Mai", "5. August", "5. Juni", "12. Mai"]
+          - ["15. Juli", "15. Oktober", "15. August", "22. Juli"]
+          - ["20. September", "20. Dezember", "20. Oktober", "27. September"]
+  wahl:
+    titel: "Wohin zuerst?"
+    anleitung: "Alle fangen heute an und haben noch nichts gemacht. Kreuzen Sie an."
+    optionen: ["Gewerbeamt", "Finanzamt", "Notar"]
+    plaetze:
+      - person: zottel
+        varianten:
+          - {text: "Er öffnet allein einen Laden für Lampen.", richtig: 0, warum: "Ein Laden ist ein Gewerbe."}
+          - {text: "Er gründet eine GmbH für Lampen.", richtig: 2, warum: "Die GmbH beginnt mit einem Vertrag beim Notar."}
+          - {text: "Er repariert allein Fahrräder für Geld.", richtig: 0, warum: "Eine Werkstatt ist ein Gewerbe."}
+          - {text: "Er putzt mit seiner eigenen kleinen Firma Büros.", richtig: 0, warum: "Eine Reinigungsfirma ist ein Gewerbe."}
+          - {text: "Er malt Bilder und verkauft sie als Künstler.", richtig: 1, warum: "Kunst ist ein freier Beruf."}
+      - person: grusela
+        varianten:
+          - {text: "Sie schreibt Bücher.", richtig: 1, warum: "Schreiben ist ein freier Beruf."}
+          - {text: "Sie übersetzt Briefe für Firmen.", richtig: 1, warum: "Übersetzen ist ein freier Beruf."}
+          - {text: "Sie gründet mit einer Freundin eine UG für Bücher.", richtig: 2, warum: "Auch eine UG braucht den Notar."}
+          - {text: "Sie gibt Kindern Musikunterricht, allein und selbstständig.", richtig: 1, warum: "Unterricht ist ein freier Beruf."}
+          - {text: "Sie öffnet ein kleines Café mit Büchern.", richtig: 0, warum: "Ein Café ist ein Gewerbe."}
+      - person: knirsch
+        varianten:
+          - {text: "Er gründet mit seinem Bruder eine GmbH.", richtig: 2, warum: "Der Vertrag einer GmbH geht nur mit Notar."}
+          - {text: "Er verkauft Socken in seinem Online-Shop.", richtig: 0, warum: "Auch ein Online-Shop ist ein Gewerbe."}
+          - {text: "Er arbeitet als selbstständiger Arzt für Monster.", richtig: 1, warum: "Arzt ist ein freier Beruf."}
+          - {text: "Er gründet allein eine UG mit 500 Euro.", richtig: 2, warum: "Auch allein braucht man für die UG einen Notar."}
+          - {text: "Er verkauft Socken auf dem Markt.", richtig: 0, warum: "Handel ist ein Gewerbe."}
+  suche:
+    - ["Das Gewerbeamt heißt oft auch so. Es beginnt mit O.", gewerbeamt, ORDNUNGSAMT]
+    - ["Für manche Handwerke braucht man dort einen Eintrag.", gewerbeamt, HANDWERKSROLLE]
+    - ["So nennt man oft die Bestätigung vom Gewerbeamt.", gewerbeamt, GEWERBESCHEIN]
+    - ["Viele Briefe sehen amtlich aus. Was sind sie wirklich?", gewerbeamt, WERBUNG]
+    - ["So heißt das Portal im Internet für Steuern.", finanzamt, ELSTER]
+    - ["Ihre Steuernummer gehört auf Ihre …", finanzamt, RECHNUNGEN]
+    - ["Was verkauft Samir?", finanzamt, KAFFEE]
+    - ["Rosa hat 28.000 Euro Umsatz. Was ist sie nicht mehr?", finanzamt, KLEINUNTERNEHMERIN]
+    - ["Diese Person meldet die Firma beim Handelsregister an.", handelsregister, NOTAR]
+    - ["Bei welchem Gericht ist das Handelsregister?", handelsregister, AMTSGERICHT]
+    - ["So heißt das eigene Konto für die Firma.", handelsregister, GESCHÄFTSKONTO]
+    - ["Dieses Geld zahlt man bei einer GmbH vorher ein.", handelsregister, STAMMKAPITAL]
+    - ["In der Krankenkasse bleibt man meistens freiwilliges …", versicherungen, MITGLIED]
+    - ["Für sie ist eine Haftpflichtversicherung Pflicht.", versicherungen, BEWACHUNGSDIENSTE]
+  woerter: [DACHBODEN, TIEDEMANN, HAUSSCHUH, GLÜHBIRNE, SEPTEMBER]
+  spiel: "Unter dem Bett"
+  spickzettel:
+    - ["Gewerbe anmelden: meistens 10 bis", 65, "Euro"]
+    - ["Berufsgenossenschaft: in", 1, "Woche"]
+    - ["Fragebogen für das Finanzamt: in", 1, "Monat"]
+    - ["Arbeitslosen- und Rentenversicherung: in", 3, "Monaten"]
+    - ["Kleinunternehmer im ersten Jahr: höchstens", "25.000", "Euro Umsatz"]
+    - ["Nach Verzicht gebunden für", 5, "Jahre"]
+raetsel:
+  - ["Darin schläft man.", BETT]
+  - ["Sie macht Licht.", LAMPE]
+  - ["Man trägt sie im Schuh.", SOCKE]
+  - ["Darin hängen Mäntel und Hosen.", SCHRANK]
+  - ["Ein Papier mit Feldern zum Ausfüllen", FORMULAR]
+  - ["Damit zeigt man, wer man ist.", AUSWEIS]
+  - ["Es ist dunkel, und die meisten Menschen schlafen.", NACHT]
+  - ["Geld, das man bei einem Amt bezahlt", GEBÜHR]
+  - ["So viel Zeit hat man für etwas.", FRIST]
+  - ["Was übrig bleibt, wenn alles bezahlt ist", GEWINN]
+  - ["Dort kauft man Obst draußen an Ständen.", MARKT]
+  - ["Den eigenen Namen unter einen Brief schreiben", UNTERSCHRIFT]
+test:
+  abc:
+    - - ["Tarek öffnet am Montag einen Kiosk. Wo meldet er sich zuerst?", "beim Gewerbeamt", "bei der Polizei", "beim Handelsregister", "Ein Kiosk ist ein Gewerbe."]
+      - ["Olha schreibt als freie Autorin für Zeitungen. Wo meldet sie sich?", "beim Finanzamt", "beim Gewerbeamt", "beim Amtsgericht", "Schreiben ist ein freier Beruf."]
+      - ["Zwei Schwestern verkaufen Schmuck im Internet. Welches Amt ist zuerst dran?", "das Gewerbeamt", "das Jobcenter", "gar kein Amt, es ist ja online", "Auch ein Online-Shop ist ein Gewerbe."]
+      - ["Hamid ist Künstler und verkauft seine Bilder. Wo meldet er sich?", "beim Finanzamt", "beim Gewerbeamt und bei der IHK", "beim Ordnungsamt", "Kunst ist ein freier Beruf."]
+      - ["Nora repariert Handys in einem kleinen Laden. Wo meldet sie sich zuerst?", "beim Gewerbeamt", "beim Handelsregister", "bei der Bank", "Reparatur ist ein Gewerbe."]
+    - - ["Was bringt man zur Gewerbeanmeldung immer mit?", "Ausweis oder Pass", "die erste Steuererklärung", "das Zeugnis der Schule", "Das Amt muss wissen, wer Sie sind."]
+      - ["Wie beschreibt man seine Arbeit im Formular am besten?", "genau: „Reinigung von Büros“", "kurz: „Service“", "offen: „Arbeiten aller Art“", "Das Amt muss verstehen, was Sie tun."]
+      - ["Was macht das Gewerbeamt nach der Anmeldung von selbst?", "Es informiert das Finanzamt.", "Es füllt Ihren Fragebogen aus.", "Es bezahlt Ihre Versicherung.", "Es schickt eine Nachricht weiter."]
+      - ["Jemand arbeitet seit einem Jahr ohne Gewerbeanmeldung. Was kann passieren?", "Er muss ein Bußgeld zahlen.", "Nichts, das ist freiwillig.", "Das Amt meldet ihn kostenlos an.", "Die Anmeldung ist Pflicht."]
+      - ["Welche Kammer ist für eine neue Schreinerei zuständig?", "die Handwerkskammer", "die Ärztekammer", "keine, sie ist zu klein", "Eine Schreinerei ist ein Handwerk."]
+    - - ["Was schätzt man im Fragebogen für das Finanzamt?", "Umsatz und Gewinn", "die Zahl der Kunden", "das Gewicht der Ware", "Damit plant das Finanzamt die Steuern."]
+      - ["Wer schickt den Fragebogen an das Finanzamt?", "Sie selbst", "das Gewerbeamt", "die Krankenkasse", "Das Gewerbeamt schickt nur eine Nachricht."]
+      - ["Wie kommt der Fragebogen zum Finanzamt?", "online", "nur mit der Post", "am Telefon", "Es geht nur elektronisch."]
+      - ["Lina verkauft Holz an eine Firma in Polen. Was braucht sie vom Amt?", "eine USt-IdNr.", "einen neuen Pass", "ein zweites Gewerbe", "Die Nummer ist für Handel in der EU."]
+      - ["Warum ist ein eigenes Konto für die Firma gut?", "Privates und Firmengeld bleiben getrennt.", "Man zahlt dann keine Steuern.", "Das Finanzamt zahlt dort Lohn.", "So verliert man nicht den Überblick."]
+    - - ["Im ersten Jahr macht Emre 19.000 Euro Umsatz. Was ist möglich?", "Er ist Kleinunternehmer.", "Er muss ins Handelsregister.", "Er muss eine GmbH gründen.", "19.000 Euro sind weniger als 25.000 Euro."]
+      - ["Bei der Grenze für Kleinunternehmer zählt eine Zahl. Welche?", "der Umsatz", "der Gewinn", "das Geld auf dem Konto", "Die Kosten spielen keine Rolle."]
+      - ["Was schreibt eine Kleinunternehmerin nicht auf ihre Rechnung?", "die Umsatzsteuer", "ihren Namen", "den Preis", "Sie berechnet diese Steuer nicht."]
+      - ["Mila verzichtet freiwillig auf die Regel für Kleinunternehmer. Wie lange gilt das mindestens?", "5 Jahre", "1 Monat", "für immer", "So lange ist sie gebunden."]
+      - ["Karim macht im ersten Jahr 31.000 Euro Umsatz und 5.000 Euro Gewinn. Ist er noch Kleinunternehmer?", "nein, zu viel Umsatz", "ja, der Gewinn ist klein", "ja, im ersten Jahr immer", "Im ersten Jahr sind 25.000 Euro die Grenze."]
+    - - ["Wer zahlt den Beitrag zur Krankenversicherung, wenn man selbstständig ist?", "man selbst", "das Gewerbeamt", "die Kunden", "Es gibt keinen Arbeitgeber mehr."]
+      - ["Ein Maler lässt beim Kunden Farbe auf das Sofa fallen. Welche Versicherung hilft?", "die Betriebshaftpflicht", "die Rentenversicherung", "die Pflegeversicherung", "Sie zahlt Schäden bei der Arbeit."]
+      - ["Wer ist für Unfälle bei der Arbeit zuständig?", "die Berufsgenossenschaft", "das Finanzamt", "die Arbeitslosenversicherung", "Sie ist die Unfallversicherung."]
+      - ["Paula war angestellt und gesetzlich versichert. Jetzt ist sie selbstständig. Was macht sie?", "Sie informiert ihre Krankenkasse.", "Sie wartet auf den ersten Gewinn.", "Sie kündigt und bleibt ohne Versicherung.", "Die Versicherung bleibt Pflicht."]
+      - ["Für wen ist die Rentenversicherung oft Pflicht?", "für Lehrer ohne Mitarbeiter", "für alle Kioske", "für niemanden, der selbstständig ist", "Das Gesetz nennt einige Berufe."]
+    - - ["Ein Brief verlangt 420 Euro für ein „Gewerbeverzeichnis“. Was tun Sie?", "erst beim Amt oder der IHK fragen", "sofort zahlen, sonst wird es teurer", "das Gewerbe abmelden", "Oft ist es nur Werbung."]
+      - ["Wann beantragt man den Gründungszuschuss?", "vor dem Start", "einen Monat nach dem Start", "nach dem ersten Jahr", "Danach ist es zu spät."]
+      - ["Welcher Termin kommt nach dem Start als Erstes?", "Berufsgenossenschaft", "Arbeitslosenversicherung", "Finanzamt", "Sie hat nur 1 Woche."]
+      - ["Eine freie Autorin hat keine Gewerbeanmeldung. Wer meldet sie bei der Berufsgenossenschaft?", "sie selbst", "das Gewerbeamt", "niemand, das ist nicht nötig", "Beim freien Beruf hilft kein Gewerbeamt."]
+      - ["Sie haben die Anmeldung vergessen und arbeiten schon zwei Monate. Was ist richtig?", "sofort anmelden", "bis zum nächsten Jahr warten", "nichts sagen, zu spät ist zu spät", "Je früher, desto besser."]
+  janein:
+    - - ["Muss eine Ärztin mit eigener Praxis zum Gewerbeamt?", nein, "Ärztin ist ein freier Beruf."]
+      - ["Muss ein Blumenladen beim Gewerbeamt angemeldet sein?", ja, "Ein Laden ist ein Gewerbe."]
+      - ["Ist man mit einem Gewerbe automatisch in einer Kammer?", ja, "IHK oder Handwerkskammer."]
+      - ["Muss man ein Gewerbe erst anmelden, wenn man Gewinn macht?", nein, "Es zählt der erste Tag."]
+      - ["Kostet die Gewerbeanmeldung meistens mehr als 200 Euro?", nein, "Meistens 10 bis 65 Euro."]
+    - - ["Muss jedes kleine Einzelunternehmen ins Handelsregister?", nein, "Nur Kaufleute mit größerem Geschäft."]
+      - ["Muss eine OHG ins Handelsregister?", ja, "OHG und KG gehören dazu."]
+      - ["Muss eine GmbH ins Handelsregister?", ja, "Ohne Eintrag gibt es sie nicht."]
+      - ["Muss eine GbR ins Handelsregister?", nein, "Sie kann freiwillig ins Gesellschaftsregister."]
+      - ["Kann man die Firma allein und ohne Hilfe ins Handelsregister eintragen lassen?", nein, "Dafür braucht man einen Notar."]
+    - - ["Selbstständige können sich privat krankenversichern. Stimmt das?", ja, "Oder freiwillig in der gesetzlichen Kasse."]
+      - ["Ist die Pflegeversicherung für Selbstständige freiwillig?", nein, "Sie ist Pflicht wie die Krankenversicherung."]
+      - ["Bekommt jeder Selbstständige automatisch eine Arbeitslosenversicherung?", nein, "Man muss sie beantragen."]
+      - ["Können Selbstständige freiwillig in die Rentenversicherung einzahlen?", ja, "Für manche ist es sogar Pflicht."]
+      - ["Kostet die Arbeitslosenversicherung im Startjahr nur die Hälfte?", ja, "Auch im Jahr danach."]
+    - - ["Sie starten am 1. Mai. Ist der Fragebogen am 25. Mai noch pünktlich?", ja, "Sie haben bis 1. Juni Zeit."]
+      - ["Sie starten am 1. März. Ist der Fragebogen am 20. April noch pünktlich?", nein, "Der letzte Tag war der 1. April."]
+      - ["Sie starten am 1. Juni. Geht der Antrag auf Arbeitslosenversicherung am 10. August noch?", ja, "Sie haben bis 1. September Zeit."]
+      - ["Sie starten am 1. Januar. Geht der Antrag auf Arbeitslosenversicherung am 15. Mai noch?", nein, "Der letzte Tag war der 1. April."]
+      - ["Sie arbeiten schon seit Montag. Können Sie jetzt noch einen Gründungszuschuss beantragen?", nein, "Das geht nur vor dem Start."]
+  wort:
+    - - ["Einnahmen im Jahr: 20.000 Euro. Kosten: 12.000 Euro. Wie viel Euro Gewinn?", "8.000", "8.000 Euro", "20.000 – 12.000."]
+      - ["Einnahmen im Jahr: 15.000 Euro. Kosten: 9.000 Euro. Wie viel Euro Gewinn?", "6.000", "6.000 Euro", "15.000 – 9.000."]
+      - ["Einnahmen im Jahr: 30.000 Euro. Kosten: 18.000 Euro. Wie viel Euro Gewinn?", "12.000", "12.000 Euro", "30.000 – 18.000."]
+      - ["Einnahmen im Jahr: 22.000 Euro. Kosten: 15.000 Euro. Wie viel Euro Gewinn?", "7.000", "7.000 Euro", "22.000 – 15.000."]
+      - ["Einnahmen im Jahr: 40.000 Euro. Kosten: 31.000 Euro. Wie viel Euro Gewinn?", "9.000", "9.000 Euro", "40.000 – 31.000."]
+    - - ["Start am 4. April. Bis zu welchem Tag muss der Fragebogen beim Finanzamt sein?", "4. Mai", "4.5.", "1 Monat."]
+      - ["Start am 12. Juni. Bis zu welchem Tag muss der Fragebogen beim Finanzamt sein?", "12. Juli", "12.7.", "1 Monat."]
+      - ["Start am 7. Februar. Bis zu welchem Tag muss der Fragebogen beim Finanzamt sein?", "7. März", "7.3.", "1 Monat."]
+      - ["Start am 18. September. Bis zu welchem Tag muss der Fragebogen beim Finanzamt sein?", "18. Oktober", "18.10.", "1 Monat."]
+      - ["Start am 23. November. Bis zu welchem Tag muss der Fragebogen beim Finanzamt sein?", "23. Dezember", "23.12.", "1 Monat."]
+    - - ["Wie heißt das Portal der Finanzämter im Internet?", "ELSTER", "—", "Dort braucht man ein Konto."]
+      - ["Das Finanzamt gibt Ihnen etwas für Ihre Rechnungen. Was?", "Steuernummer", "eine Steuernummer", "Sie steht auf Ihren Rechnungen."]
+      - ["Wer meldet eine GmbH beim Handelsregister an? Nennen Sie den Beruf.", "Notar", "Notarin", "Es geht immer über diesen Beruf."]
+      - ["Meistens 19 Prozent auf den Preis. Wie heißt diese Steuer?", "Umsatzsteuer", "Mehrwertsteuer", "Firmen zahlen sie an das Finanzamt."]
+      - ["Nach der Anmeldung bekommt man ein Papier vom Gewerbeamt. Wie nennt man es oft?", "Gewerbeschein", "—", "Es ist nur eine Bestätigung."]
+    - - ["Sie nehmen jeden Monat 1.200 Euro ein. Wie viel Euro Umsatz sind das in 12 Monaten?", "14.400", "14.400 Euro", "12 mal 1.200."]
+      - ["Sie nehmen jeden Monat 2.100 Euro ein. Wie viel Euro Umsatz sind das in 12 Monaten?", "25.200", "25.200 Euro", "12 mal 2.100."]
+      - ["Sie nehmen jeden Monat 800 Euro ein. Wie viel Euro Umsatz sind das in 12 Monaten?", "9.600", "9.600 Euro", "12 mal 800."]
+      - ["Sie nehmen jeden Monat 1.100 Euro ein. Wie viel Euro Umsatz sind das in 12 Monaten?", "13.200", "13.200 Euro", "12 mal 1.100."]
+      - ["Sie nehmen jeden Monat 4.000 Euro ein. Wie viel Euro Umsatz sind das in 12 Monaten?", "48.000", "48.000 Euro", "12 mal 4.000."]
+    - - ["Start am 3. März. Bis wann geht der Antrag auf Arbeitslosenversicherung?", "3. Juni", "3.6.", "3 Monate."]
+      - ["Start am 9. Mai. Bis wann geht der Antrag auf Arbeitslosenversicherung?", "9. August", "9.8.", "3 Monate."]
+      - ["Start am 14. Juli. Bis wann geht der Antrag auf Arbeitslosenversicherung?", "14. Oktober", "14.10.", "3 Monate."]
+      - ["Start am 6. August. Bis wann geht der Antrag auf Arbeitslosenversicherung?", "6. November", "6.11.", "3 Monate."]
+      - ["Start am 11. Januar. Bis wann geht der Antrag auf Arbeitslosenversicherung?", "11. April", "11.4.", "3 Monate."]

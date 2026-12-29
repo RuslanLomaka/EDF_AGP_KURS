@@ -1,0 +1,345 @@
+# The game "Unter dem Bett" in the lesson firma-anmelden (```abenteuer block): monsters nobody is afraid of any more start small firms.
+# Main kind of play: "art: akte" with "brief: true" (assets/abenteuer-akte.js): forms and plans to check, stamps IN ORDNUNG and FEHLER.
+# Everything counts from 1 June, the day on which the monsters start. All people are invented; the rules are those of the lesson.
+# Translations of auftrag, merke and satz are in firma-anmelden.sprachen.yaml under the same scene ids.
+titel: "Unter dem Bett"
+einleitung: "Oskar ist sieben und hat keine Angst mehr vor Monstern. Er hat jetzt eine Lampe. Für die Monster unter seinem Bett ist das schlecht: Seit 300 Jahren erschrecken sie Kinder, und plötzlich sagt das Kind „Gute Nacht, Zottel“. Also machen sie sich selbstständig. Am 1. Juni wollen sie anfangen. Sie sind heute Nacht die Beratung. Ziehen Sie bitte die Schuhe aus."
+ende:
+  titel: "Alle Monster sind angemeldet"
+  ort: "in dieser Nacht"
+  alle: "Sie haben alles entdeckt. Sogar die Socke von 2019. Oskars Mutter möchte Sie anrufen."
+  spaeter: "Ein halbes Jahr später …"
+  epilog:
+    - {szene: anmeldung, gut: "Zottels Nachtlampen leuchten in vierzig Kinderzimmern. In jeder Packung liegt ein Zettel: „Das Monster ist nett. Es heißt Zottel.“", sonst: "Zottel hat noch einmal zum Gewerbeamt gemusst. Und noch einmal. Frau Aksoy hat ihm jetzt einen eigenen Stuhl gegeben. Er hat ein Loch für den Schwanz."}
+    - {szene: fragebogen, gut: "Knirsch schreibt perfekte Rechnungen. Die Socken sind einzeln, aber der Steuersatz stimmt.", sonst: "Knirsch wollte Kleinunternehmer sein und hat zu viele Socken verkauft. Das Finanzamt hat geschrieben. Knirsch hat den Brief gefressen. Es kam ein neuer."}
+    - {szene: plan, gut: "Murmel ist rechtzeitig versichert. Seine Schule für kleine Monster hat elf Schüler. Hausaufgabe: einmal freundlich „Buh“ sagen.", sonst: "Murmel hat seine Frist verpasst. Er rechnet jetzt alles in Tagen. Auch seinen Geburtstag. Er ist 29.565 Tage alt."}
+    - {szene: kasse, gut: "Alle Monster waren beim Arzt. Der Arzt war danach auch beim Arzt. Ihm geht es wieder gut.", sonst: "Zottel hatte Zahnschmerzen und noch keine Papiere von der Krankenkasse. Er hat 212 Zähne. Es hat gedauert."}
+    - {aufgaben: 3, gut: "Und Oskar? Er schläft jetzt ohne Lampe. „Unter dem Bett ist nachts so viel Licht“, sagt er. „Da arbeiten sie.“"}
+stufen:
+  - {ab: 0, name: "Fuß unter der Decke", text: "Die Monster haben noch ein paar Fragen. Lesen Sie die Abschnitte 1 bis 5 und kommen Sie morgen Nacht wieder."}
+  - {ab: 8, name: "Taschenlampe", text: "Sie bringen schon Licht unter das Bett. Achten Sie noch auf die Fristen."}
+  - {ab: 13, name: "Monsterberatung", text: "Gewerbeamt, Finanzamt, Krankenkasse: Bei Ihnen landet jedes Formular am richtigen Ort."}
+  - {ab: 17, name: "Schrecken aller Formulare", text: "Kein Fehler kann sich vor Ihnen verstecken. Nicht einmal unter dem Bett."}
+helden:
+  - {name: "Hoda Salehi", vorname: "Hoda", anrede: "Frau Salehi", aussehen: {haut: "#d8a27a", haar: "#241a22", frisur: lang, hemd: "#db2777", hose: "#334155"}}
+  - {name: "Piotr Zieliński", vorname: "Piotr", anrede: "Herr Zieliński", aussehen: {haut: "#f3cdb4", haar: "#c79a5b", frisur: kurz, brille: true, hemd: "#0891b2", hose: "#374151"}}
+  - {name: "Abeba Haile", vorname: "Abeba", anrede: "Frau Haile", aussehen: {haut: "#7a4b30", haar: "#17131c", frisur: locken, hemd: "#ca8a04", hose: "#4b2142"}}
+  - {name: "Lennart Voss", vorname: "Lennart", anrede: "Herr Voss", aussehen: {haut: "#efc4a2", haar: "#6b7280", frisur: glatze, bart: true, hemd: "#15803d", hose: "#475569"}}
+orte:
+  zimmer:
+    titel: "Oskars Zimmer"
+    wann: "20 Uhr, Oskar soll schlafen"
+    start: [10, 9]
+    farben: {mauer: "#334155", wand: "#7fb2d9", boden: "#d8b07a"}
+    karte:
+      - "######################"
+      - "#WWFFWWWUWWNWWFFWWWWW#"
+      - "#Y...............ЪЪ.R#"
+      - "#....................#"
+      - "#....................#"
+      - "#..........tt........#"
+      - "#....................#"
+      - "#Ъ..................P#"
+      - "#....................#"
+      - "#................Й.O.#"
+      - "##########DD##########"
+  bett:
+    titel: "Unter dem Bett"
+    wann: "21 Uhr, hier ist das Büro der Monster"
+    licht: dunkel
+    start: [2, 8]
+    farben: {mauer: "#3b2a1f", wand: "#6b4a34", boden: "#8a6a4a"}
+    karte:
+      - "####################"
+      - "#WWWNWWWWWWWWWWWWWW#"
+      - "#O............Й...O#"
+      - "#..................#"
+      - "#.....M............#"
+      - "#..................#"
+      - "#Y.................#"
+      - "#.............M....#"
+      - "#..................#"
+      - "#..Й...........Ъ.YY#"
+      - "####################"
+  schrank:
+    titel: "Das Amt im Kleiderschrank"
+    wann: "22 Uhr, die Nachtschicht vom Amt ist da"
+    licht: abend
+    start: [10, 8]
+    farben: {mauer: "#4a3527", wand: "#c98f5a", boden: "#a8734a"}
+    karte:
+      - "######################"
+      - "#WWWWNUWWWWWWWWNWWWWW#"
+      - "#RR................RR#"
+      - "#....................#"
+      - "#....MM........MM....#"
+      - "#....................#"
+      - "#....................#"
+      - "#P..................P#"
+      - "#....................#"
+      - "#........ЦЦ........O.#"
+      - "##########DD##########"
+  dach:
+    titel: "Der Monstermarkt auf dem Dachboden"
+    wann: "Mitternacht, noch ein paar Stunden bis zum 1. Juni"
+    licht: nacht
+    start: [10, 8]
+    farben: {mauer: "#292041", wand: "#5b4b8a", boden: "#7a5a4a"}
+    karte:
+      - "######################"
+      - "#WFWWIWWWIWWWIWWWIWFW#"
+      - "#Ъ..................Й#"
+      - "#....................#"
+      - "#..ttt........ttt....#"
+      - "#....................#"
+      - "#....................#"
+      - "#........tt..........#"
+      - "#....................#"
+      - "#O.................OP#"
+      - "##########DD##########"
+personen:
+  - {id: oskar, name: "Oskar", rolle: "7 Jahre, sollte schon schlafen", ort: zimmer, steht: [5, 5], treff: [6, 5], blick: rechts, aussehen: {haut: "#f1c9a5", haar: "#b5702c", frisur: locken, hemd: "#1d4ed8", hose: "#1d4ed8", klein: true}, nebenbei: ["„Ich habe mal so getan, als hätte ich Angst“, sagt Oskar. „Zottel hat sich so gefreut.“", "„Monster schnarchen“, sagt Oskar. „Das sagt einem vorher keiner.“"]}
+  - {id: zottel, name: "Zottel", rolle: "Monster, verkauft bald Nachtlampen", ort: zimmer, steht: [16, 5], treff: [15, 5], blick: links, aussehen: {wesen: monster, farbe: "#4fae5b"}, nebenbei: ["„Früher habe ich ‚Buh‘ gesagt“, erzählt Zottel. „Oskar hat ‚Gesundheit‘ geantwortet.“", "„Ich habe Angst im Dunkeln“, flüstert Zottel. „Darum die Lampen. Bitte sagen Sie es keinem Kind.“"]}
+  - {id: knirsch, name: "Knirsch", rolle: "Monster, handelt mit einzelnen Socken", ort: bett, steht: [8, 5], treff: [7, 5], blick: links, aussehen: {wesen: monster, farbe: "#f08a3c"}, nebenbei: ["„Sie suchen seit Jahren die zweite Socke?“, sagt Knirsch. „Ich habe sie. Zwei Euro.“", "„Waschmaschinen haben einen schlechten Ruf“, sagt Knirsch. „Dabei war ich es. Immer.“"]}
+  - {id: grusela, name: "Grusela", rolle: "Monster, schreibt Geschichten zum Einschlafen", ort: bett, steht: [13, 5], treff: [12, 5], blick: links, aussehen: {wesen: monster, farbe: "#a775e0"}, nebenbei: ["„In meinen Geschichten gewinnt immer das Monster“, sagt Grusela. „Es gewinnt neue Freunde.“", "„Mein erstes Buch hieß ‚Die Hand unter dem Bett‘“, sagt sie. „Es war eine Liebesgeschichte.“"]}
+  - {id: aksoy, name: "Nuray Aksoy", rolle: "Gewerbeamt, Nachtschicht", ort: schrank, steht: [5, 5], treff: [6, 5], blick: rechts, aussehen: {haut: "#e2b48c", haar: "#4a2c1d", frisur: dutt, brille: true, hemd: "#0f766e", hose: "#1f2937"}, nebenbei: ["„Bei ‚Haarfarbe‘ schreibe ich bei Ihnen allen nur ‚ja‘“, sagt Frau Aksoy zu den Monstern.", "„Wir sind zwischen den Wintermänteln“, sagt Frau Aksoy. „Im Mai haben wir Platz. Im November wird es eng.“"]}
+  - {id: tiedemann, name: "Hauke Tiedemann", rolle: "Finanzamt, erschrickt leicht", ort: schrank, steht: [16, 5], treff: [15, 5], blick: links, aussehen: {haut: "#f6d5bb", haar: "#d8b46a", frisur: kurz, hemd: "#ffffff", hose: "#1e3a8a", jacke: "#475569"}, nebenbei: ["„Ich habe keine Angst vor Monstern“, sagt Herr Tiedemann. „Ich habe Angst vor Schuhkartons voller Quittungen.“", "Herr Tiedemann hat heute schon neunmal „Huch!“ gesagt. Er führt eine Liste."]}
+  - {id: pham, name: "Linh Pham", rolle: "von der Krankenkasse, sehr geduldig", ort: dach, steht: [6, 6], treff: [7, 6], blick: rechts, aussehen: {haut: "#f0cda0", haar: "#1b1720", frisur: kurz, hemd: "#dc2626", hose: "#334155", jacke: "#e5e7eb"}, nebenbei: ["„Im Formular steht: Größe und Gewicht“, sagt Frau Pham. „Zottel hat geschrieben: ‚Kommt auf den Mond an.‘“", "„Nein, eine Zahnreinigung für 212 Zähne ist kein normaler Fall“, sagt sie ins Telefon."]}
+  - {id: murmel, name: "Murmel", rolle: "kleines Monster, 81 Jahre, möchte Lehrer werden", ort: dach, steht: [15, 6], treff: [14, 6], blick: links, aussehen: {wesen: monster, farbe: "#4c9de0"}, nebenbei: ["„Ich bringe kleinen Monstern das Schleichen bei“, sagt Murmel. Er stolpert über einen Karton.", "„Man darf Kinder nicht erschrecken“, sagt Murmel streng. „Nur Eltern. Und nur, wenn sie ‚gleich‘ sagen.“"]}
+nebenaufgaben:
+  - id: teddy
+    von: oskar
+    titel: "Der verlorene Bär"
+    bitte: "„Mein Bär ist weg“, sagt Oskar. „Er heißt Doktor Brumm. Ohne ihn kann ich nicht schlafen, und wenn ich nicht schlafe, können die Monster nicht arbeiten. Er ist irgendwo links bei den Bausteinen.“"
+    wartet: "„Doktor Brumm liegt bestimmt links bei den Bausteinen“, sagt Oskar. „Er baut gern.“"
+    ding: "Doktor Brumm"
+    bild: ball
+    bei: [2, 7]
+    fund: "Der Bär hat sich ganz klein zusammengerollt. Er riecht nach Erdbeere und altem Käse. Bringen Sie ihn Oskar."
+    dank: "Oskar drückt den Bären. „Er sagt danke“, erklärt Oskar. „Und er sagt, Sie sollen Zottels Formular genau lesen.“"
+  - id: lampe
+    von: knirsch
+    an: tiedemann
+    titel: "Eine Socke für das Finanzamt"
+    bitte: "„Herr Tiedemann hat immer kalte Füße, wenn wir kommen“, sagt Knirsch. „Bringen Sie ihm diese Socke zurück. Es ist seine eigene. Ich hatte sie nur … aufbewahrt. Seit 2016.“"
+    wartet: "„Herr Tiedemann sitzt oben im Kleiderschrank“, sagt Knirsch. „Sagen Sie nicht, dass ich es war. Er weiß es sowieso.“"
+    ding: "Herrn Tiedemanns Socke"
+    bild: stiefel
+    dank: "Herr Tiedemann hält die Socke in der Hand. „Ein Geschenk darf ich nicht annehmen“, sagt er. „Aber das ist ja meine!“ Er weint fast."
+  - id: stift
+    von: murmel
+    titel: "Rote Stifte"
+    bitte: "„Ein Lehrer braucht rote Stifte“, sagt Murmel. „Ich hatte eine ganze Schachtel. Dann habe ich geniest. Schauen Sie bitte links unten bei der Kiste.“"
+    wartet: "„Links unten bei der Kiste“, sagt Murmel. „Ich niese sehr weit.“"
+    ding: "Eine Schachtel rote Stifte"
+    bild: stifte
+    bei: [2, 9]
+    fund: "Auf der Schachtel steht: „Für Fehler. Bitte freundlich benutzen.“ Bringen Sie sie Murmel."
+    dank: "Murmel malt sofort eine Eins mit Stern. Für Sie. Dann malt er noch eine für sich selbst."
+entdeckungen:
+  - {ort: zimmer, bei: [11, 1], name: "Oskars Pinnwand", text: "„Regeln für Monster: 1. Füße abtreten. 2. Leise lachen. 3. Der Schokoriegel unter dem Kissen gehört MIR.“"}
+  - {ort: zimmer, bei: [17, 9], name: "Ein großer Hausschuh", text: "In dem Hausschuh wohnt ein Monster, das gerade Urlaub hat. An der Ferse hängt ein Schild: „Bitte nicht anziehen.“"}
+  - {ort: bett, bei: [4, 1], name: "Der Dienstplan", text: "„Montag: Knurren. Dienstag: Kratzen. Mittwoch: Betriebsversammlung.“ Alles ist durchgestrichen. Darunter steht: „Ab Juni: Kundschaft!“"}
+  - {ort: bett, bei: [18, 9], name: "Ein Haufen Papier", text: "Es sind 300 Jahre alte Bewerbungen. In jeder steht: „Meine Schwäche: Ich bin zu gruselig.“"}
+  - {ort: schrank, bei: [6, 1], name: "Eine Uhr aus Holz", text: "Sie zeigt immer auf „Mittagspause“. Frau Aksoy sagt, sie ist nicht kaputt."}
+  - {ort: schrank, bei: [9, 9], name: "Alte Mäntel", text: "Hinter den Mänteln ist kein Zauberland. Nur ein Zettel: „Bitte Nummer ziehen.“"}
+  - {ort: dach, bei: [20, 2], name: "Der linke Hausschuh", text: "Hier ist er also. Der rechte steht bei Oskar im Zimmer. Die beiden haben sich gestritten."}
+  - {ort: dach, bei: [10, 7], name: "Ein Marktstand", text: "Probestand von Knirsch: „Einzelne Socken, fast wie neu. Drei kaufen, zwei tragen.“"}
+szenen:
+  - id: lampen
+    bei: zottel
+    uhr: "20:00"
+    auftrag: "Neben den Bausteinen steht ein grünes Monster und hält eine Lampe fest. Sprechen Sie mit Zottel."
+    text: "„Ich verkaufe ab dem 1. Juni Nachtlampen“, sagt Zottel. „Oskar hat gesagt, ich muss mich beim Gewerbeamt anmelden. Aber wann? Ich dachte, ich warte erst einmal ein Jahr. Vielleicht kauft ja niemand etwas.“"
+    antworten:
+      - {punkte: 0, text: "Warten ist gut. Melden Sie sich an, wenn Sie genug verdienen.", wirkung: "Zottel legt sich unter den Teppich und wartet. Leider gilt die Pflicht vom ersten Tag an, auch ohne Gewinn. Wer nicht anmeldet, riskiert ein Bußgeld. Der Teppich seufzt."}
+      - {punkte: 2, text: "Zum Start, also spätestens am 1. Juni.", wirkung: "„Dann gehe ich heute Nacht!“, ruft Zottel. Vor Freude macht er das Licht an und aus. Oskar sagt im Halbschlaf: „Zottel. Bitte.“"}
+      - {punkte: 1, text: "Einen Monat nach dem Start.", wirkung: "Sie denken an den Fragebogen vom Finanzamt, der hat einen Monat Zeit. Das Gewerbeamt möchte schon beim Start Bescheid wissen. Zottel schreibt beides auf seinen Arm. Er hat viel Arm."}
+    tipp: "Wann meldet man ein Gewerbe an? Schauen Sie in Abschnitt 1."
+    merke: "Ein Gewerbe melden Sie an, wenn Sie anfangen. Es ist egal, ob Sie schon etwas verdienen."
+    satz: "Ich möchte ein Gewerbe anmelden."
+  - id: papiere
+    bei: oskar
+    uhr: "20:30"
+    art: sammeln
+    auftrag: "Oskar sitzt im Schlafanzug auf dem Boden und packt eine Tasche für Zottel. Helfen Sie ihm."
+    text: "„Zottel vergisst immer alles“, sagt Oskar. „Meine Mama war schon beim Gewerbeamt. Sie hat gesagt: Erst schauen, dann packen. Dann hat sie gesagt, ich soll schlafen.“"
+    frage: "Was braucht Zottel beim Gewerbeamt? Gehen Sie zu den Dingen im Zimmer."
+    wahl: "Kommt das in Zottels Tasche?"
+    ja: "Einpacken"
+    nein: "Hierlassen"
+    tasche: "In der Tasche"
+    dinge:
+      - {bild: urkunde, name: "Zottels Ausweis", bei: [3, 3], gut: true, text: "Auf dem Foto sieht man nur Fell und zwei Augen. Es ist trotzdem sehr gut getroffen."}
+      - {bild: muenzen, name: "Geld für die Gebühr", bei: [18, 4], gut: true, text: "Meistens sind es 10 bis 65 Euro, je nach Ort. Zottel hat in Knöpfen gespart. Oskar tauscht."}
+      - {bild: brief, name: "Das Formular für die Anmeldung", bei: [8, 7], gut: true, text: "Name, Adresse, Tätigkeit, erster Tag. In vielen Städten geht das auch online."}
+      - {bild: ordner, name: "Drei fertige Steuererklärungen", bei: [14, 8], text: "Zottel hat noch gar nichts verdient. Steuererklärungen kommen später, und sie gehen an das Finanzamt."}
+      - {bild: helm, name: "Ein Helm", bei: [4, 9], text: "Das Gewerbeamt ist nicht gefährlich. Es liegt zwischen den Wintermänteln."}
+      - {bild: paket, name: "Zeugnisse aus 300 Jahren Erschrecken", bei: [19, 7], text: "Für eine normale Anmeldung braucht man keine Zeugnisse. Nur bei einigen Berufen will das Amt eine Erlaubnis oder den Meister sehen."}
+    wirkung:
+      - "Zottel geht mit Helm und Steuererklärung los, aber ohne Ausweis. Frau Aksoy sieht ein Monster ohne Papiere. Das hatte sie diese Woche schon zweimal."
+      - "Fast alles richtig. Oskar kontrolliert die Tasche noch einmal und legt einen Keks dazu. Der Keks ist Pflicht, sagt er."
+      - "„Perfekt!“, sagt Oskar und gähnt. Zottel nimmt die Tasche in den Mund. So trägt er alles."
+    tipp: "Ausweis, Formular, Gebühr. Mehr verlangt das Gewerbeamt bei einem einfachen Gewerbe meistens nicht. Lesen Sie Abschnitt 1."
+    merke: "Zum Gewerbeamt nehmen Sie Ausweis oder Pass, das Formular und Geld für die Gebühr mit. Manche brauchen auch einen Aufenthaltstitel oder eine Erlaubnis."
+    satz: "Welche Unterlagen brauchen Sie von mir?"
+  - id: buch
+    bei: grusela
+    uhr: "21:00"
+    auftrag: "Unter dem Bett sitzt Grusela auf einem Stapel Papier und schreibt. Gehen Sie zu ihr."
+    text: "„Ich schreibe Geschichten zum Einschlafen und verkaufe sie an Verlage“, sagt Grusela. „Ich bin also Schriftstellerin. Wo melde ich mich an? Zottel sagt: beim Gewerbeamt. Aber Zottel hat auch einmal eine Lampe gegessen.“"
+    antworten:
+      - {punkte: 1, text: "Nirgends. Kunst muss man nicht anmelden.", wirkung: "„Wie schön!“, sagt Grusela. Sie dichtet drei Tage lang. Dann fragt das Finanzamt, wo ihre Steuernummer ist. Zum Gewerbeamt muss sie wirklich nicht, zum Finanzamt schon."}
+      - {punkte: 0, text: "Beim Gewerbeamt und im Handelsregister, wie alle.", wirkung: "Frau Aksoy schickt Grusela freundlich wieder weg. Schreiben ist ein freier Beruf, kein Gewerbe. Grusela macht daraus eine Geschichte. Sie ist sehr traurig und hat 400 Seiten."}
+      - {punkte: 2, text: "Nur beim Finanzamt. Schreiben ist ein freier Beruf.", wirkung: "„Ein freier Beruf!“, sagt Grusela. „Das klingt nach Wind im Fell.“ Sie hat jetzt einen Monat Zeit für das Finanzamt. Und einen Titel für ihr nächstes Buch."}
+    tipp: "Freie Berufe sind kein Gewerbe. Wer muss es trotzdem wissen? Lesen Sie Abschnitt 1, den blauen Kasten."
+    merke: "Freie Berufe wie Autorin, Übersetzer oder Künstlerin gehen nicht zum Gewerbeamt. Sie melden sich innerhalb eines Monats beim Finanzamt."
+    satz: "Ist meine Arbeit ein Gewerbe oder ein freier Beruf?"
+  - id: aemter
+    bei: knirsch
+    uhr: "21:30"
+    art: verbinden
+    auftrag: "Knirsch hat eine Schnur durch das ganze Büro gespannt und sich darin verwickelt. Helfen Sie ihm."
+    text: "„Das ist mein Plan der Ämter“, sagt Knirsch. „Jede Schnur geht zu einem Amt. Oder sie ging dahin, bis ich mich umgedreht habe. Wer macht noch mal was?“"
+    frage: "Wer ist wofür da? Verbinden Sie die Paare."
+    paare:
+      - ["Gewerbeamt", "Hier melde ich das Gewerbe an."]
+      - ["Finanzamt", "Es gibt mir eine Steuernummer."]
+      - ["ELSTER", "Online-Portal für den Fragebogen"]
+      - ["Notar", "Er meldet eine GmbH zum Handelsregister an."]
+      - ["Berufsgenossenschaft", "Sie hilft bei Unfällen in der Arbeit."]
+    fertig: "Alle Schnüre sind gerade. Irgendwo geht ein Licht an. Es ist Zottel, er übt."
+    wirkung:
+      - "Knirsch geht mit dem Unfall zum Notar und mit der GmbH zum Arzt. Alle sind sehr höflich. Niemand kann helfen."
+      - "Fast alles hängt richtig. Nur eine Schnur geht zu Oskars großem Zeh. Der Zeh wackelt."
+      - "„Jetzt verstehe ich es!“, ruft Knirsch. Er wickelt die Schnur auf und verkauft sie. Zwei Euro."
+    tipp: "Denken Sie an den Weg: erst Gewerbeamt, dann Finanzamt über ELSTER. Lesen Sie die Abschnitte 1 bis 3."
+    merke: "Gewerbeamt: Gewerbe anmelden. Finanzamt: Steuernummer. ELSTER: das Portal dafür. Notar: nur für Firmen im Handelsregister. Berufsgenossenschaft: Unfälle bei der Arbeit."
+    satz: "Welches Amt ist dafür zuständig?"
+  - id: anmeldung
+    bei: aksoy
+    uhr: "22:00"
+    art: akte
+    brief: true
+    auftrag: "Im Kleiderschrank riecht es nach Holz und alten Mänteln. Am linken Tisch sitzt Frau Aksoy vom Gewerbeamt. Gehen Sie zu ihr."
+    text: "„Zottel hat das Formular selbst ausgefüllt“, sagt Frau Aksoy. „Mit der Pfote. Bevor ich es annehme, schauen Sie bitte noch einmal darüber. Ich habe heute schon einen Vampir und drei Gespenster hinter mir.“"
+    frage: "Prüfen Sie Zottels Gewerbeanmeldung. Was ist falsch? Dann nehmen Sie den Stempel."
+    kopf: "Gewerbeanmeldung. Zottel will ab dem 1. Juni in einem Laden Nachtlampen verkaufen, allein und ohne GmbH. Heute ist der 31. Mai."
+    echt: false
+    zeit: 2
+    zeilen:
+      - {text: "Name: Zottel Unterbett", grund: "So steht es auch im Ausweis. Sein voller Name hat 14 Silben und klingt wie Husten."}
+      - {text: "Tätigkeit: „Irgendwas mit Licht“", spur: true, grund: "Das ist zu ungenau. Besser: „Verkauf von Nachtlampen“. Das Amt muss verstehen, was Sie machen."}
+      - {text: "Beginn: 1. Juni", grund: "Richtig. Man meldet das Gewerbe an, wenn man anfängt."}
+      - {text: "Nummer im Handelsregister: 007", spur: true, grund: "Zottel hat ein kleines Einzelunternehmen. Er steht nicht im Handelsregister. Diese Nummer hat er aus einem Film."}
+      - {text: "Mitarbeiter: 0", grund: "Zottel arbeitet allein. Doktor Brumm zählt nicht."}
+      - {text: "„Bitte sagen Sie dem Finanzamt nichts davon.“", spur: true, grund: "Das geht nicht. Das Gewerbeamt informiert das Finanzamt immer, automatisch."}
+    wege:
+      - {name: "Das Formular mit dem Ausweis vergleichen", fund: "Der Name stimmt. Das Foto auch, wenn man es kämmt."}
+      - {name: "Frau Aksoy fragen: Wer bekommt die Daten?", fund: "„Das Finanzamt, die IHK oder die Handwerkskammer, die Berufsgenossenschaft und noch andere“, sagt sie. „Das geht automatisch.“"}
+      - {name: "Hinter die Mäntel schauen", fund: "Dort sitzt ein Gespenst mit der Nummer 63. Es wartet seit April."}
+    loesung: "Drei Stellen sind falsch: Die Tätigkeit ist zu ungenau, ein Einzelunternehmen hat hier keine Nummer im Handelsregister, und das Finanzamt erfährt es immer."
+    wirkung:
+      - "Das Formular geht so weiter. Am nächsten Tag ruft das Handelsregister an und fragt nach einem Agenten. Zottel versteckt sich in einem Handschuh."
+      - "„Ein paar Fehler haben Sie gefunden“, sagt Frau Aksoy. Den Rest streicht sie selbst durch. Sie hat dafür einen besonders dicken Stift."
+      - "Zottel schreibt alles neu, diesmal ordentlich. Er bekommt seinen Gewerbeschein. Er schläft in dieser Nacht damit. Ausnahmsweise auf dem Bett."
+    tipp: "Ist die Tätigkeit klar? Passt das Register zu einem kleinen Laden? Und wer bekommt die Daten? Lesen Sie die Abschnitte 1 und 3."
+    merke: "Schreiben Sie Ihre Tätigkeit genau auf. Das Gewerbeamt informiert automatisch das Finanzamt, die Kammer und die Berufsgenossenschaft."
+    satz: "Können Sie bitte prüfen, ob das Formular richtig ausgefüllt ist?"
+  - id: steuer
+    bei: tiedemann
+    uhr: "22:30"
+    auftrag: "Rechts sitzt Herr Tiedemann vom Finanzamt. Er sagt „Huch!“, als Sie kommen. Gehen Sie langsam zu ihm."
+    text: "„Entschuldigung. Der zehnte Schreck heute“, sagt Herr Tiedemann. „Zottel fragt mich: Das Gewerbeamt hat dem Finanzamt alles geschickt. Dann ist er bei uns doch fertig, oder? Was sagen Sie ihm?“"
+    antworten:
+      - {punkte: 2, text: "Nein. Er schickt selbst den Fragebogen über ELSTER, bis zum 1. Juli.", wirkung: "„Ein Mensch, der ELSTER kennt!“, sagt Herr Tiedemann und erschrickt vor Freude. Zottel erstellt gleich sein Konto. Das Passwort ist „Buh“. Es ist zu kurz."}
+      - {punkte: 0, text: "Ja. Jetzt wartet er einfach auf die Steuernummer.", wirkung: "Zottel wartet. Das Finanzamt wartet auch, auf den Fragebogen. So warten beide sehr höflich aufeinander, bis zum Herbst. Eine Steuernummer kommt nicht."}
+      - {punkte: 1, text: "Nein. Er muss den Fragebogen auf Papier zum Finanzamt bringen.", wirkung: "Den Fragebogen gibt es, aber er geht online, über ELSTER. Zottel hatte das Papier schon in der Pfote. Und dann im Mund. So ist es wenigstens weg."}
+    tipp: "Das Gewerbeamt schickt nur eine Nachricht. Den Fragebogen machen Sie selbst. Lesen Sie Abschnitt 2."
+    merke: "Den Fragebogen zur steuerlichen Erfassung schickt man selbst, online über ELSTER, innerhalb von einem Monat nach dem Start."
+    satz: "Wie bekomme ich meine Steuernummer?"
+  - id: fragebogen
+    bei: tiedemann
+    uhr: "23:00"
+    art: akte
+    brief: true
+    auftrag: "Herr Tiedemann hält sich ein Blatt vor das Gesicht und schaut vorsichtig darüber. Sprechen Sie noch einmal mit ihm."
+    text: "„Das hier ist von Knirsch“, flüstert Herr Tiedemann. „Er handelt mit einzelnen Socken und fängt am 1. Januar an. Er will Kleinunternehmer sein. Mir tränen die Augen, aber das liegt an der Probe, die dabei war. Stimmen die Angaben?“"
+    frage: "Prüfen Sie die Angaben im Fragebogen von Knirsch. Achtung: Rechnen Sie nach."
+    kopf: "Fragebogen von Knirsch, Start am 1. Januar. Er rechnet mit 2.500 Euro Umsatz im Monat, das ganze Jahr."
+    echt: false
+    zeit: 1
+    zeilen:
+      - {text: "Art der Arbeit: Handel mit einzelnen Socken", grund: "Das ist klar beschrieben. Ein Gewerbe ist es auch, leider auch zum Riechen."}
+      - {text: "Umsatz im ersten Jahr: 30.000 Euro", grund: "Richtig gerechnet: 12 Monate mal 2.500 Euro."}
+      - {text: "Gewinn im ersten Jahr: 12.000 Euro", grund: "Das kann sein. Der Gewinn ist kleiner als der Umsatz, denn er hat auch Kosten."}
+      - {text: "„Ich bin Kleinunternehmer.“", spur: true, grund: "Das geht nicht. Im ersten Jahr darf der Umsatz höchstens 25.000 Euro sein. Knirsch rechnet mit 30.000 Euro."}
+      - {text: "Meine Socken verkaufe ich auch an Firmen in Frankreich.", grund: "Das darf er. Dafür beantragt er am besten gleich eine Umsatzsteuer-Identifikationsnummer."}
+      - {text: "„Auf meinen Rechnungen steht keine Steuernummer. Die ist geheim.“", spur: true, grund: "Auf normale Rechnungen gehört die Steuernummer oder die Umsatzsteuer-Identifikationsnummer. Geheim ist nur, woher die Socken kommen."}
+      - {text: "Geschickt: elektronisch über ELSTER", grund: "So muss es sein."}
+    wege:
+      - {name: "Die Grenze nachlesen", fund: "Kleinunternehmer im ersten Jahr: Umsatz höchstens 25.000 Euro. Es zählt der Umsatz, nicht der Gewinn."}
+      - {name: "Knirsch anrufen", fund: "„Klar bin ich ein kleiner Unternehmer!“, sagt Knirsch. „Ich bin nur 1,20 Meter groß.“"}
+      - {name: "An der Probe riechen", fund: "Das hätten Sie nicht tun sollen. Sie wissen jetzt, dass Knirsch die Wahrheit sagt: Die Socke ist echt."}
+    loesung: "Mit 30.000 Euro Umsatz ist Knirsch im ersten Jahr kein Kleinunternehmer. Er schreibt also Umsatzsteuer auf seine Rechnungen, und die Steuernummer dazu."
+    wirkung:
+      - "Knirsch gilt jetzt als Kleinunternehmer, aber nur in seinem Kopf. Am Ende vom Jahr möchte das Finanzamt Umsatzsteuer sehen. Knirsch bietet Socken an."
+      - "Sie haben einen Teil gefunden. Herr Tiedemann findet den Rest und sagt dabei leise „Huch“."
+      - "„Hervorragend“, sagt Herr Tiedemann. „Umsatz ist nicht Gewinn. Ich lasse mir das auf ein Kissen sticken.“ Er meint es ernst."
+    tipp: "Vergleichen Sie den Umsatz mit der Grenze. Der Gewinn zählt dafür nicht. Lesen Sie Abschnitt 2, „Die Kleinunternehmerregelung“."
+    merke: "Kleinunternehmer: im ersten Jahr höchstens 25.000 Euro Umsatz. Es zählt der Umsatz, nicht der Gewinn. Auf Ihre Rechnungen gehört die Steuernummer."
+    satz: "Kann ich die Kleinunternehmerregelung nutzen?"
+  - id: kasse
+    bei: pham
+    uhr: "0:00"
+    auftrag: "Auf dem Dachboden bauen die Monster ihren Markt auf. Links steht Frau Pham mit einem sehr langen Formular. Gehen Sie zu ihr."
+    text: "„Bisher waren alle beim Schreckensdienst angestellt“, sagt Frau Pham. „Der Arbeitgeber hat sich um die Krankenversicherung gekümmert. Jetzt sagt Zottel: ‚Ich habe keinen Chef mehr, also brauche ich keine Versicherung. Ich war erst einmal krank. 1812.‘“"
+    antworten:
+      - {punkte: 0, text: "Stimmt. Selbstständige können ohne Krankenversicherung leben.", wirkung: "In derselben Nacht beißt Zottel auf eine Glühbirne. Alle 212 Zähne tun weh. Frau Pham atmet tief ein und fängt mit dem Formular von vorn an."}
+      - {punkte: 1, text: "Nein. Aber er darf nur eine private Versicherung nehmen.", wirkung: "Eine private Versicherung ist möglich, aber kein Muss. Wer vorher gesetzlich versichert war, kann meistens als freiwilliges Mitglied bleiben. Zottel bleibt gern. Er mag Frau Pham."}
+      - {punkte: 2, text: "Nein. Sie ist Pflicht. Er sagt der Krankenkasse sofort, dass er selbstständig ist.", wirkung: "„Endlich!“, sagt Frau Pham. Zottel bleibt als freiwilliges Mitglied. Bei „Gewicht“ schreibt er: „Mit Fell oder ohne?“"}
+    tipp: "Ohne Arbeitgeber zahlt man selbst, aber die Pflicht bleibt. Lesen Sie Abschnitt 4."
+    merke: "Kranken- und Pflegeversicherung sind auch für Selbstständige Pflicht. Sagen Sie Ihrer Krankenkasse Bescheid, wenn Sie sich selbstständig machen."
+    satz: "Ich bin jetzt selbstständig. Wie bin ich weiter krankenversichert?"
+  - id: plan
+    bei: murmel
+    uhr: "1:00"
+    art: akte
+    brief: true
+    auftrag: "Rechts steht das kleine Monster Murmel vor einem Kalender, der größer ist als es selbst. Gehen Sie zu ihm."
+    text: "„Ich war 60 Jahre fest angestellt. Morgen starte ich meine Schule für kleine Monster, ganz allein“, sagt Murmel. „Ich bin sehr ordentlich. Ich habe alle Fristen aufgeschrieben. Meine Pfoten zittern trotzdem. Ist der Plan richtig?“"
+    frage: "Prüfen Sie Murmels Plan. Rechnen Sie jede Frist nach. Dann nehmen Sie den Stempel."
+    kopf: "Murmels Plan. Er unterrichtet allein, das ist ein freier Beruf. Start ist am 1. Juni. Bis gestern war er angestellt."
+    echt: true
+    zeit: 2
+    zeilen:
+      - {text: "Gewerbeamt: Da muss ich nicht hin.", grund: "Stimmt. Wer selbst unterrichtet, hat meistens einen freien Beruf und kein Gewerbe."}
+      - {text: "Bis 8. Juni: Berufsgenossenschaft. Ich melde mich selbst.", grund: "Stimmt: eine Woche nach dem Start. Ohne Gewerbeanmeldung meldet man sich dort selbst."}
+      - {text: "Bis 1. Juli: Fragebogen für das Finanzamt, über ELSTER", grund: "Stimmt: ein Monat nach dem Start."}
+      - {text: "Bis 1. September: Meldung bei der Rentenversicherung", grund: "Stimmt. Für selbstständige Lehrkräfte ohne Mitarbeiter ist sie meistens Pflicht. Man hat 3 Monate Zeit."}
+      - {text: "Bis 1. September: Antrag auf Arbeitslosenversicherung", grund: "Stimmt: 3 Monate nach dem Start. Er war vorher angestellt, darum darf er den Antrag stellen."}
+      - {text: "Krankenkasse: heute noch anrufen", grund: "Sehr gut. Kranken- und Pflegeversicherung sind Pflicht."}
+    wege:
+      - {name: "Die Fristen am Kalender abzählen", fund: "1 Woche, 1 Monat, 3 Monate: Alle Tage stimmen. Murmel hat auch die Mondphasen eingetragen. Das war nicht nötig."}
+      - {name: "Nachlesen: Muss ein Lehrer in die Rentenversicherung?", fund: "Ja, selbstständige Lehrkräfte ohne Mitarbeiter sind meistens pflichtversichert."}
+      - {name: "Murmel kitzeln", fund: "Er lacht sehr laut. Unten fällt Oskar fast aus dem Bett. Bitte nicht noch einmal."}
+    loesung: "Der Plan ist richtig. Nicht jedes Papier hat einen Fehler. Man darf auch einmal „alles gut“ sagen, wenn man genau geprüft hat."
+    wirkung:
+      - "Sie finden Fehler, wo keine sind. Murmel schreibt den Plan um, bis er falsch ist. Jetzt will er doch zum Gewerbeamt. Mit Helm."
+      - "„Also ist er gut?“, fragt Murmel. „Oder nur fast?“ Er rechnet alles noch einmal. Der Kalender fällt auf ihn. Ihm geht es gut."
+      - "Murmel wird vor Stolz fünf Zentimeter größer. Bei Monstern ist das kein Bild. Es passiert wirklich."
+    tipp: "Eine Woche, ein Monat, drei Monate: Zählen Sie vom 1. Juni an. Lesen Sie die Abschnitte 4 und 5."
+    merke: "Nach dem Start: Unfallversicherung in 1 Woche, Finanzamt in 1 Monat, Arbeitslosen- und Rentenversicherung in 3 Monaten."
+    satz: "Bis wann muss ich den Antrag stellen?"
+  - id: markt
+    bei: murmel
+    uhr: "2:00"
+    auftrag: "Es ist zwei Uhr morgens. Murmel zieht an Ihrem Ärmel. Er hat noch etwas gefunden. Sprechen Sie mit ihm."
+    text: "„Der erste Brief für Zottels Firma!“, sagt Murmel. „‚Gewerbe-Zentralverzeichnis Deutschland. Bitte zahlen Sie 498 Euro für Ihren Eintrag. Innerhalb von drei Tagen.‘ Unten ist ein Adler. Zottel sucht schon seine Knöpfe zusammen. Was soll er tun?“"
+    antworten:
+      - {punkte: 1, text: "Den Brief wegwerfen. Alle Post für neue Firmen ist Betrug.", wirkung: "Zottel wirft ab jetzt alles weg. Auch die Steuernummer. Vorsicht ist gut, aber echte Post kommt auch. Man muss also lesen und prüfen."}
+      - {punkte: 2, text: "Nicht zahlen, erst prüfen. Er kann die IHK oder das Gewerbeamt fragen.", wirkung: "Frau Aksoy schaut kurz darauf. „Werbung“, sagt sie. „Wer unterschreibt, kauft einen Eintrag, den niemand liest.“ Grusela nimmt den Brief mit. Endlich etwas wirklich Gruseliges."}
+      - {punkte: 0, text: "Schnell zahlen. Der Adler ist amtlich.", wirkung: "498 Euro sind weg. Der Eintrag steht auf einer Internetseite, die nur der Adler kennt. In der nächsten Woche kommen vier neue Briefe. Mit größeren Adlern."}
+    tipp: "Neue Firmen bekommen oft Briefe, die amtlich aussehen. Wen kann Zottel fragen? Lesen Sie den roten Kasten in Abschnitt 1."
+    merke: "Nach der Anmeldung kommen oft Rechnungen für Einträge, die niemand braucht. Zahlen Sie nicht sofort, sondern fragen Sie zuerst bei der IHK oder beim Amt."
+    satz: "Ist dieser Brief wirklich vom Amt?"
