@@ -239,6 +239,103 @@ class Lektionen(unittest.TestCase):
     def z(text):
         return [int(x.replace(".", "")) for x in re.findall(r"\d+(?:\.\d{3})*", str(text))]
 
+    # one check per task 2 of a worksheet: numbers of the given text -> number of the result
+    RECHNEN = {
+        "echt-oder-fake": [lambda e, s: e / s] * 3,
+        "lebenslauf": [None, lambda _, von, __, bis: bis - von + 1, None],
+        "lebenslauf-verbessern": [lambda n: n * 8, lambda n: n / 10, lambda von, bis: bis - von + 1],
+        "bewerbung-auf-knopfdruck": [lambda n: n * 30, lambda n: n - 1, lambda n: n * 3],
+        "bewerbung-per-e-mail": [lambda n: n + 2, lambda n: n * 5, lambda n: n + 14],
+        "vorstellungsgespraech": [lambda h, m: h * 60 + m - 10, lambda h, m: h * 60 + m - 50, lambda n: n * 100],
+        "bewerbungshelfer": [lambda n: n - 3, lambda n: n * 4, lambda n: n - 3],
+        "koerpersprache": [lambda n: n + 80, lambda n: n * 4, lambda n: n - 1],
+        "briefe-von-behoerden": [None, lambda n: n + 14, lambda n: n - 3],
+        "small-talk-und-puenktlichkeit": [None, lambda h, m: h * 60 + m + 25, lambda h, m: h * 60 + m - 5],
+        "feste-und-traditionen": [lambda n: n - 4, lambda n: n * 16, lambda n: n * 3],
+        "feedback": [lambda h, m: m, lambda n: n - 6, lambda n: n * 5],
+        "mutterschutz-und-elternzeit": [lambda n: n - 13, lambda n: n * 0.65, lambda n: n - 5],
+        "google-docs": [lambda n: 15 - n, lambda n: 30 - n, lambda n: n - 3],
+        "ki-spielplatz": [lambda n: n + 2, lambda n: n * 15, lambda n: n / 2],
+        "gewerkschaften": [lambda n: n / 100, lambda n: n * 17, lambda n: n * 12],
+    }
+
+    def test_numbers_of_the_worksheets(self):
+        for slug, regeln in self.RECHNEN.items():
+            for regel, varianten in zip(regeln, self.lies(slug)[0]):
+                for gegeben, ergebnis, *_ in varianten if regel else []:
+                    soll = self.z(ergebnis)
+                    zahlen = [int(x) for x in re.findall(r"\d+", gegeben)] if ":" in gegeben or slug == "lebenslauf" else self.z(gegeben)
+                    if slug == "lebenslauf":
+                        zahlen = [0, zahlen[0], 0, zahlen[1]]
+                    self.assertEqual(regel(*zahlen), soll[0] * 60 + soll[1] if ":" in ergebnis else soll[0], f"{slug}: {gegeben}")
+
+    def test_sums_in_the_reasons(self):
+        """A reason like "5 mal 14." or "8 + 7 – 2." gives exactly the answer of its question."""
+        gefunden = 0
+        for datei in sorted((SITE / "content").glob("*/*.druck.yaml")):
+            for platz in druck.lese(datei)["test"]["wort"]:
+                for frage, antwort, _, warum in platz:
+                    text = re.sub(r"(?<=\d)\.(?=\d{3})", "", warum.rstrip(".")).replace(",", ".")
+                    for wort, zeichen in ((" mal ", "*"), (" geteilt durch ", "/"), (" – ", "-"), (" + ", "+")):
+                        text = text.replace(wort, zeichen)
+                    if not re.fullmatch(r"\d+(?:\.\d+)?(?:[-+*/]\d+(?:\.\d+)?)+", text) or not re.fullmatch(r"[\d.,]+", antwort):
+                        continue
+                    gefunden += 1
+                    self.assertAlmostEqual(eval(text), float(antwort.replace(".", "").replace(",", ".")), msg=f"{datei.name}: {frage}")
+        self.assertGreater(gefunden, 100)
+
+    def test_times_in_the_reasons(self):
+        """A reason like "9:00 minus 5 Minuten." or "8:20 und 15 Minuten." gives exactly the answer of its question."""
+        gefunden = 0
+        for datei in sorted((SITE / "content").glob("*/*.druck.yaml")):
+            for frage, antwort, _, warum in (f for platz in druck.lese(datei)["test"]["wort"] for f in platz):
+                m = re.fullmatch(r"(\d+):(\d\d)(?: Uhr)? (minus|und|–) (\d+) Minuten\.", warum)
+                if m:
+                    gefunden += 1
+                    zeit = int(m[1]) * 60 + int(m[2]) + int(m[4]) * (1 if m[3] == "und" else -1)
+                    self.assertEqual(f"{zeit // 60}:{zeit % 60:02}", antwort, f"{datei.name}: {frage}")
+        self.assertGreater(gefunden, 15)
+
+    def test_briefe_von_behoerden(self):
+        """One month: same number, next month; two weeks: 14 days later, all in the same month here."""
+        def spaeter(text, monate, tage):
+            tag, monat = re.search(r"(\d+)\. (\w+)", text).groups()
+            return f"{int(tag) + tage}. {MONATE[(MONATE.index(monat) + monate) % 12]}"
+        (monat, wochen, _), t = self.lies("briefe-von-behoerden")
+        for a, b, *_ in monat + [(f[0], f[1]) for f in t["wort"][0]]:
+            self.assertEqual(spaeter(a, 1, 0), b, a)
+        for a, b, *_ in wochen + [(f[0], f[1]) for f in t["wort"][1]]:
+            self.assertEqual(spaeter(a, 0, 14), b, a)
+
+    def test_small_talk_und_puenktlichkeit(self):
+        """Half counts towards the next hour."""
+        namen = ("null", "eins", "zwei", "drei", "vier", "fünf", "sechs", "sieben", "acht", "neun", "zehn", "elf", "zwölf")
+        (halb, *_), t = self.lies("small-talk-und-puenktlichkeit")
+        for a, b, *_ in halb:
+            self.assertEqual(f"{namen.index(a.split()[1]) - 1}:30 Uhr", b, a)
+        for frage, antwort, *_ in t["wort"][0] + t["wort"][1]:
+            art, vor, stunde = re.match(r"„(Halb|Viertel)(?: (vor|nach))? (\w+)", frage).groups()
+            n = namen.index(stunde)
+            self.assertEqual(f"{n - 1}:30" if art == "Halb" else f"{n - 1}:45" if vor == "vor" else f"{n}:15", antwort, frage)
+
+    def test_lebenslauf(self):
+        """Months between two dates; the first and the last month count for a job, not for a gap."""
+        monate = lambda text: [int(j) * 12 + MONATE.index(m) for m, j in re.findall(r"(\w+) (20\d\d)", text)]
+        (arbeit, _, luecke), t = self.lies("lebenslauf")
+        for a, b, *_ in arbeit:
+            self.assertEqual(monate(a)[1] - monate(a)[0] + 1, self.z(b)[0], a)
+        for a, b, *_ in luecke:
+            self.assertEqual(monate(a)[1] - monate(a)[0] - 1, self.z(b)[0], a)
+        for frage, antwort, *_ in t["wort"][0]:
+            von, bis = (int(x) for x in re.findall(r"(\d\d)/", frage))
+            self.assertEqual(bis - von + 1, int(antwort), frage)
+        for frage, antwort, *_ in t["wort"][2]:
+            von, bis = (int(x) for x in re.findall(r"\d\d\.(\d\d)\.", frage))
+            self.assertEqual(bis - von - 1, int(antwort), frage)
+        for frage, antwort, *_ in self.lies("lebenslauf-verbessern")[1]["wort"][3]:
+            m = [int(j) * 12 + int(m) for m, j in re.findall(r"(\d\d)/(20\d\d)", frage)]
+            self.assertEqual(m[2] - m[1] - 1, int(antwort), frage)
+
     def test_kuendigungsschutz(self):
         z = self.z
         (leute, klage, geld), t = self.lies("kuendigungsschutz")

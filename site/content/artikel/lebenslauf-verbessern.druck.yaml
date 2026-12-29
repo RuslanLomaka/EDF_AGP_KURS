@@ -1,0 +1,182 @@
+# Worksheet and test of the lesson "Lebenslauf verbessern"; format: CLAUDE.md, "Worksheets and tests".
+blatt:
+  titel: "Helden suchen normale Jobs"
+  auftakt: "Es gibt keine Bösewichte mehr. Die Helden brauchen einen starken Lebenslauf. Helfen Sie und finden Sie das **Lösungswort**."
+  wissen:
+    - ["Eine Zahl macht eine Zeile im Lebenslauf stärker.", ja]
+    - ["Man muss alles aus der Anzeige können, sonst bewirbt man sich nicht.", nein]
+    - ["„Von Vorteil“ heißt: Es ist ein Plus, aber kein Muss.", ja]
+    - ["Den langen Master-Lebenslauf schickt man an jede Firma.", nein]
+    - ["Schon zwei Tippfehler machen die Chance kleiner.", ja]
+    - ["Man darf Kenntnisse erfinden, wenn sie in der Anzeige stehen.", nein]
+    - ["Eine Lücke erklärt man kurz und ohne Entschuldigung.", ja]
+    - ["Fünfzig gleiche Bewerbungen sind besser als fünf passende.", nein]
+  rechnen:
+    titel: "Rechnen Sie: Finden Sie die Zahl für den Lebenslauf."
+    beispiel: {person: bao, text: "Er näht 3 Hosen am Tag. Das sind in 5 Tagen **15 Hosen**.", leiste: ["3 Hosen", "mal 5 Tage", "=", "15 Hosen"]}
+    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    plaetze:
+      - person: kolossal
+        text: "Er trägt **{}** pro Stunde. Eine Schicht hat 8 Stunden. Pro Schicht: ____"
+        varianten:
+          - ["10 Kisten", "80 Kisten", "18 Kisten", "70 Kisten"]
+          - ["20 Kisten", "160 Kisten", "28 Kisten", "140 Kisten"]
+          - ["15 Kisten", "120 Kisten", "23 Kisten", "105 Kisten"]
+          - ["30 Kisten", "240 Kisten", "38 Kisten", "210 Kisten"]
+          - ["25 Kisten", "200 Kisten", "33 Kisten", "175 Kisten"]
+      - person: trude
+        text: "Sie hat **{}** ausgeliefert, jede Woche gleich viele. Das waren 10 Wochen. Pro Woche: ____"
+        varianten:
+          - ["450 Pakete", "45 Pakete", "460 Pakete", "40 Pakete"]
+          - ["620 Pakete", "62 Pakete", "630 Pakete", "60 Pakete"]
+          - ["380 Pakete", "38 Pakete", "390 Pakete", "30 Pakete"]
+          - ["540 Pakete", "54 Pakete", "550 Pakete", "50 Pakete"]
+          - ["710 Pakete", "71 Pakete", "720 Pakete", "70 Pakete"]
+      - person: igor
+        text: "Er hat von **{}** gearbeitet. Volle Jahre im Kurzprofil: ____"
+        varianten:
+          - ["Januar 2019 bis Dezember 2024", "6 Jahre", "5 Jahre", "7 Jahre"]
+          - ["Januar 2022 bis Dezember 2024", "3 Jahre", "2 Jahre", "4 Jahre"]
+          - ["Januar 2016 bis Dezember 2024", "9 Jahre", "8 Jahre", "10 Jahre"]
+          - ["Januar 2021 bis Dezember 2024", "4 Jahre", "3 Jahre", "5 Jahre"]
+          - ["Januar 2017 bis Dezember 2024", "8 Jahre", "7 Jahre", "9 Jahre"]
+  wahl:
+    titel: "Muss, Kann oder Angebot?"
+    anleitung: "Lesen Sie die Zeile aus der Anzeige. Kreuzen Sie an."
+    optionen: ["Muss", "Kann", "Angebot"]
+    plaetze:
+      - person: mette
+        varianten:
+          - {text: "„Führerschein Klasse B zwingend“", richtig: 0, warum: "„Zwingend“ heißt: Ohne geht es nicht."}
+          - {text: "„idealerweise Kenntnisse in Excel“", richtig: 1, warum: "„Idealerweise“ ist ein Wunsch."}
+          - {text: "„30 Tage Urlaub“", richtig: 2, warum: "Das bekommt man von der Firma."}
+          - {text: "„Deutsch mindestens B1“", richtig: 0, warum: "„Mindestens“ zeigt ein Muss."}
+          - {text: "„Erfahrung mit Kindern wünschenswert“", richtig: 1, warum: "Man wünscht es sich nur."}
+      - person: specht
+        varianten:
+          - {text: "„Ein eigener Werkzeugkasten wartet auf Sie.“", richtig: 2, warum: "Den bekommt er."}
+          - {text: "„Abgeschlossene Ausbildung erforderlich“", richtig: 0, warum: "„Erforderlich“ heißt: Muss."}
+          - {text: "„Staplerschein von Vorteil“", richtig: 1, warum: "„Von Vorteil“ ist ein Plus."}
+          - {text: "„Zuschlag für die Spätschicht“", richtig: 2, warum: "Das ist mehr Geld für ihn."}
+          - {text: "„Sie haben Erfahrung mit Heizungen.“", richtig: 0, warum: "„Sie haben …“ ist ein Muss."}
+      - person: lawinia
+        varianten:
+          - {text: "„gern auch mit Englisch“", richtig: 1, warum: "„Gern auch“ ist ein Kann."}
+          - {text: "„kostenloses Mittagessen“", richtig: 2, warum: "Das bekommt sie von der Firma."}
+          - {text: "„Gesundheitszeugnis notwendig“", richtig: 0, warum: "„Notwendig“ heißt: Muss."}
+          - {text: "„Erfahrung mit Eis ist ein Plus.“", richtig: 1, warum: "Ein Plus ist kein Muss."}
+          - {text: "„feste Stelle ohne Ende-Datum“", richtig: 2, warum: "Das bietet die Firma an."}
+  suche:
+    - ["Dorthin schauen Fachleute am längsten.", sekunden, BERUFSERFAHRUNG]
+    - ["Etwas, das man geschafft hat", erfolge, ERFOLG]
+    - ["Am Ende einer Arbeit hat man ein Recht darauf.", erfolge, ARBEITSZEUGNIS]
+    - ["„Zuständig für neue Kollegen“ ist schwach. Besser: 3 Kollegen …", erfolge, EINGEARBEITET]
+    - ["Streichen Sie dieses Wort: „… arbeitslos“", luecke, LEIDER]
+    - ["Ein anderes Wort für „Muss“", anzeige, VORAUSSETZUNG]
+    - ["Dieses Signalwort gehört zu „Kann“ und beginnt mit i.", anzeige, IDEALERWEISE]
+    - ["Das Berufslexikon der Bundesagentur für Arbeit", schluesselwoerter, BERUFENET]
+    - ["So heißt der lange Lebenslauf nur für Sie.", version, MASTER]
+    - ["Sie kosten Einladungen.", pruefen, TIPPFEHLER]
+    - ["Diese Probe macht man mit einer Uhr.", pruefen, STOPPUHR]
+    - ["Zahlen, Geschichten und ein Grund: Das fällt auf.", ki-zeit, ECHT]
+    - ["Eine Anweisung, die eine KI behält", assistent, DAUERAUFTRAG]
+  woerter: [ERFAHRUNG, RETTUNGEN, MEISTERIN, BEISPIELE, FORDERUNG]
+  spiel: "Helden in Zivil"
+  spickzettel:
+    - ["So lange liest eine Fachperson im Schnitt:", 43, "Sekunden"]
+    - ["Eine neue Version braucht etwa", 20, "Minuten"]
+    - ["„erforderlich“ bedeutet:", "Muss", ""]
+    - ["„von Vorteil“ bedeutet:", "Kann", ""]
+    - ["Drei Fragen: Was? Wie viel? Mit welchem", "Ergebnis?", ""]
+raetsel:
+  - ["Man näht damit.", NADEL]
+  - ["Man trägt sie an den Beinen.", HOSE]
+  - ["Er weht stark.", WIND]
+  - ["Kalt und süß im Sommer", EIS]
+  - ["Er fliegt oder ist sehr stark, im Film.", HELD]
+  - ["Man schneidet damit Stoff.", SCHERE]
+  - ["Man malt damit eine Wand an.", FARBE]
+  - ["Es hängt am Geschäft und zeigt den Namen.", SCHILD]
+  - ["Man klopft damit einen Nagel in die Wand.", HAMMER]
+  - ["Sie zeigt die Zeit.", UHR]
+  - ["Man trägt ihn im Winter über der Jacke.", MANTEL]
+  - ["Daraus macht man Kleider.", STOFF]
+test:
+  abc:
+    - - ["Welche Zeile zeigt einen Erfolg?", "12 Zimmer pro Schicht, alle Kontrollen gut", "Zimmer gereinigt", "zuständig für Zimmer", "Man sieht Menge und Ergebnis."]
+      - ["Welche Zeile ist stark?", "5 Jahre unfallfrei gefahren", "als Fahrer gearbeitet", "Mithilfe beim Fahren von Lkw", "Man sieht: lange und sicher."]
+      - ["Sara hat neuen Kolleginnen alles gezeigt. Was schreibt sie?", "4 Kolleginnen eingearbeitet", "nett zu Kolleginnen", "Probleme mit Kolleginnen gelöst", "Ein genaues Verb und eine Zahl."]
+      - ["Milan weiß die genaue Zahl nicht mehr. Was schreibt er?", "rund 60 Pakete am Tag", "sehr viele Pakete am Tag", "1.000 Pakete, das klingt besser", "Ehrlich schätzen ist erlaubt."]
+      - ["Welches Wort am Anfang ist am besten?", "repariert", "zuständig für", "Mithilfe bei", "Ein genaues Verb trägt die Zeile."]
+    - - ["Was darf aus der alten Firma nicht in den Lebenslauf?", "der geheime Umsatz", "die eigenen Aufgaben", "die Jahre in der Firma", "Geheimnisse der Firma bleiben dort."]
+      - ["Wo steht oft schon, was man gut gemacht hat?", "im Arbeitszeugnis", "im Mietvertrag", "auf der Gehaltskarte der Bank", "Es ist eine gute Quelle."]
+      - ["Nora hat nie ein Team geführt. Was macht sie mit dem Wort „geleitet“?", "Sie lässt es weg.", "Sie schreibt es groß.", "Sie schreibt es auf Englisch.", "Es muss stimmen."]
+      - ["Welches Zeugnis verlangt man am Ende einer Arbeit?", "ein qualifiziertes", "ein mündliches", "ein kurzes von einem Kollegen", "Darin steht, wie man gearbeitet hat."]
+      - ["Eine Zeile hat keine Zahl. Was hilft?", "das Ergebnis nennen", "eine Zahl erfinden", "die ganze Stelle weglassen", "Zum Beispiel: „Teile schneller gefunden“."]
+    - - ["Wie klingt eine Pause mit Kindern gut?", "Familienzeit, Deutschkurs B1", "nur zu Hause", "leider keine Arbeit wegen der Kinder", "Benennen und etwas zeigen."]
+      - ["Aylin war lange krank und ist wieder gesund. Was schreibt sie?", "seit 03/2026 wieder voll einsetzbar", "den Namen der Krankheit und der Ärztin", "musste leider zu Hause bleiben", "Man schaut nach vorn."]
+      - ["Welches Wort streicht man bei einer Pause?", "„leider“", "„Arbeitsuchend“", "„Familienzeit“", "Es klingt nach Entschuldigung."]
+      - ["Deniz hat seinen Vater gepflegt. Welche Zeile ist gut?", "Pflege eines Angehörigen, abgeschlossen", "Ich konnte nichts dafür.", "privat, bitte nicht fragen", "Kurz, ruhig und ehrlich."]
+      - ["Eine Chefin fragt nach einer Pause. Wie antwortet man?", "kurz und ruhig", "gar nicht", "mit einer langen Geschichte", "Man kann die Antwort vorher üben."]
+    - - ["In der Anzeige steht „erforderlich“. Was heißt das?", "Man braucht es.", "Es ist nur ein Wunsch.", "Die Firma bezahlt es.", "Es ist ein Muss."]
+      - ["Sie können das meiste aus der Anzeige, aber nicht alles. Was machen Sie?", "Ich bewerbe mich.", "Ich lese die Anzeige nicht weiter.", "Ich erfinde den Rest.", "Man muss nicht alles erfüllen."]
+      - ["Eine Firma sucht einen Fahrer. Tom hat keinen Führerschein. Was stimmt?", "Es geht noch nicht.", "Das ist egal.", "Er schreibt: „Führerschein vorhanden“.", "Das verlangt das Gesetz."]
+      - ["Ein Wort steht dreimal in der Anzeige. Was heißt das?", "Es ist der Firma wichtig.", "Es ist ein Tippfehler.", "Man darf es nicht benutzen, es gehört der Firma.", "Es gehört in den Lebenslauf, wenn es stimmt."]
+      - ["Was in der Anzeige ist nicht wichtig für den Lebenslauf?", "das Angebot der Firma", "die Aufgaben", "die Voraussetzungen für die Stelle", "Es ist wichtig für Ihre Entscheidung."]
+    - - ["In der Anzeige steht „kommissionieren“. Leyla hat das gemacht. Was schreibt sie?", "kommissioniert", "Sachen gesucht", "im Lager herumgelaufen", "Die Firma sucht genau dieses Wort."]
+      - ["Wo steht ein Schlüsselwort am besten?", "beim passenden Beweis", "weiß auf weißem Papier", "zehnmal in einer langen Liste", "Ein Wort allein beweist nichts."]
+      - ["Was macht das Programm ATS meistens?", "Es sucht und sortiert.", "Es schreibt den Vertrag.", "Es ruft die Bewerberinnen und Bewerber an.", "Mit den passenden Wörtern wird man gefunden."]
+      - ["Karim kann kein SAP. In der Anzeige steht SAP. Was macht er?", "Er schreibt es nicht.", "Er schreibt „SAP: sehr gut“.", "Er schreibt es ganz klein.", "Nur, was stimmt."]
+      - ["Wie schreibt man eine Kenntnis, damit man sie sicher findet?", "Deutsch B1 (telc)", "D: gut", "Sprachen: verschiedene, bitte im Gespräch fragen", "Lang und kurz zusammen."]
+    - - ["Welcher Satz klingt echt?", "Ich kaufe jede Woche bei Ihnen ein.", "Ich bin ein dynamischer Teamplayer.", "Ich optimiere nachhaltig Prozesse.", "Er sagt etwas über diese Firma."]
+      - ["Eine KI hat den Entwurf geschrieben. Was kommt als Nächstes?", "jeden Satz prüfen", "sofort an 100 Firmen senden", "nichts, der Text ist fertig", "Sie sind verantwortlich."]
+      - ["Was kann eine KI nicht über Sie wissen?", "Ihre eigene Geschichte", "wie ein Brief beginnt", "wie man „Bewerbung“ schreibt", "Nur Sie haben sie erlebt."]
+      - ["Wie findet man eigene Fehler am besten?", "laut lesen", "schnell senden", "den Text noch länger machen", "Das Ohr hört Fehler."]
+      - ["Wer schickt die Bewerbung am Ende ab?", "ich selbst", "die KI in der Nacht", "ein Programm für hundert Firmen", "So wissen Sie, wer was bekommen hat."]
+  janein:
+    - - ["Beantwortet ein guter Lebenslauf schnell: „Kann sie das?“", ja, "Das ist die erste Frage."]
+      - ["Muss ein Lebenslauf bunt sein, damit man ihn sieht?", nein, "Er muss schnell Antworten geben."]
+      - ["Lesen Fachleute meistens eine halbe Stunde an einem Lebenslauf?", nein, "Oft ist es weniger als eine Minute."]
+      - ["Schauen Fachleute lange auf die Berufserfahrung?", ja, "Mehr als die Hälfte der Zeit."]
+      - ["Reicht „Ich bin teamfähig und motiviert“ als Beweis?", nein, "Das schreiben alle."]
+    - - ["Ändert man für jede Stelle die Daten der alten Jobs?", nein, "Daten bleiben immer gleich."]
+      - ["Muss jede alte Aufgabe in jede Version?", nein, "Weglassen ist erlaubt."]
+      - ["Soll man aufschreiben, welche Version eine Firma bekommen hat?", ja, "Vielleicht ruft sie in drei Wochen an."]
+      - ["Kommt die beste Zeile bei jeder Stelle nach oben?", ja, "Dort liest man zuerst."]
+      - ["Schreibt man das Kurzprofil für jede Stelle ein bisschen neu?", ja, "Es passt dann zur Anzeige."]
+    - - ["Bewerben sich viele Menschen nicht, weil ihnen ein Punkt fehlt?", ja, "44 von 100."]
+      - ["Muss man jeden Punkt aus einer Anzeige erfüllen?", nein, "Anzeigen verlangen oft mehr, als man braucht."]
+      - ["In der Anzeige steht ohne Signalwort „Schichtarbeit“. Ist das wichtig?", ja, "Man behandelt es wie ein Muss."]
+      - ["Lehnen Computer sicher 75 von 100 Lebensläufen automatisch ab?", nein, "Dafür gibt es keine gute Studie."]
+      - ["Ist das Gehalt aus der Anzeige wichtig für den Text im Lebenslauf?", nein, "Es ist nur für Ihre Entscheidung wichtig."]
+    - - ["Gehört eine Krankheit in das Karriereprofil für die KI?", nein, "Sie gehört in keine Bewerbung."]
+      - ["Soll am Ende nur ein Computer über Sie entscheiden?", nein, "Sie haben ein Recht darauf, dass ein Mensch entscheidet."]
+      - ["Sortieren manche Firmen reine KI-Texte aus?", ja, "41 von 100 in einer Umfrage."]
+      - ["Teilt man den Ordner „Bewerbungen“ mit allen Freunden?", nein, "Er ist nur für Sie."]
+      - ["Soll man zu jeder Zeile im Lebenslauf etwas erzählen können?", ja, "Jede Zeile ist eine mögliche Frage."]
+  wort:
+    - - ["Sie packen 12 Pakete pro Stunde und arbeiten 8 Stunden. Wie viele Pakete schreiben Sie pro Schicht?", "96", "96 Pakete", "12 mal 8."]
+      - ["Sie packen 14 Pakete pro Stunde und arbeiten 5 Stunden. Wie viele Pakete schreiben Sie pro Schicht?", "70", "70 Pakete", "14 mal 5."]
+      - ["Sie packen 20 Pakete pro Stunde und arbeiten 7 Stunden. Wie viele Pakete schreiben Sie pro Schicht?", "140", "140 Pakete", "20 mal 7."]
+      - ["Sie packen 15 Pakete pro Stunde und arbeiten 6 Stunden. Wie viele Pakete schreiben Sie pro Schicht?", "90", "90 Pakete", "15 mal 6."]
+      - ["Sie packen 30 Pakete pro Stunde und arbeiten 4 Stunden. Wie viele Pakete schreiben Sie pro Schicht?", "120", "120 Pakete", "30 mal 4."]
+    - - ["In 5 Tagen kommen 400 Gäste, jeden Tag gleich viele. Wie viele Gäste sind das pro Tag?", "80", "80 Gäste", "400 geteilt durch 5."]
+      - ["In 5 Tagen kommen 250 Gäste, jeden Tag gleich viele. Wie viele Gäste sind das pro Tag?", "50", "50 Gäste", "250 geteilt durch 5."]
+      - ["In 5 Tagen kommen 300 Gäste, jeden Tag gleich viele. Wie viele Gäste sind das pro Tag?", "60", "60 Gäste", "300 geteilt durch 5."]
+      - ["In 5 Tagen kommen 500 Gäste, jeden Tag gleich viele. Wie viele Gäste sind das pro Tag?", "100", "100 Gäste", "500 geteilt durch 5."]
+      - ["In 5 Tagen kommen 200 Gäste, jeden Tag gleich viele. Wie viele Gäste sind das pro Tag?", "40", "40 Gäste", "200 geteilt durch 5."]
+    - - ["Eine Anzeige hat 5 Muss-Punkte und 3 Kann-Punkte. Wie viele Beweise braucht Ihr Lebenslauf mindestens?", "5", "5 Beweise", "Für jedes Muss einen."]
+      - ["Eine Anzeige hat 4 Muss-Punkte und 6 Kann-Punkte. Wie viele Beweise braucht Ihr Lebenslauf mindestens?", "4", "4 Beweise", "Für jedes Muss einen."]
+      - ["Eine Anzeige hat 7 Muss-Punkte und 2 Kann-Punkte. Wie viele Beweise braucht Ihr Lebenslauf mindestens?", "7", "7 Beweise", "Für jedes Muss einen."]
+      - ["Eine Anzeige hat 6 Muss-Punkte und 4 Kann-Punkte. Wie viele Beweise braucht Ihr Lebenslauf mindestens?", "6", "6 Beweise", "Für jedes Muss einen."]
+      - ["Eine Anzeige hat 3 Muss-Punkte und 5 Kann-Punkte. Wie viele Beweise braucht Ihr Lebenslauf mindestens?", "3", "3 Beweise", "Für jedes Muss einen."]
+    - - ["Stelle A: 06/2020 bis 05/2022. Stelle B: 09/2022 bis heute. Wie viele Monate liegen dazwischen?", "3", "3 Monate", "Juni, Juli, August."]
+      - ["Stelle A: 02/2021 bis 12/2023. Stelle B: 06/2024 bis heute. Wie viele Monate liegen dazwischen?", "5", "5 Monate", "Januar bis Mai."]
+      - ["Stelle A: 01/2019 bis 03/2023. Stelle B: 08/2023 bis heute. Wie viele Monate liegen dazwischen?", "4", "4 Monate", "April bis Juli."]
+      - ["Stelle A: 05/2018 bis 01/2024. Stelle B: 08/2024 bis heute. Wie viele Monate liegen dazwischen?", "6", "6 Monate", "Februar bis Juli."]
+      - ["Stelle A: 07/2020 bis 04/2023. Stelle B: 12/2023 bis heute. Wie viele Monate liegen dazwischen?", "7", "7 Monate", "Mai bis November."]
+    - - ["Man findet 3 Fehler auf Seite 1 und 4 auf Seite 2. Wie viele Fehler korrigiert man?", "7", "7 Fehler", "3 + 4."]
+      - ["Eine Person liest zwei Lebensläufe, jeden 43 Sekunden. Wie viele Sekunden sind das?", "86", "86 Sekunden", "2 mal 43."]
+      - ["Eine neue Version dauert 20 Minuten. Wie viele Versionen schafft man in einer Stunde?", "3", "3 Versionen", "Eine Stunde hat 60 Minuten."]
+      - ["Man schreibt jeden Tag 2 gute Bewerbungen, 5 Tage lang. Wie viele sind das?", "10", "10 Bewerbungen", "2 mal 5."]
+      - ["Der Master hat 24 Zeilen. In die neue Version kommen 9. Wie viele Zeilen bleiben draußen?", "15", "15 Zeilen", "24 – 9."]

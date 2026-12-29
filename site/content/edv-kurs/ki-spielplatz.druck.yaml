@@ -1,0 +1,184 @@
+# Worksheet and test of the lesson "KI-Spielplatz"; format: CLAUDE.md, "Worksheets and tests".
+blatt:
+  titel: "Der Geist im Gartenverein"
+  auftakt: "Der Geist aus der Thermoskanne macht genau, was man sagt. Wie eine KI! Finden Sie das **Lösungswort**."
+  wissen:
+    - ["Eine KI kann Dinge erfinden.", ja]
+    - ["Die KI versteht auch, was man nicht sagt.", nein]
+    - ["Man kann eine Antwort im selben Chat verbessern.", ja]
+    - ["Den eigenen Namen und die Adresse gibt man immer an.", nein]
+    - ["Ein Prompt ist der Text, den man der KI schreibt.", ja]
+    - ["Die KI hat echte Gefühle.", nein]
+    - ["Übersetzungen von der KI sind immer genau richtig.", nein]
+    - ["Erfundene Beispiele sind erlaubt.", ja]
+  rechnen:
+    titel: "Rechnen Sie: Punkte und Zeit"
+    beispiel: {person: jannis, text: "Platz 1 bringt 3 Punkte, Platz 2 bringt 2. Er war einmal Erster und einmal Zweiter: **5 Punkte**.", leiste: ["3 Punkte", "+ 2 Punkte", "=", "5 Punkte"]}
+    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    plaetze:
+      - person: valentina
+        text: "Sie hat **{}** und findet 2 echte Fehler der KI. Jeder Fehler bringt 1 Punkt. Zusammen: ____"
+        varianten:
+          - ["6 Punkte", "8 Punkte", "4 Punkte", "12 Punkte"]
+          - ["9 Punkte", "11 Punkte", "7 Punkte", "18 Punkte"]
+          - ["7 Punkte", "9 Punkte", "5 Punkte", "14 Punkte"]
+          - ["11 Punkte", "13 Punkte", "9 Punkte", "22 Punkte"]
+          - ["8 Punkte", "10 Punkte", "6 Punkte", "16 Punkte"]
+      - person: demir
+        text: "Er spielt **{}**. Jede Aufgabe dauert 15 Minuten. Das sind ____"
+        varianten:
+          - ["3 Aufgaben", "45 Minuten", "18 Minuten", "30 Minuten"]
+          - ["4 Aufgaben", "60 Minuten", "19 Minuten", "45 Minuten"]
+          - ["6 Aufgaben", "90 Minuten", "21 Minuten", "75 Minuten"]
+          - ["5 Aufgaben", "75 Minuten", "20 Minuten", "60 Minuten"]
+          - ["2 Aufgaben", "30 Minuten", "17 Minuten", "15 Minuten"]
+      - person: petersen
+        text: "Im Raum sind **{}**. Man spielt zu zweit. Das sind ____"
+        varianten:
+          - ["18 Personen", "9 Teams", "18 Teams", "16 Teams"]
+          - ["24 Personen", "12 Teams", "24 Teams", "22 Teams"]
+          - ["14 Personen", "7 Teams", "14 Teams", "12 Teams"]
+          - ["20 Personen", "10 Teams", "20 Teams", "18 Teams"]
+          - ["16 Personen", "8 Teams", "16 Teams", "14 Teams"]
+  wahl:
+    titel: "Darf das in die KI?"
+    anleitung: "Lesen Sie den Satz für die KI. Kreuzen Sie an."
+    optionen: ["ist erlaubt", "zu privat", "zu ungenau"]
+    plaetze:
+      - person: erdmann
+        varianten:
+          - {text: "„Schreib einen lustigen Text über einen Maulwurf, 5 Sätze.“", richtig: 0, warum: "Aufgabe, Ton und Länge sind klar."}
+          - {text: "„Ich wohne in der Gartenstraße 12, meine Nummer ist …“", richtig: 1, warum: "Adresse und Nummer bleiben draußen."}
+          - {text: "„Mach das besser.“", richtig: 2, warum: "Was? Wie? Die KI muss raten."}
+          - {text: "„Erkläre in 3 einfachen Sätzen, was ein Kompost ist.“", richtig: 0, warum: "Aufgabe und Länge sind klar."}
+          - {text: "„Mein Nachbar Ali K. hat Zucker. Schreib ihm.“", richtig: 1, warum: "Daten über andere bleiben draußen."}
+      - person: eckbert
+        varianten:
+          - {text: "„Schreib was.“", richtig: 2, warum: "Es fehlen Thema, Ton und Länge."}
+          - {text: "„Spiel einen alten Drucker. Ich stelle dir Fragen.“", richtig: 0, warum: "Die Rolle ist klar."}
+          - {text: "„Hier ist ein Foto von meinem Ausweis.“", richtig: 1, warum: "Der Ausweis bleibt draußen."}
+          - {text: "„Text bitte, du weißt schon.“", richtig: 2, warum: "Die KI weiß es nicht."}
+          - {text: "„Erzähl Rotkäppchen als Wetterbericht, 6 Sätze.“", richtig: 0, warum: "Aufgabe, Form und Länge sind klar."}
+      - person: petersen
+        varianten:
+          - {text: "„Ich bin am 3. Mai 1961 geboren und heiße …“", richtig: 1, warum: "Name und Geburtsdatum bleiben draußen."}
+          - {text: "„Irgendwas mit Garten.“", richtig: 2, warum: "Es fehlen Aufgabe, Ton und Länge."}
+          - {text: "„Schreib Werbung für einen Schirm aus Zucker, 4 Sätze.“", richtig: 0, warum: "Alles ist erfunden und klar."}
+          - {text: "„Lies meinen Lebenslauf mit Adresse und mach Witze.“", richtig: 1, warum: "Der Lebenslauf bleibt hier draußen."}
+          - {text: "„Mach schön.“", richtig: 2, warum: "Was soll schön werden?"}
+  suche:
+    - ["So heißt der Text, den man der KI schreibt.", werkzeuge, PROMPT]
+    - ["Die KI von Google", werkzeuge, GEMINI]
+    - ["Nach vielen Fragen muss man warten. Es gibt ein …", werkzeuge, LIMIT]
+    - ["Die KI merkt sich Dinge über Sie: eine …", werkzeuge, ERINNERUNG]
+    - ["Was nicht darauf stehen soll, gehört nicht in die KI: ein …", regeln, PLAKAT]
+    - ["Dort hängt das Plakat aus der goldenen Regel.", regeln, BAHNHOF]
+    - ["Die Zusatzaufgabe muss man nicht machen. Sie ist …", wettbewerb, FREIWILLIG]
+    - ["Damit sucht man eine Stelle: Schreiben Sie eine verrückte …", bewerbung, BEWERBUNG]
+    - ["Ein Brief vom Amt ist nicht einfach, sondern …", amtsdeutsch, KOMPLIZIERT]
+    - ["Die KI spielt einen Kühlschrank. Sie spielt eine …", kuehlschrank, ROLLE]
+    - ["Ein nutzloses Produkt aus Zucker", werbung, REGENSCHIRM]
+    - ["Der Satz reist durch drei fremde …", stille-post, SPRACHEN]
+    - ["Kleine Bilder im Chat", emoji, EMOJIS]
+    - ["Wenn die KI etwas erfindet, heißt das …", luegen-falle, HALLUZINATION]
+    - ["Rotkäppchen ist ein …", genre, MÄRCHEN]
+  woerter: [HANNELORE, MEISTERIN, ELEFANTEN, TROMPETEN, BEISPIELE]
+  spiel: "Der Geist aus der Thermoskanne"
+  spickzettel:
+    - ["Ein guter Prompt: Aufgabe, Rolle, Ton und", "Länge", ""]
+    - ["Name, Adresse, Ausweis: das bleibt", "draußen", ""]
+    - ["Wichtige Antworten immer", "prüfen", ""]
+    - ["Antwort nicht gut? Im selben Chat", "verbessern", ""]
+    - ["Beispiel ohne echte Daten: Max", "Mustermann", ""]
+raetsel:
+  - ["Klein, mit roter Mütze, er steht im Garten.", ZWERG]
+  - ["Sie macht Honig.", BIENE]
+  - ["Groß und orange, man macht Suppe daraus.", KÜRBIS]
+  - ["Er lebt unter der Erde und macht Hügel.", MAULWURF]
+  - ["Lang und grün, man schneidet sie in den Salat.", GURKE]
+  - ["Man gießt damit die Blumen.", GIESSKANNE]
+  - ["Rot, man macht Ketchup daraus.", TOMATE]
+  - ["Man grillt sie, mit Senf.", WURST]
+  - ["Im Sommer sitzt man dort auf dem Rasen.", GARTEN]
+  - ["Sie blüht und hat Dornen.", ROSE]
+  - ["In ihm bleibt die Milch kalt.", KÜHLSCHRANK]
+  - ["Rot oder grün, er wächst am Baum.", APFEL]
+test:
+  abc:
+    - - ["Was ist eine KI zum Chatten?", "ein Computerprogramm", "ein Mensch im Büro", "ein sehr schneller Lehrer am Telefon", "Sie antwortet auf Ihren Text."]
+      - ["Die KI sagt: „Sie haben das Limit erreicht.“ Was tun Sie?", "warten oder eine andere nehmen", "das Handy wegwerfen", "meine Kontonummer schicken, damit es weitergeht", "Kostenlose Versionen haben Grenzen."]
+      - ["Sie sind am Kurs-PC. Welches Fenster nehmen Sie?", "ein privates", "irgendeines", "das Fenster von der Person vor mir", "Beim Schließen ist man abgemeldet."]
+      - ["Sie öffnen einen neuen Chat. Was ist das?", "ein neues Gespräch", "ein neues Handy", "ein Anruf bei der Firma", "Die KI beginnt von vorn."]
+      - ["Warum gibt man der KI nichts Persönliches?", "Sie kann es sich merken.", "Sie lacht darüber.", "Sie wird davon müde und langsam.", "Viele Dienste speichern Dinge."]
+    - - ["Was darf in die KI?", "ein erfundener Name", "mein Ausweis", "die Telefonnummer von meiner Schwester", "Zum Beispiel Max Mustermann."]
+      - ["Welche Regel ist die goldene Regel?", "Nur, was auf ein Plakat darf.", "Alles eingeben.", "Je mehr private Daten, desto besser die Antwort.", "Sonst bleibt es draußen."]
+      - ["Sie möchten einen Witz über eine Kollegin aus dem Kurs. Was tun Sie?", "eine Figur erfinden", "ihren Namen eingeben", "ihr Foto hochladen und nichts sagen", "Keine echten Menschen."]
+      - ["Der Text der KI ist gemein zu einer Gruppe von Menschen. Was tun Sie?", "Ich nehme ihn nicht.", "Ich lese ihn laut vor.", "Ich schicke ihn an alle Leute im Kurs.", "Lustig ja, gemein nein."]
+      - ["Darf das Zeugnis Ihrer Tochter in die KI?", "nein", "ja, sicher", "ja, wenn die Noten gut sind", "Zeugnisse bleiben draußen."]
+    - - ["Welcher Prompt ist am besten?", "„Schreib 5 lustige Sätze über einen Hund.“", "„Schreib.“", "„Mach etwas, das mir vielleicht gefallen könnte.“", "Aufgabe, Ton und Länge sind klar."]
+      - ["Die Bewerbung soll klingen wie ein Rap. Was sagen Sie der KI?", "den Ton", "die Uhrzeit", "wie viele Lieder ich zu Hause habe", "Ton heißt: wie es klingt."]
+      - ["Die Antwort ist viel zu lang. Was fehlte im Prompt?", "die Länge", "mein Name", "ein schönes Bild vom Computer", "Zum Beispiel: „3 Sätze“."]
+      - ["Die KI soll wie ein Pirat sprechen. Was geben Sie ihr?", "eine Rolle", "ein Schiff", "einen Tag Urlaub am Meer", "„Du bist ein Pirat.“"]
+      - ["Was macht die KI, wenn man wenig sagt?", "Sie rät.", "Sie schläft.", "Sie ruft an und fragt nach.", "Darum sagt man genau, was man will."]
+    - - ["Die Antwort ist gut, aber zu ernst. Was tun Sie?", "„lustiger“ schreiben", "das Programm löschen", "alles noch einmal von vorn schreiben", "Im selben Chat verbessern."]
+      - ["Sie haben einen schweren Brief vom Amt als Beispiel. Was kann die KI?", "ihn einfacher schreiben", "ihn bezahlen", "für Sie zum Amt gehen und sprechen", "Sie kann den Stil ändern."]
+      - ["Woran erinnert sich die KI im selben Chat?", "an die Sätze davor", "an gar nichts", "an alles, was ich gestern gegessen habe", "Darum kann man weiterfragen."]
+      - ["Sie schreiben fünfmal „Noch dramatischer!“ Was passiert?", "Der Text wird immer wilder.", "Der Computer weint.", "Die KI beginnt jedes Mal ein neues Thema.", "Sie baut auf der letzten Antwort auf."]
+      - ["Der Kühlschrank in der KI sagt: „Ich bin traurig.“ Was stimmt?", "Er spielt nur.", "Er ist krank.", "Er braucht einen Arzt oder neue Milch.", "Die KI hat keine Gefühle."]
+    - - ["Die KI nennt ein Buch als Quelle. Was tun Sie?", "prüfen, ob es das gibt", "es sofort kaufen", "glauben, weil der Titel klug klingt", "Quellen können erfunden sein."]
+      - ["Die KI klingt ganz sicher. Was heißt das?", "nichts, sie kann falsch liegen", "Es stimmt.", "Ein Mensch hat es vorher geprüft.", "Sie klingt immer sicher."]
+      - ["Sie fragen: „Warum hat Berlin 3 Meere?“ Was kann passieren?", "Sie erfindet einen Grund.", "Berlin bekommt ein Meer.", "Die KI ruft den Bürgermeister an.", "Fragen können eine Falle sein."]
+      - ["Was heißt „Halluzination“ bei einer KI?", "Sie erfindet etwas.", "Sie ist müde.", "Sie sieht Sie durch die Kamera.", "Es klingt echt, ist aber falsch."]
+      - ["Die KI zeigt einen Link zu einer Regel. Was tun Sie?", "ihn selbst öffnen und lesen", "ihn löschen", "ihn ungelesen an alle schicken", "Nur so sieht man, ob es stimmt."]
+    - - ["Ein Satz reist durch drei Sprachen und kommt zurück. Wie ist er dann?", "oft anders", "immer genau gleich", "länger als ein Buch mit hundert Seiten", "Übersetzungen sind nie ganz genau."]
+      - ["Sie übersetzen einen wichtigen Brief mit KI. Was tun Sie danach?", "prüfen", "nichts", "ihn noch durch zehn Sprachen schicken", "Bei wichtigen Texten immer."]
+      - ["Zwei KIs bekommen dieselbe Frage. Was passiert meistens?", "zwei verschiedene Antworten", "genau dieselbe Antwort", "Sie streiten laut im Lautsprecher.", "Jede KI arbeitet anders."]
+      - ["Die KI soll einen Film nur mit Emojis erzählen. Was lernt man dabei?", "Sie kann kurz zusammenfassen.", "Sie hat Augen.", "Sie war gestern Abend im Kino.", "Eine Geschichte wird sehr kurz."]
+      - ["Der Spieltag ist vorbei. Was tun Sie am PC?", "überall abmelden", "einfach gehen", "mein Passwort auf den Tisch legen", "Dann das Fenster schließen."]
+  janein:
+    - - ["Muss man für jede KI bezahlen?", nein, "Viele haben eine kostenlose Version."]
+      - ["Kann man eine KI bitten, einfacher zu schreiben?", ja, "Sie kann den Stil ändern."]
+      - ["Ist die KI ein Mensch?", nein, "Sie ist ein Programm."]
+      - ["Gibt es mehrere Anbieter von KI?", ja, "Zum Beispiel sechs in der Lektion."]
+      - ["Ist die Nutzung im Kurs Pflicht?", nein, "Sie ist freiwillig."]
+    - - ["Darf die eigene Telefonnummer in die KI?", nein, "Sie bleibt draußen."]
+      - ["Ist ein erfundener Lebenslauf erlaubt?", ja, "Erfundene Beispiele sind in Ordnung."]
+      - ["Darf man Geheimnisse von Freunden eingeben?", nein, "Daten über andere bleiben draußen."]
+      - ["Darf man nach einem Rezept fragen?", ja, "Das ist nicht privat."]
+      - ["Darf man über echte Promis Witze schreiben lassen?", nein, "Keine echten Menschen."]
+    - - ["Hilft es, der KI eine Rolle zu geben?", ja, "Die Antwort passt dann besser."]
+      - ["Muss man nach einer schlechten Antwort neu anfangen?", nein, "Man schreibt im selben Chat weiter."]
+      - ["Kann die KI ein Märchen als Radio-Nachricht erzählen?", ja, "Sie kennt viele Textsorten."]
+      - ["Ist „Mach mal“ ein guter Prompt?", nein, "Es fehlt fast alles."]
+      - ["Kann man der KI sagen, wie lang der Text sein soll?", ja, "Zum Beispiel: 5 Sätze."]
+    - - ["Sagt die KI immer, wenn sie etwas nicht weiß?", nein, "Oft erfindet sie etwas."]
+      - ["Soll man wichtige Antworten im Internet prüfen?", ja, "Bei einer guten Quelle."]
+      - ["Kann eine Quelle von der KI erfunden sein?", ja, "Darum öffnet man sie selbst."]
+      - ["Ist jede Antwort richtig, die gut klingt?", nein, "Sie kann falsch sein."]
+      - ["Bekommt man im Spiel einen Punkt für einen echten Fehler der KI?", ja, "Das ist der Extrapunkt."]
+  wort:
+    - - ["Ein Team hat 3 Punkte, 3 Punkte und 2 Punkte. Wie viele Punkte sind das?", "8", "8 Punkte", "3 + 3 + 2."]
+      - ["Ein Team hat 3 Punkte, 1 Punkt und 1 Punkt. Wie viele Punkte sind das?", "5", "5 Punkte", "3 + 1 + 1."]
+      - ["Ein Team hat 2 Punkte, 2 Punkte und 3 Punkte. Wie viele Punkte sind das?", "7", "7 Punkte", "2 + 2 + 3."]
+      - ["Ein Team hat 3 Punkte, 3 Punkte und 3 Punkte. Wie viele Punkte sind das?", "9", "9 Punkte", "3 + 3 + 3."]
+      - ["Ein Team hat 1 Punkt, 2 Punkte und 1 Punkt. Wie viele Punkte sind das?", "4", "4 Punkte", "1 + 2 + 1."]
+    - - ["Eine Aufgabe dauert 15 Minuten. Wie viele Minuten dauern 7 Aufgaben?", "105", "105 Minuten", "15 mal 7."]
+      - ["Eine Aufgabe dauert 15 Minuten. Wie viele Minuten dauern 8 Aufgaben?", "120", "120 Minuten", "15 mal 8."]
+      - ["Eine Aufgabe dauert 15 Minuten. Wie viele Minuten dauern 3 Aufgaben?", "45", "45 Minuten", "15 mal 3."]
+      - ["Eine Aufgabe dauert 15 Minuten. Wie viele Minuten dauern 5 Aufgaben?", "75", "75 Minuten", "15 mal 5."]
+      - ["Eine Aufgabe dauert 15 Minuten. Wie viele Minuten dauern 6 Aufgaben?", "90", "90 Minuten", "15 mal 6."]
+    - - ["„Schreib 4 Sätze.“ Die KI schreibt 11. Wie viele sind zu viel?", "7", "7 Sätze", "11 – 4."]
+      - ["„Schreib 5 Sätze.“ Die KI schreibt 8. Wie viele sind zu viel?", "3", "3 Sätze", "8 – 5."]
+      - ["„Schreib 6 Sätze.“ Die KI schreibt 15. Wie viele sind zu viel?", "9", "9 Sätze", "15 – 6."]
+      - ["„Schreib 7 Sätze.“ Die KI schreibt 13. Wie viele sind zu viel?", "6", "6 Sätze", "13 – 7."]
+      - ["„Schreib 3 Sätze.“ Die KI schreibt 11. Wie viele sind zu viel?", "8", "8 Sätze", "11 – 3."]
+    - - ["Im Raum sind 26 Personen, immer zwei spielen zusammen. Wie viele Teams sind das?", "13", "13 Teams", "26 geteilt durch 2."]
+      - ["Im Raum sind 22 Personen, immer zwei spielen zusammen. Wie viele Teams sind das?", "11", "11 Teams", "22 geteilt durch 2."]
+      - ["Im Raum sind 12 Personen, immer zwei spielen zusammen. Wie viele Teams sind das?", "6", "6 Teams", "12 geteilt durch 2."]
+      - ["Im Raum sind 28 Personen, immer zwei spielen zusammen. Wie viele Teams sind das?", "14", "14 Teams", "28 geteilt durch 2."]
+      - ["Im Raum sind 10 Personen, immer zwei spielen zusammen. Wie viele Teams sind das?", "5", "5 Teams", "10 geteilt durch 2."]
+    - - ["Die KI schreibt: „Eine Woche hat 8 Tage.“ Wie heißt die richtige Zahl?", "7", "sieben", "Prüfen lohnt sich."]
+      - ["Die KI schreibt: „Ein Jahr hat 14 Monate.“ Wie heißt die richtige Zahl?", "12", "zwölf", "Prüfen lohnt sich."]
+      - ["Die KI schreibt: „Eine Stunde hat 50 Minuten.“ Wie heißt die richtige Zahl?", "60", "sechzig", "Prüfen lohnt sich."]
+      - ["Die KI schreibt: „Ein Tag hat 20 Stunden.“ Wie heißt die richtige Zahl?", "24", "vierundzwanzig", "Prüfen lohnt sich."]
+      - ["Die KI schreibt: „Deutschland hat 15 Bundesländer.“ Wie heißt die richtige Zahl?", "16", "sechzehn", "Prüfen lohnt sich."]

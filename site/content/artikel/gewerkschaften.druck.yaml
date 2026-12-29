@@ -1,0 +1,185 @@
+# Worksheet and test of the lesson "Gewerkschaften"; format: CLAUDE.md, "Worksheets and tests".
+blatt:
+  titel: "Streik an der Pyramide"
+  auftakt: "Auf der Baustelle am Nil gibt es Streit um den Lohn. Helfen Sie den Arbeitern und finden Sie das **Lösungswort**."
+  wissen:
+    - ["Eine Gewerkschaft vertritt die Beschäftigten.", ja]
+    - ["Der Arbeitgeber darf die Mitgliedschaft verbieten.", nein]
+    - ["Auch Menschen ohne deutschen Pass dürfen Mitglied werden.", ja]
+    - ["Beim Streik zahlt die Firma den Lohn normal weiter.", nein]
+    - ["Der Beitrag ist meistens 1 Prozent vom Bruttolohn.", ja]
+    - ["Gewerkschaft und Betriebsrat sind dasselbe.", nein]
+    - ["Wenn die Bahn streikt, muss man nicht zur Arbeit.", nein]
+    - ["Man muss nicht Mitglied sein, um mitzustreiken.", ja]
+  rechnen:
+    titel: "Rechnen Sie: Was kostet das, was bringt das?"
+    beispiel: {person: amira, text: "Sie verdient 1.500 Euro brutto. 1 Prozent davon sind **15 Euro** Beitrag.", leiste: ["1.500 Euro", "geteilt durch 100", "=", "15 Euro"]}
+    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    plaetze:
+      - person: dragana
+        text: "Sie verdient **{}** brutto. Ihr Beitrag ist 1 Prozent, das sind im Monat ____"
+        varianten:
+          - ["2.300 Euro", "23 Euro", "230 Euro", "46 Euro"]
+          - ["2.700 Euro", "27 Euro", "270 Euro", "54 Euro"]
+          - ["3.100 Euro", "31 Euro", "310 Euro", "62 Euro"]
+          - ["1.900 Euro", "19 Euro", "190 Euro", "38 Euro"]
+          - ["2.900 Euro", "29 Euro", "290 Euro", "58 Euro"]
+      - person: bjoern
+        text: "Er streikt **{}**. Er verdient 17 Euro pro Stunde. So viel Lohn fehlt ihm: ____"
+        varianten:
+          - ["4 Stunden", "68 Euro", "21 Euro", "85 Euro"]
+          - ["5 Stunden", "85 Euro", "22 Euro", "102 Euro"]
+          - ["3 Stunden", "51 Euro", "20 Euro", "68 Euro"]
+          - ["6 Stunden", "102 Euro", "23 Euro", "119 Euro"]
+          - ["8 Stunden", "136 Euro", "25 Euro", "153 Euro"]
+      - person: rosa
+        text: "Neuer Tarifvertrag! Sie bekommt **{}** mehr im Monat. In einem Jahr sind das ____"
+        tipp: "Tipp: Ein Jahr hat 12 Monate."
+        varianten:
+          - ["100 Euro", "1.200 Euro", "1.000 Euro", "112 Euro"]
+          - ["90 Euro", "1.080 Euro", "900 Euro", "103 Euro"]
+          - ["80 Euro", "960 Euro", "800 Euro", "92 Euro"]
+          - ["150 Euro", "1.800 Euro", "1.500 Euro", "162 Euro"]
+          - ["200 Euro", "2.400 Euro", "2.000 Euro", "212 Euro"]
+  wahl:
+    titel: "Wer macht das?"
+    anleitung: "Lesen Sie den Satz. Kreuzen Sie an."
+    optionen: ["Gewerkschaft", "Betriebsrat", "ich selbst"]
+    plaetze:
+      - person: osman
+        varianten:
+          - {text: "Osman braucht jemanden, der den Tarifvertrag verhandelt.", richtig: 0, warum: "Tarifverträge macht die Gewerkschaft."}
+          - {text: "Alle Beschäftigten einer Firma haben diese Gruppe gewählt.", richtig: 1, warum: "Der Betriebsrat ist in der Firma."}
+          - {text: "Die Bahn streikt. Wer sorgt für den Weg zur Arbeit?", richtig: 2, warum: "Der Weg ist Ihre Sache."}
+          - {text: "Wer zahlt den Mitgliedern Streikgeld?", richtig: 0, warum: "Das zahlt die Gewerkschaft."}
+          - {text: "Wer redet in der Firma beim Dienstplan mit?", richtig: 1, warum: "Er redet bei Arbeitszeiten mit."}
+      - person: linh
+        varianten:
+          - {text: "Wer entscheidet, ob Linh Mitglied wird?", richtig: 2, warum: "Es ist freiwillig."}
+          - {text: "Wer darf zum Streik aufrufen?", richtig: 0, warum: "Nur die Gewerkschaft."}
+          - {text: "Diese Gruppe arbeitet nur für die Leute in einer Firma.", richtig: 1, warum: "Der Betriebsrat ist in der Firma."}
+          - {text: "Linh kommt zu spät. Wer ruft in der Firma an?", richtig: 2, warum: "Man meldet sich sofort selbst."}
+          - {text: "Linh zahlt dort 1 Prozent Beitrag.", richtig: 0, warum: "Mitglieder zahlen einen Beitrag."}
+      - person: wickel
+        varianten:
+          - {text: "Dafür braucht die Firma mindestens 5 Beschäftigte.", richtig: 1, warum: "Dann kann man ihn wählen."}
+          - {text: "Wer schaut am Abend, ob morgen Busse fahren?", richtig: 2, warum: "Der Weg ist Ihre Sache."}
+          - {text: "Sie arbeitet für viele Firmen einer Branche.", richtig: 0, warum: "Sie ist außerhalb der Firma."}
+          - {text: "Er redet mit, wenn die Firma jemandem kündigen will.", richtig: 1, warum: "Die Firma muss ihn vorher anhören."}
+          - {text: "Wer entscheidet, ob Herr Wickel mitstreikt?", richtig: 2, warum: "Niemand muss mitmachen."}
+  suche:
+    - ["Dort steht das Recht auf eine Gewerkschaft.", was, GRUNDGESETZ]
+    - ["Niemand muss Mitglied werden. Es ist …", was, FREIWILLIG]
+    - ["Im 19. Jahrhundert arbeiteten viele in …", warum, FABRIKEN]
+    - ["Früher mussten auch die Kleinen arbeiten: …", warum, KINDERARBEIT]
+    - ["Nicht allein, sondern …", warum, GEMEINSAM]
+    - ["Der Vertrag zwischen Gewerkschaft und Arbeitgebern", arbeit, TARIFVERTRAG]
+    - ["Ein kurzer Streik während der Verhandlungen", arbeit, WARNSTREIK]
+    - ["Geld für Mitglieder im Streik", arbeit, STREIKGELD]
+    - ["Hilfe bei Streit mit dem Arbeitgeber", arbeit, RECHTSSCHUTZ]
+    - ["Vor einem langen Streik stimmen die Mitglieder ab.", streik-alltag, URABSTIMMUNG]
+    - ["Olena arbeitet in einer …", streik-alltag, WÄSCHEREI]
+    - ["Man war zu spät. Vielleicht kann man die Zeit …", streik-alltag, NACHARBEITEN]
+    - ["Wer zahlt Beitrag? Ein …", mitglied, MITGLIED]
+    - ["Bau, Bahn, Pflege: Das ist jeweils eine …", welche, BRANCHE]
+    - ["Eine gewählte Gruppe in einer Firma", betriebsrat, BETRIEBSRAT]
+  woerter: [EINIGKEIT, MITMACHEN, SCHREIBEN, BAUSTELLE, WEGLASSEN]
+  spiel: "Streik am Nil"
+  spickzettel:
+    - ["Beitrag meistens", 1, "Prozent"]
+    - ["Rechtsschutz vor Gericht oft erst nach", 3, "Monaten"]
+    - ["Betriebsrat ab", 5, "Beschäftigten"]
+    - ["Lohn im Streik:", "nein", ""]
+    - ["Zum Streik ruft auf: die", "Gewerkschaft", ""]
+raetsel:
+  - ["Großes Tier in der Wüste mit einem Höcker", KAMEL]
+  - ["Der lange Fluss in Ägypten", NIL]
+  - ["Hart, man baut Häuser daraus.", STEIN]
+  - ["Sehr alt, in weiße Tücher gewickelt", MUMIE]
+  - ["Dort ist es heiß und trocken.", WÜSTE]
+  - ["Süße braune Frucht von der Palme", DATTEL]
+  - ["Hoch und spitz, ein König liegt darin.", PYRAMIDE]
+  - ["Grünes Tier im Fluss mit vielen Zähnen", KROKODIL]
+  - ["Man trägt ihn auf der Baustelle auf dem Kopf.", HELM]
+  - ["Sie macht Licht.", LAMPE]
+  - ["Gelb und fein, Kinder spielen damit.", SAND]
+  - ["Ein Baum am Strand", PALME]
+test:
+  abc:
+    - - ["Wofür ist eine Gewerkschaft da?", "für faire Löhne und gute Arbeit", "für Werbung der Firma", "für Reisen und Hobbys nach dem Feierabend", "Sie vertritt die Beschäftigten."]
+      - ["Warum verhandeln viele zusammen besser als eine Person?", "Sie sind stärker.", "Sie sind lauter.", "Der Chef muss dann immer Ja sagen.", "Einer allein hat wenig Einfluss."]
+      - ["Der Chef sagt: „Mitglieder will ich hier nicht.“ Was gilt?", "Er darf es nicht verbieten.", "Er entscheidet das.", "Man muss sofort eine neue Stelle suchen.", "Das Recht steht im Grundgesetz."]
+      - ["Wer darf in eine Gewerkschaft eintreten?", "alle Beschäftigten", "nur Deutsche", "nur Leute mit einer langen Ausbildung", "Auch in Teilzeit und Ausbildung."]
+      - ["Was haben Gewerkschaften mit erkämpft?", "bezahlten Urlaub", "das Internet", "die Schulpflicht für alle Kinder", "Auch die Fünf-Tage-Woche."]
+    - - ["Was steht in einem Tarifvertrag?", "Regeln zu Lohn und Urlaub", "Namen der Kunden", "der Weg zur Arbeit für jede Person", "Gewerkschaft und Arbeitgeber machen ihn."]
+      - ["Im Arbeitsvertrag steht mehr Lohn als im Tarifvertrag. Was gilt?", "der höhere Lohn", "der niedrigere", "die Mitte zwischen beiden", "Das Bessere gilt."]
+      - ["Im Vertrag steht: „Es gilt der Tarifvertrag.“ Sie sind kein Mitglied. Was gilt?", "Er gilt auch für mich.", "Er gilt nicht.", "Er gilt nur an Sonntagen und Feiertagen.", "Es steht in Ihrem Arbeitsvertrag."]
+      - ["Wer unterschreibt für die Beschäftigten einen Tarifvertrag?", "die Gewerkschaft", "jede Person allein", "der Bürgermeister der Stadt", "Mit dem Arbeitgeber oder seinem Verband."]
+      - ["Der Lohn im Tarifvertrag steigt. Wie kam es dazu?", "Man hat verhandelt.", "Zufall.", "Die Bank hat es der Firma befohlen.", "Verhandeln ist die wichtigste Arbeit."]
+    - - ["Die Verhandlung hilft nicht. Was kann die Gewerkschaft tun?", "zum Streik aufrufen", "die Firma kaufen", "allen Mitgliedern den Lohn verbieten", "Das ist ein wichtiges Mittel."]
+      - ["Drei Kollegen hören allein auf zu arbeiten, ohne Gewerkschaft. Was ist das?", "kein erlaubter Streik", "ein Warnstreik", "ein Urlaubstag, den alle bekommen", "Es kann eine Abmahnung geben."]
+      - ["Sie machen bei einem erlaubten Streik mit. Darf der Chef Ihnen deshalb kündigen?", "nein", "ja, sofort", "ja, aber erst am Ende des Jahres", "Auch keine Abmahnung."]
+      - ["Wer bekommt Streikgeld?", "Mitglieder der Gewerkschaft", "alle in der Stadt", "die Firma, die gerade bestreikt wird", "Die Gewerkschaft zahlt es."]
+      - ["In Ihrer Firma ist Streik, Sie möchten nicht mitmachen. Was gilt?", "Ich muss nicht.", "Ich muss.", "Ich muss eine Strafe an die Gewerkschaft zahlen.", "Niemand muss mitmachen."]
+    - - ["Morgen streikt der Bus, das wissen Sie seit gestern. Was tun Sie?", "einen anderen Weg suchen", "zu Hause bleiben", "warten, bis der Bus wieder fährt", "Der Weg ist Ihre Sache."]
+      - ["Wegen Streik kommen Sie eine Stunde zu spät. Bekommen Sie den Lohn für diese Stunde?", "meistens nicht", "ja, doppelt", "ja, von der Bahn, bar in die Hand", "Fragen Sie, ob Sie nacharbeiten können."]
+      - ["Die Bahn steht. Was machen Sie sofort?", "in der Firma anrufen", "schlafen", "am nächsten Tag eine Karte schreiben", "Wer sich nicht meldet, riskiert eine Abmahnung."]
+      - ["Bus und Bahn streiken. Dürfen Sie einfach zu Hause arbeiten?", "nur wenn es abgesprochen ist", "ja, immer", "ja, wenn das Wetter schlecht ist", "Fragen Sie vorher."]
+      - ["Wo sehen Sie, ob morgen Busse fahren?", "in der App vom Verkehrsbetrieb", "im Lohnzettel", "in der Akte vom Betriebsrat", "Am besten am Abend vorher."]
+    - - ["Tim bekommt heute die Kündigung und wird heute Mitglied. Hilft die Gewerkschaft sofort vor Gericht?", "meistens nicht", "ja, immer", "ja, und sie zahlt auch den Lohn weiter", "Oft erst nach einigen Monaten."]
+      - ["Wobei berät eine Gewerkschaft?", "bei Lohn und Kündigung", "beim Kochen", "beim Kauf von einem neuen Auto", "Auch bei der Arbeitszeit."]
+      - ["Muss man der Firma sagen, dass man Mitglied ist?", "nein", "ja, am ersten Tag", "ja, mit einem Foto vom Ausweis", "Das ist privat."]
+      - ["Sie sind arbeitslos und Mitglied. Was ist mit dem Beitrag?", "Er ist günstiger.", "Er ist doppelt.", "Er wird vom Arbeitgeber weiter bezahlt.", "Auch für Rentner und Studierende."]
+      - ["Wo bekommt man den Antrag für die Mitgliedschaft?", "bei der Gewerkschaft, auch online", "beim Arzt", "nur beim eigenen Chef im Büro", "Oder auf Papier."]
+    - - ["Sie arbeiten in der Pflege. Welche Gewerkschaft passt?", "ver.di", "IG BAU", "die Gewerkschaft der Lokführer", "ver.di: Dienstleistungen und Pflege."]
+      - ["Wer wählt den Betriebsrat?", "die Beschäftigten der Firma", "die Kunden", "nur die Leute, die Beitrag zahlen", "Alle in der Firma wählen."]
+      - ["Wo ist die Gewerkschaft?", "außerhalb der Firma", "im Büro vom Chef", "nur in einer einzigen Firma", "Sie arbeitet für viele Firmen."]
+      - ["Wer verhandelt Tarifverträge?", "die Gewerkschaft", "der Betriebsrat", "das Jobcenter für alle Firmen", "Der Betriebsrat redet in der Firma mit."]
+      - ["Was ist der DGB?", "ein Bund von Gewerkschaften", "eine Bank", "ein Gericht für Streit in der Firma", "Acht Gewerkschaften sind dabei."]
+  janein:
+    - - ["Ist die Mitgliedschaft freiwillig?", ja, "Niemand muss."]
+      - ["Müssen Azubis bis zum Ende der Ausbildung warten?", nein, "Sie dürfen sofort Mitglied werden."]
+      - ["Gab es im 19. Jahrhundert Kinderarbeit?", ja, "In vielen Fabriken."]
+      - ["Zahlen alle Mitglieder genau gleich viel Euro?", nein, "Der Beitrag hängt vom Lohn ab."]
+      - ["Vertritt die Gewerkschaft die Arbeitgeber?", nein, "Sie vertritt die Beschäftigten."]
+    - - ["Dürfen Beamte in Deutschland streiken?", nein, "Für sie ist es verboten."]
+      - ["Ist ein Warnstreik kurz?", ja, "Er ist während der Verhandlungen."]
+      - ["Ist Streik das einzige Mittel der Gewerkschaft?", nein, "Zuerst verhandelt man."]
+      - ["Stimmen Mitglieder vor einem langen Streik oft ab?", ja, "Das heißt Urabstimmung."]
+      - ["Dürfen Beschäftigte mitstreiken, die nicht Mitglied sind?", ja, "Wenn die Gewerkschaft aufruft."]
+    - - ["Arbeiten alle Menschen in Deutschland mit Tarifvertrag?", nein, "Etwa die Hälfte."]
+      - ["Kann ein Tarifvertrag für eine ganze Branche gelten?", ja, "Wenn der Staat es so bestimmt."]
+      - ["Darf man im Vorstellungsgespräch nach der Gewerkschaft fragen?", nein, "Das ist nach der Meinung der meisten Fachleute verboten."]
+      - ["Hilft die Gewerkschaft Mitgliedern auch vor Gericht?", ja, "Das heißt Rechtsschutz."]
+      - ["Gibt es in jeder Firma mit 2 Leuten einen Betriebsrat?", nein, "Erst ab 5 Beschäftigten kann man wählen."]
+    - - ["Reicht „Es war Streik“ als Entschuldigung, wenn er bekannt war?", nein, "Man muss vorher planen."]
+      - ["Ist das Fahrrad eine gute Idee, wenn die Bahn streikt?", ja, "Man kommt pünktlich an."]
+      - ["Zahlt die Firma den Lohn für die Streikzeit?", nein, "Mitglieder bekommen Geld von der Gewerkschaft."]
+      - ["Arbeiten Betriebsrat und Gewerkschaft oft zusammen?", ja, "Sie sind aber nicht dasselbe."]
+      - ["Kann man verpasste Zeit nach einem Bahnstreik manchmal nacharbeiten?", ja, "Fragen Sie danach."]
+  wort:
+    - - ["Bruttolohn 1.800 Euro, Beitrag 1 Prozent. Wie viel Euro sind das im Monat?", "18", "18 Euro", "1.800 geteilt durch 100."]
+      - ["Bruttolohn 2.500 Euro, Beitrag 1 Prozent. Wie viel Euro sind das im Monat?", "25", "25 Euro", "2.500 geteilt durch 100."]
+      - ["Bruttolohn 3.200 Euro, Beitrag 1 Prozent. Wie viel Euro sind das im Monat?", "32", "32 Euro", "3.200 geteilt durch 100."]
+      - ["Bruttolohn 2.100 Euro, Beitrag 1 Prozent. Wie viel Euro sind das im Monat?", "21", "21 Euro", "2.100 geteilt durch 100."]
+      - ["Bruttolohn 2.800 Euro, Beitrag 1 Prozent. Wie viel Euro sind das im Monat?", "28", "28 Euro", "2.800 geteilt durch 100."]
+    - - ["Stundenlohn 15 Euro, 6 Stunden Streik. Wie viel Euro Lohn fehlen?", "90", "90 Euro", "15 mal 6."]
+      - ["Stundenlohn 20 Euro, 4 Stunden Streik. Wie viel Euro Lohn fehlen?", "80", "80 Euro", "20 mal 4."]
+      - ["Stundenlohn 16 Euro, 5 Stunden Streik. Wie viel Euro Lohn fehlen?", "80", "80 Euro", "16 mal 5."]
+      - ["Stundenlohn 18 Euro, 3 Stunden Streik. Wie viel Euro Lohn fehlen?", "54", "54 Euro", "18 mal 3."]
+      - ["Stundenlohn 15 Euro, 8 Stunden Streik. Wie viel Euro Lohn fehlen?", "120", "120 Euro", "15 mal 8."]
+    - - ["Alter Lohn 2.400 Euro, neuer Tarifvertrag: 110 Euro mehr. Wie hoch ist der neue Lohn in Euro?", "2.510", "2.510 Euro", "2.400 + 110."]
+      - ["Alter Lohn 2.650 Euro, neuer Tarifvertrag: 150 Euro mehr. Wie hoch ist der neue Lohn in Euro?", "2.800", "2.800 Euro", "2.650 + 150."]
+      - ["Alter Lohn 1.950 Euro, neuer Tarifvertrag: 100 Euro mehr. Wie hoch ist der neue Lohn in Euro?", "2.050", "2.050 Euro", "1.950 + 100."]
+      - ["Alter Lohn 3.000 Euro, neuer Tarifvertrag: 130 Euro mehr. Wie hoch ist der neue Lohn in Euro?", "3.130", "3.130 Euro", "3.000 + 130."]
+      - ["Alter Lohn 2.200 Euro, neuer Tarifvertrag: 90 Euro mehr. Wie hoch ist der neue Lohn in Euro?", "2.290", "2.290 Euro", "2.200 + 90."]
+    - - ["Bisher 26 Tage Urlaub, der neue Vertrag gibt 3 mehr. Wie viele Tage sind es jetzt?", "29", "29 Tage", "26 + 3."]
+      - ["Bisher 25 Tage Urlaub, der neue Vertrag gibt 2 mehr. Wie viele Tage sind es jetzt?", "27", "27 Tage", "25 + 2."]
+      - ["Bisher 28 Tage Urlaub, der neue Vertrag gibt 2 mehr. Wie viele Tage sind es jetzt?", "30", "30 Tage", "28 + 2."]
+      - ["Bisher 24 Tage Urlaub, der neue Vertrag gibt 4 mehr. Wie viele Tage sind es jetzt?", "28", "28 Tage", "24 + 4."]
+      - ["Bisher 27 Tage Urlaub, der neue Vertrag gibt 4 mehr. Wie viele Tage sind es jetzt?", "31", "31 Tage", "27 + 4."]
+    - - ["Ihre Arbeit beginnt um 8:00 Uhr. Wegen Streik brauchen Sie 50 Minuten mit dem Rad. Wann fahren Sie spätestens los?", "7:10", "7.10 Uhr", "8:00 Uhr minus 50 Minuten."]
+      - ["Ihre Arbeit beginnt um 7:00 Uhr. Wegen Streik brauchen Sie 40 Minuten mit dem Rad. Wann fahren Sie spätestens los?", "6:20", "6.20 Uhr", "7:00 Uhr minus 40 Minuten."]
+      - ["Ihre Arbeit beginnt um 9:00 Uhr. Wegen Streik gehen Sie 35 Minuten zu Fuß. Wann gehen Sie spätestens los?", "8:25", "8.25 Uhr", "9:00 Uhr minus 35 Minuten."]
+      - ["Ihre Arbeit beginnt um 6:30 Uhr. Wegen Streik brauchen Sie 20 Minuten mit dem Rad. Wann fahren Sie spätestens los?", "6:10", "6.10 Uhr", "6:30 Uhr minus 20 Minuten."]
+      - ["Ihre Arbeit beginnt um 10:00 Uhr. Wegen Streik gehen Sie 45 Minuten zu Fuß. Wann gehen Sie spätestens los?", "9:15", "9.15 Uhr", "10:00 Uhr minus 45 Minuten."]

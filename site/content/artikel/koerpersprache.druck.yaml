@@ -1,0 +1,185 @@
+# Worksheet and test of the lesson "Körpersprache im Job"; format: CLAUDE.md, "Worksheets and tests".
+blatt:
+  titel: "Der Film ohne Ton"
+  auftakt: "Das Mikrofon ist kaputt. Die Schauspieler müssen alles mit dem Körper sagen. Helfen Sie und finden Sie das **Lösungswort**."
+  wissen:
+    - ["Wir senden Signale, auch wenn wir nichts sagen.", ja]
+    - ["Der erste Eindruck entsteht sehr schnell.", ja]
+    - ["Wer nach rechts oben schaut, lügt.", nein]
+    - ["Im Job klopft man der Chefin auf die Schulter.", nein]
+    - ["Beim Zuhören nickt man ab und zu.", ja]
+    - ["Verschränkte Arme heißen immer: Ich mag dich nicht.", nein]
+    - ["Ein Lächeln hört man auch am Telefon.", ja]
+    - ["Alle Zeichen mit der Hand sind auf der ganzen Welt gleich.", nein]
+  rechnen:
+    titel: "Rechnen Sie mit Abstand und Zeit."
+    beispiel: {person: linh, text: "Sie steht 50 cm entfernt und geht 30 cm zurück. Der Abstand ist jetzt **80 cm**.", leiste: ["50 cm", "+ 30 cm", "=", "80 cm"]}
+    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    plaetze:
+      - person: rocco
+        text: "Er steht **{}** vor einer Kundin. Zu nah! Er geht 80 cm zurück. Abstand: ____"
+        varianten:
+          - ["40 cm", "120 cm", "40 cm", "80 cm"]
+          - ["50 cm", "130 cm", "30 cm", "90 cm"]
+          - ["60 cm", "140 cm", "20 cm", "100 cm"]
+          - ["45 cm", "125 cm", "35 cm", "85 cm"]
+          - ["30 cm", "110 cm", "50 cm", "70 cm"]
+      - person: esra
+        text: "Sie ist nervös. Sie atmet **{}** langsam aus und zählt jedes Mal bis vier. Das sind ____"
+        varianten:
+          - ["5 Mal", "20 Sekunden", "9 Sekunden", "25 Sekunden"]
+          - ["6 Mal", "24 Sekunden", "10 Sekunden", "30 Sekunden"]
+          - ["4 Mal", "16 Sekunden", "8 Sekunden", "20 Sekunden"]
+          - ["8 Mal", "32 Sekunden", "12 Sekunden", "40 Sekunden"]
+          - ["7 Mal", "28 Sekunden", "11 Sekunden", "35 Sekunden"]
+      - person: grace
+        text: "Beim Film sind **{}**. Jeder begrüßt jeden anderen einmal mit der Hand. Für Grace sind das ____"
+        tipp: "Tipp: Sich selbst gibt sie keine Hand."
+        varianten:
+          - ["12 Personen", "11 Begrüßungen", "12 Begrüßungen", "13 Begrüßungen"]
+          - ["9 Personen", "8 Begrüßungen", "9 Begrüßungen", "10 Begrüßungen"]
+          - ["15 Personen", "14 Begrüßungen", "15 Begrüßungen", "16 Begrüßungen"]
+          - ["7 Personen", "6 Begrüßungen", "7 Begrüßungen", "5 Begrüßungen"]
+          - ["20 Personen", "19 Begrüßungen", "20 Begrüßungen", "21 Begrüßungen"]
+  wahl:
+    titel: "Welche Zone ist das?"
+    anleitung: "Wie nah dürfen diese Menschen stehen? Kreuzen Sie an."
+    optionen: ["bis 45 cm", "45 cm bis 1,2 m", "mehr als 1,2 m"]
+    plaetze:
+      - person: fiete
+        varianten:
+          - {text: "Er umarmt seine kleine Tochter.", richtig: 0, warum: "Familie darf ganz nah sein."}
+          - {text: "Er trinkt Kaffee mit einem guten Freund.", richtig: 1, warum: "Das ist die persönliche Zone."}
+          - {text: "Er hält einen Vortrag vor 100 Leuten.", richtig: 2, warum: "Bei einem Vortrag ist man weit weg."}
+          - {text: "Er tröstet seine Frau.", richtig: 0, warum: "Partner dürfen ganz nah sein."}
+          - {text: "Er spricht mit einem Freund auf einer Party.", richtig: 1, warum: "Freunde stehen näher als Fremde."}
+      - person: kurz
+        varianten:
+          - {text: "Er spricht zum ersten Mal mit einer neuen Kundin.", richtig: 2, warum: "Kundschaft: soziale Zone."}
+          - {text: "Er tanzt mit seiner Partnerin.", richtig: 0, warum: "Das ist sehr privat."}
+          - {text: "Er zeigt einem alten Freund ein Foto.", richtig: 1, warum: "Freunde stehen in der persönlichen Zone."}
+          - {text: "Er sitzt im Vorstellungsgespräch vor einer Bewerberin.", richtig: 2, warum: "Im Job hält man mehr Abstand."}
+          - {text: "Er flüstert seinem Sohn etwas ins Ohr.", richtig: 0, warum: "Familie darf ganz nah sein."}
+      - person: dimitar
+        varianten:
+          - {text: "Er geht mit einer Freundin spazieren.", richtig: 1, warum: "Freunde: persönliche Zone."}
+          - {text: "Er hält eine Rede im Kino.", richtig: 2, warum: "Eine Rede ist öffentlich."}
+          - {text: "Er nimmt sein Baby auf den Arm.", richtig: 0, warum: "Näher geht es nicht."}
+          - {text: "Er plaudert mit einem guten Freund auf der Bank.", richtig: 1, warum: "Freunde: persönliche Zone."}
+          - {text: "Er fragt einen fremden Verkäufer nach dem Weg.", richtig: 2, warum: "Bei Fremden bleibt man weiter weg."}
+  suche:
+    - ["Das Gesicht spricht mit. Wie heißt das Fachwort?", warum, MIMIK]
+    - ["Die Hände sprechen mit. Wie heißt das Fachwort?", warum, GESTIK]
+    - ["Freundlich mit dem Mund: Man versteht es fast überall.", signale, LÄCHELN]
+    - ["Machen Sie beim Sprechen kleine …", signale, PAUSEN]
+    - ["Dort stehen alle zu nah: ein voller …", abstand, AUFZUG]
+    - ["Einen Arm oder eine Schulter anfassen heißt …", abstand, BERÜHRUNG]
+    - ["Kurz und fest, mit der rechten Hand", begruessung, HÄNDEDRUCK]
+    - ["Sitzen Sie so: nicht krumm, sondern …", vorstellungsgespraech, AUFRECHT]
+    - ["Was hilft vor dem Gespräch? Langsam …", vorstellungsgespraech, AUSATMEN]
+    - ["Eine Kundin kommt. Man dreht den Körper zu ihr. Wie heißt das?", kunden, ZUWENDEN]
+    - ["Büro, Bank, Handel, Pflege: Das ist eine …", branchen, BRANCHE]
+    - ["Mit einem Kind spricht man so: Man geht in die …", branchen, HOCKE]
+    - ["Dort heißt Kopfwiegen „Ja“.", kulturen, BULGARIEN]
+    - ["In diesem Land ist mehr Abstand angenehm.", kulturen, JAPAN]
+    - ["Viele glauben sie, aber sie stimmen nicht.", mythen, MYTHEN]
+  woerter: [ANSCHAUEN, STUMMFILM, SITUATION, SCHULTERN, PRODUZENT]
+  spiel: "Film ab! Der Tag ohne Ton"
+  spickzettel:
+    - ["Abstand im Job: mindestens eine", "Armlänge", ""]
+    - ["Zuerst sagt man im Job", "Sie", ""]
+    - ["Ein einzelnes Signal beweist", "nichts", ""]
+    - ["Im Video schaut man in die", "Kamera", ""]
+    - ["Im Zweifel lieber etwas", "förmlicher", ""]
+raetsel:
+  - ["Dort sieht man Filme.", KINO]
+  - ["Man sieht damit.", AUGEN]
+  - ["Man riecht damit.", NASE]
+  - ["Fünf an jeder Hand", FINGER]
+  - ["Er sitzt oben auf dem Hals.", KOPF]
+  - ["Sie macht Fotos und Filme.", KAMERA]
+  - ["Man steht darauf.", FUSS]
+  - ["Man sitzt darauf.", STUHL]
+  - ["Es ist rund und zeigt die Haare und das Gesicht.", SPIEGEL]
+  - ["Man hört damit.", OHREN]
+  - ["Man spricht damit und isst damit.", MUND]
+  - ["Man biegt ihn, zwischen Hand und Schulter.", ARM]
+test:
+  abc:
+    - - ["Malik sagt „Ich freue mich“ und schaut auf den Boden. Was glaubt man ihm?", "eher den Körper", "nur die Worte", "gar nichts, man ruft die Polizei", "Worte und Körper passen nicht zusammen."]
+      - ["Was gehört zur Körpersprache?", "die Haltung", "die Adresse", "die Zahl der Wörter in einem Satz", "Auch Gesicht, Hände und Blick."]
+      - ["Wann entsteht der erste Eindruck?", "in den ersten Momenten", "nach einer Stunde", "erst nach der Probezeit von sechs Monaten", "Darum ist die Begrüßung wichtig."]
+      - ["Sind Worte im Gespräch noch wichtig?", "ja, sehr", "nein, nur 7 Prozent", "nein, nur die Stimme zählt in jedem Gespräch", "Der Satz mit 7 Prozent stimmt so nicht."]
+      - ["Was ist „nonverbal“?", "ohne Worte", "sehr laut", "mit vielen schweren Wörtern", "Gesicht, Hände, Haltung und mehr."]
+    - - ["Jemand spricht mit Ihnen. Wohin schauen Sie in Deutschland?", "immer wieder zur Person", "die ganze Zeit auf den Boden", "ohne Pause fest in die Augen, bis sie wegschaut", "Anschauen, aber nicht starren."]
+      - ["Drei Personen sitzen im Gespräch vor Ihnen. Wen schauen Sie an?", "alle, immer wieder", "nur die Chefin", "nur die Person, die am freundlichsten aussieht", "Jede Person soll sich angesprochen fühlen."]
+      - ["Wo sind Ihre Hände im Gespräch?", "ruhig und sichtbar", "tief in den Taschen", "im Gesicht und in den Haaren", "Das wirkt sicher."]
+      - ["Sie hören zu und möchten Interesse zeigen. Was hilft?", "leicht nach vorn beugen", "die Augen schließen", "weit zurücklehnen und die Arme strecken", "Und ab und zu nicken."]
+      - ["Wie klingt Ihre Stimme sicher?", "deutlich und mit Pausen", "sehr schnell", "so leise, dass alle näher kommen müssen", "Nicht zu schnell sprechen."]
+    - - ["Eine Kundin geht einen Schritt zurück. Was heißt das vielleicht?", "Ich stehe zu nah.", "Sie will tanzen.", "Sie möchte, dass ich noch näher komme.", "Geben Sie ihr Platz."]
+      - ["Welche Berührung ist im Büro üblich?", "der Händedruck", "die Umarmung", "die Hand auf dem Arm der Kollegin", "Mehr ist nicht üblich."]
+      - ["Eine Pflegerin muss den Arm eines Patienten nehmen. Was macht sie?", "Sie sagt es vorher.", "Sie sagt nichts.", "Sie fragt eine Woche später, ob es in Ordnung war.", "Dann erschrickt niemand."]
+      - ["Wie viel Abstand hält man zu Kundschaft?", "mindestens eine Armlänge", "eine Handbreite", "so wenig, dass man flüstern kann", "Bei Fremden eher mehr."]
+      - ["Im Laden folgt ein Verkäufer einem Kunden ganz dicht. Wie wirkt das?", "aufdringlich", "sehr höflich", "wie in jedem guten Geschäft üblich", "Der Kunde braucht Platz."]
+    - - ["Sie sitzen. Die Chefin kommt und möchte Sie begrüßen. Was tun Sie zuerst?", "aufstehen", "sitzen bleiben", "erst die Nachricht auf dem Handy fertig schreiben", "Dann anschauen und lächeln."]
+      - ["Ein Kollege gibt aus religiösen Gründen keine Hand. Was machen Sie?", "Ich lächle und sage Guten Tag.", "Ich nehme seine Hand trotzdem.", "Ich beschwere mich bei der Chefin über ihn.", "Das ist in Ordnung."]
+      - ["Neu in der Firma: „Du“ oder „Sie“?", "zuerst „Sie“", "sofort „Du“", "gar keine Anrede, das ist am sichersten", "Das „Du“ wird angeboten."]
+      - ["Wie sagen Sie Ihren Namen bei der Begrüßung?", "Vor- und Nachname", "nur den Spitznamen", "gar nicht, er steht im Lebenslauf", "„Guten Tag, ich bin Olena Koval.“"]
+      - ["Wie ist ein guter Händedruck?", "kurz und fest", "weich und lang", "so stark, dass es ein bisschen wehtut", "Dabei schaut man die Person an."]
+    - - ["Eine Kundin kommt, Sie telefonieren noch. Was hilft?", "ein Blick und „Gleich bei Ihnen“", "wegdrehen", "so tun, als ob niemand da ist, bis man fertig ist", "Sie merkt: Man hat mich gesehen."]
+      - ["Ein Kunde ist wütend. Wie sprechen Sie?", "ruhig und langsamer", "lauter als er", "sehr schnell, damit es bald vorbei ist", "Ruhe hilft beiden."]
+      - ["Ein Kunde beschwert sich. Welches Gesicht passt?", "freundlich und ernst", "breites Grinsen", "gelangweilt, dann hört er schneller auf", "Sie nehmen das Problem ernst."]
+      - ["Wo stehen Sie am Regal, wenn Sie eine Kundin beraten?", "neben ihr", "direkt vor ihr", "ganz dicht hinter ihr, damit sie nicht weggeht", "Das wirkt nicht aufdringlich."]
+      - ["Sie arbeiten am Telefon. Was macht die Stimme freundlich?", "lächeln", "flüstern", "beim Sprechen etwas essen und trinken", "Man hört es wirklich."]
+    - - ["Eine Freundin sitzt mit verschränkten Armen da. Was wissen Sie sicher?", "noch nichts", "Sie lügt.", "Sie ist böse auf mich und will gehen.", "Vielleicht ist ihr nur kalt."]
+      - ["Daumen hoch: Was stimmt?", "Es ist nicht überall nett.", "Es heißt überall „gut“.", "In Deutschland ist es eine schlimme Beleidigung.", "In manchen Gegenden ist es eine Beleidigung."]
+      - ["Ein Mann aus einem anderen Land schaut beim Gespräch nach unten. Was kann das sein?", "Respekt", "sicher eine Lüge", "ein Zeichen, dass er die Sprache nicht spricht", "In manchen Kulturen ist es höflich."]
+      - ["Kann man Körpersprache lernen?", "ja, mit Übung", "nein, nie", "nur als Kind bis zum zehnten Geburtstag", "Zum Beispiel ruhige Hände."]
+      - ["Sie sind neu und unsicher, was üblich ist. Was hilft?", "schauen, was andere tun", "laut lachen", "in der ersten Woche mit niemandem sprechen", "Und fragen ist erlaubt."]
+  janein:
+    - - ["Soll man mit dem Finger auf Menschen zeigen?", nein, "Das wirkt unhöflich."]
+      - ["Geben beide Füße auf dem Boden Ruhe?", ja, "Auch innen."]
+      - ["Wirkt es sicher, wenn man nur auf der Stuhlkante sitzt?", nein, "Das wirkt unsicher."]
+      - ["Soll man mit dem Stift klicken, wenn man nervös ist?", nein, "Hände locker zusammenlegen."]
+      - ["Ist es normal, im Gespräch nervös zu sein?", ja, "Auch die Firma weiß das."]
+    - - ["Darf man vor einer schweren Antwort kurz Pause machen?", ja, "„Einen Moment, bitte.“"]
+      - ["Stellt man die Tasche im Gespräch auf den Tisch?", nein, "Sie steht auf dem Boden."]
+      - ["Wartet man, bis man einen Platz angeboten bekommt?", ja, "Das ist höflich."]
+      - ["Beginnt der erste Eindruck schon am Empfang?", ja, "Handy in die Tasche."]
+      - ["Schaut man im Videogespräch auf das eigene Bild?", nein, "Man schaut in die Kamera."]
+    - - ["Sagt man in der Kita zu den Eltern „Du“?", nein, "Eltern: „Sie“, Kinder: „Du“."]
+      - ["Sagen in IT-Firmen viele „Du“?", ja, "Oft auch zur Chefin."]
+      - ["Ist man bei einer Bank eher förmlich?", ja, "Händedruck und „Sie“."]
+      - ["Geht ein Handwerker ohne zu fragen in jedes Zimmer?", nein, "Er fragt vorher."]
+      - ["Spricht man mit einer Person im Rollstuhl auf Augenhöhe?", ja, "Man setzt sich zum Beispiel hin."]
+    - - ["Bedeutet Kopfwiegen in Bulgarien „Nein“?", nein, "Dort heißt es „Ja“."]
+      - ["Ist es gut, wenn man mehrere Kulturen kennt?", ja, "Zum Beispiel mit Kundschaft."]
+      - ["Kann man eine Lüge sicher an den Augen erkennen?", nein, "Studien zeigen: Das geht nicht."]
+      - ["Ist es unhöflich, etwas zu förmlich zu sein?", nein, "Im Zweifel ist es besser."]
+      - ["Sagen mehrere Signale zusammen mehr als eines?", ja, "Dazu gehört auch die Situation."]
+  wort:
+    - - ["Sie stehen 60 cm vor einem Kunden und gehen 70 cm zurück. Wie viele cm Abstand sind es?", "130", "130 cm, 1,30 Meter", "60 + 70."]
+      - ["Sie stehen 40 cm vor einem Kunden und gehen 90 cm zurück. Wie viele cm Abstand sind es?", "130", "130 cm, 1,30 Meter", "40 + 90."]
+      - ["Sie stehen 50 cm vor einem Kunden und gehen 100 cm zurück. Wie viele cm Abstand sind es?", "150", "150 cm, 1,50 Meter", "50 + 100."]
+      - ["Sie stehen 30 cm vor einem Kunden und gehen 110 cm zurück. Wie viele cm Abstand sind es?", "140", "140 cm, 1,40 Meter", "30 + 110."]
+      - ["Sie stehen 70 cm vor einem Kunden und gehen 90 cm zurück. Wie viele cm Abstand sind es?", "160", "160 cm, 1,60 Meter", "70 + 90."]
+    - - ["Sie atmen 3 Mal aus und zählen jedes Mal bis 4. Bis zu wie vielen Sekunden ist das zusammen?", "12", "12 Sekunden", "3 mal 4."]
+      - ["Sie atmen 9 Mal aus und zählen jedes Mal bis 4. Bis zu wie vielen Sekunden ist das zusammen?", "36", "36 Sekunden", "9 mal 4."]
+      - ["Sie atmen 10 Mal aus und zählen jedes Mal bis 4. Bis zu wie vielen Sekunden ist das zusammen?", "40", "40 Sekunden", "10 mal 4."]
+      - ["Sie atmen 5 Mal aus und zählen jedes Mal bis 4. Bis zu wie vielen Sekunden ist das zusammen?", "20", "20 Sekunden", "5 mal 4."]
+      - ["Sie atmen 7 Mal aus und zählen jedes Mal bis 4. Bis zu wie vielen Sekunden ist das zusammen?", "28", "28 Sekunden", "7 mal 4."]
+    - - ["Im Raum sind 6 Leute und Sie. Sie geben jedem die Hand. 2 möchten das nicht. Wie viele Hände drücken Sie?", "4", "4 Hände", "6 – 2."]
+      - ["Im Raum sind 8 Leute und Sie. Sie geben jedem die Hand. 1 möchte das nicht. Wie viele Hände drücken Sie?", "7", "7 Hände", "8 – 1."]
+      - ["Im Raum sind 9 Leute und Sie. Sie geben jedem die Hand. 3 möchten das nicht. Wie viele Hände drücken Sie?", "6", "6 Hände", "9 – 3."]
+      - ["Im Raum sind 10 Leute und Sie. Sie geben jedem die Hand. 2 möchten das nicht. Wie viele Hände drücken Sie?", "8", "8 Hände", "10 – 2."]
+      - ["Im Raum sind 7 Leute und Sie. Sie geben jedem die Hand. 2 möchten das nicht. Wie viele Hände drücken Sie?", "5", "5 Hände", "7 – 2."]
+    - - ["Die Lippen gehen nach oben, man sieht freundlich aus. Man … (Verb)", "lächelt", "lächeln", "Das versteht man fast überall."]
+      - ["Der Kopf geht auf und ab. Man … (Verb)", "nickt", "nicken", "In Deutschland heißt das „Ja“."]
+      - ["Gegenteil von „laut“:", "leise", "still", "Zu leise wirkt unsicher."]
+      - ["Gegenteil von „nah“:", "weit", "fern, weit weg", "Zu nah ist unangenehm."]
+      - ["Man schaut jemandem viel zu lange fest in die Augen. Man … (Verb)", "starrt", "starren", "Das ist unangenehm."]
+    - - ["Bei der Begrüßung gibt man welche Hand: rechts oder links?", "rechts", "die rechte", "Kurz und fest."]
+      - ["Frau Vogt ist Ihre neue Kundin. Welche Anrede benutzen Sie?", "Sie", "—", "Mit Kundschaft immer."]
+      - ["Man sagt am Vormittag im Büro: „Guten …!“ (Ergänzen Sie.)", "Morgen", "Tag", "Ab etwa 11 Uhr: Guten Tag."]
+      - ["Beim Abschied im Büro sagt man: „Auf …!“ (Ergänzen Sie.)", "Wiedersehen", "—", "Dazu ein Lächeln."]
+      - ["Ein Kind steht vor Ihnen und hat Angst. Welche Anrede benutzen Sie?", "Du", "—", "Und Sie gehen in die Hocke."]

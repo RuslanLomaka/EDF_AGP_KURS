@@ -1,0 +1,185 @@
+# Worksheet and test of the lesson "Bewerbung per E-Mail"; format: CLAUDE.md, "Worksheets and tests".
+blatt:
+  titel: "Post vom Mond"
+  auftakt: "Kleine Fehlerteufel machen Bewerbungen kaputt. Helfen Sie der Poststation und finden Sie das **Lösungswort**."
+  wissen:
+    - ["Der Betreff einer Bewerbung nennt die Stelle.", ja]
+    - ["Ein Lebenslauf als Foto ist besser als ein PDF.", nein]
+    - ["Vor dem Senden schickt man die E-Mail zuerst an sich selbst.", ja]
+    - ["Eine E-Mail-Adresse kann auch ohne das Zeichen @ richtig sein.", nein]
+    - ["In den Spam-Ordner schaut man jeden Tag.", ja]
+    - ["Im Text der E-Mail steht der ganze Lebenslauf.", nein]
+    - ["Jeder bekommt auch einmal eine Absage.", ja]
+    - ["Auf eine Einladung antwortet man nach zwei Wochen.", nein]
+  rechnen:
+    titel: "Rechnen Sie: Ist der Anhang zu groß?"
+    beispiel: {person: priya, text: "Brief 1 MB und Lebenslauf 2 MB. Das PDF hat zusammen **3 MB**.", leiste: ["1 MB", "+ 2 MB", "=", "3 MB"]}
+    anleitung: "Mehr als 5 MB sind zu viel. Suchen Sie Ihr Ergebnis und schreiben Sie den Buchstaben in das Kästchen."
+    plaetze:
+      - person: enzo
+        text: "Sein PDF: Brief 1 MB, Lebenslauf 1 MB, Zeugnisse **{}**. Zusammen: ____"
+        varianten:
+          - ["2 MB", "4 MB", "3 MB", "5 MB"]
+          - ["6 MB", "8 MB", "7 MB", "9 MB"]
+          - ["5 MB", "7 MB", "6 MB", "8 MB"]
+          - ["8 MB", "10 MB", "9 MB", "11 MB"]
+          - ["10 MB", "12 MB", "11 MB", "13 MB"]
+      - person: weber
+        text: "Bei ihr kommen **{}** am Tag an. Wie viele E-Mails sind das in 5 Tagen? ____"
+        varianten:
+          - ["20 E-Mails", "100 E-Mails", "25 E-Mails", "120 E-Mails"]
+          - ["30 E-Mails", "150 E-Mails", "35 E-Mails", "180 E-Mails"]
+          - ["12 E-Mails", "60 E-Mails", "17 E-Mails", "72 E-Mails"]
+          - ["40 E-Mails", "200 E-Mails", "45 E-Mails", "240 E-Mails"]
+          - ["16 E-Mails", "80 E-Mails", "21 E-Mails", "96 E-Mails"]
+      - person: rahimi
+        text: "Er schickt eine Bewerbung am **{}**. Nach zwei Wochen fragt er nach. Am ____"
+        tipp: "Tipp: Zwei Wochen sind 14 Tage."
+        varianten:
+          - ["1. März", "15. März", "8. März", "16. März"]
+          - ["3. März", "17. März", "10. März", "13. März"]
+          - ["5. März", "19. März", "12. März", "25. März"]
+          - ["9. März", "23. März", "18. März", "21. März"]
+          - ["12. März", "26. März", "22. März", "24. März"]
+  wahl:
+    titel: "In welches Feld gehört das?"
+    anleitung: "Schreiben Sie mit an der E-Mail. Kreuzen Sie an."
+    optionen: ["Betreff", "Text", "Anhang"]
+    plaetze:
+      - person: mats
+        varianten:
+          - {text: "„Bewerbung als Koch, Nr. 220“", richtig: 0, warum: "Stelle und Nummer stehen im Betreff."}
+          - {text: "„Sehr geehrte Frau Weber,“", richtig: 1, warum: "Der Text beginnt mit der Anrede."}
+          - {text: "das PDF mit dem Lebenslauf", richtig: 2, warum: "Dateien hängt man an."}
+          - {text: "die Kennziffer der Stelle", richtig: 0, warum: "So findet die Firma die Stelle schnell."}
+          - {text: "„Mit freundlichen Grüßen“", richtig: 1, warum: "Der Gruß steht am Ende vom Text."}
+      - person: blip
+        varianten:
+          - {text: "seine Zeugnisse", richtig: 2, warum: "Sie stecken im PDF."}
+          - {text: "„Bewerbung als Lagerhelfer“", richtig: 0, warum: "Man sieht sofort, worum es geht."}
+          - {text: "seine Telefonnummer unter dem Gruß", richtig: 1, warum: "Kontaktdaten stehen am Ende vom Text."}
+          - {text: "das lange Anschreiben", richtig: 2, warum: "Es steckt im PDF."}
+          - {text: "„Bewerbung: Fahrer, Nr. 77“", richtig: 0, warum: "Das ist ein klarer Betreff."}
+      - person: oehler
+        varianten:
+          - {text: "drei bis fünf kurze Sätze", richtig: 1, warum: "Mehr braucht die E-Mail nicht."}
+          - {text: "Bewerbung_Oehler_Grete.pdf", richtig: 2, warum: "Das ist eine Datei."}
+          - {text: "„Bewerbung als Archivarin“", richtig: 0, warum: "Die Stelle steht im Betreff."}
+          - {text: "„Sehr geehrte Damen und Herren,“", richtig: 1, warum: "So beginnt der Text ohne Namen."}
+          - {text: "ihr Zertifikat vom Deutschkurs", richtig: 2, warum: "Es gehört in das PDF."}
+  suche:
+    - ["So ein Name gehört nicht in die Absender-Adresse.", teile, SPITZNAMEN]
+    - ["Diese Nummer der Stelle steht im Betreff.", teile, KENNZIFFER]
+    - ["Lebenslauf und Brief im PDF, dazu noch …", teile, ZEUGNISSEN]
+    - ["In diesem Ordner liegt das PDF nach dem Herunterladen.", pdf, DOWNLOADS]
+    - ["So bekommt eine Datei einen neuen Namen.", pdf, UMBENENNEN]
+    - ["Am Kurs-PC nimmt man ein … Fenster.", schreiben, PRIVATES]
+    - ["Mit diesem Zeichen hängt man Dateien an.", anhang, BÜROKLAMMER]
+    - ["Nicht in den Anhang gehört ein … zu Google Drive.", anhang, LINK]
+    - ["Hier sehen die anderen die Adresse nicht. (drei Buchstaben)", fehler, BCC]
+    - ["Mit Bcc an sich selbst hat man später einen …", fehler, NACHWEIS]
+    - ["Dort kommt neue Post an.", probe, POSTEINGANG]
+    - ["Die Firma sagt Nein. Wie heißt das?", nach-dem-senden, ABSAGE]
+    - ["Die Firma will ein Gespräch. Wie heißt das?", nach-dem-senden, EINLADUNG]
+    - ["In diesem Ordner liegt auch viel Betrug.", nach-dem-senden, SPAM]
+  woerter: [ANTWORTEN, EINLADUNG, MONDSTAUB, SPITZNAME, DATEINAME]
+  spiel: "Fehlerteufel auf Mondstation 7"
+  spickzettel:
+    - ["Der Anhang hat höchstens", 5, "MB"]
+    - ["Der Text hat", "3 bis 5", "kurze Sätze"]
+    - ["Dateityp:", "PDF", ""]
+    - ["Kein Name? „Sehr geehrte Damen und", "Herren", ",“"]
+    - ["Nachfragen nach etwa", 2, "Wochen"]
+    - ["Probe zuerst an", "mich selbst", ""]
+raetsel:
+  - ["Man sieht ihn in der Nacht am Himmel.", MOND]
+  - ["Sie leuchten in der Nacht, ganz viele.", STERNE]
+  - ["Sie fliegt zum Mond.", RAKETE]
+  - ["Der Planet, auf dem wir leben", ERDE]
+  - ["Man putzt damit den Boden.", BESEN]
+  - ["Man klebt sie auf den Brief.", MARKE]
+  - ["Feiner Schmutz auf dem Regal", STAUB]
+  - ["Rot und mit zwei Hörnern", TEUFEL]
+  - ["Ein Fehler beim Tippen: Ein … ist falsch.", BUCHSTABE]
+  - ["Er lehrt an der Universität.", PROFESSOR]
+  - ["Man trägt ihn auf dem Kopf, damit nichts passiert.", HELM]
+  - ["Ein Ausflug mit der Schule", REISE]
+test:
+  abc:
+    - - ["Welcher Betreff ist gut?", "Bewerbung als Bäcker, Nr. 31", "Hallo", "Bitte lesen!!! Sehr wichtig für mich!!!", "Stelle und Nummer sind klar."]
+      - ["Der Betreff ist leer. Was kann passieren?", "Die E-Mail wird übersehen.", "Die Firma ruft sofort an.", "Nichts, der Betreff ist nur ein Schmuck.", "Man sieht nicht, worum es geht."]
+      - ["Welcher Betreff passt zur Stelle „Pflegehelferin, Nr. 502“?", "Bewerbung als Pflegehelferin, Nr. 502", "Frage", "Ich suche irgendeine Arbeit in Ihrer schönen Stadt", "Die Firma weiß sofort Bescheid."]
+      - ["In der Anzeige steht eine Kennziffer. Wohin schreiben Sie sie?", "in den Betreff", "nirgends, sie ist nur für die Firma", "in den Dateinamen vom Foto", "So findet die Firma die Stelle."]
+      - ["Was steht im Betreff?", "die Stelle", "das Wetter", "der ganze Lebenslauf", "Kurz und klar."]
+    - - ["In der Anzeige steht „Herr Lang“. Wie beginnt die E-Mail?", "Sehr geehrter Herr Lang,", "Hey Lang,", "Lieber unbekannter Chef in Ihrer Firma,", "Mit Namen ist es am besten."]
+      - ["Nirgends steht ein Name. Wie beginnt die E-Mail?", "Sehr geehrte Damen und Herren,", "Hallo ihr,", "ohne Anrede, gleich mit dem Text", "Das ist immer richtig."]
+      - ["Wie lang ist der Text in der E-Mail?", "wenige kurze Sätze", "zwei volle Seiten", "nur ein Wort: „Bewerbung“", "Das Anschreiben steckt im PDF."]
+      - ["Was steht unter dem Gruß?", "Name und Telefonnummer", "die Kontonummer", "das Geburtsdatum der Kinder", "Die Firma will Sie erreichen."]
+      - ["Wie endet eine Bewerbungs-E-Mail?", "Mit freundlichen Grüßen", "Bis dann", "Antworten Sie mir bitte sofort", "So endet eine höfliche E-Mail."]
+    - - ["Welche Datei ist richtig?", "Bewerbung_Haddad_Rami.pdf", "Dokument1.pdf", "scan_0099_neu_neu_fertig.pdf", "Der Name steht im Dateinamen."]
+      - ["Warum schickt man ein PDF?", "Es sieht überall gleich aus.", "Es ist bunt.", "Die Firma kann es leicht ändern und verbessern.", "Auf jedem Computer sieht man dasselbe."]
+      - ["Lebenslauf, Brief und drei Zeugnisse: Wie schickt man sie?", "alles in einem PDF", "in fünf E-Mails", "als fünf Fotos vom Handy", "Eine Datei ist einfach für die Firma."]
+      - ["Das PDF hat 12 MB. Was ist das Problem?", "Es ist zu groß.", "Es ist zu klein.", "Es hat zu wenige Seiten für die Firma.", "Höchstens 5 MB."]
+      - ["Wie hängt man eine Datei an?", "mit der Büroklammer", "mit dem Papierkorb", "mit dem Zeichen für Google Drive", "Dann ist die Datei wirklich dabei."]
+    - - ["Welche Absender-Adresse passt?", "ines.moreau@example.com", "zuckermaus@example.com", "koenig.der.party@example.com", "Vorname und Nachname wirken ernst."]
+      - ["Wie kommt die Adresse der Firma ohne Fehler in das Feld „An“?", "kopieren", "raten", "sehr schnell mit einem Finger tippen", "Dann gibt es keinen Tippfehler."]
+      - ["Wozu schreibt man die eigene Adresse in Bcc?", "als Nachweis für sich", "damit die Firma sie sieht", "damit die E-Mail schneller ankommt", "Man bekommt eine Kopie."]
+      - ["Sie schreiben drei Adressen in Cc. Was sehen die Leute?", "alle Adressen", "keine Adresse", "nur ihre eigene Adresse", "Bei Bcc sieht man sie nicht."]
+      - ["Die Firma möchte ein Online-Formular. Was machen Sie?", "Ich nehme das Formular.", "Ich schicke eine E-Mail.", "Ich fahre ohne Termin zur Firma und warte.", "Nehmen Sie den Weg aus der Anzeige."]
+    - - ["Was macht man kurz vor dem Senden?", "alles noch einmal prüfen", "den Betreff löschen", "den Anhang wieder wegnehmen", "Die 5 Fragen helfen."]
+      - ["Sie haben die Probe-E-Mail bekommen. Was testen Sie?", "Kann ich den Anhang öffnen?", "Ist die Schrift schön rot?", "Wie viele Leute haben sie gelesen?", "Die Firma muss ihn lesen können."]
+      - ["Sie sitzen am Kurs-PC und sind fertig. Was tun Sie?", "abmelden", "den Bildschirm ausmachen", "das Fenster für die Nächsten offen lassen", "Sonst können andere Ihre E-Mails lesen."]
+      - ["Wo verschicken Sie Ihren echten Lebenslauf?", "am eigenen Gerät", "in der Bibliothek", "an einem PC im Internet-Café", "Fremde Computer sind nicht sicher."]
+      - ["Der Anhang fehlt. Sie haben gerade auf „Senden“ geklickt. Was hilft kurz?", "„Rückgängig“ klicken", "den Computer ausmachen", "sofort die Polizei anrufen", "Der Knopf ist nur kurz da."]
+    - - ["Sie bekommen eine Einladung. Was schreiben Sie?", "Danke und den Termin", "nichts, ich komme einfach", "eine Frage nach dem Urlaub", "Die Firma weiß dann: Sie kommen."]
+      - ["Sie können am Termin nicht. Was machen Sie?", "Ich bitte um einen anderen Termin.", "Ich gehe nicht hin und sage nichts.", "Ich schicke eine Freundin oder einen Freund hin.", "Höflich und mit einem kurzen Grund."]
+      - ["Zehn Tage keine Antwort. In der Anzeige steht: Frist in 3 Wochen. Was tun Sie?", "Ich warte die Frist ab.", "Ich rufe jeden Tag an.", "Ich schreibe eine böse E-Mail.", "Vorher entscheidet die Firma nicht."]
+      - ["Sie bekommen eine Absage. Was ist am besten?", "die nächste Bewerbung schicken", "nie wieder schreiben", "der Firma lange erklären, warum sie falsch liegt", "Absagen sind normal."]
+      - ["Im Spam-Ordner will jemand ein Foto vom Ausweis. Was tun Sie?", "nichts schicken und prüfen", "das Foto schicken", "auch die Kontonummer schicken", "Dort liegt viel Betrug."]
+  janein:
+    - - ["Darf man eine Bewerbung ohne Anrede schicken?", nein, "Das ist unhöflich."]
+      - ["Ist ein Name in der Anrede besser als keiner?", ja, "Oft steht er auf der Website."]
+      - ["Muss das Zeichen @ in der Adresse sein?", ja, "Ohne @ kommt nichts an."]
+      - ["Darf im Text auch „Hi“ stehen, wenn es eine Bewerbung ist?", nein, "„Sehr geehrte …“ ist richtig."]
+      - ["Gehört die eigene Telefonnummer in die E-Mail?", ja, "Vielleicht ruft die Firma an."]
+    - - ["Reicht bei einer Bewerbung ein Link zu Google Drive?", nein, "Manche Firmen öffnen keine fremden Links."]
+      - ["Sind 4 MB für das PDF in Ordnung?", ja, "Bis 5 MB."]
+      - ["Kann man in Google Docs ein PDF machen?", ja, "Datei, dann Herunterladen."]
+      - ["Ist „Lebenslauf_neu2.pdf“ ein guter Dateiname?", nein, "Der eigene Name fehlt."]
+      - ["Darf man eine Datei umbenennen?", ja, "Mit der rechten Maustaste."]
+    - - ["Bleiben am Kurs-PC die echten Unterlagen auf dem Desktop?", nein, "Dort übt man mit Max Mustermann."]
+      - ["Ist man nach dem Schließen vom privaten Fenster abgemeldet?", ja, "Darum nimmt man es am Kurs-PC."]
+      - ["Soll man vor dem Senden prüfen, ob das Angebot echt ist?", ja, "Es gibt Betrug mit Jobs."]
+      - ["Schickt man die erste Probe an die Firma?", nein, "Zuerst an sich selbst."]
+      - ["Löscht man die Probe-E-Mail am Ende?", ja, "Dann bleibt nichts liegen."]
+    - - ["Schreibt man auf, wann man sich wo beworben hat?", ja, "Dann weiß man bei einem Anruf Bescheid."]
+      - ["Fragt man nach zwei Wochen jeden Tag nach?", nein, "Einmal und freundlich."]
+      - ["Kann eine echte Antwort im Spam-Ordner liegen?", ja, "Darum schaut man jeden Tag."]
+      - ["Sagt eine Absage, dass man ein schlechter Mensch ist?", nein, "Fast alle bekommen Absagen."]
+      - ["Sagt man auch danke, wenn man den Termin verschieben muss?", ja, "Das ist höflich."]
+  wort:
+    - - ["Brief 1 MB, Lebenslauf 1 MB, Zeugnisse 3 MB. Wie viel MB hat das PDF?", "5", "5 MB", "1 + 1 + 3."]
+      - ["Brief 1 MB, Lebenslauf 2 MB, Zeugnisse 6 MB. Wie viel MB hat das PDF?", "9", "9 MB", "1 + 2 + 6."]
+      - ["Brief 1 MB, Lebenslauf 1 MB, Zeugnisse 1 MB. Wie viel MB hat das PDF?", "3", "3 MB", "1 + 1 + 1."]
+      - ["Brief 2 MB, Lebenslauf 2 MB, Zeugnisse 7 MB. Wie viel MB hat das PDF?", "11", "11 MB", "2 + 2 + 7."]
+      - ["Brief 1 MB, Lebenslauf 1 MB, Zeugnisse 4 MB. Wie viel MB hat das PDF?", "6", "6 MB", "1 + 1 + 4."]
+    - - ["Bewerbung am 2. Mai. Zwei Wochen später fragen Sie nach. Am wievielten Mai?", "16", "16. Mai", "2 + 14."]
+      - ["Bewerbung am 6. Mai. Zwei Wochen später fragen Sie nach. Am wievielten Mai?", "20", "20. Mai", "6 + 14."]
+      - ["Bewerbung am 10. Mai. Zwei Wochen später fragen Sie nach. Am wievielten Mai?", "24", "24. Mai", "10 + 14."]
+      - ["Bewerbung am 4. Mai. Zwei Wochen später fragen Sie nach. Am wievielten Mai?", "18", "18. Mai", "4 + 14."]
+      - ["Bewerbung am 13. Mai. Zwei Wochen später fragen Sie nach. Am wievielten Mai?", "27", "27. Mai", "13 + 14."]
+    - - ["Sie schicken am Montag 3 Bewerbungen und am Dienstag 4. Zwei Firmen sagen Nein. Wie viele sind noch offen?", "5", "5 Bewerbungen", "3 + 4 – 2."]
+      - ["Sie schicken am Montag 6 Bewerbungen und am Dienstag 5. Drei Firmen sagen Nein. Wie viele sind noch offen?", "8", "8 Bewerbungen", "6 + 5 – 3."]
+      - ["Sie schicken am Montag 9 Bewerbungen und am Dienstag 7. Vier Firmen sagen Nein. Wie viele sind noch offen?", "12", "12 Bewerbungen", "9 + 7 – 4."]
+      - ["Sie schicken am Montag 5 Bewerbungen und am Dienstag 5. Eine Firma sagt Nein. Wie viele sind noch offen?", "9", "9 Bewerbungen", "5 + 5 – 1."]
+      - ["Sie schicken am Montag 8 Bewerbungen und am Dienstag 7. Zwei Firmen sagen Nein. Wie viele sind noch offen?", "13", "13 Bewerbungen", "8 + 7 – 2."]
+    - - ["Wie heißt der Knopf, wenn die E-Mail fertig ist und weg soll?", "Senden", "Absenden", "Vorher prüft man alles."]
+      - ["Wie heißt das Feld für die Adresse der Firma? (2 Buchstaben)", "An", "—", "Dort steht, wer die E-Mail bekommt."]
+      - ["Welches kleine Ding aus Metall ist das Zeichen für „Datei anhängen“?", "Büroklammer", "die Büroklammer, Klammer", "Im Büro hält es Papier zusammen."]
+      - ["Wie heißt das Programm für E-Mails von Google?", "Gmail", "Google Mail", "Man findet es unter mail.google.com."]
+      - ["Wie nennt man E-Mails, die niemand bestellt hat, oft mit Betrug? (4 Buchstaben)", "Spam", "der Spam", "Dafür gibt es einen eigenen Ordner."]
+    - - ["Ein Fehler beim Schreiben am Computer: Tipp… (Ergänzen Sie.)", "fehler", "Tippfehler", "Kopieren hilft dagegen."]
+      - ["Man schreibt eine E-Mail zurück. Man … (Verb mit A)", "antwortet", "antworten", "Bei Einladungen am selben Tag."]
+      - ["Man nimmt eine Datei aus dem Internet auf den eigenen Computer. Man … (Verb)", "lädt herunter", "herunterladen, lädt sie herunter, downloaden", "Sie liegt dann im Ordner Downloads."]
+      - ["Ein letzter Tag, bis zu dem man sich bewerben kann: die Bewerbungs… (Ergänzen Sie.)", "frist", "Bewerbungsfrist", "Danach ist es zu spät."]
+      - ["Wie heißt die Person, die für die Stelle zuständig ist? Ansprech… (Ergänzen Sie.)", "partner", "Ansprechpartnerin, person", "Der Name steht oft in der Anzeige."]

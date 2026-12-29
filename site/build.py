@@ -2720,7 +2720,7 @@ def write_druck(a):
             druck.muss(m and w.lower() in re.sub(r"<[^>]+>|\u00ad", "", m.group(0)).lower(), f"suche: {w} does not stand in the section #{hid}")
         main = druck.seite(d, {"titel": re.split(r": | – (?=.{25})", a["title"])[0], "bereich": a["programm"]["titel"], "adresse": f"https://{ADRESSE}{a['url']}",
                                "url": a["url"], "abschnitte": abschnitte, "personen": {k: p["name"] for k, p in personen.items()},
-                               "koepfe": {k: p["aussehen"] for k, p in personen.items()}})
+                               "koepfe": {k: p["aussehen"] for k, p in personen.items() if "aussehen" in p}})
     except (druck.Fehler, KeyError, TypeError, ValueError, yaml.YAMLError) as f:
         fail(path, f"{type(f).__name__ + ': ' if not isinstance(f, druck.Fehler) else ''}{f}")
     write(f"{a['url'].strip('/')}/{LEHRER}/druck/index.html",

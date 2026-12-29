@@ -1,0 +1,187 @@
+# Worksheet and test of the lesson "Feedback geben und annehmen"; format: CLAUDE.md, "Worksheets and tests".
+blatt:
+  titel: "Zur lauten Muschel"
+  auftakt: "Im Restaurant auf dem Meeresboden schreit die Chefin. Machen Sie aus Ärger gutes Feedback und finden Sie das **Lösungswort**."
+  wissen:
+    - ["Feedback kann auch ein Lob sein.", ja]
+    - ["Kritik sagt man am besten vor dem ganzen Team.", nein]
+    - ["„Du kommst immer zu spät!“ ist gutes Feedback.", nein]
+    - ["Man darf auch der Chefin Feedback geben.", ja]
+    - ["„Nicht schlecht!“ ist in Deutschland meistens ein Lob.", ja]
+    - ["Wer Kritik bekommt, muss sofort antworten.", nein]
+    - ["Kritik an der Arbeit ist meistens nicht persönlich gemeint.", ja]
+    - ["„Danke“ sagen heißt: Ich finde alles richtig.", nein]
+  rechnen:
+    titel: "Rechnen Sie: Sagen Sie es genau!"
+    beispiel: {person: grzegorz, text: "Nicht „viel zu spät“, sondern: Beginn 8:00 Uhr, da um 8:20 Uhr. Das sind **20 Minuten**.", leiste: ["8:00 Uhr", "bis 8:20 Uhr", "=", "20 Minuten"]}
+    anleitung: "Gutes Feedback nennt genaue Zahlen. Suchen Sie Ihr Ergebnis und schreiben Sie den Buchstaben in das Kästchen."
+    plaetze:
+      - person: luan
+        text: "Die Ware sollte um 9:00 Uhr da sein. Sie kam um **{}**. Verspätung: ____"
+        varianten:
+          - ["9:35 Uhr", "35 Minuten", "25 Minuten", "95 Minuten"]
+          - ["9:45 Uhr", "45 Minuten", "15 Minuten", "55 Minuten"]
+          - ["9:25 Uhr", "25 Minuten", "35 Minuten", "85 Minuten"]
+          - ["9:50 Uhr", "50 Minuten", "10 Minuten", "60 Minuten"]
+          - ["9:40 Uhr", "40 Minuten", "20 Minuten", "90 Minuten"]
+      - person: ole
+        text: "Er hat **{}** gespült. 6 waren noch schmutzig. Sauber waren also ____"
+        varianten:
+          - ["80 Teller", "74 Teller", "86 Teller", "76 Teller"]
+          - ["60 Teller", "54 Teller", "66 Teller", "56 Teller"]
+          - ["100 Teller", "94 Teller", "106 Teller", "96 Teller"]
+          - ["50 Teller", "44 Teller", "56 Teller", "46 Teller"]
+          - ["90 Teller", "84 Teller", "96 Teller", "86 Teller"]
+      - person: jada
+        text: "Sie macht am Tag **{}**. Das Team arbeitet 5 Tage. In einer Woche sind das ____"
+        tipp: "Tipp: So eine Zahl passt gut in ein Lob."
+        varianten:
+          - ["20 Kuchen", "100 Kuchen", "25 Kuchen", "80 Kuchen"]
+          - ["30 Kuchen", "150 Kuchen", "35 Kuchen", "120 Kuchen"]
+          - ["12 Kuchen", "60 Kuchen", "17 Kuchen", "48 Kuchen"]
+          - ["15 Kuchen", "75 Kuchen", "18 Kuchen", "45 Kuchen"]
+          - ["40 Kuchen", "200 Kuchen", "45 Kuchen", "160 Kuchen"]
+  wahl:
+    titel: "Welcher Schritt ist das?"
+    anleitung: "Was habe ich gesehen? Was hat es bewirkt? Was wünsche ich mir? Kreuzen Sie an."
+    optionen: ["Beobachtung", "Wirkung", "Wunsch"]
+    plaetze:
+      - person: nasrin
+        varianten:
+          - {text: "„Bitte ruf mich nächstes Mal vorher an.“", richtig: 2, warum: "Das soll in Zukunft anders sein."}
+          - {text: "„Der Herd war um 22 Uhr noch an.“", richtig: 0, warum: "Das kann eine Kamera filmen."}
+          - {text: "„Darum mussten die Gäste lange warten.“", richtig: 1, warum: "Das ist die Folge."}
+          - {text: "„Kannst du die Liste morgen bis 10 Uhr schicken?“", richtig: 2, warum: "Das soll in Zukunft anders sein."}
+          - {text: "„Du hast gestern dreimal das Salz vergessen.“", richtig: 0, warum: "Das hat sie gesehen und gezählt."}
+      - person: chiamaka
+        varianten:
+          - {text: "„Dadurch hatte ich zu wenig Zeit.“", richtig: 1, warum: "Das ist die Folge."}
+          - {text: "„Ich wünsche mir, dass wir vorher sprechen.“", richtig: 2, warum: "Das soll in Zukunft anders sein."}
+          - {text: "„In der Besprechung hast du zweimal telefoniert.“", richtig: 0, warum: "Das hat sie gesehen."}
+          - {text: "„Ich habe mich darüber sehr gefreut.“", richtig: 1, warum: "Das hat es bei ihr bewirkt."}
+          - {text: "„Mach bitte am Abend das Licht aus.“", richtig: 2, warum: "Das soll in Zukunft anders sein."}
+      - person: tove
+        varianten:
+          - {text: "„Du bist heute um 8:15 Uhr gekommen.“", richtig: 0, warum: "Das hat sie gesehen."}
+          - {text: "„Ich musste deshalb allein arbeiten.“", richtig: 1, warum: "Das ist die Folge."}
+          - {text: "„Können wir das ab Montag anders machen?“", richtig: 2, warum: "Das soll in Zukunft anders sein."}
+          - {text: "„Die Tür war gestern Abend offen.“", richtig: 0, warum: "Das hat sie gesehen."}
+          - {text: "„Dadurch wurde die Suppe kalt.“", richtig: 1, warum: "Das ist die Folge."}
+  suche:
+    - ["Das deutsche Wort für Feedback", was, RÜCKMELDUNG]
+    - ["Andere sehen es, ich nicht: ein blinder …", was, FLECK]
+    - ["Bleibt im Kopf stärker als Lob", psychologie, KRITIK]
+    - ["Mit diesem Ohr hört man: Was soll ich tun?", psychologie, APPELL]
+    - ["Unter vier … spricht man über Kritik.", regeln, AUGEN]
+    - ["Nicht bewerten, sondern …", regeln, BESCHREIBEN]
+    - ["„Ich musste warten“ ist eine …", regeln, ICH-BOTSCHAFT]
+    - ["Schritt 1: Was habe ich gesehen?", drei-schritte, BEOBACHTUNG]
+    - ["Schritt 2: Was ist dann passiert?", drei-schritte, WIRKUNG]
+    - ["Schritt 3: Was soll anders werden?", drei-schritte, WUNSCH]
+    - ["Lob, Kritik, Lob: Das heißt wie ein Brot.", loben, SANDWICH]
+    - ["Lob ist nicht falsch, sondern …", loben, ECHT]
+    - ["Marta arbeitet in einer …", annehmen, BÄCKEREI]
+    - ["Wer nachfragt, gilt als …", deutschland, ENGAGIERT]
+    - ["Lieber mit der Chefin einen … machen", chef, TERMIN]
+    - ["Diese Akte darf man ansehen.", rechte, PERSONALAKTE]
+    - ["Man fühlt sich ungerecht behandelt: Das macht man dann. Man kann sich …", rechte, BESCHWEREN]
+  woerter: [NACHTISCH, TISCHTUCH, BEZIEHUNG, PROBIEREN, ABSCHNITT]
+  spiel: "Zur lauten Muschel"
+  spickzettel:
+    - ["1. Was habe ich gesehen? Die", "Beobachtung", ""]
+    - ["2. Was hat es bewirkt? Die", "Wirkung", ""]
+    - ["3. Was wünsche ich mir? Der", "Wunsch", ""]
+    - ["Danach fragen: „Wie siehst du", "das", "?“"]
+    - ["Kritik nur unter … Augen", "vier", ""]
+raetsel:
+  - ["Er schwimmt und hat keine Beine.", FISCH]
+  - ["Er hat viele scharfe Zähne.", HAI]
+  - ["Sie hat Scheren und geht zur Seite.", KRABBE]
+  - ["Rund und weiß, sie liegt in der Muschel.", PERLE]
+  - ["Das Wasser im Meer schmeckt danach.", SALZ]
+  - ["Er steht in der Küche.", KOCH]
+  - ["Man kocht darin.", TOPF]
+  - ["Man isst Suppe damit.", LÖFFEL]
+  - ["Man schneidet damit.", MESSER]
+  - ["Er bringt das Essen an den Tisch.", KELLNER]
+  - ["Der Gast bezahlt sie am Ende.", RECHNUNG]
+  - ["Man schaut hinein und wählt das Essen.", SPEISEKARTE]
+test:
+  abc:
+    - - ["Was ist Feedback?", "Jemand sagt, wie meine Arbeit ankommt.", "ein Streit", "eine Prüfung mit Noten und einem Zeugnis", "Es kann Lob oder Kritik sein."]
+      - ["Was ist ein „blinder Fleck“?", "Andere sehen es, ich nicht.", "Ich brauche eine Brille.", "Niemand weiß es, auch die anderen nicht.", "Feedback macht ihn kleiner."]
+      - ["Ihr Chef sagt nie etwas zu Ihrer Arbeit. Was können Sie tun?", "nachfragen", "kündigen", "auch nie wieder mit ihm sprechen", "„Wie fanden Sie meine Arbeit?“"]
+      - ["Worüber spricht gutes Feedback?", "was jemand tut", "wie jemand ist", "woher jemand kommt und wie er aussieht", "Das Verhalten kann man ändern."]
+      - ["Warum denkt man lange an einen kritischen Satz?", "Das ist normal.", "Man ist krank.", "Man hat sicher den falschen Beruf.", "Kritik wirkt stärker als Lob."]
+    - - ["Wann geben Sie Feedback?", "bald und in Ruhe", "sofort, wenn ich wütend bin", "nach einem Jahr, dann aber alles zusammen", "Nicht im größten Stress."]
+      - ["Wo sagen Sie einem Kollegen Kritik?", "allein mit ihm", "vor den Kunden", "in der Gruppe im Chat mit allen", "Lob darf auch vor anderen sein."]
+      - ["Welcher Satz ist eine Ich-Botschaft?", "„Ich musste lange warten.“", "„Du bist faul.“", "„Du lässt mich wirklich jeden Tag hängen!“", "Sie sagt, was es bei mir auslöst."]
+      - ["Welches Wort macht andere schnell wütend?", "„immer“", "„gestern“", "„um neun Uhr dreißig“", "Es stimmt fast nie."]
+      - ["Sie haben fünf Themen, die Sie stören. Was tun Sie?", "Ich spreche über eines.", "Ich sage alle.", "Ich schreie, dann geht es viel schneller.", "Ein Thema ist genug."]
+    - - ["Welcher Satz beschreibt nur?", "„Die Tür war offen.“", "„Du bist dumm.“", "„Typisch, du denkst nie an andere!“", "So würde eine Kamera es filmen."]
+      - ["Sie haben Ihren Wunsch gesagt. Was fragen Sie danach?", "„Wie siehst du das?“", "„Schämst du dich?“", "„Warum bist du eigentlich so langsam?“", "Vielleicht gab es einen Grund."]
+      - ["Welcher Wunsch ist klar?", "„Ruf mich bitte bis 8 Uhr an.“", "„Mach es besser.“", "„Sei endlich ein ganz anderer Mensch.“", "Man weiß genau, was man tun soll."]
+      - ["„Darum haben 10 Gäste gewartet.“ Was sagt dieser Satz?", "die Folge", "den Namen", "was der Kollege in Zukunft machen soll", "Das ist die Wirkung."]
+      - ["Welches Feedback ist am besten?", "„Der Bericht kam am Freitag.“", "„Alles schlecht.“", "„Du bist der langsamste Mensch in der Firma.“", "Es beschreibt, was war."]
+    - - ["Welches Lob ist konkret?", "„Deine Tabelle ist sehr klar.“", "„Super!“", "„Alle hier sind immer so toll!“", "Man weiß, was gut war."]
+      - ["Warum ist „Gut, aber …“ als Lob schwierig?", "Man merkt sich nur die Kritik.", "„Gut“ ist unhöflich.", "In Deutschland ist Lob im Job verboten.", "Man trennt Lob und Kritik."]
+      - ["Wann loben Sie eine Kollegin?", "am selben Tag", "nur an Weihnachten", "wenn sie die Firma für immer verlässt", "Bald ist am besten."]
+      - ["Darf man vor dem Team loben?", "ja, gern", "nein, das ist peinlich", "nur, wenn die Person nicht im Raum ist", "Nur Kritik gehört unter vier Augen."]
+      - ["Ihnen gefällt die Arbeit nicht. Loben Sie sie trotzdem?", "nein, Lob muss echt sein", "ja, sehr laut", "ja, damit der Kollege danach mehr arbeitet", "Falsches Lob merkt man."]
+    - - ["Jemand gibt Ihnen Kritik. Was tun Sie zuerst?", "bis zum Ende zuhören", "weggehen", "erklären, dass andere viel schlechter sind", "Nicht unterbrechen."]
+      - ["Die Kritik ist nicht klar. Was sagen Sie?", "„Haben Sie ein Beispiel?“", "„Stimmt nicht!“", "„Das sagt man mir jede Woche, na und?“", "Nachfragen hilft."]
+      - ["Die Kritik ist falsch. Was sagen Sie?", "„Ich sehe das anders.“", "„Sie lügen!“", "gar nichts, und dann kündige ich", "Ruhig und sachlich bleiben."]
+      - ["Jemand sagt etwas Böses über Ihre Herkunft. Was ist das?", "kein Feedback mehr", "gutes Feedback", "ein deutscher Spaß, den man lernen muss", "„So möchte ich nicht angesprochen werden.“"]
+      - ["Sie haben Kritik gehört. Wann entscheiden Sie, was Sie ändern?", "später, in Ruhe", "in derselben Sekunde", "nie, denn Kritik ist nur Ärger", "Zuerst prüfen: Was stimmt?"]
+    - - ["Der Chef sagt: „Da müssen wir noch einmal ran.“ Was heißt das?", "Es ist noch nicht fertig.", "Alles ist perfekt.", "Er möchte heute Abend mit Ihnen essen.", "Fragen Sie: Was genau?"]
+      - ["Der Chef sagt: „Das passt so.“ Was heißt das?", "Es ist gut.", "Es ist zu klein.", "Sie müssen alles noch einmal machen.", "Sie können weitermachen."]
+      - ["Sie möchten Ihrer Chefin etwas sagen. Was ist gut?", "um einen Termin bitten", "im Team schimpfen", "einen Zettel ohne Namen an die Tür kleben", "Unter vier Augen, mit einem Vorschlag."]
+      - ["Vor dem Jahresgespräch: Was schreiben Sie auf?", "was ich geschafft habe", "nichts", "alle Fehler von meinen Kollegen", "Mit Beispielen und Wünschen."]
+      - ["Sie beschweren sich in der Firma. Was gilt?", "Ich darf keine Nachteile haben.", "Ich verliere Lohn.", "Ich muss mich danach bei allen entschuldigen.", "Das steht im Gesetz."]
+  janein:
+    - - ["Ist Kritik im deutschen Job oft direkt?", ja, "Sie ist meistens sachlich."]
+      - ["Ist jede Kritik ein persönlicher Angriff?", nein, "Meistens geht es um die Arbeit."]
+      - ["Kann Feedback die Arbeit auch schlechter machen?", ja, "Vor allem, wenn es die Person trifft."]
+      - ["Heißt „Die Zahlen stimmen nicht“: Ich mag Sie nicht?", nein, "Es geht nur um die Zahlen."]
+      - ["Wirkt es unsicher, wenn man nach Feedback fragt?", nein, "Es wirkt engagiert."]
+    - - ["Soll man vorher fragen: „Hast du kurz Zeit?“", ja, "So passt der Moment besser."]
+      - ["Darf man im Feedback auch schreien?", nein, "Man bleibt ruhig."]
+      - ["Ist „Du bist unzuverlässig“ eine Beschreibung?", nein, "Das bewertet den Menschen."]
+      - ["Gehört zu gutem Feedback auch das Zuhören?", ja, "Es ist kein Vortrag."]
+      - ["Ist „typisch“ ein gutes Wort für Feedback?", nein, "Es macht andere wütend."]
+    - - ["Muss man jeder Kritik zustimmen?", nein, "Man prüft sie in Ruhe."]
+      - ["Darf man nach Kritik „Danke“ sagen?", ja, "Das heißt nicht, dass man zustimmt."]
+      - ["Darf man bei Kritik kurz durchatmen?", ja, "Man muss nicht sofort antworten."]
+      - ["Soll man Kritik unterbrechen, wenn sie weh tut?", nein, "Zuerst hört man zu."]
+      - ["Kann man fragen, was man genau anders machen soll?", ja, "Dann ist es klar."]
+    - - ["Darf man seine Personalakte ansehen?", ja, "Das ist ein Recht."]
+      - ["Darf man zum Gespräch über die Leistung den Betriebsrat mitnehmen?", ja, "Wenn es einen in der Firma gibt."]
+      - ["Ist eine Abmahnung ein Lob?", nein, "Sie ist eine Warnung."]
+      - ["Darf man die Chefin auch loben?", ja, "Auch sie freut sich."]
+      - ["Verstehen alle in Deutschland sehr vorsichtige Kritik?", nein, "Viele hören sie gar nicht."]
+  wort:
+    - - ["Beginn 7:00 Uhr, der Kollege kam um 7:25 Uhr. Wie viele Minuten zu spät?", "25", "25 Minuten", "Von 7:00 bis 7:25."]
+      - ["Beginn 8:30 Uhr, der Kollege kam um 8:45 Uhr. Wie viele Minuten zu spät?", "15", "15 Minuten", "Von 8:30 bis 8:45."]
+      - ["Beginn 6:00 Uhr, der Kollege kam um 6:40 Uhr. Wie viele Minuten zu spät?", "40", "40 Minuten", "Von 6:00 bis 6:40."]
+      - ["Beginn 9:00 Uhr, der Kollege kam um 9:35 Uhr. Wie viele Minuten zu spät?", "35", "35 Minuten", "Von 9:00 bis 9:35."]
+      - ["Beginn 7:30 Uhr, der Kollege kam um 7:50 Uhr. Wie viele Minuten zu spät?", "20", "20 Minuten", "Von 7:30 bis 7:50."]
+    - - ["70 Teller, 8 noch schmutzig. Wie viele waren sauber?", "62", "62 Teller", "70 – 8."]
+      - ["40 Gläser, 7 noch schmutzig. Wie viele waren sauber?", "33", "33 Gläser", "40 – 7."]
+      - ["55 Tassen, 5 noch schmutzig. Wie viele waren sauber?", "50", "50 Tassen", "55 – 5."]
+      - ["100 Teller, 12 noch schmutzig. Wie viele waren sauber?", "88", "88 Teller", "100 – 12."]
+      - ["65 Gläser, 4 noch schmutzig. Wie viele waren sauber?", "61", "61 Gläser", "65 – 4."]
+    - - ["„Du bist gestern gegangen, und das Licht war an.“ Schritt 1, 2 oder 3?", "1", "Schritt 1, Beobachtung", "Zuerst sagt man, was war."]
+      - ["„Mach bitte das nächste Mal das Fenster zu.“ Schritt 1, 2 oder 3?", "3", "Schritt 3, Wunsch", "Am Ende sagt man, was man möchte."]
+      - ["„Dadurch war es im Büro sehr kalt.“ Schritt 1, 2 oder 3?", "2", "Schritt 2, Wirkung", "In der Mitte sagt man, was passiert ist."]
+      - ["„Auf dem Tisch lagen vier leere Flaschen.“ Schritt 1, 2 oder 3?", "1", "Schritt 1, Beobachtung", "Zuerst sagt man, was war."]
+      - ["„Darum musste ich zwei Stunden länger bleiben.“ Schritt 1, 2 oder 3?", "2", "Schritt 2, Wirkung", "In der Mitte sagt man, was passiert ist."]
+    - - ["Gegenteil von „Kritik“:", "Lob", "das Lob", "„Das hast du gut gemacht.“"]
+      - ["Ein höfliches Wort, wenn man etwas möchte (5 Buchstaben):", "Bitte", "—", "Es passt in jeden Wunsch."]
+      - ["Gegenteil von „laut“:", "leise", "ruhig, still", "Ruhig sprechen hilft."]
+      - ["Man hat einen Fehler gemacht. Man sagt: „Es tut mir …“ (Ergänzen Sie.)", "leid", "—", "Kurz und ehrlich."]
+      - ["Gegenteil von „nehmen“:", "geben", "—", "Man gibt und bekommt Rückmeldungen."]
+    - - ["Sie packen 14 Kisten pro Stunde und arbeiten 5 Stunden. Wie viele Kisten sind das für Ihr Gespräch?", "70", "70 Kisten", "14 mal 5."]
+      - ["Sie bedienen 12 Gäste pro Stunde und arbeiten 6 Stunden. Wie viele Gäste sind das für Ihr Gespräch?", "72", "72 Gäste", "12 mal 6."]
+      - ["Sie putzen 3 Zimmer pro Stunde und arbeiten 7 Stunden. Wie viele Zimmer sind das für Ihr Gespräch?", "21", "21 Zimmer", "3 mal 7."]
+      - ["Sie schreiben 4 Berichte pro Woche, 11 Wochen lang. Wie viele Berichte sind das für Ihr Gespräch?", "44", "44 Berichte", "4 mal 11."]
+      - ["Sie beraten 9 Kunden am Tag, 5 Tage lang. Wie viele Kunden sind das für Ihr Gespräch?", "45", "45 Kunden", "9 mal 5."]

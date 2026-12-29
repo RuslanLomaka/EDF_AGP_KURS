@@ -1,0 +1,186 @@
+# Worksheet and test of the lesson "Das Vorstellungsgespräch"; format: CLAUDE.md, "Worksheets and tests".
+blatt:
+  titel: "Ein Gespräch im Zirkus"
+  auftakt: "Der Zirkus Zitterbein sucht neue Leute. Bereiten Sie sich vor und finden Sie das **Lösungswort**."
+  wissen:
+    - ["Etwa 10 Minuten vor dem Termin da sein ist gut.", ja]
+    - ["Die Firma darf fragen, ob man schwanger ist.", nein]
+    - ["Am Ende darf man selbst Fragen stellen.", ja]
+    - ["Über alte Chefs spricht man am besten schlecht.", nein]
+    - ["Man darf nachfragen, wenn man etwas nicht versteht.", ja]
+    - ["Geld für die Fahrt beantragt man erst nach dem Gespräch.", nein]
+    - ["Die Firma darf fragen: Dürfen Sie hier arbeiten?", ja]
+    - ["Bei einer Panne kommt man einfach später und sagt nichts.", nein]
+  rechnen:
+    titel: "Rechnen Sie: Wann muss ich los?"
+    beispiel: {person: emil, text: "Um 10:00 Uhr will er da sein. Der Weg dauert 30 Minuten. Er geht um **9:30 Uhr** los.", leiste: ["10:00 Uhr", "– 30 Minuten", "=", "9:30 Uhr"]}
+    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    plaetze:
+      - person: fatou
+        text: "Ihr Termin ist um **{}**. Sie möchte 10 Minuten vorher da sein. Das ist um ____"
+        varianten:
+          - ["9:00 Uhr", "8:50 Uhr", "9:10 Uhr", "8:40 Uhr"]
+          - ["10:30 Uhr", "10:20 Uhr", "10:40 Uhr", "10:10 Uhr"]
+          - ["11:00 Uhr", "10:50 Uhr", "11:10 Uhr", "10:45 Uhr"]
+          - ["13:15 Uhr", "13:05 Uhr", "13:25 Uhr", "13:00 Uhr"]
+          - ["14:00 Uhr", "13:50 Uhr", "14:10 Uhr", "13:40 Uhr"]
+      - person: tarek
+        text: "Er will um **{}** da sein. Der Weg dauert 20 Minuten, dazu 30 Minuten Puffer. Er geht los um ____"
+        tipp: "Tipp: Rechnen Sie zuerst 20 + 30."
+        varianten:
+          - ["9:50 Uhr", "9:00 Uhr", "9:30 Uhr", "9:20 Uhr"]
+          - ["12:50 Uhr", "12:00 Uhr", "12:30 Uhr", "12:20 Uhr"]
+          - ["8:55 Uhr", "8:05 Uhr", "8:35 Uhr", "8:25 Uhr"]
+          - ["15:50 Uhr", "15:00 Uhr", "15:30 Uhr", "15:20 Uhr"]
+          - ["11:55 Uhr", "11:05 Uhr", "11:35 Uhr", "11:25 Uhr"]
+      - person: krumm
+        text: "Lohnwunsch: **{}** pro Stunde, 100 Stunden im Monat. Das sind brutto ____"
+        varianten:
+          - ["16 Euro", "1.600 Euro", "160 Euro", "1.160 Euro"]
+          - ["18 Euro", "1.800 Euro", "180 Euro", "1.180 Euro"]
+          - ["15 Euro", "1.500 Euro", "150 Euro", "1.150 Euro"]
+          - ["17 Euro", "1.700 Euro", "170 Euro", "1.170 Euro"]
+          - ["20 Euro", "2.000 Euro", "200 Euro", "1.200 Euro"]
+  wahl:
+    titel: "Darf die Firma das fragen?"
+    anleitung: "Lesen Sie die Frage. Kreuzen Sie an."
+    optionen: ["erlaubt", "nur bei manchen Stellen", "verboten"]
+    plaetze:
+      - person: milica
+        varianten:
+          - {text: "„Möchten Sie bald Kinder?“", richtig: 2, warum: "Das ist privat."}
+          - {text: "„Welche Sprachen sprechen Sie?“", richtig: 0, warum: "Das gehört zur Arbeit."}
+          - {text: "„Haben Sie einen Führerschein?“", richtig: 1, warum: "Bei einer Stelle als Fahrer ja."}
+          - {text: "„Woher kommen Ihre Eltern?“", richtig: 2, warum: "Herkunft ist privat."}
+          - {text: "„Wo haben Sie zuletzt gearbeitet?“", richtig: 0, warum: "Erfahrung ist wichtig für die Stelle."}
+      - person: bruno
+        varianten:
+          - {text: "„Können Sie am Wochenende arbeiten?“", richtig: 0, warum: "Es geht um die Arbeitszeit."}
+          - {text: "„Haben Sie schon einmal gestohlen?“ (Stelle an der Kasse)", richtig: 1, warum: "An der Kasse ist es wichtig."}
+          - {text: "„Sind Sie in einer Gewerkschaft?“", richtig: 2, warum: "Das geht die Firma nichts an."}
+          - {text: "„Dürfen Sie in Deutschland arbeiten?“", richtig: 0, warum: "Die Firma muss es prüfen."}
+          - {text: "„Haben Sie eine ansteckende Krankheit?“ (Stelle in der Küche)", richtig: 1, warum: "In der Küche ist es wichtig."}
+      - person: direktorin
+        varianten:
+          - {text: "„Welche Religion haben Sie?“ (Stelle bei der Kirche)", richtig: 1, warum: "Kirchen dürfen das bei manchen Stellen."}
+          - {text: "„Sind Sie verheiratet?“", richtig: 2, warum: "Das ist privat."}
+          - {text: "„Welche Ausbildung haben Sie?“", richtig: 0, warum: "Hier antwortet man ehrlich."}
+          - {text: "„Gab es Straftaten gegen Kinder?“ (Stelle in der Kita)", richtig: 1, warum: "In der Kita ist es wichtig."}
+          - {text: "„Welche Partei wählen Sie?“", richtig: 2, warum: "Politik ist privat."}
+  suche:
+    - ["Die Firma schickt sie: Kommen Sie zum Gespräch!", ablauf, EINLADUNG]
+    - ["Mit wem spricht man oft? Mit jemandem aus der …", ablauf, PERSONALABTEILUNG]
+    - ["Extra Zeit für den Weg heißt …", vorbereitung, PUFFER]
+    - ["Zeugnisse, Lebenslauf und Ausweis kommen in die …", vorbereitung, MAPPE]
+    - ["So stellt man das Handy.", vorbereitung, LAUTLOS]
+    - ["Was können Sie besonders gut? Das sind Ihre …", typische-fragen, STÄRKEN]
+    - ["Dort sieht man, was ein Beruf in der Region verdient.", typische-fragen, ENTGELTATLAS]
+    - ["Wer schon arbeitet, denkt an die …", typische-fragen, KÜNDIGUNGSFRIST]
+    - ["Davor schützt das AGG.", erlaubt-verboten, DISKRIMINIERUNG]
+    - ["Das R in STAR", star, RESULTAT]
+    - ["Das S in STAR", star, SITUATION]
+    - ["Geld, wenn eine Firma jemanden diskriminiert hat", erlaubt-verboten, ENTSCHÄDIGUNG]
+    - ["Ein oder ein paar Tage zum Testen im Betrieb", geld, PROBEARBEIT]
+    - ["Dorthin schaut man beim Video-Gespräch.", video, KAMERA]
+    - ["Die Firma sagt Ja. Wie heißt das?", danach, ZUSAGE]
+  woerter: [SITUATION, STATIONEN, ANTWORTEN, INTERESSE, PATIENTEN]
+  spiel: "Zirkus Zitterbein"
+  spickzettel:
+    - ["So viele Minuten vor dem Termin da sein:", 10, "Minuten"]
+    - ["Puffer für den Weg:", 30, "Minuten"]
+    - ["S, T, A, R: Situation, Aufgabe, Aktion,", "Resultat", ""]
+    - ["Frist bei Diskriminierung:", 2, "Monate"]
+    - ["Probearbeit höchstens", 3, "Tage"]
+    - ["Mindestlohn ab 2027:", "14,60", "Euro"]
+raetsel:
+  - ["Man isst es im Kino, süß oder salzig.", POPCORN]
+  - ["Er brüllt und hat eine Mähne.", LÖWE]
+  - ["Er macht Tricks mit Karten.", ZAUBERER]
+  - ["Er hat eine rote Nase und ist lustig.", CLOWN]
+  - ["Man braucht ihn, wenn man fegt.", BESEN]
+  - ["Ein großes Haus aus Stoff", ZELT]
+  - ["Dort kauft man die Karten.", KASSE]
+  - ["Rund, man wirft ihn.", BALL]
+  - ["Man klatscht: Das ist …", APPLAUS]
+  - ["Am Abend sieht man sie im Zirkus.", SHOW]
+  - ["Man trägt es unter der Jacke, mit Knöpfen.", HEMD]
+  - ["Er klingelt am Morgen.", WECKER]
+test:
+  abc:
+    - - ["Zu Beginn fragt die Chefin: „Haben Sie gut hergefunden?“ Was antworten Sie?", "„Ja, danke, mit dem Bus.“", "„Warum wollen Sie das wissen?“", "Ich erzähle zehn Minuten vom Stau.", "Es ist nur eine freundliche Frage."]
+      - ["Wie lange dauert ein Vorstellungsgespräch oft?", "eine halbe bis eine Stunde", "fünf Minuten", "einen ganzen Arbeitstag mit Mittagessen", "30 bis 60 Minuten."]
+      - ["Die Firma stellt sich vor. Was machen Sie?", "gut zuhören", "auf das Handy schauen", "sofort nach dem Urlaub fragen", "Notizen sind erlaubt."]
+      - ["„Erzählen Sie etwas über sich.“ Worüber sprechen Sie?", "über mein Berufsleben", "über meine Nachbarn", "über alle Geburtstage in der Familie", "Heute, früher, Ziel."]
+      - ["Wie lange stellen Sie sich selbst vor?", "ein bis zwei Minuten", "20 Minuten", "gar nicht, alles steht im Lebenslauf", "Kurz und klar."]
+    - - ["Samira verpasst den Bus. Was macht sie zuerst?", "sofort anrufen", "später eine Karte schreiben", "nach Hause gehen und nichts sagen", "Sie sagt, wann sie da ist."]
+      - ["Was ziehen Sie für eine Stelle im Lager an?", "saubere Hose, ordentlicher Pullover", "Badehose", "die schmutzige Arbeitskleidung vom letzten Job", "Etwas ordentlicher als bei der Arbeit."]
+      - ["Was gehört in die Mappe?", "Kopien der Zeugnisse", "Fotos vom Urlaub", "das Original vom Mietvertrag", "Auch Lebenslauf und Ausweis."]
+      - ["Wie bereiten Sie sich auf die Firma vor?", "Ich lese ihre Website.", "Ich frage dort: „Was machen Sie?“", "Gar nicht, das lernt man später.", "So zeigt man Interesse."]
+      - ["Zu wem sind Sie am Tag des Gesprächs freundlich?", "zu allen im Haus", "nur zur Chefin", "nur zu den Leuten im Gespräch", "Auch am Empfang."]
+    - - ["„Was sind Ihre Schwächen?“ Welche Antwort ist gut?", "eine kleine Schwäche und was man dagegen tut", "„Ich habe keine.“", "„Ich komme jeden Tag zu spät.“", "Ehrlich und mit einer Lösung."]
+      - ["„Was können Sie besonders gut?“ Was hilft bei der Antwort?", "ein kurzes Beispiel", "ein Wort reicht", "möglichst viele schwere Wörter", "Ein Beispiel macht es glaubhaft."]
+      - ["„Warum möchten Sie zu uns?“ Welche Antwort ist gut?", "eine Sache über die Firma nennen", "„Das Amt hat mich geschickt.“", "„Ich nehme alles, egal was.“", "So sieht man: Sie haben sich informiert."]
+      - ["„Warum haben Sie ein Jahr nicht gearbeitet?“ Wie antworten Sie?", "kurz und ehrlich", "mit einer Lüge", "mit allen Details über Ärzte und Tabletten", "Und ohne Entschuldigung."]
+      - ["„Was möchten Sie verdienen?“ Was nennen Sie?", "einen Betrag, brutto", "„Egal.“", "den Lohn von einer Freundin in einem anderen Beruf", "Vorher im Internet informieren."]
+    - - ["Welche Frage stellen Sie am Ende?", "„Wie werde ich eingearbeitet?“", "„Nein, alles klar.“", "„Darf ich morgen schon in Urlaub gehen?“", "Das zeigt Interesse."]
+      - ["Welche Frage ist am Ende nicht gut?", "„Was macht Ihre Firma?“", "„Wie groß ist das Team?“", "„Wie geht es nach dem Gespräch weiter?“", "Das steht auf der Website."]
+      - ["Wie viele eigene Fragen bereiten Sie vor?", "zwei oder drei", "keine", "mindestens dreißig, auf vier Seiten", "Das zeigt Interesse."]
+      - ["Sie haben ein Wort nicht verstanden. Was sagen Sie?", "„Können Sie das bitte noch einmal sagen?“", "Ich sage nichts und lächle.", "„Sprechen Sie doch richtig Deutsch!“", "Nachfragen ist ein gutes Zeichen."]
+      - ["Die Chefin sagt „Sie“. Was sagen Sie?", "auch „Sie“", "„Du“, das ist netter", "abwechselnd „Du“ und „Sie“", "Bis man das „Du“ anbietet."]
+    - - ["„Sind Sie schwanger?“ Was dürfen Sie tun?", "die Frage nicht beantworten", "nichts, ich muss die Wahrheit sagen", "die Chefin anschreien", "Die Frage ist verboten."]
+      - ["Bei einer verbotenen Frage lügt Ana. Darf die Firma ihr später deshalb kündigen?", "nein", "ja, sofort", "ja, aber erst nach einem Jahr", "Hier darf man die Unwahrheit sagen."]
+      - ["Sie glauben: Die Absage war Diskriminierung. Wo gibt es kostenlose Hilfe?", "bei der Antidiskriminierungsstelle", "bei der Bank", "nur bei einem teuren Anwalt in Berlin", "Auch viele Beratungsstellen helfen."]
+      - ["Jemand stellt im Gespräch eine verbotene Frage. Was schreiben Sie danach auf?", "Datum und genaue Frage", "nichts, ich vergesse es", "nur den Namen vom Hund im Büro", "Auch wer dabei war."]
+      - ["Bei welcher Frage müssen Sie ehrlich antworten?", "„Welche Ausbildung haben Sie?“", "„Welche Religion haben Sie?“", "„Möchten Sie in den nächsten Jahren Kinder?“", "Sie ist erlaubt."]
+    - - ["Wohin schauen Sie im Video-Gespräch beim Sprechen?", "in die Kamera", "auf mein eigenes Bild", "aus dem Fenster hinter dem Bildschirm", "Das wirkt wie Blickkontakt."]
+      - ["Das Video ist plötzlich weg. Was tun Sie?", "neu einwählen oder anrufen", "einen Tag warten", "die Bewerbung löschen und nie wieder schreiben", "Ruhig bleiben, das passiert."]
+      - ["Wann testen Sie Ton und Bild?", "am Tag davor", "eine Woche danach", "erst wenn das Gespräch schon läuft", "Dann ist noch Zeit."]
+      - ["Im Video sollen Sie den Ausweis zeigen und ein Konto eröffnen. Was ist das?", "ein Betrug", "ein normaler Test", "eine freundliche Hilfe von der neuen Firma", "Das macht keine echte Firma."]
+      - ["Die Firma sagt Ja. Was tun Sie vor der Unterschrift?", "den Vertrag in Ruhe lesen", "sofort unterschreiben", "die alte Wohnung kündigen", "Unterschreiben ist wichtig."]
+  janein:
+    - - ["Soll das Handy im Gespräch auf dem Tisch liegen?", nein, "Lautlos und weg."]
+      - ["Sind Notizen im Gespräch erlaubt?", ja, "Das zeigt Interesse."]
+      - ["Ist ein Kaugummi im Gespräch in Ordnung?", nein, "Das wirkt unhöflich."]
+      - ["Darf man seine Stärken klar sagen?", ja, "In Deutschland ist das normal."]
+      - ["Muss man jedem die Hand geben?", nein, "Es ist üblich, aber kein Muss."]
+    - - ["Muss man die Fahrkarte aufheben, wenn die Firma zahlt?", ja, "Sie ist der Beleg."]
+      - ["Bekommt man vom Amt Geld für die Fahrt, wenn man danach fragt?", nein, "Der Antrag kommt vor der Fahrt."]
+      - ["Schreibt eine Firma: „Reisekosten zahlen wir nicht.“ Darf sie das vorher sagen?", ja, "Dann muss sie nicht zahlen."]
+      - ["Gilt ein Antrag beim Amt für alle Gespräche im Jahr?", nein, "Für jedes Gespräch neu."]
+      - ["Kann man vor der Fahrt per E-Mail fragen, wer die Reise bezahlt?", ja, "Das ist normal."]
+    - - ["Das Jobcenter schickt Tom zu einem Gespräch. Er geht ohne Grund nicht hin. Kann das Geld kosten?", ja, "Er bekommt vielleicht weniger Geld."]
+      - ["Man bekommt Arbeitslosengeld. Darf man ohne Meldung zur Probe arbeiten?", nein, "Das Amt muss es vorher genehmigen."]
+      - ["Ist zwei Wochen lang volle Arbeit ohne Lohn noch eine Probe?", nein, "Arbeit muss bezahlt werden."]
+      - ["Man ist krank und hat heute das Gespräch. Sagt man früh ab?", ja, "Am besten per Telefon."]
+      - ["Bekommt man für einen Probetag immer Lohn?", nein, "Meistens nicht."]
+    - - ["Ist eine Danke-E-Mail Pflicht?", nein, "Aber sie macht einen guten Eindruck."]
+      - ["Darf man nach einer Absage fragen, was man besser machen kann?", ja, "Höflich fragen ist erlaubt."]
+      - ["Meldet man eine neue Arbeit sofort beim Amt?", ja, "Wenn man von dort Geld bekommt."]
+      - ["Ruft man am Tag nach dem Gespräch fünfmal an?", nein, "Man wartet auf den Termin."]
+      - ["Ist jedes Gespräch auch eine Übung?", ja, "Beim nächsten Mal geht es besser."]
+  wort:
+    - - ["Ihr Termin ist um 9:30 Uhr. Sie möchten 10 Minuten vorher da sein. Um wie viel Uhr?", "9:20", "9.20 Uhr", "9:30 – 10 Minuten."]
+      - ["Ihr Termin ist um 12:00 Uhr. Sie möchten 10 Minuten vorher da sein. Um wie viel Uhr?", "11:50", "11.50 Uhr", "12:00 – 10 Minuten."]
+      - ["Ihr Termin ist um 14:45 Uhr. Sie möchten 10 Minuten vorher da sein. Um wie viel Uhr?", "14:35", "14.35 Uhr", "14:45 – 10 Minuten."]
+      - ["Ihr Termin ist um 8:15 Uhr. Sie möchten 10 Minuten vorher da sein. Um wie viel Uhr?", "8:05", "8.05 Uhr", "8:15 – 10 Minuten."]
+      - ["Ihr Termin ist um 16:00 Uhr. Sie möchten 10 Minuten vorher da sein. Um wie viel Uhr?", "15:50", "15.50 Uhr", "16:00 – 10 Minuten."]
+    - - ["Der Weg dauert 25 Minuten. Sie planen 30 Minuten Puffer. Wie viele Minuten brauchen Sie zusammen?", "55", "55 Minuten", "25 + 30."]
+      - ["Der Weg dauert 40 Minuten. Sie planen 30 Minuten Puffer. Wie viele Minuten brauchen Sie zusammen?", "70", "70 Minuten", "40 + 30."]
+      - ["Der Weg dauert 15 Minuten. Sie planen 30 Minuten Puffer. Wie viele Minuten brauchen Sie zusammen?", "45", "45 Minuten", "15 + 30."]
+      - ["Der Weg dauert 35 Minuten. Sie planen 30 Minuten Puffer. Wie viele Minuten brauchen Sie zusammen?", "65", "65 Minuten", "35 + 30."]
+      - ["Der Weg dauert 50 Minuten. Sie planen 30 Minuten Puffer. Wie viele Minuten brauchen Sie zusammen?", "80", "80 Minuten", "50 + 30."]
+    - - ["Sie möchten 16 Euro pro Stunde, bei 150 Stunden im Monat. Wie viel Euro brutto sind das?", "2.400", "2.400 Euro", "16 mal 150."]
+      - ["Sie möchten 18 Euro pro Stunde, bei 150 Stunden im Monat. Wie viel Euro brutto sind das?", "2.700", "2.700 Euro", "18 mal 150."]
+      - ["Sie möchten 20 Euro pro Stunde, bei 150 Stunden im Monat. Wie viel Euro brutto sind das?", "3.000", "3.000 Euro", "20 mal 150."]
+      - ["Sie möchten 15 Euro pro Stunde, bei 100 Stunden im Monat. Wie viel Euro brutto sind das?", "1.500", "1.500 Euro", "15 mal 100."]
+      - ["Sie möchten 17 Euro pro Stunde, bei 100 Stunden im Monat. Wie viel Euro brutto sind das?", "1.700", "1.700 Euro", "17 mal 100."]
+    - - ["STAR-Methode: „Im Mai war ich allein im Laden.“ Welcher Buchstabe ist das?", "S", "Situation", "Wo und wann war es?"]
+      - ["STAR-Methode: „Ich habe zuerst die Kasse gemacht.“ Welcher Buchstabe ist das?", "A", "Aktion", "Was habe ich gemacht?"]
+      - ["STAR-Methode: „Am Ende war alles fertig.“ Welcher Buchstabe ist das?", "R", "Resultat", "Wie ist es ausgegangen?"]
+      - ["STAR-Methode: „Ich sollte 80 Pakete packen.“ Welcher Buchstabe ist das?", "T", "Aufgabe, Task", "Was sollte ich tun?"]
+      - ["STAR-Methode: „Ich habe meinen Chef angerufen.“ Welcher Buchstabe ist das?", "A", "Aktion", "Was habe ich gemacht?"]
+    - - ["Die Absage kam am 10. Januar. Sie glauben, es war Diskriminierung. Die Frist sind 2 Monate. In welchem Monat endet sie?", "März", "im März", "Januar und 2 Monate."]
+      - ["Die Absage kam am 5. April. Sie glauben, es war Diskriminierung. Die Frist sind 2 Monate. In welchem Monat endet sie?", "Juni", "im Juni", "April und 2 Monate."]
+      - ["Die Absage kam am 20. August. Sie glauben, es war Diskriminierung. Die Frist sind 2 Monate. In welchem Monat endet sie?", "Oktober", "im Oktober", "August und 2 Monate."]
+      - ["Die Absage kam am 12. Februar. Sie glauben, es war Diskriminierung. Die Frist sind 2 Monate. In welchem Monat endet sie?", "April", "im April", "Februar und 2 Monate."]
+      - ["Die Absage kam am 3. September. Sie glauben, es war Diskriminierung. Die Frist sind 2 Monate. In welchem Monat endet sie?", "November", "im November", "September und 2 Monate."]

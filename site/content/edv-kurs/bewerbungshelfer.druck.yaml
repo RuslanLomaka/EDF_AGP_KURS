@@ -1,0 +1,183 @@
+# Worksheet and test of the lesson "Bewerbungen mit einem Doppelklick"; format: CLAUDE.md, "Worksheets and tests".
+blatt:
+  titel: "Der Roboter auf der Berghütte"
+  auftakt: "Roboter Blechbert macht genau, was Sie sagen – auch die Fehler. Helfen Sie ihm und finden Sie das **Lösungswort**."
+  wissen:
+    - ["Das Programm macht aus jeder offenen Stelle einen Brief.", ja]
+    - ["Die eigenen Daten trägt man nur einmal ein.", ja]
+    - ["Das Programm läuft auch auf dem Handy.", nein]
+    - ["Man kann das Programm direkt in der ZIP-Datei starten.", nein]
+    - ["Eigene Sätze schreibt man noch selbst.", ja]
+    - ["Fremde Programme aus einer E-Mail startet man sofort.", nein]
+    - ["Die Reihenfolge der Schritte ist egal.", nein]
+    - ["Fertige Briefe verändert das Programm nicht.", ja]
+  rechnen:
+    titel: "Rechnen Sie: Wie viele neue Briefe macht das Programm?"
+    beispiel: {person: mika, text: "In der Liste stehen 5 Stellen, 2 davon sind „beworben“. Neue Briefe: **3 Briefe**.", leiste: ["5 Stellen", "– 2 beworben", "=", "3 Briefe"]}
+    anleitung: "Nur bei „offen“ macht das Programm einen Brief. Suchen Sie Ihr Ergebnis und schreiben Sie den Buchstaben in das Kästchen."
+    plaetze:
+      - person: yaw
+        text: "Seine Liste hat **{}**. 3 sind „beworben“, der Rest ist „offen“. Neue Briefe: ____"
+        varianten:
+          - ["10 Stellen", "7 Briefe", "10 Briefe", "13 Briefe"]
+          - ["12 Stellen", "9 Briefe", "12 Briefe", "15 Briefe"]
+          - ["9 Stellen", "6 Briefe", "9 Briefe", "12 Briefe"]
+          - ["11 Stellen", "8 Briefe", "11 Briefe", "14 Briefe"]
+          - ["8 Stellen", "5 Briefe", "8 Briefe", "11 Briefe"]
+      - person: selin
+        text: "Sie schreibt für **{}** je 4 eigene Sätze. Das sind ____"
+        varianten:
+          - ["5 Briefe", "20 Sätze", "9 Sätze", "16 Sätze"]
+          - ["7 Briefe", "28 Sätze", "11 Sätze", "24 Sätze"]
+          - ["6 Briefe", "24 Sätze", "10 Sätze", "28 Sätze"]
+          - ["8 Briefe", "32 Sätze", "12 Sätze", "36 Sätze"]
+          - ["9 Briefe", "36 Sätze", "13 Sätze", "32 Sätze"]
+      - person: jens
+        text: "Von **{}** sind 2 eine „Absage“ und 1 eine „Einladung“. Noch „offen“: ____"
+        varianten:
+          - ["20 Stellen", "17 Stellen", "18 Stellen", "19 Stellen"]
+          - ["16 Stellen", "13 Stellen", "14 Stellen", "15 Stellen"]
+          - ["25 Stellen", "22 Stellen", "23 Stellen", "24 Stellen"]
+          - ["30 Stellen", "27 Stellen", "28 Stellen", "29 Stellen"]
+          - ["15 Stellen", "12 Stellen", "13 Stellen", "14 Stellen"]
+  wahl:
+    titel: "Starten oder nicht?"
+    anleitung: "Dürfen diese Leute das Programm starten? Kreuzen Sie an."
+    optionen: ["ja, starten", "zuerst fragen", "nicht starten"]
+    plaetze:
+      - person: truus
+        varianten:
+          - {text: "Eine fremde Person schickt ihr „gewinn.exe“ per E-Mail.", richtig: 2, warum: "Ungefragt per E-Mail: nicht öffnen."}
+          - {text: "Sie lädt am eigenen PC LibreOffice von der Seite des Herstellers.", richtig: 0, warum: "Sie kennt die Quelle."}
+          - {text: "Sie sitzt am PC in der Bibliothek und möchte ein Spiel installieren.", richtig: 1, warum: "Der PC gehört ihr nicht."}
+          - {text: "Ein Fenster im Internet ruft: „Ihr PC ist krank! Programm laden!“", richtig: 2, warum: "Sie hat es nicht gesucht."}
+          - {text: "Sie holt zu Hause den Bewerbungshelfer von der Kursseite.", richtig: 0, warum: "Sie kennt die Seite."}
+      - person: dragana
+        varianten:
+          - {text: "Am PC der Firma möchte sie ein neues Programm benutzen.", richtig: 1, warum: "In der Firma fragt man zuerst."}
+          - {text: "Eine unbekannte Nummer schickt ihr einen Link zu einem Programm.", richtig: 2, warum: "Sie kennt die Quelle nicht."}
+          - {text: "Sie lädt zu Hause ein Programm vom Hersteller ihres Druckers.", richtig: 0, warum: "Die Quelle ist bekannt."}
+          - {text: "Am Kurs-PC will sie ein eigenes Programm vom USB-Stick starten.", richtig: 1, warum: "Am Kurs-PC fragt man zuerst."}
+          - {text: "Im Chat schickt jemand „rechnung.exe“. Sie wartet auf keine Rechnung.", richtig: 2, warum: "Es kam ungefragt."}
+      - person: korbinian
+        varianten:
+          - {text: "Er hat am eigenen PC ein Programm vom Hersteller selbst gesucht.", richtig: 0, warum: "Dreimal Ja: starten."}
+          - {text: "Er will am Rathaus-PC etwas installieren.", richtig: 1, warum: "Der PC gehört ihm nicht."}
+          - {text: "Eine Werbung öffnet sich und startet einen Download.", richtig: 2, warum: "Er hat es nicht gesucht."}
+          - {text: "Er lädt am eigenen PC ein Programm von einer Stelle, die er kennt.", richtig: 0, warum: "Quelle bekannt, selbst gesucht."}
+          - {text: "Der Laptop gehört seiner Firma. Er möchte ein Programm für Musik.", richtig: 1, warum: "Zuerst die Firma fragen."}
+  suche:
+    - ["Dort landet die ZIP-Datei.", vorbereitung, DOWNLOADS]
+    - ["Alle Dateien müssen in einem … bleiben.", vorbereitung, ORDNER]
+    - ["Mit der rechten Maustaste: Alle …", vorbereitung, EXTRAHIEREN]
+    - ["Diese Farbe haben die Felder auf „Meine Daten“. (gelbe …)", meine-daten, GELBEN]
+    - ["Am Kurs-PC schreibt man keine echten Daten, sondern …", meine-daten, BEISPIELDATEN]
+    - ["Der Name für ungefährliche Übungen: Max …", meine-daten, MUSTERMANN]
+    - ["Bei diesem Status macht das Programm einen Brief.", stellen, OFFEN]
+    - ["Nicht nur „Absage“: Die Firma sagt Ja. Das ist eine …", stellen, ZUSAGE]
+    - ["Die Liste hilft beim Amt, zum Beispiel beim …", stellen, JOBCENTER]
+    - ["Wer warnt vor dem kleinen Programm?", programm, WINDOWS]
+    - ["Man vertraut ihr, oder man startet nicht.", programm, QUELLE]
+    - ["Ein kleines Programm hat keine digitale …", programm, UNTERSCHRIFT]
+    - ["Was schreibt man selbst? 3 bis 5 eigene …", fertig, SÄTZE]
+    - ["So heißt die gelbe Farbe auch: ein Stift", fertig, MARKER]
+  woerter: [MATRATZEN, INTERESSE, RICHTIGEN, WERKSTATT, SPEICHERN]
+  spiel: "Blechbert und die letzte Seilbahn"
+  spickzettel:
+    - ["1. entpacken, 2. eintragen, 3. …", "speichern", ""]
+    - ["4. Excel …", "schließen", ""]
+    - ["5. …", "Doppelklick", ""]
+    - ["Eigene Sätze pro Brief:", "3 bis 5", "Sätze"]
+    - ["Status für einen neuen Brief:", "offen", ""]
+raetsel:
+  - ["Weiß und kalt, im Winter", SCHNEE]
+  - ["Er ist sehr hoch.", BERG]
+  - ["Warm und flüssig, man isst sie mit dem Löffel.", SUPPE]
+  - ["Man fährt damit den Berg hinauf.", SEILBAHN]
+  - ["Man trägt sie an den Händen.", HANDSCHUHE]
+  - ["Das Kind rutscht damit im Schnee.", SCHLITTEN]
+  - ["Sie wächst in der Erde. Man macht Pommes daraus.", KARTOFFEL]
+  - ["Man macht ihn an, dann wird es warm.", OFEN]
+  - ["Sie strickt daraus einen Schal.", WOLLE]
+  - ["Zwischen zwei Bergen", TAL]
+  - ["Der Vater vom Vater", OPA]
+  - ["Es hat zwei Räder.", FAHRRAD]
+test:
+  abc:
+    - - ["Was macht das Programm aus einer Excel-Liste?", "Anschreiben", "Zeugnisse", "Fotos für die Bewerbung", "Für jede offene Stelle einen Brief."]
+      - ["Der Roboter bekommt zwei Schritte in falscher Reihenfolge. Was passiert?", "Er macht sie falsch herum.", "Er denkt selbst nach und fragt.", "Er macht es trotzdem richtig, er ist klug.", "Ein Computer macht genau, was man sagt."]
+      - ["Wie viele Dateien macht das Programm für 6 offene Stellen?", "sechs", "eine", "zwölf, immer zwei pro Firma", "Eine Datei pro Firma."]
+      - ["Welcher Teil vom Brief ist noch nicht fertig?", "die eigenen Sätze", "das Datum", "die Adresse der Firma im Briefkopf", "Den Rest macht das Programm."]
+      - ["Wo läuft das Programm?", "auf einem Windows-PC", "auf jedem Handy", "nur im Internet mit einem Konto", "Nicht auf Handy oder Mac."]
+    - - ["Man hat die ZIP-Datei geladen. Was kommt zuerst?", "entpacken", "drucken", "das Programm in der ZIP-Datei starten", "Dann arbeitet man im neuen Ordner."]
+      - ["Lars legt das Programm auf den Desktop und lässt die Liste im Ordner. Was passiert?", "Das Programm findet die Liste nicht.", "Es geht schneller.", "Die Liste wird automatisch geschickt.", "Alles muss zusammen bleiben."]
+      - ["Wohin schreibt man Name und Telefon?", "auf das Blatt „Meine Daten“", "in jede Zeile der Liste", "in den Namen vom Ordner auf dem PC", "Nur einmal, in die Felder dort."]
+      - ["Sie sitzen am Kurs-PC. Welche Adresse schreiben Sie?", "eine erfundene", "meine echte", "die von meiner besten Freundin", "Andere benutzen den PC auch."]
+      - ["Die Liste ist fertig. Was machen Sie vor dem Doppelklick?", "speichern und Excel schließen", "alle Briefe löschen", "Excel offen lassen und schnell klicken", "Sonst fehlen die neuen Daten."]
+    - - ["In einer Zeile steht „Absage“. Was macht das Programm?", "keinen Brief", "einen traurigen Brief", "zwei Briefe an dieselbe Firma", "Nur bei „offen“ kommt ein Brief."]
+      - ["Sie haben den Brief heute abgeschickt. Was ändern Sie in der Liste?", "den Status", "die Adresse", "den Namen der Firma in der Zeile", "Jetzt steht dort „beworben“."]
+      - ["Sie finden eine neue Stelle. Was tun Sie?", "eine neue Zeile schreiben", "die ganze Liste löschen", "ein neues Programm im Internet suchen", "Eine Zeile, eine Firma."]
+      - ["Die Zelle für den Status ist leer. Was macht das Programm?", "einen Brief", "nichts", "eine Warnung an die Firma schicken", "Leer ist wie „offen“."]
+      - ["In der Anzeige steht kein Name. Was schreiben Sie bei „Anrede“?", "nichts", "„Chef“", "„Frau“, das passt am häufigsten", "Dann heißt es: Damen und Herren."]
+    - - ["Ein blaues Fenster warnt vor dem Programm von der Kursseite. Was klicken Sie?", "Weitere Informationen", "Computer verkaufen", "gar nichts mehr, der PC ist kaputt", "Danach: Trotzdem ausführen."]
+      - ["Warum warnt Windows vor kleinen Programmen?", "Es kennt sie nicht.", "Sie sind immer böse.", "Windows will mehr Geld für sie haben.", "Darum fragt es lieber nach."]
+      - ["Wann dürfen Sie „Trotzdem ausführen“ klicken?", "wenn ich der Quelle vertraue", "immer", "wenn das Bild vom Programm schön ist", "Sonst ist es gefährlich."]
+      - ["Wohin schickt der Bewerbungshelfer Ihre Daten?", "nirgendwohin", "an die Firmen", "an das Jobcenter in Ihrer Stadt", "Er arbeitet nur auf Ihrem PC."]
+      - ["Welche Frage stellen Sie vor einem fremden Programm?", "„Woher kommt es?“", "„Ist es bunt?“", "„Wie viele Buchstaben hat der Name?“", "Und: Habe ich es selbst gesucht?"]
+    - - ["Ein Teil vom Brief ist mit Farbe markiert. Was heißt das?", "Hier schreibe ich selbst.", "Der Drucker ist leer.", "Die Firma hat das schon gelesen.", "3 bis 5 eigene Sätze."]
+      - ["Was prüfen Sie im fertigen Brief?", "Name, Firma und Anrede", "nur das Datum", "wie viele Kommas er insgesamt hat", "Fehler in der Liste sind auch im Brief."]
+      - ["Welcher Satz gehört in den markierten Teil?", "„Ich habe drei Jahre im Lager gearbeitet.“", "„Hier Text einfügen.“", "„Mit freundlichen Grüßen, Muster Logistik GmbH“", "Er sagt, was Sie können."]
+      - ["Der Brief soll per E-Mail weg. Was machen Sie?", "als PDF speichern", "nichts ändern", "ein Foto vom Bildschirm machen", "Ein PDF sieht überall gleich aus."]
+      - ["Sie haben eigene Sätze geschrieben und starten das Programm noch einmal. Was passiert mit dem Brief?", "Er bleibt, wie er ist.", "Er wird gelöscht.", "Die eigenen Sätze sind danach weg.", "Fertige Briefe verändert es nie."]
+    - - ["Wobei hilft die Liste im Jobcenter?", "als Nachweis", "als Ausweis", "als Antrag auf mehr Urlaub", "Man sieht, wo und wann man sich beworben hat."]
+      - ["In der Vorlage steht [Firma] in Klammern. Was machen Sie damit?", "stehen lassen", "löschen", "eine Firma mit der Hand eintragen", "Dort setzt das Programm den Namen ein."]
+      - ["Was schreiben Sie bei „Beworben_am“?", "das Datum", "den Ort", "den Namen der Ansprechperson", "So weiß man später, wann es war."]
+      - ["Der Dateiname nennt Sie, die Firma und …?", "die Stelle", "das Wetter", "das Gehalt für den ersten Monat", "So findet man den Brief schnell."]
+      - ["Ein Freund hat kein Word. Was kann er benutzen?", "LibreOffice", "nur Papier", "den Taschenrechner am Computer", "Es ist kostenlos."]
+  janein:
+    - - ["Muss man für jede Firma den eigenen Namen neu tippen?", nein, "Er steht einmal auf „Meine Daten“."]
+      - ["Kann ein Computer Fehler machen, weil der Mensch sie sagt?", ja, "Er macht genau, was man sagt."]
+      - ["Soll man das Programm bei offener Excel-Liste starten?", nein, "Zuerst speichern und schließen."]
+      - ["Muss man die Datei zuerst entpacken?", ja, "Sonst findet das Programm nichts."]
+      - ["Braucht man für den Bewerbungshelfer viele Klicks in Word?", nein, "Ein Doppelklick reicht."]
+    - - ["Status „Einladung“: Kommt ein neuer Brief?", nein, "Nur bei „offen“."]
+      - ["Stehen zwei Firmen in einer Zeile richtig?", nein, "Eine Zeile, eine Firma."]
+      - ["Darf man die Beispiel-Firmen überschreiben?", ja, "Dort stehen dann Ihre Stellen."]
+      - ["Soll man prüfen, ob eine Stelle echt ist?", ja, "Es gibt falsche Angebote."]
+      - ["Kann man in der Liste auch eine Zusage eintragen?", ja, "Dafür gibt es den Status."]
+    - - ["Ist es gut, dass Windows bei fremden Programmen warnt?", ja, "So denkt man noch einmal nach."]
+      - ["Sehen gefährliche Programme immer böse aus?", nein, "Am Anfang sehen sie oft harmlos aus."]
+      - ["Lädt man Programme am besten beim Hersteller?", ja, "Diese Quelle ist bekannt."]
+      - ["Darf man am Firmen-PC alles installieren?", nein, "Man fragt zuerst."]
+      - ["Drei Fragen, einmal Nein: Startet man das Programm?", nein, "Einmal Nein reicht zum Stoppen."]
+    - - ["Schickt man den Brief mit der Markierung an die Firma?", nein, "Man nimmt sie vorher weg."]
+      - ["Darf man den ersten Satz der Vorlage in Word ändern?", ja, "Nur die Klammern müssen bleiben."]
+      - ["Reicht jedem Jobcenter immer die Liste?", nein, "Fragen Sie dort nach."]
+      - ["Öffnet sich am Ende ein Ordner mit den Briefen?", ja, "Er heißt „Bewerbungen“."]
+      - ["Soll man seine echten Daten am Kurs-PC am Ende löschen?", ja, "Andere benutzen den PC auch."]
+  wort:
+    - - ["In der Liste sind 14 Stellen. 5 sind „beworben“, der Rest „offen“. Wie viele neue Briefe kommen?", "9", "9 Briefe", "14 – 5."]
+      - ["In der Liste sind 18 Stellen. 7 sind „beworben“, der Rest „offen“. Wie viele neue Briefe kommen?", "11", "11 Briefe", "18 – 7."]
+      - ["In der Liste sind 20 Stellen. 12 sind „beworben“, der Rest „offen“. Wie viele neue Briefe kommen?", "8", "8 Briefe", "20 – 12."]
+      - ["In der Liste sind 13 Stellen. 6 sind „beworben“, der Rest „offen“. Wie viele neue Briefe kommen?", "7", "7 Briefe", "13 – 6."]
+      - ["In der Liste sind 25 Stellen. 9 sind „beworben“, der Rest „offen“. Wie viele neue Briefe kommen?", "16", "16 Briefe", "25 – 9."]
+    - - ["Sie schreiben 5 eigene Sätze pro Brief, für 4 Briefe. Wie viele Sätze sind das?", "20", "20 Sätze", "5 mal 4."]
+      - ["Sie schreiben 3 eigene Sätze pro Brief, für 5 Briefe. Wie viele Sätze sind das?", "15", "15 Sätze", "3 mal 5."]
+      - ["Sie schreiben 4 eigene Sätze pro Brief, für 6 Briefe. Wie viele Sätze sind das?", "24", "24 Sätze", "4 mal 6."]
+      - ["Sie schreiben 5 eigene Sätze pro Brief, für 7 Briefe. Wie viele Sätze sind das?", "35", "35 Sätze", "5 mal 7."]
+      - ["Sie schreiben 3 eigene Sätze pro Brief, für 9 Briefe. Wie viele Sätze sind das?", "27", "27 Sätze", "3 mal 9."]
+    - - ["Im Ordner sind schon 6 Briefe. Sie tragen 2 neue Stellen ein. Wie viele Briefe sind es danach?", "8", "8 Briefe", "6 + 2."]
+      - ["Im Ordner sind schon 10 Briefe. Sie tragen 3 neue Stellen ein. Wie viele Briefe sind es danach?", "13", "13 Briefe", "10 + 3."]
+      - ["Im Ordner sind schon 7 Briefe. Sie tragen 5 neue Stellen ein. Wie viele Briefe sind es danach?", "12", "12 Briefe", "7 + 5."]
+      - ["Im Ordner sind schon 15 Briefe. Sie tragen 4 neue Stellen ein. Wie viele Briefe sind es danach?", "19", "19 Briefe", "15 + 4."]
+      - ["Im Ordner sind schon 11 Briefe. Sie tragen 6 neue Stellen ein. Wie viele Briefe sind es danach?", "17", "17 Briefe", "11 + 6."]
+    - - ["Welche Farbe markiert im Brief den Teil, den Sie selbst schreiben?", "Gelb", "—", "Die Farbe nimmt man am Ende weg."]
+      - ["Welche Taste drückt man zusammen mit S zum Speichern?", "Strg", "Steuerung, Ctrl", "Strg + S."]
+      - ["Man klickt zweimal schnell. Wie heißt das?", "Doppelklick", "der Doppelklick", "So startet man ein Programm."]
+      - ["Welcher Teil einer Tabelle geht von oben nach unten?", "Spalte", "die Spalte", "Das andere heißt Zeile."]
+      - ["Die Zahl vor dem Ort in einer Adresse heißt kurz … (3 Buchstaben)", "PLZ", "Postleitzahl", "Sie hat fünf Ziffern."]
+    - - ["Die Seilbahn fährt um 16:00 Uhr. Jetzt ist es 15:20 Uhr. Wie viele Minuten haben Sie noch?", "40", "40 Minuten", "Von 15:20 bis 16:00."]
+      - ["Die Seilbahn fährt um 16:00 Uhr. Jetzt ist es 15:05 Uhr. Wie viele Minuten haben Sie noch?", "55", "55 Minuten", "Von 15:05 bis 16:00."]
+      - ["Die Seilbahn fährt um 16:00 Uhr. Jetzt ist es 15:35 Uhr. Wie viele Minuten haben Sie noch?", "25", "25 Minuten", "Von 15:35 bis 16:00."]
+      - ["Die Seilbahn fährt um 16:00 Uhr. Jetzt ist es 14:30 Uhr. Wie viele Minuten haben Sie noch?", "90", "90 Minuten", "Von 14:30 bis 16:00."]
+      - ["Die Seilbahn fährt um 16:00 Uhr. Jetzt ist es 15:50 Uhr. Wie viele Minuten haben Sie noch?", "10", "10 Minuten", "Von 15:50 bis 16:00."]

@@ -1,0 +1,186 @@
+# Worksheet and test of the lesson "Mutterschutz und Elternzeit"; format: CLAUDE.md, "Worksheets and tests".
+# Check in autumn 2027: the rules for Elterngeld may change for births from 1 November 2027 (see the lesson).
+blatt:
+  titel: "Flughafen Storchennest"
+  auftakt: "Die Störche fliegen Papiere für Familien. Helfen Sie am Flughafen und finden Sie das **Lösungswort**."
+  wissen:
+    - ["Mutterschutz gibt es auch im Minijob.", ja]
+    - ["Auch Väter dürfen Elternzeit nehmen.", ja]
+    - ["In der Elternzeit zahlt die Firma den Lohn weiter.", nein]
+    - ["Elterngeld kommt ohne Antrag von allein.", nein]
+    - ["Schwangere haben einen besonderen Schutz vor Kündigung.", ja]
+    - ["Eine Schwangere darf nachts allein im Lager arbeiten.", nein]
+    - ["Nach der Elternzeit darf man in die Firma zurück.", ja]
+    - ["Der Chef muss zur Elternzeit zuerst Ja sagen.", nein]
+  rechnen:
+    titel: "Rechnen Sie: Wie viel Geld?"
+    beispiel: {person: nadja, text: "Netto 60 Euro am Tag. Die Krankenkasse zahlt 13 Euro, die Firma den Rest: **47 Euro**.", leiste: ["60 Euro", "– 13 Euro", "=", "47 Euro"]}
+    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    plaetze:
+      - person: philippa
+        text: "Mutterschutz: Sie hatte netto **{}** am Tag. 13 Euro zahlt die Kasse. Die Firma zahlt ____"
+        varianten:
+          - ["50 Euro", "37 Euro", "63 Euro", "50 Euro"]
+          - ["55 Euro", "42 Euro", "68 Euro", "55 Euro"]
+          - ["70 Euro", "57 Euro", "83 Euro", "70 Euro"]
+          - ["65 Euro", "52 Euro", "78 Euro", "65 Euro"]
+          - ["48 Euro", "35 Euro", "61 Euro", "48 Euro"]
+      - person: mei
+        text: "Elterngeld: Eine Mutter hatte netto **{}** im Monat. 65 Prozent davon sind ____"
+        tipp: "Tipp: 1.000 Euro netto = 650 Euro Elterngeld."
+        varianten:
+          - ["2.000 Euro", "1.300 Euro", "2.000 Euro", "650 Euro"]
+          - ["1.400 Euro", "910 Euro", "1.400 Euro", "490 Euro"]
+          - ["1.600 Euro", "1.040 Euro", "1.600 Euro", "560 Euro"]
+          - ["1.800 Euro", "1.170 Euro", "1.800 Euro", "630 Euro"]
+          - ["2.200 Euro", "1.430 Euro", "2.200 Euro", "770 Euro"]
+      - person: leni
+        text: "Eine Frau trägt Kisten mit **{}**. Erlaubt sind regelmäßig höchstens 5 Kilo. Zu viel sind ____"
+        varianten:
+          - ["12 Kilo", "7 Kilo", "17 Kilo", "5 Kilo"]
+          - ["8 Kilo", "3 Kilo", "13 Kilo", "5 Kilo"]
+          - ["15 Kilo", "10 Kilo", "20 Kilo", "5 Kilo"]
+          - ["11 Kilo", "6 Kilo", "16 Kilo", "5 Kilo"]
+          - ["9 Kilo", "4 Kilo", "14 Kilo", "5 Kilo"]
+  wahl:
+    titel: "Wer ist zuständig?"
+    anleitung: "Wohin geht das Papier? Kreuzen Sie an."
+    optionen: ["Firma", "Krankenkasse", "Elterngeldstelle"]
+    plaetze:
+      - person: bengt
+        varianten:
+          - {text: "Er möchte Elternzeit anmelden.", richtig: 0, warum: "Elternzeit meldet man in der Firma an."}
+          - {text: "Er beantragt Elterngeld.", richtig: 2, warum: "Dafür gibt es ein eigenes Amt."}
+          - {text: "Seine Frau beantragt Mutterschaftsgeld.", richtig: 1, warum: "Dieses Geld zahlt die Krankenkasse."}
+          - {text: "Er möchte in der Elternzeit 20 Stunden arbeiten.", richtig: 0, warum: "Das bespricht man mit der Firma."}
+          - {text: "Er fragt: Wie viele Monate Elterngeld bekomme ich?", richtig: 2, warum: "Dort kennt man die Regeln für das Elterngeld."}
+      - person: obermoser
+        varianten:
+          - {text: "Eine Kollegin ist versichert und möchte Mutterschaftsgeld.", richtig: 1, warum: "Dieses Geld zahlt die Krankenkasse."}
+          - {text: "Eine Kollegin sagt, dass sie schwanger ist.", richtig: 0, warum: "Dann beginnt der Schutz bei der Arbeit."}
+          - {text: "Ein Vater beantragt ElterngeldPlus.", richtig: 2, warum: "Es ist auch Elterngeld."}
+          - {text: "Wer zahlt bis zu 13 Euro am Tag im Mutterschutz?", richtig: 1, warum: "Das ist das Mutterschaftsgeld."}
+          - {text: "Eine Kollegin meldet ihre Rückkehr an den alten Arbeitsplatz.", richtig: 0, warum: "Die Firma plant ihre Arbeit."}
+      - person: kieran
+        varianten:
+          - {text: "Seine Schwester beantragt Geld für die Monate zu Hause.", richtig: 2, warum: "Das ist das Elterngeld."}
+          - {text: "Eine angestellte Frau möchte die 13 Euro am Tag.", richtig: 1, warum: "Das ist das Mutterschaftsgeld."}
+          - {text: "Eine Kollegin braucht jetzt eine Arbeit ohne schweres Heben.", richtig: 0, warum: "Die Firma ändert den Arbeitsplatz."}
+          - {text: "Das Baby ist da. Wer zahlt 65 Prozent vom Netto?", richtig: 2, warum: "Das ist das Elterngeld vom Staat."}
+          - {text: "Die Bescheinigung für das Mutterschaftsgeld ist fertig.", richtig: 1, warum: "Damit beantragt man das Geld."}
+  suche:
+    - ["Welcher Vogel bringt in der Geschichte die Babys?", gesetze, STORCH]
+    - ["Mutterschutz gibt es auch in der …", gesetze, PROBEZEIT]
+    - ["Arbeit mit Zeitdruck nach Stückzahl", sicher-arbeiten, AKKORD]
+    - ["Lohn, wenn man wegen der Schwangerschaft nicht arbeiten darf", sicher-arbeiten, MUTTERSCHUTZLOHN]
+    - ["Von 20 bis 6 Uhr ist Arbeit verboten: in der …", sicher-arbeiten, NACHT]
+    - ["Sie hilft Frauen vor und bei der Geburt.", mutterschutz, HEBAMME]
+    - ["Die Wochen vor und nach der Geburt heißen …", mutterschutz, SCHUTZFRIST]
+    - ["Den Rest zum Netto zahlt die Firma: ein …", mutterschutz, ZUSCHUSS]
+    - ["Zwei Babys auf einmal: Bei … ist die Zeit länger.", mutterschutz, ZWILLINGEN]
+    - ["Eine E-Mail reicht. Das Gesetz sagt: …", elternzeit, TEXTFORM]
+    - ["Das Arbeitsverhältnis macht Pause. Es …", elternzeit, RUHT]
+    - ["Elterngeld ist eine … vom Staat.", elterngeld, LEISTUNG]
+    - ["Zwei Monate mehr, wenn beide mitmachen", elterngeld, PARTNERMONATE]
+    - ["Der neue Platz ist nicht schlechter bezahlt. Er ist …", nach-der-elternzeit, GLEICHWERTIG]
+    - ["Dort trägt man die Termine ein.", fristen, KALENDER]
+  woerter: [PARTNERIN, SCHREIBEN, NACHRICHT, OBERMOSER, PROPELLER]
+  spiel: "Flughafen Storchennest"
+  spickzettel:
+    - ["Mutterschutz vor der Geburt:", 6, "Wochen"]
+    - ["Mutterschutz nach der Geburt:", 8, "Wochen"]
+    - ["Elternzeit anmelden:", 7, "Wochen vorher"]
+    - ["Elterngeld beantragen in den ersten", 3, "Monaten"]
+    - ["Elternzeit pro Kind bis zu", 3, "Jahre"]
+raetsel:
+  - ["Es fliegt mit vielen Menschen.", FLUGZEUG]
+  - ["Er steuert das Flugzeug.", PILOT]
+  - ["Man packt ihn vor der Reise.", KOFFER]
+  - ["Es ist klein und schläft viel.", BABY]
+  - ["Das Baby trinkt daraus.", FLASCHE]
+  - ["Das Baby trägt sie, man wechselt sie oft.", WINDEL]
+  - ["Der Vogel baut es im Baum.", NEST]
+  - ["Er weht. Flugzeuge brauchen ihn.", WIND]
+  - ["Weiß, man trinkt sie.", MILCH]
+  - ["Der Vater vom Vater", OPA]
+  - ["Weiß und grau am Himmel", WOLKE]
+  - ["Der Vogel fliegt damit.", FLÜGEL]
+test:
+  abc:
+    - - ["Für wen ist der Mutterschutz?", "für die Mutter", "für beide Eltern", "für die ganze Familie mit den Großeltern", "Er schützt sie und das Baby."]
+      - ["Für wen ist die Elternzeit?", "für beide Eltern", "nur für die Mutter", "nur für Eltern, die verheiratet sind", "Jeder Elternteil für sich."]
+      - ["Mina ist angestellt, in der Probezeit und schwanger. Was gilt?", "Sie hat Mutterschutz.", "Sie hat keinen.", "Sie bekommt ihn erst nach zwei Jahren.", "Er gilt vom ersten Tag an."]
+      - ["Ein Vertrag endet am 30. Juni. Die Frau ist schwanger. Was passiert?", "Er endet trotzdem.", "Er gilt für immer.", "Er wird um drei Jahre länger.", "Mutterschutz verlängert ihn nicht."]
+      - ["Was ist ein Ziel der beiden Gesetze?", "Eltern kommen in den Job zurück.", "Alle bekommen mehr Urlaub.", "Mütter sollen nach der Geburt schneller arbeiten.", "Und Gesundheit und Geld sind sicher."]
+    - - ["Wann sagen Sie der Firma, dass Sie schwanger sind?", "früh", "nach der Geburt", "erst wenn der Chef danach fragt", "Dann beginnt der Schutz."]
+      - ["Eine Pflegerin ist schwanger und hebt Patienten. Was macht die Firma zuerst?", "den Arbeitsplatz ändern", "kündigen", "sie ohne Lohn nach Hause schicken", "Sie braucht sichere Arbeit."]
+      - ["Es gibt keine sichere Arbeit für eine Schwangere. Was ist mit dem Lohn?", "Sie bekommt ihn weiter.", "Er fällt weg.", "Sie bekommt ihn erst nach der Elternzeit.", "Das ist Mutterschutzlohn."]
+      - ["Eine Schwangere hat einen Termin beim Arzt, er geht nur am Vormittag. Was gilt?", "Sie darf gehen, mit Lohn.", "Sie nimmt Urlaub.", "Sie muss den Arzt am Sonntag treffen.", "Die Firma stellt sie frei."]
+      - ["Was ist für eine Schwangere verboten?", "Fließband mit Zeitdruck", "am Computer schreiben", "mit Kunden am Telefon sprechen", "Auch Nachtarbeit und gefährliche Stoffe."]
+    - - ["Vor der Geburt, im Mutterschutz: Darf die Frau arbeiten?", "nur wenn sie es will", "nein, nie", "ja, sie muss bis zum letzten Tag", "Sie kann ihre Meinung ändern."]
+      - ["Zwei Wochen nach der Geburt möchte Lara arbeiten. Darf sie?", "nein", "ja, wenn sie will", "ja, aber nur am Vormittag", "Das ist ein Beschäftigungsverbot."]
+      - ["Wie viel Geld hat die Frau im Mutterschutz?", "so viel netto wie vorher", "nichts", "die Hälfte vom letzten Lohn", "Von Kasse und Firma zusammen."]
+      - ["Das Kind kommt fünf Tage zu früh. Was ist mit diesen Tagen?", "Sie kommen nach der Geburt dazu.", "Sie sind weg.", "Die Frau muss sie später nacharbeiten.", "Die Zeit wird nicht kürzer."]
+      - ["Eine Frau bekommt Zwillinge. Was ist anders?", "Der Mutterschutz ist länger.", "Es gibt keinen.", "Die Firma muss zwei Kinderbetten kaufen.", "Nach der Geburt sind es mehr Wochen."]
+    - - ["Eine Firma kündigt. Zwei Tage später sagt die Frau, dass sie schwanger ist. Was gilt?", "Sie ist trotzdem geschützt.", "Zu spät.", "Sie bekommt nur ein gutes Zeugnis.", "Sie hat dafür kurz Zeit."]
+      - ["Trotz Schwangerschaft kommt eine Kündigung. Was tun Sie?", "schnell Hilfe holen", "warten", "sie unterschreiben und nichts sagen", "Eine Klage hat eine kurze Frist."]
+      - ["Wer muss Ja sagen, wenn eine Firma einer Schwangeren kündigen will?", "eine Behörde", "die Kollegen", "der Arzt der Familie", "Nur in seltenen Ausnahmen."]
+      - ["Kasia sagt der Firma nichts von der Schwangerschaft. Was ist das Problem?", "Die Firma kann sie nicht schützen.", "Sie bekommt eine Strafe.", "Das Kind bekommt keinen deutschen Pass.", "Die Firma muss es wissen."]
+      - ["Die Elternzeit ist zu Ende. Was ist mit dem besonderen Schutz vor Kündigung?", "Er endet auch.", "Er gilt für immer.", "Er gilt, bis das Kind 18 ist.", "Danach gelten die normalen Regeln."]
+    - - ["Was passiert mit dem Arbeitsvertrag in der Elternzeit?", "Er bleibt.", "Er endet.", "Man muss ihn jeden Monat neu unterschreiben.", "Die Arbeit macht nur Pause."]
+      - ["Wie meldet man die Elternzeit an?", "mit Brief oder E-Mail", "mit einem Anruf", "man bleibt einfach zu Hause", "Das Gesetz sagt: Textform."]
+      - ["Der Chef sagt zur Elternzeit: „Nein, das passt nicht.“ Was gilt?", "Ich habe ein Recht darauf.", "Er hat recht.", "Ich muss eine Vertretung suchen und bezahlen.", "Er muss nicht zustimmen."]
+      - ["Beide Eltern möchten zur selben Zeit zu Hause sein. Geht das?", "ja", "nein", "nur wenn sie in derselben Firma arbeiten", "Jeder hat sein eigenes Recht."]
+      - ["Was sollen Sie von der Firma nach der Anmeldung bekommen?", "eine Bestätigung", "ein Geschenk", "eine Liste mit Namen für das Kind", "Heben Sie sie gut auf."]
+    - - ["Wer zahlt das Elterngeld?", "der Staat", "die Firma", "die Großeltern vom Kind", "Man beantragt es."]
+      - ["Sie stellen den Antrag auf Elterngeld sehr spät. Was passiert?", "Geld geht verloren.", "Nichts.", "Sie bekommen als Ausgleich das Doppelte.", "Es gibt nur kurze Zeit Geld zurück."]
+      - ["Sie möchten in der Elternzeit etwas arbeiten. Was passt?", "ElterngeldPlus", "Nachtarbeit im Akkord", "Vollzeit mit 40 Stunden und Elterngeld", "Weniger pro Monat, dafür länger."]
+      - ["Nach der Elternzeit soll Ines 400 Euro weniger verdienen. Ist das in Ordnung?", "nein", "ja", "ja, weil sie lange nicht da war", "Der Platz muss gleichwertig sein."]
+      - ["Nach der Elternzeit: gleicher Lohn, andere Filiale. Was gilt?", "Das kann erlaubt sein.", "Es ist immer verboten.", "Die Firma muss ihr dafür ein Auto kaufen.", "Gleichwertig heißt nicht: genau derselbe Platz."]
+  janein:
+    - - ["Gibt es Mutterschutz nur mit deutschem Pass?", nein, "Der Pass spielt keine Rolle."]
+      - ["Gilt der Mutterschutz auch in der Ausbildung?", ja, "Für alle angestellten Frauen."]
+      - ["Kann ein Vater in den Mutterschutz gehen?", nein, "Er kann Elternzeit nehmen."]
+      - ["Gibt es bezahlte Pausen zum Stillen?", ja, "Im ersten Jahr."]
+      - ["Muss eine Schwangere mit Gift arbeiten, wenn der Chef es will?", nein, "Das ist verboten."]
+    - - ["Muss man das Mutterschaftsgeld beantragen?", ja, "Bei der Krankenkasse."]
+      - ["Zahlt die Krankenkasse im Mutterschutz allein das ganze Netto?", nein, "Den Rest zahlt die Firma."]
+      - ["Schreibt die Ärztin den Geburtstermin in eine Bescheinigung?", ja, "Auch die Hebamme kann das."]
+      - ["Bekommt eine Frau im Minijob im Mutterschutz gar kein Geld?", nein, "Es gibt auch dafür Geld."]
+      - ["Darf die Frau vor der Geburt ihre Meinung ändern und doch zu Hause bleiben?", ja, "Jederzeit."]
+    - - ["Bekommt man in der Elternzeit Lohn von der Firma?", nein, "Dafür gibt es Elterngeld."]
+      - ["Darf man Elternzeit auch nehmen, wenn das Kind schon 5 Jahre alt ist?", ja, "Bis das Kind 8 Jahre alt ist."]
+      - ["Darf man in der Elternzeit 40 Stunden pro Woche arbeiten?", nein, "Höchstens 32 Stunden."]
+      - ["Kann man einen Teil der Elternzeit für später aufheben?", ja, "Bis zu 24 Monate."]
+      - ["Bekommt nur ein Elternteil Elternzeit?", nein, "Beide haben ein Recht darauf."]
+    - - ["Reicht die Anmeldung der Elternzeit auch für das Elterngeld?", nein, "Das sind zwei verschiedene Dinge."]
+      - ["Gibt es Elterngeld auch, wenn man vorher nicht gearbeitet hat?", ja, "Dann gibt es den kleinsten Betrag."]
+      - ["Hat man nach der Elternzeit ein Recht auf eine höhere Stelle?", nein, "Auf eine gleichwertige."]
+      - ["Kann der Betriebsrat bei Fragen zur Elternzeit helfen?", ja, "Wenn es einen gibt."]
+      - ["Bekommen beide Eltern zusammen meistens nur 2 Monate Elterngeld?", nein, "Es sind 12, mit Partnermonaten 14."]
+  wort:
+    - - ["Netto 58 Euro am Tag, die Kasse zahlt 13 Euro. Wie viel Euro zahlt die Firma?", "45", "45 Euro", "58 – 13."]
+      - ["Netto 62 Euro am Tag, die Kasse zahlt 13 Euro. Wie viel Euro zahlt die Firma?", "49", "49 Euro", "62 – 13."]
+      - ["Netto 75 Euro am Tag, die Kasse zahlt 13 Euro. Wie viel Euro zahlt die Firma?", "62", "62 Euro", "75 – 13."]
+      - ["Netto 53 Euro am Tag, die Kasse zahlt 13 Euro. Wie viel Euro zahlt die Firma?", "40", "40 Euro", "53 – 13."]
+      - ["Netto 68 Euro am Tag, die Kasse zahlt 13 Euro. Wie viel Euro zahlt die Firma?", "55", "55 Euro", "68 – 13."]
+    - - ["6 Wochen vor und 8 Wochen nach der Geburt: Wie viele Wochen sind das?", "14", "14 Wochen", "6 + 8."]
+      - ["Zwillinge: 6 Wochen vor und 12 Wochen nach der Geburt. Wie viele Wochen sind das?", "18", "18 Wochen", "6 + 12."]
+      - ["Die Elternzeit beginnt in 20 Wochen. Anmelden muss man 7 Wochen vorher. In wie vielen Wochen spätestens?", "13", "13 Wochen", "20 – 7."]
+      - ["Die Elternzeit beginnt in 16 Wochen. Anmelden muss man 7 Wochen vorher. In wie vielen Wochen spätestens?", "9", "9 Wochen", "16 – 7."]
+      - ["Die Elternzeit beginnt in 22 Wochen. Anmelden muss man 7 Wochen vorher. In wie vielen Wochen spätestens?", "15", "15 Wochen", "22 – 7."]
+    - - ["Pro Kind gibt es 36 Monate Elternzeit. 10 sind genommen. Wie viele Monate bleiben?", "26", "26 Monate", "36 – 10."]
+      - ["Pro Kind gibt es 36 Monate Elternzeit. 14 sind genommen. Wie viele Monate bleiben?", "22", "22 Monate", "36 – 14."]
+      - ["Pro Kind gibt es 36 Monate Elternzeit. 9 sind genommen. Wie viele Monate bleiben?", "27", "27 Monate", "36 – 9."]
+      - ["Pro Kind gibt es 36 Monate Elternzeit. 15 sind genommen. Wie viele Monate bleiben?", "21", "21 Monate", "36 – 15."]
+      - ["Pro Kind gibt es 36 Monate Elternzeit. 12 sind genommen. Wie viele Monate bleiben?", "24", "24 Monate", "36 – 12."]
+    - - ["1.000 Euro Elterngeld im Monat, 11 Monate lang. Wie viel Euro sind das zusammen?", "11.000", "11.000 Euro", "1.000 mal 11."]
+      - ["900 Euro Elterngeld im Monat, 10 Monate lang. Wie viel Euro sind das zusammen?", "9.000", "9.000 Euro", "900 mal 10."]
+      - ["700 Euro Elterngeld im Monat, 10 Monate lang. Wie viel Euro sind das zusammen?", "7.000", "7.000 Euro", "700 mal 10."]
+      - ["1.200 Euro Elterngeld im Monat, 10 Monate lang. Wie viel Euro sind das zusammen?", "12.000", "12.000 Euro", "1.200 mal 10."]
+      - ["800 Euro Elterngeld im Monat, 10 Monate lang. Wie viel Euro sind das zusammen?", "8.000", "8.000 Euro", "800 mal 10."]
+    - - ["Geboren am 5. März. Elterngeld beantragt man in 3 Monaten. Bis zu welchem Monat?", "Juni", "im Juni", "März und 3 Monate."]
+      - ["Geboren am 10. Januar. Elterngeld beantragt man in 3 Monaten. Bis zu welchem Monat?", "April", "im April", "Januar und 3 Monate."]
+      - ["Geboren am 8. August. Elterngeld beantragt man in 3 Monaten. Bis zu welchem Monat?", "November", "im November", "August und 3 Monate."]
+      - ["Geboren am 15. Juli. Elterngeld beantragt man in 3 Monaten. Bis zu welchem Monat?", "Oktober", "im Oktober", "Juli und 3 Monate."]
+      - ["Geboren am 20. Mai. Elterngeld beantragt man in 3 Monaten. Bis zu welchem Monat?", "August", "im August", "Mai und 3 Monate."]

@@ -1,0 +1,184 @@
+# Worksheet and test of the lesson "Small Talk und Pünktlichkeit"; format: CLAUDE.md, "Worksheets and tests".
+blatt:
+  titel: "Der erste Tag im Büro"
+  auftakt: "Neue Firma, neue Leute. Kommen Sie pünktlich, reden Sie ein bisschen und finden Sie das **Lösungswort**."
+  wissen:
+    - ["„Halb zehn“ ist 9:30 Uhr.", ja]
+    - ["Über das Wetter darf man immer reden.", ja]
+    - ["Zu einer Einladung nach Hause kommt man eine halbe Stunde früher.", nein]
+    - ["Small Talk braucht perfektes Deutsch.", nein]
+    - ["Wer zu spät kommt, sagt sofort Bescheid.", ja]
+    - ["Neue Kollegen fragt man zuerst nach dem Gehalt.", nein]
+    - ["Auf eine zu private Frage muss man nicht antworten.", ja]
+    - ["„Wie geht’s?“ heißt: Bitte alles über Ihren Rücken erzählen.", nein]
+  rechnen:
+    titel: "Rechnen Sie mit der Uhr."
+    beispiel: {person: vogel, text: "Die Besprechung ist um 9:00 Uhr. Er kommt 5 Minuten früher: um **8:55 Uhr**.", leiste: ["9:00 Uhr", "– 5 Minuten", "=", "8:55 Uhr"]}
+    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    plaetze:
+      - person: jonas
+        text: "Er sagt: „Wir treffen uns um **{}**.“ Das ist um ____"
+        tipp: "Tipp: Man zählt zur nächsten Stunde."
+        varianten:
+          - ["halb zehn", "9:30 Uhr", "10:30 Uhr", "10:15 Uhr"]
+          - ["halb acht", "7:30 Uhr", "8:30 Uhr", "8:15 Uhr"]
+          - ["halb elf", "10:30 Uhr", "11:30 Uhr", "11:15 Uhr"]
+          - ["halb zwei", "1:30 Uhr", "2:30 Uhr", "2:15 Uhr"]
+          - ["halb sechs", "5:30 Uhr", "6:30 Uhr", "6:15 Uhr"]
+      - person: kaya
+        text: "Ihr Bus kommt sonst um **{}** an. Heute hat er 25 Minuten Verspätung. Sie ist da um ____"
+        varianten:
+          - ["7:50 Uhr", "8:15 Uhr", "8:05 Uhr", "7:25 Uhr"]
+          - ["8:45 Uhr", "9:10 Uhr", "9:00 Uhr", "8:20 Uhr"]
+          - ["6:55 Uhr", "7:20 Uhr", "7:10 Uhr", "6:35 Uhr"]
+          - ["9:40 Uhr", "10:05 Uhr", "9:55 Uhr", "9:15 Uhr"]
+          - ["7:45 Uhr", "8:10 Uhr", "8:00 Uhr", "7:20 Uhr"]
+      - person: lindner
+        text: "Die Besprechung ist um **{}**. Alle kommen 5 Minuten früher, also um ____"
+        varianten:
+          - ["14:00 Uhr", "13:55 Uhr", "14:05 Uhr", "13:45 Uhr"]
+          - ["11:15 Uhr", "11:10 Uhr", "11:20 Uhr", "11:00 Uhr"]
+          - ["13:30 Uhr", "13:25 Uhr", "13:35 Uhr", "13:15 Uhr"]
+          - ["15:00 Uhr", "14:55 Uhr", "15:05 Uhr", "14:45 Uhr"]
+          - ["16:15 Uhr", "16:10 Uhr", "16:20 Uhr", "16:00 Uhr"]
+  wahl:
+    titel: "Gutes Thema oder nicht?"
+    anleitung: "Sie kennen die Person erst einen Tag. Kreuzen Sie an."
+    optionen: ["geht immer", "erst später", "lieber nicht"]
+    plaetze:
+      - person: kaya
+        varianten:
+          - {text: "„Schönes Wetter heute!“", richtig: 0, warum: "Wetter geht immer."}
+          - {text: "„Haben Sie Kinder?“", richtig: 1, warum: "Familie: erst, wenn man sich kennt."}
+          - {text: "„Was verdienen Sie?“", richtig: 2, warum: "Über Geld spricht man nicht."}
+          - {text: "„Was machen Sie am Wochenende?“", richtig: 0, warum: "Wochenende ist ein gutes Thema."}
+          - {text: "„Wie alt sind Sie?“", richtig: 1, warum: "Alter: erst, wenn man sich kennt."}
+      - person: berger
+        varianten:
+          - {text: "„Welche Partei wählen Sie?“", richtig: 2, warum: "Politik ist schwierig."}
+          - {text: "„Der Kuchen sieht gut aus!“", richtig: 0, warum: "Beide sehen ihn gerade."}
+          - {text: "„Woher kommt Ihre Familie?“", richtig: 1, warum: "Herkunft: erst später."}
+          - {text: "„Die neue Kollegin ist so faul!“", richtig: 2, warum: "Man lästert nicht."}
+          - {text: "„War Ihr Weg zur Arbeit gut?“", richtig: 0, warum: "Der Weg ist ein leichtes Thema."}
+      - person: vogel
+        varianten:
+          - {text: "„Sind Sie verheiratet?“", richtig: 1, warum: "Familie: erst, wenn man sich kennt."}
+          - {text: "„Glauben Sie an Gott?“", richtig: 2, warum: "Religion ist sehr privat."}
+          - {text: "„Haben Sie ein Hobby?“", richtig: 0, warum: "Hobbys gehen immer."}
+          - {text: "„Was macht Ihre Frau beruflich?“", richtig: 1, warum: "Familie: erst, wenn man sich kennt."}
+          - {text: "„Welche Krankheit haben Sie?“", richtig: 2, warum: "Krankheit ist privat."}
+  suche:
+    - ["Dort trifft man Kollegen und eine Kanne.", small-talk, KAFFEEKÜCHE]
+    - ["Gar nichts sagen heißt …", small-talk, SCHWEIGEN]
+    - ["Schwieriges Thema: Geld von der Firma", themen, GEHALT]
+    - ["Schlecht über andere reden", themen, LÄSTERN]
+    - ["Ein Spiel mit einem kleinen Ball: Small Talk ist wie …", gespraech, TISCHTENNIS]
+    - ["Man antwortet und fragt zurück.", gespraech, GEGENFRAGE]
+    - ["So grüßt man mittags im Büro.", gespraech, MAHLZEIT]
+    - ["Die Arbeit ist vorbei: Schönen …", gespraech, FEIERABEND]
+    - ["Welcher Name kommt nach „Frau“ oder „Herr“?", sie-du, NACHNAMEN]
+    - ["In einer Stadt im Norden gibt es ein eigenes Sie.", sie-du, HAMBURGER]
+    - ["Zum Vorstellungsgespräch kommt man etwa so viele Minuten früher.", puenktlich, ZEHN]
+    - ["Der Bus kommt zu spät. Er hat …", zu-spaet, VERSPÄTUNG]
+    - ["Wer immer wieder zu spät kommt, bekommt vielleicht eine …", zu-spaet, ABMAHNUNG]
+    - ["15 Minuten sind ein …", uhrzeiten, VIERTEL]
+  woerter: [EISENBAHN, NACHRICHT, GESPRÄCHE, ANTWORTEN, SCHREIBEN]
+  spiel: "Ihr erster Arbeitstag"
+  spickzettel:
+    - ["Zur Besprechung früher da sein:", 5, "Minuten"]
+    - ["Halb zehn ist", "9:30", "Uhr"]
+    - ["Viertel vor zehn ist", "9:45", "Uhr"]
+    - ["Im Job sagt man zuerst", "Sie", ""]
+    - ["Zu spät? Sofort", "anrufen", ""]
+raetsel:
+  - ["Man trinkt ihn im Büro, oft mit Milch.", KAFFEE]
+  - ["Er fährt mit vielen Leuten durch die Stadt.", BUS]
+  - ["Man schreibt darauf am Computer.", TASTATUR]
+  - ["Er fährt im Haus nach oben und unten.", AUFZUG]
+  - ["Süß, oft zum Geburtstag", KUCHEN]
+  - ["Es fällt Wasser vom Himmel.", REGEN]
+  - ["Man sitzt daran und arbeitet.", TISCH]
+  - ["Er steht im Garten und trägt eine rote Mütze.", ZWERG]
+  - ["Er kommt nach dem Montag.", DIENSTAG]
+  - ["Man isst sie auf Italienisch, rund mit Käse.", PIZZA]
+  - ["Man ruft damit an.", TELEFON]
+  - ["Sie leitet die Firma.", CHEFIN]
+test:
+  abc:
+    - - ["Was sagt Small Talk ohne große Worte?", "Ich bin freundlich.", "Ich weiß alles.", "Ich möchte Ihnen etwas verkaufen.", "Das Signal ist wichtig."]
+      - ["Wie lange dauert Small Talk vor der Besprechung?", "kurz", "eine Stunde", "bis alle nach Hause gehen möchten", "Danach beginnt die Arbeit."]
+      - ["Sie treffen am ersten Tag viele Leute. Was reicht am Anfang?", "ein „Guten Morgen“", "nichts sagen", "eine Rede über das ganze Leben", "Wer nichts sagt, wirkt schnell unfreundlich."]
+      - ["Sie machen Fehler im Deutschen. Was ist besser?", "trotzdem etwas sagen", "schweigen", "nur noch mit dem Handy sprechen", "Zwei nette Sätze reichen."]
+      - ["Wo macht man oft Small Talk?", "im Aufzug", "im Kino beim Film", "in einer Prüfung am Computer", "Auch in der Kaffeeküche."]
+    - - ["Welches Thema passt am ersten Tag?", "das Wochenende", "das Gehalt", "die letzte Operation vom Chef", "Leichte Themen gehen immer."]
+      - ["Eine Kollegin fragt etwas sehr Privates. Was sagen Sie?", "„Darüber spreche ich lieber nicht.“", "„Sie sind frech!“", "alles, denn man muss immer antworten", "Danach nennen Sie ein neues Thema."]
+      - ["Ein Kollege lästert über andere. Was machen Sie?", "das Thema wechseln", "mitmachen", "es sofort allen im Haus erzählen", "Man lästert nicht."]
+      - ["Warum ist „Woher kommen Sie?“ manchmal schwierig?", "Manche hören es jeden Tag.", "Es ist verboten.", "Niemand weiß, wo er geboren ist.", "Nett gemeint, aber nicht für alle nett."]
+      - ["Es regnet, und Sie stehen neben einem Kollegen. Was sagen Sie?", "„So ein Regen heute!“", "„Wen wählen Sie?“", "„Wie viel Geld haben Sie auf dem Konto?“", "Man spricht über das, was da ist."]
+    - - ["„Wie geht’s?“ im Büro. Was antworten Sie?", "„Danke, gut. Und Ihnen?“", "„Das ist privat!“", "zehn Minuten über alle Probleme", "Es ist meistens nur ein Gruß."]
+      - ["Was hält ein Gespräch am Leben?", "eine Frage zurück", "ein langer Blick auf die Uhr", "nur mit „Ja“ und „Nein“ antworten", "Wie beim Tischtennis."]
+      - ["Sie müssen los. Wie beenden Sie das Gespräch?", "„Schön, dass wir gesprochen haben.“", "weggehen ohne ein Wort", "„Sie reden zu viel, das ist langweilig.“", "Nett, mit Grund und Gruß."]
+      - ["Ein Kollege sagt mittags „Mahlzeit!“ Was antworten Sie?", "auch „Mahlzeit!“", "„Nein, danke.“", "„Ich habe Ihnen kein Essen gemacht.“", "Es ist ein Gruß."]
+      - ["Wie fangen Sie ein Gespräch an?", "mit etwas, das beide sehen", "mit einem Streit", "mit einer Frage nach der Krankheit", "Zum Beispiel: „Der Kuchen sieht gut aus!“"]
+    - - ["Wer bietet zwischen Chefin und Mitarbeiter das Du an?", "die Chefin", "der Mitarbeiter", "immer die jüngste Person in der Firma", "Wer höher steht."]
+      - ["Sie möchten das Du nicht. Was sagen Sie?", "„Ich bleibe lieber noch beim Sie.“", "nichts", "„Wir sind doch keine Freunde!“", "Mit Dank, freundlich."]
+      - ["Eine Kollegin sagt: „Ich bin Mia, wir können du sagen.“ Was antworten Sie?", "„Gern! Ich bin Samir.“", "„Guten Tag, Frau Mia.“", "„Das entscheidet nur der Betriebsrat.“", "Ja und den Vornamen sagen."]
+      - ["Sie wissen nicht, ob das Team du sagt. Was hilft?", "zuhören oder fragen", "alle duzen", "eine Woche lang gar nicht sprechen", "Fragen ist normal."]
+      - ["Wie sprechen Sie Ihren neuen Chef am ersten Tag an?", "mit „Sie“ und „Herr Vogel“", "mit „He du“", "mit dem Vornamen und einem Spitznamen", "Dann warten Sie."]
+    - - ["Ihre Arbeit beginnt um 8 Uhr. Wo sind Sie um 8 Uhr?", "am Platz, ich fange an", "im Bus", "noch in der Küche beim Frühstück", "Arbeitsbeginn heißt: anfangen."]
+      - ["Freunde laden Sie um 19 Uhr nach Hause ein. Wann kommen Sie?", "um 19 Uhr oder kurz danach", "um 18 Uhr", "um 21 Uhr, das ist sehr höflich", "Nie früher, höchstens 15 Minuten später."]
+      - ["Was sagt man in Deutschland mit Pünktlichkeit?", "Ihre Zeit ist mir wichtig.", "Ich habe Angst.", "Ich habe heute nichts anderes zu tun.", "Zu spät wirkt schnell unhöflich."]
+      - ["Ihr Bus kommt oft zu spät. Was planen Sie?", "einen Bus früher", "gar nichts", "jeden Tag eine neue Ausrede für den Chef", "Dann hat man weniger Stress."]
+      - ["Wann sind Sie bei einer Besprechung?", "etwas früher", "etwas später", "wenn alle anderen schon sprechen", "Etwa fünf Minuten."]
+    - - ["Ihr Bus steht im Stau. Was sagen Sie am Telefon?", "Grund und neue Uhrzeit", "nur „Hallo“", "die Namen von allen Leuten im Bus", "Und eine kurze Entschuldigung."]
+      - ["Sie kommen zu spät, die Besprechung läuft schon. Was tun Sie?", "leise hineingehen", "laut alles erklären", "nach Hause fahren und morgen wiederkommen", "Den Grund erklärt man später."]
+      - ["Wegen Streik fehlen Sie eine Stunde. Was ist mit dem Lohn für diese Zeit?", "Die Firma muss ihn meist nicht zahlen.", "Er ist doppelt.", "Die Bahn zahlt den Lohn für immer.", "Der Weg ist Ihre Sache."]
+      - ["Ein Kollege kommt jede Woche zu spät und ruft nie an. Was kann kommen?", "eine Abmahnung", "ein Geschenk", "die Polizei mit einem Auto", "Immer wieder zu spät ist ein Problem."]
+      - ["Sie verstehen eine Uhrzeit nicht sicher. Was tun Sie?", "nachfragen", "raten", "an diesem Tag lieber zu Hause bleiben", "„Also neun Uhr dreißig, richtig?“"]
+  janein:
+    - - ["Ist Sport ein gutes Thema?", ja, "Fast immer."]
+      - ["Redet man mit neuen Kollegen über Religion?", nein, "Das ist sehr privat."]
+      - ["Ist Essen ein gutes Thema?", ja, "Alle essen gern."]
+      - ["Fragt man neue Kollegen nach Krankheiten?", nein, "Das ist privat."]
+      - ["Kann man über den vollen Aufzug reden?", ja, "Beide sehen ihn gerade."]
+    - - ["Spielt das Alter beim Du im Beruf eine Rolle?", nein, "Wichtig ist, wer höher steht."]
+      - ["Sagen viele Beschäftigte zu ihrer Chefin du?", ja, "In einer Umfrage mehr als 70 Prozent."]
+      - ["Muss man jedes Du annehmen?", nein, "Man darf freundlich Nein sagen."]
+      - ["Beginnt man im Job mit neuen Leuten beim Sie?", ja, "Dann wartet man."]
+      - ["Spricht man eine fremde Kundin mit dem Vornamen an?", nein, "Sie und Nachname."]
+    - - ["Kommt man zu einer Einladung nach Hause gern früher?", nein, "Die Gastgeber sind noch nicht fertig."]
+      - ["Kommen in Deutschland alle Züge pünktlich?", nein, "2025 nur etwa 60 von 100 Fernzügen."]
+      - ["Zählt man „halb“ zur nächsten Stunde?", ja, "Die Hälfte bis zehn ist vorbei."]
+      - ["Stehen auf Fahrplänen Zahlen bis 24?", ja, "Zum Beispiel 14:15 Uhr."]
+      - ["Sagt man überall in Deutschland „dreiviertel zehn“?", nein, "Vor allem im Osten und Süden."]
+    - - ["Reicht es, die Verspätung am nächsten Tag zu erklären?", nein, "Sofort Bescheid sagen."]
+      - ["Ist ein Anruf bei Verspätung gut?", ja, "Am besten sofort."]
+      - ["Bekommt man nach einer einzigen Panne normalerweise eine Strafe?", nein, "Wenn man gut geplant hat und anruft."]
+      - ["Tut kurzer Small Talk vielen Menschen gut?", ja, "Das zeigt eine Studie."]
+      - ["Soll man nach dem Zuspätkommen lange Geschichten erzählen?", nein, "Kurz entschuldigen, dann arbeiten."]
+  wort:
+    - - ["„Halb neun.“ Schreiben Sie die Uhrzeit mit Zahlen.", "8:30", "8.30 Uhr, 20:30", "Halb zählt zur nächsten Stunde."]
+      - ["„Halb zwölf.“ Schreiben Sie die Uhrzeit mit Zahlen.", "11:30", "11.30 Uhr, 23:30", "Halb zählt zur nächsten Stunde."]
+      - ["„Halb drei.“ Schreiben Sie die Uhrzeit mit Zahlen.", "2:30", "2.30 Uhr, 14:30", "Halb zählt zur nächsten Stunde."]
+      - ["„Halb sieben.“ Schreiben Sie die Uhrzeit mit Zahlen.", "6:30", "6.30 Uhr, 18:30", "Halb zählt zur nächsten Stunde."]
+      - ["„Halb fünf.“ Schreiben Sie die Uhrzeit mit Zahlen.", "4:30", "4.30 Uhr, 16:30", "Halb zählt zur nächsten Stunde."]
+    - - ["„Viertel vor acht.“ Schreiben Sie die Uhrzeit mit Zahlen.", "7:45", "7.45 Uhr, 19:45", "15 Minuten vor acht."]
+      - ["„Viertel nach acht.“ Schreiben Sie die Uhrzeit mit Zahlen.", "8:15", "8.15 Uhr, 20:15", "15 Minuten nach acht."]
+      - ["„Viertel vor zwölf.“ Schreiben Sie die Uhrzeit mit Zahlen.", "11:45", "11.45 Uhr, 23:45", "15 Minuten vor zwölf."]
+      - ["„Viertel nach elf.“ Schreiben Sie die Uhrzeit mit Zahlen.", "11:15", "11.15 Uhr, 23:15", "15 Minuten nach elf."]
+      - ["„Viertel vor sieben.“ Schreiben Sie die Uhrzeit mit Zahlen.", "6:45", "6.45 Uhr, 18:45", "15 Minuten vor sieben."]
+    - - ["Der Bus kommt sonst um 8:20 Uhr. Er hat 15 Minuten Verspätung. Wann ist er da?", "8:35", "8.35 Uhr", "8:20 und 15 Minuten."]
+      - ["Der Bus kommt sonst um 7:05 Uhr. Er hat 20 Minuten Verspätung. Wann ist er da?", "7:25", "7.25 Uhr", "7:05 und 20 Minuten."]
+      - ["Der Bus kommt sonst um 9:50 Uhr. Er hat 15 Minuten Verspätung. Wann ist er da?", "10:05", "10.05 Uhr", "9:50 und 15 Minuten."]
+      - ["Der Bus kommt sonst um 6:40 Uhr. Er hat 10 Minuten Verspätung. Wann ist er da?", "6:50", "6.50 Uhr", "6:40 und 10 Minuten."]
+      - ["Der Bus kommt sonst um 12:55 Uhr. Er hat 10 Minuten Verspätung. Wann ist er da?", "13:05", "13.05 Uhr", "12:55 und 10 Minuten."]
+    - - ["Besprechung um 10:00 Uhr. Sie kommen 5 Minuten früher. Um wie viel Uhr?", "9:55", "9.55 Uhr", "10:00 minus 5 Minuten."]
+      - ["Besprechung um 14:30 Uhr. Sie kommen 5 Minuten früher. Um wie viel Uhr?", "14:25", "14.25 Uhr", "14:30 minus 5 Minuten."]
+      - ["Besprechung um 13:00 Uhr. Sie kommen 5 Minuten früher. Um wie viel Uhr?", "12:55", "12.55 Uhr", "13:00 minus 5 Minuten."]
+      - ["Besprechung um 15:15 Uhr. Sie kommen 5 Minuten früher. Um wie viel Uhr?", "15:10", "15.10 Uhr", "15:15 minus 5 Minuten."]
+      - ["Besprechung um 16:45 Uhr. Sie kommen 5 Minuten früher. Um wie viel Uhr?", "16:40", "16.40 Uhr", "16:45 minus 5 Minuten."]
+    - - ["Von 100 Zügen sind 60 pünktlich. Wie viele kommen zu spät?", "40", "40 Züge", "100 – 60."]
+      - ["Von 50 Zügen sind 30 pünktlich. Wie viele kommen zu spät?", "20", "20 Züge", "50 – 30."]
+      - ["Von 25 Leuten sind 22 pünktlich. Wie viele kommen zu spät?", "3", "3 Leute", "25 – 22."]
+      - ["Von 30 Bussen sind 21 pünktlich. Wie viele kommen zu spät?", "9", "9 Busse", "30 – 21."]
+      - ["Von 80 Zügen sind 50 pünktlich. Wie viele kommen zu spät?", "30", "30 Züge", "80 – 50."]

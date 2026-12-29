@@ -1,0 +1,184 @@
+# Worksheet and test of the lesson "Gemeinsam arbeiten mit Google Docs"; format: CLAUDE.md, "Worksheets and tests".
+blatt:
+  titel: "Das Buch der Zauberschule"
+  auftakt: "In der Zauberschule schreiben alle an einem Buch. Sie passen auf das Buch auf. Finden Sie das **Lösungswort**."
+  wissen:
+    - ["Google Docs läuft im Browser.", ja]
+    - ["Nur eine Person kann gleichzeitig schreiben.", nein]
+    - ["Google Docs speichert automatisch.", ja]
+    - ["Am Kurs-PC reicht es, den Tab zu schließen.", nein]
+    - ["Eine frühere Fassung kann man zurückholen.", ja]
+    - ["Jeder Person gibt man die größte Rolle.", nein]
+    - ["Man kann aus einem Google-Dokument ein PDF machen.", ja]
+    - ["Das Passwort sagt man der Lehrkraft.", nein]
+  rechnen:
+    titel: "Rechnen Sie: Platz, Zeit und Personen"
+    beispiel: {person: eulalia, text: "15 GB sind kostenlos. Sie hat 5 GB benutzt. Frei sind noch **10 GB**.", leiste: ["15 GB", "– 5 GB", "=", "10 GB"]}
+    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    plaetze:
+      - person: hamid
+        text: "15 GB sind kostenlos. Er hat schon **{}** benutzt. Frei sind noch ____"
+        varianten:
+          - ["6 GB", "9 GB", "21 GB", "11 GB"]
+          - ["8 GB", "7 GB", "23 GB", "13 GB"]
+          - ["11 GB", "4 GB", "26 GB", "6 GB"]
+          - ["3 GB", "12 GB", "18 GB", "8 GB"]
+          - ["12 GB", "3 GB", "27 GB", "7 GB"]
+      - person: jonte
+        text: "Er hat vor **{}** etwas gelöscht. Im Papierkorb bleibt es 30 Tage. Er hat noch ____"
+        varianten:
+          - ["10 Tagen", "20 Tage", "40 Tage", "10 Tage"]
+          - ["12 Tagen", "18 Tage", "42 Tage", "12 Tage"]
+          - ["5 Tagen", "25 Tage", "35 Tage", "5 Tage"]
+          - ["8 Tagen", "22 Tage", "38 Tage", "8 Tage"]
+          - ["14 Tagen", "16 Tage", "44 Tage", "14 Tage"]
+      - person: nia
+        text: "Sie teilt die Datei mit **{}**. 3 dürfen den Text ändern, die anderen nur lesen. Nur lesen dürfen ____"
+        varianten:
+          - ["20 Personen", "17 Personen", "23 Personen", "13 Personen"]
+          - ["12 Personen", "9 Personen", "15 Personen", "6 Personen"]
+          - ["18 Personen", "15 Personen", "21 Personen", "12 Personen"]
+          - ["25 Personen", "22 Personen", "28 Personen", "19 Personen"]
+          - ["14 Personen", "11 Personen", "17 Personen", "8 Personen"]
+  wahl:
+    titel: "Welche Rolle reicht?"
+    anleitung: "Geben Sie die kleinste Rolle, die reicht. Kreuzen Sie an."
+    optionen: ["Betrachter", "Kommentator", "Mitbearbeiter"]
+    plaetze:
+      - person: gustav
+        varianten:
+          - {text: "Er möchte den Plan nur lesen.", richtig: 0, warum: "Zum Lesen reicht der Betrachter."}
+          - {text: "Er soll mit Ihnen zusammen den Text schreiben.", richtig: 2, warum: "Er muss den Text ändern."}
+          - {text: "Er soll seine Meinung an den Rand schreiben.", richtig: 1, warum: "Kommentare reichen."}
+          - {text: "Er will nachsehen, wann das Fest beginnt.", richtig: 0, warum: "Zum Lesen reicht der Betrachter."}
+          - {text: "Er trägt jeden Tag neue Zahlen in die Liste ein.", richtig: 2, warum: "Er muss die Liste ändern."}
+      - person: linh
+        varianten:
+          - {text: "Sie soll Fehler finden, aber nichts selbst ändern.", richtig: 1, warum: "Sie schlägt Änderungen vor."}
+          - {text: "Sie möchte die Hausordnung lesen.", richtig: 0, warum: "Zum Lesen reicht der Betrachter."}
+          - {text: "Sie schreibt die Hälfte vom Bericht.", richtig: 2, warum: "Sie muss den Text ändern."}
+          - {text: "Sie hat eine Frage zu Satz 3 im Text.", richtig: 1, warum: "Eine Frage ist ein Kommentar."}
+          - {text: "Sie braucht nur die Adresse aus dem Dokument.", richtig: 0, warum: "Zum Lesen reicht der Betrachter."}
+      - person: wanda
+        varianten:
+          - {text: "Sie füllt mit Ihnen eine leere Tabelle aus.", richtig: 2, warum: "Sie muss die Tabelle ändern."}
+          - {text: "Sie soll sagen, was ihr an Ihrem Text gefällt.", richtig: 1, warum: "Kommentare reichen."}
+          - {text: "Sie zeigt den Eltern den fertigen Speiseplan.", richtig: 0, warum: "Zum Lesen reicht der Betrachter."}
+          - {text: "Sie führt die Liste weiter, wenn Sie Urlaub haben.", richtig: 2, warum: "Sie muss die Liste ändern."}
+          - {text: "Sie soll einen besseren Titel vorschlagen.", richtig: 1, warum: "Vorschlagen kann der Kommentator."}
+  suche:
+    - ["Mit diesem Programm öffnet man Internetseiten.", grundlagen, BROWSER]
+    - ["Oben im Browser steht die Adresse: in der …", grundlagen, ADRESSZEILE]
+    - ["Google Docs kostet nichts. Es ist …", grundlagen, KOSTENLOS]
+    - ["Niemand darf es wissen: das …", drive, PASSWORT]
+    - ["Am Ende am Kurs-PC: nicht nur schließen, sondern …", drive, ABMELDEN]
+    - ["Dort liegen gelöschte Dateien noch 30 Tage.", erstellen, PAPIERKORB]
+    - ["Google Docs ist für Texte. Wofür ist Google Sheets? Für …", erstellen, TABELLEN]
+    - ["Diese Rolle darf nur lesen.", teilen, BETRACHTER]
+    - ["Der blaue Knopf zum Teilen", teilen, FREIGEBEN]
+    - ["Diese Rolle darf den Text ändern.", teilen, MITBEARBEITER]
+    - ["Der kleine Strich, der zeigt, wo jemand schreibt", zusammen, CURSOR]
+    - ["Text ändern, aber die andere Person entscheidet: …", zusammen, VORSCHLAGEN]
+    - ["Eine Word-Datei in Google Drive bringen heißt …", umwandeln, HOCHLADEN]
+    - ["Eine Datei auf den eigenen PC holen heißt …", umwandeln, HERUNTERLADEN]
+    - ["„Als Google Docs speichern“ macht daraus eine …", umwandeln, KOPIE]
+  woerter: [MEISTERIN, ERDBEEREN, KOMMENTAR, SPEICHERN, SCHREIBEN]
+  spiel: "Das Buch der tausend Federn"
+  spickzettel:
+    - ["Nur lesen:", "Betrachter", ""]
+    - ["Kommentare und Vorschläge:", "Kommentator", ""]
+    - ["Text ändern:", "Mitbearbeiter", ""]
+    - ["Den letzten Schritt zurücknehmen: Strg +", "Z", ""]
+    - ["Gelöschte Dateien bleiben", 30, "Tage"]
+raetsel:
+  - ["Man fegt damit den Boden.", BESEN]
+  - ["Sie fliegt in der Nacht und ruft „Uhu“.", EULE]
+  - ["Früher hat man damit geschrieben, sie kommt vom Vogel.", FEDER]
+  - ["Dort lernen Kinder.", SCHULE]
+  - ["Man liest es.", BUCH]
+  - ["Man schreibt darauf, sie hat viele Tasten.", TASTATUR]
+  - ["Man klickt damit.", MAUS]
+  - ["Er spukt im Schloss.", GEIST]
+  - ["Weiß am Himmel, auf Englisch „cloud“", WOLKE]
+  - ["Man telefoniert damit unterwegs.", HANDY]
+  - ["Blau oder schwarz, man schreibt damit.", STIFT]
+  - ["Man klebt sie auf einen Brief.", BRIEFMARKE]
+test:
+  abc:
+    - - ["Wo liegt eine Datei von Google Docs?", "im Internet", "nur auf meinem PC", "auf einem Stick in der Schule", "In Google Drive."]
+      - ["Sie wechseln vom PC zum Handy. Was ist mit Ihrem Google-Dokument?", "Es ist auch dort.", "Es ist weg.", "Man muss es auf das Handy abtippen.", "Man meldet sich an und sieht es."]
+      - ["Was ist ein Vorteil von Google Docs?", "Viele schreiben zusammen.", "Es geht nur mit Strom.", "Es hat mehr Funktionen als jedes andere Programm.", "Gleichzeitig in einem Dokument."]
+      - ["Was brauchen Sie für eigene Google-Dokumente?", "Internet und ein Konto", "ein neues Handy", "einen Kurs mit einem Zeugnis am Ende", "Das Konto ist kostenlos."]
+      - ["Was legen Sie lieber nicht in Google Drive?", "ein Foto vom Ausweis", "ein Kuchenrezept", "eine Liste mit Büchern für den Kurs", "Sensible Daten bleiben draußen."]
+    - - ["Sie sind am Kurs-PC fertig. Was tun Sie?", "abmelden", "den Bildschirm ausmachen", "nur den Tab schließen und nach Hause gehen", "Sonst sieht der Nächste Ihre Dateien."]
+      - ["Der Browser fragt am Kurs-PC: „Passwort speichern?“ Was klicken Sie?", "Nein", "Ja", "Ja, aber nur für diese Woche", "Andere benutzen den PC auch."]
+      - ["Was macht ein Konto sicherer?", "Bestätigung in zwei Schritten", "ein kurzes Passwort", "dasselbe Passwort für alle Seiten im Internet", "Das Passwort allein reicht dann nicht."]
+      - ["Eine fremde Person „teilt ein Dokument“ mit Ihnen per E-Mail. Was tun Sie?", "nicht klicken", "schnell öffnen", "mein Passwort als Antwort schicken", "Es kann Betrug sein."]
+      - ["Die Lehrkraft möchte helfen. Sagen Sie Ihr Passwort?", "nein, ich tippe es selbst", "ja, leise", "ja, ich schreibe es an die Tafel", "Niemand braucht Ihr Passwort."]
+    - - ["Sie haben geschrieben. Wie speichern Sie in Google Docs?", "gar nicht, es geht allein", "mit einem USB-Stick", "mit einer E-Mail an mich selbst", "Es speichert automatisch."]
+      - ["Sie haben gestern eine Datei gelöscht. Wo finden Sie sie?", "im Papierkorb", "nirgends mehr", "beim Google-Büro in den USA", "Dort bleibt sie noch eine Zeit."]
+      - ["Ein Dokument heißt „Unbenanntes Dokument“. Was tun Sie?", "ihm einen Namen geben", "es löschen", "nichts, der Computer findet den Namen später", "Klicken Sie oben auf den Titel."]
+      - ["Sie brauchen eine Liste mit Zeilen und Spalten. Was öffnen Sie?", "Google Tabellen", "Google Maps", "einen Brief mit vielen leeren Seiten", "Es ist wie Excel."]
+      - ["Sie wollen Dateien zu einem Thema sammeln. Was erstellen Sie?", "einen Ordner", "ein neues Konto", "für jede Datei eine neue E-Mail", "Neu, dann Neuer Ordner."]
+    - - ["Welche Rolle geben Sie einer Person?", "die kleinste, die reicht", "immer die größte", "die gleiche Rolle für alle Menschen", "Das ist die wichtigste Regel."]
+      - ["Ein Kollege braucht die Datei nicht mehr. Was tun Sie?", "Zugriff entfernen", "das Konto löschen", "ihn bitten, nicht mehr hinzusehen", "Über „Freigeben“."]
+      - ["Sie teilen mit „Jeder, der über den Link verfügt“. Wer kann die Datei öffnen?", "auch Fremde mit dem Link", "nur ich", "nur Leute, die ich gut kenne", "Darum keine privaten Daten."]
+      - ["Sie wollen nur eine Datei zeigen. Teilen Sie den ganzen Ordner?", "nein, nur die Datei", "ja, das ist einfacher", "ja, und dazu noch mein Passwort", "Im Ordner sieht man alles."]
+      - ["Sie haben beim Teilen eine E-Mail-Adresse getippt. Was machen Sie vor „Senden“?", "noch einmal prüfen", "Augen zu", "auch meine Kontonummer dazu schreiben", "Ein Tippfehler schickt es an Fremde."]
+    - - ["Sie sehen einen farbigen Strich mit dem Namen „Mia“ im Text. Was ist das?", "Mia schreibt dort.", "ein Fehler im PC", "Mia hat den Text gesperrt", "Jede Person hat eine Farbe."]
+      - ["Sie finden einen Satz gut und wollen das sagen. Was tun Sie?", "einen Kommentar schreiben", "den Satz löschen", "„Gut!“ mitten in den Satz schreiben", "Der Text bleibt, wie er ist."]
+      - ["Sie möchten einen Satz ändern, aber die Chefin soll entscheiden. Was wählen Sie?", "Vorschlagen", "Löschen", "Ausdrucken und im Büro aufhängen", "Sie nimmt es an oder nicht."]
+      - ["Ein Kommentar ist erledigt. Was klicken Sie an?", "das Häkchen", "den Drucker", "das X oben am ganzen Fenster", "Dann verschwindet er."]
+      - ["Jemand hat um 10 Uhr den halben Text gelöscht. Welche Version holen Sie zurück?", "die von kurz vor 10 Uhr", "die von 10:05 Uhr", "die erste von vor drei Wochen", "So neu wie möglich, aber vor dem Fehler."]
+    - - ["Womit schickt man eine Bewerbung am besten?", "als PDF", "als Link zum Ändern", "als Foto vom Bildschirm", "Es sieht überall gleich aus."]
+      - ["Sie haben eine Word-Datei und wollen sie in Google Docs zusammen bearbeiten. Was tun Sie zuerst?", "hochladen", "ausdrucken", "alles noch einmal mit der Hand abschreiben", "Dann als Google Docs speichern."]
+      - ["Wo landet eine Datei nach dem Herunterladen meistens?", "im Ordner Downloads", "im Papierkorb", "im Postfach von der Lehrkraft", "Auf Ihrem PC."]
+      - ["Sie haben Word in Google Docs umgewandelt. Was prüfen Sie?", "das Aussehen", "das Wetter", "ob der Computer jetzt langsamer ist", "Abstände können anders sein."]
+      - ["In die gemeinsame Kurs-Mappe kommt ein Anschreiben. Welche Daten nehmen Sie?", "erfundene", "meine echten", "die echten von meinem Nachbarn", "Zum Beispiel Max Mustermann."]
+  janein:
+    - - ["Muss man Google Docs am PC installieren?", nein, "Es läuft im Browser."]
+      - ["Geht Google Docs auch am Handy?", ja, "Es gibt eine App."]
+      - ["Hat Word mehr Funktionen als Google Docs?", ja, "Zum Beispiel für den Serienbrief."]
+      - ["Bedeutet „Cloud“, dass Dateien nur auf dem eigenen Gerät liegen?", nein, "Sie liegen auf Computern im Internet."]
+      - ["Arbeiten viele Firmen mit Word?", ja, "Darum lernt man beides."]
+    - - ["Soll man ein Passwort für viele Seiten benutzen?", nein, "Jede Seite bekommt ein eigenes."]
+      - ["Meldet man sich am Kurs-PC am Ende ab?", ja, "Immer."]
+      - ["Kann man Dateien im Ordner auch umbenennen?", ja, "Gute Namen helfen beim Suchen."]
+      - ["Verschwindet eine geteilte Datei bei allen sofort, wenn man sie löscht?", nein, "Zuerst liegt sie im Papierkorb."]
+      - ["Gehören Kontodaten in ein geteiltes Dokument?", nein, "Private Daten bleiben draußen."]
+    - - ["Darf ein Betrachter den Text ändern?", nein, "Er darf nur lesen."]
+      - ["Darf ein Kommentator Änderungen vorschlagen?", ja, "Die andere Person entscheidet."]
+      - ["Gilt die Rolle für einen Ordner auch für neue Dateien darin?", ja, "Für alle Dateien im Ordner."]
+      - ["Kann man die Rolle später ändern?", ja, "Über „Freigeben“."]
+      - ["Ist ein offener Link gut für private Daten?", nein, "Auch Fremde können ihn öffnen."]
+    - - ["Sehen Betrachter, wer was geändert hat?", nein, "Dafür muss man bearbeiten dürfen."]
+      - ["Kann man einen Vorschlag ablehnen?", ja, "Mit dem X."]
+      - ["Muss man für einen Kommentar den Text löschen?", nein, "Der Text bleibt stehen."]
+      - ["Kann man aus Google Docs eine Word-Datei machen?", ja, "Über „Herunterladen“."]
+      - ["Schreibt man einen Kommentar freundlich?", ja, "Was sehe ich, was wünsche ich mir?"]
+  wort:
+    - - ["15 GB sind kostenlos, 9 GB sind voll. Wie viele GB sind frei?", "6", "6 GB", "15 – 9."]
+      - ["15 GB sind kostenlos, 4 GB sind voll. Wie viele GB sind frei?", "11", "11 GB", "15 – 4."]
+      - ["15 GB sind kostenlos, 7 GB sind voll. Wie viele GB sind frei?", "8", "8 GB", "15 – 7."]
+      - ["15 GB sind kostenlos, 2 GB sind voll. Wie viele GB sind frei?", "13", "13 GB", "15 – 2."]
+      - ["15 GB sind kostenlos, 10 GB sind voll. Wie viele GB sind frei?", "5", "5 GB", "15 – 10."]
+    - - ["Eine Datei bleibt 30 Tage im Papierkorb. Sie liegt dort seit 7 Tagen. Wie viele Tage bleiben noch?", "23", "23 Tage", "30 – 7."]
+      - ["Eine Datei bleibt 30 Tage im Papierkorb. Sie liegt dort seit 13 Tagen. Wie viele Tage bleiben noch?", "17", "17 Tage", "30 – 13."]
+      - ["Eine Datei bleibt 30 Tage im Papierkorb. Sie liegt dort seit 9 Tagen. Wie viele Tage bleiben noch?", "21", "21 Tage", "30 – 9."]
+      - ["Eine Datei bleibt 30 Tage im Papierkorb. Sie liegt dort seit 16 Tagen. Wie viele Tage bleiben noch?", "14", "14 Tage", "30 – 16."]
+      - ["Eine Datei bleibt 30 Tage im Papierkorb. Sie liegt dort seit 11 Tagen. Wie viele Tage bleiben noch?", "19", "19 Tage", "30 – 11."]
+    - - ["Auf einer Taste steht Strg. Welcher Buchstabe kommt dazu, um den letzten Schritt zurückzunehmen?", "Z", "Strg + Z", "Es nimmt den letzten Schritt zurück."]
+      - ["Die Datei heißt „Plan.pdf“. Welche drei Buchstaben zeigen die Art der Datei?", "PDF", "—", "Sie stehen nach dem Punkt."]
+      - ["Die Datei heißt „Brief.docx“. Zu welchem Programm gehört sie?", "Word", "Microsoft Word", "Man kann sie in Google Docs öffnen."]
+      - ["Wie heißt der Speicher von Google? Google …", "Drive", "Google Drive", "Dort liegen Ihre Dateien."]
+      - ["Man bekommt eine blaue Adresse zum Anklicken. Wie heißt das? (4 Buchstaben)", "Link", "der Link", "Damit öffnet man eine Seite."]
+    - - ["Fehler um 14:10 Uhr. Es gibt Versionen von 13:20, 14:05 und 14:30 Uhr. Welche nehmen Sie?", "14:05", "14.05 Uhr", "So neu wie möglich, aber vor dem Fehler."]
+      - ["Fehler um 9:40 Uhr. Es gibt Versionen von 9:35, 9:00 und 9:50 Uhr. Welche nehmen Sie?", "9:35", "9.35 Uhr", "So neu wie möglich, aber vor dem Fehler."]
+      - ["Fehler um 11:15 Uhr. Es gibt Versionen von 11:20, 10:30 und 11:00 Uhr. Welche nehmen Sie?", "11:00", "11 Uhr", "So neu wie möglich, aber vor dem Fehler."]
+      - ["Fehler um 16:25 Uhr. Es gibt Versionen von 15:45, 16:40 und 16:20 Uhr. Welche nehmen Sie?", "16:20", "16.20 Uhr", "So neu wie möglich, aber vor dem Fehler."]
+      - ["Fehler um 8:50 Uhr. Es gibt Versionen von 8:45, 8:55 und 8:10 Uhr. Welche nehmen Sie?", "8:45", "8.45 Uhr", "So neu wie möglich, aber vor dem Fehler."]
+    - - ["Mia ändert Zahlen, Ben schreibt Text, Lea und Ali lesen nur. Wie viele Personen brauchen die größte Rolle?", "2", "—", "Nur Mia und Ben ändern etwas."]
+      - ["Omar schreibt Kommentare, Ina und Tim ändern den Text, Eva liest. Wie viele Personen lesen nur?", "1", "—", "Nur Eva."]
+      - ["Pia, Jan und Uwe ändern den Text, Ida liest nur. Wie viele Personen brauchen die größte Rolle?", "3", "—", "Pia, Jan und Uwe."]
+      - ["Vier Personen lesen nur, Ute ändert den Text. Wie viele Personen brauchen die größte Rolle?", "1", "—", "Nur Ute."]
+      - ["Rosa liest, Max liest, Tom ändert den Text. Wie viele Personen lesen nur?", "2", "—", "Rosa und Max."]

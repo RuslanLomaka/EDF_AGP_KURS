@@ -1,0 +1,188 @@
+# Worksheet and test of the lesson "Briefe von Behörden"; format: CLAUDE.md, "Worksheets and tests".
+blatt:
+  titel: "Die Schneckenpost"
+  auftakt: "Auf der Wiese kommt Post vom Amt. Helfen Sie den Tieren mit ihren Briefen und finden Sie das **Lösungswort**."
+  wissen:
+    - ["Einen Brief vom Amt öffnet man am selben Tag.", ja]
+    - ["Wenn man den Brief nicht öffnet, läuft die Frist nicht.", nein]
+    - ["Ein gelber Umschlag ist besonders wichtig.", ja]
+    - ["Man schickt dem Amt immer das Original vom Pass.", nein]
+    - ["Auch ein Amt macht Fehler.", ja]
+    - ["Ein Brief ohne Unterschrift ist immer falsch.", nein]
+    - ["Man darf um mehr Zeit bitten.", ja]
+    - ["Man muss jedes Wort im Brief verstehen.", nein]
+  rechnen:
+    titel: "Rechnen Sie: Bis wann?"
+    beispiel: {person: marie, text: "Brief vom 10. Mai, Frist ein Monat. Gleiche Zahl, nächster Monat: **10. Juni**.", leiste: ["10. Mai", "+ 1 Monat", "=", "10. Juni"]}
+    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    plaetze:
+      - person: swantje
+        text: "Der Bescheid ist vom **{}**. Sie hat einen Monat Zeit. Letzter Tag: ____"
+        varianten:
+          - ["8. März", "8. April", "8. Mai", "22. März"]
+          - ["12. April", "12. Mai", "12. Juni", "26. April"]
+          - ["5. Oktober", "5. November", "5. Dezember", "19. Oktober"]
+          - ["9. Februar", "9. März", "9. April", "23. Februar"]
+          - ["14. Juni", "14. Juli", "14. August", "28. Juni"]
+      - person: fridolin
+        text: "Auf seinem gelben Umschlag steht: **{}**. Er hat zwei Wochen Zeit. Letzter Tag: ____"
+        tipp: "Tipp: Zwei Wochen sind 14 Tage."
+        varianten:
+          - ["3. Mai", "17. Mai", "10. Mai", "3. Juni"]
+          - ["6. September", "20. September", "13. September", "6. Oktober"]
+          - ["2. März", "16. März", "9. März", "2. April"]
+          - ["7. Juli", "21. Juli", "14. Juli", "7. August"]
+          - ["11. Januar", "25. Januar", "18. Januar", "11. Februar"]
+      - person: piet
+        text: "Die Frist endet am **{}**. Er will 3 Tage vorher eine Erinnerung im Kalender. Das ist am ____"
+        varianten:
+          - ["27. August", "24. August", "30. August", "25. August"]
+          - ["15. Februar", "12. Februar", "18. Februar", "13. Februar"]
+          - ["30. Juni", "27. Juni", "29. Juni", "26. Juni"]
+          - ["18. November", "15. November", "21. November", "16. November"]
+          - ["29. April", "26. April", "30. April", "27. April"]
+  wahl:
+    titel: "Welche Farbe hat der Satz?"
+    anleitung: "Blau: Wer schreibt, worum geht es? Gelb: Was soll ich tun? Rot: Bis wann?"
+    optionen: ["blau", "gelb", "rot"]
+    plaetze:
+      - person: schleich
+        varianten:
+          - {text: "„Bitte legen Sie eine Kopie vom Mietvertrag vor.“", richtig: 1, warum: "Das ist die Aufgabe."}
+          - {text: "„Stadt Musterstadt, Wohngeldstelle“", richtig: 0, warum: "So heißt der Absender."}
+          - {text: "„bis spätestens 4. Mai“", richtig: 2, warum: "Das ist die Frist."}
+          - {text: "„Bitte teilen Sie uns Ihre neue Adresse mit.“", richtig: 1, warum: "Das ist die Aufgabe."}
+          - {text: "„Ihr Antrag auf Kindergeld“", richtig: 0, warum: "Das ist das Thema."}
+      - person: krabbel
+        varianten:
+          - {text: "„innerhalb von zwei Wochen“", richtig: 2, warum: "Das ist die Frist."}
+          - {text: "„Wir benötigen von Ihnen drei Lohnabrechnungen.“", richtig: 1, warum: "Das ist die Aufgabe."}
+          - {text: "„Jobcenter Musterstadt, Frau Weber, Zimmer 12“", richtig: 0, warum: "So heißt der Absender."}
+          - {text: "„binnen eines Monats“", richtig: 2, warum: "„Binnen“ heißt: innerhalb."}
+          - {text: "„Bitte kommen Sie in Zimmer 5.“", richtig: 1, warum: "Das ist die Aufgabe."}
+      - person: saugmann
+        varianten:
+          - {text: "„Betreff: Ihre Steuer für 2026“", richtig: 0, warum: "Das ist das Thema."}
+          - {text: "„spätestens am 1. Juli“", richtig: 2, warum: "Das ist die Frist."}
+          - {text: "„Bitte überweisen Sie 40 Euro.“", richtig: 1, warum: "Das ist die Aufgabe."}
+          - {text: "„Finanzamt Musterstadt“", richtig: 0, warum: "So heißt der Absender."}
+          - {text: "„bis zum Ende dieser Woche“", richtig: 2, warum: "Das ist die Frist."}
+  suche:
+    - ["Der Tag, bis zu dem man antworten muss. Man trägt sie in den … ein.", keine-angst, KALENDER]
+    - ["Wer schreibt? Das ist der …", aufbau, ABSENDER]
+    - ["Das Thema vom Brief in einer Zeile", aufbau, BETREFF]
+    - ["Die Nummer von Ihrem Fall", aufbau, AKTENZEICHEN]
+    - ["Damit markiert man Text in Farbe: drei …", fuenf-fragen, TEXTMARKER]
+    - ["Vor einer Entscheidung fragt das Amt nach Ihrer Meinung.", arten, ANHÖRUNG]
+    - ["Ein Brief über Geld vom Gericht", arten, MAHNBESCHEID]
+    - ["Man bezahlt nicht alles auf einmal, sondern in …", arten, RATEN]
+    - ["Die Steuererklärung macht man online mit …", frist, ELSTER]
+    - ["Den echten Pass schickt man nie. Das ist das …", antworten, ORIGINAL]
+    - ["Man legt ein Papier in die Maschine und macht davon …", antworten, KOPIEN]
+    - ["Warnzeichen: Das Geld soll auf ein … im Ausland.", falsch, KONTO]
+    - ["Sie steht auch im falschen Brief: die …", falsch, TELEFONNUMMER]
+    - ["Eine Person, die mit Ihnen zum Amt geht", antworten, BEISTAND]
+    - ["Ein Brief mit der Post, den man beweisen kann", antworten, EINSCHREIBEN]
+    - ["So sagt man Nein zu einem Bescheid.", widerspruch, WIDERSPRUCH]
+    - ["Beim Finanzamt heißt das Nein so.", widerspruch, EINSPRUCH]
+    - ["Sie schreiben auch falsche Briefe.", falsch, BETRÜGER]
+  woerter: [ANTWORTEN, NACHBARIN, SORTIEREN, VERMIETER, EINPACKEN]
+  spiel: "Die Schneckenpost"
+  spickzettel:
+    - ["Drei Dinge suchen: Wer? Was? Bis …", "wann", ""]
+    - ["Zeit für den Widerspruch meistens:", "1", "Monat"]
+    - ["Gelber Umschlag, oft nur:", "2", "Wochen"]
+    - ["Man schickt dem Amt nur", "Kopien", ""]
+    - ["Um mehr Zeit bitten: vor dem Ende der", "Frist", ""]
+raetsel:
+  - ["Sie ist langsam und trägt ihr Haus.", SCHNECKE]
+  - ["Rot mit weißen Punkten, man isst ihn nicht.", PILZ]
+  - ["Es ist grün und wächst auf der Wiese.", GRAS]
+  - ["Sie macht Honig.", BIENE]
+  - ["Sie ist klein, arbeitet viel und wohnt im Hügel.", AMEISE]
+  - ["Sie ist gelb und schenkt Licht und Wärme.", SONNE]
+  - ["Man hat ihn dabei, wenn es regnet.", SCHIRM]
+  - ["Er bringt die Post.", BRIEFTRÄGER]
+  - ["Man steckt den Brief hinein.", UMSCHLAG]
+  - ["Es fällt vom Baum und ist grün oder braun.", BLATT]
+  - ["Es ist rund und hat Zahlen für die Zeit.", UHR]
+  - ["Ein Instrument mit vier Saiten", GEIGE]
+test:
+  abc:
+    - - ["Im Briefkasten liegt Post vom Amt. Was tun Sie zuerst?", "heute öffnen", "in den Schrank legen", "warten, bis noch ein zweiter Brief kommt", "Am selben Tag öffnen."]
+      - ["Der Brief ist sehr lang. Was suchen Sie zuerst?", "Wer? Was? Bis wann?", "alle Kommas", "die schwersten Wörter, eines nach dem anderen", "Drei Dinge reichen am Anfang."]
+      - ["Was schreiben Sie gleich auf den Brief?", "wann er gekommen ist", "Ihre Kontonummer", "wie Sie sich heute Morgen fühlen", "Datum darauf schreiben."]
+      - ["Was machen Sie mit dem Umschlag?", "behalten", "sofort verbrennen", "zurück an das Amt schicken", "Er zeigt, wann der Brief kam."]
+      - ["Wohin legen Sie Briefe vom Amt?", "immer an denselben Platz", "zur Werbung", "jeden an einen anderen Ort in der Wohnung", "So findet man sie wieder."]
+    - - ["Unter dem Brief ist keine Unterschrift. Was heißt das?", "Das ist oft normal.", "Er gilt nicht.", "Ich darf ihn sofort in den Müll werfen.", "Viele Briefe macht der Computer."]
+      - ["Im Brief steht „Mitwirkungspflicht“. Was will das Amt?", "dass ich mithelfe", "dass ich dort arbeite", "dass ich eine Strafe von 100 Euro bezahle", "Papiere schicken, dann geht es weiter."]
+      - ["Am Telefon fragt das Amt nach dem Aktenzeichen. Wo finden Sie es?", "oben im Brief", "im Pass", "auf der Karte von der Krankenkasse", "Es ist die Nummer von Ihrem Fall."]
+      - ["Wie liest man ein langes Wort am besten?", "von hinten", "gar nicht", "nur die ersten drei Buchstaben, das reicht", "Das letzte Stück sagt, was es ist."]
+      - ["„Wohnungsgeberbestätigung“: Was ist das?", "eine Bestätigung", "eine Wohnung", "ein Geschenk für den neuen Vermieter", "Das letzte Stück sagt es."]
+    - - ["Betreff: „Einladung“. Sie sind krank. Was tun Sie?", "vorher anrufen", "nichts", "zwei Wochen später eine Postkarte schreiben", "Und einen Nachweis schicken."]
+      - ["Betreff: „Anhörung“. Was tun Sie?", "antworten, wie es war", "ein Lied singen", "nichts, das Amt hat schon entschieden", "Das Amt fragt nach Ihrer Meinung."]
+      - ["Betreff: „Fehlende Unterlagen“. Was braucht das Amt?", "Papiere von mir", "mehr Geld", "einen neuen Computer für das Büro", "Schicken Sie Kopien."]
+      - ["Sie bekommen einen Bescheid. Was ist das?", "eine Entscheidung", "eine Frage", "Werbung für einen Kurs", "Das Amt hat entschieden."]
+      - ["Ein Mahnbescheid kommt, die Rechnung ist falsch. Was tun Sie?", "das Formular zurückschicken", "trotzdem zahlen", "nichts, denn das Gericht hat alles geprüft", "Dort kreuzt man „Widerspruch“ an."]
+    - - ["Sie finden ein Papier nicht rechtzeitig. Wann bitten Sie um mehr Zeit?", "vor dem Ende der Frist", "nach dem Ende", "erst wenn das Amt zum dritten Mal schreibt", "Dann ist es ganz normal."]
+      - ["Das Amt braucht Ihren Mietvertrag. Was schicken Sie?", "eine Kopie", "das Original", "ein Foto von der Wohnung", "Originale behält man selbst."]
+      - ["Was ist der beste Beweis, dass Ihr Brief beim Amt war?", "ein Stempel auf meiner Kopie", "mein gutes Gefühl", "ein Foto vom Briefkasten an der Ecke", "Er kostet nichts."]
+      - ["Wen dürfen Sie zum Amt mitbringen?", "eine Person, die hilft", "niemanden", "nur einen Anwalt mit einem Vertrag", "Zum Beispiel zum Übersetzen."]
+      - ["Sie verstehen den Brief nicht. Was sagen Sie am Telefon?", "„Bitte einfacher erklären.“", "„Falsch verbunden.“", "„Schreiben Sie nie wieder so einen Brief!“", "Fragen ist erlaubt."]
+    - - ["Der Bescheid hat eine falsche Zahl. Was können Sie tun?", "Widerspruch einlegen", "ihn zerreißen", "ein Jahr warten und dann noch einmal fragen", "Meistens in einem Monat."]
+      - ["Sie wissen den Grund für den Widerspruch noch nicht genau. Was tun Sie?", "ihn trotzdem pünktlich schicken", "keinen schicken", "warten, bis der Text perfekt ist", "Der Grund kann später kommen."]
+      - ["Schreiben ist schwer für Sie. Wie geht der Widerspruch auch?", "im Amt sagen, dort schreibt jemand", "mit einem Lied", "nur mit einem teuren Anwalt", "Das heißt: zur Niederschrift."]
+      - ["Was kostet ein Widerspruch beim Jobcenter?", "nichts", "50 Euro", "so viel wie eine Miete", "Er ist kostenlos."]
+      - ["Im Amt steht: „Widerspruch nur mit Unterschrift.“ Was reicht meistens nicht?", "eine einfache E-Mail", "ein Brief", "ein Brief, den man selbst abgibt", "Man unterschreibt und gibt ab."]
+    - - ["Ein Brief will sofort Geld, mit QR-Code. Was tun Sie?", "beim Amt nachfragen", "sofort scannen", "die Hälfte bezahlen, das ist sicher", "Ein Amt gibt Ihnen Zeit."]
+      - ["Woher nehmen Sie die Telefonnummer, wenn ein Brief komisch ist?", "von der Seite vom Amt", "aus dem Brief", "aus einer Nachricht von einer fremden Person", "Im falschen Brief ist auch die Nummer falsch."]
+      - ["Was ist ein Warnzeichen?", "ein Konto im Ausland", "ein Aktenzeichen", "der Name von der Stadt oben im Brief", "Auch Drohungen sind verdächtig."]
+      - ["Die Frist ist seit gestern vorbei. Was tun Sie?", "heute noch anrufen", "umziehen", "den Brief verstecken und nichts sagen", "Oft ist es noch in Ordnung."]
+      - ["Sie fahren vier Wochen weg. Was machen Sie mit der Post?", "Jemand leert den Briefkasten.", "Ich klebe ihn zu.", "Nichts, im Urlaub gelten keine Fristen.", "Urlaub hilft bei Fristen selten."]
+  janein:
+    - - ["Muss man am ersten Tag alles im Brief verstehen?", nein, "Drei Dinge reichen."]
+      - ["Kann in einem Brief vom Amt etwas Gutes stehen?", ja, "Zum Beispiel: Sie bekommen Geld."]
+      - ["Haben nur Ausländer Angst vor Amtsbriefen?", nein, "Auch vielen Deutschen geht es so."]
+      - ["Hilft eine Liste mit allen Fristen?", ja, "Zum Beispiel am Kühlschrank."]
+      - ["Soll man alte Bescheide schnell wegwerfen?", nein, "Manche braucht man noch nach Jahren."]
+    - - ["Gilt ein gelber Umschlag schon, wenn er im Briefkasten liegt?", ja, "Darum sofort lesen."]
+      - ["Hat das Gericht beim Mahnbescheid die Rechnung geprüft?", nein, "Darum gibt es den Widerspruch."]
+      - ["Darf man bei einer hohen Rechnung nach Raten fragen?", ja, "Fragen Sie früh."]
+      - ["Zahlt jede Person in einer Wohnung den Rundfunkbeitrag?", nein, "Eine Person pro Wohnung."]
+      - ["Zahlt man Rundfunkbeitrag auch ohne Fernseher?", ja, "Pro Wohnung."]
+    - - ["Reicht es, die Antwort am letzten Tag erst abzuschicken?", nein, "Sie muss dann schon dort sein."]
+      - ["Kann das Amt die Zeit für den Widerspruch verlängern?", nein, "Sie steht im Gesetz."]
+      - ["Der letzte Tag ist ein Sonntag. Gilt dann der Montag?", ja, "Der nächste Arbeitstag."]
+      - ["Kann ein Bescheid auch digital kommen?", ja, "Zum Beispiel in ELSTER."]
+      - ["Läuft die Frist, wenn man den digitalen Bescheid nicht öffnet?", ja, "Öffnen Sie ihn bald."]
+    - - ["Braucht eine Antwort an das Amt perfektes Deutsch?", nein, "Sie braucht Aktenzeichen, Datum, Anliegen und Namen."]
+      - ["Darf man das Amt bitten, etwas schriftlich zu geben?", ja, "Dann hat man einen Beweis."]
+      - ["Notiert man nach dem Anruf den Namen der Person?", ja, "Auch Datum und Uhrzeit."]
+      - ["Sind Briefe an das Amt in jeder Sprache erlaubt?", nein, "Die Amtssprache ist Deutsch."]
+      - ["Kann man im Online-Portal vom Amt Papiere hochladen?", ja, "Speichern Sie die Bestätigung."]
+  wort:
+    - - ["Brief vom 7. Mai, Frist: ein Monat. Welcher Tag ist der letzte?", "7. Juni", "7.6., 07.06.", "Gleiche Zahl, nächster Monat."]
+      - ["Brief vom 11. August, Frist: ein Monat. Welcher Tag ist der letzte?", "11. September", "11.9., 11.09.", "Gleiche Zahl, nächster Monat."]
+      - ["Brief vom 4. Februar, Frist: ein Monat. Welcher Tag ist der letzte?", "4. März", "4.3., 04.03.", "Gleiche Zahl, nächster Monat."]
+      - ["Brief vom 16. Oktober, Frist: ein Monat. Welcher Tag ist der letzte?", "16. November", "16.11.", "Gleiche Zahl, nächster Monat."]
+      - ["Brief vom 9. Juni, Frist: ein Monat. Welcher Tag ist der letzte?", "9. Juli", "9.7., 09.07.", "Gleiche Zahl, nächster Monat."]
+    - - ["Gelber Umschlag vom 5. April, Frist: zwei Wochen. Welcher Tag ist der letzte?", "19. April", "19.4., 19.04.", "5 und 14 Tage."]
+      - ["Gelber Umschlag vom 8. Juli, Frist: zwei Wochen. Welcher Tag ist der letzte?", "22. Juli", "22.7., 22.07.", "8 und 14 Tage."]
+      - ["Gelber Umschlag vom 1. Dezember, Frist: zwei Wochen. Welcher Tag ist der letzte?", "15. Dezember", "15.12.", "1 und 14 Tage."]
+      - ["Gelber Umschlag vom 10. Januar, Frist: zwei Wochen. Welcher Tag ist der letzte?", "24. Januar", "24.1., 24.01.", "10 und 14 Tage."]
+      - ["Gelber Umschlag vom 12. März, Frist: zwei Wochen. Welcher Tag ist der letzte?", "26. März", "26.3., 26.03.", "12 und 14 Tage."]
+    - - ["Der letzte Tag ist Samstag, der 6. Der Montag ist frei (Feiertag). Welcher Wochentag gilt?", "Dienstag", "der 9.", "Der nächste Arbeitstag."]
+      - ["Der letzte Tag ist ein Sonntag. Welcher Wochentag gilt dann?", "Montag", "—", "Der nächste Arbeitstag."]
+      - ["Der letzte Tag ist ein Feiertag, ein Mittwoch. Welcher Wochentag gilt dann?", "Donnerstag", "—", "Der nächste Arbeitstag."]
+      - ["Der letzte Tag ist ein Feiertag, ein Donnerstag. Welcher Wochentag gilt dann?", "Freitag", "—", "Der nächste Arbeitstag."]
+      - ["Der letzte Tag ist ein Feiertag, ein Dienstag. Welcher Wochentag gilt dann?", "Mittwoch", "—", "Der nächste Arbeitstag."]
+    - - ["Strafe 90 Euro, Sie zahlen in 3 gleichen Raten. Wie viel Euro ist eine Rate?", "30", "30 Euro", "90 geteilt durch 3."]
+      - ["Strafe 80 Euro, Sie zahlen in 2 gleichen Raten. Wie viel Euro ist eine Rate?", "40", "40 Euro", "80 geteilt durch 2."]
+      - ["Rechnung 200 Euro, Sie zahlen in 4 gleichen Raten. Wie viel Euro ist eine Rate?", "50", "50 Euro", "200 geteilt durch 4."]
+      - ["Rechnung 300 Euro, Sie zahlen in 5 gleichen Raten. Wie viel Euro ist eine Rate?", "60", "60 Euro", "300 geteilt durch 5."]
+      - ["Rechnung 700 Euro, Sie zahlen in 10 gleichen Raten. Wie viel Euro ist eine Rate?", "70", "70 Euro", "700 geteilt durch 10."]
+    - - ["„… bis zum 28. Januar“. Erinnerung drei Tage vorher: Am wievielten Januar?", "25", "25. Januar", "28 – 3."]
+      - ["„… bis zum 20. Mai“. Erinnerung drei Tage vorher: Am wievielten Mai?", "17", "17. Mai", "20 – 3."]
+      - ["„… bis zum 16. Juni“. Erinnerung drei Tage vorher: Am wievielten Juni?", "13", "13. Juni", "16 – 3."]
+      - ["„… bis zum 30. September“. Erinnerung drei Tage vorher: Am wievielten September?", "27", "27. September", "30 – 3."]
+      - ["„… bis zum 21. November“. Erinnerung drei Tage vorher: Am wievielten November?", "18", "18. November", "21 – 3."]

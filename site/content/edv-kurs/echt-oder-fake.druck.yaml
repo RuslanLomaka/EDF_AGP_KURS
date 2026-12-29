@@ -1,0 +1,180 @@
+# Worksheet and test of the lesson "Echt oder Fake?"; format: CLAUDE.md, "Worksheets and tests".
+blatt:
+  titel: "Werden Sie Detektivin oder Detektiv"
+  auftakt: "Im Hafen schreibt jemand falsche Job-Angebote. Prüfen Sie die Fälle und finden Sie das **Lösungswort**."
+  wissen:
+    - ["Auch Betrüger können perfektes Deutsch schreiben.", ja]
+    - ["Falsche Jobs gibt es auch auf bekannten Jobportalen.", ja]
+    - ["Eine Firma braucht vor dem Gespräch ein Foto vom Ausweis.", nein]
+    - ["Geld weiterleiten für Fremde ist ein normaler Job.", nein]
+    - ["Wer für Fremde Geld weiterleitet, kann eine Anzeige bekommen.", ja]
+    - ["Nach einem Betrug löscht man am besten alle Nachrichten.", nein]
+    - ["Für einen neuen Job muss man zuerst Geld bezahlen.", nein]
+    - ["Eine kleine Firma steht vielleicht nicht im Handelsregister.", ja]
+  rechnen:
+    titel: "Rechnen Sie: Wie viel Lohn pro Stunde verspricht die Nachricht?"
+    beispiel: {person: olsen, text: "Angebot: 200 Euro für 10 Stunden. Das sind **20 Euro** pro Stunde.", leiste: ["200 Euro", "geteilt durch 10", "=", "20 Euro"]}
+    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen. Klingt der Lohn zu gut?"
+    plaetze:
+      - person: arjun
+        text: "Angebot im Chat: **{}**, nur „Päckchen annehmen“. Pro Stunde: ____"
+        varianten:
+          - ["3.000 Euro für 40 Stunden", "75 Euro", "60 Euro", "120 Euro"]
+          - ["2.400 Euro für 20 Stunden", "120 Euro", "48 Euro", "100 Euro"]
+          - ["1.800 Euro für 20 Stunden", "90 Euro", "36 Euro", "80 Euro"]
+          - ["4.000 Euro für 50 Stunden", "80 Euro", "200 Euro", "90 Euro"]
+          - ["2.100 Euro für 30 Stunden", "70 Euro", "63 Euro", "90 Euro"]
+      - person: mila
+        text: "Angebot im Chat: **{}**, „App testen“. Pro Stunde: ____"
+        varianten:
+          - ["150 Euro für 3 Stunden", "50 Euro", "45 Euro", "30 Euro"]
+          - ["220 Euro für 4 Stunden", "55 Euro", "44 Euro", "88 Euro"]
+          - ["130 Euro für 2 Stunden", "65 Euro", "26 Euro", "75 Euro"]
+          - ["340 Euro für 4 Stunden", "85 Euro", "34 Euro", "68 Euro"]
+          - ["190 Euro für 2 Stunden", "95 Euro", "38 Euro", "85 Euro"]
+      - person: sari
+        text: "Anzeige der Reederei: **{}** im Büro. Pro Stunde: ____"
+        varianten:
+          - ["640 Euro für 40 Stunden", "16 Euro", "14 Euro", "24 Euro"]
+          - ["340 Euro für 20 Stunden", "17 Euro", "15 Euro", "34 Euro"]
+          - ["540 Euro für 30 Stunden", "18 Euro", "20 Euro", "27 Euro"]
+          - ["190 Euro für 10 Stunden", "19 Euro", "21 Euro", "29 Euro"]
+          - ["320 Euro für 20 Stunden", "16 Euro", "12 Euro", "32 Euro"]
+  wahl:
+    titel: "Was ist hier los?"
+    anleitung: "Welches Warnzeichen sehen Sie? Kreuzen Sie an."
+    optionen: ["Geld oder Pakete", "Daten vorab", "kein Warnzeichen"]
+    plaetze:
+      - person: hoppe
+        varianten:
+          - {text: "Sie soll Pakete aus dem Internet annehmen und nach Übersee schicken.", richtig: 0, warum: "Pakete weiterleiten: immer Finger weg."}
+          - {text: "Eine Firma bittet per E-Mail um Lebenslauf und Zeugnisse.", richtig: 2, warum: "Das ist bei einer Bewerbung normal."}
+          - {text: "„Zeigen Sie im Video Ihren Ausweis, um unsere Bank zu testen.“", richtig: 1, warum: "So entsteht ein Konto auf Ihren Namen."}
+          - {text: "Der Vertrag ist unterschrieben. Jetzt fragt die Firma nach der Kontonummer.", richtig: 2, warum: "Nach dem Vertrag braucht die Firma sie."}
+          - {text: "Sie soll 50 Euro für eine Schulung bezahlen, dann bekommt sie den Job.", richtig: 0, warum: "Für einen Job zahlt man nicht."}
+      - person: arjun
+        varianten:
+          - {text: "Die Bäckerei lädt zum Gespräch in den Laden ein.", richtig: 2, warum: "Ein Gespräch vor Ort ist normal."}
+          - {text: "„Wir brauchen Ihre Kontonummer vor dem ersten Gespräch.“", richtig: 1, warum: "Kontodaten erst nach dem Arbeitsvertrag."}
+          - {text: "Ein Unbekannter sucht jemanden mit Konto für „Überweisungen aus dem Ausland“.", richtig: 0, warum: "Ihr Konto ist nur für Sie da."}
+          - {text: "„Senden Sie heute Ihre Steuer-ID, das Gespräch kommt später.“", richtig: 1, warum: "Die Steuer-ID erst nach dem Vertrag."}
+          - {text: "Im Gespräch vor Ort möchte die Chefin kurz den Ausweis sehen.", richtig: 2, warum: "Vor Ort zeigen ist in Ordnung."}
+      - person: mila
+        varianten:
+          - {text: "„Schicken Sie uns zuerst ein Foto vom Ausweis, dann reden wir.“", richtig: 1, warum: "Ein Foto vom Ausweis schickt man nicht im Chat."}
+          - {text: "Ein „Zahlungsmanager“ will 900 Euro auf ihr Konto schicken. Sie gibt sie weiter.", richtig: 0, warum: "Das Geld ist gestohlen."}
+          - {text: "Auf der Website der Firma steht dieselbe Stelle, mit Adresse und Telefon.", richtig: 2, warum: "So kann man die Firma gut prüfen."}
+          - {text: "Sie bekommt 10 Euro für jedes Paket, das sie umpackt und weiterschickt.", richtig: 0, warum: "Die Waren sind mit fremden Daten bestellt."}
+          - {text: "„Wir müssen Ihren Aufenthaltstitel als Foto im Messenger haben.“", richtig: 1, warum: "Man zeigt ihn vor Ort im Gespräch."}
+  suche:
+    - ["Er lässt Geld über sein Konto laufen. Wie heißt der Fake-Job?", warum, FINANZAGENT]
+    - ["Er nimmt Waren an und schickt sie weiter.", warum, PAKETAGENT]
+    - ["Mit gestohlenem Geld arbeiten: Dafür gibt es eine Anzeige wegen …", warum, GELDWÄSCHE]
+    - ["Wie sind Betrugs-Nachrichten heute? Freundlich und …", ki-betrug, FEHLERFREI]
+    - ["Hier steht auf einer Website die echte Adresse.", pruefen, IMPRESSUM]
+    - ["Jede GmbH steht im …", pruefen, HANDELSREGISTER]
+    - ["Rufen Sie die Nummer von dieser Seite an.", pruefen, WEBSITE]
+    - ["Machen Sie davon Bilder. Sie sind Ihre Beweise.", reingefallen, NACHRICHTEN]
+    - ["Dort fragt man: Welche Verträge gibt es zu meinem Namen?", reingefallen, SCHUFA]
+    - ["Eine Stelle mit Rat für Käufer", reingefallen, VERBRAUCHERZENTRALE]
+    - ["Bilder vom Bildschirm", reingefallen, SCREENSHOTS]
+  woerter: [NACHRICHT, HAFENHUND, ASSISTENT, PRAKTIKUM, RENTNERIN]
+  spiel: "Das Phantom vom Hafen"
+  spickzettel:
+    - ["So viele Warnzeichen nennt die Lektion:", 6, "Zeichen"]
+    - ["Karte sperren:", "116 116", "(Telefon)"]
+    - ["Ausweis zeigen:", "vor Ort", "(nicht im Chat)"]
+    - ["Kontodaten erst nach dem", "Vertrag", ""]
+    - ["Nach einem Betrug zuerst anrufen:", "Bank", ""]
+raetsel:
+  - ["Es fährt auf dem Wasser.", SCHIFF]
+  - ["Es schwimmt im Meer.", FISCH]
+  - ["Er bellt.", HUND]
+  - ["Sie hilft, wenn etwas gestohlen wurde.", POLIZEI]
+  - ["Damit ruft man an.", TELEFON]
+  - ["Es liegt in der Geldbörse.", GELD]
+  - ["Man klebt es und schickt es weg.", PAKET]
+  - ["Damit öffnet man die Tür.", SCHLÜSSEL]
+  - ["Dort legen Schiffe an.", HAFEN]
+  - ["Sie ist dunkel und kommt nach dem Abend.", NACHT]
+  - ["Damit macht man Bilder.", KAMERA]
+  - ["Er wohnt nebenan.", NACHBAR]
+test:
+  abc:
+    - - ["Eine Nachricht: „Geld kommt auf dein Konto, du schickst es weiter.“ Was ist das?", "ein Betrug", "ein normaler Bürojob", "eine Hilfe von der Bank", "Das Geld ist gestohlen."]
+      - ["Eine „Logistikfirma“ schickt Pakete zu Ihnen nach Hause. Sie sollen sie weiterschicken. Was tun Sie?", "Ich lehne ab.", "Ich nehme zuerst nur kleine Pakete.", "Ich frage nach mehr Geld.", "Die Waren sind mit fremden Daten bestellt."]
+      - ["Sie sollen „zum Test“ ein Konto eröffnen. Was passiert wirklich?", "Es ist ein echtes Konto.", "Die Bank löscht es nach einer Woche.", "Es ist nur ein Übungskonto.", "Die Betrüger benutzen das Konto."]
+      - ["Sie sollen Videos liken und dann 100 Euro einzahlen. Was stimmt?", "Der Gewinn in der App ist erfunden.", "Man bekommt sicher 200 Euro zurück.", "Das ist ein Minijob.", "Zuerst kommen kleine Beträge, dann ist das Geld weg."]
+      - ["Ein Cousin von einem Freund will Geld über Ihr Konto schicken. Was sagen Sie?", "freundlich Nein", "Ja, aber nur einmal", "Ja, für 10 Prozent", "Ihr Konto ist nur für Sie da."]
+    - - ["Woran merkt man, dass etwas nicht stimmt?", "Die Firma schreibt nur per Messenger.", "Die Firma hat eine Adresse.", "Die Firma lädt zum Gespräch ein.", "So kann man die Firma nicht prüfen."]
+      - ["Bei welchem Angebot sind Sie vorsichtig?", "Man bekommt den Job ohne Gespräch.", "In der Anzeige steht die Arbeitszeit.", "Eine Mitarbeiterin ruft aus dem Büro an.", "Eine Zusage ohne Gespräch ist verdächtig."]
+      - ["Welcher Satz ist verdächtig?", "„Antworten Sie nur heute!“", "„Bewerben Sie sich bis Ende Mai.“", "„Arbeitsort: Bremen“", "Betrüger machen Druck."]
+      - ["Was verlangt eine echte Firma nicht?", "Man soll ein fremdes Programm installieren.", "Man soll einen Lebenslauf schicken.", "Man soll um 9 Uhr im Büro sein.", "So kommen Betrüger an Ihre Daten."]
+      - ["Was klingt zu gut?", "sehr viel Lohn für sehr wenig Arbeit", "ein Lohn wie in anderen Firmen", "ein Vertrag auf Papier", "Zu gut ist oft nicht wahr."]
+    - - ["Eine Nachricht hat keinen einzigen Fehler. Was heißt das?", "Es sagt nichts über die Firma.", "Die Firma ist sicher echt.", "Ein Lehrer hat sie geschrieben.", "Auch Betrüger schreiben mit KI."]
+      - ["Worauf achten Sie bei einer Nachricht am meisten?", "auf den Inhalt", "auf die Kommas", "auf die Länge", "Die Sprache kann perfekt sein."]
+      - ["Eine KI sagt: „Diese Anzeige ist in Ordnung.“ Was machen Sie?", "Ich prüfe die Firma selbst.", "Ich schicke sofort meinen Ausweis.", "Ich frage nicht weiter.", "Am Ende entscheiden Sie."]
+      - ["Sie sind sicher: Die Nachricht ist Betrug. Was ist am besten?", "nicht antworten", "lange diskutieren", "die eigene Adresse schicken", "Jede Antwort zeigt: Ihre Nummer ist aktiv."]
+      - ["Was dürfen Sie nicht in eine KI kopieren?", "Ihre Kontonummer", "eine erfundene Anzeige", "eine Frage zu Warnzeichen", "Persönliche Daten bleiben draußen."]
+    - - ["Wie finden Sie die richtige Telefonnummer einer Firma?", "auf der echten Website", "in der Nachricht aus dem Chat", "beim Absender", "Die Nummer in der Nachricht kann falsch sein."]
+      - ["Sie rufen eine Firma an. Was fragen Sie?", "„Ist diese Stelle wirklich von Ihnen?“", "„Soll ich Ihnen Geld schicken?“", "„Wie ist die PIN von Ihrer Karte?“", "Betrüger benutzen Namen von echten Firmen."]
+      - ["Ein kleiner Friseursalon steht nicht im Handelsregister. Was heißt das?", "Das kann ganz normal sein.", "Das ist sicher Betrug.", "Der Salon ist geschlossen.", "Kleine Betriebe stehen oft nicht darin."]
+      - ["Wonach suchen Sie im Internet, wenn Sie eine Firma prüfen?", "nach dem Namen und „Betrug“", "nach dem Wetter dort", "nach dem Hobby der Chefin", "So finden Sie Warnungen von anderen."]
+      - ["Der Name der Firma ist bekannt und echt. Reicht das?", "nein, das reicht nicht", "ja, dann ist alles sicher", "ja, wenn das Logo schön ist", "Betrüger benutzen auch echte Namen."]
+    - - ["Sie haben Geld von Fremden auf dem Konto. Was machen Sie zuerst?", "die Bank anrufen", "das Geld ausgeben", "das Geld weiterschicken", "Die Bank kann noch helfen."]
+      - ["Sie sind auf Betrüger reingefallen. Was machen Sie mit dem Chat?", "Ich mache Screenshots.", "Ich lösche ihn sofort.", "Ich schreibe böse Nachrichten.", "Das sind Ihre Beweise."]
+      - ["Wo erstattet man eine Anzeige?", "bei der Polizei", "beim Jobcenter", "bei der Schufa", "Vor Ort oder in der Onlinewache."]
+      - ["Sie haben ein Foto vom Ausweis geschickt. Worauf achten Sie in den nächsten Monaten?", "auf fremde Rechnungen", "auf neue Nachrichten von Freunden", "auf das Wetter", "Vielleicht bestellt jemand mit Ihrem Namen."]
+      - ["Wer hilft mit einem „Notfall-Check“?", "die Verbraucherzentrale", "das Finanzamt", "die Betrüger", "Sie zeigt die Schritte nach einem Betrug."]
+    - - ["Wann gibt man der Firma die Kontonummer?", "nach dem Arbeitsvertrag", "in der ersten Nachricht", "vor dem Gespräch", "Die Firma braucht sie für den Lohn."]
+      - ["Was schickt man mit einer normalen Bewerbung?", "Lebenslauf und Zeugnisse", "Ausweis und Kontonummer", "Geld für die Schulung", "Mehr braucht die Firma noch nicht."]
+      - ["Wo darf die Firma Ihren Ausweis sehen?", "im Gespräch vor Ort", "im Chat", "in einem Video für eine Bank", "Zeigen ist in Ordnung, ein Foto schicken nicht."]
+      - ["Warum fragt eine echte Firma nach dem Aufenthaltstitel?", "Sie muss wissen: Darf die Person arbeiten?", "Sie will ein Konto eröffnen.", "Sie verkauft die Daten.", "Das muss die Firma prüfen."]
+      - ["Wozu braucht die Firma nach dem Vertrag die Steuer-ID?", "für den Lohn", "für das Impressum", "für die Polizei", "Damit rechnet sie die Steuer aus."]
+  janein:
+    - - ["Kann man bestraft werden, obwohl man selbst getäuscht wurde?", ja, "Wenn man es leicht erkennen konnte."]
+      - ["Holt die Bank gestohlenes Geld vom Konto zurück?", ja, "Dann fehlt oft eigenes Geld."]
+      - ["Darf man 5 Prozent behalten, wenn man fremdes Geld weiterschickt?", nein, "Das ist Geldwäsche."]
+      - ["Ist ein Paketjob von zu Hause für Unbekannte sicher?", nein, "Die Waren sind oft gestohlen."]
+      - ["Muss man vor einem Job Geld für Arbeitskleidung überweisen?", nein, "Das ist ein bekannter Trick."]
+    - - ["Ist ein einziges Warnzeichen immer schon ein Beweis?", nein, "Aber man wird vorsichtig."]
+      - ["Kontakt nur über Telegram: Ist das ein Warnzeichen?", ja, "Echte Firmen haben auch E-Mail und Telefon."]
+      - ["Soll man bei drei Warnzeichen vorsichtiger sein als bei einem?", ja, "Je mehr, desto vorsichtiger."]
+      - ["Ist eine Anzeige ohne Firmennamen verdächtig?", ja, "Man kann niemanden prüfen."]
+      - ["Sind 95 Euro pro Stunde für eine Hilfe im Lager normal?", nein, "Das ist viel zu viel."]
+    - - ["Kann ein Betrüger eine schöne Website haben?", ja, "Darum prüft man mehr als das Aussehen."]
+      - ["Kann man selbst im Handelsregister nachsehen?", ja, "Es ist im Internet."]
+      - ["Ist jede Anzeige auf einem großen Jobportal echt?", nein, "Auch dort gibt es falsche."]
+      - ["Hat eine deutsche Firmen-Website normalerweise ein Impressum?", ja, "Dort stehen Name und Adresse."]
+      - ["Darf man eine Firma anrufen und nach einer Stelle fragen?", ja, "Das ist normal und klug."]
+    - - ["Man bekommt eine Anzeige und wird beschuldigt. Muss man sofort alles erzählen?", nein, "Zuerst zum Rechtsanwalt."]
+      - ["Kann man seine Karte auch nachts sperren?", ja, "Die Nummer geht rund um die Uhr."]
+      - ["Kostet die Datenkopie bei der Schufa Geld?", nein, "Sie ist kostenlos."]
+      - ["Muss man sich schämen, wenn man auf Betrüger reingefallen ist?", nein, "Das passiert auch klugen Menschen."]
+      - ["Kann man in vielen Bundesländern online eine Anzeige machen?", ja, "Dafür gibt es die Onlinewache."]
+  wort:
+    - - ["Eine Nachricht verspricht 600 Euro für 6 Stunden. Wie viel Euro pro Stunde sind das?", "100", "100 Euro", "600 geteilt durch 6."]
+      - ["Eine Nachricht verspricht 800 Euro für 10 Stunden. Wie viel Euro pro Stunde sind das?", "80", "80 Euro", "800 geteilt durch 10."]
+      - ["Eine Nachricht verspricht 450 Euro für 5 Stunden. Wie viel Euro pro Stunde sind das?", "90", "90 Euro", "450 geteilt durch 5."]
+      - ["Eine Nachricht verspricht 280 Euro für 4 Stunden. Wie viel Euro pro Stunde sind das?", "70", "70 Euro", "280 geteilt durch 4."]
+      - ["Eine Nachricht verspricht 240 Euro für 2 Stunden. Wie viel Euro pro Stunde sind das?", "120", "120 Euro", "240 geteilt durch 2."]
+    - - ["Sie bekommen 2.000 Euro von Fremden und schicken 1.800 Euro weiter. Die Bank holt 2.000 Euro zurück. Wie viel Euro fehlen Ihnen?", "1.800", "1.800 Euro", "Das weitergeschickte Geld ist weg."]
+      - ["Sie bekommen 1.500 Euro von Fremden und schicken 1.400 Euro weiter. Die Bank holt 1.500 Euro zurück. Wie viel Euro fehlen Ihnen?", "1.400", "1.400 Euro", "Das weitergeschickte Geld ist weg."]
+      - ["Sie bekommen 900 Euro von Fremden und schicken 850 Euro weiter. Die Bank holt 900 Euro zurück. Wie viel Euro fehlen Ihnen?", "850", "850 Euro", "Das weitergeschickte Geld ist weg."]
+      - ["Sie bekommen 3.000 Euro von Fremden und schicken 2.700 Euro weiter. Die Bank holt 3.000 Euro zurück. Wie viel Euro fehlen Ihnen?", "2.700", "2.700 Euro", "Das weitergeschickte Geld ist weg."]
+      - ["Sie bekommen 1.000 Euro von Fremden und schicken 950 Euro weiter. Die Bank holt 1.000 Euro zurück. Wie viel Euro fehlen Ihnen?", "950", "950 Euro", "Das weitergeschickte Geld ist weg."]
+    - - ["Man zahlt 60 Euro „Gebühr“ und bekommt keinen Job. Drei Leute im Haus machen das. Wie viel Euro haben die Betrüger?", "180", "180 Euro", "3 mal 60."]
+      - ["Man zahlt 40 Euro „Gebühr“ und bekommt keinen Job. Fünf Leute im Haus machen das. Wie viel Euro haben die Betrüger?", "200", "200 Euro", "5 mal 40."]
+      - ["Man zahlt 70 Euro „Gebühr“ und bekommt keinen Job. Vier Leute im Haus machen das. Wie viel Euro haben die Betrüger?", "280", "280 Euro", "4 mal 70."]
+      - ["Man zahlt 55 Euro „Gebühr“ und bekommt keinen Job. Zwei Leute im Haus machen das. Wie viel Euro haben die Betrüger?", "110", "110 Euro", "2 mal 55."]
+      - ["Man zahlt 90 Euro „Gebühr“ und bekommt keinen Job. Drei Leute im Haus machen das. Wie viel Euro haben die Betrüger?", "270", "270 Euro", "3 mal 90."]
+    - - ["Welche Nummer sperrt Karten? 116 …", "116", "116 116", "Rund um die Uhr."]
+      - ["Wie nennt man eine Frau, die andere betrügt?", "Betrügerin", "die Betrügerin", "Ein Mann ist ein Betrüger."]
+      - ["Wie heißt das Gegenteil von „echt“ auf Englisch? Echt oder … (4 Buchstaben)", "Fake", "der Fake", "Auf Deutsch: falsch."]
+      - ["Wie heißt ein Bild vom Bildschirm? (englisches Wort)", "Screenshot", "der Screenshot, Screen-Shot", "Es ist ein Beweis."]
+      - ["Wer schreibt heute für Betrüger fehlerfreie Texte? (zwei Buchstaben)", "KI", "die KI, AI", "Künstliche Intelligenz."]
+    - - ["Aus einem Text: „Heute noch antworten, sonst ist der Job weg!“ Betrüger machen … (5 Buchstaben)", "Druck", "Zeitdruck", "Sie sollen nicht nachdenken."]
+      - ["Sie finden den Namen der Firma auf ihrer Website ganz unten. Wie heißt die Seite?", "Impressum", "das Impressum", "Dort steht auch die Adresse."]
+      - ["Was unterschreibt man, bevor die Firma Kontodaten bekommt?", "Arbeitsvertrag", "den Arbeitsvertrag, Vertrag", "Vorher braucht die Firma sie nicht."]
+      - ["Wie heißt das geheime Wort für Ihr Konto im Internet?", "Passwort", "das Passwort, Kennwort", "Man sagt es niemandem."]
+      - ["Man soll fremdes Geld weiterschicken. Wie heißt dieser falsche Job?", "Finanzagent", "Zahlungsmanager", "Das ist kein echter Beruf."]

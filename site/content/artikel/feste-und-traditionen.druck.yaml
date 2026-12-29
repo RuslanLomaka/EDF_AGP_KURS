@@ -1,0 +1,190 @@
+# Worksheet and test of the lesson "Feste und Traditionen"; format: CLAUDE.md, "Worksheets and tests".
+# No dates of a single year here: the lesson moves on by one year every autumn, this file can stay.
+blatt:
+  titel: "Eine Reise durch das Jahr"
+  auftakt: "Auf dem Kalendermeer ist jedes Fest eine Insel. Reisen Sie durch das Jahr und finden Sie das **Lösungswort**."
+  wissen:
+    - ["Am 3. Oktober haben die meisten frei.", ja]
+    - ["Heiligabend ist ein gesetzlicher Feiertag.", nein]
+    - ["Einmal im Jahr darf man die ganze Nacht laut feiern.", nein]
+    - ["In Deutschland gratuliert man nie vor dem Geburtstag.", ja]
+    - ["An Feiertagen sind fast alle Geschäfte zu.", ja]
+    - ["Alle Bundesländer haben genau dieselben Feiertage.", nein]
+    - ["Ein Feiertag mitten im Urlaub kostet einen Urlaubstag.", nein]
+    - ["Zum Kaffee bringt man gern etwas Kleines mit.", ja]
+  rechnen:
+    titel: "Rechnen Sie: Wie lange ist frei?"
+    beispiel: {person: montag, text: "Donnerstag ist Feiertag. Freitag nimmt er Urlaub, dann kommt das Wochenende. Frei: **4 Tage**.", leiste: ["Donnerstag", "Freitag", "Samstag", "Sonntag"]}
+    anleitung: "Alle arbeiten von Montag bis Freitag. Suchen Sie Ihr Ergebnis und schreiben Sie den Buchstaben in das Kästchen."
+    plaetze:
+      - person: elif
+        text: "Sie hat **{}** Urlaub im Jahr. Für Brückentage nimmt sie 4 Tage. Es bleiben ____"
+        varianten:
+          - ["30 Tage", "26 Tage", "34 Tage", "24 Tage"]
+          - ["28 Tage", "24 Tage", "32 Tage", "22 Tage"]
+          - ["25 Tage", "21 Tage", "29 Tage", "19 Tage"]
+          - ["27 Tage", "23 Tage", "31 Tage", "20 Tage"]
+          - ["24 Tage", "20 Tage", "28 Tage", "18 Tage"]
+      - person: vroni
+        text: "Am Feiertag ist zu. Sonst arbeitet sie an diesem Tag **{}** für 16 Euro pro Stunde. Sie bekommt ____"
+        tipp: "Tipp: Der Lohn ist so hoch wie an einem normalen Tag."
+        varianten:
+          - ["5 Stunden", "80 Euro", "0 Euro", "160 Euro"]
+          - ["6 Stunden", "96 Euro", "0 Euro", "192 Euro"]
+          - ["4 Stunden", "64 Euro", "0 Euro", "128 Euro"]
+          - ["8 Stunden", "128 Euro", "0 Euro", "256 Euro"]
+          - ["7 Stunden", "112 Euro", "0 Euro", "224 Euro"]
+      - person: jupp
+        text: "Für ein Geschenk im Team geben **{}** je 3 Euro. Zusammen sind das ____"
+        varianten:
+          - ["9 Leute", "27 Euro", "12 Euro", "30 Euro"]
+          - ["12 Leute", "36 Euro", "15 Euro", "33 Euro"]
+          - ["11 Leute", "33 Euro", "14 Euro", "36 Euro"]
+          - ["8 Leute", "24 Euro", "11 Euro", "27 Euro"]
+          - ["15 Leute", "45 Euro", "18 Euro", "42 Euro"]
+  wahl:
+    titel: "Muss ich arbeiten?"
+    anleitung: "Der Tag ist ein Mittwoch. Was gilt? Kreuzen Sie an."
+    optionen: ["überall frei", "je nach Land", "Arbeitstag"]
+    plaetze:
+      - person: sonntag
+        varianten:
+          - {text: "Er freut sich auf den 25. Dezember.", richtig: 0, warum: "Der erste Weihnachtstag gilt überall."}
+          - {text: "Er feiert den Reformationstag am 31. Oktober.", richtig: 1, warum: "Nur in manchen Ländern, zum Beispiel in Brandenburg."}
+          - {text: "Es ist der 31. Dezember, Silvester.", richtig: 2, warum: "Silvester ist kein Feiertag."}
+          - {text: "Es ist der 1. Januar, Neujahr.", richtig: 0, warum: "Neujahr gilt überall."}
+          - {text: "Es ist der 8. März, Frauentag.", richtig: 1, warum: "Zum Beispiel in Berlin frei."}
+      - person: elif
+        varianten:
+          - {text: "Es ist der 24. Dezember, Heiligabend.", richtig: 2, warum: "Heiligabend ist kein Feiertag."}
+          - {text: "Es ist der 1. Mai.", richtig: 0, warum: "Der Tag der Arbeit gilt überall."}
+          - {text: "Es ist der 31. Oktober. Sie arbeitet in Brandenburg, ihr Bruder in Bayern.", richtig: 1, warum: "Der Reformationstag gilt nicht überall."}
+          - {text: "Es ist der 11. November. Die Kinder tragen Laternen.", richtig: 2, warum: "St. Martin ist kein Feiertag."}
+          - {text: "Es ist der 26. Dezember.", richtig: 0, warum: "Der zweite Weihnachtstag gilt überall."}
+      - person: vroni
+        varianten:
+          - {text: "Sie fragt: Ist der 8. März in Bayern so frei wie in Berlin?", richtig: 1, warum: "In Berlin ja, in Bayern nein."}
+          - {text: "Es ist der 6. Dezember, Nikolaus.", richtig: 2, warum: "Nikolaus ist kein Feiertag."}
+          - {text: "Es ist der 3. Oktober.", richtig: 0, warum: "Der Tag der Deutschen Einheit gilt überall."}
+          - {text: "Es ist der 31. Oktober, Reformationstag.", richtig: 1, warum: "Er gilt nicht in jedem Land."}
+          - {text: "Es ist ihr Geburtstag.", richtig: 2, warum: "Man braucht Urlaub."}
+  suche:
+    - ["Etwas, das man an einem Fest immer so macht", jahr, BRAUCH]
+    - ["Der 3. Oktober ist der Tag der Deutschen …", jahr, EINHEIT]
+    - ["Bayern und Berlin sind ein …", frei, BUNDESLAND]
+    - ["Arbeit am Feiertag: Dafür gibt es später einen …", arbeit, ERSATZRUHETAG]
+    - ["Mehr Geld für Arbeit am Feiertag", arbeit, ZUSCHLAG]
+    - ["Der Freitag zwischen Feiertag und Wochenende", bruecke, BRÜCKENTAG]
+    - ["Die Kinder tragen im November Lichter: …", feste, LATERNEN]
+    - ["Kinder suchen bunte Eier. Welches Fest ist das?", feste, OSTERN]
+    - ["Er steht im Mai auf dem Dorfplatz.", feste, MAIBAUM]
+    - ["Anderer Name für Christi Himmelfahrt", feste, VATERTAG]
+    - ["Die vier Wochen vor Weihnachten", feste, ADVENT]
+    - ["Der Monat vor dem Zuckerfest", alle-feste, RAMADAN]
+    - ["Neu im Team: Kaffee und Kuchen für alle", job, EINSTAND]
+    - ["Alle ziehen einen Namen und schenken etwas.", job, WICHTELN]
+    - ["Man muss nicht mitmachen. Es ist …", job, FREIWILLIG]
+    - ["Jemand ist gestorben: „Mein herzliches …“", job, BEILEID]
+    - ["Von 22 bis 6 Uhr ist …", nachbarn, NACHTRUHE]
+    - ["Raketen und Böller an Silvester", nachbarn, FEUERWERK]
+    - ["Man bringt sie der Gastgeberin mit, sie duften.", eingeladen, BLUMEN]
+  woerter: [OSTEREIER, MANDARINE, SILVESTER, TRADITION, OSTERFEST]
+  spiel: "Das Kalendermeer"
+  spickzettel:
+    - ["Feiertage in ganz Deutschland:", 9, "Tage"]
+    - ["Nachtruhe ab", 22, "Uhr"]
+    - ["Heiligabend ist der", 24, ". Dezember"]
+    - ["Feiertag Donnerstag + Urlaub Freitag:", 4, "Tage frei"]
+    - ["Den Kuchen bringt mit: das", "Geburtstagskind", ""]
+raetsel:
+  - ["Er hat lange Ohren und bringt Eier.", OSTERHASE]
+  - ["Er steht im Dezember im Zimmer und ist grün.", TANNENBAUM]
+  - ["Sie brennt und macht wenig Licht.", KERZE]
+  - ["Er kommt am 6. Dezember.", NIKOLAUS]
+  - ["Man packt es aus und freut sich.", GESCHENK]
+  - ["Man trägt sie im Karneval vor dem Gesicht.", MASKE]
+  - ["Es ist bunt, man bläst es auf.", BALLON]
+  - ["Im Winter baut man ihn aus Schnee.", SCHNEEMANN]
+  - ["Man tanzt dazu.", MUSIK]
+  - ["Sie läutet in der Kirche.", GLOCKE]
+  - ["Land im Wasser", INSEL]
+  - ["Es fährt auf dem Meer.", SCHIFF]
+test:
+  abc:
+    - - ["Was ist ein gesetzlicher Feiertag?", "Die meisten haben frei.", "Alle müssen feiern.", "Alle bekommen ein Geschenk vom Staat.", "Das steht im Gesetz."]
+      - ["Der 3. Oktober fällt auf einen Sonntag. Gibt es einen anderen freien Tag?", "nein", "ja, den Montag", "ja, einen Tag im nächsten Jahr", "Es gibt keinen Ersatz."]
+      - ["Morgen ist Feiertag. Was tun Sie heute?", "einkaufen", "nichts, Geschäfte sind offen", "den Chef fragen, ob die Sonne scheint", "Morgen ist fast alles zu."]
+      - ["Wer bestimmt, welche Tage es zusätzlich in Bayern gibt?", "das Bundesland", "die Nachbarn", "jede Firma für sich allein", "Darum ist es nicht überall gleich."]
+      - ["Sie wohnen in Berlin und arbeiten in Potsdam. Welche Feiertage gelten?", "die vom Arbeitsort", "die vom Wohnort", "alle Feiertage aus beiden Ländern zusammen", "Es zählt, wo man arbeitet."]
+    - - ["Sie arbeiten nur dienstags. Der Feiertag ist ein Montag. Was bekommen Sie extra?", "nichts", "einen freien Dienstag", "den Lohn für einen ganzen Tag", "Montag hätten Sie sowieso frei."]
+      - ["Sie haben Urlaub, mittendrin ist ein Feiertag. Was gilt?", "Er kostet keinen Urlaubstag.", "Er kostet zwei.", "Der ganze Urlaub gilt dann nicht mehr.", "An diesem Tag ist sowieso frei."]
+      - ["Sie arbeiten am Feiertag im Krankenhaus. Was bekommen Sie?", "später einen freien Tag", "nichts", "ein Jahr lang keinen Dienst mehr", "Das heißt Ersatzruhetag."]
+      - ["Sie fehlen am Tag nach dem Feiertag ohne Entschuldigung. Was passiert?", "Der Lohn für den Feiertag ist weg.", "Nichts.", "Der Feiertag wird für alle verschoben.", "Auch der Tag davor zählt."]
+      - ["Gibt es für Arbeit am Feiertag immer extra Geld?", "nur wenn es im Vertrag steht", "ja, immer", "nein, das ist überall verboten", "Oft steht es im Tarifvertrag."]
+    - - ["Donnerstag ist Feiertag. Was ist der Freitag?", "ein Brückentag", "auch ein Feiertag", "ein Tag, an dem niemand arbeiten darf", "Mit einem Urlaubstag ist lange frei."]
+      - ["Der Chef hat zu Ihrem Urlaub noch nichts gesagt. Was tun Sie?", "auf sein Ja warten", "einfach fahren", "die Reise buchen und ihm eine Karte schicken", "Ohne Ja fehlt man unentschuldigt."]
+      - ["Drei Kollegen möchten denselben Tag frei. Was hilft?", "einen Tausch anbieten", "krank spielen", "am lautesten im Büro schreien", "„Nimm du Himmelfahrt, ich Pfingsten.“"]
+      - ["Sie möchten im Mai an einem Brückentag frei. Wann fragen Sie?", "schon im Januar", "einen Tag vorher", "im Juni, wenn alles vorbei ist", "Alle wollen denselben Tag."]
+      - ["Sie möchten an Ihrem religiösen Fest frei haben. Was tun Sie?", "früh Urlaub beantragen", "nichts sagen", "am Festtag ohne ein Wort zu Hause bleiben", "Etwa zwei Monate vorher fragen."]
+    - - ["Im Februar tragen alle bunte Kostüme. Was ist das?", "Karneval", "Ostern", "der Tag der Deutschen Einheit", "Am größten ist er am Rhein."]
+      - ["Was machen Kinder an Ostern?", "Eier suchen", "Laternen tragen", "einen Stiefel vor die Tür stellen", "Der Hase hat sie versteckt."]
+      - ["Kinder gehen am 11. November mit Lichtern durch die Straße. Warum?", "Es ist St. Martin.", "Der Strom ist weg.", "Sie suchen ihren Schulweg im Dunkeln.", "Sie singen dazu."]
+      - ["Was sagt man kurz nach Mitternacht am 1. Januar?", "„Frohes neues Jahr!“", "„Mahlzeit!“", "„Frohe Ostern und schöne Ferien!“", "Und man stößt an."]
+      - ["Ihr Kind kommt in die erste Klasse. Was bekommt es oft?", "eine bunte Schultüte", "ein Zeugnis", "einen Adventskranz mit vier Kerzen", "Mit Süßigkeiten und Stiften."]
+    - - ["Sie haben Geburtstag. Wer bringt den Kuchen ins Büro mit?", "ich selbst", "die Chefin", "die Person mit dem höchsten Lohn", "So ist es in vielen Betrieben üblich."]
+      - ["Auf der Weihnachtsfeier möchten Sie keinen Alkohol. Was sagen Sie?", "„Für mich ein Wasser, bitte.“", "nichts, ich muss trinken", "eine lange Entschuldigung mit vielen Gründen", "Man muss nichts erklären."]
+      - ["Beim Wichteln gilt: 10 Euro. Was kaufen Sie?", "etwas für etwa 10 Euro", "etwas für 100 Euro", "nichts, denn nur andere sollen schenken", "Zu teuer ist peinlich."]
+      - ["Eine Kollegin hat morgen Geburtstag. Wann gratulieren Sie?", "morgen", "heute schon", "letzte Woche per E-Mail an alle", "Vorher bringt es Unglück, sagen viele."]
+      - ["Der Vater eines Kollegen ist gestorben. Was sagen Sie?", "„Mein herzliches Beileid.“", "„Guten Rutsch!“", "eine lustige Geschichte über Ihren Vater", "Wenige Worte sind genug."]
+    - - ["Sie feiern am Samstag eine Party. Was tun Sie eine Woche vorher?", "mit den Nachbarn sprechen", "die Klingel abstellen", "ein größeres Radio für den Balkon kaufen", "Dann gibt es selten Ärger."]
+      - ["Es ist 22 Uhr, Ihre Gäste tanzen. Was tun Sie?", "Fenster zu, Musik leise", "Musik lauter", "alle auf den Balkon schicken und singen", "Jetzt ist Nachtruhe."]
+      - ["Sonntag, schönes Wetter. Was ist im Wohngebiet nicht erlaubt?", "Rasen mähen", "kochen", "mit den Kindern im Garten spielen", "Laute Geräte bleiben aus."]
+      - ["Man lädt Sie um 15 Uhr zum Kaffee ein. Wann kommen Sie?", "kurz nach 15 Uhr", "um 14:30 Uhr", "um 17 Uhr, das ist besonders höflich", "Nie früher, höchstens 10 Minuten später."]
+      - ["Sie essen kein Fleisch und sind eingeladen. Wann sagen Sie es?", "vorher", "beim Essen", "gar nicht, aber ich bin danach sauer", "Vorher ist es kein Problem."]
+  janein:
+    - - ["Hat man am Rosenmontag überall in Deutschland frei?", nein, "Er ist kein gesetzlicher Feiertag."]
+      - ["Bekommt man am Feiertag Lohn, auch wenn die Firma zu ist?", ja, "So viel wie sonst an diesem Tag."]
+      - ["Muss man die Stunden vom Feiertag nacharbeiten?", nein, "Sie sind bezahlt."]
+      - ["Gilt der Lohn am Feiertag auch im Minijob?", ja, "Und in der Probezeit."]
+      - ["Arbeitet am Feiertag wirklich niemand?", nein, "Krankenhaus, Polizei und Bahn arbeiten."]
+    - - ["Darf man allen „Schöne Feiertage!“ wünschen?", ja, "Das passt immer."]
+      - ["Bekommen Kinder in Deutschland die Geschenke erst am 25. Dezember?", nein, "Meist schon am 24. abends."]
+      - ["Muss man jedes Fest mitfeiern?", nein, "Es ist nur gut, sie zu kennen."]
+      - ["Haben Ostern und Weihnachten beide jedes Jahr dasselbe Datum?", nein, "Ostern ist jedes Jahr anders."]
+      - ["Ist am 1. Mai Tag der Arbeit?", ja, "Die meisten haben frei."]
+    - - ["Muss man Geld für ein Geschenk im Team geben?", nein, "Es ist freiwillig."]
+      - ["Darf man sagen: „Ich feiere meinen Geburtstag nicht“?", ja, "Das verstehen alle."]
+      - ["Muss man zur Weihnachtsfeier gehen?", nein, "Sie ist freiwillig."]
+      - ["Ist man auf der offiziellen Betriebsfeier meistens versichert?", ja, "Auch auf dem direkten Heimweg."]
+      - ["Ist ein Kuchen aus dem Supermarkt im Büro in Ordnung?", ja, "Obst auch."]
+    - - ["Dürfen Zwölfjährige Silvesterraketen starten?", nein, "Erst ab 18 Jahren."]
+      - ["Darf man am Sonntag die Wohnung putzen?", ja, "Nur laute Geräte sind ein Problem."]
+      - ["Soll man auf eine Einladung bald antworten?", ja, "Mit Ja oder Nein."]
+      - ["Darf man mit dem Essen anfangen, bevor alle sitzen?", nein, "Man wartet auf „Guten Appetit!“"]
+      - ["Darf man eine Einladung höflich ablehnen?", ja, "„Klappt es ein anderes Mal?“"]
+  wort:
+    - - ["Sie haben 30 Urlaubstage und nehmen 12. Wie viele bleiben?", "18", "18 Tage", "30 – 12."]
+      - ["Sie haben 28 Urlaubstage und nehmen 11. Wie viele bleiben?", "17", "17 Tage", "28 – 11."]
+      - ["Sie haben 26 Urlaubstage und nehmen 7. Wie viele bleiben?", "19", "19 Tage", "26 – 7."]
+      - ["Sie haben 25 Urlaubstage und nehmen 9. Wie viele bleiben?", "16", "16 Tage", "25 – 9."]
+      - ["Sie haben 24 Urlaubstage und nehmen 10. Wie viele bleiben?", "14", "14 Tage", "24 – 10."]
+    - - ["Freitag ist Feiertag, danach kommt das Wochenende. Wie viele Tage haben Sie frei, ohne Urlaub?", "3", "3 Tage", "Freitag, Samstag, Sonntag."]
+      - ["Dienstag ist Feiertag. Sie nehmen am Montag Urlaub. Wie viele Tage sind es mit dem Wochenende?", "4", "4 Tage", "Samstag bis Dienstag."]
+      - ["Donnerstag ist Feiertag. Sie nehmen am Freitag Urlaub. Wie viele Tage sind es mit dem Wochenende?", "4", "4 Tage", "Donnerstag bis Sonntag."]
+      - ["Montag ist Feiertag. Sie nehmen Dienstag bis Freitag Urlaub. Wie viele Tage sind es mit beiden Wochenenden?", "9", "9 Tage", "2 + 1 + 4 + 2."]
+      - ["Freitag und Montag sind Feiertage. Wie viele Tage haben Sie mit dem Wochenende frei, ohne Urlaub?", "4", "4 Tage", "Freitag bis Montag."]
+    - - ["Sie verdienen 15 Euro pro Stunde. Am Feiertag fallen 6 Stunden aus. Wie viel Euro bekommen Sie?", "90", "90 Euro", "15 mal 6."]
+      - ["Sie verdienen 20 Euro pro Stunde. Am Feiertag fallen 5 Stunden aus. Wie viel Euro bekommen Sie?", "100", "100 Euro", "20 mal 5."]
+      - ["Sie verdienen 16 Euro pro Stunde. Am Feiertag fallen 5 Stunden aus. Wie viel Euro bekommen Sie?", "80", "80 Euro", "16 mal 5."]
+      - ["Sie verdienen 15 Euro pro Stunde. Am Feiertag fallen 8 Stunden aus. Wie viel Euro bekommen Sie?", "120", "120 Euro", "15 mal 8."]
+      - ["Sie verdienen 18 Euro pro Stunde. Am Feiertag fallen 5 Stunden aus. Wie viel Euro bekommen Sie?", "90", "90 Euro", "18 mal 5."]
+    - - ["13 Leute geben je 2 Euro für ein Geschenk. Wie viel Euro sind es?", "26", "26 Euro", "13 mal 2."]
+      - ["7 Leute geben je 5 Euro für ein Geschenk. Wie viel Euro sind es?", "35", "35 Euro", "7 mal 5."]
+      - ["11 Leute geben je 5 Euro für ein Geschenk. Wie viel Euro sind es?", "55", "55 Euro", "11 mal 5."]
+      - ["8 Leute geben je 4 Euro für ein Geschenk. Wie viel Euro sind es?", "32", "32 Euro", "8 mal 4."]
+      - ["14 Leute geben je 3 Euro für ein Geschenk. Wie viel Euro sind es?", "42", "42 Euro", "14 mal 3."]
+    - - ["Wie heißt der letzte Abend im Jahr? (31. Dezember)", "Silvester", "Silvesterabend", "Um Mitternacht beginnt das neue Jahr."]
+      - ["Wie heißt der erste Tag im Jahr? (1. Januar)", "Neujahr", "Neujahrstag", "Er ist überall frei."]
+      - ["Vor dem Essen sagt man: „Guten …!“ (Ergänzen Sie.)", "Appetit", "—", "Dann beginnen alle."]
+      - ["Bevor der letzte Tag im Jahr zu Ende geht, sagt man: „Guten …!“ (6 Buchstaben)", "Rutsch", "—", "Danach sagt man etwas anderes."]
+      - ["Am zweiten Sonntag im Mai schenken Kinder Blumen. Für wen?", "Mutter", "Mama, die Mutter", "Es ist Muttertag."]

@@ -1,0 +1,183 @@
+# Worksheet and test of the lesson "Bewerbung auf Knopfdruck"; format: CLAUDE.md, "Worksheets and tests".
+blatt:
+  titel: "Der Nachtzug der Briefe"
+  auftakt: "Bis 6 Uhr müssen alle Briefe fertig sein. Helfen Sie im Postzug und finden Sie das **Lösungswort**."
+  wissen:
+    - ["In einer Zeile der Liste steht genau eine Firma.", ja]
+    - ["Der eigene Name steht in Word, nicht in der Liste.", ja]
+    - ["Word schreibt den Text über Sie von selbst.", nein]
+    - ["Leere Zeilen zwischen den Firmen sind gut.", nein]
+    - ["Vor dem Abschicken prüft man jeden Brief.", ja]
+    - ["Die grauen Spalten füllt man selbst aus.", nein]
+    - ["Eine E-Mail-Bewerbung schickt man am besten als PDF.", ja]
+    - ["Am Kurs-PC tippt man die echte Adresse ein.", nein]
+  rechnen:
+    titel: "Rechnen Sie: Wie viel Zeit sparen Serienbriefe?"
+    beispiel: {person: kofi, text: "Er schreibt 3 Briefe. Jeder dauert 20 Minuten. Das sind **60 Minuten**.", leiste: ["3 Briefe", "mal 20 Minuten", "=", "60 Minuten"]}
+    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    plaetze:
+      - person: valentin
+        text: "Er schreibt **{}** einzeln. Jeder dauert 30 Minuten. Das sind ____"
+        varianten:
+          - ["10 Briefe", "300 Minuten", "40 Minuten", "330 Minuten"]
+          - ["8 Briefe", "240 Minuten", "38 Minuten", "210 Minuten"]
+          - ["6 Briefe", "180 Minuten", "36 Minuten", "150 Minuten"]
+          - ["5 Briefe", "150 Minuten", "35 Minuten", "120 Minuten"]
+          - ["9 Briefe", "270 Minuten", "39 Minuten", "290 Minuten"]
+      - person: ferhat
+        text: "Seine Liste hat **{}** und oben eine Zeile mit Überschriften. So viele Briefe macht Word: ____"
+        varianten:
+          - ["insgesamt 13 Zeilen", "12 Briefe", "13 Briefe", "14 Briefe"]
+          - ["insgesamt 25 Zeilen", "24 Briefe", "25 Briefe", "26 Briefe"]
+          - ["insgesamt 19 Zeilen", "18 Briefe", "19 Briefe", "20 Briefe"]
+          - ["insgesamt 31 Zeilen", "30 Briefe", "31 Briefe", "32 Briefe"]
+          - ["insgesamt 17 Zeilen", "16 Briefe", "17 Briefe", "15 Briefe"]
+      - person: zofia
+        text: "Die Maschine druckt **{}**. Für jeden schreibt sie 3 eigene Sätze. Das sind ____"
+        varianten:
+          - ["7 Briefe", "21 Sätze", "10 Sätze", "24 Sätze"]
+          - ["12 Briefe", "36 Sätze", "15 Sätze", "33 Sätze"]
+          - ["9 Briefe", "27 Sätze", "12 Sätze", "30 Sätze"]
+          - ["15 Briefe", "45 Sätze", "18 Sätze", "48 Sätze"]
+          - ["11 Briefe", "33 Sätze", "14 Sätze", "36 Sätze"]
+  wahl:
+    titel: "Wo steht das?"
+    anleitung: "Was macht man wo? Kreuzen Sie an."
+    optionen: ["in Excel", "in Word", "nirgends"]
+    plaetze:
+      - person: jonas
+        varianten:
+          - {text: "der Name von jeder Firma", richtig: 0, warum: "Er ist in jedem Brief anders."}
+          - {text: "der Gruß am Ende", richtig: 1, warum: "Er ist in jedem Brief gleich."}
+          - {text: "die Kontonummer von Jonas", richtig: 2, warum: "Sie gehört nicht in eine Bewerbung."}
+          - {text: "die Postleitzahl von jeder Firma", richtig: 0, warum: "Sie kommt aus der Liste."}
+          - {text: "die eigene Telefonnummer", richtig: 1, warum: "Sie bleibt in jedem Brief gleich."}
+      - person: klee
+        varianten:
+          - {text: "die eigene Adresse", richtig: 1, warum: "Sie steht oben in jedem Brief."}
+          - {text: "ihr Passwort für die E-Mail", richtig: 2, warum: "Das ist geheim."}
+          - {text: "die Stelle, auf die man sich bewirbt", richtig: 0, warum: "Sie ist bei jeder Firma anders."}
+          - {text: "zwei eigene Sätze über sich", richtig: 1, warum: "Man schreibt sie in den fertigen Brief."}
+          - {text: "der Status: Ist schon eine Antwort da?", richtig: 0, warum: "Dafür gibt es eine Spalte."}
+      - person: tuan
+        varianten:
+          - {text: "ein Foto von seinem Ausweis", richtig: 2, warum: "Es gehört nicht in den Brief."}
+          - {text: "Anrede: Frau oder Herr", richtig: 0, warum: "Die Liste hat dafür eine Spalte."}
+          - {text: "der Knopf „Seriendruck starten“", richtig: 1, warum: "Er ist unter „Sendungen“."}
+          - {text: "eine Formel mit WENN", richtig: 0, warum: "Sie steht in den grauen Spalten."}
+          - {text: "eine leere Zeile zwischen den Firmen", richtig: 2, warum: "Leere Zeilen stören."}
+  suche:
+    - ["So heißt der gelbe Ordner in der Taskleiste.", vorbereitung, EXPLORER]
+    - ["In diesem Ordner landet die ZIP-Datei.", vorbereitung, DOWNLOADS]
+    - ["Ein anderes Wort für „extrahieren“", vorbereitung, ENTPACKEN]
+    - ["Jede … ist eine Firma.", excel, ZEILE]
+    - ["Jede … ist eine Information.", excel, SPALTE]
+    - ["Was steht in den grauen Spalten?", excel, FORMELN]
+    - ["So heißt der Teil ganz oben im Brief.", word, KOPFZEILE]
+    - ["Damit öffnet man die Kopfzeile: zweimal schnell klicken.", word, DOPPELKLICK]
+    - ["Auf dieser Registerkarte startet man den Seriendruck.", verbinden, SENDUNGEN]
+    - ["Damit sieht man die Briefe vor dem Druck.", verbinden, VORSCHAU]
+    - ["Wer bekommt den Brief?", verbinden, EMPFÄNGER]
+    - ["Eine Marke auf dem Brief kostet Geld. Wie heißt das Geld?", eigener-text, PORTO]
+    - ["Lesen Sie sie, dann wissen Sie etwas über die Firma.", eigener-text, WEBSITE]
+  woerter: [SPEICHERN, SENDUNGEN, ORIGINALE, SCHREIBEN, SCHAFFNER]
+  spiel: "Der Nachtzug der Briefe"
+  spickzettel:
+    - ["Speichern: Strg +", "S", ""]
+    - ["Für jede Firma selbst schreiben:", "2 bis 3", "Sätze"]
+    - ["Liste der Firmen: Programm", "Excel", ""]
+    - ["Brief: Programm", "Word", ""]
+    - ["Registerkarte in Word:", "Sendungen", ""]
+    - ["Bewerbung per E-Mail als", "PDF", ""]
+raetsel:
+  - ["Er fährt auf Schienen.", ZUG]
+  - ["Dort steigt man ein und aus.", BAHNHOF]
+  - ["Man klebt sie auf den Umschlag.", BRIEFMARKE]
+  - ["Er kocht das Essen.", KOCH]
+  - ["Man schreibt darauf.", PAPIER]
+  - ["Die Mutter von der Mutter", OMA]
+  - ["Man braucht sie für die Fahrt.", FAHRKARTE]
+  - ["Man öffnet es, dann kommt frische Luft.", FENSTER]
+  - ["Dort sitzen die Leute im Zug.", WAGEN]
+  - ["Man klickt damit am Computer.", MAUS]
+  - ["Man tippt damit Buchstaben.", TASTATUR]
+  - ["Der Anfang vom Tag", MORGEN]
+test:
+  abc:
+    - - ["Was ist ein Serienbrief?", "ein Text für viele Empfänger", "ein sehr langer Brief", "ein Brief mit vielen Bildern", "Nur Adresse und Anrede ändern sich."]
+      - ["Zeynep schreibt an 12 Firmen. Was muss sie nur einmal tippen?", "ihren eigenen Namen", "die Adresse von jeder Firma", "die Stelle bei jeder Firma", "Er bleibt immer gleich."]
+      - ["Was ändert sich von Brief zu Brief?", "die Firma", "der Gruß", "die eigene Telefonnummer", "Jeder Brief geht an andere Leute."]
+      - ["Wer schreibt die Sätze über Sie?", "ich selbst", "das Programm Word", "die Liste in Excel", "Sie passen nur zu dieser Firma."]
+      - ["Pavel macht 20 Briefe. Wann prüft er sie?", "bevor er sie abschickt", "nach der ersten Antwort", "gar nicht, das macht Word", "In der Vorschau sieht er Fehler."]
+    - - ["Die Liste hat zwischen zwei Firmen eine leere Zeile. Was ist richtig?", "die Zeile löschen", "noch eine leere Zeile dazu", "nichts, das sieht schöner aus", "Leere Zeilen stören."]
+      - ["Was steht in der ersten Zeile der Liste?", "die Überschriften", "die beste Firma", "der eigene Name", "Zum Beispiel: Firma, Ort, Stelle."]
+      - ["Aus 04109 wird in der Liste 4109. Was hilft?", "die PLZ als Text speichern", "die Null mit der Hand auf den Brief malen", "eine andere Stadt nehmen", "Zahlen verlieren die Null am Anfang."]
+      - ["In der Anzeige steht kein Name. Was macht man mit der Spalte „Nachname“?", "leer lassen", "„Unbekannt“ schreiben", "den eigenen Namen schreiben", "Dann kommt die allgemeine Anrede."]
+      - ["Eine graue Spalte zeigt schon einen Text. Was tun Sie?", "nichts hineinschreiben", "den Text neu tippen", "die Spalte löschen", "Dort arbeitet eine Formel."]
+    - - ["Sie öffnen eine Datei und sehen „Geschützte Ansicht“. Was klicken Sie?", "Bearbeitung aktivieren", "Datei löschen", "Computer neu starten", "Dann kann man schreiben."]
+      - ["Im Brief steht [Ihr Wohnort]. Was machen Sie?", "Ich tippe meinen Ort ein.", "Ich lasse die Klammern stehen.", "Ich warte, bis Excel es macht.", "Das ist in jedem Brief gleich."]
+      - ["Im Brief steht [Stelle]. Woher kommt das Wort später?", "aus der Liste", "aus dem Internet", "aus dem Lebenslauf", "Word holt es aus Excel."]
+      - ["Wo verbindet man Word mit der Liste?", "unter „Sendungen“", "unter „Einfügen“", "unter „Ansicht“", "Dort startet man auch die Briefe."]
+      - ["Sie haben Word mit der Liste verbunden. Es passiert nichts. Was heißt das?", "Das ist richtig.", "Der Computer ist kaputt.", "Die Liste ist jetzt gelöscht.", "Word hat sich die Liste gemerkt."]
+    - - ["Alle Briefe sind in einem neuen Dokument. Was kommt jetzt?", "eigene Sätze schreiben", "alle Briefe löschen", "die Liste neu tippen", "Der wichtigste Teil fehlt noch."]
+      - ["Eine neue Stelle kommt dazu. Was machen Sie zuerst?", "eine neue Zeile in Excel", "einen ganz neuen Brief", "eine neue Excel-Datei mit neuen Spalten", "Dann speichern und schließen."]
+      - ["Der Brief soll per E-Mail weg. Welcher Dateityp?", "PDF", "ZIP", "Excel", "Er sieht überall gleich aus."]
+      - ["Sie brauchen nur den Brief an die letzte Firma. Was wählen Sie?", "Aktueller Datensatz", "Alle", "Seriendruck starten", "Dann macht Word nur einen Brief."]
+      - ["Beim Öffnen fragt Word etwas mit „SQL-Befehl“. Was klicken Sie?", "Ja", "Nein", "Datei löschen", "Word will die Liste wieder lesen."]
+    - - ["Welcher Satz passt nur zu einer Firma?", "Sie backen Brot für Schulen, das gefällt mir.", "Ich bin motiviert und teamfähig, das sagen alle.", "Ihre Firma ist sehr schön.", "Man sieht: Die Person kennt die Firma."]
+      - ["Welcher Anfang ist langweilig, weil ihn viele schreiben?", "Hiermit bewerbe ich mich", "Ich fahre jeden Tag an Ihrer Werkstatt vorbei", "Ihre Tochter hat mir von der Stelle erzählt", "Er steht in sehr vielen Briefen."]
+      - ["Was gehört an das Ende vom Text?", "ab wann man anfangen kann", "wie viel Geld man hat", "alle Hobbys der Familie", "Und die Freude auf ein Gespräch."]
+      - ["Wie finden Sie den Namen der Ansprechperson?", "anrufen und fragen", "einen Namen erfinden", "„Hallo Chef“ schreiben", "Das klingt dann persönlicher."]
+      - ["Sie finden die Firma nirgends im Internet. Was tun Sie?", "prüfen, ob das Angebot echt ist", "sofort alle Daten schicken", "den Brief zweimal schicken", "Es gibt auch falsche Angebote."]
+    - - ["Wer bezahlt vielleicht Porto und Material für Bewerbungen?", "das Jobcenter", "die Post", "die neue Firma, immer", "Man muss vorher fragen."]
+      - ["Wann stellt man den Antrag auf Geld für Bewerbungen?", "vor dem Kaufen", "ein Jahr später", "nach dem ersten Arbeitstag", "Zuerst Antrag, dann kaufen."]
+      - ["Sie üben am Kurs-PC. Welchen Namen tippen Sie?", "Max Mustermann", "den Namen vom Nachbarn", "den eigenen mit Geburtsdatum", "Das sind Beispieldaten."]
+      - ["Wie nehmen Sie Ihre Dateien vom Kurs mit nach Hause?", "auf einem USB-Stick", "gar nicht, sie bleiben auf dem PC", "als Foto vom Bildschirm", "Danach löscht man sie vom PC."]
+      - ["Welche Spalte hilft beim Nachweis für das Jobcenter?", "Beworben_am", "Briefanrede", "Strasse", "Man sieht das Datum der Bewerbung."]
+  janein:
+    - - ["Kann man mit dem Handy einen Serienbrief machen wie im Kurs?", nein, "Man braucht Word und Excel auf dem PC."]
+      - ["Muss die Liste im gleichen Ordner bleiben?", ja, "Sonst findet Word sie nicht."]
+      - ["Soll man Excel schließen, bevor man Word verbindet?", ja, "Zuerst speichern, dann schließen."]
+      - ["Darf man die Übungsdateien umbenennen, während man übt?", nein, "Word sucht den alten Namen."]
+      - ["Arbeitet man im entpackten Ordner?", ja, "Nicht in der ZIP-Datei."]
+    - - ["Sind verbundene Zellen in der Liste gut?", nein, "Sie machen Probleme."]
+      - ["Steht in Spalte „Ort“ immer nur der Ort?", ja, "Eine Spalte, eine Information."]
+      - ["Schreibt man zwei Firmen in eine Zeile, um Platz zu sparen?", nein, "Eine Zeile, eine Firma."]
+      - ["Kann man mit einem Filter nur offene Bewerbungen sehen?", ja, "Unter „Daten“."]
+      - ["Hat jede Firma in der Liste eine eigene Zeile?", ja, "So arbeitet Word richtig."]
+    - - ["Ist „Sehr geehrte Damen und Herren“ falsch, wenn man keinen Namen findet?", nein, "Dann ist es in Ordnung."]
+      - ["Klingt ein Brief mit Namen persönlicher?", ja, "Darum lohnt sich ein Anruf."]
+      - ["Kommt nach der Anrede ein Komma?", ja, "Sehr geehrte Frau Petersen,"]
+      - ["Darf man in der Mitte vom Brief ein Praktikum nennen?", ja, "Es ist ein gutes Beispiel."]
+      - ["Muss der eigene Text zwei Seiten lang sein?", nein, "Drei kurze Absätze reichen."]
+    - - ["Kann man in der Vorschau von Firma zu Firma blättern?", ja, "Mit den Pfeilen."]
+      - ["Macht Word aus 9 Firmen einen einzigen Brief?", nein, "Jede Firma bekommt einen."]
+      - ["Kann in der Vorschau eine Null in der PLZ fehlen?", ja, "Darum schaut man genau hin."]
+      - ["Kann man die fertigen Briefe noch ändern?", ja, "Es ist ein normales Dokument."]
+      - ["Hat man immer einen Anspruch auf Geld für Bewerbungsfotos?", nein, "Das Amt kann zahlen, es muss nicht."]
+  wort:
+    - - ["Eine Liste hat 11 Zeilen. Die erste Zeile hat Überschriften. Wie viele Briefe macht Word?", "10", "10 Briefe", "11 – 1."]
+      - ["Eine Liste hat 23 Zeilen. Die erste Zeile hat Überschriften. Wie viele Briefe macht Word?", "22", "22 Briefe", "23 – 1."]
+      - ["Eine Liste hat 41 Zeilen. Die erste Zeile hat Überschriften. Wie viele Briefe macht Word?", "40", "40 Briefe", "41 – 1."]
+      - ["Eine Liste hat 16 Zeilen. Die erste Zeile hat Überschriften. Wie viele Briefe macht Word?", "15", "15 Briefe", "16 – 1."]
+      - ["Eine Liste hat 28 Zeilen. Die erste Zeile hat Überschriften. Wie viele Briefe macht Word?", "27", "27 Briefe", "28 – 1."]
+    - - ["Ein Brief kostet 1 Euro Porto. Sie schicken 14 Briefe mit der Post und 6 per E-Mail. Wie viel Euro Porto zahlen Sie?", "14", "14 Euro", "E-Mails kosten kein Porto."]
+      - ["Ein Brief kostet 1 Euro Porto. Sie schicken 9 Briefe mit der Post und 5 per E-Mail. Wie viel Euro Porto zahlen Sie?", "9", "9 Euro", "E-Mails kosten kein Porto."]
+      - ["Ein Brief kostet 1 Euro Porto. Sie schicken 17 Briefe mit der Post und 3 per E-Mail. Wie viel Euro Porto zahlen Sie?", "17", "17 Euro", "E-Mails kosten kein Porto."]
+      - ["Ein Brief kostet 1 Euro Porto. Sie schicken 12 Briefe mit der Post und 8 per E-Mail. Wie viel Euro Porto zahlen Sie?", "12", "12 Euro", "E-Mails kosten kein Porto."]
+      - ["Ein Brief kostet 1 Euro Porto. Sie schicken 25 Briefe mit der Post und 5 per E-Mail. Wie viel Euro Porto zahlen Sie?", "25", "25 Euro", "E-Mails kosten kein Porto."]
+    - - ["Ergänzen Sie: „Sehr geehrte … Klein“ (Sie heißt Marie Klein.)", "Frau", "—", "Marie ist eine Frau."]
+      - ["Ergänzen Sie: „Sehr geehrter … Yilmaz“ (Er heißt Can Yilmaz.)", "Herr", "—", "Can Yilmaz ist ein Mann."]
+      - ["Ergänzen Sie das Ende vom Brief: „Mit freundlichen …“", "Grüßen", "Gruessen", "So endet fast jeder Brief."]
+      - ["Ergänzen Sie: „Sehr … Frau Demir,“", "geehrte", "—", "Bei einem Mann: „geehrter“."]
+      - ["Ergänzen Sie: „Sehr geehrte Damen und …“", "Herren", "—", "Das schreibt man ohne Namen."]
+    - - ["Strg + S: Was macht der Computer? (ein Verb)", "speichern", "er speichert", "S wie „speichern“."]
+      - ["Strg + C kopiert. Strg + V macht was? (ein Verb)", "einfügen", "er fügt ein", "So muss man nicht neu tippen."]
+      - ["Man macht die Taste zweimal schnell: Klick, Klick. Wie heißt das?", "Doppelklick", "der Doppelklick", "So öffnet man eine Datei."]
+      - ["Eine Datei mit vielen Dateien darin heißt … (3 Buchstaben)", "ZIP", "ZIP-Datei", "Man muss sie entpacken."]
+      - ["Ein kleiner Stick für Dateien. Welche 3 Buchstaben stehen vor „-Stick“?", "USB", "USB-Stick", "Man steckt ihn in den PC."]
+    - - ["Sie schreiben für 8 Firmen je 3 eigene Sätze. Wie viele Sätze sind das?", "24", "24 Sätze", "8 mal 3."]
+      - ["Sie schreiben für 10 Firmen je 2 eigene Sätze. Wie viele Sätze sind das?", "20", "20 Sätze", "10 mal 2."]
+      - ["Sie schreiben für 6 Firmen je 3 eigene Sätze. Wie viele Sätze sind das?", "18", "18 Sätze", "6 mal 3."]
+      - ["Sie schreiben für 13 Firmen je 2 eigene Sätze. Wie viele Sätze sind das?", "26", "26 Sätze", "13 mal 2."]
+      - ["Sie schreiben für 10 Firmen je 3 eigene Sätze. Wie viele Sätze sind das?", "30", "30 Sätze", "10 mal 3."]

@@ -1,0 +1,188 @@
+# Worksheet and test of the lesson "Der Lebenslauf"; format: CLAUDE.md, "Worksheets and tests".
+blatt:
+  titel: "Die Nacht im Museum"
+  auftakt: "Zwei Geister suchen Arbeit und brauchen einen Lebenslauf. Helfen Sie ihnen und finden Sie das **Lösungswort**."
+  wissen:
+    - ["Im Lebenslauf steht das Neueste oben.", ja]
+    - ["Ein Lebenslauf muss ein Foto haben.", nein]
+    - ["Man schreibt Monat und Jahr zu jeder Station.", ja]
+    - ["Der Beruf der Eltern gehört in den Lebenslauf.", nein]
+    - ["Auch ein Minijob zählt als Erfahrung.", ja]
+    - ["Eine lange Lücke lässt man am besten leer.", nein]
+    - ["Man darf einen Abschluss erfinden, wenn man gut arbeitet.", nein]
+    - ["Oft liest zuerst ein Computerprogramm.", ja]
+  rechnen:
+    titel: "Rechnen Sie: Wie lang ist die Zeit?"
+    beispiel: {person: lennart, text: "Anfang März 2025 bis Ende August 2025. Das sind **6 Monate**.", leiste: ["März", "April", "Mai", "Juni", "Juli", "August"]}
+    anleitung: "Zählen Sie auch den ersten und den letzten Monat. Suchen Sie Ihr Ergebnis und schreiben Sie den Buchstaben in das Kästchen."
+    plaetze:
+      - person: kunibert
+        text: "Arbeit als Wachmann: Anfang **{}**. Das sind ____"
+        tipp: "Tipp: Ein Jahr hat 12 Monate."
+        varianten:
+          - ["Januar 2024 bis Ende Mai 2025", "17 Monate", "16 Monate", "18 Monate"]
+          - ["März 2024 bis Ende April 2025", "14 Monate", "13 Monate", "15 Monate"]
+          - ["Februar 2024 bis Ende August 2025", "19 Monate", "18 Monate", "20 Monate"]
+          - ["Mai 2023 bis Ende Juli 2024", "15 Monate", "14 Monate", "16 Monate"]
+          - ["April 2024 bis Ende November 2025", "20 Monate", "19 Monate", "21 Monate"]
+      - person: rosalinde
+        text: "Arbeit in der Bäckerei: Anfang **{}**. Das sind ____"
+        varianten:
+          - ["Januar 2023 bis Ende Dezember 2024", "2 Jahre", "1 Jahr", "3 Jahre"]
+          - ["Januar 2020 bis Ende Dezember 2024", "5 Jahre", "4 Jahre", "6 Jahre"]
+          - ["Januar 2019 bis Ende Dezember 2024", "6 Jahre", "5 Jahre", "7 Jahre"]
+          - ["Januar 2016 bis Ende Dezember 2024", "9 Jahre", "8 Jahre", "10 Jahre"]
+          - ["Januar 2022 bis Ende Dezember 2024", "3 Jahre", "2 Jahre", "4 Jahre"]
+      - person: hanna
+        text: "Eine Stelle endet Ende **{}**. Die Lücke hat ____"
+        tipp: "Tipp: Zählen Sie nur die Monate dazwischen."
+        varianten:
+          - ["Oktober 2024. Die nächste beginnt Anfang Oktober 2025", "11 Monate", "12 Monate", "10 Monate"]
+          - ["Februar 2025. Die nächste beginnt Anfang Juli 2025", "4 Monate", "5 Monate", "3 Monate"]
+          - ["Mai 2025. Die nächste beginnt Anfang September 2025", "3 Monate", "4 Monate", "2 Monate"]
+          - ["Januar 2025. Die nächste beginnt Anfang August 2025", "6 Monate", "8 Monate", "7 Monate"]
+          - ["März 2025. Die nächste beginnt Anfang September 2025", "5 Monate", "6 Monate", "4 Monate"]
+  wahl:
+    titel: "Was machen wir damit?"
+    anleitung: "Muss das in den Lebenslauf? Kreuzen Sie an."
+    optionen: ["muss hinein", "ist freiwillig", "bleibt draußen"]
+    plaetze:
+      - person: kunibert
+        varianten:
+          - {text: "seine Telefonnummer", richtig: 0, warum: "Die Firma muss ihn erreichen."}
+          - {text: "seine Religion", richtig: 2, warum: "Das ist privat."}
+          - {text: "ein Foto ohne Rüstung", richtig: 1, warum: "Ein Foto ist keine Pflicht."}
+          - {text: "seine Arbeit als Wachmann, mit Monat und Jahr", richtig: 0, warum: "Berufserfahrung ist das Wichtigste."}
+          - {text: "der Beruf von seinem Vater", richtig: 2, warum: "Es geht nur um ihn."}
+      - person: rosalinde
+        varianten:
+          - {text: "ihr Kindergarten", richtig: 2, warum: "Das interessiert die Firma nicht."}
+          - {text: "ihr Geburtsdatum", richtig: 1, warum: "Sie darf, aber sie muss nicht."}
+          - {text: "ihre Ausbildung zur Bäckerin", richtig: 0, warum: "Die Ausbildung gehört hinein."}
+          - {text: "ihr Hobby Fernsehen", richtig: 2, warum: "Es passt nicht zur Stelle."}
+          - {text: "ob sie Kinder hat", richtig: 1, warum: "Die Firma darf es nicht verlangen."}
+      - person: baron
+        varianten:
+          - {text: "seine Staatsangehörigkeit", richtig: 1, warum: "Das ist freiwillig."}
+          - {text: "seine Sprachen für die Stelle", richtig: 0, warum: "Kenntnisse gehören hinein."}
+          - {text: "ein Abschluss, den er nicht hat", richtig: 2, warum: "Erfinden darf man nichts."}
+          - {text: "ob er verheiratet ist", richtig: 1, warum: "Er entscheidet selbst."}
+          - {text: "sein höchster Schulabschluss", richtig: 0, warum: "Der gehört hinein."}
+  suche:
+    - ["Zwei oder drei kurze Sätze oben: Was können Sie, was suchen Sie?", aufbau, KURZPROFIL]
+    - ["Damit ruft die Firma Sie an.", aufbau, TELEFON]
+    - ["Es ist freiwillig. Viele schicken es trotzdem mit.", hinein, FOTO]
+    - ["Zeugnisse schickt man nie im …, nur als Kopie.", ausland, ORIGINAL]
+    - ["Er sieht aus wie eine Tabelle. Man sagt: ein … Lebenslauf", aufbau, TABELLARISCHER]
+    - ["So heißt der Teil mit den Arbeitsstellen.", aufbau, BERUFSERFAHRUNG]
+    - ["Welchen Schein braucht man zum Autofahren?", aufbau, FÜHRERSCHEIN]
+    - ["Das AGG schützt davor.", hinein, BENACHTEILIGUNG]
+    - ["Ein Foto, das man selbst mit dem Handy macht", hinein, SELFIE]
+    - ["Kurz und kein ganzer Satz. Man schreibt drei bis fünf.", stationen, STICHPUNKTE]
+    - ["Arbeit ohne Lohn, zum Beispiel bei der Tafel", stationen, EHRENAMT]
+    - ["Das schreibt man, wenn man eine Stelle gesucht hat.", luecken, ARBEITSUCHEND]
+    - ["Zeugnisse schickt man als Kopie, mit einer …", ausland, ÜBERSETZUNG]
+    - ["So heißt die erste Sprache.", ausland, MUTTERSPRACHE]
+    - ["Kenntnisse schreibt man in Worten. Falsch sind drei …", computer, STERNE]
+    - ["Diese einfache Schrift ist gut.", computer, ARIAL]
+  woerter: [ROSALINDE, SORTIEREN, ERFAHRUNG, SCHREIBEN, BEWERBUNG]
+  spiel: "Die Nacht der Lebensläufe"
+  spickzettel:
+    - ["So viele Seiten hat ein Lebenslauf:", "1 bis 2", "Seiten"]
+    - ["Stichpunkte pro Station:", "3 bis 5", "Stück"]
+    - ["Lücke erklären ab mehr als", "2 bis 3", "Monaten"]
+    - ["Ganz oben steht das", "Neueste", ""]
+    - ["Sprachen: von A1 bis", "C2", ""]
+    - ["Speichern als", "PDF", ""]
+raetsel:
+  - ["Dort sieht man alte Dinge und Bilder.", MUSEUM]
+  - ["Es spukt in der Nacht.", GEIST]
+  - ["Der Bäcker macht es jeden Tag.", BROT]
+  - ["Er trägt eine Rüstung.", RITTER]
+  - ["Man macht sie auf und zu.", TÜR]
+  - ["Viele Leute fahren damit in der Stadt.", BUS]
+  - ["Sie macht Licht.", LAMPE]
+  - ["Man gräbt damit ein Loch.", SCHAUFEL]
+  - ["Man trinkt ihn am Morgen heiß.", KAFFEE]
+  - ["Man trägt ihn auf dem Kopf.", HUT]
+  - ["Dort arbeitet man am Computer.", BÜRO]
+  - ["Ein Mensch aus Metall mit Motor", ROBOTER]
+test:
+  abc:
+    - - ["Tarek hat 2019, 2022 und 2025 gearbeitet. Was steht oben?", "die Arbeit von 2025", "die Arbeit von 2019", "die längste Arbeit", "Das Neueste steht oben."]
+      - ["Wie sieht ein Lebenslauf in Deutschland aus?", "wie eine Tabelle", "wie ein langer Brief", "wie ein Fragebogen vom Amt", "Man sagt: tabellarisch."]
+      - ["Sonja hat vier Seiten geschrieben. Was raten Sie ihr?", "auf zwei Seiten kürzen", "noch ein Foto auf Seite 5", "alles in kleiner Schrift", "Ein bis zwei Seiten sind normal."]
+      - ["Amir macht zwei Dinge gleichzeitig: Minijob seit Mai, Kurs seit Juli. Was steht oben?", "der Kurs", "der Minijob", "beides in einer Zeile", "Oben steht, was später begonnen hat."]
+      - ["Wo steht im Lebenslauf der Name mit Telefon und E-Mail?", "ganz oben", "nur auf dem Umschlag", "auf Seite 2 unten", "Die Firma will Sie leicht finden."]
+    - - ["Welche Zeit-Angabe ist am besten?", "04/2022 – 09/2025", "2022 – 2025", "drei Jahre lang", "Monat und Jahr sind klar."]
+      - ["Maria arbeitet noch in der Firma. Was schreibt sie?", "03/2025 – heute", "seit langem", "03/2025 – ?", "Man schreibt das Wort „heute“."]
+      - ["Welcher Stichpunkt ist gut?", "50 Zimmer pro Woche gereinigt", "viel gearbeitet", "Hotel", "Er ist genau und hat eine Zahl."]
+      - ["Welcher Stichpunkt zeigt am meisten?", "Kasse gemacht und abends abgerechnet", "alles gemacht", "Laden", "Man sieht die Aufgabe."]
+      - ["Was gehört zu jeder Arbeitsstelle?", "Firma und Ort", "der Name der Chefin", "der Lohn", "Wann, was, wo und welche Aufgaben."]
+    - - ["Jan war ein Jahr krank. Was schreibt er?", "Auszeit aus persönlichen Gründen", "die genaue Krankheit", "gar nichts, er lässt es leer", "Krankheiten sind privat."]
+      - ["Lina hat ein Jahr ihre Mutter gepflegt. Was schreibt sie?", "Pflege einer Angehörigen", "Pause", "Verkäuferin", "Kurz und ehrlich."]
+      - ["Omid ist im letzten Jahr nach Deutschland gekommen. Was schreibt er für diese Zeit?", "Umzug nach Deutschland", "Urlaub", "lange Reise mit vielen Problemen", "Das versteht jede Firma."]
+      - ["Eva war zwei Jahre bei ihrem Baby. Was schreibt sie?", "Elternzeit", "nichts gemacht", "Kinderzimmer", "Das ist ein klares Wort."]
+      - ["Paul hatte sechs Wochen Pause zwischen zwei Stellen. Muss er das erklären?", "meistens nicht", "ja, auf einer ganzen Seite", "ja, mit einem Attest", "Erst mehr als zwei bis drei Monate."]
+    - - ["Ein Programm liest die Bewerbung. Wie schreiben Sie Ihre Kenntnisse?", "Excel: gute Kenntnisse", "Excel: ★★★", "Excel: ein bunter Balken", "Ein Programm versteht Wörter."]
+      - ["In der Anzeige steht „Warenausgang“. Sie haben das gemacht. Was schreiben Sie?", "Warenausgang", "Dinge weggeschickt", "Lager und so", "Nehmen Sie das Wort aus der Anzeige."]
+      - ["Welche Form ist gut für den Computer?", "eine ruhige Schrift", "ein schöner bunter Hintergrund", "Text in kleinen Bildern", "Einfach ist am besten."]
+      - ["Wo sollen Name und Telefon stehen?", "normal im Text", "in der Kopfzeile von Word", "in einem Bild", "Manche Programme lesen die Kopfzeile nicht."]
+      - ["Welche Überschrift ist gut?", "Berufserfahrung", "Mein Weg", "Dies und das", "Klare Wörter findet das Programm."]
+    - - ["Dina hat Deutsch B1 und lernt für B2. Was schreibt sie?", "B1, zurzeit Kurs B2", "B2", "fast perfekt", "Das ist ehrlich und klingt gut."]
+      - ["Ivo hat in Sofia als Koch gearbeitet. Was macht er?", "Er schreibt Ort und Land dazu.", "Er lässt es weg.", "Er schreibt dort nur das Wort „Ausland“.", "Diese Erfahrung ist genauso echt."]
+      - ["Was schickt man vom Zeugnis aus dem Ausland?", "Kopie und Übersetzung", "das Original", "nur ein Selfie mit dem Zeugnis", "Das Original gibt man nie weg."]
+      - ["Eine Firma findet heraus: Der Abschluss ist erfunden. Was kann sie tun?", "den Vertrag beenden", "nichts, nach einem Jahr ist es egal", "das Zeugnis selbst schreiben", "Das ist eine Täuschung."]
+      - ["Rima hat noch nie in Deutschland gearbeitet. Was zählt auch?", "ein Praktikum", "ihr Kindergarten", "der Beruf ihres Mannes", "Auch Ehrenamt und Minijobs zählen."]
+    - - ["Sie haben kein gutes Foto. Was machen Sie?", "kein Foto schicken", "ein Selfie schicken", "ein Bild aus dem Automaten nehmen", "Kein Foto ist besser als ein schlechtes."]
+      - ["Welche E-Mail-Adresse passt?", "lena.vogt@example.com", "partymaus99@example.com", "suesse.lena@example.com", "Sie soll ernst klingen."]
+      - ["Wann bleibt ein Hobby im Lebenslauf?", "wenn es zur Stelle passt", "nie", "wenn es teuer ist", "Fahrräder reparieren passt zur Werkstatt."]
+      - ["Das Amt soll die Bewerbungsfotos bezahlen. Wann stellen Sie den Antrag?", "vor dem Bezahlen", "nach einem Jahr", "nach der Zusage", "Zuerst der Antrag, dann das Geld ausgeben."]
+      - ["Sie bewerben sich auf zwei verschiedene Stellen. Was machen Sie mit dem Lebenslauf?", "ihn etwas anpassen", "zweimal genau dasselbe schicken", "jedes Mal ganz neu anfangen", "Das Wichtige für die Stelle kommt nach oben."]
+  janein:
+    - - ["Muss man im Lebenslauf schreiben, dass man verheiratet ist?", nein, "Das ist freiwillig."]
+      - ["Darf eine Firma ein Foto verlangen?", nein, "Es ist freiwillig."]
+      - ["Schreibt man die Adresse in den Lebenslauf?", ja, "Sie gehört zum Kontakt."]
+      - ["Schreibt man die Kontonummer in den Lebenslauf?", nein, "Die Firma braucht sie erst nach dem Vertrag."]
+      - ["Darf man das Geburtsdatum weglassen?", ja, "Es ist freiwillig."]
+    - - ["Muss man den Lebenslauf unterschreiben?", nein, "Man darf, aber man muss nicht."]
+      - ["Gehören Ort und Datum an das Ende?", ja, "Das ist der letzte Teil."]
+      - ["Braucht jede Firma ein Kurzprofil im Lebenslauf?", nein, "Es ist kein Muss, aber es hilft."]
+      - ["Ist ein Ehrenamt gut für den Lebenslauf?", ja, "Es ist auch Erfahrung."]
+      - ["Schreibt man die Grundschule in den Lebenslauf?", nein, "Der höchste Abschluss reicht."]
+    - - ["Fragt die Firma im Gespräch vielleicht nach einer Lücke?", ja, "Dann antwortet man ruhig und kurz."]
+      - ["Sollen Lügen helfen, wenn die Lücke lang ist?", nein, "Man erklärt sie ehrlich."]
+      - ["Darf man „Arbeitsuchend“ in den Lebenslauf schreiben?", ja, "Das ist ehrlich und normal."]
+      - ["Haben viele Menschen eine Lücke?", ja, "Fast jeder hat eine."]
+      - ["Versteckt man eine Lücke gut, wenn man nur Jahre schreibt?", nein, "Dann fragt die Firma genau danach."]
+    - - ["Schickt man den Lebenslauf am besten als PDF?", ja, "So sieht er überall gleich aus."]
+      - ["Darf man Aufgaben weglassen, die nicht wichtig sind?", ja, "Weglassen ist erlaubt, erfinden nicht."]
+      - ["Soll man seine Muttersprache auch nennen?", ja, "Jede Sprache kann wichtig sein."]
+      - ["Ist es gut, einen langen Lebenslauf nur für sich zu speichern?", ja, "Daraus macht man schnell einen neuen."]
+      - ["Sind zwanzig Stichpunkte zu einer Stelle gut?", nein, "Drei bis fünf reichen."]
+  wort:
+    - - ["Eine Stelle geht von Anfang 01/2024 bis Ende 08/2024. Wie viele Monate?", "8", "8 Monate", "Der erste und der letzte Monat zählen mit."]
+      - ["Eine Stelle geht von Anfang 02/2024 bis Ende 11/2024. Wie viele Monate?", "10", "10 Monate", "Der erste und der letzte Monat zählen mit."]
+      - ["Eine Stelle geht von Anfang 04/2024 bis Ende 10/2024. Wie viele Monate?", "7", "7 Monate", "Der erste und der letzte Monat zählen mit."]
+      - ["Eine Stelle geht von Anfang 07/2024 bis Ende 12/2024. Wie viele Monate?", "6", "6 Monate", "Der erste und der letzte Monat zählen mit."]
+      - ["Eine Stelle geht von Anfang 01/2024 bis Ende 09/2024. Wie viele Monate?", "9", "9 Monate", "Der erste und der letzte Monat zählen mit."]
+    - - ["Sie arbeiten von Januar 2018 bis Dezember 2024. Wie viele Jahre sind das?", "7", "7 Jahre", "2018 zählt ganz mit."]
+      - ["Sie arbeiten von Januar 2021 bis Dezember 2024. Wie viele Jahre sind das?", "4", "4 Jahre", "2021 zählt ganz mit."]
+      - ["Sie arbeiten von Januar 2014 bis Dezember 2024. Wie viele Jahre sind das?", "11", "11 Jahre", "2014 zählt ganz mit."]
+      - ["Sie arbeiten von Januar 2017 bis Dezember 2024. Wie viele Jahre sind das?", "8", "8 Jahre", "2017 zählt ganz mit."]
+      - ["Sie arbeiten von Januar 2015 bis Dezember 2024. Wie viele Jahre sind das?", "10", "10 Jahre", "2015 zählt ganz mit."]
+    - - ["Ein Job endet am 31.05., der nächste beginnt am 01.12. Wie viele Monate sind frei?", "6", "6 Monate", "Juni bis November."]
+      - ["Ein Job endet am 31.01., der nächste beginnt am 01.06. Wie viele Monate sind frei?", "4", "4 Monate", "Februar bis Mai."]
+      - ["Ein Job endet am 30.04., der nächste beginnt am 01.10. Wie viele Monate sind frei?", "5", "5 Monate", "Mai bis September."]
+      - ["Ein Job endet am 28.02., der nächste beginnt am 01.10. Wie viele Monate sind frei?", "7", "7 Monate", "März bis September."]
+      - ["Ein Job endet am 30.06., der nächste beginnt am 01.10. Wie viele Monate sind frei?", "3", "3 Monate", "Juli bis September."]
+    - - ["Man schreibt 05/2023. Welcher Monat ist das?", "Mai", "der Mai", "Der fünfte Monat."]
+      - ["Man schreibt 08/2023. Welcher Monat ist das?", "August", "der August", "Der achte Monat."]
+      - ["Man schreibt 11/2023. Welcher Monat ist das?", "November", "der November", "Der elfte Monat."]
+      - ["Man schreibt 03/2023. Welcher Monat ist das?", "März", "der März", "Der dritte Monat."]
+      - ["Man schreibt 10/2023. Welcher Monat ist das?", "Oktober", "der Oktober", "Der zehnte Monat."]
+    - - ["Man arbeitet kurz in einer Firma, um sie kennenzulernen und zu lernen. Wie heißt das?", "Praktikum", "das Praktikum", "Auch das zählt als Erfahrung."]
+      - ["Wie nennt man ein Blatt von der Schule mit Noten?", "Zeugnis", "das Zeugnis", "Man schickt eine Kopie."]
+      - ["A1, B1 oder C2: Welches Sprach-Niveau ist von diesen dreien das höchste?", "C2", "—", "A1 ist der Anfang."]
+      - ["Man lernt drei Jahre einen Beruf in Betrieb und Schule. Wie heißt das?", "Ausbildung", "die Ausbildung, Lehre", "Sie steht unter der Berufserfahrung."]
+      - ["Man schickt der Firma Lebenslauf und Anschreiben. Wie heißt das zusammen?", "Bewerbung", "die Bewerbung", "Oft schickt man sie per E-Mail."]
