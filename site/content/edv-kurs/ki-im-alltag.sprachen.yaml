@@ -1,0 +1,186 @@
+# Translations of ki-im-alltag.md, made by computer. The German text is the original.
+# kurz: one line per point of "Kurz gesagt". plus: the tips with a star. spiel: per scene of the game [task, rule, phrase].
+uk:
+  kurz:
+    - "На уроці «KI-Spielplatz» ми гралися зі штучним інтелектом (ШІ). Тепер використовуємо його для справжніх щоденних завдань: листи, електронна пошта, співбесіда."
+    - "Добрий промпт має чотири складові: роль, мета, формат і довжина. Коротко німецькою: R-Z-F-L."
+    - "Перш ніж дати лист ШІ, приберіть імена, адреси та номери."
+    - "ШІ пояснює, але перевіряєте ви: завжди порівнюйте дати, терміни й суми з оригіналом."
+    - "Ми тренуємося лише на вигаданих прикладах. У кінці є підсумковий тест із балами."
+  plus:
+    t-rzfl: "Допоможе речення для запам'ятовування: «Rosi zählt fünf Löffel» (Розі рахує п'ять ложок). Перші літери: R, Z, F і L."
+    t-frist: "«Frist» — це останній день. Шукайте в листі такі слова, як «bis» (до), «spätestens» (не пізніше) або «innerhalb von» (протягом). Після них часто стоїть найважливіше."
+    t-foto: "На фото видно все: ім'я, адресу, номери, а іноді навіть кухонний стіл. Краще передрукуйте текст або спочатку обріжте фото."
+    t-arzt: "Дані про здоров'я в Європі особливо захищені. Для цього листа вони ШІ не потрібні. А лікарня їх уже знає."
+    t-ueben: "ШІ не втомлюється і не дивиться на годинник. Ви можете провести розмову десять разів. Кави він вам, на жаль, не принесе."
+  spiel:
+    start: ["Під пральнею на Kurze Straße працює секретна служба. Вона вже давно на пенсії. Сьогодні вона допомагає сусідам із їхніми листами. Комп'ютер Гундула пояснює кожен лист дуже просто. Але в Гундули дві проблеми: вона не вміє зберігати таємниці й любить помилятися. На щастя, є чорний маркер. І ви."]
+    codewort: ["У пральні перед машиною 7 стоїть Лоретта Шаум. Вона дивиться ліворуч, праворуч, а потім на вас. Підійдіть до неї.", "Перед ШІ — чорний маркер: імена, адреси й номери треба прибрати.", "Спочатку я прибираю всі особисті дані."]
+    rauchmelder: ["У підвалі гуде дуже великий комп'ютер. На ньому лежить в'язана серветка. Поговоріть із Гундулою.", "Зачорнюємо імена, адреси й номери. Дати, терміни й витрати залишаються. Потім порівняйте з оригіналом.", "Чи можемо ми, будь ласка, домовитися про інший час?"]
+    platzhalter: ["Едельтрауд Зільбер, начальниця, сидить перед аркушем паперу. Він майже весь чорний. Запитайте, що сталося.", "Для ШІ пишіть заповнювачі, наприклад [Name]. Справжні дані ви вписуєте самі в кінці.", "Ім'я я впишу пізніше сам(а)."]
+    bausteine: ["У міському парку біля лавки дуже тихо стоїть чоловік у фіолетовій шапці. Це Тібор. Сьогодні він кущ. Поговоріть із ним пошепки.", "Добре завдання має чотири складові: роль, мета, формат і довжина.", "Як короткий список, щонайбільше п'ять речень."]
+    praxis: ["Біля качиного ставка пан Буттервек тримає в руці три аркуші. Одна качка читає разом із ним. Підійдіть до нього.", "Лікарні або установі пишіть ввічливо, ясно й коротко: що не виходить і чого ви хочете?", "Чи є у вас, будь ласка, для мене інший час прийому?"]
+    strom: ["Знову в пральні: Адаезе Нвосу чекає з листом і мокрим фартухом. Поговоріть із нею.", "Номер клієнта, номер рахунку й номер лічильника — теж особисті дані. Перевіряйте кожне число в оригіналі.", "Чи могли б ви пояснити мені це на прикладі?"]
+    quelle: ["На даху біля антени сидить агент Угу з серйозним обличчям. Іншого він не вміє. Запитайте, що він почув.", "Важливі факти перевіряйте в надійному джерелі, наприклад у законі або в консультаційному центрі.", "Де це написано в законі?"]
+    familie: ["Маріам Сахак ще у своїй автобусній формі й тримає в руці лист від відомства. Це найважча справа. Допоможіть їй.", "Дані інших людей теж не даємо ШІ. Більше часу може дати лише відомство, а не ШІ.", "Прошу вас дати мені більше часу, до 24 березня."]
+ar:
+  kurz:
+    - "في درس «KI-Spielplatz» لعبنا مع الذكاء الاصطناعي. الآن نستخدمه لمهام حقيقية من الحياة اليومية: الرسائل والبريد الإلكتروني ومقابلة العمل."
+    - "الأمر الجيد (البرومبت) له أربعة أجزاء: الدور والهدف والشكل والطول، واختصارها بالألمانية R-Z-F-L."
+    - "قبل أن تعطوا رسالة للذكاء الاصطناعي، احذفوا الأسماء والعناوين والأرقام."
+    - "الذكاء الاصطناعي يشرح، لكن أنتم من يتحقق: قارنوا المواعيد والمهل والمبالغ دائمًا بالنسخة الأصلية."
+    - "نتدرّب فقط على أمثلة مخترعة. وفي النهاية يوجد اختبار ختامي بالنقاط."
+  plus:
+    t-rzfl: "تساعدكم جملة للحفظ: «Rosi zählt fünf Löffel» (روزي تعدّ خمس ملاعق). الحروف الأولى هي R وZ وF وL."
+    t-frist: "كلمة «Frist» تعني آخر يوم مسموح. ابحثوا في الرسالة عن كلمات مثل «bis» (حتى) و«spätestens» (على أبعد تقدير) و«innerhalb von» (خلال). بعدها يأتي غالبًا أهم شيء."
+    t-foto: "في الصورة يظهر كل شيء: الاسم والعنوان والأرقام، وأحيانًا حتى طاولة المطبخ. الأفضل أن تكتبوا النص بأنفسكم أو تقصّوا الصورة أولًا."
+    t-arzt: "المعلومات الصحية محمية في أوروبا حماية خاصة. الذكاء الاصطناعي لا يحتاجها لهذه الرسالة، والعيادة تعرفها أصلًا."
+    t-ueben: "الذكاء الاصطناعي لا يتعب ولا ينظر إلى الساعة. يمكنكم تكرار المحادثة عشر مرات. لكنه للأسف لن يحضر لكم القهوة."
+  spiel:
+    start: ["تحت المغسلة في شارع Kurze Straße يعمل جهاز سرّي. هو متقاعد منذ زمن طويل. اليوم يساعد الجيران في رسائلهم. الكمبيوتر غوندولا يشرح كل رسالة ببساطة شديدة. لكن لدى غوندولا مشكلتان: لا تستطيع كتمان أي سر، وتخطئ كثيرًا. لحسن الحظ يوجد القلم الأسود. وأنتم."]
+    codewort: ["في المغسلة تقف لوريتا شاوم أمام الغسالة رقم 7. تنظر يسارًا ثم يمينًا ثم إليكم. اذهبوا إليها.", "قبل الذكاء الاصطناعي يأتي القلم الأسود: يجب حذف الأسماء والعناوين والأرقام.", "أحذف أولًا كل البيانات الشخصية."]
+    rauchmelder: ["في القبو يطنّ كمبيوتر كبير جدًا، وعليه مفرش من الكروشيه. تحدثوا مع غوندولا.", "نغطي بالأسود الأسماء والعناوين والأرقام. وتبقى المواعيد والمهل والتكاليف. ثم قارنوا بالنسخة الأصلية.", "هل يمكننا من فضلكم تحديد موعد آخر؟"]
+    platzhalter: ["إيدلتراود زيلبر، المديرة، تجلس أمام ورقة سوداء كلها تقريبًا. اسألوها ما الأمر.", "اكتبوا للذكاء الاصطناعي كلمات بديلة مثل [Name]. البيانات الحقيقية تكتبونها بأنفسكم في النهاية.", "سأكتب الاسم لاحقًا بنفسي."]
+    bausteine: ["في حديقة المدينة يقف رجل بقبعة بنفسجية بهدوء شديد بجانب مقعد. إنه تيبور. اليوم هو شجيرة. تحدثوا معه بصوت منخفض.", "الأمر الجيد له أربعة أجزاء: الدور والهدف والشكل والطول.", "كقائمة قصيرة، خمس جمل على الأكثر."]
+    praxis: ["عند بركة البط يمسك السيد بوترفيك ثلاث أوراق في يده، وبطة تقرأ معه. اذهبوا إليه.", "اكتبوا للعيادة أو للدائرة الحكومية بأدب ووضوح واختصار: ما الذي لا يناسبكم، وماذا تريدون؟", "هل لديكم من فضلكم موعد جديد لي؟"]
+    strom: ["من جديد في المغسلة: أداإيزي نووسو تنتظر ومعها رسالة ومئزر مبلل. تحدثوا معها.", "رقم الزبون ورقم الحساب ورقم العدّاد هي أيضًا بيانات شخصية. تحققوا من كل رقم في النسخة الأصلية.", "هل يمكنكم من فضلكم أن تشرحوا لي ذلك بمثال؟"]
+    quelle: ["على السطح يجلس العميل أوهو بجانب الهوائي بوجه جادّ. ليس عنده وجه آخر. اسألوه ماذا سمع.", "تحققوا من المعلومات المهمة في مصدر موثوق، مثلًا في القانون أو في مركز استشارات.", "أين هذا مكتوب في القانون؟"]
+    familie: ["ما زالت مريم ساهاك بزيّ الحافلة، وفي يدها رسالة من الدائرة. هذه أصعب قضية. ساعدوها.", "بيانات الآخرين أيضًا لا تُعطى للذكاء الاصطناعي. المزيد من الوقت تعطيه الدائرة فقط، وليس الذكاء الاصطناعي.", "أرجو منكم منحي وقتًا أطول حتى 24 مارس."]
+fa:
+  kurz:
+    - "در درس «KI-Spielplatz» با هوش مصنوعی بازی کردیم. حالا از آن برای کارهای واقعی روزمره استفاده می‌کنیم: نامه، ایمیل، مصاحبهٔ شغلی."
+    - "یک دستور (پرامپت) خوب چهار بخش دارد: نقش، هدف، قالب و طول؛ کوتاه به آلمانی: R-Z-F-L."
+    - "پیش از آن که نامه‌ای را به هوش مصنوعی بدهید، نام‌ها، نشانی‌ها و شماره‌ها را حذف کنید."
+    - "هوش مصنوعی توضیح می‌دهد، اما شما بررسی می‌کنید: تاریخ‌ها، مهلت‌ها و مبلغ‌ها را همیشه با اصل نامه مقایسه کنید."
+    - "فقط با نمونه‌های ساختگی تمرین می‌کنیم. در پایان یک آزمون نهایی با امتیاز هست."
+  plus:
+    t-rzfl: "یک جمله برای به خاطر سپردن کمک می‌کند: «Rosi zählt fünf Löffel» (روزی پنج قاشق می‌شمارد). حرف‌های اول: R، Z، F و L."
+    t-frist: "«Frist» یعنی آخرین روز مهلت. در نامه دنبال کلمه‌هایی مثل «bis» (تا)، «spätestens» (حداکثر تا) یا «innerhalb von» (ظرف) بگردید. اغلب مهم‌ترین چیز بعد از آن‌ها می‌آید."
+    t-foto: "در عکس همه چیز دیده می‌شود: نام، نشانی، شماره‌ها و گاهی حتی میز آشپزخانه. بهتر است متن را تایپ کنید یا اول عکس را ببرید."
+    t-arzt: "اطلاعات سلامتی در اروپا حفاظت ویژه دارد. هوش مصنوعی برای این ایمیل به آن نیاز ندارد. مطب هم آن را از قبل می‌داند."
+    t-ueben: "هوش مصنوعی خسته نمی‌شود و به ساعت نگاه نمی‌کند. می‌توانید گفتگو را ده بار تمرین کنید. متأسفانه برایتان قهوه نمی‌آورد."
+  spiel:
+    start: ["زیر لباس‌شویی خیابان Kurze Straße یک سازمان مخفی کار می‌کند. اعضایش مدت‌هاست بازنشسته‌اند. امروز به همسایه‌ها در نامه‌هایشان کمک می‌کنند. کامپیوترشان گوندولا هر نامه را خیلی ساده توضیح می‌دهد. اما گوندولا دو مشکل دارد: هیچ رازی را نگه نمی‌دارد و زیاد اشتباه می‌کند. خوشبختانه قلم سیاه هست. و شما."]
+    codewort: ["در لباس‌شویی، لورتا شاوم جلوی ماشین ۷ ایستاده است. به چپ نگاه می‌کند، به راست، و بعد به شما. پیش او بروید.", "پیش از هوش مصنوعی نوبت قلم سیاه است: نام‌ها، نشانی‌ها و شماره‌ها باید حذف شوند.", "اول همهٔ اطلاعات شخصی را حذف می‌کنم."]
+    rauchmelder: ["در زیرزمین یک کامپیوتر خیلی بزرگ وزوز می‌کند. روی آن یک رومیزی قلاب‌بافی است. با گوندولا حرف بزنید.", "نام‌ها، نشانی‌ها و شماره‌ها سیاه می‌شوند. تاریخ‌ها، مهلت‌ها و هزینه‌ها می‌مانند. بعد با اصل نامه مقایسه کنید.", "می‌توانیم لطفاً یک وقت دیگر بگذاریم؟"]
+    platzhalter: ["ادلتراود زیلبر، رئیس، جلوی یک برگ کاغذ نشسته است. تقریباً همه‌اش سیاه است. بپرسید چه شده.", "برای هوش مصنوعی به جای اطلاعات واقعی، جانگهدار مثل [Name] بنویسید. اطلاعات واقعی را در پایان خودتان وارد کنید.", "نام را بعداً خودم وارد می‌کنم."]
+    bausteine: ["در پارک شهر مردی با کلاه بنفش خیلی بی‌حرکت کنار یک نیمکت ایستاده است. او تیبور است. امروز بوته است. آهسته با او حرف بزنید.", "یک دستور خوب چهار بخش دارد: نقش، هدف، قالب و طول.", "به شکل فهرست کوتاه، حداکثر پنج جمله."]
+    praxis: ["کنار برکهٔ اردک‌ها، آقای بوتروک سه برگه در دست دارد. یک اردک هم می‌خواند. پیش او بروید.", "به مطب یا اداره مؤدبانه، روشن و کوتاه بنویسید: چه چیزی ممکن نیست و چه می‌خواهید؟", "لطفاً برای من یک وقت دیگر دارید؟"]
+    strom: ["دوباره در لباس‌شویی: آداایزه نووسو با یک نامه و پیش‌بند خیس منتظر است. با او حرف بزنید.", "شمارهٔ مشتری، شمارهٔ حساب و شمارهٔ کنتور هم اطلاعات شخصی‌اند. هر عدد را در اصل نامه بررسی کنید.", "می‌شود لطفاً این را با یک مثال برایم توضیح بدهید؟"]
+    quelle: ["روی پشت‌بام، مأمور اوهو کنار آنتن نشسته و قیافه‌اش جدی است. قیافهٔ دیگری بلد نیست. بپرسید چه شنیده است.", "اطلاعات مهم را در یک منبع مطمئن بررسی کنید، مثلاً در قانون یا در یک مرکز مشاوره.", "این کجای قانون نوشته شده است؟"]
+    familie: ["مریم ساهاک هنوز لباس کار اتوبوس را به تن دارد و نامه‌ای از اداره در دستش است. این سخت‌ترین پرونده است. به او کمک کنید.", "اطلاعات آدم‌های دیگر هم وارد هوش مصنوعی نمی‌شود. وقت بیشتر را فقط اداره می‌دهد، نه هوش مصنوعی.", "خواهش می‌کنم تا ۲۴ مارس به من وقت بیشتری بدهید."]
+tr:
+  kurz:
+    - "«KI-Spielplatz» dersinde yapay zekâ ile oynadık. Şimdi onu günlük hayattaki gerçek işler için kullanıyoruz: mektuplar, e-postalar, iş görüşmesi."
+    - "İyi bir komutun (prompt) dört parçası vardır: rol, hedef, biçim ve uzunluk. Almanca kısaltması: R-Z-F-L."
+    - "Bir mektubu yapay zekâya vermeden önce isimleri, adresleri ve numaraları çıkarın."
+    - "Yapay zekâ açıklar, ama siz kontrol edersiniz: Randevuları, süreleri ve tutarları her zaman aslıyla karşılaştırın."
+    - "Sadece uydurma örneklerle alıştırma yapıyoruz. Sonunda puanlı bir bitirme testi var."
+  plus:
+    t-rzfl: "Bir hatırlatma cümlesi yardımcı olur: «Rosi zählt fünf Löffel» (Rosi beş kaşık sayıyor). İlk harfler R, Z, F ve L."
+    t-frist: "«Frist» son gündür. Mektupta «bis» (…e kadar), «spätestens» (en geç) veya «innerhalb von» (… içinde) gibi kelimeleri arayın. En önemli şey çoğu zaman bunların ardından gelir."
+    t-foto: "Fotoğrafta her şey görünür: isim, adres, numaralar, bazen mutfak masası bile. Metni kendiniz yazmanız veya fotoğrafı önceden kırpmanız daha iyidir."
+    t-arzt: "Sağlık bilgileri Avrupa'da özel olarak korunur. Yapay zekânın bu e-posta için onlara ihtiyacı yok. Muayenehane de zaten biliyor."
+    t-ueben: "Yapay zekâ yorulmaz ve saate bakmaz. Görüşmeyi on kez yapabilirsiniz. Ne yazık ki size kahve getirmez."
+  spiel:
+    start: ["Kurze Straße'deki çamaşırhanenin altında bir gizli servis çalışıyor. Çoktan emekli olmuş. Bugün komşulara mektuplarında yardım ediyor. Bilgisayar Gundula her mektubu çok basit açıklıyor. Ama Gundula'nın iki sorunu var: Hiçbir sırrı saklayamıyor ve sık sık yanılıyor. Neyse ki siyah kalem var. Ve siz varsınız."]
+    codewort: ["Çamaşırhanede Loretta Schaum 7 numaralı makinenin önünde duruyor. Sola, sağa ve sonra size bakıyor. Yanına gidin.", "Yapay zekâdan önce siyah kalem gelir: İsimler, adresler ve numaralar çıkarılmalı.", "Önce bütün kişisel verileri çıkarıyorum."]
+    rauchmelder: ["Bodrumda çok büyük bir bilgisayar uğulduyor. Üstünde dantel bir örtü var. Gundula ile konuşun.", "İsimler, adresler ve numaralar karalanır. Randevular, süreler ve masraflar kalır. Sonra aslıyla karşılaştırın.", "Lütfen başka bir randevu ayarlayabilir miyiz?"]
+    platzhalter: ["Şef Edeltraud Silber bir kâğıdın önünde oturuyor. Kâğıt neredeyse tamamen siyah. Ne olduğunu sorun.", "Yapay zekâ için [Name] gibi yer tutucular yazın. Gerçek bilgileri en sonda kendiniz eklersiniz.", "İsmi sonra kendim yazarım."]
+    bausteine: ["Şehir parkında mor şapkalı bir adam bir bankın yanında hiç kıpırdamadan duruyor. Bu Tibor. Bugün bir çalı. Onunla alçak sesle konuşun.", "İyi bir komutun dört parçası vardır: rol, hedef, biçim ve uzunluk.", "Kısa bir liste olarak, en fazla beş cümle."]
+    praxis: ["Ördek göletinin yanında Bay Butterweck'in elinde üç kâğıt var. Bir ördek de okuyor. Yanına gidin.", "Bir muayenehaneye veya resmî daireye kibar, açık ve kısa yazın: Ne olmuyor ve ne istiyorsunuz?", "Benim için yeni bir randevunuz var mı lütfen?"]
+    strom: ["Yine çamaşırhanede Adaeze Nwosu bir mektup ve ıslak bir önlükle bekliyor. Onunla konuşun.", "Müşteri numarası, hesap numarası ve sayaç numarası da kişisel veridir. Her sayıyı aslında kontrol edin.", "Bunu bana lütfen bir örnekle açıklar mısınız?"]
+    quelle: ["Çatıda Ajan Uhu antenin yanında oturuyor ve ciddi bakıyor. Başka türlü bakmayı bilmiyor. Ne duyduğunu sorun.", "Önemli bilgileri güvenilir bir kaynakta kontrol edin, örneğin kanunda veya bir danışma merkezinde.", "Bu, kanunun neresinde yazıyor?"]
+    familie: ["Mariam Sahak'ın üzerinde hâlâ otobüs üniforması, elinde resmî daireden bir mektup var. Bu en zor vaka. Ona yardım edin.", "Başka insanların verileri de yapay zekâya girmez. Daha fazla zamanı yalnızca daire verir, yapay zekâ değil.", "24 Mart'a kadar ek süre vermenizi rica ediyorum."]
+bg:
+  kurz:
+    - "В урока „KI-Spielplatz“ играхме с изкуствения интелект (ИИ). Сега го използваме за истински задачи от ежедневието: писма, имейли, интервю за работа."
+    - "Добрият промпт има четири части: роля, цел, формат и дължина, накратко на немски R-Z-F-L."
+    - "Преди да дадете писмо на ИИ, махнете имената, адресите и номерата."
+    - "ИИ обяснява, но вие проверявате: винаги сравнявайте дати, срокове и суми с оригинала."
+    - "Упражняваме се само с измислени примери. Накрая има заключителен тест с точки."
+  plus:
+    t-rzfl: "Помага едно изречение за запомняне: „Rosi zählt fünf Löffel“ (Рози брои пет лъжици). Първите букви са R, Z, F и L."
+    t-frist: "„Frist“ е последният ден. Търсете в писмото думи като „bis“ (до), „spätestens“ (най-късно) или „innerhalb von“ (в рамките на). След тях често стои най-важното."
+    t-foto: "На снимката се вижда всичко: име, адрес, номера, понякога дори кухненската маса. По-добре препишете текста или първо изрежете снимката."
+    t-arzt: "Данните за здравето са особено защитени в Европа. За този имейл ИИ не се нуждае от тях. А лекарският кабинет вече ги знае."
+    t-ueben: "ИИ не се уморява и не гледа часовника. Можете да проведете разговора десет пъти. За съжаление кафе няма да ви донесе."
+  spiel:
+    start: ["Под пералнята на Kurze Straße работи тайна служба. Тя отдавна е в пенсия. Днес помага на съседите с техните писма. Компютърът Гундула обяснява всяко писмо съвсем просто. Но Гундула има два проблема: не може да пази тайна и често греши. За щастие има черен маркер. И вие."]
+    codewort: ["В пералнята Лорета Шаум стои пред машина 7. Гледа наляво, надясно и после към вас. Отидете при нея.", "Преди ИИ идва черният маркер: имена, адреси и номера трябва да се махнат.", "Първо махам всички лични данни."]
+    rauchmelder: ["В мазето бръмчи много голям компютър. Върху него има плетена покривка. Говорете с Гундула.", "Зачерняват се имена, адреси и номера. Дати, срокове и разходи остават. После сравнете с оригинала.", "Може ли, моля, да уговорим друг час?"]
+    platzhalter: ["Еделтрауд Зилбер, шефката, седи пред лист хартия. Той е почти целият черен. Попитайте какво става.", "За ИИ пишете заместители като [Name]. Истинските данни попълвате сами накрая.", "Името ще попълня по-късно сам(а)."]
+    bausteine: ["В градския парк мъж с лилава шапка стои много тихо до една пейка. Това е Тибор. Днес той е храст. Говорете с него тихо.", "Добрата задача има четири части: роля, цел, формат и дължина.", "Като кратък списък, най-много пет изречения."]
+    praxis: ["До езерцето с патиците господин Бутервек държи три листа. Една патица чете с него. Отидете при него.", "На лекарски кабинет или служба пишете учтиво, ясно и кратко: какво не може и какво желаете?", "Имате ли, моля, нов час за мен?"]
+    strom: ["Отново в пералнята чака Адаезе Нвосу с писмо и мокра престилка. Говорете с нея.", "Клиентският номер, номерът на сметката и номерът на електромера също са лични данни. Проверете всяко число в оригинала.", "Може ли, моля, да ми обясните това с пример?"]
+    quelle: ["На покрива агент Уху седи до антената със сериозно лице. Друго не може. Попитайте какво е чул.", "Проверявайте важните факти в сигурен източник, например в закона или в консултативен център.", "Къде пише това в закона?"]
+    familie: ["Мариам Сахак още е с униформата от автобуса и държи писмо от службата. Това е най-трудният случай. Помогнете ѝ.", "Данните на други хора също не се дават на ИИ. Повече време може да даде само службата, не ИИ.", "Моля ви за повече време до 24 март."]
+ro:
+  kurz:
+    - "În lecția „KI-Spielplatz” ne-am jucat cu inteligența artificială (AI). Acum o folosim pentru sarcini reale de zi cu zi: scrisori, e-mailuri, interviu de angajare."
+    - "Un prompt bun are patru părți: rol, scop, format și lungime, pe scurt în germană R-Z-F-L."
+    - "Înainte să dați o scrisoare inteligenței artificiale, ștergeți numele, adresele și numerele."
+    - "AI-ul explică, dar dumneavoastră verificați: comparați întotdeauna datele, termenele și sumele cu originalul."
+    - "Exersăm doar cu exemple inventate. La sfârșit există un test final cu puncte."
+  plus:
+    t-rzfl: "Ajută o propoziție de ținut minte: „Rosi zählt fünf Löffel” (Rosi numără cinci linguri). Primele litere sunt R, Z, F și L."
+    t-frist: "„Frist” este ultima zi. Căutați în scrisoare cuvinte ca „bis” (până la), „spätestens” (cel târziu) sau „innerhalb von” (în termen de). După ele vine adesea partea cea mai importantă."
+    t-foto: "Într-o fotografie se vede tot: numele, adresa, numerele, uneori chiar și masa din bucătărie. Mai bine scrieți textul sau decupați înainte poza."
+    t-arzt: "Datele despre sănătate sunt protejate special în Europa. AI-ul nu are nevoie de ele pentru acest e-mail. Iar cabinetul le știe deja."
+    t-ueben: "AI-ul nu obosește și nu se uită la ceas. Puteți purta discuția de zece ori. Cafea, din păcate, nu vă aduce."
+  spiel:
+    start: ["Sub spălătoria de pe Kurze Straße lucrează un serviciu secret. Este de mult la pensie. Astăzi îi ajută pe vecini cu scrisorile lor. Calculatorul Gundula explică foarte simplu fiecare scrisoare. Dar Gundula are două probleme: nu poate păstra niciun secret și greșește des. Din fericire există markerul negru. Și dumneavoastră."]
+    codewort: ["În spălătorie, Loretta Schaum stă în fața mașinii 7. Se uită la stânga, la dreapta și apoi la dumneavoastră. Mergeți la ea.", "Înainte de AI vine markerul negru: numele, adresele și numerele trebuie șterse.", "Mai întâi șterg toate datele personale."]
+    rauchmelder: ["În pivniță zumzăie un calculator foarte mare. Pe el este un mileu croșetat. Vorbiți cu Gundula.", "Se acoperă cu negru numele, adresele și numerele. Datele, termenele și costurile rămân. Apoi comparați cu originalul.", "Putem stabili, vă rog, o altă programare?"]
+    platzhalter: ["Edeltraud Silber, șefa, stă în fața unei foi de hârtie. Foaia este aproape toată neagră. Întrebați ce s-a întâmplat.", "Pentru AI scrieți cuvinte înlocuitoare precum [Name]. Datele adevărate le completați singuri la sfârșit.", "Numele îl completez eu mai târziu."]
+    bausteine: ["În parc, un bărbat cu căciulă mov stă foarte liniștit lângă o bancă. Este Tibor. Astăzi este un tufiș. Vorbiți încet cu el.", "O sarcină bună are patru părți: rol, scop, format și lungime.", "Ca listă scurtă, cel mult cinci propoziții."]
+    praxis: ["Lângă lacul cu rațe, domnul Butterweck ține trei foi în mână. O rață citește și ea. Mergeți la el.", "Unui cabinet sau unei autorități îi scrieți politicos, clar și scurt: ce nu se poate și ce doriți?", "Aveți, vă rog, o altă programare pentru mine?"]
+    strom: ["Din nou în spălătorie, Adaeze Nwosu așteaptă cu o scrisoare și un șorț ud. Vorbiți cu ea.", "Și numărul de client, numărul de cont și numărul contorului sunt date personale. Verificați fiecare număr în original.", "Îmi puteți explica, vă rog, cu un exemplu?"]
+    quelle: ["Pe acoperiș, agentul Uhu stă lângă antenă cu o față serioasă. Alta nu are. Întrebați ce a auzit.", "Verificați informațiile importante într-o sursă sigură, de exemplu în lege sau la un centru de consiliere.", "Unde scrie asta în lege?"]
+    familie: ["Mariam Sahak poartă încă uniforma de șofer și are în mână o scrisoare de la autoritate. Este cazul cel mai greu. Ajutați-o.", "Nici datele altor oameni nu intră în AI. Mai mult timp vă poate da doar autoritatea, nu AI-ul.", "Vă rog să-mi acordați mai mult timp, până la 24 martie."]
+pl:
+  kurz:
+    - "W lekcji „KI-Spielplatz” bawiliśmy się sztuczną inteligencją (AI). Teraz używamy jej do prawdziwych, codziennych zadań: listy, e-maile, rozmowa kwalifikacyjna."
+    - "Dobry prompt ma cztery elementy: rola, cel, format i długość, po niemiecku w skrócie R-Z-F-L."
+    - "Zanim dadzą Państwo list sztucznej inteligencji, proszę usunąć nazwiska, adresy i numery."
+    - "AI wyjaśnia, ale sprawdzają Państwo sami: daty, terminy i kwoty zawsze trzeba porównać z oryginałem."
+    - "Ćwiczymy tylko na zmyślonych przykładach. Na końcu jest test końcowy z punktami."
+  plus:
+    t-rzfl: "Pomaga zdanie do zapamiętania: „Rosi zählt fünf Löffel” (Rosi liczy pięć łyżek). Pierwsze litery to R, Z, F i L."
+    t-frist: "„Frist” to ostatni dzień. Proszę szukać w liście słów takich jak „bis” (do), „spätestens” (najpóźniej) lub „innerhalb von” (w ciągu). Po nich często stoi to, co najważniejsze."
+    t-foto: "Na zdjęciu widać wszystko: nazwisko, adres, numery, czasem nawet stół w kuchni. Lepiej przepisać tekst albo najpierw przyciąć zdjęcie."
+    t-arzt: "Dane o zdrowiu są w Europie szczególnie chronione. AI nie potrzebuje ich do tego e-maila. A przychodnia już je zna."
+    t-ueben: "AI się nie męczy i nie patrzy na zegarek. Rozmowę można przećwiczyć dziesięć razy. Kawy niestety nie przyniesie."
+  spiel:
+    start: ["Pod pralnią przy Kurze Straße pracuje tajna służba. Od dawna jest na emeryturze. Dziś pomaga sąsiadom z ich listami. Komputer Gundula wyjaśnia każdy list bardzo prosto. Ale Gundula ma dwa problemy: nie umie dochować tajemnicy i często się myli. Na szczęście jest czarny pisak. I są Państwo."]
+    codewort: ["W pralni przed maszyną nr 7 stoi Loretta Schaum. Patrzy w lewo, w prawo, a potem na Państwa. Proszę do niej podejść.", "Przed AI jest czarny pisak: nazwiska, adresy i numery trzeba usunąć.", "Najpierw usuwam wszystkie dane osobowe."]
+    rauchmelder: ["W piwnicy buczy bardzo duży komputer. Leży na nim szydełkowa serwetka. Proszę porozmawiać z Gundulą.", "Zaczerniamy nazwiska, adresy i numery. Daty, terminy i koszty zostają. Potem porównujemy z oryginałem.", "Czy możemy umówić się na inny termin?"]
+    platzhalter: ["Szefowa Edeltraud Silber siedzi przed kartką papieru. Kartka jest prawie cała czarna. Proszę zapytać, co się stało.", "Dla AI piszemy słowa zastępcze, na przykład [Name]. Prawdziwe dane wpisujemy sami na końcu.", "Nazwisko wpiszę później sam(a)."]
+    bausteine: ["W parku miejskim obok ławki bardzo cicho stoi mężczyzna w fioletowej czapce. To Tibor. Dziś jest krzakiem. Proszę mówić do niego cicho.", "Dobre polecenie ma cztery elementy: rola, cel, format i długość.", "Jako krótka lista, najwyżej pięć zdań."]
+    praxis: ["Nad stawem z kaczkami pan Butterweck trzyma w ręku trzy kartki. Jedna kaczka czyta razem z nim. Proszę do niego podejść.", "Do przychodni lub urzędu piszemy uprzejmie, jasno i krótko: co nie pasuje i o co prosimy?", "Czy ma Pani dla mnie inny termin?"]
+    strom: ["Znowu w pralni: Adaeze Nwosu czeka z listem i mokrym fartuchem. Proszę z nią porozmawiać.", "Numer klienta, numer konta i numer licznika to też dane osobowe. Każdą liczbę sprawdzamy w oryginale.", "Czy może mi Pani to wyjaśnić na przykładzie?"]
+    quelle: ["Na dachu obok anteny siedzi agent Uhu i ma poważną minę. Innej nie umie zrobić. Proszę zapytać, co usłyszał.", "Ważne fakty sprawdzamy w pewnym źródle, na przykład w ustawie albo w punkcie doradczym.", "Gdzie to jest napisane w ustawie?"]
+    familie: ["Mariam Sahak ma jeszcze na sobie mundur kierowcy autobusu, a w ręku list z urzędu. To najtrudniejsza sprawa. Proszę jej pomóc.", "Danych innych ludzi też nie podajemy AI. Więcej czasu może dać tylko urząd, a nie AI.", "Proszę o więcej czasu, do 24 marca."]
+ku:
+  kurz:
+    - "Di dersa «KI-Spielplatz» de me bi zîrekiya çêkirî (AI) re lîst. Niha em wê ji bo karên rastîn ên rojane bi kar tînin: name, e-name, hevpeyvîna kar."
+    - "Promptek baş çar beş hene: rol, armanc, format û dirêjî, bi almanî bi kurtî R-Z-F-L."
+    - "Berî ku hûn nameyekê bidin AI, nav, navnîşan û hejmaran jê bibin."
+    - "AI rave dike, lê hûn kontrol dikin: roj, mohlet û pereyan her tim bi orîjînalê re bidin ber hev."
+    - "Em tenê bi mînakên çêkirî hîn dibin. Di dawiyê de testek bi pûan heye."
+  plus:
+    t-rzfl: "Hevokek ji bo bîranînê alîkar e: «Rosi zählt fünf Löffel» (Rosi pênc kevçiyan dijmêre). Tîpên pêşî R, Z, F û L ne."
+    t-frist: "«Frist» roja dawî ye. Di nameyê de li peyvên wek «bis» (heta), «spätestens» (herî dereng) an «innerhalb von» (di nav … de) bigerin. Piştî wan gelek caran tiştê herî girîng tê."
+    t-foto: "Di wêneyekê de her tişt xuya ye: nav, navnîşan, hejmar, carinan maseya metbexê jî. Çêtir e hûn nivîsê bi destê xwe binivîsin an pêşî wêneyê bibirin."
+    t-arzt: "Daneyên tenduristiyê li Ewropayê bi taybetî têne parastin. AI ji bo vê e-nameyê hewcedarî wan nîne. Û klînîk jixwe wan dizane."
+    t-ueben: "AI westiyayî nabe û li saetê nanêre. Hûn dikarin axaftinê deh caran bikin. Mixabin qehweyê ji we re nayne."
+  spiel:
+    start: ["Di bin cilşoxaneya li Kurze Straße de servîseke veşartî dixebite. Ew ji mêj ve teqawît bûye. Îro ew di nameyên wan de alîkariya cîranan dike. Kompîtura Gundula her nameyê pir bi hêsanî rave dike. Lê du pirsgirêkên Gundulayê hene: ew nikare tu sirê veşêre û gelek caran şaş dibe. Bi xêr ku pênûsa reş heye. Û hûn hene."]
+    codewort: ["Di cilşoxaneyê de Loretta Schaum li ber makîneya 7an radiweste. Li çepê, li rastê û paşê li we dinêre. Herin ba wê.", "Berî AI pênûsa reş tê: nav, navnîşan û hejmar divê bên jêbirin.", "Ez pêşî hemû daneyên kesane jê dibim."]
+    rauchmelder: ["Di jêrzemînê de kompîtureke pir mezin vizviz dike. Li ser wê sifreyeke hûnandî heye. Bi Gundulayê re biaxivin.", "Nav, navnîşan û hejmar reş dibin. Roj, mohlet û lêçûn dimînin. Paşê bi orîjînalê re bidin ber hev.", "Ji kerema xwe em dikarin demeke din diyar bikin?"]
+    platzhalter: ["Edeltraud Silber, serok, li ber pelekî kaxezê rûniştiye. Pel hema hema hemû reş e. Bipirsin çi bûye.", "Ji bo AI peyvên cîgir binivîsin, wek [Name]. Agahiyên rastîn hûn di dawiyê de bi xwe dinivîsin.", "Navê ez paşê bi xwe dinivîsim."]
+    bausteine: ["Li parka bajêr zilamek bi kumekî mor li kêleka textekî rûniştinê pir bêdeng radiweste. Ew Tibor e. Îro ew devî ye. Bi dengekî nizm pê re biaxivin.", "Erkek baş çar beş hene: rol, armanc, format û dirêjî.", "Wek lîsteyeke kurt, herî zêde pênc hevok."]
+    praxis: ["Li ber gola werdekan birêz Butterweck sê kaxez di destê xwe de girtine. Werdekek jî pê re dixwîne. Herin ba wî.", "Ji klînîkê an dayireyê re bi rêzdarî, zelal û kurt binivîsin: çi nabe û hûn çi dixwazin?", "Ji kerema xwe demeke nû ji bo min heye?"]
+    strom: ["Dîsa di cilşoxaneyê de Adaeze Nwosu bi nameyekê û pêşmaleke şil li bendê ye. Pê re biaxivin.", "Hejmara mişterî, hejmara hesabê û hejmara jimarvanê jî daneyên kesane ne. Her hejmarê di orîjînalê de kontrol bikin.", "Hûn dikarin ji kerema xwe vê bi mînakekê ji min re rave bikin?"]
+    quelle: ["Li ser banî ajan Uhu li kêleka antenê rûniştiye û rûyê wî cidî ye. Rûyekî din nizane. Bipirsin wî çi bihîstiye.", "Agahiyên girîng di çavkaniyeke ewle de kontrol bikin, mînak di qanûnê de an li navendeke şêwirmendiyê.", "Ev di qanûnê de li ku nivîsandî ye?"]
+    familie: ["Mariam Sahak hê jî unîforma otobusê li xwe kiriye û nameyeke dayireyê di destê wê de ye. Ev doza herî dijwar e. Alîkariya wê bikin.", "Daneyên kesên din jî nakevin AI. Zêdetir dem tenê dayire dikare bide, ne AI.", "Ez ji we demeke zêdetir dixwazim, heta 24ê adarê."]

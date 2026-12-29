@@ -104,7 +104,7 @@ class SyntheticSite:
         # minimal assets the layout may reference
         for name in ("style.css", "kern.js", "hinweis.js", "animation.js", "quiz.js", "lektion.js",
                      "vorlesen.js", "stand.js", "suche.js", "uebung.js", "kopieren.js", "abschnitte.js", "karten.js",
-                     "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer-programm.js", "abenteuer-graben.js", "abenteuer-regie.js", "abenteuer-abrechnen.js", "abenteuer-kasse.js", "abenteuer-schicht.js", "abenteuer-pfiff.js", "abenteuer-sitzung.js", "abenteuer-tarif.js", "abenteuer-kochen.js", "abenteuer-freigeben.js", "abenteuer-wunsch.js", "abenteuer-brief.js", "abenteuer-bruecke.js", "abenteuer.js", "uhr.js", "worttipps.js"):
+                     "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-spiele.js", "abenteuer-verteidigung.js", "abenteuer-wuerfel.js", "abenteuer-akte.js", "abenteuer-programm.js", "abenteuer-graben.js", "abenteuer-regie.js", "abenteuer-abrechnen.js", "abenteuer-kasse.js", "abenteuer-schicht.js", "abenteuer-pfiff.js", "abenteuer-sitzung.js", "abenteuer-tarif.js", "abenteuer-kochen.js", "abenteuer-freigeben.js", "abenteuer-wunsch.js", "abenteuer-schwaerzen.js", "abenteuer-brief.js", "abenteuer-bruecke.js", "abenteuer.js", "uhr.js", "worttipps.js"):
             write(self.site / "assets" / name, "/* test */\n")
         write(self.site / "themen.yaml", "- Arbeit & Geld\n- Arbeitsrecht\n- Selbstständigkeit\n")
         write(self.site / "betreiber.yaml",
@@ -1121,6 +1121,26 @@ karten:
             self.assertIn(t, html[html.index("ab-textfassung"):])
         self.site.cleanup()
         for anders in (dict(kulisse="mond"), dict(geist="tom"), dict(saetze=[satz(str(i), "gut") for i in range(5)]), dict(antwort=[dict(q, falsch=True) for q in runde["antwort"]]), dict(zettel=["Eins."])):
+            self.spiel(szenen=[self.SPIEL["szenen"][0], {**runde, **anders}], team=team)
+            r = self.site.build(False)
+            self.assertNotEqual(r.returncode, 0, anders)
+            self.assertIn("runde", r.stderr + r.stdout)
+            self.site.cleanup()
+
+    def test_73_game_with_a_black_pen(self):
+        runde = dict(id="runde", art="schwaerzen", bei="uwe", uhr="23:00", auftrag="Los.", text="Hm.", tipp="Tipp", merke="Merke", satz="Satz", frage="Fertig.", wirkung=["a", "b", "c"], kulisse="keller",
+                     wer="ida", rechner="gundula", auftakt="Auf.", bitte="Was steht da?", fertig="Aus.", dann=dict(frage="Und jetzt?", wege=["Anrufen.", "Warten.", "Singen."], darum="Darum."),
+                     teile=[dict(text="Frau Ida Muster", weg=True, grund="Name."), dict(text="Wir kommen am 9. März.", grund="Termin."), dict(text="Nummer 12", weg=True, grund="Nummer."), dict(text="Es ist kostenlos.", grund="Geld."), dict(text="Rufen Sie an.", grund="Aufgabe.")],
+                     antwort=[dict(text="Am 9. März.", grund="Ja."), dict(text="Es kostet 9 Euro.", grund="Nein.", falsch=True), dict(text="Sie rufen an.", grund="Ja.")])
+        team = {"ida": dict(name="Ida", rolle="Nachbarin", aussehen=self.SPIEL["helden"][0]["aussehen"]), "gundula": dict(name="Gundula", rolle="Computer", aussehen={"wesen": "rechner"})}
+        self.spiel(szenen=[self.SPIEL["szenen"][0], runde], team=team)
+        self.site.build(True)
+        html = self.seite("artikel/demo-artikel")
+        self.assertIn("abenteuer-schwaerzen.js", html)
+        for t in ("Schwarz: Frau Ida Muster / Nummer 12", "Falsch: „Es kostet 9 Euro“ Nein.", "Und jetzt? – Anrufen. Darum."):
+            self.assertIn(t, html[html.index("ab-textfassung"):])
+        self.site.cleanup()
+        for anders in (dict(kulisse="mond"), dict(rechner="tom"), dict(teile=[dict(q, weg=True) for q in runde["teile"]]), dict(antwort=[dict(text="Ja.", grund="Ja.")] * 3), dict(dann=dict(frage="?", wege=["Eins."], darum="."))):
             self.spiel(szenen=[self.SPIEL["szenen"][0], {**runde, **anders}], team=team)
             r = self.site.build(False)
             self.assertNotEqual(r.returncode, 0, anders)
