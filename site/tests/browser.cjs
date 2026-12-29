@@ -53,7 +53,7 @@ async function verteilt(liste, n, tu) {  // n pages at the same time
     if (!location.pathname.includes('/en/')) return;
     const DE = /[äöüß„]|\b(Sie|Ihre?|Ihnen|und|oder|nicht|noch|Noch|von|zu|mit|ist|Weiter|Karten?|Uhr|Lektion|Abschnitt|Punkte|Muss|Kann|Angebot|Gefunden|Geholfen|Entdeckt|Richtig|Falsch|Kopieren|Kapitel|Zum|Los|Nochmal|Die|Der|Das|als|lesen|Alle|alle|Neu|Jetzt|Tippen|Schritt|Frage|Antwort|Sehr|Das|geht|kommt|gut)\b/;
     const EN = /\b(the|a|an|is|are|of|to|and|you|your|my|by|at|in|with|for|this|must|nice|offer|like|not|as|English|Agency)\b/i;
-    const pruefe = (e, t) => { t = (t || '').replace(/\s+/g, ' ').trim(); if (t && DE.test(t) && !EN.test(t) && e && !e.closest('[lang="de"], script, style, .ab-klemme')) window.meldeDeutsch(t); };
+    const pruefe = (e, t) => { t = (t || '').replace(/\s+/g, ' ').trim(); if (t && DE.test(t) && !EN.test(t) && e && !e.closest('[lang="de"], script, style, .ab-klemme')) console.debug('DEUTSCH ' + t); };
     const sieh = k => {
       if (k.nodeType === 3) { pruefe(k.parentElement, k.nodeValue); return; }
       if (k.nodeType !== 1) return;
@@ -70,7 +70,10 @@ async function verteilt(liste, n, tu) {  // n pages at the same time
   const auf = async (kontext, url) => {
     const p = await kontext.newPage();
     if (url.includes('/en/')) {
-      await p.exposeFunction('meldeDeutsch', t => { if (!deutsch.has(t)) { deutsch.add(t); fehler.push(url + ' shows a German label (add it to site/englisch.yaml): ' + t.slice(0, 120)); } });
+      p.on('console', m => {
+        const t = m.text().startsWith('DEUTSCH ') && m.text().slice(8);
+        if (t && !deutsch.has(t)) { deutsch.add(t); fehler.push(url + ' shows a German label (add it to site/englisch.yaml): ' + t.slice(0, 120)); }
+      });
       await p.addInitScript(wache);
     }
     p.on('pageerror', e => fehler.push(url + ' JavaScript: ' + e.message));

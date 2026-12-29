@@ -3,7 +3,9 @@
 // internet are never used, so no text leaves the browser. Buttons stay hidden if neither is available.
 // Glossary and section buttons share one stop via kurs.stoppeVorlesen.
 (function () {
-  const knoepfe = [...document.querySelectorAll('button.vorlesen:not(.abschnitt-vorlesen)')];
+  // on an English page only the German words: these voices speak German
+  const nurDeutsch = document.documentElement.lang === 'en' ? '[lang="de"] ' : '';
+  const knoepfe = [...document.querySelectorAll(nurDeutsch + 'button.vorlesen:not(.abschnitt-vorlesen)')];
   if (!knoepfe.length) return;
   const synth = 'speechSynthesis' in window ? window.speechSynthesis : null;
   let stimme = null;
@@ -67,6 +69,7 @@
 // Read whole sections aloud (articles and lessons). Same shared stop as glossary buttons.
 (function () {
   const inhalt = document.querySelector('article.inhalt');
+  const englisch = document.documentElement.lang === 'en', sprache = englisch ? /^en([-_]|$)/i : /^de([-_]|$)/i;  // voice in the language of the page
   const synth = 'speechSynthesis' in window ? window.speechSynthesis : null;
   if (!inhalt || !synth) return;
   const AUSLASSEN = ['woerter', 'fragen', 'quellen', 'hilfe'];
@@ -81,9 +84,10 @@
   const textVon = h => {
     const teile = [h.textContent.replace(/^\s*[\d?]+\s+/, '').trim() + '.'];
     for (let el = h.nextElementSibling; el && el.tagName !== 'H2'; el = el.nextElementSibling) {
+      if (englisch && el.lang === 'de') continue;
       if (el.matches(OHNE)) continue;
       const kopie = el.cloneNode(true);
-      kopie.querySelectorAll(OHNE).forEach(x => x.remove());
+      kopie.querySelectorAll(OHNE + (englisch ? ', [lang="de"]' : '')).forEach(x => x.remove());
       kopie.querySelectorAll('li, p, tr, dt, dd, summary, h3').forEach(x => x.append(' . '));
       teile.push(kopie.textContent);
     }
@@ -138,7 +142,7 @@
     return b;
   });
   const anzeigen = () => {
-    stimme = synth.getVoices().find(v => /^de([-_]|$)/i.test(v.lang) && v.localService) || null;
+    stimme = synth.getVoices().find(v => sprache.test(v.lang) && v.localService) || null;
     knoepfe.forEach(b => { b.hidden = !stimme; });
   };
   anzeigen();
