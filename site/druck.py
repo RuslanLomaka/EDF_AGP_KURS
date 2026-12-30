@@ -358,8 +358,8 @@ def seite(d, lektion):
 </section>
 <h2>So geht es</h2>
 <ol>
-<li><strong>Austeilen:</strong> Zuerst kommen alle Arbeitsblätter aus dem Drucker, dann alle Lernkontrollen. Person 3 bekommt beide Male Variante 3.</li>
-<li><strong>Arbeitsblatt (etwa 30 Minuten):</strong> Aufgabe 1 ohne Handy, dann mit der Lektion weiter. Nachbarn dürfen sich helfen, ihre Zahlen sind verschieden.</li>
+<li><strong>Austeilen:</strong> Die Seiten liegen schon richtig: zuerst Arbeitsblatt und Lernkontrolle für Person 1, dann für Person 2 und so weiter. Jede Person bekommt die nächsten 2 Blätter vom Stapel. Soll die Lernkontrolle erst später kommen? Dann geben Sie zuerst nur das obere Blatt aus.</li>
+<li><strong>Arbeitsblatt (etwa 30 Minuten):</strong> Aufgabe 1 ohne Handy, dann mit der Lektion weiter. Nachbarn dürfen sich helfen, ihre Aufgaben sind verschieden.</li>
 <li><strong>Schnelle Kontrolle:</strong> Lesen Sie nur das Lösungswort. Stimmt es, stimmen die Aufgaben 2 bis 4.</li>
 <li><strong>Lernkontrolle (etwa 10 Minuten):</strong> Handy weg, Arbeitsblatt auf den Tisch. Wer den Spickzettel ausgefüllt hat, hat es leichter. Wer fertig ist, schneidet den Streifen ab und löst das Rätsel auf der Rückseite.</li>
 <li><strong>Vergleichen:</strong> Legen Sie den Streifen neben die Lösung hier. Schreibfehler sind egal, wenn man das Wort versteht.</li>

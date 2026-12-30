@@ -13,7 +13,7 @@
   const el = (tag, klasse, text) => {
     const e = document.createElement(tag);
     if (klasse) e.className = klasse;
-    if (text !== undefined) e.textContent = text;
+    if (text !== undefined && text !== null) e.append(...String(text).split('**').map((teil, i) => (i % 2 ? el('strong', '', teil) : teil)));  // **important** as in the lessons
     return e;
   };
   const knopf = (klasse, text, klick) => {
@@ -114,6 +114,36 @@
     feld.setAttribute('aria-live', 'polite');
     let g = cv.getContext('2d');
 
+    // -------- on a phone the running game fills the screen: a square picture that never changes its size, the text below
+    // it (or beside it, when the phone lies on its side) scrolls by itself. Everywhere else the game stays in the page.
+    const handy = matchMedia('(max-width: 40rem), (max-height: 30rem) and (pointer: coarse)');
+    const voll = () => box.classList.contains('ab-voll');
+    const zu = knopf('ab-zahl ab-zu', '✕', () => history.back());
+    zu.title = 'Spiel verlassen';
+    zu.setAttribute('aria-label', zu.title);
+    kopf.prepend(zu);
+    const pause = el('p', 'ab-pause');
+    pause.hidden = true;
+    pause.append(knopf('ab-knopf', 'Weiterspielen', () => oeffne()));
+    function oeffne() {
+      if (!handy.matches || voll()) return;
+      box.classList.add('ab-voll');
+      document.documentElement.classList.add('ab-offen');
+      pause.hidden = true;
+      history.pushState({ spiel: true }, '');  // the back button of the phone leaves the game, not the lesson
+      if (z && ort && z.modus !== 'ende') { groesse(); weiter(); }
+    }
+    function schliesse() {
+      if (!voll()) return;
+      box.classList.remove('ab-voll');
+      document.documentElement.classList.remove('ab-offen');
+      pause.hidden = !z || !handy.matches;
+      if (z && z.modus !== 'ende') { groesse(); weiter(); }
+      box.scrollIntoView({ block: 'nearest', behavior: 'instant' });
+    }
+    addEventListener('popstate', schliesse);
+    handy.addEventListener('change', () => { if (!handy.matches && voll()) history.back(); else pause.hidden = !z || voll() || !handy.matches; });
+
     const ersetze = t => t.replace(/\{(name|vorname|anrede)\}/g, (_, k) => held[k]);
     /** A line in the chosen help language under a German text (worttipps.js provides kurs.hilfe). */
     const hilfe = (ziel, art) => {
@@ -131,6 +161,14 @@
     function groesse() {
       const w = buehne.clientWidth || 600;
       const schmal = w < 560;
+      if (voll()) {
+        sicht.b = sicht.h = z && z.zeilen ? 11 : Math.min(10, breite, hoehe);
+        const f = Math.max(2, Math.min(6, Math.ceil(w * Math.min(window.devicePixelRatio || 1, 2) / (sicht.b * T))));
+        cv.width = cv.height = sicht.b * T * f;
+        cv.dataset.f = f;
+        kamera(true);
+        return;
+      }
       const gross = !z || darfGehen() || z.eigenesBild;
       sicht.b = Math.min(breite, schmal ? 11 : 22);
       sicht.h = z && z.zeilen ? (schmal ? z.zeilen[0] : z.zeilen[1]) : Math.min(hoehe, gross ? (schmal ? 10 : 14) : (schmal ? 7 : 10));
@@ -543,12 +581,15 @@
       const st = [...STUFEN].reverse().find(s => z.punkte >= s.ab);
       const nr = STUFEN.indexOf(st), naechste = STUFEN[nr + 1];
       uhr.textContent = z.uhr + ' Uhr';
-      stufe.textContent = 'Level ' + (nr + 1) + ': ' + st.name;
+      stufe.textContent = '';
+      stufe.append('Level ' + (nr + 1), el('span', '', ': ' + st.name));
+      stufe.title = st.name;
       fuell.style.width = (naechste ? (z.punkte - st.ab) / (naechste.ab - st.ab) * 100 : 100) + '%';
       balken.title = z.punkte + ' von ' + maxPunkte + ' Punkten';
       ortSchild.textContent = (d.orte.indexOf(ort) + 1) + '/' + d.orte.length + ' · ' + ort.titel;
       const zahl = (b, bild, wort, text) => {  // with a third number only the pictures fit next to each other
-        b.textContent = bild + ' ' + (QUESTS.length ? '' : wort + ' ') + text;
+        b.textContent = bild + ' ';
+        b.append(el('span', '', QUESTS.length ? '' : wort + ' '), text);
         b.title = wort + ': ' + text;
         b.setAttribute('aria-label', wort + ': ' + text);
       };
@@ -617,6 +658,7 @@
     /** Scrolls only as far as needed: first head line, world and text; on small screens the world and the text; if even
      *  that is too much, the whole text, but never past its first line. */
     function zeigeAlles() {
+      if (voll()) { feld.scrollTop = 0; return; }
       const leiste = document.querySelector('.schnellnav');
       const oben = 66, unten = innerHeight - 8 - (leiste && getComputedStyle(leiste).bottom === '0px' ? leiste.offsetHeight : 0);
       const o = e => e.getBoundingClientRect().top;
@@ -640,6 +682,7 @@
     }
     /** Keeps the picture in one place, turn after turn: its top stays under the bar at the top, unless all of it fits anyway. */
     function zeigeBuehne() {
+      if (voll()) return;
       const oben = 58, leiste = document.querySelector('.schnellnav');
       const unten = innerHeight - 8 - (leiste && getComputedStyle(leiste).bottom === '0px' ? leiste.offsetHeight : 0);
       const o = buehne.getBoundingClientRect().top;
@@ -901,6 +944,8 @@
 
     // -------- start: choose a character
     function waehle() {
+      if (voll()) history.back();
+      pause.hidden = true;
       z = null;
       held = null;
       box.dataset.modus = 'wahl';
@@ -925,8 +970,9 @@
     function beginne() {
       z = neuerStand();
       kopf.hidden = buehne.hidden = false;
-      const erste = d.szenen[0], hier = ortVon(erste);
       ort = null;
+      oeffne();
+      const erste = d.szenen[0], hier = ortVon(erste);
       betrete(hier);
       alleLeute.forEach(p => { p.ort = p.startOrt; [p.x, p.y] = p.startPlatz; p.blick = p.blickStart; });
       stelleAuf(erste);
@@ -936,7 +982,7 @@
       zeigeAlles();
     }
 
-    spiel.append(kopf, buehne, feld);
+    spiel.append(kopf, buehne, feld, pause);
     window.kursSpiel = { sicht: () => ({ b: sicht.b, h: sicht.h, x: sicht.x / T, y: sicht.y / T }), szene: () => z && z.szene };  // for the browser test
     spiel.hidden = false;
     waehle();

@@ -481,6 +481,10 @@ How it is written: a ` ```abenteuer ` block holds one line,
   `wirkung`; `tipp` after a weak answer, `merke` (the rule), `satz` (the phrase the learner collects), optional `weiter`,
   `plaetze`, `treff`, `knopf`, `laune`. `{name}`, `{vorname}`, `{anrede}` stand for the chosen figure.
 - Wrong answers are funny, never humiliating; nobody is laughed at for their origin or language.
+- **On a phone** the running game fills the screen (`.ab-voll`, `oeffne()` in `abenteuer.js`; owner's wish, for all games): a square picture that never
+  changes its size, clock and buttons in a column beside it, below it the text, the only part that scrolls; the main button sticks to its bottom.
+  ✕ or the back button leaves, "Weiterspielen" returns. A phone on its side shows the text beside the picture. So own pictures of tasks must work
+  as a square too (`b` = `h`). Tablets and computers keep the game in the page. Keep texts short: a talk with its three answers should fit one screen.
 - Mouse, touch, arrow keys and Enter work; a button walks to the next person, so nobody has to find the way.
 - Sounds (`abenteuer-ton.js`): short tones made by the browser, no files. `ton(name)` in the engine, `w.ton(name)` in tasks;
   the button 🔊 in the head line switches them off for the open page. A sound only repeats what the page also shows.
@@ -511,7 +515,8 @@ lesson). The teacher view links to `…/<slug>/teacher/druck/`: the teacher says
 - **Words on the paper:** the test is called "Lernkontrolle", its versions "Variante n" (never "Test"). The strip shows the topic in small print,
   so the teacher knows later what it belongs to.
 - **Paper:** 2, 4 or 6 full pages per person, never an odd number and never an empty page, so double-sided printing is always right. Now 4:
-  worksheet (2 pages) and test (1 page + puzzle on its back; the last 70 mm behind the strip stay free). All worksheets first, then all tests.
+  worksheet (2 pages) and test (1 page + puzzle on its back; the last 70 mm behind the strip stay free). The pages of one
+  person lie together: worksheet 1, test 1, worksheet 2, test 2 … (owner's wish: no sorting after printing).
 - **Questions:** very simple language, little text per page. A/B/C, yes/no, or one word, phrase or number; never an open text (people let an AI
   write it). All answers of the test go into the strip at the bottom, the only part that is handed in. No theory: the QR code leads to the lesson.
 - **Worksheet:** 1 what do you think (no phone), 2 decide or work out, 3 check, 4 find words in the lesson; 2 to 4 give the letters of a nine-letter

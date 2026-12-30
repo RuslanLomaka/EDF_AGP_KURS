@@ -3,10 +3,11 @@
 (function () {
   'use strict';
   const VERSIONEN = 10, MAX = 30;
-  /** Which finished parts go to the printer, in this order: all worksheets, then all tests. From person 11 on versions repeat. */
+  /** Which finished parts go to the printer, in this order: worksheet 1, test 1, worksheet 2, test 2 …, so the pages of one person
+   *  lie together. From person 11 on versions repeat. */
   function stapel(n) {
     const nummern = Array.from({ length: n }, (_, i) => i % VERSIONEN + 1);
-    return ['blatt', 'test'].flatMap(art => nummern.map(nr => ({ art, nr })));
+    return nummern.flatMap(nr => ['blatt', 'test'].map(art => ({ art, nr })));
   }
   /** Two pages per part: every part fills both sides of its own sheet. */
   const papier = n => ({ seiten: stapel(n).length * 2, blatt: stapel(n).length });

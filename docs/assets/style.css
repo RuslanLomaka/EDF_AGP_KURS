@@ -1183,6 +1183,54 @@ button[data-u]::after { content: attr(data-u); display: block; width: 100%; font
 .ab-spalt:disabled { color: #4d4637; background: #d9d2bf; cursor: default; }
 .ab-luecke { background: #8a5a00; }
 .ab-luecke .ab-liegt { background: #ffe9a3; }
+/* on a phone the running game fills the screen (abenteuer.js): a square picture of a fixed size, clock and buttons beside it,
+   below it the text, the only part that scrolls */
+.ab-zu, .ab-pause { display: none; }
+.ab-pause:not([hidden]) { display: flex; }
+html.ab-offen { overflow: hidden; }
+@media (max-width: 40rem), (max-height: 30rem) and (pointer: coarse) {
+  .abenteuer:not(.ab-voll):not([data-modus="wahl"]) :is(.ab-kopf, .ab-buehne, .ab-feld) { display: none; }
+}
+.abenteuer.ab-voll { --seite: min(100vw - 4.7rem, 43dvh); position: fixed; inset: 0; z-index: 55; margin: 0; padding: 0; border: 0; border-radius: 0; background: var(--card); overscroll-behavior: contain; transform: none; animation: none; opacity: 1; }
+.ab-voll > :not(.ab-spiel), .ab-voll .ab-pause { display: none; }
+.ab-voll .ab-spiel { display: grid; grid-template: var(--seite) minmax(0, 1fr) / var(--seite) minmax(0, 1fr); gap: 0.4rem 0.35rem; box-sizing: border-box; height: 100dvh; padding: 0.35rem 0.35rem 0; }
+.ab-voll .ab-buehne { grid-area: 1 / 1; width: var(--seite); height: var(--seite); }
+.abenteuer.ab-voll .ab-spiel .ab-buehne { position: relative; top: 0; }  /* not sticky as in the page */
+.ab-voll .ab-welt { height: 100%; }
+.ab-voll .ab-kopf { grid-area: 1 / 2; flex-flow: column nowrap; align-items: stretch; gap: 0.25rem; min-width: 0; margin: 0; font-size: 0.8rem; text-align: center; }
+.ab-voll .ab-kopf > * { flex: 1 1 0; min-width: 0; min-height: 0; max-height: 2.9rem; padding: 0; }
+.ab-voll .ab-kopf > :is(.ab-uhr, .ab-stufe) { flex: none; padding: 0.15rem 0; }
+.ab-voll .ab-kopf > .ab-balken { flex: none; height: 0.4rem; }
+.ab-voll :is(.ab-stufe, .ab-zahl) span { display: none; }
+.ab-voll .ab-zu { display: block; }
+.ab-voll .ab-zahl:not([hidden]) { display: grid; place-content: center; }
+.ab-voll .ab-feld { grid-area: 2 / 1 / 3 / 3; margin: 0; padding: 0 0.4rem calc(0.5rem + env(safe-area-inset-bottom)); overflow-y: auto; overscroll-behavior: contain; font-size: 1rem; line-height: 1.4; }
+.ab-voll .ab-feld p { margin: 0.35rem 0; }
+.ab-voll .ab-feld :is(.ab-text, .ab-auftrag, .ab-urteil) { font-size: 1rem; }
+.ab-voll .ab-dialog { display: block; }
+.ab-voll .ab-dialog .ab-portrait { float: left; width: 2.7rem; height: 2.7rem; margin: 0 0.55rem 0.1rem 0; }
+.ab-voll .ab-dialog .ab-dingbild { float: left; width: 3.4rem; height: 3.4rem; margin: 0 0.6rem 0.2rem 0; }
+.ab-voll .ab-name small { display: block; margin: 0; line-height: 1.25; }
+.ab-voll .ab-ich { display: none; }  /* just tapped: no need to show it again */
+.ab-voll .ab-antworten { gap: 0.35rem; }
+.ab-voll .ab-antwort { min-height: 2.75rem; padding: 0.3rem 0.6rem; line-height: 1.3; }
+.ab-voll .ab-dialog + .ab-frage { position: absolute; clip-path: inset(50%); }  /* the three answers say it already; still read aloud */
+.ab-voll .ab-antworten:not(:first-child) { clear: both; }
+.ab-voll :is(.ab-merke, .ab-fund, .ab-satz) { margin: 0.45rem 0; padding: 0.45rem 0.75rem; }
+.ab-voll .ab-feld > .ab-steuer:last-child, .ab-voll .ab-feld > .ab-knopf:last-child { position: sticky; bottom: calc(-0.5rem - env(safe-area-inset-bottom)); z-index: 2; }
+.ab-voll .ab-feld > .ab-steuer:last-child { margin: 0; padding: 0.35rem 0 0.5rem; background: var(--card); }
+.ab-voll .ab-steuer .ab-knopf { flex: 1 1 auto; padding: 0.4rem 0.6rem; }
+.ab-voll .ab-feld > .ab-knopf { display: block; width: 100%; }
+.ab-voll .ab-feld > .ab-zweit:last-child { background: var(--card); }
+.ab-voll[data-modus="ende"] .ab-spiel { grid-template-rows: 0 minmax(0, 1fr); }
+.ab-voll[data-modus="ende"] :is(.ab-kopf, .ab-buehne) { display: none; }
+@media (min-aspect-ratio: 1/1) {
+  .abenteuer.ab-voll { --seite: calc(100dvh - 0.7rem); }
+  .ab-voll .ab-spiel { grid-template: minmax(0, 1fr) / 4rem var(--seite) minmax(0, 1fr); }
+  .ab-voll .ab-kopf { grid-area: 1 / 1; }
+  .ab-voll .ab-buehne { grid-area: 1 / 2; }
+  .ab-voll .ab-feld { grid-area: 1 / 3; }
+}
 /* payday: the lines of the slip with "zählt" / "zählt nicht", afterwards with their reasons */
 @media (max-width: 49.99rem) and (min-height: 40rem) { .abenteuer[data-art="abrechnen"] .ab-buehne { position: sticky; top: 2.9rem; z-index: 1; } }  /* the balance stays in view */
 .ab-spiel .ab-abrechnung { display: grid; gap: 0.4rem; margin: 0.4rem 0 1rem; padding: 0; list-style: none; }
