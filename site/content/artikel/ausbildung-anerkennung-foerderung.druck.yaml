@@ -13,34 +13,34 @@ blatt:
     - ["Als Ärztin darf man ohne Anerkennung sofort arbeiten.", nein]
     - ["Mit viel Erfahrung kann man einen Berufsabschluss nachholen.", ja]
   rechnen:
-    titel: "Rechnen Sie: Geld und Zeit"
-    beispiel: {person: fritz, text: "Weiterbildungsgeld: 150 Euro pro Monat. In 2 Monaten sind das **300 Euro**.", leiste: ["150 Euro", "mal 2", "=", "300 Euro"]}
-    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    titel: "Was tun Sie zuerst?"
+    beispiel: {person: fritz, text: "Er weiß nicht mehr, was er letzte Woche gelernt hat. Er schreibt es ab jetzt **ins Berichtsheft**.", leiste: ["vergessen", "aufschreiben", "=", "ins Berichtsheft"]}
+    anleitung: "Suchen Sie die beste Lösung. Schreiben Sie den Buchstaben in das Kästchen."
     plaetze:
       - person: kunibert
-        text: "Er bekommt 150 Euro Weiterbildungsgeld im Monat. In **{}** sind das ____"
+        text: "{}"
         varianten:
-          - ["4 Monaten", "600 Euro", "154 Euro", "450 Euro"]
-          - ["6 Monaten", "900 Euro", "156 Euro", "750 Euro"]
-          - ["8 Monaten", "1.200 Euro", "158 Euro", "1.050 Euro"]
-          - ["10 Monaten", "1.500 Euro", "160 Euro", "1.350 Euro"]
-          - ["3 Monaten", "450 Euro", "153 Euro", "300 Euro"]
+          - ["Er hat 30 Jahre als Koch gearbeitet, aber keinen Abschluss. Er will die normale Prüfung machen.", "Externenprüfung anmelden", "sofort anfangen, später fragen", "Zeugnis selbst übersetzen"]
+          - ["Er mag keine Prüfungen auf Papier. Er zeigt lieber praktisch, was er kann.", "Validierung bei der Kammer", "sofort anfangen, später fragen", "Zeugnis selbst übersetzen"]
+          - ["Er ist arbeitslos und findet einen guten Kurs. Der Kurs beginnt bald.", "erst Bildungsgutschein holen", "sofort anfangen, später fragen", "Zeugnis selbst übersetzen"]
+          - ["Er weiß nicht, welcher Beruf heute zu ihm passt.", "zur Berufsberatung gehen", "sofort anfangen, später fragen", "Zeugnis selbst übersetzen"]
+          - ["Er hat einen Ausbildungsplatz gefunden. Was braucht er mit dem Betrieb?", "Ausbildungsvertrag", "sofort anfangen, später fragen", "Zeugnis selbst übersetzen"]
       - person: walburga
-        text: "Sie braucht 5 Jahre Erfahrung für die Prüfung. Sie hat **{}**. Es fehlen noch ____"
+        text: "{}"
         varianten:
-          - ["2 Jahre", "3 Jahre", "7 Jahre", "2 Jahre"]
-          - ["1 Jahr", "4 Jahre", "6 Jahre", "1 Jahr"]
-          - ["3 Jahre", "2 Jahre", "8 Jahre", "3 Jahre"]
-          - ["4 Jahre", "1 Jahr", "9 Jahre", "4 Jahre"]
-          - ["0 Jahre", "5 Jahre", "10 Jahre", "0 Jahre"]
+          - ["Sie hat Pflege im Ausland gelernt. Ohne ein Papier darf sie hier nicht als Fachkraft arbeiten.", "Berufsabschluss anerkennen", "das Original verschicken", "noch einmal zur Grundschule"]
+          - ["Sie ist arbeitslos. Die Übersetzung vom Zeugnis ist teuer.", "zuerst das Jobcenter fragen", "das Original verschicken", "noch einmal zur Grundschule"]
+          - ["Der Bescheid sagt: „teilweise anerkannt“.", "fehlende Teile nachholen", "das Original verschicken", "noch einmal zur Grundschule"]
+          - ["Ihre Schwester hat im Ausland studiert. Sie möchte wissen, was das Zeugnis hier wert ist.", "Zeugnisbewertung der ZAB", "das Original verschicken", "noch einmal zur Grundschule"]
+          - ["Die Stelle möchte ihr Zeugnis sehen. Was schickt sie?", "eine Kopie, kein Original", "das Original verschicken", "noch einmal zur Grundschule"]
       - person: hilde
-        text: "Ihr Meisterkurs hat **{}** gekostet. Aufstiegs-BAföG: Die Hälfte ist geschenkt. Das sind ____"
+        text: "{}"
         varianten:
-          - ["8.000 Euro", "4.000 Euro", "8.000 Euro", "2.000 Euro"]
-          - ["6.000 Euro", "3.000 Euro", "6.000 Euro", "1.500 Euro"]
-          - ["10.000 Euro", "5.000 Euro", "10.000 Euro", "2.500 Euro"]
-          - ["14.000 Euro", "7.000 Euro", "14.000 Euro", "3.500 Euro"]
-          - ["12.000 Euro", "6.000 Euro", "12.000 Euro", "3.000 Euro"]
+          - ["Ihr Geselle möchte Meister werden. Der Kurs kostet viel.", "Aufstiegs-BAföG beantragen", "den Beruf verschweigen", "einen Kredit nehmen"]
+          - ["Ihr Lehrling versteht die Theorie nicht. Wo lernt er sie?", "in der Berufsschule", "den Beruf verschweigen", "einen Kredit nehmen"]
+          - ["Ein Bewerber hat keinen Schulabschluss, aber er arbeitet gut mit. Darf sie ihn ausbilden?", "ja, das ist erlaubt", "den Beruf verschweigen", "einen Kredit nehmen"]
+          - ["Eine Freundin möchte am Abend das Abitur nachholen und braucht Geld.", "BAföG beantragen", "den Beruf verschweigen", "einen Kredit nehmen"]
+          - ["Eine Frau zahlt ihren Kurs heute selbst und will das Geld später vom Amt. Ihr Rat:", "Stopp, erst das Ja abwarten", "den Beruf verschweigen", "einen Kredit nehmen"]
   wahl:
     titel: "Wer ist zuständig?"
     anleitung: "Wo fragt die Person? Kreuzen Sie an."
@@ -158,28 +158,28 @@ test:
       - ["Soll man einem Kursverkäufer an der Tür sofort glauben?", nein, "Zuerst Beratung holen."]
       - ["Lohnt es sich, alte Arbeitszeugnisse aufzuheben?", ja, "Sie zeigen Ihre Erfahrung."]
   wort:
-    - - ["Weiterbildungsgeld: 150 Euro pro Monat. Wie viel Euro sind das in 5 Monaten?", "750", "750 Euro", "150 mal 5."]
-      - ["Weiterbildungsgeld: 150 Euro pro Monat. Wie viel Euro sind das in 12 Monaten?", "1.800", "1.800 Euro", "150 mal 12."]
-      - ["Weiterbildungsgeld: 150 Euro pro Monat. Wie viel Euro sind das in 7 Monaten?", "1.050", "1.050 Euro", "150 mal 7."]
-      - ["Weiterbildungsgeld: 150 Euro pro Monat. Wie viel Euro sind das in 9 Monaten?", "1.350", "1.350 Euro", "150 mal 9."]
-      - ["Weiterbildungsgeld: 150 Euro pro Monat. Wie viel Euro sind das in 20 Monaten?", "3.000", "3.000 Euro", "150 mal 20."]
-    - - ["1. Jahr: 800 Euro. 2. Jahr: 950 Euro. Wie viel Euro mehr sind das im Monat?", "150", "150 Euro", "950 – 800."]
-      - ["1. Jahr: 1.000 Euro. 2. Jahr: 1.080 Euro. Wie viel Euro mehr sind das im Monat?", "80", "80 Euro", "1.080 – 1.000."]
-      - ["1. Jahr: 900 Euro. 2. Jahr: 1.020 Euro. Wie viel Euro mehr sind das im Monat?", "120", "120 Euro", "1.020 – 900."]
-      - ["1. Jahr: 850 Euro. 2. Jahr: 910 Euro. Wie viel Euro mehr sind das im Monat?", "60", "60 Euro", "910 – 850."]
-      - ["1. Jahr: 1.100 Euro. 2. Jahr: 1.190 Euro. Wie viel Euro mehr sind das im Monat?", "90", "90 Euro", "1.190 – 1.100."]
-    - - ["Kinderbetreuung: 160 Euro pro Kind im Monat. Wie viel Euro sind das für 2 Kinder?", "320", "320 Euro", "160 mal 2."]
-      - ["Kinderbetreuung: 160 Euro pro Kind im Monat. Wie viel Euro sind das für 3 Kinder?", "480", "480 Euro", "160 mal 3."]
-      - ["Kinderbetreuung: 160 Euro pro Kind im Monat. Wie viel Euro sind das für 4 Kinder?", "640", "640 Euro", "160 mal 4."]
-      - ["Kinderbetreuung: 160 Euro pro Kind im Monat. Wie viel Euro sind das für 5 Kinder?", "800", "800 Euro", "160 mal 5."]
-      - ["Ein Kind, 160 Euro Betreuung im Monat. Wie viel Euro sind das in 6 Monaten?", "960", "960 Euro", "160 mal 6."]
-    - - ["Beginn der Ausbildung: 2027. Sie dauert 3 Jahre. In welchem Jahr ist sie zu Ende?", "2030", "—", "2027 + 3."]
-      - ["Beginn der Ausbildung: 2028. Sie dauert 3 Jahre. In welchem Jahr ist sie zu Ende?", "2031", "—", "2028 + 3."]
-      - ["Beginn der Ausbildung: 2027. Sie dauert 2 Jahre. In welchem Jahr ist sie zu Ende?", "2029", "—", "2027 + 2."]
-      - ["Beginn der Ausbildung: 2029. Sie dauert 3 Jahre. In welchem Jahr ist sie zu Ende?", "2032", "—", "2029 + 3."]
-      - ["Beginn der Ausbildung: 2026. Sie dauert 2 Jahre. In welchem Jahr ist sie zu Ende?", "2028", "—", "2026 + 2."]
-    - - ["Antrag im Januar, der Bescheid kommt nach 3 Monaten. In welchem Monat?", "April", "im April", "Januar und 3 Monate."]
-      - ["Antrag im Mai, der Bescheid kommt nach 3 Monaten. In welchem Monat?", "August", "im August", "Mai und 3 Monate."]
-      - ["Antrag im Februar, der Bescheid kommt nach 4 Monaten. In welchem Monat?", "Juni", "im Juni", "Februar und 4 Monate."]
-      - ["Antrag im März, der Bescheid kommt nach 4 Monaten. In welchem Monat?", "Juli", "im Juli", "März und 4 Monate."]
-      - ["Antrag im August, der Bescheid kommt nach 3 Monaten. In welchem Monat?", "November", "im November", "August und 3 Monate."]
+    - - ["Kurs beginnt am 1. März. Der Bildungsgutschein kommt am 20. Februar. Zahlt die Agentur? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Der Gutschein war vor dem Start da."]
+      - ["Kurs beginnt am 1. Mai. Den Bildungsgutschein holt er erst am 10. Mai. Zahlt die Agentur? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Der Gutschein muss vor dem Start da sein."]
+      - ["Sie bezahlt die Übersetzung am Montag und fragt das Jobcenter am Freitag. Zahlt es wahrscheinlich? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Erst fragen, dann bezahlen."]
+      - ["Er fragt das Jobcenter, bekommt ein Ja und bestellt danach die Übersetzung. Ist das richtig? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Erst fragen, dann bezahlen."]
+      - ["Kurs beginnt am 5. Juni. Sie wurde vorher nicht beraten und hat keinen Gutschein. Zahlt die Agentur? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Zuerst kommt die Beratung."]
+    - - ["Wer darf ohne Anerkennung NICHT arbeiten? A: Verkäufer. B: Ärztin. C: Lagerhelfer.", "B", "b", "Der Beruf ist reglementiert."]
+      - ["Wer darf ohne Anerkennung NICHT arbeiten? A: Pflegefachmann. B: Kellnerin. C: Paketbote.", "A", "a", "Der Beruf ist reglementiert."]
+      - ["Wer darf auch ohne Anerkennung arbeiten? A: Ärztin. B: Lehrerin. C: Verkäuferin.", "C", "c", "Der Beruf ist nicht reglementiert."]
+      - ["Wer darf ohne Anerkennung NICHT arbeiten? A: Küchenhilfe. B: Gärtnerhelfer. C: Lehrerin an der Schule.", "C", "c", "Der Beruf ist reglementiert."]
+      - ["Wer darf auch ohne Anerkennung arbeiten? A: Kellner. B: Arzt. C: Pflegefachfrau.", "A", "a", "Der Beruf ist nicht reglementiert."]
+    - - ["Ausbildung 3 Jahre: Für die Externenprüfung braucht man 4,5 Jahre im Beruf. Omar hat 4. Reicht das? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Es fehlt noch ein halbes Jahr."]
+      - ["Ausbildung 2 Jahre: Für die Externenprüfung braucht man 3 Jahre im Beruf. Lena hat 5. Reicht das? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Sie hat mehr als genug."]
+      - ["Für die Externenprüfung braucht Hakan 4,5 Jahre im Beruf. 3 Jahre war er hier Maler, 4 Jahre im Ausland. Reicht das? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Arbeit im Ausland zählt mit."]
+      - ["Validierung: Man muss 25 Jahre alt sein. Nico ist 22 und arbeitet seit 5 Jahren. Reicht das? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Er ist noch zu jung."]
+      - ["Für die Externenprüfung zum Koch braucht Pia 4,5 Jahre als Köchin. Sie war 10 Jahre Verkäuferin. Reicht das? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Es zählt nur die Arbeit in diesem Beruf."]
+    - - ["Welches Papier zeigt jede Woche, was ein Lehrling gelernt hat? Das Berichts…", "heft", "Berichtsheft", "Man schreibt es jede Woche."]
+      - ["Wie heißt das Geld, das ein Lehrling jeden Monat bekommt? Die Ausbildungsver…", "gütung", "Ausbildungsvergütung", "Das Gesetz nennt ein Minimum."]
+      - ["Wie heißt der Brief vom Amt mit dem Ergebnis? Der Besch…", "eid", "Bescheid", "Dort steht: ganz, teilweise oder nicht."]
+      - ["Arbeitslose lernen einen ganz neuen Beruf. Wie heißt das? Eine Um…", "schulung", "Umschulung", "Oft zahlt die Agentur."]
+      - ["Lernen an zwei Orten, Firma und Schule. Wie heißt diese Ausbildung? Sie ist du…", "al", "dual", "Dual heißt zweifach."]
+    - - ["Was kommt zuerst? A: Kurs beginnen. B: Beratung. C: Gutschein bekommen.", "B", "b", "Beratung, Gutschein, Kurs."]
+      - ["Was kommt zuletzt? A: Antrag stellen. B: Bescheid lesen. C: Papiere sammeln.", "B", "b", "Papiere, Antrag, Bescheid."]
+      - ["Was kommt zuerst? A: Geld klären. B: Antrag stellen. C: Bescheid bekommen.", "A", "a", "Zuerst das Geld, dann der Antrag."]
+      - ["Was kommt zuletzt? A: Vertrag unterschreiben. B: Bewerbung schreiben. C: Abschlussprüfung machen.", "C", "c", "Die Prüfung ist am Ende der Ausbildung."]
+      - ["Was kommt zuerst? A: Meister werden. B: Berufsabschluss machen. C: eigene Lehrlinge ausbilden.", "B", "b", "Dann Meister, dann Lehrlinge."]

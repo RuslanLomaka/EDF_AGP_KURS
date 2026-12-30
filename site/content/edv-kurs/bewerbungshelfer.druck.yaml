@@ -12,34 +12,34 @@ blatt:
     - ["Die Reihenfolge der Schritte ist egal.", nein]
     - ["Fertige Briefe verändert das Programm nicht.", ja]
   rechnen:
-    titel: "Rechnen Sie: Wie viele neue Briefe macht das Programm?"
-    beispiel: {person: mika, text: "In der Liste stehen 5 Stellen, 2 davon sind „beworben“. Neue Briefe: **3 Briefe**.", leiste: ["5 Stellen", "– 2 beworben", "=", "3 Briefe"]}
-    anleitung: "Nur bei „offen“ macht das Programm einen Brief. Suchen Sie Ihr Ergebnis und schreiben Sie den Buchstaben in das Kästchen."
+    titel: "Das Programm macht nur, was man sagt: Was hilft hier?"
+    beispiel: {person: mika, text: "Er möchte einen Brief für ein neues Hotel. Er muss **das Hotel eintragen**.", leiste: ["neues Hotel", "neue Zeile", "=", "das Hotel eintragen"]}
+    anleitung: "Suchen Sie die beste Lösung. Schreiben Sie den Buchstaben in das Kästchen."
     plaetze:
       - person: yaw
-        text: "Seine Liste hat **{}**. 3 sind „beworben“, der Rest ist „offen“. Neue Briefe: ____"
+        text: "{}"
         varianten:
-          - ["10 Stellen", "7 Briefe", "10 Briefe", "13 Briefe"]
-          - ["12 Stellen", "9 Briefe", "12 Briefe", "15 Briefe"]
-          - ["9 Stellen", "6 Briefe", "9 Briefe", "12 Briefe"]
-          - ["11 Stellen", "8 Briefe", "11 Briefe", "14 Briefe"]
-          - ["8 Stellen", "5 Briefe", "8 Briefe", "11 Briefe"]
+          - ["Das Programm findet seine Liste nicht. Er hat es direkt in der ZIP-Datei gestartet.", "zuerst alles entpacken", "Programm noch einmal starten", "Datei umbenennen"]
+          - ["Er hat eine Firma eingetragen, aber das Programm kennt sie nicht. Excel ist noch offen.", "speichern, Excel schließen", "Programm noch einmal starten", "Datei umbenennen"]
+          - ["Für die Bäckerei kommt kein Brief. In der Zeile steht aus Versehen „Absage“.", "Status auf „offen“ setzen", "Programm noch einmal starten", "Datei umbenennen"]
+          - ["Er ist zu Hause. In allen Briefen steht „Max Mustermann“.", "„Meine Daten“ ausfüllen", "Programm noch einmal starten", "Datei umbenennen"]
+          - ["Er hat die Vorlage auf den Desktop gezogen. Jetzt geht nichts mehr.", "Datei zurück in den Ordner", "Programm noch einmal starten", "Datei umbenennen"]
       - person: selin
-        text: "Sie schreibt für **{}** je 4 eigene Sätze. Das sind ____"
+        text: "{}"
         varianten:
-          - ["5 Briefe", "20 Sätze", "9 Sätze", "16 Sätze"]
-          - ["7 Briefe", "28 Sätze", "11 Sätze", "24 Sätze"]
-          - ["6 Briefe", "24 Sätze", "10 Sätze", "28 Sätze"]
-          - ["8 Briefe", "32 Sätze", "12 Sätze", "36 Sätze"]
-          - ["9 Briefe", "36 Sätze", "13 Sätze", "32 Sätze"]
+          - ["Im Brief ist ein Teil gelb: „Hier schreiben Sie …“", "eigene Sätze schreiben", "Platzhalter löschen", "jeden Brief neu tippen"]
+          - ["Ihr Text ist fertig und gut, aber immer noch gelb.", "Farbe entfernen", "Platzhalter löschen", "jeden Brief neu tippen"]
+          - ["Die Firma möchte die Bewerbung per E-Mail.", "als PDF speichern", "Platzhalter löschen", "jeden Brief neu tippen"]
+          - ["Sie hat den Brief heute abgeschickt. Die Liste soll das zeigen.", "„beworben“ eintragen", "Platzhalter löschen", "jeden Brief neu tippen"]
+          - ["In der Anzeige steht nicht, wer ihren Brief liest.", "Namen leer lassen", "Platzhalter löschen", "jeden Brief neu tippen"]
       - person: jens
-        text: "Von **{}** sind 2 eine „Absage“ und 1 eine „Einladung“. Noch „offen“: ____"
+        text: "{}"
         varianten:
-          - ["20 Stellen", "17 Stellen", "18 Stellen", "19 Stellen"]
-          - ["16 Stellen", "13 Stellen", "14 Stellen", "15 Stellen"]
-          - ["25 Stellen", "22 Stellen", "23 Stellen", "24 Stellen"]
-          - ["30 Stellen", "27 Stellen", "28 Stellen", "29 Stellen"]
-          - ["15 Stellen", "12 Stellen", "13 Stellen", "14 Stellen"]
+          - ["Per E-Mail kommt „Turbo-Bewerbung.exe“. Er kennt die Person nicht.", "nicht öffnen", "Virenschutz ausschalten", "alle Briefe löschen"]
+          - ["Er möchte ein Programm auf dem Computer von seiner Firma starten.", "zuerst die Firma fragen", "Virenschutz ausschalten", "alle Briefe löschen"]
+          - ["Er möchte das Programm benutzen, aber er hat nur ein Handy.", "Windows-PC suchen", "Virenschutz ausschalten", "alle Briefe löschen"]
+          - ["Das Jobcenter fragt: „Wo haben Sie sich beworben?“", "Excel-Liste zeigen", "Virenschutz ausschalten", "alle Briefe löschen"]
+          - ["Er hat am Kurs-PC seine echte Adresse eingetippt. Der Kurs ist zu Ende.", "eigene Daten löschen", "Virenschutz ausschalten", "alle Briefe löschen"]
   wahl:
     titel: "Starten oder nicht?"
     anleitung: "Dürfen diese Leute das Programm starten? Kreuzen Sie an."
@@ -156,28 +156,28 @@ test:
       - ["Öffnet sich am Ende ein Ordner mit den Briefen?", ja, "Er heißt „Bewerbungen“."]
       - ["Soll man seine echten Daten am Kurs-PC am Ende löschen?", ja, "Andere benutzen den PC auch."]
   wort:
-    - - ["In der Liste sind 14 Stellen. 5 sind „beworben“, der Rest „offen“. Wie viele neue Briefe kommen?", "9", "9 Briefe", "14 – 5."]
-      - ["In der Liste sind 18 Stellen. 7 sind „beworben“, der Rest „offen“. Wie viele neue Briefe kommen?", "11", "11 Briefe", "18 – 7."]
-      - ["In der Liste sind 20 Stellen. 12 sind „beworben“, der Rest „offen“. Wie viele neue Briefe kommen?", "8", "8 Briefe", "20 – 12."]
-      - ["In der Liste sind 13 Stellen. 6 sind „beworben“, der Rest „offen“. Wie viele neue Briefe kommen?", "7", "7 Briefe", "13 – 6."]
-      - ["In der Liste sind 25 Stellen. 9 sind „beworben“, der Rest „offen“. Wie viele neue Briefe kommen?", "16", "16 Briefe", "25 – 9."]
-    - - ["Sie schreiben 5 eigene Sätze pro Brief, für 4 Briefe. Wie viele Sätze sind das?", "20", "20 Sätze", "5 mal 4."]
-      - ["Sie schreiben 3 eigene Sätze pro Brief, für 5 Briefe. Wie viele Sätze sind das?", "15", "15 Sätze", "3 mal 5."]
-      - ["Sie schreiben 4 eigene Sätze pro Brief, für 6 Briefe. Wie viele Sätze sind das?", "24", "24 Sätze", "4 mal 6."]
-      - ["Sie schreiben 5 eigene Sätze pro Brief, für 7 Briefe. Wie viele Sätze sind das?", "35", "35 Sätze", "5 mal 7."]
-      - ["Sie schreiben 3 eigene Sätze pro Brief, für 9 Briefe. Wie viele Sätze sind das?", "27", "27 Sätze", "3 mal 9."]
-    - - ["Im Ordner sind schon 6 Briefe. Sie tragen 2 neue Stellen ein. Wie viele Briefe sind es danach?", "8", "8 Briefe", "6 + 2."]
-      - ["Im Ordner sind schon 10 Briefe. Sie tragen 3 neue Stellen ein. Wie viele Briefe sind es danach?", "13", "13 Briefe", "10 + 3."]
-      - ["Im Ordner sind schon 7 Briefe. Sie tragen 5 neue Stellen ein. Wie viele Briefe sind es danach?", "12", "12 Briefe", "7 + 5."]
-      - ["Im Ordner sind schon 15 Briefe. Sie tragen 4 neue Stellen ein. Wie viele Briefe sind es danach?", "19", "19 Briefe", "15 + 4."]
-      - ["Im Ordner sind schon 11 Briefe. Sie tragen 6 neue Stellen ein. Wie viele Briefe sind es danach?", "17", "17 Briefe", "11 + 6."]
+    - - ["In der Liste: Bäckerei „offen“, Hotel „beworben“, Café „Absage“. Für wen macht das Programm einen Brief?", "Bäckerei", "die Bäckerei", "Nur „offen“ oder leer gibt einen Brief."]
+      - ["In der Liste: Gärtnerei „Zusage“, Kino „offen“, Zoo „beworben“. Für wen macht das Programm einen Brief?", "Kino", "das Kino", "Nur „offen“ oder leer gibt einen Brief."]
+      - ["In der Liste: Post „Einladung“, Museum „beworben“, Werkstatt ohne Status. Für wen macht das Programm einen Brief?", "Werkstatt", "die Werkstatt", "Nur „offen“ oder leer gibt einen Brief."]
+      - ["In der Liste: Reinigung „beworben“, Schule „Absage“, Apotheke „offen“. Für wen macht das Programm einen Brief?", "Apotheke", "die Apotheke", "Nur „offen“ oder leer gibt einen Brief."]
+      - ["In der Liste: Kiosk „Absage“, Baumarkt „offen“, Theater „Einladung“. Für wen macht das Programm einen Brief?", "Baumarkt", "der Baumarkt", "Nur „offen“ oder leer gibt einen Brief."]
+    - - ["Was kommt nacheinander? A speichern, B Firma eintragen, C Programm starten. Schreiben Sie drei Buchstaben.", "BAC", "B, A, C", "Erst eintragen, dann speichern, dann starten."]
+      - ["Was kommt nacheinander? A Programm starten, B ZIP-Datei laden, C entpacken. Schreiben Sie drei Buchstaben.", "BCA", "B, C, A", "In der ZIP-Datei geht das Programm nicht."]
+      - ["Was kommt nacheinander? A gelbe Farbe weg, B als PDF speichern, C eigene Sätze. Schreiben Sie drei Buchstaben.", "CAB", "C, A, B", "Das PDF kommt ganz am Ende."]
+      - ["Was kommt nacheinander? A Excel schließen, B Programm starten, C speichern. Schreiben Sie drei Buchstaben.", "CAB", "C, A, B", "Erst speichern, dann schließen, dann starten."]
+      - ["Was kommt nacheinander? A „beworben“ eintragen, B Brief prüfen, C Brief abschicken. Schreiben Sie drei Buchstaben.", "BCA", "B, C, A", "Man trägt es ein, wenn der Brief weg ist."]
+    - - ["Diese Dateien kommen per E-Mail: rechnung.pdf, turbo.exe, liste.xlsx. Welche ist ein Programm?", "turbo.exe", "turbo", "„exe“ am Ende heißt: Das ist ein Programm."]
+      - ["Diese Dateien kommen per E-Mail: foto.jpg, brief.docx, gewinn.exe. Welche ist ein Programm?", "gewinn.exe", "gewinn", "„exe“ am Ende heißt: Das ist ein Programm."]
+      - ["Diese Dateien kommen per E-Mail: geschenk.exe, plan.pdf, tabelle.xlsx. Welche ist ein Programm?", "geschenk.exe", "geschenk", "„exe“ am Ende heißt: Das ist ein Programm."]
+      - ["Diese Dateien kommen per E-Mail: vertrag.pdf, hilfe.exe, bild.png. Welche ist ein Programm?", "hilfe.exe", "hilfe", "„exe“ am Ende heißt: Das ist ein Programm."]
+      - ["Diese Dateien kommen per E-Mail: post.exe, einladung.docx, karte.jpg. Welche ist ein Programm?", "post.exe", "post", "„exe“ am Ende heißt: Das ist ein Programm."]
     - - ["Welche Farbe markiert im Brief den Teil, den Sie selbst schreiben?", "Gelb", "—", "Die Farbe nimmt man am Ende weg."]
       - ["Welche Taste drückt man zusammen mit S zum Speichern?", "Strg", "Steuerung, Ctrl", "Strg + S."]
       - ["Man klickt zweimal schnell. Wie heißt das?", "Doppelklick", "der Doppelklick", "So startet man ein Programm."]
       - ["Welcher Teil einer Tabelle geht von oben nach unten?", "Spalte", "die Spalte", "Das andere heißt Zeile."]
       - ["Die Zahl vor dem Ort in einer Adresse heißt kurz … (3 Buchstaben)", "PLZ", "Postleitzahl", "Sie hat fünf Ziffern."]
-    - - ["Die Seilbahn fährt um 16:00 Uhr. Jetzt ist es 15:20 Uhr. Wie viele Minuten haben Sie noch?", "40", "40 Minuten", "Von 15:20 bis 16:00."]
-      - ["Die Seilbahn fährt um 16:00 Uhr. Jetzt ist es 15:05 Uhr. Wie viele Minuten haben Sie noch?", "55", "55 Minuten", "Von 15:05 bis 16:00."]
-      - ["Die Seilbahn fährt um 16:00 Uhr. Jetzt ist es 15:35 Uhr. Wie viele Minuten haben Sie noch?", "25", "25 Minuten", "Von 15:35 bis 16:00."]
-      - ["Die Seilbahn fährt um 16:00 Uhr. Jetzt ist es 14:30 Uhr. Wie viele Minuten haben Sie noch?", "90", "90 Minuten", "Von 14:30 bis 16:00."]
-      - ["Die Seilbahn fährt um 16:00 Uhr. Jetzt ist es 15:50 Uhr. Wie viele Minuten haben Sie noch?", "10", "10 Minuten", "Von 15:50 bis 16:00."]
+    - - ["Im Brief steht „Sehr geehrte Frau Krause“. Krause ist ein Mann. Was wählen Sie in Excel?", "Herr", "Herrn", "Dann heißt es „Sehr geehrter Herr Krause“."]
+      - ["Im Brief steht „Sehr geehrter Herr Lang“. Lang ist eine Frau. Was wählen Sie in Excel?", "Frau", "die Frau", "Dann heißt es „Sehr geehrte Frau Lang“."]
+      - ["Gesucht ist ein Koch. Im Betreff steht „Kellner“. Welche Spalte in Excel ist falsch?", "Stelle", "die Stelle", "Der Beruf im Betreff kommt aus Excel."]
+      - ["Im Brief steht Köln, die Firma ist aber in Bonn. Welche Spalte in Excel ist falsch?", "Ort", "der Ort, Stadt", "Die Stadt kommt aus Excel."]
+      - ["Der Nachname steht in Excel. Im Brief steht trotzdem „Sehr geehrte Damen und Herren“. Welche Spalte ist leer?", "Anrede", "die Anrede", "Das Programm braucht „Frau“ oder „Herr“."]

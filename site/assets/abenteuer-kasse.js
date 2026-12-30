@@ -3,10 +3,11 @@
 // much is left: the net pay. The content is checked in build.py; the rules are tested in kasse.test.js.
 (function () {
   'use strict';
+  const Aufgabe = typeof module !== 'undefined' ? require('./abenteuer-aufgabe.js') : window.abenteuerAufgabe;
   /** What is left when everybody got what the law says. kommt: [{betrag, recht}] */
   const netto = (lohn, kommt) => lohn - kommt.filter(k => k.recht).reduce((n, k) => n + k.betrag, 0);
   /** Wrong decisions, the last question included: one may happen, with more than three it was guessing. */
-  const punkte = fehler => (fehler <= 1 ? 2 : fehler <= 3 ? 1 : 0);
+  const { punkte } = Aufgabe;
   const zahl = n => String(n).replace(/\B(?=(\d{3})+$)/g, '.');
   if (typeof module !== 'undefined') { module.exports = { netto, punkte, zahl }; return; }
 
@@ -48,110 +49,108 @@
   };
 
   /** kasse.worte (optional): own words instead of chest, coins, gross and net (WORTE). Scene: lohn, person (id, else the learner), zettel [facts], kommt [{wer (id in kasse.boten), was, sagt, betrag, recht, darum}], falsch [2 numbers] */
-  window.abenteuerSpiele.kasse = (s, w) => {
-    const z = w.stand(), bleibt = netto(s.lohn, s.kommt), wem = s.person ? w.person(s.person).name : w.held().name, mische = w.kern.mische || (x => x), W = { ...WORTE, ...w.kasse.worte };
-    let nr = 0, offen = false, drin = s.lohn, fehler = 0, kommt = performance.now(), geht = 0, fliegt = 0;
-    w.buehne.closest('.abenteuer').dataset.art = 'kasse';
-    z.zeilen = [6, 8];
-    z.eigenesBild = (g, t, b, h) => {
-      const tisch = Math.round(h * 0.72), k = h * 0.84 / 50, ruhig = w.ruhig.matches;
-      KULISSE[s.kulisse](g, b, h, tisch);
-      g.imageSmoothingEnabled = false;
-      const wer = s.kommt[Math.min(nr, s.kommt.length - 1)];
-      if (offen && nr < s.kommt.length) {
-        const an = ruhig ? 1 : Math.min(1, (t - kommt) / 450), x = b * 0.78 + (1 - an) * b * 0.4 + (geht && !ruhig ? Math.min(1, (t - geht) / 450) * b * 0.5 : 0);
-        const bild = w.bilder.pose(w.kasse.boten[wer.wer].aussehen, { blick: 'an', gesicht: 'laecheln', haende: geht ? 'offen' : 'geben', haltung: 'aufrecht', wippt: !ruhig && an < 1 ? Math.floor(t / 110) % 2 : 0 });
-        g.save(); g.translate(x, h * 0.97); g.scale(-1, 1); g.drawImage(bild, -17 * k, -52 * k, bild.width * k, bild.height * k); g.restore();
+  window.abenteuerSpiele.kasse = class extends Aufgabe {
+    static art = 'kasse'; static anfang = '.ab-kiste, .ab-dialog, .ab-auftrag';
+
+    starte() {
+      const { s, w, z, mische, zeigeText } = this;
+      const bleibt = netto(s.lohn, s.kommt), wem = s.person ? w.person(s.person).name : w.held().name, W = { ...WORTE, ...w.kasse.worte };
+      let nr = 0, offen = false, drin = s.lohn, fehler = 0, kommt = performance.now(), geht = 0, fliegt = 0;
+      z.eigenesBild = (g, t, b, h) => {
+        const tisch = Math.round(h * 0.72), k = h * 0.84 / 50, ruhig = w.ruhig.matches;
+        KULISSE[s.kulisse](g, b, h, tisch);
+        g.imageSmoothingEnabled = false;
+        const wer = s.kommt[Math.min(nr, s.kommt.length - 1)];
+        if (offen && nr < s.kommt.length) {
+          const an = ruhig ? 1 : Math.min(1, (t - kommt) / 450), x = b * 0.78 + (1 - an) * b * 0.4 + (geht && !ruhig ? Math.min(1, (t - geht) / 450) * b * 0.5 : 0);
+          const bild = w.bilder.pose(w.kasse.boten[wer.wer].aussehen, { blick: 'an', gesicht: 'laecheln', haende: geht ? 'offen' : 'geben', haltung: 'aufrecht', wippt: !ruhig && an < 1 ? Math.floor(t / 110) % 2 : 0 });
+          g.save(); g.translate(x, h * 0.97); g.scale(-1, 1); g.drawImage(bild, -17 * k, -52 * k, bild.width * k, bild.height * k); g.restore();
+        }
+        g.fillStyle = '#8b5e3c'; g.fillRect(0, tisch, b * 0.62, 5); g.fillStyle = '#7b4a2a'; g.fillRect(4, tisch + 5, b * 0.62 - 8, h); g.fillStyle = '#6b4228'; g.fillRect(4, tisch + 5, b * 0.62 - 8, 2);
+        const X = Math.round(b * 0.08), B = Math.round(Math.min(b * 0.42, h * 0.78)), H = Math.round(h * 0.2), Y = tisch - H, breit = Math.floor((B - 12) / 7), voll = Math.round(s.lohn / 50), da = Math.round(drin / 50), reihen = Math.ceil(voll / breit);
+        g.fillStyle = '#4a2c18'; g.fillRect(X, Y - 4, B, 6);
+        for (let i = 0; i < da; i++) {  // one coin on the heap stands for 50
+          const r = Math.floor(i / breit), sp = i % breit, y = Y + 3 - Math.round(r * Math.min(4, h * 0.42 / reihen)), x = X + 6 + sp * 7 + (r % 2 ? 2 : 0);
+          g.fillStyle = '#a87500'; g.fillRect(x, y, 6, 3); g.fillStyle = (i * 7) % 5 ? '#ffd34d' : '#ffe9a3'; g.fillRect(x, y - 1, 6, 3);
+        }
+        if (w.kasse.worte) {  // a big glass jar: one sees how much is left
+          g.fillStyle = 'rgba(214,240,250,0.92)'; g.fillRect(X, Y, B, H); g.fillStyle = 'rgba(255,255,255,0.8)'; g.fillRect(X + 5, Y + 4, 4, H - 8); g.fillStyle = '#7fb3c8'; g.fillRect(X - 3, Y - 2, B + 6, 4); g.fillRect(X, Y + H - 3, B, 3);
+          g.fillStyle = '#fffdf2'; g.fillRect(X + B * 0.28, Y + H * 0.28, B * 0.44, H * 0.44); g.fillStyle = '#3e4354'; g.font = 'bold ' + Math.round(H * 0.36) + 'px sans-serif'; g.textAlign = 'center'; g.fillText('€', X + B / 2, Y + H * 0.63);
+        } else {
+          g.fillStyle = '#7b4a2a'; g.fillRect(X, Y, B, H); g.fillStyle = '#a8703f'; g.fillRect(X, Y, B, 3); g.fillStyle = '#d99a00'; [0.12, 0.82].forEach(q => g.fillRect(X + Math.round(B * q), Y, 5, H)); g.fillRect(X + Math.round(B / 2) - 4, Y + 5, 8, 9); g.fillStyle = '#2b1b10'; g.fillRect(X + Math.round(B / 2) - 1, Y + 8, 2, 4);
+        }
+        if (fliegt && !ruhig && t - fliegt < 700) for (let i = 0; i < 7; i++) {
+          const q = Math.min(1, Math.max(0, (t - fliegt - i * 45) / 400)); if (q <= 0 || q >= 1) continue;
+          g.fillStyle = '#ffd34d'; g.fillRect(X + B * 0.7 + q * (b * 0.68 - X - B * 0.7), Y - 10 - Math.sin(q * Math.PI) * h * 0.22, 5, 4);
+        }
+      };
+      const kiste = () => {
+        const e = w.el('p', 'ab-kiste'), balken = w.el('span', 'ab-kistenbalken');
+        balken.style.setProperty('--voll', drin / s.lohn);
+        e.append(w.el('strong', '', W.behaelter + ': ' + zahl(drin)), w.el('span', '', ' von ' + zahl(s.lohn) + ' ' + W.muenzen), balken);
+        return e;
+      };
+      const karte = () => {
+        const e = w.el('div', 'ab-lohnkarte'), l = w.el('ul');
+        l.append(...s.zettel.map(x => w.el('li', '', w.ersetze(x))));
+        e.append(w.el('p', 'ab-name', W.karte + ' ' + wem), l);
+        return e;
+      };
+      const rede = k => {
+        const wer = w.kasse.boten[k.wer], bild = w.bilder.portrait(wer.aussehen, 'froh'), e = w.el('div', 'ab-dialog'), r = w.el('div', 'ab-rede');
+        bild.className = 'ab-portrait'; bild.setAttribute('aria-hidden', 'true');
+        const name = w.el('p', 'ab-name', wer.name);
+        name.append(w.el('small', '', (nr + 1) + ' von ' + s.kommt.length));
+        r.append(name, w.el('p', 'ab-text', w.ersetze(k.sagt)), w.el('p', 'ab-forderung', k.was + ': ' + zahl(k.betrag) + ' ' + W.muenzen));
+        e.append(bild, r);
+        return e;
+      };
+      function frage() {
+        const k = s.kommt[nr], steuer = w.el('p', 'ab-steuer');
+        steuer.append(w.knopf('ab-knopf ab-zahlen', 'Auszahlen', () => antwort(true)), w.knopf('ab-knopf ab-ablehnen', 'Ablehnen', () => antwort(false)), w.ueberspringen(s));
+        w.setze(rede(k), karte(), steuer);
+        zeigeText();
       }
-      g.fillStyle = '#8b5e3c'; g.fillRect(0, tisch, b * 0.62, 5); g.fillStyle = '#7b4a2a'; g.fillRect(4, tisch + 5, b * 0.62 - 8, h); g.fillStyle = '#6b4228'; g.fillRect(4, tisch + 5, b * 0.62 - 8, 2);
-      const X = Math.round(b * 0.08), B = Math.round(Math.min(b * 0.42, h * 0.78)), H = Math.round(h * 0.2), Y = tisch - H, breit = Math.floor((B - 12) / 7), voll = Math.round(s.lohn / 50), da = Math.round(drin / 50), reihen = Math.ceil(voll / breit);
-      g.fillStyle = '#4a2c18'; g.fillRect(X, Y - 4, B, 6);
-      for (let i = 0; i < da; i++) {  // one coin on the heap stands for 50
-        const r = Math.floor(i / breit), sp = i % breit, y = Y + 3 - Math.round(r * Math.min(4, h * 0.42 / reihen)), x = X + 6 + sp * 7 + (r % 2 ? 2 : 0);
-        g.fillStyle = '#a87500'; g.fillRect(x, y, 6, 3); g.fillStyle = (i * 7) % 5 ? '#ffd34d' : '#ffe9a3'; g.fillRect(x, y - 1, 6, 3);
+      function anfang() {
+        const steuer = w.el('p', 'ab-steuer');
+        steuer.append(w.knopf('ab-knopf ab-oeffnen', W.oeffnen, () => { offen = true; kommt = performance.now(); frage(); }), w.ueberspringen(s));
+        w.setze(w.el('p', 'ab-auftrag', w.ersetze(s.frage)), kiste(), karte(), steuer);
+        zeigeText();
       }
-      if (w.kasse.worte) {  // a big glass jar: one sees how much is left
-        g.fillStyle = 'rgba(214,240,250,0.92)'; g.fillRect(X, Y, B, H); g.fillStyle = 'rgba(255,255,255,0.8)'; g.fillRect(X + 5, Y + 4, 4, H - 8); g.fillStyle = '#7fb3c8'; g.fillRect(X - 3, Y - 2, B + 6, 4); g.fillRect(X, Y + H - 3, B, 3);
-        g.fillStyle = '#fffdf2'; g.fillRect(X + B * 0.28, Y + H * 0.28, B * 0.44, H * 0.44); g.fillStyle = '#3e4354'; g.font = 'bold ' + Math.round(H * 0.36) + 'px sans-serif'; g.textAlign = 'center'; g.fillText('€', X + B / 2, Y + H * 0.63);
-      } else {
-        g.fillStyle = '#7b4a2a'; g.fillRect(X, Y, B, H); g.fillStyle = '#a8703f'; g.fillRect(X, Y, B, 3); g.fillStyle = '#d99a00'; [0.12, 0.82].forEach(q => g.fillRect(X + Math.round(B * q), Y, 5, H)); g.fillRect(X + Math.round(B / 2) - 4, Y + 5, 8, 9); g.fillStyle = '#2b1b10'; g.fillRect(X + Math.round(B / 2) - 1, Y + 8, 2, 4);
+      function antwort(ja) {
+        const k = s.kommt[nr], ok = ja === !!k.recht, steuer = w.el('p', 'ab-steuer');
+        if (!ok) fehler += 1;
+        if (k.recht) { drin -= k.betrag; fliegt = performance.now(); }
+        geht = performance.now();
+        w.ton(ok ? 'ja' : 'nein');
+        const e = w.el('div', 'ab-antwortkasten ' + (ok ? 'gut' : 'falsch'));
+        e.append(w.el('strong', '', ok ? '✓ Richtig! ' : k.recht ? '✗ Doch, ' + W.ab + '. ' : '✗ Halt, ' + W.ab.replace(/^das (\S+)/, 'das $1 nicht') + '! '), w.ersetze(k.darum));
+        steuer.append(w.knopf('ab-knopf ab-naechste', nr + 1 < s.kommt.length ? 'Der Nächste, bitte!' : W.schliessen, () => {
+          nr += 1; geht = 0; kommt = performance.now();
+          if (nr < s.kommt.length) frage(); else schluss();
+        }));
+        w.setze(kiste(), w.el('p', 'ab-forderung', k.was + ': ' + zahl(k.betrag) + ' ' + W.muenzen), e, steuer);
+        zeigeText();
       }
-      if (fliegt && !ruhig && t - fliegt < 700) for (let i = 0; i < 7; i++) {
-        const q = Math.min(1, Math.max(0, (t - fliegt - i * 45) / 400)); if (q <= 0 || q >= 1) continue;
-        g.fillStyle = '#ffd34d'; g.fillRect(X + B * 0.7 + q * (b * 0.68 - X - B * 0.7), Y - 10 - Math.sin(q * Math.PI) * h * 0.22, 5, 4);
+      function schluss() {
+        const e = w.el('p', 'ab-kiste', W.zu + ' ' + zahl(s.lohn) + ' ' + W.muenzen + ' waren am Anfang darin.'), liste = w.el('ul', 'ab-lohnliste');
+        liste.append(...s.kommt.filter(k => k.recht).map(k => w.el('li', '', '− ' + zahl(k.betrag) + ' ' + k.was)));
+        const wahl = w.el('div', 'ab-regler');
+        wahl.append(...mische([bleibt, ...s.falsch]).map(n => w.knopf('ab-stellung ab-summe', zahl(n), () => fertig(n))));
+        w.setze(e, liste, w.el('p', 'ab-frage', W.noch), wahl);
+        zeigeText();
       }
-    };
-    const zeigeText = () => {  // on phones the picture stays in view (style.css); the text starts below it
-      w.zeigeAlles();
-      const text = w.feld.querySelector('.ab-kiste, .ab-dialog, .ab-auftrag'), verdeckt = w.buehne.getBoundingClientRect().bottom + 8 - (text ? text.getBoundingClientRect().top : Infinity);
-      if (getComputedStyle(w.buehne).position === 'sticky' && verdeckt > 0) window.scrollBy({ top: -verdeckt, behavior: 'instant' });
-    };
-    const kiste = () => {
-      const e = w.el('p', 'ab-kiste'), balken = w.el('span', 'ab-kistenbalken');
-      balken.style.setProperty('--voll', drin / s.lohn);
-      e.append(w.el('strong', '', W.behaelter + ': ' + zahl(drin)), w.el('span', '', ' von ' + zahl(s.lohn) + ' ' + W.muenzen), balken);
-      return e;
-    };
-    const karte = () => {
-      const e = w.el('div', 'ab-lohnkarte'), l = w.el('ul');
-      l.append(...s.zettel.map(x => w.el('li', '', w.ersetze(x))));
-      e.append(w.el('p', 'ab-name', W.karte + ' ' + wem), l);
-      return e;
-    };
-    const rede = k => {
-      const wer = w.kasse.boten[k.wer], bild = w.bilder.portrait(wer.aussehen, 'froh'), e = w.el('div', 'ab-dialog'), r = w.el('div', 'ab-rede');
-      bild.className = 'ab-portrait'; bild.setAttribute('aria-hidden', 'true');
-      const name = w.el('p', 'ab-name', wer.name);
-      name.append(w.el('small', '', (nr + 1) + ' von ' + s.kommt.length));
-      r.append(name, w.el('p', 'ab-text', w.ersetze(k.sagt)), w.el('p', 'ab-forderung', k.was + ': ' + zahl(k.betrag) + ' ' + W.muenzen));
-      e.append(bild, r);
-      return e;
-    };
-    function frage() {
-      const k = s.kommt[nr], steuer = w.el('p', 'ab-steuer');
-      steuer.append(w.knopf('ab-knopf ab-zahlen', 'Auszahlen', () => antwort(true)), w.knopf('ab-knopf ab-ablehnen', 'Ablehnen', () => antwort(false)), w.ueberspringen(s));
-      w.setze(rede(k), karte(), steuer);
-      zeigeText();
+      function fertig(n) {
+        const ok = n === bleibt, steuer = w.el('p', 'ab-steuer'), e = w.el('div', 'ab-antwortkasten ' + (ok ? 'gut' : 'falsch'));
+        if (!ok) fehler += 1;
+        w.ton(ok ? 'fund' : 'nein');
+        e.append(w.el('strong', '', ok ? '✓ Genau! ' : '✗ Nicht ganz. '), zahl(s.lohn) + ' ' + W.vorher + ' − ' + zahl(s.lohn - bleibt) + ' ' + W.weg + ' = ' + zahl(bleibt) + ' ' + W.rest + '.');
+        steuer.append(w.knopf('ab-knopf', 'Zum Ergebnis', () => w.fertig(s, punkte(fehler))));
+        w.setze(kiste(), e, w.el('p', 'ab-text', w.ersetze(s.fertig)), steuer);
+        zeigeText();
+      }
+      w.modus('spiel');
+      anfang();
     }
-    function anfang() {
-      const steuer = w.el('p', 'ab-steuer');
-      steuer.append(w.knopf('ab-knopf ab-oeffnen', W.oeffnen, () => { offen = true; kommt = performance.now(); frage(); }), w.ueberspringen(s));
-      w.setze(w.el('p', 'ab-auftrag', w.ersetze(s.frage)), kiste(), karte(), steuer);
-      zeigeText();
-    }
-    function antwort(ja) {
-      const k = s.kommt[nr], ok = ja === !!k.recht, steuer = w.el('p', 'ab-steuer');
-      if (!ok) fehler += 1;
-      if (k.recht) { drin -= k.betrag; fliegt = performance.now(); }
-      geht = performance.now();
-      w.ton(ok ? 'ja' : 'nein');
-      const e = w.el('div', 'ab-antwortkasten ' + (ok ? 'gut' : 'falsch'));
-      e.append(w.el('strong', '', ok ? '✓ Richtig! ' : k.recht ? '✗ Doch, ' + W.ab + '. ' : '✗ Halt, ' + W.ab.replace(/^das (\S+)/, 'das $1 nicht') + '! '), w.ersetze(k.darum));
-      steuer.append(w.knopf('ab-knopf ab-naechste', nr + 1 < s.kommt.length ? 'Der Nächste, bitte!' : W.schliessen, () => {
-        nr += 1; geht = 0; kommt = performance.now();
-        if (nr < s.kommt.length) frage(); else schluss();
-      }));
-      w.setze(kiste(), w.el('p', 'ab-forderung', k.was + ': ' + zahl(k.betrag) + ' ' + W.muenzen), e, steuer);
-      zeigeText();
-    }
-    function schluss() {
-      const e = w.el('p', 'ab-kiste', W.zu + ' ' + zahl(s.lohn) + ' ' + W.muenzen + ' waren am Anfang darin.'), liste = w.el('ul', 'ab-lohnliste');
-      liste.append(...s.kommt.filter(k => k.recht).map(k => w.el('li', '', '− ' + zahl(k.betrag) + ' ' + k.was)));
-      const wahl = w.el('div', 'ab-regler');
-      wahl.append(...mische([bleibt, ...s.falsch]).map(n => w.knopf('ab-stellung ab-summe', zahl(n), () => fertig(n))));
-      w.setze(e, liste, w.el('p', 'ab-frage', W.noch), wahl);
-      zeigeText();
-    }
-    function fertig(n) {
-      const ok = n === bleibt, steuer = w.el('p', 'ab-steuer'), e = w.el('div', 'ab-antwortkasten ' + (ok ? 'gut' : 'falsch'));
-      if (!ok) fehler += 1;
-      w.ton(ok ? 'fund' : 'nein');
-      e.append(w.el('strong', '', ok ? '✓ Genau! ' : '✗ Nicht ganz. '), zahl(s.lohn) + ' ' + W.vorher + ' − ' + zahl(s.lohn - bleibt) + ' ' + W.weg + ' = ' + zahl(bleibt) + ' ' + W.rest + '.');
-      steuer.append(w.knopf('ab-knopf', 'Zum Ergebnis', () => w.fertig(s, punkte(fehler))));
-      w.setze(kiste(), e, w.el('p', 'ab-text', w.ersetze(s.fertig)), steuer);
-      zeigeText();
-    }
-    w.modus('spiel');
-    anfang();
   };
 })();

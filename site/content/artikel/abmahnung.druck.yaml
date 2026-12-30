@@ -12,35 +12,34 @@ blatt:
     - ["Nach einem Jahr wird jede Abmahnung gelöscht.", nein]
     - ["Ich darf meine Personalakte ansehen.", ja]
   rechnen:
-    titel: "Wie viele Minuten?"
-    beispiel: {person: wummer, text: "Beginn um 9:00 Uhr, sie kommt um 9:25 Uhr. Zu spät: **25 Minuten**.", leiste: ["9:00 Uhr", "bis", "9:25 Uhr", "=", "25 Minuten"]}
-    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    titel: "Was ist richtig? Was tun Sie?"
+    beispiel: {person: wummer, text: "Sie will eine Abmahnung schreiben. Im Brief steht noch nicht, wann es war. Es fehlt **das Datum**.", leiste: ["was war falsch?", "wann?", "=", "das Datum"]}
+    anleitung: "Suchen Sie die beste Lösung. Schreiben Sie den Buchstaben in das Kästchen."
     plaetze:
       - person: jerome
-        text: "Beginn und Ankunft: **{}**. Zu spät: ____"
+        text: "{}"
         varianten:
-          - ["7:45 Uhr und 8:20 Uhr", "35 Minuten", "75 Minuten", "25 Minuten"]
-          - ["6:50 Uhr und 7:30 Uhr", "40 Minuten", "80 Minuten", "20 Minuten"]
-          - ["8:40 Uhr und 9:35 Uhr", "55 Minuten", "95 Minuten", "5 Minuten"]
-          - ["5:55 Uhr und 6:40 Uhr", "45 Minuten", "85 Minuten", "15 Minuten"]
-          - ["9:30 Uhr und 10:20 Uhr", "50 Minuten", "90 Minuten", "10 Minuten"]
+          - ["Im Brief steht: „9. Juni, 7 Uhr: gefehlt.“ An dem Tag hatte er Urlaub.", "Gegendarstellung schreiben", "den Brief wegwerfen", "sofort selbst kündigen"]
+          - ["Er kam zu spät. Es stimmt. Was hilft am meisten?", "ab jetzt pünktlich kommen", "den Brief wegwerfen", "sofort selbst kündigen"]
+          - ["Die Chefin sagt: „Unterschreiben Sie nur, dass der Brief da ist.“ Was schreibt er dazu?", "„Inhaltlich nicht anerkannt“", "den Brief wegwerfen", "sofort selbst kündigen"]
+          - ["Der Brief macht ihm Angst. Was macht er zuerst?", "ruhig bleiben, zweimal lesen", "den Brief wegwerfen", "sofort selbst kündigen"]
+          - ["Er möchte wissen, was in seiner Personalakte liegt.", "Akte ansehen, das darf er", "den Brief wegwerfen", "sofort selbst kündigen"]
       - person: thuy
-        text: "Dreimal zu spät: **{}** Minuten. Zusammen: ____"
-        tipp: "Tipp: Rechnen Sie alles zusammen."
+        text: "{}"
         varianten:
-          - ["12, 20 und 30", "62 Minuten", "50 Minuten", "32 Minuten"]
-          - ["18, 25 und 40", "83 Minuten", "65 Minuten", "43 Minuten"]
-          - ["11, 15 und 45", "71 Minuten", "60 Minuten", "26 Minuten"]
-          - ["14, 30 und 35", "79 Minuten", "66 Minuten", "44 Minuten"]
-          - ["17, 20 und 50", "87 Minuten", "70 Minuten", "37 Minuten"]
+          - ["Die Chefin sagt nur: „Bitte genauer rechnen.“ Ist das eine Abmahnung?", "Nein, normale Kritik", "den Lohn zurückgeben", "zur Polizei gehen"]
+          - ["Sie hat Grippe und ist krankgemeldet. Darf es dafür Gelb geben?", "Nein, krank ist kein Fehler", "den Lohn zurückgeben", "zur Polizei gehen"]
+          - ["Sie hat eine Abmahnung wegen Verspätung. Jetzt vergisst sie eine Rechnung. Droht schon Rot?", "Nein, ein anderer Fehler", "den Lohn zurückgeben", "zur Polizei gehen"]
+          - ["Sie wurde für den 4. Mai schon abgemahnt. Darf für denselben Tag auch noch die Kündigung kommen?", "Nein, nur eine Karte", "den Lohn zurückgeben", "zur Polizei gehen"]
+          - ["Sie macht ihre Pause, obwohl viel los ist. Der Chef droht mit Gelb.", "Nein, das ist ihr Recht", "den Lohn zurückgeben", "zur Polizei gehen"]
       - person: ikenna
-        text: "30 Minuten Pause, aber er war weg von **{}**. Zu lang: ____"
+        text: "{}"
         varianten:
-          - ["12:10 bis 12:58 Uhr", "18 Minuten", "48 Minuten", "28 Minuten"]
-          - ["12:15 bis 13:07 Uhr", "22 Minuten", "52 Minuten", "12 Minuten"]
-          - ["11:50 bis 12:36 Uhr", "16 Minuten", "46 Minuten", "36 Minuten"]
-          - ["13:05 bis 13:59 Uhr", "24 Minuten", "54 Minuten", "14 Minuten"]
-          - ["11:40 bis 12:29 Uhr", "19 Minuten", "49 Minuten", "29 Minuten"]
+          - ["Er ist krank und hat niemanden angerufen. Darf es Gelb geben?", "Ja, er hat nichts gesagt", "den Fehler noch einmal machen", "drei Tage nicht kommen"]
+          - ["Er arbeitet ohne Helm. Letzten Monat bekam er dafür schon Gelb. Was droht?", "die Kündigung", "den Fehler noch einmal machen", "drei Tage nicht kommen"]
+          - ["Er weiß nicht, ob der Brief richtig ist. Wer im Betrieb hilft ihm?", "der Betriebsrat", "den Fehler noch einmal machen", "drei Tage nicht kommen"]
+          - ["Er bekommt seit zwei Monaten keinen Lohn. Was darf er tun?", "selbst die Firma abmahnen", "den Fehler noch einmal machen", "drei Tage nicht kommen"]
+          - ["Im Brief steht nicht, was beim nächsten Mal passiert. Was fehlt?", "die Warnung", "den Fehler noch einmal machen", "drei Tage nicht kommen"]
   wahl:
     titel: "Welche Karte passt?"
     anleitung: "Gelb heißt Abmahnung. Rot heißt: Eine Kündigung ist möglich. Kreuzen Sie an."
@@ -154,11 +153,11 @@ test:
       - ["Kommt eine Klage gegen eine falsche Abmahnung infrage?", ja, "Notfalls ja, vorher beraten lassen."]
       - ["Ist es manchmal klug, mit dem Angriff auf die Abmahnung zu warten?", ja, "Das sagt Ihnen eine Beratung."]
   wort:
-    - - ["Beginn um 7:30 Uhr, Ankunft um 8:10 Uhr. Wie viele Minuten zu spät?", "40", "—", "Von 7:30 bis 8:10 Uhr."]
-      - ["Beginn um 6:45 Uhr, Ankunft um 7:20 Uhr. Wie viele Minuten zu spät?", "35", "—", "Von 6:45 bis 7:20 Uhr."]
-      - ["Beginn um 8:50 Uhr, Ankunft um 9:15 Uhr. Wie viele Minuten zu spät?", "25", "—", "Von 8:50 bis 9:15 Uhr."]
-      - ["Beginn um 9:40 Uhr, Ankunft um 10:35 Uhr. Wie viele Minuten zu spät?", "55", "—", "Von 9:40 bis 10:35 Uhr."]
-      - ["Beginn um 5:30 Uhr, Ankunft um 6:15 Uhr. Wie viele Minuten zu spät?", "45", "—", "Von 5:30 bis 6:15 Uhr."]
+    - - ["Welcher Satz ist genau genug für eine Abmahnung? A: „Sie sind faul.“ B: „Am 3. Mai kamen Sie um 8:40 statt um 8 Uhr.“ C: „So geht es nicht.“", "B", "b", "Tag und Uhrzeit stehen im Satz."]
+      - ["Welcher Satz ist genau genug für eine Abmahnung? A: „Am 6. Juni trugen Sie in Halle 2 keine Schutzbrille.“ B: „Passen Sie besser auf.“ C: „Sie sind oft unvorsichtig.“", "A", "a", "Tag, Ort und Fehler stehen im Satz."]
+      - ["Welcher Satz ist genau genug für eine Abmahnung? A: „Sie arbeiten schlecht.“ B: „Strengen Sie sich an!“ C: „Am 12. März fehlten Sie den ganzen Tag, ohne anzurufen.“", "C", "c", "Tag und Fehler stehen im Satz."]
+      - ["Welcher Satz ist die Warnung? A: „Das war am 3. Mai.“ B: „Beim nächsten Mal kann die Kündigung kommen.“ C: „Das ist gegen den Vertrag.“", "B", "b", "Die Warnung sagt, was droht."]
+      - ["Welcher Satz ist die Warnung? A: „Sie verletzen Ihre Pflicht.“ B: „Sie fehlten am 2. April.“ C: „Passiert es wieder, verlieren Sie vielleicht Ihren Arbeitsplatz.“", "C", "c", "Die Warnung sagt, was droht."]
     - - ["Wie viele Aufgaben hat eine Abmahnung?", "3", "—", "Beschreiben, kritisieren, warnen."]
       - ["Welche Farbe hat die Karte für die Abmahnung?", "gelb", "Gelb", "Wie im Sport."]
       - ["Welche Farbe hat die Karte für die Kündigung?", "rot", "Rot", "Dann ist das Spiel aus."]
@@ -169,11 +168,11 @@ test:
       - ["Eine falsche Abmahnung soll weg, aber die Firma sagt Nein. Was können Sie beim Gericht einreichen?", "Klage", "—", "Lassen Sie sich vorher beraten."]
       - ["Wie heißt das Wort für: Der neue Fehler ist ähnlich wie der alte?", "einschlägig", "—", "Nur dann passt die alte Abmahnung."]
       - ["Welche Funktion sagt: „Beim nächsten Mal ist Schluss“?", "Warnfunktion", "—", "Sie ist die wichtigste."]
-    - - ["Beginn um 7:00 Uhr, Ankunft um 7:50 Uhr. So steht es im Brief. Wirklich waren Sie um 7:20 Uhr da. Um wie viele Minuten ist der Brief falsch?", "30", "—", "7:50 minus 7:20 Uhr."]
-      - ["Beginn um 8:00 Uhr, Ankunft um 8:45 Uhr. So steht es im Brief. Wirklich waren Sie um 8:15 Uhr da. Um wie viele Minuten ist der Brief falsch?", "30", "—", "8:45 minus 8:15 Uhr."]
-      - ["Beginn um 6:00 Uhr, Ankunft um 6:55 Uhr. So steht es im Brief. Wirklich waren Sie um 6:05 Uhr da. Um wie viele Minuten ist der Brief falsch?", "50", "—", "6:55 minus 6:05 Uhr."]
-      - ["Beginn um 9:00 Uhr, Ankunft um 9:40 Uhr. So steht es im Brief. Wirklich waren Sie um 9:25 Uhr da. Um wie viele Minuten ist der Brief falsch?", "15", "—", "9:40 minus 9:25 Uhr."]
-      - ["Beginn um 5:00 Uhr, Ankunft um 5:35 Uhr. So steht es im Brief. Wirklich waren Sie um 5:15 Uhr da. Um wie viele Minuten ist der Brief falsch?", "20", "—", "5:35 minus 5:15 Uhr."]
+    - - ["Abmahnung im Mai: zu spät. Im Juli wieder zu spät. Ist das derselbe Fehler? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Jetzt ist eine Kündigung möglich."]
+      - ["Abmahnung im Mai: zu spät. Im Juli ohne Schutzbrille gearbeitet. Ist das derselbe Fehler? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Die alte Karte reicht dafür nicht."]
+      - ["Abmahnung im März: privat im Internet. Im April wieder privat im Internet. Ist das derselbe Fehler? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Jetzt ist eine Kündigung möglich."]
+      - ["Abmahnung im März: ohne Schutzschuhe. Im Mai zu spät gekommen. Ist das derselbe Fehler? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Die alte Karte reicht dafür nicht."]
+      - ["Abmahnung im Juni: gefehlt und nicht angerufen. Im August wieder gefehlt und nicht angerufen. Ist das derselbe Fehler? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Jetzt ist eine Kündigung möglich."]
     - - ["Bescheid sagen: Womit geht es am schnellsten?", "Telefon", "Anruf, Handy", "Rufen Sie sofort an."]
       - ["Welcher Schutz gehört auf der Baustelle auf den Kopf?", "Schutzhelm", "Helm", "Ohne ihn droht Gelb."]
       - ["Wie heißt das: Man bleibt weg und sagt niemandem etwas? Unentschuldigtes …", "Fehlen", "—", "Ein typischer Grund für Gelb."]

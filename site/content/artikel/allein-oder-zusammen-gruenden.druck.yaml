@@ -12,35 +12,34 @@ blatt:
     - ["Eine KG muss ins Handelsregister.", ja]
     - ["Arbeit kann nie eine Einlage sein.", nein]
   rechnen:
-    titel: "Rechnen Sie: Wer bekommt oder zahlt wie viel?"
-    beispiel: {person: samuel, text: "Vier Leute teilen 800 Euro Gewinn. Im Vertrag steht nichts. Jeder bekommt gleich viel: **200 Euro**.", leiste: ["800 Euro", ": 4", "=", "200 Euro"]}
-    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    titel: "Wer muss zahlen? Was ist zu tun?"
+    beispiel: {person: samuel, text: "Die Band ist eine GbR und kann die Miete für den Raum nicht zahlen. Der Vermieter fragt nur Samuel. Er darf **von ihm alles verlangen**.", leiste: ["GbR", "jeder haftet", "=", "von ihm alles verlangen"]}
+    anleitung: "Suchen Sie die beste Lösung. Schreiben Sie den Buchstaben in das Kästchen."
     plaetze:
       - person: olek
-        text: "Die Band hat **{}** Gewinn. Vier Leute bekommen gleich viel. Er bekommt ____"
+        text: "{}"
         varianten:
-          - ["1.200 Euro", "300 Euro", "600 Euro", "1.200 Euro"]
-          - ["2.000 Euro", "500 Euro", "1.000 Euro", "2.000 Euro"]
-          - ["2.400 Euro", "600 Euro", "1.150 Euro", "2.400 Euro"]
-          - ["1.600 Euro", "400 Euro", "800 Euro", "1.600 Euro"]
-          - ["3.600 Euro", "900 Euro", "1.800 Euro", "3.600 Euro"]
+          - ["Er backt allein und gründet keine GmbH. Welche Rechtsform hat er?", "Einzelunternehmen", "niemand muss zahlen", "der Staat zahlt"]
+          - ["Seine Bäckerei hat Schulden. Darf man sein privates Auto nehmen?", "Ja, er haftet privat", "niemand muss zahlen", "der Staat zahlt"]
+          - ["Er spielt mit drei Freunden für Geld. Nichts ist aufgeschrieben. Was sind sie meistens?", "eine GbR", "niemand muss zahlen", "der Staat zahlt"]
+          - ["Die GbR teilt den Gewinn. Niemand hat etwas anderes vereinbart, alle haben gleich viel bezahlt.", "jeder gleich viel", "niemand muss zahlen", "der Staat zahlt"]
+          - ["Er möchte allein bleiben, aber nicht mit seinem Ersparten haften.", "an eine GmbH denken", "niemand muss zahlen", "der Staat zahlt"]
       - person: hedwig
-        text: "Sie ist Kommanditistin. Sie soll 5.000 Euro einzahlen. Bezahlt hat sie **{}**. Sie haftet noch mit ____"
+        text: "{}"
         varianten:
-          - ["2.000 Euro", "3.000 Euro", "7.000 Euro", "5.000 Euro"]
-          - ["1.500 Euro", "3.500 Euro", "6.500 Euro", "5.000 Euro"]
-          - ["3.900 Euro", "1.100 Euro", "8.900 Euro", "5.000 Euro"]
-          - ["4.300 Euro", "700 Euro", "9.300 Euro", "5.000 Euro"]
-          - ["800 Euro", "4.200 Euro", "5.800 Euro", "5.000 Euro"]
+          - ["Sie gibt Geld, möchte aber nicht mit ihrem Haus haften. Welche Rolle passt?", "Kommanditistin in einer KG", "die Kunden fragen", "eine Aktie verkaufen"]
+          - ["Ihre Einlage in der KG ist ganz bezahlt. Jetzt hat die KG Schulden. Was zahlt sie noch?", "nichts mehr", "die Kunden fragen", "eine Aktie verkaufen"]
+          - ["Von ihrer Einlage in der KG hat sie erst die Hälfte bezahlt. Womit haftet sie noch?", "mit dem fehlenden Teil", "die Kunden fragen", "eine Aktie verkaufen"]
+          - ["Ihr Enkel will mit ihr „einfach so“ anfangen. Was möchte sie zuerst haben?", "Gesellschaftsvertrag", "die Kunden fragen", "eine Aktie verkaufen"]
+          - ["Wer haftet in der KG mit allem, was er hat?", "der Komplementär", "die Kunden fragen", "eine Aktie verkaufen"]
       - person: mai
-        text: "Die GbR hat **{}** Schulden. Der Gläubiger will alles von ihr. Verlangen darf er ____"
-        tipp: "Tipp: In der GbR haftet jede Person für alles."
+        text: "{}"
         varianten:
-          - ["8.000 Euro", "8.000 Euro", "2.000 Euro", "0 Euro"]
-          - ["6.000 Euro", "6.000 Euro", "1.500 Euro", "0 Euro"]
-          - ["10.000 Euro", "10.000 Euro", "2.500 Euro", "0 Euro"]
-          - ["12.000 Euro", "12.000 Euro", "3.100 Euro", "0 Euro"]
-          - ["9.000 Euro", "9.000 Euro", "2.250 Euro", "0 Euro"]
+          - ["Die Bank verlangt von ihr alle Schulden der GbR. Sie zahlt. Was macht sie danach?", "Geld von den anderen holen", "den Vertrag wegwerfen", "nur der Älteste haftet"]
+          - ["Sie steigt aus der GbR aus. Ist sie sofort frei von alten Schulden?", "Nein, erst nach 5 Jahren", "den Vertrag wegwerfen", "nur der Älteste haftet"]
+          - ["Sie und ein Partner führen ein großes Geschäft als Kaufleute. Beide haften mit allem.", "eine OHG", "den Vertrag wegwerfen", "nur der Älteste haftet"]
+          - ["Zwei wollen verschieden viel arbeiten und verschieden viel Gewinn bekommen.", "Anteile genau aufschreiben", "den Vertrag wegwerfen", "nur der Älteste haftet"]
+          - ["Der Bus gehört ihr, aber alle benutzen ihn. Was gehört dazu in den Vertrag?", "wer was einbringt", "den Vertrag wegwerfen", "nur der Älteste haftet"]
   wahl:
     titel: "Welche Rechtsform ist das?"
     anleitung: "Lesen Sie den Satz. Kreuzen Sie an."
@@ -159,26 +158,26 @@ test:
       - ["Soll man die Zahlen der Firma ansehen, bevor man eintritt?", ja, "Alte Schulden sind auch Ihre."]
       - ["Darf jeder Partner heimlich so viel Geld nehmen, wie er will?", nein, "Das regelt der Vertrag."]
   wort:
-    - - ["Vier Leute teilen 2.800 Euro Gewinn, alle bekommen gleich viel. Wie viel Euro bekommt jeder?", "700", "700 Euro", "2.800 geteilt durch 4."]
-      - ["Drei Leute teilen 2.700 Euro Gewinn, alle bekommen gleich viel. Wie viel Euro bekommt jeder?", "900", "900 Euro", "2.700 geteilt durch 3."]
-      - ["Zwei Leute teilen 1.600 Euro Gewinn, alle bekommen gleich viel. Wie viel Euro bekommt jeder?", "800", "800 Euro", "1.600 geteilt durch 2."]
-      - ["Fünf Leute teilen 3.000 Euro Gewinn, alle bekommen gleich viel. Wie viel Euro bekommt jeder?", "600", "600 Euro", "3.000 geteilt durch 5."]
-      - ["Drei Leute teilen 1.200 Euro Gewinn, alle bekommen gleich viel. Wie viel Euro bekommt jeder?", "400", "400 Euro", "1.200 geteilt durch 3."]
-    - - ["Einlage in der KG: 9.000 Euro, bezahlt sind 4.000. Mit wie viel Euro haftet man noch?", "5.000", "5.000 Euro", "9.000 – 4.000."]
-      - ["Einlage in der KG: 6.000 Euro, bezahlt sind 4.500. Mit wie viel Euro haftet man noch?", "1.500", "1.500 Euro", "6.000 – 4.500."]
-      - ["Einlage in der KG: 8.000 Euro, bezahlt sind 1.000. Mit wie viel Euro haftet man noch?", "7.000", "7.000 Euro", "8.000 – 1.000."]
-      - ["Einlage in der KG: 12.000 Euro, bezahlt sind 3.000. Mit wie viel Euro haftet man noch?", "9.000", "9.000 Euro", "12.000 – 3.000."]
-      - ["Einlage in der KG: 7.000 Euro, bezahlt sind 5.000. Mit wie viel Euro haftet man noch?", "2.000", "2.000 Euro", "7.000 – 5.000."]
-    - - ["Kosten im Monat: Bus 350 Euro, Raum 200 Euro. Wie viel Euro sind das zusammen?", "550", "550 Euro", "350 + 200."]
-      - ["Kosten im Monat: Bus 280 Euro, Raum 170 Euro. Wie viel Euro sind das zusammen?", "450", "450 Euro", "280 + 170."]
-      - ["Kosten im Monat: Bus 410 Euro, Raum 240 Euro. Wie viel Euro sind das zusammen?", "650", "650 Euro", "410 + 240."]
-      - ["Kosten im Monat: Bus 190 Euro, Raum 160 Euro. Wie viel Euro sind das zusammen?", "350", "350 Euro", "190 + 160."]
-      - ["Kosten im Monat: Bus 330 Euro, Raum 420 Euro. Wie viel Euro sind das zusammen?", "750", "750 Euro", "330 + 420."]
-    - - ["Einnahmen 5.200 Euro, Kosten 1.900 Euro. Wie viel Euro Gewinn sind das?", "3.300", "3.300 Euro", "5.200 – 1.900."]
-      - ["Einnahmen 4.100 Euro, Kosten 1.500 Euro. Wie viel Euro Gewinn sind das?", "2.600", "2.600 Euro", "4.100 – 1.500."]
-      - ["Einnahmen 6.400 Euro, Kosten 2.200 Euro. Wie viel Euro Gewinn sind das?", "4.200", "4.200 Euro", "6.400 – 2.200."]
-      - ["Einnahmen 3.700 Euro, Kosten 1.300 Euro. Wie viel Euro Gewinn sind das?", "2.400", "2.400 Euro", "3.700 – 1.300."]
-      - ["Einnahmen 7.500 Euro, Kosten 3.700 Euro. Wie viel Euro Gewinn sind das?", "3.800", "3.800 Euro", "7.500 – 3.700."]
+    - - ["Einzelunternehmen: Lena kann eine Rechnung nicht bezahlen. Darf man ihr privates Geld nehmen? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Sie haftet mit allem."]
+      - ["KG: Die Einlage von Frau Rot ist ganz bezahlt, sie ist Kommanditistin. Darf man ihr Haus nehmen? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Sie hat ihren Teil schon bezahlt."]
+      - ["GbR: Nur Tim hat die Lampen bestellt. Darf der Händler das Geld auch von seiner Partnerin Ute verlangen? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "In der GbR haften alle."]
+      - ["OHG: Zwei Partner, die Firma hat Schulden. Darf man auch ihr privates Geld nehmen? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Beide haften mit allem."]
+      - ["GmbH: Die Firma hat Schulden, Nora hat alles richtig gemacht. Darf man ihr privates Geld nehmen? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Hier haftet die Firma."]
+    - - ["Zwei Freundinnen verkaufen zusammen Torten und haben nichts geregelt. Was ist das? A: GmbH. B: AG. C: GbR.", "C", "c", "Sie entsteht von allein."]
+      - ["Ein Mann repariert allein Handys. Was ist das? A: Einzelunternehmen. B: GbR. C: OHG.", "A", "a", "Er ist allein."]
+      - ["Eine Person haftet mit allem, die andere nur mit ihrer Einlage. Was ist das? A: OHG. B: KG. C: GbR.", "B", "b", "So ist es nur in der KG."]
+      - ["Drei Kaufleute führen ein großes Geschäft, alle haften mit allem. Was ist das? A: OHG. B: AG. C: Einzelunternehmen.", "A", "a", "Sie sind zu dritt und haften alle."]
+      - ["Ein Team aus fünf Leuten putzt Fenster, ohne Vertrag und ohne GmbH. Was ist das? A: KG. B: GbR. C: AG.", "B", "b", "Sie entsteht von allein."]
+    - - ["Was gehört in den Vertrag? A: Lieblingsessen. B: wer wie viel Gewinn bekommt. C: Schuhgröße.", "B", "b", "Sonst gibt es später Streit."]
+      - ["Was gehört in den Vertrag? A: was beim Ausstieg passiert. B: das Wetter. C: Namen der Haustiere.", "A", "a", "Sonst gibt es später Streit."]
+      - ["Was gehört in den Vertrag? A: Hobbys. B: Musik im Büro. C: wer was einbringt.", "C", "c", "Geld, Auto, Zeit: alles aufschreiben."]
+      - ["Wann schreibt man den Vertrag am besten? A: vor dem Start. B: beim ersten Streit. C: nach fünf Jahren.", "A", "a", "Am Anfang verstehen sich alle gut."]
+      - ["Wer soll den Vertrag kennen? A: nur der Chef. B: nur die Bank. C: alle Partner.", "C", "c", "Er gilt für alle."]
+    - - ["Welche Rolle haftet mit allem? A: Kommanditist. B: Kunde. C: Komplementär.", "C", "c", "Er leitet meistens die KG."]
+      - ["Wer entscheidet im Einzelunternehmen? A: der Inhaber allein. B: die Bank. C: alle Kunden.", "A", "a", "Das ist ein Vorteil."]
+      - ["Was braucht ein Einzelunternehmen am Anfang NICHT? A: eine Idee. B: einen Notar. C: eine Anmeldung.", "B", "b", "Den braucht man für die GmbH."]
+      - ["Ein Partner will gehen. Wo schaut man zuerst nach? A: im Vertrag. B: im Internet. C: in der Zeitung.", "A", "a", "Dort steht, was dann passiert."]
+      - ["Wer darf bei Schulden der GbR gefragt werden? A: niemand. B: nur der Jüngste. C: jeder Partner.", "C", "c", "Jeder haftet für alles."]
     - - ["Man haftet nach dem Ausstieg noch 5 Jahre. Ausstieg 2027. Bis zu welchem Jahr?", "2032", "—", "2027 + 5."]
       - ["Man haftet nach dem Ausstieg noch 5 Jahre. Ausstieg 2024. Bis zu welchem Jahr?", "2029", "—", "2024 + 5."]
       - ["Man haftet nach dem Ausstieg noch 5 Jahre. Ausstieg 2026. Bis zu welchem Jahr?", "2031", "—", "2026 + 5."]

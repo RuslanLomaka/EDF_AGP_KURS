@@ -12,34 +12,34 @@ blatt:
     - ["Zum Elternabend kommen die Kinder mit.", nein]
     - ["Ist ein Kind krank, sagt man es der Schule am ersten Tag.", ja]
   rechnen:
-    titel: "Rechnen Sie: Jahre, Tage und Minuten"
-    beispiel: {person: amsel, text: "Klasse 1 bis 4 sind vier Jahre. Mit 6 Jahren beginnt ein Kind. Nach der Klasse 4 ist es **10 Jahre** alt.", leiste: ["6 Jahre", "+ 4 Jahre", "=", "10 Jahre"]}
-    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    titel: "Was ist jetzt der beste Schritt?"
+    beispiel: {person: amsel, text: "Ein Kind in ihrer Klasse kann noch nicht gut Deutsch. Es braucht **Deutschstunden**.", leiste: ["wenig Deutsch", "Hilfe", "=", "Deutschstunden"]}
+    anleitung: "Suchen Sie die beste Lösung. Schreiben Sie den Buchstaben in das Kästchen."
     plaetze:
       - person: dana
-        text: "Sie beginnt mit **{}** eine Ausbildung. Sie dauert 3 Jahre. Am Ende ist sie ____"
+        text: "{}"
         varianten:
-          - ["17 Jahren", "20 Jahre alt", "14 Jahre alt", "17 Jahre alt"]
-          - ["19 Jahren", "22 Jahre alt", "16 Jahre alt", "19 Jahre alt"]
-          - ["25 Jahren", "28 Jahre alt", "22 Jahre alt", "25 Jahre alt"]
-          - ["31 Jahren", "34 Jahre alt", "28 Jahre alt", "31 Jahre alt"]
-          - ["40 Jahren", "43 Jahre alt", "37 Jahre alt", "40 Jahre alt"]
+          - ["Sie möchte einen Beruf lernen und sofort Geld verdienen.", "duale Ausbildung suchen", "bis zum Abitur warten", "das Kind zu Hause lernen lassen"]
+          - ["Sie findet Physiotherapie gut. Den Beruf lernt man vor allem in der Schule.", "schulische Ausbildung suchen", "bis zum Abitur warten", "das Kind zu Hause lernen lassen"]
+          - ["Sie möchte Tischlerin werden, aber sie war noch nie in einer Werkstatt.", "ein Praktikum machen", "bis zum Abitur warten", "das Kind zu Hause lernen lassen"]
+          - ["Ihre Cousine hat ein Baby und möchte trotzdem einen Beruf lernen.", "Ausbildung in Teilzeit", "bis zum Abitur warten", "das Kind zu Hause lernen lassen"]
+          - ["Sie möchte nächstes Jahr im Sommer mit der Ausbildung anfangen.", "jetzt schon bewerben", "bis zum Abitur warten", "das Kind zu Hause lernen lassen"]
       - person: okafor
-        text: "Elternsprechtag: Ein Gespräch dauert 10 Minuten. Heute kommen **{}**. Das dauert ____"
+        text: "{}"
         varianten:
-          - ["6 Familien", "60 Minuten", "16 Minuten", "50 Minuten"]
-          - ["9 Familien", "90 Minuten", "19 Minuten", "80 Minuten"]
-          - ["12 Familien", "120 Minuten", "22 Minuten", "110 Minuten"]
-          - ["8 Familien", "80 Minuten", "18 Minuten", "70 Minuten"]
-          - ["5 Familien", "50 Minuten", "15 Minuten", "40 Minuten"]
+          - ["Ein Kind hat Fieber. Was sollen die Eltern am Morgen tun?", "die Schule informieren", "nichts sagen", "zuerst 5 Jahre arbeiten"]
+          - ["Eltern wissen nicht, welche Schule nach der Klasse 4 passt.", "Tag der offenen Tür besuchen", "nichts sagen", "zuerst 5 Jahre arbeiten"]
+          - ["Ein Schüler schreibt in Mathe nur noch eine 5.", "früh reden, Nachhilfe suchen", "nichts sagen", "zuerst 5 Jahre arbeiten"]
+          - ["Ein Schüler ist auf dem Gymnasium sehr unglücklich.", "die Schulart wechseln", "nichts sagen", "zuerst 5 Jahre arbeiten"]
+          - ["Eltern arbeiten bis 16 Uhr. Ihr Kind kommt jetzt in die erste Klasse.", "nach dem Ganztag fragen", "nichts sagen", "zuerst 5 Jahre arbeiten"]
       - person: krueger
-        text: "Bildungsurlaub: Sie gibt jeder Person 5 freie Tage. Für **{}** sind das ____"
+        text: "{}"
         varianten:
-          - ["7 Personen", "35 Tage", "12 Tage", "30 Tage"]
-          - ["4 Personen", "20 Tage", "9 Tage", "15 Tage"]
-          - ["9 Personen", "45 Tage", "14 Tage", "40 Tage"]
-          - ["11 Personen", "55 Tage", "16 Tage", "50 Tage"]
-          - ["13 Personen", "65 Tage", "18 Tage", "60 Tage"]
+          - ["Eine Bewerberin fragt: „Ich bin 35. Bin ich zu alt für eine Ausbildung?“ Ihre Antwort:", "Nein, das geht immer.", "Schulgeld bezahlen", "die Kita anrufen"]
+          - ["Ein Bewerber hat einen Berufsabschluss aus dem Ausland. Ihr Tipp:", "Abschluss anerkennen lassen", "Schulgeld bezahlen", "die Kita anrufen"]
+          - ["Ein Lehrling fragt: „Wo lerne ich die Theorie?“ Ihre Antwort:", "in der Berufsschule", "Schulgeld bezahlen", "die Kita anrufen"]
+          - ["Ein Geselle möchte später eine eigene Firma führen. Ihr Tipp:", "den Meister machen", "Schulgeld bezahlen", "die Kita anrufen"]
+          - ["Eine Mutter fragt: „Mein Sohn hat eine 6 in Mathe. Ist das super?“ Ihre Antwort:", "Nein, die 1 ist super.", "Schulgeld bezahlen", "die Kita anrufen"]
   wahl:
     titel: "Wohin gehört das?"
     anleitung: "Ist das Schule, Ausbildung oder Weiterbildung? Kreuzen Sie an."
@@ -158,28 +158,28 @@ test:
       - ["Reicht es, die Schule erst am dritten Krankheitstag zu informieren?", nein, "Am ersten Tag, vor dem Unterricht."]
       - ["Soll man Fragen für das Gespräch vorher aufschreiben?", ja, "Die Zeit ist kurz."]
   wort:
-    - - ["Ein Mann beginnt mit 24 Jahren eine Ausbildung, sie dauert 3 Jahre. Wie alt ist er am Ende?", "27", "27 Jahre", "24 + 3."]
-      - ["Eine Frau beginnt mit 38 Jahren eine Ausbildung, sie dauert 3 Jahre. Wie alt ist sie am Ende?", "41", "41 Jahre", "38 + 3."]
-      - ["Ein Mann beginnt mit 29 Jahren eine Ausbildung, sie dauert 2 Jahre. Wie alt ist er am Ende?", "31", "31 Jahre", "29 + 2."]
-      - ["Eine Frau beginnt mit 33 Jahren eine Ausbildung, sie dauert 3 Jahre. Wie alt ist sie am Ende?", "36", "36 Jahre", "33 + 3."]
-      - ["Ein Mann beginnt mit 20 Jahren eine Ausbildung, sie dauert 2 Jahre. Wie alt ist er am Ende?", "22", "22 Jahre", "20 + 2."]
+    - - ["Opa lebt in Polen und sagt: „Eine 6! Super!“ Das Zeugnis kommt aus Deutschland. Hat er recht? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Hier ist die 6 die schlechteste Note."]
+      - ["Ein Vater sagt: „Mein Sohn lernt bei mir zu Hause, er braucht keine Schule.“ Hat er recht? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Es gibt die Schulpflicht."]
+      - ["Eine Mutter sagt: „Mein Kind ist zwei. Es hat ein Recht auf einen Platz in der Kita.“ Hat sie recht? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Das Recht beginnt mit dem ersten Geburtstag."]
+      - ["Eine Nachbarin sagt: „In der Kita muss mein Kind sein, das ist Pflicht.“ Hat sie recht? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Die Kita ist freiwillig."]
+      - ["Eine Frau ist 40 und sagt: „Ich darf noch eine Ausbildung machen.“ Hat sie recht? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Es gibt keine Altersgrenze."]
     - - ["Ina hat eine 2, Ben eine 5, Eva eine 3. Wer hat die beste Note?", "Ina", "—", "Die kleinste Zahl ist die beste."]
       - ["Tom hat eine 4, Lea eine 1, Max eine 2. Wer hat die beste Note?", "Lea", "—", "Die kleinste Zahl ist die beste."]
       - ["Uwe hat eine 6, Pia eine 4, Ole eine 3. Wer hat die beste Note?", "Ole", "—", "Die kleinste Zahl ist die beste."]
       - ["Kim hat eine 3, Jan eine 5, Ute eine 4. Wer hat die beste Note?", "Kim", "—", "Die kleinste Zahl ist die beste."]
       - ["Rosa hat eine 5, Emil eine 2, Nora eine 6. Wer hat die beste Note?", "Emil", "—", "Die kleinste Zahl ist die beste."]
-    - - ["Ein Elterngespräch dauert 15 Minuten. Wie viele Minuten dauern 4 Gespräche?", "60", "60 Minuten", "15 mal 4."]
-      - ["Ein Elterngespräch dauert 15 Minuten. Wie viele Minuten dauern 6 Gespräche?", "90", "90 Minuten", "15 mal 6."]
-      - ["Ein Elterngespräch dauert 10 Minuten. Wie viele Minuten dauern 7 Gespräche?", "70", "70 Minuten", "10 mal 7."]
-      - ["Ein Elterngespräch dauert 15 Minuten. Wie viele Minuten dauern 3 Gespräche?", "45", "45 Minuten", "15 mal 3."]
-      - ["Ein Elterngespräch dauert 10 Minuten. Wie viele Minuten dauern 11 Gespräche?", "110", "110 Minuten", "10 mal 11."]
-    - - ["Die Musikschule: 15 Euro im Monat. Wie viel Euro sind das in 8 Monaten?", "120", "120 Euro", "15 mal 8."]
-      - ["Der Sportverein: 15 Euro im Monat. Wie viel Euro sind das in 12 Monaten?", "180", "180 Euro", "15 mal 12."]
-      - ["Der Schwimmverein: 15 Euro im Monat. Wie viel Euro sind das in 5 Monaten?", "75", "75 Euro", "15 mal 5."]
-      - ["Die Tanzgruppe: 15 Euro im Monat. Wie viel Euro sind das in 10 Monaten?", "150", "150 Euro", "15 mal 10."]
-      - ["Der Chor: 15 Euro im Monat. Wie viel Euro sind das in 7 Monaten?", "105", "105 Euro", "15 mal 7."]
-    - - ["Bachelor 3 Jahre, danach Master 2 Jahre. Wie viele Jahre sind das zusammen?", "5", "5 Jahre", "3 + 2."]
-      - ["Bachelor 3 Jahre, danach Master 1 Jahr. Wie viele Jahre sind das zusammen?", "4", "4 Jahre", "3 + 1."]
-      - ["Bachelor 4 Jahre, danach Master 2 Jahre. Wie viele Jahre sind das zusammen?", "6", "6 Jahre", "4 + 2."]
-      - ["Ein Semester hat 6 Monate. Wie viele Monate sind 4 Semester?", "24", "24 Monate", "6 mal 4."]
-      - ["Ein Semester hat 6 Monate. Wie viele Monate sind 3 Semester?", "18", "18 Monate", "6 mal 3."]
+    - - ["Was kommt zuerst? A: Grundschule. B: Studium. C: Kita.", "C", "c", "Kita, Grundschule, Studium."]
+      - ["Was kommt zuletzt? A: Weiterbildung im Beruf. B: Ausbildung. C: Grundschule.", "A", "a", "Man lernt das ganze Leben."]
+      - ["Was kommt zuerst? A: Abitur. B: Grundschule. C: Studium.", "B", "b", "Grundschule, Abitur, Studium."]
+      - ["Was kommt zuletzt? A: Kita. B: Klasse 5. C: Ausbildung.", "C", "c", "Kita, Klasse 5, Ausbildung."]
+      - ["Was kommt zuerst? A: Schulabschluss. B: Klasse 1. C: Ausbildung.", "B", "b", "Klasse 1, Schulabschluss, Ausbildung."]
+    - - ["Welche Person bekommt beim Lernen jeden Monat Geld? A: Studentin an der Uni. B: Lehrling im Betrieb. C: Schülerin in Klasse 9.", "B", "b", "Der Betrieb bezahlt."]
+      - ["Welche Person lernt an zwei Orten? A: Lehrling in der dualen Ausbildung. B: Kind in der Klasse 2. C: Studentin an der Uni.", "A", "a", "Betrieb und Berufsschule."]
+      - ["Wer ist freiwillig dort? A: Kind in der Klasse 3. B: Kind in der Klasse 1. C: Kind in der Kita.", "C", "c", "Nur die Schule ist Pflicht."]
+      - ["Wer holt etwas nach? A: Kind in der Klasse 6. B: Frau, 38, lernt für einen Schulabschluss. C: Junge in der Kita.", "B", "b", "Das geht in jedem Alter."]
+      - ["Wer lernt einen Beruf? A: Lehrling bei einem Bäcker. B: Mädchen in der Klasse 4. C: Kind in der Kita.", "A", "a", "Er macht eine Ausbildung."]
+    - - ["Eine Schule heißt in Bayern so, in Hamburg anders. Wer entscheidet das? Das Bundes…", "land", "Bundesland", "Bildung ist Sache der 16 Länder."]
+      - ["Ein Kind hat zu viele schlechte Noten. Es macht die Klasse noch einmal: Es bleibt …", "sitzen", "sitzenbleiben", "Man sagt auch: eine Klasse wiederholen."]
+      - ["Die Grundschule sagt, welche Schule gut passt. Wie heißt das? Eine Empf…", "ehlung", "Empfehlung", "Sie ist ein Rat an die Eltern."]
+      - ["Am ersten Schultag trägt das Kind eine Tüte voller Süßigkeiten. Wie heißt sie?", "Schultüte", "die Schultüte, Zuckertüte", "Alle Kinder bekommen eine."]
+      - ["Man lernt nach der Schule zusätzlich, weil Mathe schwer ist. Wie heißt das? Nach…", "hilfe", "Nachhilfe", "Oft hilft sie schnell."]

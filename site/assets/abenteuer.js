@@ -1,7 +1,11 @@
 // ```abenteuer: a small role-playing game. The learner picks a character, walks through one or more places (click, tap or
 // arrow keys), talks to people and plays small tasks; every answer shows a reaction and explains the rule behind it. The
-// content (places, people, scenes) comes from the block in the article, see abenteuer_html in build.py; the pictures come from
-// abenteuer-bilder.js, the tasks other than talking from abenteuer-spiele.js. Nothing is stored: a reload starts again.
+// content (places, people, scenes) comes from the block in the article, see abenteuer_html in build.py. Who does what:
+//   abenteuer.js             the game itself: the state, walking, talks, points, the end
+//   abenteuer-bildschirm.js  the layouts: in the page (Seite) or filling a phone (Handy)
+//   abenteuer-aufgabe.js     the base class of all tasks; every task is a class of its own in abenteuer-<art>.js
+//   abenteuer-bilder.js, abenteuer-ton.js   pictures and sounds
+// Nothing is stored: a reload starts again.
 (function () {
   'use strict';
   const bilder = window.abenteuerBilder;
@@ -22,7 +26,7 @@
     b.addEventListener('click', klick);
     return b;
   };
-  const spiele = window.abenteuerSpiele || {};
+  const spiele = window.abenteuerSpiele, { Seite, Handy } = window.abenteuerBildschirm;
   const klang = window.abenteuerTon;
   const ton = (name, hoehe) => { if (klang) klang.spiele(name, hoehe); };
 
@@ -114,35 +118,12 @@
     feld.setAttribute('aria-live', 'polite');
     let g = cv.getContext('2d');
 
-    // -------- on a phone the running game fills the screen: a square picture that never changes its size, the text below
-    // it (or beside it, when the phone lies on its side) scrolls by itself. Everywhere else the game stays in the page.
-    const handy = matchMedia('(max-width: 40rem), (max-height: 30rem) and (pointer: coarse)');
-    const voll = () => box.classList.contains('ab-voll');
-    const zu = knopf('ab-zahl ab-zu', '✕', () => history.back());
+    const zu = knopf('ab-zahl ab-zu', '✕', () => handy.verlasse());
     zu.title = 'Spiel verlassen';
     zu.setAttribute('aria-label', zu.title);
     kopf.prepend(zu);
     const pause = el('p', 'ab-pause');
-    pause.hidden = true;
-    pause.append(knopf('ab-knopf', 'Weiterspielen', () => oeffne()));
-    function oeffne() {
-      if (!handy.matches || voll()) return;
-      box.classList.add('ab-voll');
-      document.documentElement.classList.add('ab-offen');
-      pause.hidden = true;
-      history.pushState({ spiel: true }, '');  // the back button of the phone leaves the game, not the lesson
-      if (z && ort && z.modus !== 'ende') { groesse(); weiter(); }
-    }
-    function schliesse() {
-      if (!voll()) return;
-      box.classList.remove('ab-voll');
-      document.documentElement.classList.remove('ab-offen');
-      pause.hidden = !z || !handy.matches;
-      if (z && z.modus !== 'ende') { groesse(); weiter(); }
-      box.scrollIntoView({ block: 'nearest', behavior: 'instant' });
-    }
-    addEventListener('popstate', schliesse);
-    handy.addEventListener('change', () => { if (!handy.matches && voll()) history.back(); else pause.hidden = !z || voll() || !handy.matches; });
+    pause.append(knopf('ab-knopf', 'Weiterspielen', () => handy.oeffne()));
 
     const ersetze = t => t.replace(/\{(name|vorname|anrede)\}/g, (_, k) => held[k]);
     /** A line in the chosen help language under a German text (worttipps.js provides kurs.hilfe). */
@@ -158,28 +139,18 @@
 
     // -------- size of the window into the world
     const sicht = { b: 22, h: 13, x: 0, y: 0 };
-    function groesse() {
-      const w = buehne.clientWidth || 600;
-      const schmal = w < 560;
-      if (voll()) {
-        sicht.b = sicht.h = z && z.zeilen ? 11 : Math.min(10, breite, hoehe);
-        const f = Math.max(2, Math.min(6, Math.ceil(w * Math.min(window.devicePixelRatio || 1, 2) / (sicht.b * T))));
-        cv.width = cv.height = sicht.b * T * f;
-        cv.dataset.f = f;
-        kamera(true);
-        return;
-      }
-      const gross = !z || darfGehen() || z.eigenesBild;
-      sicht.b = Math.min(breite, schmal ? 11 : 22);
-      sicht.h = z && z.zeilen ? (schmal ? z.zeilen[0] : z.zeilen[1]) : Math.min(hoehe, gross ? (schmal ? 10 : 14) : (schmal ? 7 : 10));
-      if (!gross && !(z && z.zeilen)) sicht.b = Math.min(sicht.b, Math.round(sicht.h * 2.2));  // a talk in a low place: closer, not a thin strip
-      if (!gross && z && !z.zeilen && z.hoch) sicht.h = Math.min(sicht.h, z.hoch);
-      const f = Math.max(2, Math.min(6, Math.ceil(w * Math.min(window.devicePixelRatio || 1, 2) / (sicht.b * T))));
-      cv.width = sicht.b * T * f;
-      cv.height = sicht.h * T * f;
-      cv.dataset.f = f;
-      kamera(true);
-    }
+    const rahmen = {
+      box, kopf, buehne, feld, cv, sicht, T, kern,
+      get z() { return z; },
+      get breite() { return breite; },
+      get hoehe() { return hoehe; },
+      get gross() { return !z || darfGehen() || !!z.eigenesBild; },
+      neu() { if (z && ort && z.modus !== 'ende') { groesse(); weiter(); } },
+    };
+    const seite = new Seite(rahmen), handy = new Handy(rahmen, pause);
+    const schirm = () => (handy.offen ? handy : seite);
+    function groesse() { schirm().groesse(); kamera(true); }
+    const zeigeAlles = () => schirm().zeigeAlles();
     function kamera(sofort) {
       const mx = Math.max(0, Math.min((breite - sicht.b) * T, z.px + 8 - sicht.b * T / 2));
       const my = Math.max(0, Math.min((hoehe - sicht.h) * T, z.py + 8 - sicht.h * T / 2));
@@ -639,7 +610,7 @@
       oben.append(bildP, rede);
       if (s.art) {  // a task instead of a talk
         const steuer = el('p', 'ab-steuer');
-        steuer.append(knopf('ab-knopf', 'Los geht’s!', () => { spiele[s.art](s, werkzeug); zeigeAlles(); }),
+        steuer.append(knopf('ab-knopf', 'Los geht’s!', () => { new spiele[s.art](s, werkzeug).starte(); zeigeAlles(); }),
           knopf('ab-knopf ab-zweit', 'Überspringen', () => folge(s, {})));
         setze(feld, oben, steuer);
         zeigeAlles();
@@ -654,39 +625,6 @@
       });
       setze(feld, oben, el('p', 'ab-frage', 'Was sagen oder tun Sie?'), liste);
       zeigeAlles();
-    }
-    /** Scrolls only as far as needed: first head line, world and text; on small screens the world and the text; if even
-     *  that is too much, the whole text, but never past its first line. */
-    function zeigeAlles() {
-      if (voll()) { feld.scrollTop = 0; return; }
-      const leiste = document.querySelector('.schnellnav');
-      const oben = 66, unten = innerHeight - 8 - (leiste && getComputedStyle(leiste).bottom === '0px' ? leiste.offsetHeight : 0);
-      const o = e => e.getBoundingClientRect().top;
-      if (z && z.modus === 'reden' && !z.zeilen) {  // a talk with a long text: the picture gives way, so that the people stay in view
-        const platz = Math.floor((unten - oben - (feld.getBoundingClientRect().bottom - buehne.getBoundingClientRect().bottom)) / (buehne.clientWidth / sicht.b));
-        const hoch = Math.max(buehne.clientWidth < 560 ? 5 : 8, platz);
-        if (hoch < sicht.h) { z.hoch = hoch; groesse(); weiter(); }
-      }
-      const ende = feld.getBoundingClientRect().bottom;
-      if (getComputedStyle(buehne).position === 'sticky') {  // a task on a phone: the picture stays at the top, the text starts right below it
-        const klebt = parseFloat(getComputedStyle(buehne).top), text = o(feld.firstElementChild || feld) - klebt - buehne.offsetHeight - 8;
-        if (o(buehne) <= klebt + 1 || ende > unten) window.scrollBy({ top: text, behavior: 'instant' });  // at once: the tasks measure right after this
-        return;
-      }
-      if (o(kopf) >= oben && ende <= unten) return;
-      let weg = o(feld) - oben;
-      if (ende - o(kopf) <= unten - oben) weg = o(kopf) - oben;
-      else if (ende - o(buehne) <= unten - oben) weg = o(buehne) - oben;
-      else weg = Math.min(weg, ende - unten);
-      kern.scrollSeite({ top: scrollY + weg });
-    }
-    /** Keeps the picture in one place, turn after turn: its top stays under the bar at the top, unless all of it fits anyway. */
-    function zeigeBuehne() {
-      if (voll()) return;
-      const oben = 58, leiste = document.querySelector('.schnellnav');
-      const unten = innerHeight - 8 - (leiste && getComputedStyle(leiste).bottom === '0px' ? leiste.offsetHeight : 0);
-      const o = buehne.getBoundingClientRect().top;
-      if (o < oben - 2 || (o > oben + 2 && feld.getBoundingClientRect().bottom > unten)) kern.scrollSeite({ top: scrollY + o - oben });
     }
     const antworte = (s, i) => werte(s, s.antworten[i], s.antworten[i].text);
     /** Points, reaction and rule after an answer or a task. a: {punkte, wirkung, uhr, weiter}; gesagt: the answer, if it was one. */
@@ -754,9 +692,9 @@
       e.append(klein(WUERFEL.rucksack[id].bild), el('span', '', davor + WUERFEL.rucksack[id].name));
       return e;
     };
-    /** What the tasks in abenteuer-spiele.js may use. */
+    /** What the tasks (class Aufgabe) may use. */
     const werkzeug = {
-      el, knopf, ton, ersetze, hilfe, kern, ruhig, bilder, feld, cv, buehne,
+      el, knopf, ton, ersetze, hilfe, kern, ruhig, bilder, box, feld, cv, buehne,
       setze: (...teile) => setze(feld, ...teile),
       stand: () => z,
       person,
@@ -770,7 +708,9 @@
       frei: (x, y) => frei(x, y),
       weit: (x, y) => { const w = kern.wegSuche(frei, [z.x, z.y], [x, y], breite, hoehe); return w ? w.length : Infinity; },
       zeigeAlles,
-      zeigeBuehne,
+      zeigeBuehne: () => schirm().zeigeBuehne(),
+      zeigeText: anfang => schirm().zeigeText(anfang),
+      nichtVerdeckt: text => schirm().nichtVerdeckt(text),
       ueberspringen: s => knopf('ab-knopf ab-zweit', 'Überspringen', () => { aufraeumen(); folge(s, {}); }),
       /** The task is over: fehler → points, then the usual reaction. */
       fertig: (s, punkte) => { aufraeumen(); werte(s, { punkte, wirkung: s.wirkung[punkte], weiter: s.weiter }); },
@@ -944,8 +884,7 @@
 
     // -------- start: choose a character
     function waehle() {
-      if (voll()) history.back();
-      pause.hidden = true;
+      handy.verlasse();
       z = null;
       held = null;
       box.dataset.modus = 'wahl';
@@ -971,7 +910,7 @@
       z = neuerStand();
       kopf.hidden = buehne.hidden = false;
       ort = null;
-      oeffne();
+      handy.oeffne();
       const erste = d.szenen[0], hier = ortVon(erste);
       betrete(hier);
       alleLeute.forEach(p => { p.ort = p.startOrt; [p.x, p.y] = p.startPlatz; p.blick = p.blickStart; });
@@ -986,7 +925,7 @@
     window.kursSpiel = { sicht: () => ({ b: sicht.b, h: sicht.h, x: sicht.x / T, y: sicht.y / T }), szene: () => z && z.szene };  // for the browser test
     spiel.hidden = false;
     waehle();
-    addEventListener('resize', () => { if (z && z.modus !== 'ende') { groesse(); weiter(); } });
+    addEventListener('resize', () => rahmen.neu());
     if ('IntersectionObserver' in window) {
       new IntersectionObserver(e => { sichtbar = e[e.length - 1].isIntersecting; if (sichtbar) weiter(); }, { rootMargin: '80px' }).observe(box);
     }

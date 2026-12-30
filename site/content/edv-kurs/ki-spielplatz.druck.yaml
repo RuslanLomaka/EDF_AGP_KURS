@@ -12,34 +12,34 @@ blatt:
     - ["Übersetzungen von der KI sind immer genau richtig.", nein]
     - ["Erfundene Beispiele sind erlaubt.", ja]
   rechnen:
-    titel: "Rechnen Sie: Punkte und Zeit"
-    beispiel: {person: jannis, text: "Platz 1 bringt 3 Punkte, Platz 2 bringt 2. Er war einmal Erster und einmal Zweiter: **5 Punkte**.", leiste: ["3 Punkte", "+ 2 Punkte", "=", "5 Punkte"]}
-    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    titel: "Die KI hat geantwortet: Was tun Sie jetzt?"
+    beispiel: {person: jannis, text: "Die Antwort ist zu kurz. Im selben Chat schreibt er einfach: **„Länger!“**.", leiste: ["zu kurz", "ein Wort", "=", "„Länger!“"]}
+    anleitung: "Suchen Sie die beste Lösung. Schreiben Sie den Buchstaben in das Kästchen."
     plaetze:
       - person: valentina
-        text: "Sie hat **{}** und findet 2 echte Fehler der KI. Jeder Fehler bringt 1 Punkt. Zusammen: ____"
+        text: "{}"
         varianten:
-          - ["6 Punkte", "8 Punkte", "4 Punkte", "12 Punkte"]
-          - ["9 Punkte", "11 Punkte", "7 Punkte", "18 Punkte"]
-          - ["7 Punkte", "9 Punkte", "5 Punkte", "14 Punkte"]
-          - ["11 Punkte", "13 Punkte", "9 Punkte", "22 Punkte"]
-          - ["8 Punkte", "10 Punkte", "6 Punkte", "16 Punkte"]
+          - ["Das Gedicht hat 30 Zeilen. Sie möchte nur 4.", "„Kürzer, nur 4 Zeilen!“", "Passwort eintippen", "Computer neu starten"]
+          - ["Die Geschichte ist langweilig. Niemand lacht.", "„Lustiger, bitte!“", "Passwort eintippen", "Computer neu starten"]
+          - ["Der Text ist voll mit Paragrafen und langen Wörtern.", "„In einfachem Deutsch!“", "Passwort eintippen", "Computer neu starten"]
+          - ["Der Kühlschrank hat geantwortet. Sie hat noch eine Frage an ihn.", "im selben Chat weiterschreiben", "Passwort eintippen", "Computer neu starten"]
+          - ["Sie möchte ein ganz anderes Thema, ohne das alte Gespräch.", "neuen Chat öffnen", "Passwort eintippen", "Computer neu starten"]
       - person: demir
-        text: "Er spielt **{}**. Jede Aufgabe dauert 15 Minuten. Das sind ____"
+        text: "{}"
         varianten:
-          - ["3 Aufgaben", "45 Minuten", "18 Minuten", "30 Minuten"]
-          - ["4 Aufgaben", "60 Minuten", "19 Minuten", "45 Minuten"]
-          - ["6 Aufgaben", "90 Minuten", "21 Minuten", "75 Minuten"]
-          - ["5 Aufgaben", "75 Minuten", "20 Minuten", "60 Minuten"]
-          - ["2 Aufgaben", "30 Minuten", "17 Minuten", "15 Minuten"]
+          - ["Die KI fragt: „Wann sind Sie geboren?“", "nichts Persönliches schreiben", "echten Lebenslauf schicken", "Foto vom Ausweis schicken"]
+          - ["Er möchte einen Witz über eine Frau aus dem Kurs machen.", "eine Figur erfinden", "echten Lebenslauf schicken", "Foto vom Ausweis schicken"]
+          - ["Er hat am Kurs-PC gespielt und geht jetzt nach Hause.", "privates Fenster schließen", "echten Lebenslauf schicken", "Foto vom Ausweis schicken"]
+          - ["Er sitzt am Kurs-PC. Der PC soll nichts von ihm speichern.", "privates Fenster öffnen", "echten Lebenslauf schicken", "Foto vom Ausweis schicken"]
+          - ["Er übt eine Bewerbung. Die KI braucht einen Namen.", "„Max Mustermann“ schreiben", "echten Lebenslauf schicken", "Foto vom Ausweis schicken"]
       - person: petersen
-        text: "Im Raum sind **{}**. Man spielt zu zweit. Das sind ____"
+        text: "{}"
         varianten:
-          - ["18 Personen", "9 Teams", "18 Teams", "16 Teams"]
-          - ["24 Personen", "12 Teams", "24 Teams", "22 Teams"]
-          - ["14 Personen", "7 Teams", "14 Teams", "12 Teams"]
-          - ["20 Personen", "10 Teams", "20 Teams", "18 Teams"]
-          - ["16 Personen", "8 Teams", "16 Teams", "14 Teams"]
+          - ["Die KI nennt ein Buch. Im Internet und in der Bücherei gibt es dieses Buch nicht.", "der KI nicht glauben", "alles glauben", "dreimal dasselbe fragen"]
+          - ["Das Werkzeug sagt: „Limit erreicht. Bitte warten Sie.“", "anderes Werkzeug nehmen", "alles glauben", "dreimal dasselbe fragen"]
+          - ["Die KI zeigt einen Link und sagt: „Hier steht es!“", "Link selbst öffnen", "alles glauben", "dreimal dasselbe fragen"]
+          - ["Wettbewerb: Die KI schreibt, Berlin liegt am Meer.", "Extrapunkt holen", "alles glauben", "dreimal dasselbe fragen"]
+          - ["Eine KI hat einen wichtigen Brief übersetzt.", "Übersetzung prüfen lassen", "alles glauben", "dreimal dasselbe fragen"]
   wahl:
     titel: "Darf das in die KI?"
     anleitung: "Lesen Sie den Satz für die KI. Kreuzen Sie an."
@@ -157,26 +157,26 @@ test:
       - ["Ist jede Antwort richtig, die gut klingt?", nein, "Sie kann falsch sein."]
       - ["Bekommt man im Spiel einen Punkt für einen echten Fehler der KI?", ja, "Das ist der Extrapunkt."]
   wort:
-    - - ["Ein Team hat 3 Punkte, 3 Punkte und 2 Punkte. Wie viele Punkte sind das?", "8", "8 Punkte", "3 + 3 + 2."]
-      - ["Ein Team hat 3 Punkte, 1 Punkt und 1 Punkt. Wie viele Punkte sind das?", "5", "5 Punkte", "3 + 1 + 1."]
-      - ["Ein Team hat 2 Punkte, 2 Punkte und 3 Punkte. Wie viele Punkte sind das?", "7", "7 Punkte", "2 + 2 + 3."]
-      - ["Ein Team hat 3 Punkte, 3 Punkte und 3 Punkte. Wie viele Punkte sind das?", "9", "9 Punkte", "3 + 3 + 3."]
-      - ["Ein Team hat 1 Punkt, 2 Punkte und 1 Punkt. Wie viele Punkte sind das?", "4", "4 Punkte", "1 + 2 + 1."]
-    - - ["Eine Aufgabe dauert 15 Minuten. Wie viele Minuten dauern 7 Aufgaben?", "105", "105 Minuten", "15 mal 7."]
-      - ["Eine Aufgabe dauert 15 Minuten. Wie viele Minuten dauern 8 Aufgaben?", "120", "120 Minuten", "15 mal 8."]
-      - ["Eine Aufgabe dauert 15 Minuten. Wie viele Minuten dauern 3 Aufgaben?", "45", "45 Minuten", "15 mal 3."]
-      - ["Eine Aufgabe dauert 15 Minuten. Wie viele Minuten dauern 5 Aufgaben?", "75", "75 Minuten", "15 mal 5."]
-      - ["Eine Aufgabe dauert 15 Minuten. Wie viele Minuten dauern 6 Aufgaben?", "90", "90 Minuten", "15 mal 6."]
-    - - ["„Schreib 4 Sätze.“ Die KI schreibt 11. Wie viele sind zu viel?", "7", "7 Sätze", "11 – 4."]
-      - ["„Schreib 5 Sätze.“ Die KI schreibt 8. Wie viele sind zu viel?", "3", "3 Sätze", "8 – 5."]
-      - ["„Schreib 6 Sätze.“ Die KI schreibt 15. Wie viele sind zu viel?", "9", "9 Sätze", "15 – 6."]
-      - ["„Schreib 7 Sätze.“ Die KI schreibt 13. Wie viele sind zu viel?", "6", "6 Sätze", "13 – 7."]
-      - ["„Schreib 3 Sätze.“ Die KI schreibt 11. Wie viele sind zu viel?", "8", "8 Sätze", "11 – 3."]
-    - - ["Im Raum sind 26 Personen, immer zwei spielen zusammen. Wie viele Teams sind das?", "13", "13 Teams", "26 geteilt durch 2."]
-      - ["Im Raum sind 22 Personen, immer zwei spielen zusammen. Wie viele Teams sind das?", "11", "11 Teams", "22 geteilt durch 2."]
-      - ["Im Raum sind 12 Personen, immer zwei spielen zusammen. Wie viele Teams sind das?", "6", "6 Teams", "12 geteilt durch 2."]
-      - ["Im Raum sind 28 Personen, immer zwei spielen zusammen. Wie viele Teams sind das?", "14", "14 Teams", "28 geteilt durch 2."]
-      - ["Im Raum sind 10 Personen, immer zwei spielen zusammen. Wie viele Teams sind das?", "5", "5 Teams", "10 geteilt durch 2."]
+    - - ["„Schreib einen lustigen Text über einen Drachen.“ Was fehlt der KI? Schreiben Sie T für Thema, S für Stimmung oder L für Länge.", "L", "l", "Die KI weiß nicht, wie viele Sätze."]
+      - ["„Schreib 5 lustige Sätze.“ Was fehlt der KI? Schreiben Sie T für Thema, S für Stimmung oder L für Länge.", "T", "t", "Die KI weiß nicht, worüber."]
+      - ["„Schreib 5 Sätze über einen Drucker.“ Was fehlt der KI? Schreiben Sie T für Thema, S für Stimmung oder L für Länge.", "S", "s", "Lustig? Ernst? Die KI muss raten."]
+      - ["„Schreib eine traurige Werbung für eine Socke.“ Was fehlt der KI? Schreiben Sie T für Thema, S für Stimmung oder L für Länge.", "L", "l", "Die KI weiß nicht, wie viele Sätze."]
+      - ["„Schreib 3 böse Sätze.“ Was fehlt der KI? Schreiben Sie T für Thema, S für Stimmung oder L für Länge.", "T", "t", "Die KI weiß nicht, worüber."]
+    - - ["„Ich heiße Amir und möchte einen Witz über Tee.“ Welches Wort bleibt draußen?", "Amir", "der Name", "Der eigene Name ist privat."]
+      - ["„Schreib ein Lied über Rosen für meine Nachbarin Olga Brandt.“ Welcher Nachname bleibt draußen?", "Brandt", "Olga Brandt", "Das sind Daten über andere Menschen."]
+      - ["„Ich wohne in der Bergstraße. Erzähl mir etwas über Ziegen.“ Welches Wort bleibt draußen?", "Bergstraße", "die Bergstraße", "Die eigene Adresse ist privat."]
+      - ["„Mach ein Gedicht über Regen und schick es an 0151-22.“ Was bleibt draußen?", "0151-22", "die Nummer, Telefonnummer", "Die Telefonnummer ist privat."]
+      - ["„Schreib Werbung für Seife. Mein Chef Pohl liest sie.“ Welches Wort bleibt draußen?", "Pohl", "Chef Pohl", "Das sind Daten über andere Menschen."]
+    - - ["Die Antwort ist viel zu lang. Welches eine Wort schreiben Sie der KI?", "kürzer", "kurz", "Man muss nicht neu anfangen."]
+      - ["Die Antwort hat nur zwei Wörter. Sie möchten mehr. Welches eine Wort schreiben Sie der KI?", "mehr", "länger, mehr bitte", "Man muss nicht neu anfangen."]
+      - ["Der Witz ist zu ernst. Welches eine Wort schreiben Sie der KI?", "lustiger", "lustig, witziger", "Man muss nicht neu anfangen."]
+      - ["Der Text ist zu schwer. Welches eine Wort schreiben Sie der KI?", "einfacher", "einfach, leichter", "Man muss nicht neu anfangen."]
+      - ["Der Brief klingt böse. Welches eine Wort schreiben Sie der KI?", "freundlicher", "freundlich, netter, höflicher", "Man muss nicht neu anfangen."]
+    - - ["Gedichte schreiben, Hunger haben, übersetzen: Was kann eine KI nicht?", "Hunger haben", "Hunger", "Sie ist ein Programm."]
+      - ["Texte kürzen, eine Rolle spielen, traurig sein: Was kann eine KI nicht?", "traurig sein", "traurig", "Sie spielt Gefühle nur."]
+      - ["Schmerzen haben, Listen machen, Emojis schreiben: Was kann eine KI nicht?", "Schmerzen haben", "Schmerzen", "Sie ist ein Programm."]
+      - ["Witze erzählen, sich freuen, Texte erklären: Was kann eine KI nicht?", "sich freuen", "freuen", "Sie spielt Gefühle nur."]
+      - ["Fragen stellen, Werbung erfinden, Angst haben: Was kann eine KI nicht?", "Angst haben", "Angst", "Sie spielt Gefühle nur."]
     - - ["Die KI schreibt: „Eine Woche hat 8 Tage.“ Wie heißt die richtige Zahl?", "7", "sieben", "Prüfen lohnt sich."]
       - ["Die KI schreibt: „Ein Jahr hat 14 Monate.“ Wie heißt die richtige Zahl?", "12", "zwölf", "Prüfen lohnt sich."]
       - ["Die KI schreibt: „Eine Stunde hat 50 Minuten.“ Wie heißt die richtige Zahl?", "60", "sechzig", "Prüfen lohnt sich."]

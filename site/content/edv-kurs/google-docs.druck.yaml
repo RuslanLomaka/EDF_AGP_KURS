@@ -12,34 +12,34 @@ blatt:
     - ["Man kann aus einem Google-Dokument ein PDF machen.", ja]
     - ["Das Passwort sagt man der Lehrkraft.", nein]
   rechnen:
-    titel: "Rechnen Sie: Platz, Zeit und Personen"
-    beispiel: {person: eulalia, text: "15 GB sind kostenlos. Sie hat 5 GB benutzt. Frei sind noch **10 GB**.", leiste: ["15 GB", "– 5 GB", "=", "10 GB"]}
-    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    titel: "Entscheiden Sie: Was hilft hier am besten?"
+    beispiel: {person: eulalia, text: "Das Dokument heißt „Unbenannt“. Bald findet es niemand mehr. Sie muss **einen Namen geben**.", leiste: ["Unbenannt", "kein Name", "=", "einen Namen geben"]}
+    anleitung: "Suchen Sie die beste Lösung. Schreiben Sie den Buchstaben in das Kästchen."
     plaetze:
       - person: hamid
-        text: "15 GB sind kostenlos. Er hat schon **{}** benutzt. Frei sind noch ____"
+        text: "{}"
         varianten:
-          - ["6 GB", "9 GB", "21 GB", "11 GB"]
-          - ["8 GB", "7 GB", "23 GB", "13 GB"]
-          - ["11 GB", "4 GB", "26 GB", "6 GB"]
-          - ["3 GB", "12 GB", "18 GB", "8 GB"]
-          - ["12 GB", "3 GB", "27 GB", "7 GB"]
+          - ["Er hat gestern eine ganze Datei gelöscht. Heute braucht er sie wieder.", "in den Papierkorb schauen", "Datei zweimal speichern", "neues Konto machen"]
+          - ["Vor drei Tagen hat jemand die halbe Seite gelöscht. Er möchte den alten Text zurück.", "Versionsverlauf öffnen", "Datei zweimal speichern", "neues Konto machen"]
+          - ["Gerade eben hat er aus Versehen ein Wort gelöscht.", "Strg + Z drücken", "Datei zweimal speichern", "neues Konto machen"]
+          - ["Er sucht den Knopf „Speichern“ und findet ihn nicht.", "nichts, es speichert allein", "Datei zweimal speichern", "neues Konto machen"]
+          - ["Er will auf einer Hütte schreiben. Dort gibt es kein Internet.", "Word auf dem PC nehmen", "Datei zweimal speichern", "neues Konto machen"]
       - person: jonte
-        text: "Er hat vor **{}** etwas gelöscht. Im Papierkorb bleibt es 30 Tage. Er hat noch ____"
+        text: "{}"
         varianten:
-          - ["10 Tagen", "20 Tage", "40 Tage", "10 Tage"]
-          - ["12 Tagen", "18 Tage", "42 Tage", "12 Tage"]
-          - ["5 Tagen", "25 Tage", "35 Tage", "5 Tage"]
-          - ["8 Tagen", "22 Tage", "38 Tage", "8 Tage"]
-          - ["14 Tagen", "16 Tage", "44 Tage", "14 Tage"]
+          - ["Er ist am Kurs-PC fertig. Gleich kommt eine andere Person.", "vom Konto abmelden", "nur den Tab schließen", "Passwort im Chat schicken"]
+          - ["Eine fremde Person teilt mit ihm ein Dokument: „Sie haben gewonnen!“", "nicht klicken", "nur den Tab schließen", "Passwort im Chat schicken"]
+          - ["Ein Freund möchte sein Passwort, „nur für heute“.", "freundlich Nein sagen", "nur den Tab schließen", "Passwort im Chat schicken"]
+          - ["Jemand könnte sein Passwort finden. Er möchte trotzdem sicher sein.", "zwei Schritte einschalten", "nur den Tab schließen", "Passwort im Chat schicken"]
+          - ["Er möchte Fotos von seinem Ausweis in die Cloud legen.", "auf eigenem Gerät behalten", "nur den Tab schließen", "Passwort im Chat schicken"]
       - person: nia
-        text: "Sie teilt die Datei mit **{}**. 3 dürfen den Text ändern, die anderen nur lesen. Nur lesen dürfen ____"
+        text: "{}"
         varianten:
-          - ["20 Personen", "17 Personen", "23 Personen", "13 Personen"]
-          - ["12 Personen", "9 Personen", "15 Personen", "6 Personen"]
-          - ["18 Personen", "15 Personen", "21 Personen", "12 Personen"]
-          - ["25 Personen", "22 Personen", "28 Personen", "19 Personen"]
-          - ["14 Personen", "11 Personen", "17 Personen", "8 Personen"]
+          - ["Eine Nachbarin soll ihren Plan sehen, aber nichts ändern.", "Betrachter wählen", "ganzen Ordner teilen", "Text noch einmal schreiben"]
+          - ["Ein Kollege soll Vorschläge machen, aber den Text nicht selbst ändern.", "Kommentator wählen", "ganzen Ordner teilen", "Text noch einmal schreiben"]
+          - ["Zwei Freunde schreiben mit ihr zusammen an einem Text.", "Mitbearbeiter wählen", "ganzen Ordner teilen", "Text noch einmal schreiben"]
+          - ["Ein Kollege ist nicht mehr im Team. Er kann ihre Datei noch öffnen.", "Zugriff entfernen", "ganzen Ordner teilen", "Text noch einmal schreiben"]
+          - ["Sie schickt ihren Lebenslauf an eine Firma.", "als PDF schicken", "ganzen Ordner teilen", "Text noch einmal schreiben"]
   wahl:
     titel: "Welche Rolle reicht?"
     anleitung: "Geben Sie die kleinste Rolle, die reicht. Kreuzen Sie an."
@@ -157,16 +157,16 @@ test:
       - ["Kann man aus Google Docs eine Word-Datei machen?", ja, "Über „Herunterladen“."]
       - ["Schreibt man einen Kommentar freundlich?", ja, "Was sehe ich, was wünsche ich mir?"]
   wort:
-    - - ["15 GB sind kostenlos, 9 GB sind voll. Wie viele GB sind frei?", "6", "6 GB", "15 – 9."]
-      - ["15 GB sind kostenlos, 4 GB sind voll. Wie viele GB sind frei?", "11", "11 GB", "15 – 4."]
-      - ["15 GB sind kostenlos, 7 GB sind voll. Wie viele GB sind frei?", "8", "8 GB", "15 – 7."]
-      - ["15 GB sind kostenlos, 2 GB sind voll. Wie viele GB sind frei?", "13", "13 GB", "15 – 2."]
-      - ["15 GB sind kostenlos, 10 GB sind voll. Wie viele GB sind frei?", "5", "5 GB", "15 – 10."]
-    - - ["Eine Datei bleibt 30 Tage im Papierkorb. Sie liegt dort seit 7 Tagen. Wie viele Tage bleiben noch?", "23", "23 Tage", "30 – 7."]
-      - ["Eine Datei bleibt 30 Tage im Papierkorb. Sie liegt dort seit 13 Tagen. Wie viele Tage bleiben noch?", "17", "17 Tage", "30 – 13."]
-      - ["Eine Datei bleibt 30 Tage im Papierkorb. Sie liegt dort seit 9 Tagen. Wie viele Tage bleiben noch?", "21", "21 Tage", "30 – 9."]
-      - ["Eine Datei bleibt 30 Tage im Papierkorb. Sie liegt dort seit 16 Tagen. Wie viele Tage bleiben noch?", "14", "14 Tage", "30 – 16."]
-      - ["Eine Datei bleibt 30 Tage im Papierkorb. Sie liegt dort seit 11 Tagen. Wie viele Tage bleiben noch?", "19", "19 Tage", "30 – 11."]
+    - - ["Einkaufsliste, Kontoauszug, Kuchenrezept: Was gehört nicht in eine geteilte Datei?", "Kontoauszug", "der Kontoauszug", "Das ist zu privat."]
+      - ["Liedtext, Arztbrief, Spielplan: Was gehört nicht in eine geteilte Datei?", "Arztbrief", "der Arztbrief", "Gesundheit ist privat."]
+      - ["Packliste, Gedicht, PIN: Was gehört nicht in eine geteilte Datei?", "PIN", "die PIN", "Das ist zu privat."]
+      - ["Reiseplan, Passwörter, Witze: Was gehört nicht in eine geteilte Datei?", "Passwörter", "die Passwörter", "Ein Passwort sagt man niemandem."]
+      - ["Reisepass, Putzplan, Spielregeln: Was gehört nicht in eine geteilte Datei?", "Reisepass", "der Reisepass", "Das ist zu privat."]
+    - - ["Sie haben gelöscht: einen Kalender vor 12 Tagen, ein Foto vor 45 Tagen. Was ist noch im Papierkorb?", "Kalender", "der Kalender", "Dort bleibt alles 30 Tage."]
+      - ["Sie haben gelöscht: eine Liste vor 60 Tagen, einen Stadtplan vor 3 Tagen. Was ist noch im Papierkorb?", "Stadtplan", "der Stadtplan", "Dort bleibt alles 30 Tage."]
+      - ["Sie haben gelöscht: eine Speisekarte vor 29 Tagen, ein Lied vor 90 Tagen. Was ist noch im Papierkorb?", "Speisekarte", "die Speisekarte", "Dort bleibt alles 30 Tage."]
+      - ["Sie haben gelöscht: eine Einladung vor 50 Tagen, ein Diagramm vor 20 Tagen. Was ist noch im Papierkorb?", "Diagramm", "das Diagramm", "Dort bleibt alles 30 Tage."]
+      - ["Sie haben gelöscht: ein Interview vor 8 Tagen, einen Witz vor 33 Tagen. Was ist noch im Papierkorb?", "Interview", "das Interview", "Dort bleibt alles 30 Tage."]
     - - ["Auf einer Taste steht Strg. Welcher Buchstabe kommt dazu, um den letzten Schritt zurückzunehmen?", "Z", "Strg + Z", "Es nimmt den letzten Schritt zurück."]
       - ["Die Datei heißt „Plan.pdf“. Welche drei Buchstaben zeigen die Art der Datei?", "PDF", "—", "Sie stehen nach dem Punkt."]
       - ["Die Datei heißt „Brief.docx“. Zu welchem Programm gehört sie?", "Word", "Microsoft Word", "Man kann sie in Google Docs öffnen."]

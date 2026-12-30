@@ -4,6 +4,7 @@
 // tested in pfiff.test.js.
 (function () {
   'use strict';
+  const Aufgabe = typeof module !== 'undefined' ? require('./abenteuer-aufgabe.js') : window.abenteuerAufgabe;
   /** Which card a case needs. fall: {wer, thema (kind of mistake, missing = no breach of duty), schwer, vorbei (already warned for this very event)};
    *  heft: the yellow cards so far [{wer, thema}] */
   const karte = (fall, heft) => {
@@ -11,7 +12,7 @@
     return fall.schwer || heft.some(k => k.wer === fall.wer && k.thema === fall.thema) ? 'rot' : 'gelb';
   };
   /** Wrong decisions: one may happen, with more than three it was guessing. */
-  const punkte = fehler => (fehler <= 1 ? 2 : fehler <= 3 ? 1 : 0);
+  const { punkte } = Aufgabe;
   if (typeof module !== 'undefined') { module.exports = { karte, punkte }; return; }
 
   const NAME = { keine: 'Keine Karte', gelb: 'Gelb: Abmahnung', rot: 'Rot: Kündigung möglich' };
@@ -49,95 +50,88 @@
   };
 
   /** pfiff: faelle [{wer (id in team), minute, was, thema, schwer, vorbei, darum, saetze}], heft [{wer, thema, was}] = yellow cards from before */
-  window.abenteuerSpiele.pfiff = (s, w) => {
-    const z = w.stand(), heft = (s.heft || []).map(k => ({ ...k })), mische = w.kern.mische || (x => x);
-    let nr = 0, fehler = 0, gezeigt = '', seit = performance.now(), gut = false, laeuft = false;
-    w.buehne.closest('.abenteuer').dataset.art = 'pfiff';
-    z.zeilen = [6, 8];
-    z.eigenesBild = (g, t, b, h) => {
-      const k = h * 0.8 / 50, ruhig = w.ruhig.matches, an = ruhig ? 1 : Math.min(1, (t - seit) / 380);
-      KULISSE[s.kulisse](g, b, h, t, gut && gezeigt && !ruhig && t - seit < 2600);
-      g.imageSmoothingEnabled = false;
-      const X = b * 0.1, held = w.bilder.pose(w.held().aussehen, { blick: 'an', gesicht: 'ernst', haende: gezeigt && gezeigt !== 'keine' ? 'schulter' : gezeigt ? 'offen' : 'tasche', haltung: 'aufrecht' });
-      g.drawImage(held, X, h * 0.98 - 52 * k, held.width * k, held.height * k);
-      if (laeuft) {
-        const wer = w.team[s.faelle[Math.min(nr, s.faelle.length - 1)].wer], kommt = gezeigt ? 1 : an;
-        const bild = w.bilder.pose(wer.aussehen, { blick: gezeigt === 'rot' ? 'boden' : 'an', gesicht: gezeigt === 'keine' ? 'laecheln' : gezeigt ? 'genervt' : 'ernst', haende: 'offen', haltung: gezeigt === 'rot' ? 'krumm' : 'aufrecht', wippt: !ruhig && kommt < 1 ? Math.floor(t / 110) % 2 : 0 });
-        g.save(); g.translate(b * 0.86 + (1 - kommt) * b * 0.4, h * 0.98); g.scale(-1, 1); g.drawImage(bild, -17 * k, -52 * k, bild.width * k, bild.height * k); g.restore();
-      }
-      if (FARBE[gezeigt]) {  // the card goes up
-        const B = 9 * k, H = 13 * k, x = X + 35 * k, y = h * 0.98 - 31 * k - H * an;
-        g.fillStyle = '#241c33'; g.fillRect(x - 2, y - 2, B + 4, H + 4); g.fillStyle = FARBE[gezeigt][0]; g.fillRect(x, y, B, H); g.fillStyle = FARBE[gezeigt][1]; g.fillRect(x, y + H - 2, B, 2);
-      }
-    };
-    const zeigeText = () => {  // on phones the picture stays in view (style.css); the text starts below it
-      w.zeigeAlles();
-      const text = w.feld.querySelector('.ab-dialog, .ab-auftrag, .ab-antwortkasten, .ab-frage'), verdeckt = w.buehne.getBoundingClientRect().bottom + 8 - (text ? text.getBoundingClientRect().top : Infinity);
-      if (getComputedStyle(w.buehne).position === 'sticky' && verdeckt > 0) window.scrollBy({ top: -verdeckt, behavior: 'instant' });
-    };
-    const notizbuch = () => {
-      const e = w.el('div', 'ab-notizbuch'), l = w.el('ul');
-      l.append(...heft.map(k => { const li = w.el('li'); li.append(w.el('strong', '', w.team[k.wer].name + ': '), k.was); return li; }));
-      e.append(w.el('p', 'ab-name', 'Ihr Notizbuch: Gelbe Karten'), heft.length ? l : w.el('p', '', 'Noch leer.'));
-      return e;
-    };
-    const kasten = (ok, vorne, text) => {
-      const e = w.el('div', 'ab-antwortkasten ' + (ok ? 'gut' : 'falsch'));
-      e.append(w.el('strong', '', (ok ? '✓ Richtig! ' : '✗ Leider nicht. ') + vorne), w.ersetze(text));
-      return e;
-    };
-    function anfang() {
-      const steuer = w.el('p', 'ab-steuer');
-      steuer.append(w.knopf('ab-knopf ab-anpfiff', 'Anpfiff!', () => { laeuft = true; w.ton('pfiff'); fall(); }), w.ueberspringen(s));
-      w.setze(w.el('p', 'ab-auftrag', w.ersetze(s.frage)), notizbuch(), steuer);
-      zeigeText();
-    }
-    function fall() {
-      const f = s.faelle[nr], wer = w.team[f.wer], bild = w.bilder.portrait(wer.aussehen, 'froh'), e = w.el('div', 'ab-dialog'), r = w.el('div', 'ab-rede'), wahl = w.el('div', 'ab-karten');
-      gezeigt = ''; seit = performance.now();
-      bild.className = 'ab-portrait'; bild.setAttribute('aria-hidden', 'true');
-      const name = w.el('p', 'ab-name', wer.name);
-      name.append(w.el('small', '', wer.rolle + ' · Fall ' + (nr + 1) + ' von ' + s.faelle.length));
-      r.append(name, w.el('p', 'ab-text', w.ersetze(f.was)));
-      e.append(bild, r);
-      wahl.append(...['keine', 'gelb', 'rot'].map(k => w.knopf('ab-stellung ab-zeige-' + k, NAME[k], () => zeige(k))));
-      w.setze(e, wahl, notizbuch(), w.ueberspringen(s));
-      zeigeText();
-    }
-    function zeige(k) {
-      const f = s.faelle[nr], soll = karte(f, heft), steuer = w.el('p', 'ab-steuer');
-      gut = k === soll; gezeigt = soll; seit = performance.now();
-      if (!gut) fehler += 1;
-      w.ton('pfiff');
-      setTimeout(() => w.ton(gut ? 'ja' : 'nein'), 330);
-      if (soll === 'gelb') heft.push({ wer: f.wer, thema: f.thema, was: f.notiz });
-      steuer.append(w.knopf('ab-knopf ab-naechste', f.saetze ? 'Abmahnung schreiben' : nr + 1 < s.faelle.length ? 'Nächster Fall' : 'Abpfiff!', () => (f.saetze ? schreibe() : weiter())));
-      w.setze(kasten(gut, RICHTIG[soll], f.darum), steuer, notizbuch());
-      zeigeText();
-    }
-    function schreibe() {  // which sentence is exact enough? the first one is right
-      const f = s.faelle[nr], wahl = w.el('div', 'ab-antworten');
-      wahl.append(...mische(f.saetze.map((t, i) => ({ t, i }))).map(({ t, i }) => w.knopf('ab-antwort ab-satzwahl', t, () => {
-        const steuer = w.el('p', 'ab-steuer'), ok = i === 0;
-        if (!ok) fehler += 1;
-        w.ton(ok ? 'stempel' : 'nein');
-        steuer.append(w.knopf('ab-knopf ab-naechste', nr + 1 < s.faelle.length ? 'Nächster Fall' : 'Abpfiff!', weiter));
-        w.setze(kasten(ok, ok ? '' : 'So ist es besser: ' + f.saetze[0] + ' ', f.satzdarum), steuer);
+  window.abenteuerSpiele.pfiff = class extends Aufgabe {
+    static art = 'pfiff';
+
+    starte() {
+      const { s, w, z, mische, zeigeText, kasten } = this;
+      const heft = (s.heft || []).map(k => ({ ...k }));
+      let nr = 0, fehler = 0, gezeigt = '', seit = performance.now(), gut = false, laeuft = false;
+      z.eigenesBild = (g, t, b, h) => {
+        const k = h * 0.8 / 50, ruhig = w.ruhig.matches, an = ruhig ? 1 : Math.min(1, (t - seit) / 380);
+        KULISSE[s.kulisse](g, b, h, t, gut && gezeigt && !ruhig && t - seit < 2600);
+        g.imageSmoothingEnabled = false;
+        const X = b * 0.1, held = w.bilder.pose(w.held().aussehen, { blick: 'an', gesicht: 'ernst', haende: gezeigt && gezeigt !== 'keine' ? 'schulter' : gezeigt ? 'offen' : 'tasche', haltung: 'aufrecht' });
+        g.drawImage(held, X, h * 0.98 - 52 * k, held.width * k, held.height * k);
+        if (laeuft) {
+          const wer = w.team[s.faelle[Math.min(nr, s.faelle.length - 1)].wer], kommt = gezeigt ? 1 : an;
+          const bild = w.bilder.pose(wer.aussehen, { blick: gezeigt === 'rot' ? 'boden' : 'an', gesicht: gezeigt === 'keine' ? 'laecheln' : gezeigt ? 'genervt' : 'ernst', haende: 'offen', haltung: gezeigt === 'rot' ? 'krumm' : 'aufrecht', wippt: !ruhig && kommt < 1 ? Math.floor(t / 110) % 2 : 0 });
+          g.save(); g.translate(b * 0.86 + (1 - kommt) * b * 0.4, h * 0.98); g.scale(-1, 1); g.drawImage(bild, -17 * k, -52 * k, bild.width * k, bild.height * k); g.restore();
+        }
+        if (FARBE[gezeigt]) {  // the card goes up
+          const B = 9 * k, H = 13 * k, x = X + 35 * k, y = h * 0.98 - 31 * k - H * an;
+          g.fillStyle = '#241c33'; g.fillRect(x - 2, y - 2, B + 4, H + 4); g.fillStyle = FARBE[gezeigt][0]; g.fillRect(x, y, B, H); g.fillStyle = FARBE[gezeigt][1]; g.fillRect(x, y + H - 2, B, 2);
+        }
+      };
+      const notizbuch = () => {
+        const e = w.el('div', 'ab-notizbuch'), l = w.el('ul');
+        l.append(...heft.map(k => { const li = w.el('li'); li.append(w.el('strong', '', w.team[k.wer].name + ': '), k.was); return li; }));
+        e.append(w.el('p', 'ab-name', 'Ihr Notizbuch: Gelbe Karten'), heft.length ? l : w.el('p', '', 'Noch leer.'));
+        return e;
+      };
+      function anfang() {
+        const steuer = w.el('p', 'ab-steuer');
+        steuer.append(w.knopf('ab-knopf ab-anpfiff', 'Anpfiff!', () => { laeuft = true; w.ton('pfiff'); fall(); }), w.ueberspringen(s));
+        w.setze(w.el('p', 'ab-auftrag', w.ersetze(s.frage)), notizbuch(), steuer);
         zeigeText();
-      })));
-      w.setze(w.el('p', 'ab-frage', 'Welcher Satz gehört in die Abmahnung?'), wahl);
-      zeigeText();
+      }
+      function fall() {
+        const f = s.faelle[nr], wer = w.team[f.wer], bild = w.bilder.portrait(wer.aussehen, 'froh'), e = w.el('div', 'ab-dialog'), r = w.el('div', 'ab-rede'), wahl = w.el('div', 'ab-karten');
+        gezeigt = ''; seit = performance.now();
+        bild.className = 'ab-portrait'; bild.setAttribute('aria-hidden', 'true');
+        const name = w.el('p', 'ab-name', wer.name);
+        name.append(w.el('small', '', wer.rolle + ' · Fall ' + (nr + 1) + ' von ' + s.faelle.length));
+        r.append(name, w.el('p', 'ab-text', w.ersetze(f.was)));
+        e.append(bild, r);
+        wahl.append(...['keine', 'gelb', 'rot'].map(k => w.knopf('ab-stellung ab-zeige-' + k, NAME[k], () => zeige(k))));
+        w.setze(e, wahl, notizbuch(), w.ueberspringen(s));
+        zeigeText();
+      }
+      function zeige(k) {
+        const f = s.faelle[nr], soll = karte(f, heft), steuer = w.el('p', 'ab-steuer');
+        gut = k === soll; gezeigt = soll; seit = performance.now();
+        if (!gut) fehler += 1;
+        w.ton('pfiff');
+        setTimeout(() => w.ton(gut ? 'ja' : 'nein'), 330);
+        if (soll === 'gelb') heft.push({ wer: f.wer, thema: f.thema, was: f.notiz });
+        steuer.append(w.knopf('ab-knopf ab-naechste', f.saetze ? 'Abmahnung schreiben' : nr + 1 < s.faelle.length ? 'Nächster Fall' : 'Abpfiff!', () => (f.saetze ? schreibe() : weiter())));
+        w.setze(kasten(gut, RICHTIG[soll], f.darum), steuer, notizbuch());
+        zeigeText();
+      }
+      function schreibe() {  // which sentence is exact enough? the first one is right
+        const f = s.faelle[nr], wahl = w.el('div', 'ab-antworten');
+        wahl.append(...mische(f.saetze.map((t, i) => ({ t, i }))).map(({ t, i }) => w.knopf('ab-antwort ab-satzwahl', t, () => {
+          const steuer = w.el('p', 'ab-steuer'), ok = i === 0;
+          if (!ok) fehler += 1;
+          w.ton(ok ? 'stempel' : 'nein');
+          steuer.append(w.knopf('ab-knopf ab-naechste', nr + 1 < s.faelle.length ? 'Nächster Fall' : 'Abpfiff!', weiter));
+          w.setze(kasten(ok, ok ? '' : 'So ist es besser: ' + f.saetze[0] + ' ', f.satzdarum), steuer);
+          zeigeText();
+        })));
+        w.setze(w.el('p', 'ab-frage', 'Welcher Satz gehört in die Abmahnung?'), wahl);
+        zeigeText();
+      }
+      function weiter() {
+        nr += 1;
+        if (nr < s.faelle.length) { fall(); return; }
+        const steuer = w.el('p', 'ab-steuer');
+        laeuft = false; gezeigt = ''; w.ton('pfiff');
+        steuer.append(w.knopf('ab-knopf', 'Zum Ergebnis', () => w.fertig(s, punkte(fehler))));
+        w.setze(w.el('p', 'ab-auftrag', w.ersetze(s.fertig)), notizbuch(), steuer);
+        zeigeText();
+      }
+      w.modus('spiel');
+      anfang();
     }
-    function weiter() {
-      nr += 1;
-      if (nr < s.faelle.length) { fall(); return; }
-      const steuer = w.el('p', 'ab-steuer');
-      laeuft = false; gezeigt = ''; w.ton('pfiff');
-      steuer.append(w.knopf('ab-knopf', 'Zum Ergebnis', () => w.fertig(s, punkte(fehler))));
-      w.setze(w.el('p', 'ab-auftrag', w.ersetze(s.fertig)), notizbuch(), steuer);
-      zeigeText();
-    }
-    w.modus('spiel');
-    anfang();
   };
 })();

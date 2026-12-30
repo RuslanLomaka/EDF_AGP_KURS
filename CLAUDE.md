@@ -44,6 +44,9 @@ site/
                               stillepost.js (Stille Post start in `ki-spielplatz`), abenteuer*.js (the game), uhr.js (setting a
                               clock), worttipps.js (tips on words, help language), druck.js + druck.css (print page of the teacher)
   build.py                    builds everything into site/dist/ (git-ignored) and checks it
+  lektion.py                  class Lektion with Artikel and Schrittlektion: what a lesson has and offers (see "How the code is built")
+  aufgaben.py                 class Aufgabe: one class per kind of task in the games, checks its content and writes its text version
+  kalender.py                 days, months, legal holidays of the Länder
   druck.py                    mixes and lays out worksheets and tests (called by build.py; needs segno for the QR code)
   pages.py                    builds the GitHub Pages copy into docs/ (see "Hosting and CI/CD")
   pruefen.sh                  one command: build, all tests, docs/ with the German voice (see "Build and check")
@@ -180,6 +183,24 @@ central word list). Breadcrumbs: "Alle Lektionen › <area>". Footer: also Suche
     and from the search index.
 
 **URLs are permanent.** Never rename or delete a published slug or topic: links get printed and shared.
+
+## How the code is built
+
+A lesson has parts, and each part is an object with one place in the code. Change a thing where it lives, once:
+
+| What | Build (Python) | Page (JavaScript, `assets/`) |
+|---|---|---|
+| Lesson | `Lektion` → `Artikel`, `Schrittlektion` (`lektion.py`): quiz, game, help languages, worksheets, small pictures in the lists | |
+| Game | `abenteuer_html` in `build.py` | `abenteuer.js`: state, walking, talks, points, end |
+| Layout of a game | | `Seite` (in the page) → `Handy` (fills a phone) in `abenteuer-bildschirm.js`: size of the picture, scrolling, open and close |
+| Kind of task in a game | `Aufgabe` → `Sammeln`, `Kasse`, `Brief` … (`aufgaben.py`) | `Aufgabe` (`abenteuer-aufgabe.js`) → one class per file `abenteuer-<art>.js` |
+| Buttons, answer boxes, points of a task | | methods of `Aufgabe`: `weiter`, `knopfzeile`, `mitUeberspringen`, `kasten`, `notizen`, `zeigeText`, `static punkte` |
+| Worksheet and test | `druck.py` | `druck.js` |
+
+- **A new kind of task:** a class in `aufgaben.py` (`art`, `pruefe()`), a class in `abenteuer-<art>.js` (`static art`, `starte()`) with its rules in a `.test.js`,
+  its steps in `tests/spiel.cjs`, a paragraph under "The game". It registers itself: the build adds the script to the pages that need it.
+- Something that two tasks need goes into `Aufgabe`; something that depends on the size of the screen goes into `Seite` and `Handy`, never into a task.
+- Rules (who wins, how many points) are plain functions without the page, so that `node --test` can check them.
 
 ## Build and check
 

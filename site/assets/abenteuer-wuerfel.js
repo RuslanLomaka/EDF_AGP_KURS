@@ -5,6 +5,7 @@
 // The rules stand in the first part and are tested by wuerfel.test.js.
 (function () {
   'use strict';
+  const Aufgabe = typeof module !== 'undefined' ? require('./abenteuer-aufgabe.js') : window.abenteuerAufgabe;
   const ZIEL = [22, 15, 7];  // needed for a wrong, a possible and the right way
   const PASST = 4, STOERT = -2;  // a thing from the backpack: the right one, any other
   /** weg: {kraft, gut}, kraft: {mut, geduld, ordnung}, ding: id or '', hilft: ids that fit → {ziel, extra, bonus} */
@@ -99,138 +100,140 @@
   }
 
   /** wuerfeln: runden [{sagt, wege: [{text, kraft, gut}], hilft: [ids], klappt, daneben, darum}], kulisse, gegner (portrait) */
-  spiele.wuerfeln = (s, w) => {
-    const z = w.stand(), p = w.person(s.bei), RUNDEN = s.runden.length, stand = [];
-    const mische = w.kern.mische || (x => x);
-    let nr = 0, weg = null, ding = '', zahl = '', dreht = 0, farbe = ['#7c3aed', '#5b21b6'], zeichen = null, bebt = 0;
-    w.buehne.closest('.abenteuer').dataset.art = 'wuerfeln';
-    z.zeilen = [6, 9];
-    z.eigenesBild = (g, t, b, h) => {
-      const ruhig = w.ruhig.matches, tt = ruhig ? 0 : t;
-      KULISSE[s.kulisse](g, b, h, tt);
-      g.imageSmoothingEnabled = false;
-      const k = Math.max(2, Math.floor(h / 46)), boden = h * 0.9;
-      const stelle = (bild, x, schweben) => {
-        const B = bild.width * k, H = bild.height * k;
-        x = Math.min(x, b - B / 2 - 6);  // a dragon needs more room
-        g.fillStyle = 'rgba(20,16,40,0.3)'; g.fillRect(Math.round(x - B * 0.32), Math.round(boden - 2), Math.round(B * 0.64), 4);
-        g.drawImage(bild, Math.round(x - B / 2), Math.round(boden - H + k - schweben), B, H);
+  spiele.wuerfeln = class extends Aufgabe {
+    static art = 'wuerfeln'; static zeilen = [6, 9];
+
+    starte() {
+      const { s, w, z, mische } = this;
+      const p = w.person(s.bei), RUNDEN = s.runden.length, stand = [];
+      let nr = 0, weg = null, ding = '', zahl = '', dreht = 0, farbe = ['#7c3aed', '#5b21b6'], zeichen = null, bebt = 0;
+      z.eigenesBild = (g, t, b, h) => {
+        const ruhig = w.ruhig.matches, tt = ruhig ? 0 : t;
+        KULISSE[s.kulisse](g, b, h, tt);
+        g.imageSmoothingEnabled = false;
+        const k = Math.max(2, Math.floor(h / 46)), boden = h * 0.9;
+        const stelle = (bild, x, schweben) => {
+          const B = bild.width * k, H = bild.height * k;
+          x = Math.min(x, b - B / 2 - 6);  // a dragon needs more room
+          g.fillStyle = 'rgba(20,16,40,0.3)'; g.fillRect(Math.round(x - B * 0.32), Math.round(boden - 2), Math.round(B * 0.64), 4);
+          g.drawImage(bild, Math.round(x - B / 2), Math.round(boden - H + k - schweben), B, H);
+        };
+        stelle(w.bilder.figur(w.held().aussehen, 'rechts', 0), b * 0.14, 0);
+        const wack = !ruhig && bebt > t ? Math.sin(t / 22) * 3 : 0;
+        stelle(w.bilder.figur(p.aussehen, 'links', 0), b * 0.78 + wack, p.aussehen.wesen && p.aussehen.wesen !== 'drache' && !ruhig ? 3 + Math.sin(t / 350) * 3 : 0);
+        const rollt = dreht > t, r = h * 0.17, X = b * 0.4, Y = h * 0.42 - (rollt ? Math.abs(Math.sin((dreht - t) / 130)) * h * 0.16 * Math.min(1, (dreht - t) / 500) : 0);
+        wuerfel(g, X, Y, r, rollt ? 1 + Math.floor(t / 70) % 20 : zahl || '?', rollt ? (dreht - t) / 160 : 0, rollt ? ['#7c3aed', '#5b21b6'] : farbe);
+        if (zeichen && !rollt) { g.font = 'bold ' + Math.round(h * 0.2) + 'px Arial'; g.textAlign = 'center'; g.fillStyle = '#241c33'; g.fillText(zeichen[0], X + r * 1.25 + 1, h * 0.27 + 1); g.fillStyle = zeichen[1]; g.fillText(zeichen[0], X + r * 1.25, h * 0.27); }
       };
-      stelle(w.bilder.figur(w.held().aussehen, 'rechts', 0), b * 0.14, 0);
-      const wack = !ruhig && bebt > t ? Math.sin(t / 22) * 3 : 0;
-      stelle(w.bilder.figur(p.aussehen, 'links', 0), b * 0.78 + wack, p.aussehen.wesen && p.aussehen.wesen !== 'drache' && !ruhig ? 3 + Math.sin(t / 350) * 3 : 0);
-      const rollt = dreht > t, r = h * 0.17, X = b * 0.4, Y = h * 0.42 - (rollt ? Math.abs(Math.sin((dreht - t) / 130)) * h * 0.16 * Math.min(1, (dreht - t) / 500) : 0);
-      wuerfel(g, X, Y, r, rollt ? 1 + Math.floor(t / 70) % 20 : zahl || '?', rollt ? (dreht - t) / 160 : 0, rollt ? ['#7c3aed', '#5b21b6'] : farbe);
-      if (zeichen && !rollt) { g.font = 'bold ' + Math.round(h * 0.2) + 'px Arial'; g.textAlign = 'center'; g.fillStyle = '#241c33'; g.fillText(zeichen[0], X + r * 1.25 + 1, h * 0.27 + 1); g.fillStyle = zeichen[1]; g.fillText(zeichen[0], X + r * 1.25, h * 0.27); }
-    };
-    const kopf = () => {
-      const e = w.el('p', 'ab-drin ab-lage');
-      const siegel = s.runden.map((_, i) => (stand[i] === undefined ? '○' : stand[i] ? '✓' : '✗')).join(' ');
-      e.append(w.el('strong', '', 'Runde ' + Math.min(nr + 1, RUNDEN) + ' von ' + RUNDEN), w.el('span', 'ab-siegel', siegel), w.el('span', 'ab-kekse', '🍪 ' + z.kekse));
-      e.children[1].setAttribute('role', 'img');
-      e.children[1].setAttribute('aria-label', stand.filter(Boolean).length + ' geschafft');
-      e.children[2].title = 'Kekse: Einer kauft einen zweiten Wurf.';
-      return e;
-    };
-    const rede = (text, miene) => {
-      const bild = w.bilder.portrait(p.aussehen, miene), k = w.el('div', 'ab-dialog'), r = w.el('div', 'ab-rede');
-      bild.className = 'ab-portrait';
-      bild.setAttribute('aria-hidden', 'true');
-      r.append(w.el('p', 'ab-name', p.name), ...w.ersetze(text).split('\n').map(x => w.el('p', 'ab-text', x)));
-      k.append(bild, r);
-      return k;
-    };
-    let reihe = [];
-    function frage() {
-      const r = s.runden[nr];
-      weg = null; ding = ''; zahl = ''; zeichen = null; farbe = ['#7c3aed', '#5b21b6'];
-      reihe = mische(r.wege.map((_, i) => i));
-      zeige();
-    }
-    function zeige() {
-      const r = s.runden[nr], liste = w.el('div', 'ab-antworten'), wer = document.activeElement && document.activeElement.dataset ? document.activeElement.dataset.was : '';
-      reihe.forEach((i, n) => {
-        const x = r.wege[i], b = w.knopf('ab-antwort ab-weg', '', () => { weg = x; zeige(); });
-        b.dataset.was = 'w' + i;
-        b.setAttribute('aria-pressed', weg === x);
-        const text = w.el('span', '', w.ersetze(x.text));
-        text.append(w.el('small', 'ab-kraft', KRAFT[x.kraft][0] + ' ' + KRAFT[x.kraft][1] + ' ' + plus(z.kraft[x.kraft])));
-        b.append(w.el('span', 'ab-buchstabe', 'ABC'[n]), text);
-        liste.append(b);
-      });
-      const teile = [kopf(), rede(r.sagt, 'neutral'), w.el('p', 'ab-frage', 'Was tun Sie?'), liste];
-      if (z.beutel.size) {
-        const leiste = w.el('div', 'ab-beutel');
-        [...z.beutel].forEach(id => {
-          const b = w.knopf('ab-stueck', '', () => { ding = ding === id ? '' : id; zeige(); });
-          b.dataset.was = 'd' + id;
-          b.dataset.id = id;
-          b.setAttribute('aria-pressed', ding === id);
-          b.append(w.klein(w.rucksack[id].bild), w.el('span', '', w.rucksack[id].name));
-          leiste.append(b);
-        });
-        teile.push(w.el('p', 'ab-frage ab-leise', 'Etwas aus dem Rucksack? Das Richtige hilft, das Falsche stört.'), leiste);
+      const kopf = () => {
+        const e = w.el('p', 'ab-drin ab-lage');
+        const siegel = s.runden.map((_, i) => (stand[i] === undefined ? '○' : stand[i] ? '✓' : '✗')).join(' ');
+        e.append(w.el('strong', '', 'Runde ' + Math.min(nr + 1, RUNDEN) + ' von ' + RUNDEN), w.el('span', 'ab-siegel', siegel), w.el('span', 'ab-kekse', '🍪 ' + z.kekse));
+        e.children[1].setAttribute('role', 'img');
+        e.children[1].setAttribute('aria-label', stand.filter(Boolean).length + ' geschafft');
+        e.children[2].title = 'Kekse: Einer kauft einen zweiten Wurf.';
+        return e;
+      };
+      const rede = (text, miene) => {
+        const bild = w.bilder.portrait(p.aussehen, miene), k = w.el('div', 'ab-dialog'), r = w.el('div', 'ab-rede');
+        bild.className = 'ab-portrait';
+        bild.setAttribute('aria-hidden', 'true');
+        r.append(w.el('p', 'ab-name', p.name), ...w.ersetze(text).split('\n').map(x => w.el('p', 'ab-text', x)));
+        k.append(bild, r);
+        return k;
+      };
+      let reihe = [];
+      function frage() {
+        const r = s.runden[nr];
+        weg = null; ding = ''; zahl = ''; zeichen = null; farbe = ['#7c3aed', '#5b21b6'];
+        reihe = mische(r.wege.map((_, i) => i));
+        zeige();
       }
-      const steuer = w.el('p', 'ab-steuer'), los = w.knopf('ab-knopf ab-wurf', 'Würfeln', wirf);
-      los.disabled = !weg;
-      steuer.append(los, w.ueberspringen(s));
-      w.setze(...teile, steuer);
-      if (wer) { const e = w.feld.querySelector('[data-was="' + wer + '"]'); if (e) e.focus({ preventScroll: true }); }
-      else w.zeigeAlles();
+      function zeige() {
+        const r = s.runden[nr], liste = w.el('div', 'ab-antworten'), wer = document.activeElement && document.activeElement.dataset ? document.activeElement.dataset.was : '';
+        reihe.forEach((i, n) => {
+          const x = r.wege[i], b = w.knopf('ab-antwort ab-weg', '', () => { weg = x; zeige(); });
+          b.dataset.was = 'w' + i;
+          b.setAttribute('aria-pressed', weg === x);
+          const text = w.el('span', '', w.ersetze(x.text));
+          text.append(w.el('small', 'ab-kraft', KRAFT[x.kraft][0] + ' ' + KRAFT[x.kraft][1] + ' ' + plus(z.kraft[x.kraft])));
+          b.append(w.el('span', 'ab-buchstabe', 'ABC'[n]), text);
+          liste.append(b);
+        });
+        const teile = [kopf(), rede(r.sagt, 'neutral'), w.el('p', 'ab-frage', 'Was tun Sie?'), liste];
+        if (z.beutel.size) {
+          const leiste = w.el('div', 'ab-beutel');
+          [...z.beutel].forEach(id => {
+            const b = w.knopf('ab-stueck', '', () => { ding = ding === id ? '' : id; zeige(); });
+            b.dataset.was = 'd' + id;
+            b.dataset.id = id;
+            b.setAttribute('aria-pressed', ding === id);
+            b.append(w.klein(w.rucksack[id].bild), w.el('span', '', w.rucksack[id].name));
+            leiste.append(b);
+          });
+          teile.push(w.el('p', 'ab-frage ab-leise', 'Etwas aus dem Rucksack? Das Richtige hilft, das Falsche stört.'), leiste);
+        }
+        const steuer = w.el('p', 'ab-steuer'), los = w.knopf('ab-knopf ab-wurf', 'Würfeln', wirf);
+        los.disabled = !weg;
+        steuer.append(los, w.ueberspringen(s));
+        w.setze(...teile, steuer);
+        if (wer) { const e = w.feld.querySelector('[data-was="' + wer + '"]'); if (e) e.focus({ preventScroll: true }); }
+        else w.zeigeAlles();
+      }
+      function wirf() {
+        const r = s.runden[nr], x = rechne(weg, z.kraft, ding, r.hilft), n = wurf();
+        zahl = n; zeichen = null;
+        const dauer = w.ruhig.matches ? 0 : 1100;
+        dreht = performance.now() + dauer;
+        if (dauer) w.ton('wurf');
+        w.setze(kopf(), w.el('p', 'ab-meldung', 'Der Würfel rollt …'));
+        w.zeigeBuehne();
+        const runde = nr, da = () => z.eigenesBild && runde === nr;
+        setTimeout(() => {  // the die lies still for a moment, so everybody sees the number before the text comes
+          if (!da()) return;
+          const ok = geschafft(n, x);
+          farbe = ok ? ['#15803d', '#166534'] : ['#b3261e', '#7f1d1d'];
+          zeichen = ok ? ['✓', '#7be495'] : ['✗', '#ff8f7f'];
+          if (ok) bebt = performance.now() + 500;
+          w.ton(ok ? 'ja' : 'nein');
+          w.feld.querySelector('.ab-meldung').textContent = '🎲 ' + n + (ok ? ' – geschafft!' : ' – daneben!');
+          setTimeout(() => { if (da()) ergebnis(x, n); }, dauer ? 1000 : 300);
+        }, dauer);
+      }
+      function ergebnis(x, n) {
+        const r = s.runden[nr], ok = geschafft(n, x);
+        stand[nr] = ok;
+        const rechnung = w.el('p', 'ab-rechnung');
+        rechnung.append(w.el('strong', '', '🎲 ' + n), ' ' + plus(z.kraft[weg.kraft]) + ' ' + KRAFT[weg.kraft][1] + (x.extra ? ' ' + plus(x.extra) + ' ' + w.rucksack[ding].name : '') + ' = ', w.el('strong', '', String(n + x.bonus)), '. Nötig: ' + x.ziel + '.');
+        const urteil = n === 20 ? 'Eine 20! Das klappt immer.' : n === 1 ? 'Eine 1! Da hilft gar nichts.' : ok ? 'Geschafft!' : 'Daneben!';
+        const merk = w.el('div', 'ab-merke ' + (ok ? 'ab-klappt' : 'ab-daneben'));
+        merk.append(w.el('p', 'ab-urteil', urteil), rechnung);
+        const grund = weg.gut === 2 ? 'Ihre Idee war genau richtig. ' : weg.gut === 1 ? 'Ihre Idee war möglich, aber nicht die beste. ' : 'Ihre Idee war falsch, darum war die Zahl so hoch. ';
+        const steuer = w.el('p', 'ab-steuer'), letzte = nr === RUNDEN - 1;
+        const weiter = w.knopf('ab-knopf ab-naechste', letzte ? 'Zum Ergebnis' : 'Nächste Runde', () => { nr += 1; if (nr < RUNDEN) frage(); else aufstieg(); });
+        if (!ok && z.kekse > 0) steuer.append(w.knopf('ab-knopf ab-keks', 'Keks essen, neu würfeln', () => { z.kekse -= 1; stand.length = nr; wirf(); }));
+        if (!ok && z.kekse > 0) weiter.classList.add('ab-zweit');
+        steuer.append(weiter);
+        merk.append(w.el('p', '', grund + r.darum));
+        w.setze(kopf(), rede(ok ? r.klappt : r.daneben, ok ? 'verwirrt' : 'froh'), merk, steuer);
+        w.zeigeAlles();
+      }
+      /** After an encounter one strength grows, except at the end of the story. */
+      function aufstieg() {
+        const punkte = punkteFuer(stand.filter(Boolean).length, RUNDEN), ende = () => w.fertig(s, punkte);
+        if (!s.aufstieg || !punkte || z.gewachsen.has(s.id)) { ende(); return; }
+        z.gewachsen.add(s.id);
+        const liste = w.el('div', 'ab-antworten ab-wachsen');
+        Object.entries(KRAFT).forEach(([id, [bild, name]]) => {
+          const b = w.knopf('ab-antwort', '', () => { z.kraft[id] += 1; ende(); });
+          b.append(w.el('span', 'ab-buchstabe', bild), w.el('span', '', name + ': von ' + z.kraft[id] + ' auf ' + (z.kraft[id] + 1)));
+          liste.append(b);
+        });
+        w.setze(w.el('p', 'ab-aufstieg', '⭐ Sie werden stärker!'), w.el('p', 'ab-frage', 'Was soll wachsen?'), liste);
+        w.zeigeAlles();
+      }
+      w.modus('spiel');
+      frage();
     }
-    function wirf() {
-      const r = s.runden[nr], x = rechne(weg, z.kraft, ding, r.hilft), n = wurf();
-      zahl = n; zeichen = null;
-      const dauer = w.ruhig.matches ? 0 : 1100;
-      dreht = performance.now() + dauer;
-      if (dauer) w.ton('wurf');
-      w.setze(kopf(), w.el('p', 'ab-meldung', 'Der Würfel rollt …'));
-      w.zeigeBuehne();
-      const runde = nr, da = () => z.eigenesBild && runde === nr;
-      setTimeout(() => {  // the die lies still for a moment, so everybody sees the number before the text comes
-        if (!da()) return;
-        const ok = geschafft(n, x);
-        farbe = ok ? ['#15803d', '#166534'] : ['#b3261e', '#7f1d1d'];
-        zeichen = ok ? ['✓', '#7be495'] : ['✗', '#ff8f7f'];
-        if (ok) bebt = performance.now() + 500;
-        w.ton(ok ? 'ja' : 'nein');
-        w.feld.querySelector('.ab-meldung').textContent = '🎲 ' + n + (ok ? ' – geschafft!' : ' – daneben!');
-        setTimeout(() => { if (da()) ergebnis(x, n); }, dauer ? 1000 : 300);
-      }, dauer);
-    }
-    function ergebnis(x, n) {
-      const r = s.runden[nr], ok = geschafft(n, x);
-      stand[nr] = ok;
-      const rechnung = w.el('p', 'ab-rechnung');
-      rechnung.append(w.el('strong', '', '🎲 ' + n), ' ' + plus(z.kraft[weg.kraft]) + ' ' + KRAFT[weg.kraft][1] + (x.extra ? ' ' + plus(x.extra) + ' ' + w.rucksack[ding].name : '') + ' = ', w.el('strong', '', String(n + x.bonus)), '. Nötig: ' + x.ziel + '.');
-      const urteil = n === 20 ? 'Eine 20! Das klappt immer.' : n === 1 ? 'Eine 1! Da hilft gar nichts.' : ok ? 'Geschafft!' : 'Daneben!';
-      const merk = w.el('div', 'ab-merke ' + (ok ? 'ab-klappt' : 'ab-daneben'));
-      merk.append(w.el('p', 'ab-urteil', urteil), rechnung);
-      const grund = weg.gut === 2 ? 'Ihre Idee war genau richtig. ' : weg.gut === 1 ? 'Ihre Idee war möglich, aber nicht die beste. ' : 'Ihre Idee war falsch, darum war die Zahl so hoch. ';
-      const steuer = w.el('p', 'ab-steuer'), letzte = nr === RUNDEN - 1;
-      const weiter = w.knopf('ab-knopf ab-naechste', letzte ? 'Zum Ergebnis' : 'Nächste Runde', () => { nr += 1; if (nr < RUNDEN) frage(); else aufstieg(); });
-      if (!ok && z.kekse > 0) steuer.append(w.knopf('ab-knopf ab-keks', 'Keks essen, neu würfeln', () => { z.kekse -= 1; stand.length = nr; wirf(); }));
-      if (!ok && z.kekse > 0) weiter.classList.add('ab-zweit');
-      steuer.append(weiter);
-      merk.append(w.el('p', '', grund + r.darum));
-      w.setze(kopf(), rede(ok ? r.klappt : r.daneben, ok ? 'verwirrt' : 'froh'), merk, steuer);
-      w.zeigeAlles();
-    }
-    /** After an encounter one strength grows, except at the end of the story. */
-    function aufstieg() {
-      const punkte = punkteFuer(stand.filter(Boolean).length, RUNDEN), ende = () => w.fertig(s, punkte);
-      if (!s.aufstieg || !punkte || z.gewachsen.has(s.id)) { ende(); return; }
-      z.gewachsen.add(s.id);
-      const liste = w.el('div', 'ab-antworten ab-wachsen');
-      Object.entries(KRAFT).forEach(([id, [bild, name]]) => {
-        const b = w.knopf('ab-antwort', '', () => { z.kraft[id] += 1; ende(); });
-        b.append(w.el('span', 'ab-buchstabe', bild), w.el('span', '', name + ': von ' + z.kraft[id] + ' auf ' + (z.kraft[id] + 1)));
-        liste.append(b);
-      });
-      w.setze(w.el('p', 'ab-aufstieg', '⭐ Sie werden stärker!'), w.el('p', 'ab-frage', 'Was soll wachsen?'), liste);
-      w.zeigeAlles();
-    }
-    w.modus('spiel');
-    frage();
   };
 })();

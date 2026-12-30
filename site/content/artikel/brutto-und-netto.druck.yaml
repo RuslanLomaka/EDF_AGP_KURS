@@ -12,35 +12,34 @@ blatt:
     - ["Im zweiten Job ist die Lohnsteuer oft hoch.", ja]
     - ["Kirchensteuer zahlen alle Menschen in Deutschland.", nein]
   rechnen:
-    titel: "Rechnen Sie das Geld aus."
-    beispiel: {person: gesche, text: "Brutto 2.500 €, Abzüge 700 €. Netto: **1.800 €**.", leiste: ["2.500 €", "minus", "700 €", "=", "1.800 €"]}
-    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    titel: "Was ist hier los? Was hilft?"
+    beispiel: {person: gesche, text: "In der Anzeige steht: „2.800 €“. Sie fragt sofort: **brutto oder netto?**.", leiste: ["2.800 €", "mehr nicht", "=", "brutto oder netto?"]}
+    anleitung: "Suchen Sie die beste Lösung. Schreiben Sie den Buchstaben in das Kästchen."
     plaetze:
       - person: jonte
-        text: "Brutto **{}**. Netto: ____"
+        text: "{}"
         varianten:
-          - ["2.400 €, Abzüge 650 €", "1.750 €", "3.050 €", "1.850 €"]
-          - ["2.900 €, Abzüge 900 €", "2.000 €", "3.800 €", "2.100 €"]
-          - ["2.200 €, Abzüge 550 €", "1.650 €", "2.750 €", "1.750 €"]
-          - ["3.100 €, Abzüge 1.000 €", "2.100 €", "4.100 €", "2.200 €"]
-          - ["2.700 €, Abzüge 800 €", "1.900 €", "3.500 €", "2.000 €"]
+          - ["Er hat seiner Firma die Steuer-ID nicht gegeben. Jetzt fehlt sehr viel Geld.", "Steuer-ID nachreichen", "den Lohn zurückgeben", "nichts sagen und warten"]
+          - ["Sein Chef fragt im Gespräch: „Was möchten Sie verdienen?“", "Brutto-Betrag nennen", "den Lohn zurückgeben", "nichts sagen und warten"]
+          - ["Auf der Abrechnung stehen 20 Stunden. Er hat 30 gearbeitet.", "sofort in der Firma fragen", "den Lohn zurückgeben", "nichts sagen und warten"]
+          - ["Er sucht eine Wohnung und rechnet aus, welche Miete er zahlen kann.", "mit dem Netto rechnen", "den Lohn zurückgeben", "nichts sagen und warten"]
+          - ["Seine Haftpflichtversicherung kostet 5 € im Monat. Wer überweist das?", "er selbst, vom Netto", "den Lohn zurückgeben", "nichts sagen und warten"]
       - person: vroni
-        text: "Im Jahr **{}** brutto, 12 Gehälter. Im Monat: ____"
-        tipp: "Tipp: Teilen Sie durch 12."
+        text: "{}"
         varianten:
-          - ["30.000 €", "2.500 €", "3.000 €", "2.300 €"]
-          - ["36.000 €", "3.000 €", "3.600 €", "2.700 €"]
-          - ["28.800 €", "2.400 €", "2.880 €", "2.200 €"]
-          - ["33.600 €", "2.800 €", "3.360 €", "2.600 €"]
-          - ["38.400 €", "3.200 €", "3.840 €", "2.950 €"]
+          - ["Sie heiratet. Beide möchten III und V statt IV und IV.", "Antrag beim Finanzamt", "mit dem Brutto rechnen", "Klasse VI beantragen"]
+          - ["Sie hat ein Kind bekommen. Die Pflegeversicherung wird billiger.", "Firma informieren: ein Kind", "mit dem Brutto rechnen", "Klasse VI beantragen"]
+          - ["Ihre Krankenkasse nimmt mehr Zusatzbeitrag als andere.", "Krankenkasse wechseln", "mit dem Brutto rechnen", "Klasse VI beantragen"]
+          - ["Sie ist aus der Kirche ausgetreten. Welcher Abzug fällt weg?", "die Kirchensteuer", "mit dem Brutto rechnen", "Klasse VI beantragen"]
+          - ["Ihre Freundin zieht das Kind allein groß. Welche Steuerklasse passt?", "Klasse II", "mit dem Brutto rechnen", "Klasse VI beantragen"]
       - person: zoltan
-        text: "**{}** pro Stunde, 20 Stunden pro Woche. Brutto in der Woche: ____"
+        text: "{}"
         varianten:
-          - ["15 €", "300 €", "600 €", "150 €"]
-          - ["16 €", "320 €", "640 €", "160 €"]
-          - ["17 €", "340 €", "680 €", "170 €"]
-          - ["18 €", "360 €", "720 €", "180 €"]
-          - ["19 €", "380 €", "760 €", "190 €"]
+          - ["Er hat zwei Jobs. Beim zweiten zieht die Firma sehr viel Steuer ab.", "normal, das ist Klasse VI", "die Steuer bar bezahlen", "den Vertrag wegwerfen"]
+          - ["Mit zwei Jobs hat er Klasse I und VI. Was muss er nach dem Jahr machen?", "eine Steuererklärung", "die Steuer bar bezahlen", "den Vertrag wegwerfen"]
+          - ["Er ist 60 und denkt an später. Welcher Abzug bringt ihm Geld im Alter?", "die Rentenversicherung", "die Steuer bar bezahlen", "den Vertrag wegwerfen"]
+          - ["Er vergleicht: Laden A zahlt 2.400 € brutto, Laden B 2.300 € netto. Wo bleibt mehr übrig?", "bei Laden B", "die Steuer bar bezahlen", "den Vertrag wegwerfen"]
+          - ["Im Januar hat er 9 € weniger netto. Das Brutto ist gleich.", "Beiträge sind jetzt anders", "die Steuer bar bezahlen", "den Vertrag wegwerfen"]
   wahl:
     titel: "Brutto, Netto oder Abzug?"
     anleitung: "Wovon spricht die Person? Kreuzen Sie an."
@@ -99,11 +98,11 @@ raetsel:
   - ["Wer geheiratet hat, ist …", VERHEIRATET]
 test:
   abc:
-    - - ["Brutto 2.600 €, Abzüge 750 €. Wie viel ist netto?", "1.850 €", "3.350 €", "1.950 €", "2.600 minus 750."]
-      - ["Brutto 3.000 €, Abzüge 950 €. Wie viel ist netto?", "2.050 €", "3.950 €", "2.150 €", "3.000 minus 950."]
-      - ["Brutto 2.300 €, Abzüge 600 €. Wie viel ist netto?", "1.700 €", "2.900 €", "1.800 €", "2.300 minus 600."]
-      - ["Brutto 2.800 €, Abzüge 850 €. Wie viel ist netto?", "1.950 €", "3.650 €", "2.050 €", "2.800 minus 850."]
-      - ["Brutto 3.200 €, Abzüge 1.050 €. Wie viel ist netto?", "2.150 €", "4.250 €", "2.250 €", "3.200 minus 1.050."]
+    - - ["Eine Freundin sagt: „Ich bekomme 2.600 €.“ Sie zahlt noch Steuern davon. Was meint sie?", "brutto", "netto", "Trinkgeld", "Vom Brutto geht noch etwas weg."]
+      - ["Sie rechnen aus, wie viel Geld Sie im Monat ausgeben können. Welche Zahl nehmen Sie?", "das Netto", "das Brutto", "die Abzüge", "Nur das Netto kommt auf Ihr Konto."]
+      - ["Auf Ihrem Konto sind am Monatsende 1.750 €. Was ist diese Zahl?", "Ihr Netto", "Ihr Brutto", "Ihre Steuer", "Netto heißt: Das Geld kommt wirklich an."]
+      - ["Welche Zahl steht im Arbeitsvertrag?", "das Brutto", "das Netto", "die Miete", "Die Abzüge sind bei jedem Menschen anders."]
+      - ["Der neue Chef fragt nach Ihrem Wunsch beim Gehalt. Welche Zahl nennen Sie?", "brutto", "netto", "gar keine", "In Deutschland spricht man hier vom Brutto."]
     - - ["In der Anzeige steht: 27.600 € im Jahr, 12 Gehälter. Wie viel brutto ist das im Monat?", "2.300 €", "2.760 €", "2.100 €", "27.600 geteilt durch 12."]
       - ["In der Anzeige steht: 32.400 € im Jahr, 12 Gehälter. Wie viel brutto ist das im Monat?", "2.700 €", "3.240 €", "2.500 €", "32.400 geteilt durch 12."]
       - ["In der Anzeige steht: 34.800 € im Jahr, 12 Gehälter. Wie viel brutto ist das im Monat?", "2.900 €", "3.480 €", "2.700 €", "34.800 geteilt durch 12."]
@@ -151,11 +150,11 @@ test:
       - ["Braucht man für einen Minijob meistens Klasse VI?", nein, "Für Minijobs gibt es eigene Regeln."]
       - ["Sie haben im Jahr zu viel Steuern bezahlt. Können Sie Geld zurückbekommen?", ja, "Mit der Steuererklärung."]
   wort:
-    - - ["Sie verdienen 16 € pro Stunde und arbeiten 30 Stunden in der Woche. Wie viel Euro brutto sind das in der Woche?", "480", "—", "16 × 30."]
-      - ["Sie verdienen 15 € pro Stunde und arbeiten 40 Stunden in der Woche. Wie viel Euro brutto sind das in der Woche?", "600", "—", "15 × 40."]
-      - ["Sie verdienen 18 € pro Stunde und arbeiten 25 Stunden in der Woche. Wie viel Euro brutto sind das in der Woche?", "450", "—", "18 × 25."]
-      - ["Sie verdienen 17 € pro Stunde und arbeiten 10 Stunden in der Woche. Wie viel Euro brutto sind das in der Woche?", "170", "—", "17 × 10."]
-      - ["Sie verdienen 20 € pro Stunde und arbeiten 35 Stunden in der Woche. Wie viel Euro brutto sind das in der Woche?", "700", "—", "20 × 35."]
+    - - ["In der Anzeige steht: 15 €. Ein Freund sagt: „Das ist gut!“ Es fehlt ein Wort: 15 € pro …? Schreiben Sie S für Stunde, M für Monat oder J für Jahr.", "S", "s", "So viel verdient niemand im ganzen Monat."]
+      - ["In der Anzeige steht: 31.000 € brutto. Es fehlt ein Wort: pro …? Schreiben Sie S für Stunde, M für Monat oder J für Jahr.", "J", "j", "Das ist kein Betrag für einen Monat."]
+      - ["In der Anzeige steht: 2.600 € brutto, Vollzeit. Es fehlt ein Wort: pro …? Schreiben Sie S für Stunde, M für Monat oder J für Jahr.", "M", "m", "Das ist ein normaler Betrag für einen Monat."]
+      - ["In der Anzeige steht: 28.500 € brutto, Vollzeit. Es fehlt ein Wort: pro …? Schreiben Sie S für Stunde, M für Monat oder J für Jahr.", "J", "j", "Das ist kein Betrag für einen Monat."]
+      - ["In der Anzeige steht: 17,50 € brutto. Es fehlt ein Wort: pro …? Schreiben Sie S für Stunde, M für Monat oder J für Jahr.", "S", "s", "So viel verdient niemand im ganzen Monat."]
     - - ["Wie viele Steuerklassen gibt es in Deutschland?", "6", "sechs", "I bis VI."]
       - ["Wie viel Euro pro Stunde ist der Mindestlohn ab 1. Januar 2027?", "14,60", "—", "2026 waren es 13,90 €."]
       - ["Wie oft im Jahr gibt es Lohn, wenn in der Anzeige „13 Gehälter“ steht?", "13", "dreizehn", "Zwölfmal normal und einmal extra."]
@@ -171,8 +170,8 @@ test:
       - ["Welche Nummer braucht die neue Firma für die Steuer?", "Steuer-ID", "Steueridentifikationsnummer", "Sonst gilt Klasse VI."]
       - ["Wie heißt der Zettel mit Brutto, Abzügen und Netto?", "Gehaltsabrechnung", "Lohnabrechnung, Lohnzettel", "Prüfen Sie ihn jeden Monat."]
       - ["Welche Steuer geht jeden Monat von Ihrem Gehalt ab?", "Lohnsteuer", "—", "Sie geht an den Staat."]
-    - - ["Brutto 2.350 €, Netto 1.700 €. Wie viel Euro sind die Abzüge?", "650", "—", "2.350 minus 1.700."]
-      - ["Brutto 2.750 €, Netto 1.900 €. Wie viel Euro sind die Abzüge?", "850", "—", "2.750 minus 1.900."]
-      - ["Brutto 3.150 €, Netto 2.100 €. Wie viel Euro sind die Abzüge?", "1.050", "1050", "3.150 minus 2.100."]
-      - ["Brutto 2.050 €, Netto 1.550 €. Wie viel Euro sind die Abzüge?", "500", "—", "2.050 minus 1.550."]
-      - ["Brutto 2.950 €, Netto 2.000 €. Wie viel Euro sind die Abzüge?", "950", "—", "2.950 minus 2.000."]
+    - - ["Welcher Lohn ist am besten? A: 2.500 € netto. B: 2.500 € brutto. C: 2.600 € brutto.", "A", "a", "Von Brutto geht noch viel weg."]
+      - ["Welches Angebot ist echt? A: „5.000 € netto, ohne Arbeit“. B: „Lohn sofort, zahlen Sie 50 €“. C: „2.400 € brutto, Vollzeit“.", "C", "c", "A und B versprechen zu viel oder wollen Geld."]
+      - ["Was ist ein Fehler auf der Abrechnung? A: Lohnsteuer. B: Rentenversicherung. C: falsche Zahl der Stunden.", "C", "c", "Steuer und Rente sind normale Abzüge."]
+      - ["Welchen Beitrag zahlt nur die Firma? A: Unfallversicherung. B: Rentenversicherung. C: Krankenversicherung.", "A", "a", "Darum steht er nicht auf der Abrechnung."]
+      - ["Was bezahlen Sie selbst vom Netto? A: Lohnsteuer. B: die Miete. C: Rentenversicherung.", "B", "b", "Die anderen Dinge zieht die Firma ab."]

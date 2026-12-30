@@ -12,35 +12,34 @@ blatt:
     - ["Je genauer der Auftrag, desto besser die Antwort.", ja]
     - ["Was die KI sagt, stimmt immer.", nein]
   rechnen:
-    titel: "Rechnen Sie: Wie sehr irrt sich Gundula?"
-    beispiel: {person: tibor, text: "Im Brief stehen 60 Euro. Gundula sagt 90 Euro. Das sind **30 Euro** zu viel.", leiste: ["90 Euro", "– 60 Euro", "=", "30 Euro"]}
-    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    titel: "Die KI hilft, Sie entscheiden: Was tun Sie jetzt?"
+    beispiel: {person: tibor, text: "Gundula schreibt auf Englisch. Er versteht kein Wort. Er schreibt ihr: **„Auf Deutsch, bitte!“**.", leiste: ["Englisch", "neuer Auftrag", "=", "„Auf Deutsch, bitte!“"]}
+    anleitung: "Suchen Sie die beste Lösung. Schreiben Sie den Buchstaben in das Kästchen."
     plaetze:
       - person: adaeze
-        text: "Im Brief stehen 80 Euro. Gundula sagt **{}**. Das ist zu viel, und zwar um ____"
+        text: "{}"
         varianten:
-          - ["180 Euro", "100 Euro", "260 Euro", "80 Euro"]
-          - ["95 Euro", "15 Euro", "175 Euro", "25 Euro"]
-          - ["120 Euro", "40 Euro", "200 Euro", "60 Euro"]
-          - ["108 Euro", "28 Euro", "188 Euro", "38 Euro"]
-          - ["150 Euro", "70 Euro", "230 Euro", "50 Euro"]
+          - ["Im Brief stehen 80 Euro. Gundula sagt: „180 Euro!“", "dem Brief glauben", "Gundula glauben", "den Brief wegwerfen"]
+          - ["Gundula sagt: „Der Termin ist am 5. Mai.“ Stimmt das?", "Datum im Brief suchen", "Gundula glauben", "den Brief wegwerfen"]
+          - ["Gundula nennt ein Gesetz. Niemand kennt es.", "sichere Quelle suchen", "Gundula glauben", "den Brief wegwerfen"]
+          - ["Sie hat eine Kündigung bekommen. Gundula sagt: „Kein Problem.“", "Beratungsstelle fragen", "Gundula glauben", "den Brief wegwerfen"]
+          - ["Zwei KIs sagen etwas Verschiedenes zur Pause bei der Arbeit.", "in der Lektion nachlesen", "Gundula glauben", "den Brief wegwerfen"]
       - person: vasil
-        text: "Sein Brief ist vom **{}**. Er hat zwei Wochen Zeit. Der letzte Tag ist der ____"
-        tipp: "Tipp: Zwei Wochen sind 14 Tage."
+        text: "{}"
         varianten:
-          - ["4. März", "18. März", "6. März", "11. März"]
-          - ["9. Mai", "23. Mai", "11. Mai", "16. Mai"]
-          - ["12. Juni", "26. Juni", "14. Juni", "19. Juni"]
-          - ["3. April", "17. April", "5. April", "10. April"]
-          - ["8. Juli", "22. Juli", "10. Juli", "15. Juli"]
+          - ["Er möchte einen Brief vom Amt schnell fotografieren und hochladen.", "nur wichtige Sätze abtippen", "ganzen Brief hochladen", "echten Namen eintippen"]
+          - ["In dem Satz für die KI steht seine Kundennummer.", "Nummer weglassen", "ganzen Brief hochladen", "echten Namen eintippen"]
+          - ["Unter der E-Mail muss am Ende ein Name stehen.", "„[Name]“ schreiben", "ganzen Brief hochladen", "echten Namen eintippen"]
+          - ["Er verschiebt einen Arzttermin. Die KI fragt: „Welche Krankheit haben Sie?“", "Krankheit nicht nennen", "ganzen Brief hochladen", "echten Namen eintippen"]
+          - ["Er übt ein Vorstellungsgespräch. Die KI fragt nach seinem Leben.", "etwas erfinden", "ganzen Brief hochladen", "echten Namen eintippen"]
       - person: filippa
-        text: "Sie möchte höchstens 5 Sätze. Gundula schreibt **{}**. Zu viel sind ____"
+        text: "{}"
         varianten:
-          - ["12 Sätze", "7 Sätze", "17 Sätze", "5 Sätze"]
-          - ["16 Sätze", "11 Sätze", "21 Sätze", "5 Sätze"]
-          - ["9 Sätze", "4 Sätze", "14 Sätze", "5 Sätze"]
-          - ["14 Sätze", "9 Sätze", "19 Sätze", "5 Sätze"]
-          - ["11 Sätze", "6 Sätze", "16 Sätze", "5 Sätze"]
+          - ["Die Antwort ist zwei Seiten lang.", "„Höchstens 5 Sätze!“", "die Antwort sofort abschicken", "Passwort eintippen"]
+          - ["Die Antwort hat viele schwere Wörter.", "„In einfachem Deutsch!“", "die Antwort sofort abschicken", "Passwort eintippen"]
+          - ["Sie möchte Punkte zum Abhaken und bekommt einen langen Text.", "„Als Liste, bitte!“", "die Antwort sofort abschicken", "Passwort eintippen"]
+          - ["Die E-Mail an den Vermieter klingt böse.", "„Freundlicher, bitte!“", "die Antwort sofort abschicken", "Passwort eintippen"]
+          - ["Sie möchte Deutsch lernen, aber die KI schreibt alles für sie.", "zuerst selbst schreiben", "die Antwort sofort abschicken", "Passwort eintippen"]
   wahl:
     titel: "Der schwarze Stift"
     anleitung: "Der Brief soll zu Gundula. Was machen Sie mit dieser Stelle? Kreuzen Sie an."
@@ -160,11 +159,11 @@ test:
       - ["Kann die KI eine strenge Chefin spielen?", ja, "Geben Sie ihr diese Rolle."]
       - ["Ist eine KI-Antwort ein Ersatz für eine Rechtsberatung?", nein, "Bei wichtigen Fragen hilft ein Mensch."]
   wort:
-    - - ["Im Brief stehen 65 Euro, die KI sagt 95 Euro. Um wie viel Euro irrt sie sich?", "30", "30 Euro", "95 – 65."]
-      - ["Im Brief stehen 140 Euro, die KI sagt 190 Euro. Um wie viel Euro irrt sie sich?", "50", "50 Euro", "190 – 140."]
-      - ["Im Brief stehen 72 Euro, die KI sagt 92 Euro. Um wie viel Euro irrt sie sich?", "20", "20 Euro", "92 – 72."]
-      - ["Im Brief stehen 210 Euro, die KI sagt 250 Euro. Um wie viel Euro irrt sie sich?", "40", "40 Euro", "250 – 210."]
-      - ["Im Brief stehen 35 Euro, die KI sagt 95 Euro. Um wie viel Euro irrt sie sich?", "60", "60 Euro", "95 – 35."]
+    - - ["Brief: „Zahlen Sie 65 Euro bis zum 3. Mai.“ KI: „Sie zahlen 95 Euro bis zum 3. Mai.“ Welche Zahl ist falsch?", "95", "95 Euro", "Im Brief stehen 65 Euro."]
+      - ["Brief: „Montag um 9 Uhr in Zimmer 12.“ KI: „Dienstag um 9 Uhr in Zimmer 12.“ Welches Wort ist falsch?", "Dienstag", "der Dienstag", "Im Brief steht Montag."]
+      - ["Brief: „Bringen Sie Ihren Ausweis mit.“ KI: „Bringen Sie Ihren Führerschein mit.“ Welches Wort ist falsch?", "Führerschein", "der Führerschein", "Im Brief steht Ausweis."]
+      - ["Brief: „Wir reparieren die Heizung im Keller.“ KI: „Man repariert die Heizung im Bad.“ Welches Wort ist falsch?", "Bad", "im Bad", "Im Brief steht Keller."]
+      - ["Brief: „Antworten Sie bis zum 14. Juni.“ KI: „Sie haben Zeit bis zum 14. Juli.“ Welches Wort ist falsch?", "Juli", "14. Juli", "Im Brief steht Juni."]
     - - ["Brief vom 6. Juni: „in zwei Wochen“. Am wievielten Juni ist der letzte Tag?", "20", "20. Juni", "6 + 14."]
       - ["Brief vom 2. Mai: „in zwei Wochen“. Am wievielten Mai ist der letzte Tag?", "16", "16. Mai", "2 + 14."]
       - ["Brief vom 11. Oktober: „in zwei Wochen“. Am wievielten Oktober ist der letzte Tag?", "25", "25. Oktober", "11 + 14."]
@@ -175,13 +174,13 @@ test:
       - ["„In 4 Sätzen.“ Welcher Buchstabe aus R-Z-F-L ist das?", "L", "Länge", "Wie lang?"]
       - ["„Hilf mir, den Vermieter um eine Reparatur zu bitten.“ Welcher Buchstabe aus R-Z-F-L ist das?", "Z", "Ziel", "Was soll herauskommen?"]
       - ["„Du bist mein Fahrlehrer.“ Welcher Buchstabe aus R-Z-F-L ist das?", "R", "Rolle", "Wer soll die KI sein?"]
-    - - ["Die KI schreibt 10 Sätze, Sie wollten 6. Wie viele sind zu viel?", "4", "4 Sätze", "10 – 6."]
-      - ["Die KI schreibt 13 Sätze, Sie wollten 5. Wie viele sind zu viel?", "8", "8 Sätze", "13 – 5."]
-      - ["Die KI schreibt 9 Sätze, Sie wollten 4. Wie viele sind zu viel?", "5", "5 Sätze", "9 – 4."]
-      - ["Die KI schreibt 15 Sätze, Sie wollten 6. Wie viele sind zu viel?", "9", "9 Sätze", "15 – 6."]
-      - ["Die KI schreibt 10 Sätze, Sie wollten 3. Wie viele sind zu viel?", "7", "7 Sätze", "10 – 3."]
-    - - ["Im Brief: „Termin um 10:30 Uhr, bitte 10 Minuten früher.“ Um wie viel Uhr sind Sie da?", "10:20", "10.20 Uhr", "10:30 – 10 Minuten."]
-      - ["Im Brief: „Termin um 9:00 Uhr, bitte 15 Minuten früher.“ Um wie viel Uhr sind Sie da?", "8:45", "8.45 Uhr", "9:00 – 15 Minuten."]
-      - ["Im Brief: „Termin um 13:00 Uhr, bitte 10 Minuten früher.“ Um wie viel Uhr sind Sie da?", "12:50", "12.50 Uhr", "13:00 – 10 Minuten."]
-      - ["Im Brief: „Termin um 11:15 Uhr, bitte 10 Minuten früher.“ Um wie viel Uhr sind Sie da?", "11:05", "11.05 Uhr", "11:15 – 10 Minuten."]
-      - ["Im Brief: „Termin um 14:00 Uhr, bitte 20 Minuten früher.“ Um wie viel Uhr sind Sie da?", "13:40", "13.40 Uhr", "14:00 – 20 Minuten."]
+    - - ["„Sehr geehrter Herr Öztürk, am Freitag gibt es kein Wasser.“ Welches Wort darf nicht in die KI?", "Öztürk", "Herr Öztürk", "Der Name ist privat."]
+      - ["„Kundennummer 8812: Bitte antworten Sie bis Freitag.“ Welche Zahl darf nicht in die KI?", "8812", "Kundennummer 8812", "Die Nummer gehört zu einer Person."]
+      - ["„Liebe Frau Lindqvist, der Aufzug ist kaputt.“ Welches Wort darf nicht in die KI?", "Lindqvist", "Frau Lindqvist", "Der Name ist privat."]
+      - ["„Am Montag kommt ein Handwerker in die Rosengasse 4.“ Welches Wort darf nicht in die KI?", "Rosengasse", "Rosengasse 4", "Die Adresse ist privat."]
+      - ["„Aktenzeichen 77-B: Ihr Antrag ist da.“ Welche Nummer darf nicht in die KI?", "77-B", "Aktenzeichen 77-B", "Die Nummer gehört zu einer Person."]
+    - - ["Sie schreiben Ihrer Chefin. A: „Komme später.“ B: „Entschuldigung, ich komme heute 10 Minuten später.“ Welche Version schicken Sie?", "B", "Version B", "Sie ist freundlich und genau."]
+      - ["Sie sagen einen Arzttermin ab. A: „Ich kann am Montag leider nicht kommen.“ B: „Montag geht nicht!!!“ Welche Version schicken Sie?", "A", "Version A", "Sie ist freundlich und klar."]
+      - ["Sie fragen den Vermieter. A: „Heizung kaputt!“ B: „Hey, was ist los?“ C: „Meine Heizung ist kalt. Können Sie bitte helfen?“ Welche Version schicken Sie?", "C", "Version C", "Sie ist freundlich und genau."]
+      - ["Sie fragen im Amt nach. A: „Können Sie mir bitte sagen, welche Papiere fehlen?“ B: „Warum dauert das so lange?“ Welche Version schicken Sie?", "A", "Version A", "Sie ist freundlich und genau."]
+      - ["Sie bitten um Urlaub. A: „Ich bin im August weg.“ B: „Darf ich vom 3. bis 7. August Urlaub nehmen?“ Welche Version schicken Sie?", "B", "Version B", "Sie fragt höflich und nennt die Tage."]

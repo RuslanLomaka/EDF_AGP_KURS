@@ -12,34 +12,34 @@ blatt:
     - ["Eine E-Mail-Bewerbung schickt man am besten als PDF.", ja]
     - ["Am Kurs-PC tippt man die echte Adresse ein.", nein]
   rechnen:
-    titel: "Rechnen Sie: Wie viel Zeit sparen Serienbriefe?"
-    beispiel: {person: kofi, text: "Er schreibt 3 Briefe. Jeder dauert 20 Minuten. Das sind **60 Minuten**.", leiste: ["3 Briefe", "mal 20 Minuten", "=", "60 Minuten"]}
-    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    titel: "Etwas stimmt noch nicht: Was hilft?"
+    beispiel: {person: kofi, text: "Zwischen zwei Firmen ist eine leere Zeile. Er muss **die Zeile löschen**.", leiste: ["leere Zeile", "ein Fehler", "=", "die Zeile löschen"]}
+    anleitung: "Suchen Sie die beste Lösung. Schreiben Sie den Buchstaben in das Kästchen."
     plaetze:
       - person: valentin
-        text: "Er schreibt **{}** einzeln. Jeder dauert 30 Minuten. Das sind ____"
+        text: "{}"
         varianten:
-          - ["10 Briefe", "300 Minuten", "40 Minuten", "330 Minuten"]
-          - ["8 Briefe", "240 Minuten", "38 Minuten", "210 Minuten"]
-          - ["6 Briefe", "180 Minuten", "36 Minuten", "150 Minuten"]
-          - ["5 Briefe", "150 Minuten", "35 Minuten", "120 Minuten"]
-          - ["9 Briefe", "270 Minuten", "39 Minuten", "290 Minuten"]
+          - ["Im Brief steht die Postleitzahl 1067. Richtig ist 01067.", "PLZ als Text speichern", "Zellen verbinden", "Excel-Liste löschen"]
+          - ["In der Anzeige steht kein Name. Was macht er mit Anrede und Nachname in Excel?", "Felder leer lassen", "Zellen verbinden", "Excel-Liste löschen"]
+          - ["Er möchte in seiner langen Liste nur die offenen Bewerbungen sehen.", "Liste filtern", "Zellen verbinden", "Excel-Liste löschen"]
+          - ["Zwei Firmen stehen in derselben Zeile. Word macht daraus nur einen Brief.", "eine Zeile pro Firma", "Zellen verbinden", "Excel-Liste löschen"]
+          - ["Seine neue Liste beginnt sofort mit der ersten Firma. Word weiß nicht, was wo steht.", "Überschriften in Zeile 1", "Zellen verbinden", "Excel-Liste löschen"]
       - person: ferhat
-        text: "Seine Liste hat **{}** und oben eine Zeile mit Überschriften. So viele Briefe macht Word: ____"
+        text: "{}"
         varianten:
-          - ["insgesamt 13 Zeilen", "12 Briefe", "13 Briefe", "14 Briefe"]
-          - ["insgesamt 25 Zeilen", "24 Briefe", "25 Briefe", "26 Briefe"]
-          - ["insgesamt 19 Zeilen", "18 Briefe", "19 Briefe", "20 Briefe"]
-          - ["insgesamt 31 Zeilen", "30 Briefe", "31 Briefe", "32 Briefe"]
-          - ["insgesamt 17 Zeilen", "16 Briefe", "17 Briefe", "15 Briefe"]
+          - ["In allen Briefen steht noch „[Stelle]“. Dort soll der Beruf aus Excel stehen.", "Seriendruckfeld einfügen", "jeden Brief neu tippen", "Dateien umbenennen"]
+          - ["Er möchte wissen, wie jeder Brief am Ende aussieht.", "Vorschau öffnen", "jeden Brief neu tippen", "Dateien umbenennen"]
+          - ["Die Vorschau ist grau. Word kennt seine Excel-Liste noch nicht.", "Empfänger auswählen", "jeden Brief neu tippen", "Dateien umbenennen"]
+          - ["Alle Briefe sind schon weg. Jetzt ist eine neue Firma dazugekommen.", "nur einen Brief erstellen", "jeden Brief neu tippen", "Dateien umbenennen"]
+          - ["Unter jedem Brief steht noch „[Ihr Vorname Nachname]“.", "eigenen Namen eintippen", "jeden Brief neu tippen", "Dateien umbenennen"]
       - person: zofia
-        text: "Die Maschine druckt **{}**. Für jeden schreibt sie 3 eigene Sätze. Das sind ____"
+        text: "{}"
         varianten:
-          - ["7 Briefe", "21 Sätze", "10 Sätze", "24 Sätze"]
-          - ["12 Briefe", "36 Sätze", "15 Sätze", "33 Sätze"]
-          - ["9 Briefe", "27 Sätze", "12 Sätze", "30 Sätze"]
-          - ["15 Briefe", "45 Sätze", "18 Sätze", "48 Sätze"]
-          - ["11 Briefe", "33 Sätze", "14 Sätze", "36 Sätze"]
+          - ["Sie schickt allen Firmen dieselben Sätze. Keine Firma interessiert sich.", "eigene Sätze schreiben", "Foto vom Brief schicken", "Text kleiner machen"]
+          - ["Der Brief ist fertig. Die Firma möchte ihn per E-Mail.", "als PDF speichern", "Foto vom Brief schicken", "Text kleiner machen"]
+          - ["Sie übt am Kurs-PC. Der Brief braucht einen Namen und eine Adresse.", "Beispieldaten nehmen", "Foto vom Brief schicken", "Text kleiner machen"]
+          - ["Der Kurs ist zu Ende. Ihre Briefe liegen auf dem Kurs-PC.", "auf den USB-Stick, dann löschen", "Foto vom Brief schicken", "Text kleiner machen"]
+          - ["Sie hat die ZIP-Datei mit den Übungsdateien geladen und möchte anfangen.", "zuerst entpacken", "Foto vom Brief schicken", "Text kleiner machen"]
   wahl:
     titel: "Wo steht das?"
     anleitung: "Was macht man wo? Kreuzen Sie an."
@@ -156,16 +156,16 @@ test:
       - ["Kann man die fertigen Briefe noch ändern?", ja, "Es ist ein normales Dokument."]
       - ["Hat man immer einen Anspruch auf Geld für Bewerbungsfotos?", nein, "Das Amt kann zahlen, es muss nicht."]
   wort:
-    - - ["Eine Liste hat 11 Zeilen. Die erste Zeile hat Überschriften. Wie viele Briefe macht Word?", "10", "10 Briefe", "11 – 1."]
-      - ["Eine Liste hat 23 Zeilen. Die erste Zeile hat Überschriften. Wie viele Briefe macht Word?", "22", "22 Briefe", "23 – 1."]
-      - ["Eine Liste hat 41 Zeilen. Die erste Zeile hat Überschriften. Wie viele Briefe macht Word?", "40", "40 Briefe", "41 – 1."]
-      - ["Eine Liste hat 16 Zeilen. Die erste Zeile hat Überschriften. Wie viele Briefe macht Word?", "15", "15 Briefe", "16 – 1."]
-      - ["Eine Liste hat 28 Zeilen. Die erste Zeile hat Überschriften. Wie viele Briefe macht Word?", "27", "27 Briefe", "28 – 1."]
-    - - ["Ein Brief kostet 1 Euro Porto. Sie schicken 14 Briefe mit der Post und 6 per E-Mail. Wie viel Euro Porto zahlen Sie?", "14", "14 Euro", "E-Mails kosten kein Porto."]
-      - ["Ein Brief kostet 1 Euro Porto. Sie schicken 9 Briefe mit der Post und 5 per E-Mail. Wie viel Euro Porto zahlen Sie?", "9", "9 Euro", "E-Mails kosten kein Porto."]
-      - ["Ein Brief kostet 1 Euro Porto. Sie schicken 17 Briefe mit der Post und 3 per E-Mail. Wie viel Euro Porto zahlen Sie?", "17", "17 Euro", "E-Mails kosten kein Porto."]
-      - ["Ein Brief kostet 1 Euro Porto. Sie schicken 12 Briefe mit der Post und 8 per E-Mail. Wie viel Euro Porto zahlen Sie?", "12", "12 Euro", "E-Mails kosten kein Porto."]
-      - ["Ein Brief kostet 1 Euro Porto. Sie schicken 25 Briefe mit der Post und 5 per E-Mail. Wie viel Euro Porto zahlen Sie?", "25", "25 Euro", "E-Mails kosten kein Porto."]
+    - - ["In der Anschrift fehlt die Stadt. Welche Spalte in Excel ist leer?", "Ort", "der Ort, Stadt", "Word holt die Stadt aus dieser Spalte."]
+      - ["Im Brief fehlt der Name der Straße. Welche Spalte in Excel ist leer?", "Strasse", "Straße, die Straße", "Word holt sie aus dieser Spalte."]
+      - ["Der Nachname steht in Excel. Im Brief steht trotzdem „Sehr geehrte Damen und Herren“. Welche Spalte ist leer?", "Anrede", "die Anrede", "Ohne „Frau“ oder „Herr“ geht es nicht."]
+      - ["In der Anschrift fehlt die Zahl vor der Stadt. Welche Spalte in Excel ist leer?", "PLZ", "Postleitzahl", "Word holt sie aus dieser Spalte."]
+      - ["Ihre Liste zeigt nicht, wer schon Nein gesagt hat. Welche Spalte haben Sie vergessen?", "Status", "der Status", "Dort steht „offen“ oder „Absage“."]
+    - - ["Sie ziehen um. Wo ändern Sie Ihre Adresse? Schreiben Sie E für Excel oder W für Word.", "W", "w", "Ihre Adresse steht in jedem Brief gleich."]
+      - ["Eine Firma hat eine neue Straße. Wo ändern Sie das? Schreiben Sie E für Excel oder W für Word.", "E", "e", "Alles über die Firmen steht in Excel."]
+      - ["Eine neue Stelle kommt dazu. Wo schreiben Sie sie zuerst auf? E für Excel oder W für Word.", "E", "e", "Eine Zeile pro Firma."]
+      - ["Der Gruß am Ende soll freundlicher sein. Wo ändern Sie das? E für Excel oder W für Word.", "W", "w", "Der Gruß ist in jedem Brief gleich."]
+      - ["Der Name einer Chefin ist falsch geschrieben. Wo ändern Sie ihn? E für Excel oder W für Word.", "E", "e", "Alles über die Firmen steht in Excel."]
     - - ["Ergänzen Sie: „Sehr geehrte … Klein“ (Sie heißt Marie Klein.)", "Frau", "—", "Marie ist eine Frau."]
       - ["Ergänzen Sie: „Sehr geehrter … Yilmaz“ (Er heißt Can Yilmaz.)", "Herr", "—", "Can Yilmaz ist ein Mann."]
       - ["Ergänzen Sie das Ende vom Brief: „Mit freundlichen …“", "Grüßen", "Gruessen", "So endet fast jeder Brief."]
@@ -176,8 +176,8 @@ test:
       - ["Man macht die Taste zweimal schnell: Klick, Klick. Wie heißt das?", "Doppelklick", "der Doppelklick", "So öffnet man eine Datei."]
       - ["Eine Datei mit vielen Dateien darin heißt … (3 Buchstaben)", "ZIP", "ZIP-Datei", "Man muss sie entpacken."]
       - ["Ein kleiner Stick für Dateien. Welche 3 Buchstaben stehen vor „-Stick“?", "USB", "USB-Stick", "Man steckt ihn in den PC."]
-    - - ["Sie schreiben für 8 Firmen je 3 eigene Sätze. Wie viele Sätze sind das?", "24", "24 Sätze", "8 mal 3."]
-      - ["Sie schreiben für 10 Firmen je 2 eigene Sätze. Wie viele Sätze sind das?", "20", "20 Sätze", "10 mal 2."]
-      - ["Sie schreiben für 6 Firmen je 3 eigene Sätze. Wie viele Sätze sind das?", "18", "18 Sätze", "6 mal 3."]
-      - ["Sie schreiben für 13 Firmen je 2 eigene Sätze. Wie viele Sätze sind das?", "26", "26 Sätze", "13 mal 2."]
-      - ["Sie schreiben für 10 Firmen je 3 eigene Sätze. Wie viele Sätze sind das?", "30", "30 Sätze", "10 mal 3."]
+    - - ["A: „Ich bin sehr motiviert.“ B: „Ihr Café röstet selbst, das möchte ich lernen.“ Welcher Satz passt nur zu einer Firma?", "B", "b", "Er nennt etwas über diese Firma."]
+      - ["A: „Sie reparieren alte Räder, das ist mein Hobby.“ B: „Ich bin pünktlich.“ Welcher Satz passt nur zu einer Firma?", "A", "a", "Er nennt etwas über diese Firma."]
+      - ["A: „Ich arbeite gern im Team.“ B: „Ich suche eine neue Aufgabe.“ C: „In Ihrem Hotel war ich schon Gast.“ Welcher Satz passt nur zu einer Firma?", "C", "Satz C", "Er nennt etwas über diese Firma."]
+      - ["A: „Ihr Laden ist bei mir um die Ecke, ich kaufe dort ein.“ B: „Ich lerne schnell.“ Welcher Satz passt nur zu einer Firma?", "A", "a", "Er nennt etwas über diese Firma."]
+      - ["A: „Ich habe viel Erfahrung.“ B: „Ich kenne Ihre Busse, ich fahre jeden Tag mit.“ Welcher Satz passt nur zu einer Firma?", "B", "b", "Er nennt etwas über diese Firma."]

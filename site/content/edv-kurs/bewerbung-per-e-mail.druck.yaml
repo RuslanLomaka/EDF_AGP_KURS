@@ -12,35 +12,34 @@ blatt:
     - ["Jeder bekommt auch einmal eine Absage.", ja]
     - ["Auf eine Einladung antwortet man nach zwei Wochen.", nein]
   rechnen:
-    titel: "Rechnen Sie: Ist der Anhang zu groß?"
-    beispiel: {person: priya, text: "Brief 1 MB und Lebenslauf 2 MB. Das PDF hat zusammen **3 MB**.", leiste: ["1 MB", "+ 2 MB", "=", "3 MB"]}
-    anleitung: "Mehr als 5 MB sind zu viel. Suchen Sie Ihr Ergebnis und schreiben Sie den Buchstaben in das Kästchen."
+    titel: "Was macht die Bewerbung besser?"
+    beispiel: {person: priya, text: "Sie hat alles geschrieben, aber noch nicht gelesen. Jetzt muss sie **alles prüfen**.", leiste: ["fertig?", "noch nicht", "=", "alles prüfen"]}
+    anleitung: "Suchen Sie die beste Lösung. Schreiben Sie den Buchstaben in das Kästchen."
     plaetze:
       - person: enzo
-        text: "Sein PDF: Brief 1 MB, Lebenslauf 1 MB, Zeugnisse **{}**. Zusammen: ____"
+        text: "{}"
         varianten:
-          - ["2 MB", "4 MB", "3 MB", "5 MB"]
-          - ["6 MB", "8 MB", "7 MB", "9 MB"]
-          - ["5 MB", "7 MB", "6 MB", "8 MB"]
-          - ["8 MB", "10 MB", "9 MB", "11 MB"]
-          - ["10 MB", "12 MB", "11 MB", "13 MB"]
+          - ["Sein Betreff ist: „Hallo“. Er bewirbt sich als Koch, Nummer 220.", "Stelle in den Betreff", "Drive-Link schicken", "Foto vom Ausweis anhängen"]
+          - ["Er schreibt: „Mein PDF ist dabei.“ Aber in der E-Mail ist keine Datei.", "Datei anhängen", "Drive-Link schicken", "Foto vom Ausweis anhängen"]
+          - ["Seine Datei heißt „scan_0034.pdf“.", "Datei umbenennen", "Drive-Link schicken", "Foto vom Ausweis anhängen"]
+          - ["Seine Zeugnisse sind große Fotos. Das PDF hat 18 MB.", "Datei kleiner machen", "Drive-Link schicken", "Foto vom Ausweis anhängen"]
+          - ["In der Anzeige steht: „Bitte nur über unser Online-Formular“.", "Formular ausfüllen", "Drive-Link schicken", "Foto vom Ausweis anhängen"]
       - person: weber
-        text: "Bei ihr kommen **{}** am Tag an. Wie viele E-Mails sind das in 5 Tagen? ____"
+        text: "{}"
         varianten:
-          - ["20 E-Mails", "100 E-Mails", "25 E-Mails", "120 E-Mails"]
-          - ["30 E-Mails", "150 E-Mails", "35 E-Mails", "180 E-Mails"]
-          - ["12 E-Mails", "60 E-Mails", "17 E-Mails", "72 E-Mails"]
-          - ["40 E-Mails", "200 E-Mails", "45 E-Mails", "240 E-Mails"]
-          - ["16 E-Mails", "80 E-Mails", "21 E-Mails", "96 E-Mails"]
+          - ["Sie bekommt nur einen Link zu einer Datei. Links von Fremden öffnet sie nicht. Was ist besser?", "Büroklammer benutzen", "Word-Datei schicken", "allen Firmen Cc schicken"]
+          - ["Ihr Name steht in der Anzeige. Eine Bewerbung beginnt mit „Hallo ihr da!“ Was ist besser?", "Anrede mit Namen", "Word-Datei schicken", "allen Firmen Cc schicken"]
+          - ["Sie liest eine Bewerbung von „partymaus77“. Was ist besser?", "Adresse mit echtem Namen", "Word-Datei schicken", "allen Firmen Cc schicken"]
+          - ["Sie möchte einen Bewerber anrufen, aber sie findet nichts dazu. Was fehlt?", "Telefonnummer", "Word-Datei schicken", "allen Firmen Cc schicken"]
+          - ["Sie öffnet einen Lebenslauf. Auf ihrem Computer ist die Schrift ganz durcheinander. Was ist besser?", "als PDF schicken", "Word-Datei schicken", "allen Firmen Cc schicken"]
       - person: rahimi
-        text: "Er schickt eine Bewerbung am **{}**. Nach zwei Wochen fragt er nach. Am ____"
-        tipp: "Tipp: Zwei Wochen sind 14 Tage."
+        text: "{}"
         varianten:
-          - ["1. März", "15. März", "8. März", "16. März"]
-          - ["3. März", "17. März", "10. März", "13. März"]
-          - ["5. März", "19. März", "12. März", "25. März"]
-          - ["9. März", "23. März", "18. März", "21. März"]
-          - ["12. März", "26. März", "22. März", "24. März"]
+          - ["Seit drei Wochen kommt keine Antwort. Eine Frist gibt es nicht.", "einmal freundlich nachfragen", "jeden Tag anrufen", "nicht mehr antworten"]
+          - ["Er ist am Dienstag eingeladen. An dem Tag hat er eine Prüfung.", "um anderen Termin bitten", "jeden Tag anrufen", "nicht mehr antworten"]
+          - ["Er ist am Montag um 9 Uhr eingeladen. Das passt ihm gut.", "heute noch zusagen", "jeden Tag anrufen", "nicht mehr antworten"]
+          - ["Eine Firma sagt am Telefon: „Wir haben Ihnen geschrieben.“ Im Posteingang ist nichts.", "in den Spam-Ordner schauen", "jeden Tag anrufen", "nicht mehr antworten"]
+          - ["Er bekommt eine Absage und ist traurig. Er hat noch drei andere Anzeigen.", "nächste Bewerbung schicken", "jeden Tag anrufen", "nicht mehr antworten"]
   wahl:
     titel: "In welches Feld gehört das?"
     anleitung: "Schreiben Sie mit an der E-Mail. Kreuzen Sie an."
@@ -158,26 +157,26 @@ test:
       - ["Sagt eine Absage, dass man ein schlechter Mensch ist?", nein, "Fast alle bekommen Absagen."]
       - ["Sagt man auch danke, wenn man den Termin verschieben muss?", ja, "Das ist höflich."]
   wort:
-    - - ["Brief 1 MB, Lebenslauf 1 MB, Zeugnisse 3 MB. Wie viel MB hat das PDF?", "5", "5 MB", "1 + 1 + 3."]
-      - ["Brief 1 MB, Lebenslauf 2 MB, Zeugnisse 6 MB. Wie viel MB hat das PDF?", "9", "9 MB", "1 + 2 + 6."]
-      - ["Brief 1 MB, Lebenslauf 1 MB, Zeugnisse 1 MB. Wie viel MB hat das PDF?", "3", "3 MB", "1 + 1 + 1."]
-      - ["Brief 2 MB, Lebenslauf 2 MB, Zeugnisse 7 MB. Wie viel MB hat das PDF?", "11", "11 MB", "2 + 2 + 7."]
-      - ["Brief 1 MB, Lebenslauf 1 MB, Zeugnisse 4 MB. Wie viel MB hat das PDF?", "6", "6 MB", "1 + 1 + 4."]
+    - - ["Die Firma kann Ihre Datei nicht öffnen. Sie heißt „lebenslauf.docx“. Welches Format ist besser?", "PDF", "als PDF, pdf", "Ein PDF sieht auf jedem Computer gleich aus."]
+      - ["Sie schreiben an: jobs-firma-blau.example. Die E-Mail kommt zurück. Welches Zeichen fehlt?", "@", "at", "Es steht in jeder E-Mail-Adresse."]
+      - ["Unter der E-Mail von Rami Haddad steht nur „Rami“. Was fehlt?", "Nachname", "der Nachname, Haddad, Familienname", "Man schreibt den ganzen Namen."]
+      - ["Am Ende steht: „Tschüssi!“ Besser ist: Mit freundlichen …", "Grüßen", "Mit freundlichen Grüßen", "So endet ein höflicher Brief."]
+      - ["Ihr Anhang hat 40 MB. Ist er für eine Bewerbung zu groß, zu klein oder richtig?", "zu groß", "groß", "Gut sind höchstens 5 MB."]
     - - ["Bewerbung am 2. Mai. Zwei Wochen später fragen Sie nach. Am wievielten Mai?", "16", "16. Mai", "2 + 14."]
       - ["Bewerbung am 6. Mai. Zwei Wochen später fragen Sie nach. Am wievielten Mai?", "20", "20. Mai", "6 + 14."]
       - ["Bewerbung am 10. Mai. Zwei Wochen später fragen Sie nach. Am wievielten Mai?", "24", "24. Mai", "10 + 14."]
       - ["Bewerbung am 4. Mai. Zwei Wochen später fragen Sie nach. Am wievielten Mai?", "18", "18. Mai", "4 + 14."]
       - ["Bewerbung am 13. Mai. Zwei Wochen später fragen Sie nach. Am wievielten Mai?", "27", "27. Mai", "13 + 14."]
-    - - ["Sie schicken am Montag 3 Bewerbungen und am Dienstag 4. Zwei Firmen sagen Nein. Wie viele sind noch offen?", "5", "5 Bewerbungen", "3 + 4 – 2."]
-      - ["Sie schicken am Montag 6 Bewerbungen und am Dienstag 5. Drei Firmen sagen Nein. Wie viele sind noch offen?", "8", "8 Bewerbungen", "6 + 5 – 3."]
-      - ["Sie schicken am Montag 9 Bewerbungen und am Dienstag 7. Vier Firmen sagen Nein. Wie viele sind noch offen?", "12", "12 Bewerbungen", "9 + 7 – 4."]
-      - ["Sie schicken am Montag 5 Bewerbungen und am Dienstag 5. Eine Firma sagt Nein. Wie viele sind noch offen?", "9", "9 Bewerbungen", "5 + 5 – 1."]
-      - ["Sie schicken am Montag 8 Bewerbungen und am Dienstag 7. Zwei Firmen sagen Nein. Wie viele sind noch offen?", "13", "13 Bewerbungen", "8 + 7 – 2."]
+    - - ["Eine Kopie geht an Sie selbst, und die Firma soll es nicht sehen. Welches Feld: Cc oder Bcc?", "Bcc", "BCC", "Bei Cc sehen alle die Adressen."]
+      - ["Eine Kollegin bekommt eine Kopie, und alle dürfen es sehen. Welches Feld: Cc oder Bcc?", "Cc", "CC", "Bei Bcc sieht man die Adresse nicht."]
+      - ["Zehn Freunde bekommen eine Einladung. Niemand soll die Adressen der anderen sehen. Welches Feld: Cc oder Bcc?", "Bcc", "BCC", "Bei Cc sehen alle die Adressen."]
+      - ["Die E-Mail ist weg, und Sie sehen einen Fehler. Welches Wort klicken Sie schnell unten links?", "Rückgängig", "rückgängig machen", "Es steht dort nur kurz."]
+      - ["Der Chef bekommt eine Kopie, und der Kunde soll das wissen. Welches Feld: Cc oder Bcc?", "Cc", "CC", "Bei Cc sehen alle, wer die Kopie bekommt."]
     - - ["Wie heißt der Knopf, wenn die E-Mail fertig ist und weg soll?", "Senden", "Absenden", "Vorher prüft man alles."]
       - ["Wie heißt das Feld für die Adresse der Firma? (2 Buchstaben)", "An", "—", "Dort steht, wer die E-Mail bekommt."]
       - ["Welches kleine Ding aus Metall ist das Zeichen für „Datei anhängen“?", "Büroklammer", "die Büroklammer, Klammer", "Im Büro hält es Papier zusammen."]
       - ["Wie heißt das Programm für E-Mails von Google?", "Gmail", "Google Mail", "Man findet es unter mail.google.com."]
-      - ["Wie nennt man E-Mails, die niemand bestellt hat, oft mit Betrug? (4 Buchstaben)", "Spam", "der Spam", "Dafür gibt es einen eigenen Ordner."]
+      - ["In welchem Ordner liegen Dateien, die Sie aus dem Internet geholt haben?", "Downloads", "Download", "Von dort hängt man sie an."]
     - - ["Ein Fehler beim Schreiben am Computer: Tipp… (Ergänzen Sie.)", "fehler", "Tippfehler", "Kopieren hilft dagegen."]
       - ["Man schreibt eine E-Mail zurück. Man … (Verb mit A)", "antwortet", "antworten", "Bei Einladungen am selben Tag."]
       - ["Man nimmt eine Datei aus dem Internet auf den eigenen Computer. Man … (Verb)", "lädt herunter", "herunterladen, lädt sie herunter, downloaden", "Sie liegt dann im Ordner Downloads."]

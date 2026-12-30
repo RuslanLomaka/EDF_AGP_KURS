@@ -3,11 +3,12 @@
 // down the street, and the page explains every station. The content is checked in build.py; the rules are tested in laufzettel.test.js.
 (function () {
   'use strict';
+  const Aufgabe = typeof module !== 'undefined' ? require('./abenteuer-aufgabe.js') : window.abenteuerAufgabe;
   const STATIONEN = ['auslaenderbehoerde', 'foerderung', 'handwerksrolle', 'erlaubnis', 'gewerbeamt', 'finanzamt'];
   /** Stations ticked although nobody needs them, and stations forgotten. */
   const vergleich = (braucht, wahl) => ({ zuviel: STATIONEN.filter(x => wahl.includes(x) && !braucht.includes(x)), fehlt: STATIONEN.filter(x => braucht.includes(x) && !wahl.includes(x)) });
   /** One wrong station may happen, with more than three it was guessing. */
-  const punkte = fehler => (fehler <= 1 ? 2 : fehler <= 3 ? 1 : 0);
+  const { punkte } = Aufgabe;
   if (typeof module !== 'undefined') { module.exports = { STATIONEN, vergleich, punkte }; return; }
 
   const NAME = { auslaenderbehoerde: 'Ausländerbehörde', foerderung: 'Fördergeld', handwerksrolle: 'Handwerksrolle', erlaubnis: 'Erlaubnis', gewerbeamt: 'Gewerbeamt', finanzamt: 'Finanzamt' };
@@ -44,74 +45,70 @@
   };
 
   /** laufzettel: kulisse, frage, auftakt, gruender [{wer (id in team), sagt, braucht: [stations], warum: {station: reason}, danach}], fertig */
-  window.abenteuerSpiele.laufzettel = (s, w) => {
-    const z = w.stand();
-    let nr = 0, fehler = 0, wahl = [], lage = 'zu', seit = performance.now();
-    w.buehne.closest('.abenteuer').dataset.art = 'laufzettel';
-    z.zeilen = [6, 8];
-    z.eigenesBild = (g, t, b, h) => {
-      const ruhig = w.ruhig.matches, m = Math.max(1, h / 130), k = h * 0.52 / 50, f = s.gruender[Math.min(nr, s.gruender.length - 1)], a = w.team[f.wer].aussehen;
-      KULISSE[s.kulisse](g, b, h, t, ruhig, m);
-      g.imageSmoothingEnabled = false;
-      const weg = lage !== 'zeigt' ? 0 : ruhig ? 1 : Math.min(1, (t - seit) / 2600), feld = b * 0.97 / 6, breite = Math.min(feld * 0.88, m * 40);
-      STATIONEN.forEach((id, i) => {
-        const x = b * 0.015 + feld * i + (feld - breite) / 2, y = h * 0.3, hoch = h * 0.52, an = wahl.includes(id), da = lage === 'zeigt' && weg >= (i + 0.7) / 6.4, noetig = f.braucht.includes(id);
-        g.fillStyle = 'rgba(20,10,30,0.28)'; g.fillRect(x + m * 2, y + m * 2, breite, hoch);
-        g.fillStyle = '#fff8e8'; g.fillRect(x, y, breite, hoch); g.fillStyle = FARBE[id]; g.fillRect(x - m, y - m * 3, breite + m * 2, h * 0.2);
-        g.fillStyle = '#5a3d27'; g.fillRect(x + breite / 2 - m * 5, y + hoch - m * 19, m * 10, m * 19); g.fillStyle = an || da && noetig ? '#ffd34d' : '#3a2a20'; g.fillRect(x + breite / 2 - m * 4, y + hoch - m * 18, m * 8, m * 18);
-        const q = Math.min(m * 1.7, breite / 13), zx = x + breite / 2 - q * 5, zy = y + h * 0.1 - m * 3 - q * 5;
-        ZEICHEN[id]((dx, dy, br, ho, innen) => { g.fillStyle = innen ? FARBE[id] : '#ffffff'; g.fillRect(zx + dx * q, zy + dy * q, br * q + 0.5, ho * q + 0.5); });
-        if (an && lage !== 'zeigt') { g.fillStyle = '#ffd34d'; g.fillRect(x - m, y - m * 7, breite + m * 2, m * 3); }
-        if (da && (an || noetig)) {  // tick, or cross for a wrong decision
-          const X = x + breite / 2, Y = y - m * 14, ok = an === noetig; g.fillStyle = ok ? '#15803d' : '#d92d20'; g.fillRect(X - m * 7, Y - m * 5, m * 14, m * 14); g.fillStyle = '#ffffff';
-          if (ok) { for (let c = 0; c < 3; c++) g.fillRect(X - m * (5 - c), Y + m * (2 + c), m * 2, m * 2); for (let c = 0; c < 6; c++) g.fillRect(X + m * (c - 2), Y + m * (4 - c), m * 2, m * 2); }
-          else for (let c = 0; c < 8; c++) { g.fillRect(X + m * (c - 4), Y + m * (c - 2), m * 2, m * 2); g.fillRect(X + m * (3 - c), Y + m * (c - 2), m * 2, m * 2); }
-        }
-      });
-      if (lage === 'zu') return;
-      const X = b * (0.09 + weg * 0.84), geht = lage === 'zeigt' && weg < 1, hupf = geht ? Math.floor(t / 130) % 2 * m * 1.5 : 0;
-      if (a.wesen) { const bild = w.bilder.figur(a, 'rechts', geht ? Math.floor(t / 130) % 2 : 0), q = h * 0.4 / bild.height; g.drawImage(bild, X - bild.width * q / 2, h * 0.98 - bild.height * q - hupf, bild.width * q, bild.height * q); }
-      else { const bild = w.bilder.pose(a, { blick: 'an', gesicht: lage === 'zeigt' ? 'laecheln' : 'ernst', haende: lage === 'zeigt' ? 'tasche' : 'offen', haltung: 'aufrecht' }); g.drawImage(bild, X - 17 * k, h * 0.99 - 52 * k - hupf, bild.width * k, bild.height * k); }
-    };
-    const zeige = neu => { lage = neu; seit = performance.now(); };
-    const steuer = (klasse, text, tun, ...mehr) => { const e = w.el('p', 'ab-steuer'); e.append(w.knopf('ab-knopf ' + klasse, text, tun), ...mehr); return e; };
-    const zeigeText = () => {  // on phones the picture stays in view (style.css); the text starts below it
-      w.zeigeAlles();
-      const text = w.feld.querySelector('.ab-dialog, .ab-antwortkasten, .ab-auftrag'), verdeckt = w.buehne.getBoundingClientRect().bottom + 8 - (text ? text.getBoundingClientRect().top : Infinity);
-      if (getComputedStyle(w.buehne).position === 'sticky' && verdeckt > 0) window.scrollBy({ top: -verdeckt, behavior: 'instant' });
-    };
-    function idee() {
-      const f = s.gruender[nr], wer = w.team[f.wer], bild = w.bilder.portrait(wer.aussehen, 'froh'), e = w.el('div', 'ab-dialog'), r = w.el('div', 'ab-rede'), name = w.el('p', 'ab-name', wer.name), feld = w.el('div', 'ab-karten ab-rollen ab-stationen');
-      wahl = []; zeige('fragt');
-      bild.className = 'ab-portrait'; bild.setAttribute('aria-hidden', 'true');
-      name.append(w.el('small', '', wer.rolle + ' · Laufzettel ' + (nr + 1) + ' von ' + s.gruender.length));
-      r.append(name, w.el('p', 'ab-text', w.ersetze(f.sagt))); e.append(bild, r);
-      const los = steuer('ab-losgehen', 'Losgehen', gehen, w.ueberspringen(s));
-      los.firstChild.disabled = true;
-      feld.setAttribute('role', 'group'); feld.setAttribute('aria-label', 'Laufzettel');
-      feld.append(...STATIONEN.map(id => { const kn = w.knopf('ab-stellung ab-station-' + id, NAME[id], () => { wahl = wahl.includes(id) ? wahl.filter(x => x !== id) : [...wahl, id]; kn.setAttribute('aria-pressed', String(wahl.includes(id))); los.firstChild.disabled = !wahl.length; w.ton('tick'); }); kn.setAttribute('aria-pressed', 'false'); return kn; }));
-      w.setze(e, w.el('p', 'ab-frage', w.ersetze(s.frage)), feld, los);
+  window.abenteuerSpiele.laufzettel = class extends Aufgabe {
+    static art = 'laufzettel'; static anfang = '.ab-dialog, .ab-antwortkasten, .ab-auftrag';
+
+    starte() {
+      const { s, w, z, zeigeText, knopfzeile: steuer } = this;
+      let nr = 0, fehler = 0, wahl = [], lage = 'zu', seit = performance.now();
+      z.eigenesBild = (g, t, b, h) => {
+        const ruhig = w.ruhig.matches, m = Math.max(1, h / 130), k = h * 0.52 / 50, f = s.gruender[Math.min(nr, s.gruender.length - 1)], a = w.team[f.wer].aussehen;
+        KULISSE[s.kulisse](g, b, h, t, ruhig, m);
+        g.imageSmoothingEnabled = false;
+        const weg = lage !== 'zeigt' ? 0 : ruhig ? 1 : Math.min(1, (t - seit) / 2600), feld = b * 0.97 / 6, breite = Math.min(feld * 0.88, m * 40);
+        STATIONEN.forEach((id, i) => {
+          const x = b * 0.015 + feld * i + (feld - breite) / 2, y = h * 0.3, hoch = h * 0.52, an = wahl.includes(id), da = lage === 'zeigt' && weg >= (i + 0.7) / 6.4, noetig = f.braucht.includes(id);
+          g.fillStyle = 'rgba(20,10,30,0.28)'; g.fillRect(x + m * 2, y + m * 2, breite, hoch);
+          g.fillStyle = '#fff8e8'; g.fillRect(x, y, breite, hoch); g.fillStyle = FARBE[id]; g.fillRect(x - m, y - m * 3, breite + m * 2, h * 0.2);
+          g.fillStyle = '#5a3d27'; g.fillRect(x + breite / 2 - m * 5, y + hoch - m * 19, m * 10, m * 19); g.fillStyle = an || da && noetig ? '#ffd34d' : '#3a2a20'; g.fillRect(x + breite / 2 - m * 4, y + hoch - m * 18, m * 8, m * 18);
+          const q = Math.min(m * 1.7, breite / 13), zx = x + breite / 2 - q * 5, zy = y + h * 0.1 - m * 3 - q * 5;
+          ZEICHEN[id]((dx, dy, br, ho, innen) => { g.fillStyle = innen ? FARBE[id] : '#ffffff'; g.fillRect(zx + dx * q, zy + dy * q, br * q + 0.5, ho * q + 0.5); });
+          if (an && lage !== 'zeigt') { g.fillStyle = '#ffd34d'; g.fillRect(x - m, y - m * 7, breite + m * 2, m * 3); }
+          if (da && (an || noetig)) {  // tick, or cross for a wrong decision
+            const X = x + breite / 2, Y = y - m * 14, ok = an === noetig; g.fillStyle = ok ? '#15803d' : '#d92d20'; g.fillRect(X - m * 7, Y - m * 5, m * 14, m * 14); g.fillStyle = '#ffffff';
+            if (ok) { for (let c = 0; c < 3; c++) g.fillRect(X - m * (5 - c), Y + m * (2 + c), m * 2, m * 2); for (let c = 0; c < 6; c++) g.fillRect(X + m * (c - 2), Y + m * (4 - c), m * 2, m * 2); }
+            else for (let c = 0; c < 8; c++) { g.fillRect(X + m * (c - 4), Y + m * (c - 2), m * 2, m * 2); g.fillRect(X + m * (3 - c), Y + m * (c - 2), m * 2, m * 2); }
+          }
+        });
+        if (lage === 'zu') return;
+        const X = b * (0.09 + weg * 0.84), geht = lage === 'zeigt' && weg < 1, hupf = geht ? Math.floor(t / 130) % 2 * m * 1.5 : 0;
+        if (a.wesen) { const bild = w.bilder.figur(a, 'rechts', geht ? Math.floor(t / 130) % 2 : 0), q = h * 0.4 / bild.height; g.drawImage(bild, X - bild.width * q / 2, h * 0.98 - bild.height * q - hupf, bild.width * q, bild.height * q); }
+        else { const bild = w.bilder.pose(a, { blick: 'an', gesicht: lage === 'zeigt' ? 'laecheln' : 'ernst', haende: lage === 'zeigt' ? 'tasche' : 'offen', haltung: 'aufrecht' }); g.drawImage(bild, X - 17 * k, h * 0.99 - 52 * k - hupf, bild.width * k, bild.height * k); }
+      };
+      const zeige = neu => { lage = neu; seit = performance.now(); };
+      function idee() {
+        const f = s.gruender[nr], wer = w.team[f.wer], bild = w.bilder.portrait(wer.aussehen, 'froh'), e = w.el('div', 'ab-dialog'), r = w.el('div', 'ab-rede'), name = w.el('p', 'ab-name', wer.name), feld = w.el('div', 'ab-karten ab-rollen ab-stationen');
+        wahl = []; zeige('fragt');
+        bild.className = 'ab-portrait'; bild.setAttribute('aria-hidden', 'true');
+        name.append(w.el('small', '', wer.rolle + ' · Laufzettel ' + (nr + 1) + ' von ' + s.gruender.length));
+        r.append(name, w.el('p', 'ab-text', w.ersetze(f.sagt))); e.append(bild, r);
+        const los = steuer('ab-losgehen', 'Losgehen', gehen, w.ueberspringen(s));
+        los.firstChild.disabled = true;
+        feld.setAttribute('role', 'group'); feld.setAttribute('aria-label', 'Laufzettel');
+        feld.append(...STATIONEN.map(id => { const kn = w.knopf('ab-stellung ab-station-' + id, NAME[id], () => { wahl = wahl.includes(id) ? wahl.filter(x => x !== id) : [...wahl, id]; kn.setAttribute('aria-pressed', String(wahl.includes(id))); los.firstChild.disabled = !wahl.length; w.ton('tick'); }); kn.setAttribute('aria-pressed', 'false'); return kn; }));
+        w.setze(e, w.el('p', 'ab-frage', w.ersetze(s.frage)), feld, los);
+        zeigeText();
+      }
+      function gehen() {
+        const f = s.gruender[nr], d = vergleich(f.braucht, wahl), falsch = d.zuviel.length + d.fehlt.length, l = w.el('ul', 'ab-klappenliste'), letzter = nr + 1 === s.gruender.length;
+        fehler += falsch; zeige('zeigt'); w.ton('stempel'); setTimeout(() => w.ton(falsch ? 'nein' : 'gut'), 300);
+        STATIONEN.filter(id => f.braucht.includes(id) || wahl.includes(id)).forEach(id => {
+          const zuviel = d.zuviel.includes(id), fehlt = d.fehlt.includes(id), li = w.el('li', zuviel || fehlt ? 'falsch' : '');
+          li.append(w.el('strong', '', (zuviel ? '✗ Zu viel: ' : fehlt ? '✗ Vergessen: ' : '✓ ') + NAME[id] + '. '), w.ersetze((f.warum || {})[id] || SONST[id])); l.append(li);
+        });
+        const kasten = w.el('div', 'ab-antwortkasten ' + (falsch ? 'falsch' : 'gut'));
+        kasten.append(w.el('strong', '', falsch ? '✗ Nicht ganz. ' : '✓ Genau richtig! '), w.ersetze(f.danach));
+        w.setze(kasten, l, steuer('ab-naechste', letzter ? 'Feierabend' : 'Nächste Idee', () => { if (letzter) schluss(); else { nr += 1; idee(); } }));
+        zeigeText();
+      }
+      function schluss() {
+        zeige('zu'); w.ton('aufstieg');
+        w.setze(w.el('p', 'ab-auftrag', w.ersetze(s.fertig)), steuer('', 'Zum Ergebnis', () => w.fertig(s, punkte(fehler))));
+        zeigeText();
+      }
+      w.modus('spiel');
+      w.setze(w.el('p', 'ab-auftrag', w.ersetze(s.auftakt)), steuer('ab-aufklappen', 'Laufzettel nehmen', () => { w.ton('kapitel'); idee(); }, w.ueberspringen(s)));
       zeigeText();
     }
-    function gehen() {
-      const f = s.gruender[nr], d = vergleich(f.braucht, wahl), falsch = d.zuviel.length + d.fehlt.length, l = w.el('ul', 'ab-klappenliste'), letzter = nr + 1 === s.gruender.length;
-      fehler += falsch; zeige('zeigt'); w.ton('stempel'); setTimeout(() => w.ton(falsch ? 'nein' : 'gut'), 300);
-      STATIONEN.filter(id => f.braucht.includes(id) || wahl.includes(id)).forEach(id => {
-        const zuviel = d.zuviel.includes(id), fehlt = d.fehlt.includes(id), li = w.el('li', zuviel || fehlt ? 'falsch' : '');
-        li.append(w.el('strong', '', (zuviel ? '✗ Zu viel: ' : fehlt ? '✗ Vergessen: ' : '✓ ') + NAME[id] + '. '), w.ersetze((f.warum || {})[id] || SONST[id])); l.append(li);
-      });
-      const kasten = w.el('div', 'ab-antwortkasten ' + (falsch ? 'falsch' : 'gut'));
-      kasten.append(w.el('strong', '', falsch ? '✗ Nicht ganz. ' : '✓ Genau richtig! '), w.ersetze(f.danach));
-      w.setze(kasten, l, steuer('ab-naechste', letzter ? 'Feierabend' : 'Nächste Idee', () => { if (letzter) schluss(); else { nr += 1; idee(); } }));
-      zeigeText();
-    }
-    function schluss() {
-      zeige('zu'); w.ton('aufstieg');
-      w.setze(w.el('p', 'ab-auftrag', w.ersetze(s.fertig)), steuer('', 'Zum Ergebnis', () => w.fertig(s, punkte(fehler))));
-      zeigeText();
-    }
-    w.modus('spiel');
-    w.setze(w.el('p', 'ab-auftrag', w.ersetze(s.auftakt)), steuer('ab-aufklappen', 'Laufzettel nehmen', () => { w.ton('kapitel'); idee(); }, w.ueberspringen(s)));
-    zeigeText();
   };
 })();

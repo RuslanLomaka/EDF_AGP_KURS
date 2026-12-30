@@ -12,35 +12,34 @@ blatt:
     - ["Ein Lächeln hört man auch am Telefon.", ja]
     - ["Alle Zeichen mit der Hand sind auf der ganzen Welt gleich.", nein]
   rechnen:
-    titel: "Rechnen Sie mit Abstand und Zeit."
-    beispiel: {person: linh, text: "Sie steht 50 cm entfernt und geht 30 cm zurück. Der Abstand ist jetzt **80 cm**.", leiste: ["50 cm", "+ 30 cm", "=", "80 cm"]}
-    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    titel: "Was macht einen guten Eindruck?"
+    beispiel: {person: linh, text: "Ein neuer Kollege sagt freundlich „Guten Tag“. Linh telefoniert gerade privat. Sie **legt das Handy weg**.", leiste: ["Handy", "neuer Kollege", "=", "legt das Handy weg"]}
+    anleitung: "Suchen Sie die beste Lösung. Schreiben Sie den Buchstaben in das Kästchen."
     plaetze:
       - person: rocco
-        text: "Er steht **{}** vor einer Kundin. Zu nah! Er geht 80 cm zurück. Abstand: ____"
+        text: "{}"
         varianten:
-          - ["40 cm", "120 cm", "40 cm", "80 cm"]
-          - ["50 cm", "130 cm", "30 cm", "90 cm"]
-          - ["60 cm", "140 cm", "20 cm", "100 cm"]
-          - ["45 cm", "125 cm", "35 cm", "85 cm"]
-          - ["30 cm", "110 cm", "50 cm", "70 cm"]
+          - ["Die Kundin geht einen Schritt zurück. Rocco steht noch sehr nah.", "auch einen Schritt zurück", "auf den Boden schauen", "die Arme verschränken"]
+          - ["Er spricht mit drei Personen, aber er schaut nur den Chef an.", "alle anschauen", "auf den Boden schauen", "die Arme verschränken"]
+          - ["Er klopft jedem Kollegen auf die Schulter. Zwei finden das nicht gut.", "nicht mehr anfassen", "auf den Boden schauen", "die Arme verschränken"]
+          - ["Er zeigt mit dem Finger auf eine Kundin.", "mit offener Hand zeigen", "auf den Boden schauen", "die Arme verschränken"]
+          - ["Er drückt jede Hand so stark, dass es wehtut.", "kurz und leicht drücken", "auf den Boden schauen", "die Arme verschränken"]
       - person: esra
-        text: "Sie ist nervös. Sie atmet **{}** langsam aus und zählt jedes Mal bis vier. Das sind ____"
+        text: "{}"
         varianten:
-          - ["5 Mal", "20 Sekunden", "9 Sekunden", "25 Sekunden"]
-          - ["6 Mal", "24 Sekunden", "10 Sekunden", "30 Sekunden"]
-          - ["4 Mal", "16 Sekunden", "8 Sekunden", "20 Sekunden"]
-          - ["8 Mal", "32 Sekunden", "12 Sekunden", "40 Sekunden"]
-          - ["7 Mal", "28 Sekunden", "11 Sekunden", "35 Sekunden"]
+          - ["Sie ist vor dem Gespräch sehr nervös.", "langsam ausatmen", "ganz nah herangehen", "starren, bis der andere wegsieht"]
+          - ["Sie sitzt nur auf der Stuhlkante.", "den ganzen Stuhl benutzen", "ganz nah herangehen", "starren, bis der andere wegsieht"]
+          - ["Im Gespräch spielt sie die ganze Zeit mit dem Stift.", "den Stift hinlegen", "ganz nah herangehen", "starren, bis der andere wegsieht"]
+          - ["Sie sagt: „Ich freue mich“ und schaut dabei auf den Boden.", "lächeln und anschauen", "ganz nah herangehen", "starren, bis der andere wegsieht"]
+          - ["Sie spricht so schnell, dass niemand sie versteht.", "kleine Pausen machen", "ganz nah herangehen", "starren, bis der andere wegsieht"]
       - person: grace
-        text: "Beim Film sind **{}**. Jeder begrüßt jeden anderen einmal mit der Hand. Für Grace sind das ____"
-        tipp: "Tipp: Sich selbst gibt sie keine Hand."
+        text: "{}"
         varianten:
-          - ["12 Personen", "11 Begrüßungen", "12 Begrüßungen", "13 Begrüßungen"]
-          - ["9 Personen", "8 Begrüßungen", "9 Begrüßungen", "10 Begrüßungen"]
-          - ["15 Personen", "14 Begrüßungen", "15 Begrüßungen", "16 Begrüßungen"]
-          - ["7 Personen", "6 Begrüßungen", "7 Begrüßungen", "5 Begrüßungen"]
-          - ["20 Personen", "19 Begrüßungen", "20 Begrüßungen", "21 Begrüßungen"]
+          - ["Sie sitzt. Die neue Chefin kommt und möchte sie begrüßen.", "aufstehen", "schnell weggehen", "lauter sprechen"]
+          - ["Ein Besucher möchte keine Hand geben und lächelt freundlich.", "auch lächeln, ohne Hand", "schnell weggehen", "lauter sprechen"]
+          - ["Sie kommt in ein Büro. Ein Stuhl ist frei. Niemand hat etwas gesagt.", "warten bis zum Angebot", "schnell weggehen", "lauter sprechen"]
+          - ["Sie weiß nicht: Sagt man hier Du oder Sie?", "zuerst „Sie“ sagen", "schnell weggehen", "lauter sprechen"]
+          - ["Eine Kundin erzählt lange. Grace versteht alles und möchte das zeigen.", "ab und zu nicken", "schnell weggehen", "lauter sprechen"]
   wahl:
     titel: "Welche Zone ist das?"
     anleitung: "Wie nah dürfen diese Menschen stehen? Kreuzen Sie an."
@@ -158,21 +157,21 @@ test:
       - ["Ist es unhöflich, etwas zu förmlich zu sein?", nein, "Im Zweifel ist es besser."]
       - ["Sagen mehrere Signale zusammen mehr als eines?", ja, "Dazu gehört auch die Situation."]
   wort:
-    - - ["Sie stehen 60 cm vor einem Kunden und gehen 70 cm zurück. Wie viele cm Abstand sind es?", "130", "130 cm, 1,30 Meter", "60 + 70."]
-      - ["Sie stehen 40 cm vor einem Kunden und gehen 90 cm zurück. Wie viele cm Abstand sind es?", "130", "130 cm, 1,30 Meter", "40 + 90."]
-      - ["Sie stehen 50 cm vor einem Kunden und gehen 100 cm zurück. Wie viele cm Abstand sind es?", "150", "150 cm, 1,50 Meter", "50 + 100."]
-      - ["Sie stehen 30 cm vor einem Kunden und gehen 110 cm zurück. Wie viele cm Abstand sind es?", "140", "140 cm, 1,40 Meter", "30 + 110."]
-      - ["Sie stehen 70 cm vor einem Kunden und gehen 90 cm zurück. Wie viele cm Abstand sind es?", "160", "160 cm, 1,60 Meter", "70 + 90."]
-    - - ["Sie atmen 3 Mal aus und zählen jedes Mal bis 4. Bis zu wie vielen Sekunden ist das zusammen?", "12", "12 Sekunden", "3 mal 4."]
-      - ["Sie atmen 9 Mal aus und zählen jedes Mal bis 4. Bis zu wie vielen Sekunden ist das zusammen?", "36", "36 Sekunden", "9 mal 4."]
-      - ["Sie atmen 10 Mal aus und zählen jedes Mal bis 4. Bis zu wie vielen Sekunden ist das zusammen?", "40", "40 Sekunden", "10 mal 4."]
-      - ["Sie atmen 5 Mal aus und zählen jedes Mal bis 4. Bis zu wie vielen Sekunden ist das zusammen?", "20", "20 Sekunden", "5 mal 4."]
-      - ["Sie atmen 7 Mal aus und zählen jedes Mal bis 4. Bis zu wie vielen Sekunden ist das zusammen?", "28", "28 Sekunden", "7 mal 4."]
-    - - ["Im Raum sind 6 Leute und Sie. Sie geben jedem die Hand. 2 möchten das nicht. Wie viele Hände drücken Sie?", "4", "4 Hände", "6 – 2."]
-      - ["Im Raum sind 8 Leute und Sie. Sie geben jedem die Hand. 1 möchte das nicht. Wie viele Hände drücken Sie?", "7", "7 Hände", "8 – 1."]
-      - ["Im Raum sind 9 Leute und Sie. Sie geben jedem die Hand. 3 möchten das nicht. Wie viele Hände drücken Sie?", "6", "6 Hände", "9 – 3."]
-      - ["Im Raum sind 10 Leute und Sie. Sie geben jedem die Hand. 2 möchten das nicht. Wie viele Hände drücken Sie?", "8", "8 Hände", "10 – 2."]
-      - ["Im Raum sind 7 Leute und Sie. Sie geben jedem die Hand. 2 möchten das nicht. Wie viele Hände drücken Sie?", "5", "5 Hände", "7 – 2."]
+    - - ["Ein Kollege steht so nah, dass Sie seinen Atem spüren. Was tun Sie? A: stehen bleiben. B: einen Schritt zurückgehen. C: ihn schubsen.", "B", "b", "Der Schritt zeigt freundlich: zu nah."]
+      - ["Wo ist es normal, dass Fremde ganz nah stehen? A: im vollen Aufzug. B: am Schreibtisch. C: im leeren Laden.", "A", "a", "Dort gibt es keinen anderen Platz."]
+      - ["Wie viel Platz braucht eine Kundin mindestens? A: eine Handbreite. B: gar keinen. C: eine Armlänge.", "C", "c", "Bei Fremden eher mehr."]
+      - ["Wer darf Menschen bei der Arbeit anfassen? A: ein Verkäufer. B: ein Busfahrer. C: eine Pflegerin.", "C", "c", "Sie sagt vorher, was sie tut."]
+      - ["Was sagt eine Friseurin, bevor sie den Kopf anfasst? A: nichts. B: was sie gleich tut. C: einen Witz.", "B", "b", "Dann erschrickt niemand."]
+    - - ["Passt das zusammen? Er sagt „Gern!“ und verdreht die Augen. Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Man glaubt eher dem Körper."]
+      - ["Passt das zusammen? Sie sagt „Willkommen!“, lächelt und steht auf. Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Wort und Körper sagen dasselbe."]
+      - ["Passt das zusammen? Er sagt „Ich habe Zeit“ und schaut auf die Uhr. Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Man glaubt eher dem Körper."]
+      - ["Passt das zusammen? Sie sagt „Ich höre zu“ und tippt auf dem Handy. Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Man glaubt eher dem Körper."]
+      - ["Passt das zusammen? Er sagt „Das interessiert mich“ und beugt sich etwas nach vorn. Schreiben Sie J für Ja oder N für Nein.", "J", "j", "So zeigt man Interesse."]
+    - - ["Was kommt bei der Begrüßung zuerst? A: setzen. B: Hand geben. C: aufstehen.", "C", "c", "Aufstehen, Hand, setzen."]
+      - ["Was kommt bei der Begrüßung zuletzt? A: Platz nehmen. B: anschauen. C: Namen sagen.", "A", "a", "Man wartet auf das Angebot."]
+      - ["Sie kommen zu spät in ein Zimmer mit Fremden. Was tun Sie zuerst? A: Handy laden. B: alle freundlich anschauen. C: sofort setzen.", "B", "b", "Der erste Eindruck zählt."]
+      - ["Ihre Hand ist krank, Sie möchten sie nicht geben. Wann sagen Sie es? A: gleich am Anfang. B: am nächsten Tag. C: gar nicht.", "A", "a", "Dann wird es nicht peinlich."]
+      - ["Das Gespräch ist zu Ende. Was ist richtig? A: still weggehen. B: nur winken. C: lächeln und danken.", "C", "c", "Auch der Abschied zählt."]
     - - ["Die Lippen gehen nach oben, man sieht freundlich aus. Man … (Verb)", "lächelt", "lächeln", "Das versteht man fast überall."]
       - ["Der Kopf geht auf und ab. Man … (Verb)", "nickt", "nicken", "In Deutschland heißt das „Ja“."]
       - ["Gegenteil von „laut“:", "leise", "still", "Zu leise wirkt unsicher."]
