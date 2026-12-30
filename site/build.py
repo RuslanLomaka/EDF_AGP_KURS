@@ -1200,7 +1200,7 @@ def layout(title, active, main, description="", scripts=(), noindex=False, farbe
     if 'class="hilfesprache"' in main:
         scripts = (*scripts, "worttipps.js")  # before the game, which asks it for translations
     if 'class="abenteuer"' in main:
-        scripts = (*scripts, "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-bildschirm.js", "abenteuer-aufgabe.js", "abenteuer-spiele.js",
+        scripts = (*scripts, "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-stand.js", "abenteuer-bildschirm.js", "abenteuer-aufgabe.js", "abenteuer-spiele.js",
                    *Aufgabe.skripte(main), "abenteuer.js")
     script_tags = "".join(f'<script src="{asset(s)}"></script>'
                           for s in ("tor.js", "kern.js", "hinweis.js", "animation.js", *scripts, "app.js"))
@@ -1347,7 +1347,7 @@ HINWEIS_PUNKTE = [
     "Diese Website ist nur zum Lesen und Lernen da.",
     "Sie brauchen kein Konto. Wir sammeln und speichern keine persönlichen Daten, setzen keine Cookies, "
     "nutzen kein Tracking und schicken keine E-Mails oder Werbung.",
-    "Was Sie hier tun – Suche, Quiz, Haken in Lektionen –, bleibt in Ihrem Browser und wird nicht an uns gesendet.",
+    "Was Sie hier tun – Suche, Quiz, Spiele, Haken in Lektionen –, bleibt in Ihrem Browser und wird nicht an uns gesendet.",
     "Wählen Sie eine Hilfssprache, merkt sich nur Ihr Browser diese Auswahl.",
     "Die Inhalte erklären öffentlich zugängliche Informationen, zum Beispiel Gesetze, in einfacher Sprache. "
     "Sie ersetzen keine Rechtsberatung.",
@@ -1470,10 +1470,11 @@ die Zahl der erledigten Aufgaben für die Übersicht auf der Startseite) im „L
 <li><strong>Ob Sie den kurzen Hinweis heute schon gesehen haben</strong>: nur das heutige Datum, im „Local Storage“. An einem neuen Tag erscheint der Hinweis einmal wieder.</li>
 <li><strong>Der Hinweis auf die App</strong>: wann er zuletzt erschienen ist, oder dass Sie die App schon haben, im „Local Storage“. So erscheint er höchstens einmal pro Woche.</li>
 <li><strong>Nur wenn Sie die Website als App installieren:</strong> Ihr Browser legt Seiten, die Sie öffnen, und die dazugehörigen Dateien in seinem Speicher („Cache Storage“) auf Ihrem Gerät ab. So funktionieren sie auch ohne Internet. Sie löschen sie mit den Website-Daten in den Einstellungen Ihres Browsers.</li>
+<li><strong>Ihr Spielstand</strong>, wenn Sie in einem Spiel mindestens eine Szene geschafft haben: gewählte Figur, nächste Szene, Uhrzeit im Spiel, Punkte, Ergebnisse, gesammelte Sätze, Funde und Hilfe für andere Figuren, im „Local Storage“, für jede Lektion einzeln. So können Sie später weiterspielen. Der Eintrag wird gelöscht, wenn Sie das Spiel zu Ende spielen oder am Anfang des Spiels auf „Spielstand löschen“ tippen, sonst über die Einstellungen Ihres Browsers.</li>
 <li><strong>Ihre Hilfssprache</strong>, wenn Sie auf einer Seite eine auswählen: nur das Kürzel der Sprache (zum Beispiel „uk“), im „Local Storage“. Mit „nur Deutsch“ löschen Sie die Auswahl. Die Übersetzungen lädt Ihr Browser als Datei von dieser Website, nicht von einem Übersetzungsdienst.</li>
 <li><strong>Nur für Lehrkräfte:</strong> Wer das Passwort für die Seiten der Lehrkraft richtig eingibt, muss es nicht auf jeder Seite wiederholen. Das merkt sich der „Session Storage“ Ihres Browsers, bis Sie den Tab schließen. Ihr Browser prüft das Passwort selbst; es wird nicht gespeichert und nicht an uns gesendet.</li>
 </ul>
-<p>Diese Speicherung ist für die Funktionen, die Sie selbst nutzen, unbedingt erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG). Suche, Quiz und Spiele speichern nichts.</p>
+<p>Diese Speicherung ist für die Funktionen, die Sie selbst nutzen, unbedingt erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG). Suche und Quiz speichern nichts.</p>
 <h2>6. Vorlesen</h2>
 <p>Die Aussprache der Wörter wurde vorab aufgenommen und {vorlesen_quelle}. Fehlt eine Aufnahme, liest eine Stimme vor, die auf Ihrem Gerät installiert ist. Ganze Abschnitte liest nur eine Stimme auf Ihrem Gerät vor; gibt es keine, erscheint der Knopf nicht. Dabei werden keine Daten an andere Anbieter übertragen.</p>
 <h2>7. Keine Inhalte anderer Anbieter</h2>
@@ -1533,7 +1534,8 @@ def build_hinweis():
 <li><strong>Nur in der App:</strong> Seiten, die Sie öffnen, bleiben auf Ihrem Gerät. So funktionieren sie auch ohne Internet. Löschen Sie die App und die Website-Daten im Browser, sind sie weg.</li>
 <li><strong>Ihre Hilfssprache:</strong> Wählen Sie auf einer Seite eine Sprache für Übersetzungen, merkt sich Ihr Browser diese Auswahl. Mit „nur Deutsch“ löschen Sie sie.</li>
 <li><strong>Passwort für Lehrkräfte:</strong> Ihr Browser prüft es selbst und merkt sich bis zum Schließen des Tabs nur, dass es richtig war. Das Passwort wird nicht gespeichert und nicht gesendet.</li>
-<li><strong>Suche, Quiz und Spiele:</strong> Es wird nichts gespeichert.</li>
+<li><strong>Spiele:</strong> Ihr Browser merkt sich, wie weit Sie in einem Spiel sind: Figur, nächste Szene, Punkte und Funde. So können Sie später weiterspielen. Der Spielstand verschwindet, wenn Sie das Spiel beenden oder auf „Spielstand löschen“ tippen.</li>
+<li><strong>Suche und Quiz:</strong> Es wird nichts gespeichert.</li>
 </ul>
 <h2>Technik</h2>
 <ul>

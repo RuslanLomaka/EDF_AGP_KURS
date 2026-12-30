@@ -687,6 +687,7 @@ knoepfe:
   "Weiter": {uk: "Далі", ar: "التالي", fa: "ادامه", tr: "Devam", bg: "Напред", ro: "Mai departe", pl: "Dalej", ku: "Berdewam"}
   "Noch einmal antworten": {uk: "Відповісти ще раз", ar: "أجب مرة أخرى", fa: "دوباره جواب بدهید", tr: "Tekrar cevapla", bg: "Отговори отново", ro: "Răspunde din nou", pl: "Odpowiedz jeszcze raz", ku: "Careke din bersiv bide"}
   "Weiterspielen": {uk: "Грати далі", ar: "تابع اللعب", fa: "ادامهٔ بازی", tr: "Oyuna devam et", bg: "Продължи играта", ro: "Continuă jocul", pl: "Graj dalej", ku: "Lîstikê bidomîne"}
+  "Spielstand löschen": {uk: "Видалити збережену гру", ar: "احذف اللعبة المحفوظة", fa: "حذف بازی ذخیره‌شده", tr: "Kayıtlı oyunu sil", bg: "Изтрий запазената игра", ro: "Șterge jocul salvat", pl: "Usuń zapisaną grę", ku: "Lîstika tomarkirî jê bibe"}
   "Los geht’s!": {uk: "Почали!", ar: "لنبدأ!", fa: "شروع کنیم!", tr: "Başlayalım!", bg: "Да започваме!", ro: "Să începem!", pl: "Zaczynamy!", ku: "De em dest pê bikin!"}
   "Überspringen": {uk: "Пропустити", ar: "تخطَّ", fa: "رد شدن", tr: "Atla", bg: "Пропусни", ro: "Sari peste", pl: "Pomiń", ku: "Derbas bike"}
   "Zum nächsten Ding": {uk: "До наступної речі", ar: "إلى الشيء التالي", fa: "به چیز بعدی", tr: "Sonraki eşyaya", bg: "Към следващото нещо", ro: "La următorul lucru", pl: "Do następnej rzeczy", ku: "Ber bi tiştê din ve"}

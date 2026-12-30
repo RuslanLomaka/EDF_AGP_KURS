@@ -400,10 +400,22 @@ async function verteilt(liste, n, tu) {  // n pages at the same time
       fehler.push(...f.map(t => s.url + ' ' + t));
       await c.close();
     };
-    return [() => spielen(PC, { entdecke: true }), () => spielen(PHONE, { reihe: [0, 2] }), () => spielen({ ...PC, reducedMotion: 'no-preference' }, {}, true)];
+    return [() => spielen(PC, { entdecke: true, pause: 3 }), () => spielen(PHONE, { reihe: [0, 2] }), () => spielen({ ...PC, reducedMotion: 'no-preference' }, {}, true)];
   });
   // eight at a time: with all of them at once the figures walk so slowly that a step runs into its time limit
   await Promise.all(Array.from({ length: 8 }, async () => { while (partien.length) await partien.shift()(); }));
+  // a saved game can be deleted, and a broken one does no harm
+  await Promise.all(['{"form":1}', null].map(async kaputt => {
+    const c = await kontext(PC), p = await auf(c, spiele[0].url);
+    const d = await p.locator('[data-abenteuer]').evaluate(e => JSON.parse(e.dataset.abenteuer));
+    await p.evaluate(x => localStorage.setItem('spiel-stand:' + location.pathname, x), kaputt || JSON.stringify({ form: 1, held: 0, szene: d.szenen[1].id, uhr: '9:00', punkte: 1, erledigt: 1,
+      saetze: [], entdeckt: [], hilfe: {}, gesagt: {}, ergebnis: {}, kraft: { mut: 1, geduld: 1, ordnung: 1 }, kekse: 0, beutel: [], gewachsen: [] }));
+    await p.reload();
+    if (!kaputt) await p.locator('.ab-alt .ab-zweit').click();
+    if (await p.locator('.ab-alt').count() || !(await p.locator('.ab-held').count())) fehler.push('game: a ' + (kaputt ? 'broken saved game is offered' : 'deleted saved game is still offered'));
+    if (!kaputt && await p.evaluate(() => localStorage.getItem('spiel-stand:' + location.pathname))) fehler.push('game: "Spielstand löschen" deletes nothing');
+    await c.close();
+  }));
   console.log(spiele.length + ' game(s) played');
 
   await b.close();

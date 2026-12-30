@@ -1,8 +1,9 @@
 // Plays one game (```abenteuer) from start to end in a page that is already open; used by browser.cjs.
 //   reihe: points of the answers given one after the other in every talk, e.g. [2] or [0, 2]; tasks are always solved
+//   pause: after so many scenes the page is loaded again and the saved game goes on
 //   vorher(p, scene, d): called before every scene (e.g. to take a picture)
 const T = t => t.replace(/\s+/g, ' ').trim();
-exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, fehler = [], vorher = async () => {}, nachher = async () => {} } = {}) => {
+exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, pause = 0, fehler = [], vorher = async () => {}, nachher = async () => {} } = {}) => {
   const held = d.helden[nr], fuell = t => T(t.replace(/\{(name|vorname|anrede)\}/g, (_, k) => held[k]));
   const feld = p.locator('.ab-feld');
   // the buttons of an English version (site/englisch.yaml, as in assets/englisch.js)
@@ -429,7 +430,14 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
     await nachher(p, s, d);
     id = id || (d.szenen[d.szenen.indexOf(s) + 1] || { id: 'ende' }).id;
     await p.locator('.ab-steuer .ab-knopf', { hasText: W('Weiter') }).last().click();
+    if (n + 1 === pause && id !== 'ende') {
+      const kopf = () => p.locator('.ab-kopf').innerText(), davor = await kopf();
+      await p.reload();
+      await p.locator('.ab-alt .ab-knopf', { hasText: W('Weiterspielen') }).click();
+      if (await kopf() !== davor) fehler.push('game: after loading the page again: ' + T(await kopf()) + ', before: ' + T(davor));
+    }
   }
   await p.locator('.ab-ergebnis').waitFor({ timeout: 4000 });
+  if (await p.evaluate(() => Object.keys(localStorage).some(k => k.startsWith('spiel-stand:')))) fehler.push('game: the saved game is still there after the end');
   if (entdecke && helfen.length && !(await p.locator('.ab-zahl[title="' + W('Geholfen: ' + helfen.length + '/' + helfen.length) + '"]').count())) fehler.push('game: not every side quest could be finished');
 };

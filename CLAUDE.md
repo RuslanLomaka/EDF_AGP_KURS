@@ -42,7 +42,7 @@ site/
                               animation.js (slide-in and confetti), hinweis.js (short privacy notice once a day),
                               vorlesen.js (reading aloud), stand.js ("Weiter bei"), tor.js (password of the teacher view), jetzt.js (teacher "Jetzt" bar),
                               stillepost.js (Stille Post start in `ki-spielplatz`), abenteuer*.js (the game), uhr.js (setting a
-                              clock), worttipps.js (tips on words, help language), druck.js + druck.css (print page of the teacher)
+                              clock), abenteuer-stand.js (saved game), worttipps.js (tips on words, help language), druck.js + druck.css (print page of the teacher)
   build.py                    builds everything into site/dist/ (git-ignored) and checks it
   lektion.py                  class Lektion with Artikel and Schrittlektion: what a lesson has and offers (see "How the code is built")
   aufgaben.py                 class Aufgabe: one class per kind of task in the games, checks its content and writes its text version
@@ -528,7 +528,9 @@ How it is written: a ` ```abenteuer ` block holds one line,
 - Mouse, touch, arrow keys and Enter work; a button walks to the next person, so nobody has to find the way.
 - Sounds (`abenteuer-ton.js`): short tones made by the browser, no files. `ton(name)` in the engine, `w.ton(name)` in tasks;
   the button 🔊 in the head line switches them off for the open page. A sound only repeats what the page also shows.
-- Points live only on the open page, nothing is stored. Without JavaScript the story is there as text.
+- **Saved game** (`abenteuer-stand.js`): after every scene the browser keeps figure, next scene, points and finds (`spiel-stand:<path>`); the start of the game then offers
+  "Weiterspielen" and "Spielstand löschen". A scene that was left in the middle starts again. The end of the game deletes it. A new kind of lasting state (`z.…`) belongs into
+  `packe` and `lies` there, with a test. Without JavaScript the story is there as text.
 
 **Tips and help languages** (`worttipps: true` in the front matter of an article or a step lesson with a "Wörter" section).
 - Every glossary word is underlined at its first use in a section. Mouse over, tap or Enter shows meaning, example,
@@ -745,7 +747,7 @@ The owner's Raspberry Pi serves the site behind a Cloudflare Tunnel (route `edv.
 The notice (dialog + `/hinweis/`, text in `HINWEIS_PUNKTE` in `build.py`) promises:
 - no accounts, forms, cookies, tracking, analytics, e-mails or external scripts;
 - inputs stay in the browser: lesson progress (ticks, solved exercises, sections marked done, and its summary for the
-  start page), the date the notice was last seen, when the app popup was last seen (or that the app is there) and the chosen help language, in `localStorage`; in the
+  start page), an unfinished game (figure, next scene, points, finds), the date the notice was last seen, when the app popup was last seen (or that the app is there) and the chosen help language, in `localStorage`; in the
   installed app also the opened pages, in Cache Storage; for teachers, until the tab is closed, that the
   password was right, in `sessionStorage`;
 - no access logs on the server (`access_log off` in `deploy/nginx.conf`);

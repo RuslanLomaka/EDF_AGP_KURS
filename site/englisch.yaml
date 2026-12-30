@@ -128,6 +128,9 @@ texte:
   "Ton ausschalten": "Turn the sound off"
   "Ton einschalten": "Turn the sound on"
   "Wer möchten Sie sein?": "Who would you like to be?"
+  "Oder neu beginnen: Wer möchten Sie sein?": "Or start again: who would you like to be?"
+  "Ihr letztes Spiel ist noch da": "Your last game is still here"
+  "Spielstand löschen": "Delete saved game"
   "Oder klicken Sie auf den Weg: Ihre Figur läuft dorthin. Schauen Sie sich um – manche Dinge haben ein Geheimnis.": "Or click on the path: your character walks there. Look around, some things have a secret."
   "Los geht’s!": "Let’s go!"
   "Überspringen": "Skip"
@@ -220,6 +223,7 @@ muster:
   - ['(\d+:\d+) Uhr, (.+)', '$1, $2']
   - ['(\d+:\d+) Uhr', '$1']
   - ['(\d+) von (\d+) Punkten – (.+)', '$1 of $2 points – $3']
+  - ['(.+) · (\d+) von (\d+) Punkten', '$1 · $2 of $3 points']
   - ['(\d+) von (\d+) Punkten', '$1 of $2 points']
   - ['🎒 Sätze (.+)', '🎒 Sentences $1']
   - ['Sätze: (.+)', 'Sentences: $1']

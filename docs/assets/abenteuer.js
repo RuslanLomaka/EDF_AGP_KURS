@@ -5,7 +5,7 @@
 //   abenteuer-bildschirm.js  the layouts: in the page (Seite) or filling a phone (Handy)
 //   abenteuer-aufgabe.js     the base class of all tasks; every task is a class of its own in abenteuer-<art>.js
 //   abenteuer-bilder.js, abenteuer-ton.js   pictures and sounds
-// Nothing is stored: a reload starts again.
+//   abenteuer-stand.js       the saved game: after every scene, only in this browser
 (function () {
   'use strict';
   const bilder = window.abenteuerBilder;
@@ -27,7 +27,7 @@
     return b;
   };
   const spiele = window.abenteuerSpiele, { Seite, Handy } = window.abenteuerBildschirm;
-  const klang = window.abenteuerTon;
+  const klang = window.abenteuerTon, speicher = window.abenteuerStand;
   const ton = (name, hoehe) => { if (klang) klang.spiele(name, hoehe); };
 
   // ------------------------------------------------------------------ one game
@@ -580,6 +580,7 @@
       const s = szenen.get(z.szene);
       modus('laufen');
       zeigeKopf();
+      speicher.merke(z, d.helden.indexOf(held));
       const p = person(s.bei);
       cv.setAttribute('aria-label', 'Spielfeld. Nächstes Ziel: ' + p.name + '. Mit den Pfeiltasten gehen, mit Enter hingehen und sprechen.');
       setze(feld, zusatz, el('p', 'ab-auftrag', ersetze(s.auftrag)), hilfe(s.id, 0),
@@ -851,6 +852,7 @@
     function zeigeEnde() {
       const nr = zeigeKopf();
       z.modus = 'ende';
+      speicher.loesche();
       ton('ende');
       box.dataset.modus = 'ende';
       const fertig = el('div', 'ab-ende');
@@ -898,7 +900,7 @@
       kopf.hidden = buehne.hidden = true;
       const liste = el('div', 'ab-helden');
       d.helden.forEach(h => {
-        const b = knopf('ab-held', '', () => { held = h; beginne(); });
+        const b = knopf('ab-held', '', () => { held = h; beginne(neuerStand()); });
         const bildP = portrait(h.aussehen, 'neutral');
         bildP.setAttribute('aria-hidden', 'true');
         const froh = portrait(h.aussehen, 'froh');
@@ -911,14 +913,25 @@
       const u = kern.hilfe && kern.hilfe('spiel', 'start', 0);
       const p = u ? el('p', 'uebersetzung', u.text) : null;
       if (p) { p.lang = u.lang; p.dir = u.dir; }
-      setze(feld, el('p', 'ab-auftrag', d.einleitung), p, el('p', 'ab-frage', 'Wer möchten Sie sein?'), liste);
+      const alt = speicher.hole(d);
+      setze(feld, alt && altesSpiel(alt), el('p', 'ab-auftrag', d.einleitung), p, el('p', 'ab-frage', alt ? 'Oder neu beginnen: Wer möchten Sie sein?' : 'Wer möchten Sie sein?'), liste);
     }
-    function beginne() {
-      z = neuerStand();
+    /** A game that was left before its end: go on with it or delete it. */
+    function altesSpiel(alt) {
+      const k = el('div', 'ab-alt'), steuer = el('p', 'ab-steuer'), wer = d.helden[alt.held];
+      steuer.append(knopf('ab-knopf', 'Weiterspielen', () => { held = wer; beginne({ ...neuerStand(), ...alt.z }); }),
+        knopf('ab-knopf ab-zweit', 'Spielstand löschen', () => { speicher.loesche(); waehle(); feld.querySelector('.ab-held').focus({ preventScroll: true }); }));
+      k.append(el('p', 'ab-urteil', 'Ihr letztes Spiel ist noch da'),
+        el('p', '', [wer.name, d.orte.length > 1 && ortVon(szenen.get(alt.z.szene)).titel, alt.z.punkte + ' von ' + maxPunkte + ' Punkten'].filter(Boolean).join(' · ')), steuer);
+      return k;
+    }
+    /** stand: a new state, or the one of a saved game; both start at the entrance of the place of their next scene. */
+    function beginne(stand) {
+      z = stand;
       kopf.hidden = buehne.hidden = false;
       ort = null;
       handy.oeffne();
-      const erste = d.szenen[0], hier = ortVon(erste);
+      const erste = szenen.get(z.szene), hier = ortVon(erste);
       betrete(hier);
       alleLeute.forEach(p => { p.ort = p.startOrt; [p.x, p.y] = p.startPlatz; p.blick = p.blickStart; });
       stelleAuf(erste);
