@@ -654,6 +654,12 @@
       const titel = el('p', 'ab-urteil', urteil);
       if (erste && punkte) titel.append(el('span', 'ab-punkte', '+' + punkte));
       merk.append(titel);
+      const warum = typeof a.warum === 'number' ? (a.warum > 1 ? ['Sie hatten ' + a.warum + ' Fehler. Für alle Punkte darf es höchstens einer sein.'] : []) : a.warum || [];
+      if (punkte < 2 && warum.length) {
+        const l = el('ul', 'ab-warum');
+        l.append(...warum.map(x => el('li', '', x)));
+        merk.append(l);
+      }
       if (punkte < 2) merk.append(el('p', '', s.tipp));
       else {
         merk.append(el('p', '', s.merke));
@@ -713,7 +719,8 @@
       nichtVerdeckt: text => schirm().nichtVerdeckt(text),
       ueberspringen: s => knopf('ab-knopf ab-zweit', 'Überspringen', () => { aufraeumen(); folge(s, {}); }),
       /** The task is over: fehler → points, then the usual reaction. */
-      fertig: (s, punkte) => { aufraeumen(); werte(s, { punkte, wirkung: s.wirkung[punkte], weiter: s.weiter }); },
+      /** warum: what cost the points, a number of mistakes or a list of sentences; the learner always sees it. */
+      fertig: (s, punkte, warum) => { aufraeumen(); werte(s, { punkte, warum, wirkung: s.wirkung[punkte], weiter: s.weiter }); },
     };
     function aufraeumen() {
       if (z.ende) z.ende();

@@ -119,7 +119,7 @@
         const blatt = w.el('div', 'ab-schriftstueck'), l = w.el('ul');
         blatt.append(w.el('p', 'ab-name', 'Aus dem Lebenslauf von ' + kunde.name), l);
         s.teile.forEach(q => l.append(w.el('li', '', w.ersetze(q.wege[0]))));
-        w.setze(blatt, w.el('p', 'ab-auftrag', w.ersetze(s.fertig)), steuer('', 'Zum Ergebnis', () => w.fertig(s, punkte(fehler))));
+        w.setze(blatt, w.el('p', 'ab-auftrag', w.ersetze(s.fertig)), steuer('', 'Zum Ergebnis', () => w.fertig(s, punkte(fehler), fehler)));
         w.zeigeAlles();
       }
       w.modus('spiel');

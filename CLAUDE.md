@@ -398,7 +398,7 @@ How it is written: a ` ```abenteuer ` block holds one line,
 - `art: akte` (`abenteuer-akte.js`): a case file. The player marks suspicious lines of a message or advert, checks the firm and stamps it
   ECHT or FAKE. The scene has `kopf`, `echt` (true or false), 4 to 9 `zeilen` (`text`, `grund`, `spur: true` for a trace), 2 to 4
   `wege` (`name`, `fund`), of which only `zeit` can be used, and `loesung`. Two points need the right stamp, one check and at most
-  one line wrong or missed. `brief: true` makes it a letter from a firm: mark the mistakes, stamps IN ORDNUNG and FEHLER. Rules are tested in `assets/akte.test.js`.
+  one line wrong or missed. It runs in three screens (read, check, stamp), then the verdict with its reason stands above the stamped paper. `brief: true` makes it a letter from a firm: mark the mistakes, stamps IN ORDNUNG and FEHLER. Rules are tested in `assets/akte.test.js`.
 - `art: wuerfeln` (`abenteuer-wuerfel.js`): rounds against somebody with a die of 20. Each of the 3 to 7 `runden` has `sagt`, three
   `wege` (`text`, `kraft`: mut, geduld or ordnung, `gut`: 2 right, 1 possible, 0 wrong; the better the answer, the lower the number
   needed), `hilft` (things from the backpack), `klappt`, `daneben` and `darum` (the reason, always shown). `kulisse`: wald, fluss, burg, zirkus, western, gericht;
@@ -511,11 +511,14 @@ How it is written: a ` ```abenteuer ` block holds one line,
 - `szenen`: one talk each, with `uhr`, `auftrag`, `text`, three `antworten` worth 2, 1 and 0 points, each with a
   `wirkung`; `tipp` after a weak answer, `merke` (the rule), `satz` (the phrase the learner collects), optional `weiter`,
   `plaetze`, `treff`, `knopf`, `laune`. `{name}`, `{vorname}`, `{anrede}` stand for the chosen figure.
+- **Nobody has to guess why points are missing:** a task hands `w.fertig(s, points, why)` the number of mistakes or a list of sentences, and the end screen shows it. A tap that counts as a mistake
+  says ✗ at once, never ✓; what counts as a mistake stands in the instructions.
 - Wrong answers are funny, never humiliating; nobody is laughed at for their origin or language.
 - **On a phone** the running game fills the screen (`.ab-voll`, `oeffne()` in `abenteuer.js`; owner's wish, for all games): a square picture that never
   changes its size, clock and buttons in a column beside it, below it the text, the only part that scrolls; the main button sticks to its bottom.
   ✕ or the back button leaves, "Weiterspielen" returns. A phone on its side shows the text beside the picture. So own pictures of tasks must work
-  as a square too (`b` = `h`). Tablets and computers keep the game in the page. Keep texts short: a talk with its three answers should fit one screen.
+  as a square too (`b` = `h`). What a tap adds (answer, reason) scrolls into view by itself (`folgeNeuem` in `Handy`; `browser.cjs` checks it); better still, it
+  takes the place of the tapped button. The main button never sits over something the learner must see first. Tablets and computers keep the game in the page. Keep texts short: a talk with its three answers should fit one screen.
 - Mouse, touch, arrow keys and Enter work; a button walks to the next person, so nobody has to find the way.
 - Sounds (`abenteuer-ton.js`): short tones made by the browser, no files. `ton(name)` in the engine, `w.ton(name)` in tasks;
   the button 🔊 in the head line switches them off for the open page. A sound only repeats what the page also shows.

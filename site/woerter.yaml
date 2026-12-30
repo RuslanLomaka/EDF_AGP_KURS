@@ -701,6 +701,9 @@ knoepfe:
   "Noch einmal spielen": {uk: "Зіграти ще раз", ar: "العب مرة أخرى", fa: "دوباره بازی کنید", tr: "Tekrar oyna", bg: "Играй отново", ro: "Joacă din nou", pl: "Zagraj jeszcze raz", ku: "Careke din bilîze"}
   "Nächste Uhrzeit": {uk: "Наступний час", ar: "الوقت التالي", fa: "ساعت بعدی", tr: "Sonraki saat", bg: "Следващ час", ro: "Ora următoare", pl: "Następna godzina", ku: "Saeta din"}
   "Neue Runde": {uk: "Новий раунд", ar: "جولة جديدة", fa: "دور جدید", tr: "Yeni tur", bg: "Нов рунд", ro: "Rundă nouă", pl: "Nowa runda", ku: "Gera nû"}
+  "Weiter: Firma prüfen": {uk: "Далі: перевірити фірму", ar: "التالي: فحص الشركة", fa: "بعدی: بررسی شرکت", tr: "İleri: Firmayı kontrol et", bg: "Напред: провери фирмата", ro: "Mai departe: verifică firma", pl: "Dalej: sprawdź firmę", ku: "Pêş: şîrketê kontrol bike"}
+  "Weiter: Nachsehen": {uk: "Далі: перевірити", ar: "التالي: تحقّق", fa: "بعدی: بررسی", tr: "İleri: Kontrol et", bg: "Напред: провери", ro: "Mai departe: verifică", pl: "Dalej: sprawdź", ku: "Pêş: kontrol bike"}
+  "Weiter: Stempel wählen": {uk: "Далі: вибрати печатку", ar: "التالي: اختيار الختم", fa: "بعدی: انتخاب مُهر", tr: "İleri: Damgayı seç", bg: "Напред: избери печат", ro: "Mai departe: alege ștampila", pl: "Dalej: wybierz pieczątkę", ku: "Pêş: mohrê hilbijêre"}
   "Stempel: ECHT": {uk: "Печатка: СПРАВЖНЄ", ar: "الختم: حقيقي", fa: "مُهر: واقعی", tr: "Damga: GERÇEK", bg: "Печат: ИСТИНСКО", ro: "Ștampilă: ADEVĂRAT", pl: "Pieczątka: PRAWDZIWE", ku: "Mohr: RASTÎN"}
   "Stempel: FAKE": {uk: "Печатка: ФАЛЬШИВЕ", ar: "الختم: مزيف", fa: "مُهر: دروغین", tr: "Damga: SAHTE", bg: "Печат: ФАЛШИВО", ro: "Ștampilă: FALS", pl: "Pieczątka: FAŁSZYWE", ku: "Mohr: DEREWÎN"}
   "Programm starten": {uk: "Запустити програму", ar: "شغّل البرنامج", fa: "اجرای برنامه", tr: "Programı başlat", bg: "Стартирай програмата", ro: "Pornește programul", pl: "Uruchom program", ku: "Bernameyê bide destpêkirin"}

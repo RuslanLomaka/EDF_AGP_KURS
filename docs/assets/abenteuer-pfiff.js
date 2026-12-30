@@ -126,7 +126,7 @@
         if (nr < s.faelle.length) { fall(); return; }
         const steuer = w.el('p', 'ab-steuer');
         laeuft = false; gezeigt = ''; w.ton('pfiff');
-        steuer.append(w.knopf('ab-knopf', 'Zum Ergebnis', () => w.fertig(s, punkte(fehler))));
+        steuer.append(w.knopf('ab-knopf', 'Zum Ergebnis', () => w.fertig(s, punkte(fehler), fehler)));
         w.setze(w.el('p', 'ab-auftrag', w.ersetze(s.fertig)), notizbuch(), steuer);
         zeigeText();
       }

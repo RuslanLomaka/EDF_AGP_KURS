@@ -102,7 +102,7 @@
           m.append(w.el('p', 'ab-urteil', 'Richtig!'), w.el('p', '', w.ersetze(text)));
           const fertig = nr === s.fragen.length;
           if (fertig) m.append(w.el('p', '', w.ersetze(s.fertig)));
-          w.setze(m, steuer(fertig ? w.knopf('ab-knopf', 'Zum Ergebnis', () => w.fertig(s, punkte(fehler))) : w.knopf('ab-knopf', 'Weiter', frage)), blatt());
+          w.setze(m, steuer(fertig ? w.knopf('ab-knopf', 'Zum Ergebnis', () => w.fertig(s, punkte(fehler), fehler)) : w.knopf('ab-knopf', 'Weiter', frage)), blatt());
           zeigeText();
         };
         if (f.zeile) {

@@ -120,7 +120,7 @@
         w.ton('fund');
         const steuer = w.el('p', 'ab-steuer'), e = w.el('div', 'ab-antwortkasten gut');
         e.append(w.el('strong', '', '✓ Der Plan passt! '), w.ersetze(s.fertig));
-        steuer.append(w.knopf('ab-knopf', 'Zum Ergebnis', () => w.fertig(s, punkte(falsch))));
+        steuer.append(w.knopf('ab-knopf', 'Zum Ergebnis', () => w.fertig(s, punkte(falsch), falsch)));
         w.setze(leiste(), e, steuer);
         sichtbar();
       }

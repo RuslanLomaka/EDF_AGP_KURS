@@ -122,9 +122,11 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, feh
     /** Taps every clue, uses all the time for checking and takes the right stamp. */
     akte: async s => {
       for (const z of s.zeilen.filter(x => x.spur)) await feld.locator('.ab-zeile').nth(s.zeilen.indexOf(z)).click();
+      await feld.locator('.ab-zu-wegen').click();
       for (let i = 0; i < s.zeit; i++) await feld.locator('.ab-weg-pruefen:enabled').first().click();
+      await feld.locator('.ab-zu-stempel').click();
       await feld.locator(s.echt ? '.ab-stempel-echt' : '.ab-stempel-fake').click();
-      await feld.getByRole('button', { name: W('Zum Ergebnis') }).click();
+      await feld.locator('.ab-zum-ergebnis').click();
     },
     /** First a wrong program (a trap at the start), then the repaired one. */
     programm: async s => {

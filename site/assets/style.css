@@ -1247,6 +1247,7 @@ html.ab-offen { overflow: hidden; }
 .ab-voll .ab-feld p { margin: 0.35rem 0; }
 .ab-voll .ab-feld :is(.ab-text, .ab-auftrag, .ab-urteil) { font-size: 1rem; }
 .ab-voll .ab-dialog { display: block; }
+.ab-voll .ab-dialog .ab-name:has(small) ~ * { clear: left; }  /* not one line beside the portrait and the next below it */
 .ab-voll .ab-dialog .ab-portrait { float: left; width: 2.7rem; height: 2.7rem; margin: 0 0.55rem 0.1rem 0; }
 .ab-voll .ab-dialog .ab-dingbild { float: left; width: 3.4rem; height: 3.4rem; margin: 0 0.6rem 0.2rem 0; }
 .ab-voll .ab-name small { display: block; margin: 0; line-height: 1.25; }
@@ -1339,11 +1340,16 @@ button.ab-tag:disabled { color: #857c66; background: #e2dac5; text-decoration: l
 .ab-zeile small { display: block; margin-top: 0.25rem; font-weight: 650; }
 .ab-zeile.spur { border: 2px solid #c0392b; background: #fdecea; }
 .ab-zeile.spur small { color: #97271b; }
-.ab-zeile.normal { border-style: solid; background: #eef3ee; }
-.ab-zeile.normal small { color: #2c5e30; }
+.ab-zeile.normal { border-style: solid; background: #f1efe6; }
+.ab-zeile.normal small { color: #5b5340; }
+.ab-warum { margin: 0.3rem 0 0.5rem; padding-left: 1.2rem; font-weight: 650; }
 .ab-befund { margin: 0.5rem 0; padding: 0.55rem 0.9rem; border-left: 5px solid var(--ton); border-radius: 0 10px 10px 0; background: var(--ton-soft); }
 .ab-weg-pruefen:disabled { opacity: 0.5; cursor: default; }
-.ab-wege { margin-bottom: 0.9rem; }
+/* the answer to a check stands where its button was */
+.ab-weg-liste, .ab-stempel-wahl { display: grid; gap: 0.5rem; margin: 0.5rem 0 0.8rem; }
+.ab-weg-liste .ab-befund { margin: 0; }
+.ab-spiel .ab-stempel-wahl p { margin: -0.3rem 0 0.4rem; text-align: center; }
+.ab-schritt { display: block; margin-bottom: 0.15rem; color: var(--ton); font-weight: 700; }
 .ab-stempel-echt { background: #1f6b2a; border-color: #1f6b2a; }
 .ab-stempel-echt:hover { background: #185521; }
 .ab-stempel-fake { background: #b3261a; border-color: #b3261a; }

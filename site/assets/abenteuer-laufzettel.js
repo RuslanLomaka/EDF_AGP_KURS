@@ -103,7 +103,7 @@
       }
       function schluss() {
         zeige('zu'); w.ton('aufstieg');
-        w.setze(w.el('p', 'ab-auftrag', w.ersetze(s.fertig)), steuer('', 'Zum Ergebnis', () => w.fertig(s, punkte(fehler))));
+        w.setze(w.el('p', 'ab-auftrag', w.ersetze(s.fertig)), steuer('', 'Zum Ergebnis', () => w.fertig(s, punkte(fehler), fehler)));
         zeigeText();
       }
       w.modus('spiel');

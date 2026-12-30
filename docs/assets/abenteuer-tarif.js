@@ -125,7 +125,7 @@
         const ja = abstimmung.filter(Boolean).length;
         if (gilt(s, paket)) {
           zufrieden = true; w.ton('stempel');
-          w.setze(w.el('p', 'ab-frage', ja + ' von 4 Mitgliedern sagen Ja, und die Kasse reicht: Der Tarifvertrag steht!'), w.el('p', 'ab-auftrag', w.ersetze(s.fertig)), steuer('Zum Ergebnis', () => w.fertig(s, punkte(fehler)), ''));
+          w.setze(w.el('p', 'ab-frage', ja + ' von 4 Mitgliedern sagen Ja, und die Kasse reicht: Der Tarifvertrag steht!'), w.el('p', 'ab-auftrag', w.ersetze(s.fertig)), steuer('Zum Ergebnis', () => w.fertig(s, punkte(fehler), fehler), ''));
           zeigeText();
           return;
         }

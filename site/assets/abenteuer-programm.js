@@ -54,7 +54,7 @@
           if (halt < 0) {
             w.ton('fund');
             meldung.textContent = '✓ ' + s.fertig;
-            const mehr = w.knopf('ab-knopf', 'Zum Ergebnis', () => w.fertig(s, punkte(stopps)));
+            const mehr = w.knopf('ab-knopf', 'Zum Ergebnis', () => w.fertig(s, punkte(stopps), stopps));
             steuer.replaceChildren(mehr);
             mehr.focus({ preventScroll: true });
             return;

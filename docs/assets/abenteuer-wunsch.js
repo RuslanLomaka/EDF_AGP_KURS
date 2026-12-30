@@ -116,7 +116,7 @@
       }
       function schluss() {
         zeige('gut');
-        w.setze(w.el('p', 'ab-auftrag', w.ersetze(s.fertig)), steuer('', 'Zum Ergebnis', () => w.fertig(s, punkte(fehler))));
+        w.setze(w.el('p', 'ab-auftrag', w.ersetze(s.fertig)), steuer('', 'Zum Ergebnis', () => w.fertig(s, punkte(fehler), fehler)));
         w.zeigeAlles();
       }
       w.modus('spiel');

@@ -110,7 +110,7 @@
       }
       function schluss() {
         const e = w.el('p', 'ab-steuer');
-        e.append(w.knopf('ab-knopf', 'Zum Ergebnis', () => w.fertig(s, punkte(fehler))));
+        e.append(w.knopf('ab-knopf', 'Zum Ergebnis', () => w.fertig(s, punkte(fehler), fehler)));
         w.setze(w.el('p', 'ab-auftrag', w.ersetze(s.fertig)), zugriff(), e);
         zeigeText();
       }

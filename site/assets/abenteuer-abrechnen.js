@@ -102,7 +102,7 @@
         w.ton(soll === imBeutel ? 'gut' : 'muenzen');
         const m = w.el('div', 'ab-merke ab-merke-2'), mehr = w.el('p', 'ab-steuer');
         m.append(w.el('p', 'ab-urteil', 'Die Waage steht gerade: ' + geld(soll) + '!'), w.el('p', '', text));
-        mehr.append(w.knopf('ab-knopf', 'Zum Ergebnis', () => w.fertig(s, punkte(fehler))));
+        mehr.append(w.knopf('ab-knopf', 'Zum Ergebnis', () => w.fertig(s, punkte(fehler), fehler)));
         w.setze(m, mehr);
         zeigeText();
       }

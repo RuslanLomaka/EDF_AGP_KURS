@@ -122,7 +122,7 @@
         abstimmung = true; seit = performance.now();
         w.ton(an ? 'stempel' : 'nein');
         w.setze(w.el('p', 'ab-frage', n + ' von ' + SITZE + ' Stimmen: ' + (an ? 'Der Beschluss gilt!' : 'Das ist keine Mehrheit.')), w.el('p', 'ab-auftrag', w.ersetze(s.fertig[an ? 0 : 1])),
-          steuer('Zum Ergebnis', () => w.fertig(s, punkte(n, fehler)), ''));
+          steuer('Zum Ergebnis', () => w.fertig(s, punkte(n, fehler), fehler), ''));
         zeigeText();
       }
       w.modus('spiel');

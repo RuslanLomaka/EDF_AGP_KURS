@@ -78,6 +78,25 @@
       addEventListener('popstate', () => this.schliesse());
       Handy.passt.addEventListener('change', () => { if (!Handy.passt.matches && this.offen) this.verlasse(); else this.zeigePause(); });
       this.zeigePause();
+      this.folgeNeuem();
+    }
+    /** What a tap adds to the screen (an answer, a reason, a finding) comes into view, above the button that sticks to the bottom. */
+    folgeNeuem() {
+      const { feld, box } = this.r;
+      let getippt = 0;
+      ['click', 'keydown'].forEach(a => box.addEventListener(a, () => { getippt = performance.now(); }, true));
+      new MutationObserver(alle => {
+        if (!this.offen || performance.now() - getippt > 600) return;
+        if (alle.some(m => m.target === feld && m.removedNodes.length)) return;  // a whole new screen starts at its top
+        const neu = alle.flatMap(m => [...m.addedNodes]).filter(n => n.nodeType === 1 && n.isConnected && n.textContent.trim() && !n.closest('.ab-steuer, .hilfe-text, .ab-knopf')).pop();
+        if (neu) this.holeInsBild(neu);
+      }).observe(feld, { childList: true, subtree: true });
+    }
+    holeInsBild(e) {
+      const { feld } = this.r, letzte = feld.lastElementChild, r = e.getBoundingClientRect(), oben = feld.getBoundingClientRect().top + 4;
+      const unten = Math.min(feld.getBoundingClientRect().bottom, letzte && getComputedStyle(letzte).position === 'sticky' && !letzte.contains(e) ? letzte.getBoundingClientRect().top : Infinity) - 4;
+      if (r.bottom > unten) feld.scrollTop += Math.min(r.bottom - unten, r.top - oben);
+      else if (r.top < oben) feld.scrollTop -= oben - r.top;
     }
     get offen() { return this.r.box.classList.contains('ab-voll'); }
     oeffne() {

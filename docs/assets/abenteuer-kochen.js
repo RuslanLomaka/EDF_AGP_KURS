@@ -127,7 +127,7 @@
         e.append(...Object.entries(OHREN).map(([k, name]) => w.knopf('ab-stellung ab-ohr-' + k, name, () => {
           const ok = k === s.ohr.was;
           misslungen(ok ? 0 : 1);
-          w.setze(kasten(ok, ok ? '✓ Richtig gehört! ' : '✗ Es war das ' + OHREN[s.ohr.was] + '. ', s.ohr.darum), w.el('p', 'ab-auftrag', w.ersetze(s.fertig)), steuer('Zum Ergebnis', () => w.fertig(s, punkte(fehler)), ''));
+          w.setze(kasten(ok, ok ? '✓ Richtig gehört! ' : '✗ Es war das ' + OHREN[s.ohr.was] + '. ', s.ohr.darum), w.el('p', 'ab-auftrag', w.ersetze(s.fertig)), steuer('Zum Ergebnis', () => w.fertig(s, punkte(fehler), fehler), ''));
           zeigeText();
         })));
         w.setze(redet(an, s.ohr.sagt, 'froh'), topf(), w.el('p', 'ab-frage', 'Mit welchem Ohr hat ' + an.name + ' vor allem gehört?'), e, w.ueberspringen(s));

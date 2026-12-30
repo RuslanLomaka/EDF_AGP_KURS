@@ -168,7 +168,7 @@
             const r = w.el('div', 'ab-merke ab-merke-2');
             r.setAttribute('aria-live', 'polite');
             r.append(w.el('p', 'ab-urteil', 'Richtig!'), w.el('p', '', w.ersetze(x.darum)), w.el('p', '', w.ersetze(s.fertig)));
-            w.setze(r, steuer(w.knopf('ab-knopf', 'Zum Ergebnis', () => w.fertig(s, punkte(fehler)))));
+            w.setze(r, steuer(w.knopf('ab-knopf', 'Zum Ergebnis', () => w.fertig(s, punkte(fehler), fehler))));
             zeigeText();
           });
           b.append(w.el('span', 'ab-buchstabe', 'ABC'[i]), w.el('span', '', w.ersetze(x.text)));

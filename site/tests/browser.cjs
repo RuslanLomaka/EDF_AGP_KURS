@@ -350,10 +350,33 @@ async function verteilt(liste, n, tu) {  // n pages at the same time
       if (x.knopf[3] > x.h) f.push('game on a phone: one must scroll to the button');
     };
   };
+  // on a phone: everything a tap adds to the text (an answer, a reason) must be in view, not behind the button at the bottom
+  const ungesehen = () => {
+    window.ungesehen = [];
+    addEventListener('DOMContentLoaded', () => {
+      const feld = document.querySelector('.ab-feld');
+      if (!feld) return;
+      let getippt = -1e9;
+      document.addEventListener('click', () => { getippt = performance.now(); }, true);
+      new MutationObserver(alle => {
+        if (performance.now() - getippt > 600 || alle.some(m => m.target === feld && m.removedNodes.length)) return;
+        const neu = alle.flatMap(m => [...m.addedNodes]).filter(n => n.nodeType === 1 && n.textContent.trim() && !n.closest('.ab-steuer'));
+        requestAnimationFrame(() => {
+          if (!neu.length || !document.querySelector('.ab-voll')) return;
+          const letzte = feld.lastElementChild, r = feld.getBoundingClientRect(), unten = getComputedStyle(letzte).position === 'sticky' ? letzte.getBoundingClientRect().top : r.bottom;
+          const da = neu.filter(e => e.isConnected && e.offsetHeight);
+          if (da.length && !da.some(e => { const x = e.getBoundingClientRect(); return Math.min(x.bottom, unten) - Math.max(x.top, r.top) >= Math.min(18, x.height - 1); })) {
+            window.ungesehen.push(feld.closest('[data-abenteuer]').dataset.art + ' .' + da[0].className + ' „' + da[0].textContent.slice(0, 50) + '“');
+          }
+        });
+      }).observe(feld, { childList: true, subtree: true });
+    });
+  };
   const partien = spiele.flatMap(s => {
     const spielen = async (art, wie, flott) => {
       const c = await kontext(art);
       if (flott) await c.addInitScript(schnell);
+      if (art === PHONE) await c.addInitScript(ungesehen);
       const p = await auf(c, s.url), f = [];
       p.setDefaultTimeout(12000);
       const d = await p.locator('[data-abenteuer]').evaluate(e => JSON.parse(e.dataset.abenteuer));
@@ -361,6 +384,7 @@ async function verteilt(liste, n, tu) {  // n pages at the same time
         const wo = await p.locator('.ab-feld').innerText({ timeout: 2000 }).catch(() => '?');
         f.push('game: ' + e.message.split('\n').slice(0, 4).map(x => x.trim()).join(' ') + ' | ' + (flott ? 'moving' : JSON.stringify(wie)) + ' | on the screen: ' + wo.replace(/\s+/g, ' ').slice(0, 260));
       });
+      if (art === PHONE) f.push(...await p.evaluate(() => [...new Set(window.ungesehen)]).then(l => l.map(x => 'game on a phone: an answer appears out of sight: ' + x)));
       fehler.push(...f.map(t => s.url + ' ' + t));
       await c.close();
     };

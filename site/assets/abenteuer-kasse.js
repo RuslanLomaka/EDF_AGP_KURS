@@ -145,7 +145,7 @@
         if (!ok) fehler += 1;
         w.ton(ok ? 'fund' : 'nein');
         e.append(w.el('strong', '', ok ? '✓ Genau! ' : '✗ Nicht ganz. '), zahl(s.lohn) + ' ' + W.vorher + ' − ' + zahl(s.lohn - bleibt) + ' ' + W.weg + ' = ' + zahl(bleibt) + ' ' + W.rest + '.');
-        steuer.append(w.knopf('ab-knopf', 'Zum Ergebnis', () => w.fertig(s, punkte(fehler))));
+        steuer.append(w.knopf('ab-knopf', 'Zum Ergebnis', () => w.fertig(s, punkte(fehler), fehler)));
         w.setze(kiste(), e, w.el('p', 'ab-text', w.ersetze(s.fertig)), steuer);
         zeigeText();
       }

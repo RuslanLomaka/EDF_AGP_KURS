@@ -110,7 +110,7 @@
         const m = w.el('div', 'ab-merke ab-merke-2');
         m.append(w.el('p', 'ab-urteil', 'Der Lebenslauf ist fertig!'), w.el('p', '', text));
         const mehr = w.el('p', 'ab-steuer');
-        mehr.append(w.knopf('ab-knopf', 'Zum Ergebnis', () => w.fertig(s, punkte(fehler))));
+        mehr.append(w.knopf('ab-knopf', 'Zum Ergebnis', () => w.fertig(s, punkte(fehler), fehler)));
         w.setze(liste(i => {
           if (!s.luecke || i !== riss) return null;
           const e = w.el('div', 'ab-lage ab-luecke voll'), t = w.el('span', 'ab-liegt'), gut = s.luecke.wege.find(x => x.gut);

@@ -58,7 +58,7 @@
           m.append(urteil, w.el('p', '', w.ersetze(sache.text)));
           const mehr = w.el('p', 'ab-steuer');
           mehr.append(offen().length ? w.knopf('ab-knopf', 'Weitersuchen', () => { z.weitersuchen(); w.zeigeAlles(); })
-            : w.knopf('ab-knopf', 'Fertig!', () => w.fertig(s, punkteFuer(fehler, 1, 3))));
+            : w.knopf('ab-knopf', 'Fertig!', () => w.fertig(s, punkteFuer(fehler, 1, 3), fehler)));
           w.setze(m, mehr);
           w.zeigeAlles();
         };
@@ -80,7 +80,7 @@
       const alle = w.kern.mische ? w.kern.mische(s.faellt.slice()) : s.faellt;
       let fehler = 0, gefangen = 0;
       const gute = alle.filter(x => x.gut).length;
-      const ende = () => w.fertig(s, punkteFuer(fehler, 1, 4));
+      const ende = () => w.fertig(s, punkteFuer(fehler, 1, 4), fehler);
       if (w.ruhig.matches) {
         let i = 0;
         const eins = () => {
@@ -246,7 +246,7 @@
           if (fertigKabel.size === s.paare.length) {
             z.licht = w.ruhig.matches ? 1 : 0.01;
             meldung.textContent = s.fertig;
-            setTimeout(() => w.fertig(s, punkteFuer(fehler, 1, 3)), w.ruhig.matches ? 0 : 1600);
+            setTimeout(() => w.fertig(s, punkteFuer(fehler, 1, 3), fehler), w.ruhig.matches ? 0 : 1600);
           }
         });
         b.dataset.nr = nr;

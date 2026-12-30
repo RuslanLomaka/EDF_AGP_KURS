@@ -143,7 +143,7 @@
           const karte = w.el('div', 'ab-zwischentitel');
           karte.append(...w.ersetze(s.titel).split('\n').map(x => w.el('p', '', x)));
           teile.push(w.el('p', 'ab-meldung', '🎬 Gekauft! Diese Szene kommt in den Film.'), karte, liste);
-          steuer.append(w.knopf('ab-knopf', 'Zum Ergebnis', () => w.fertig(s, punkte(fehler))));
+          steuer.append(w.knopf('ab-knopf', 'Zum Ergebnis', () => w.fertig(s, punkte(fehler), fehler)));
         }
         w.setze(...teile, steuer);
         zeigeText();

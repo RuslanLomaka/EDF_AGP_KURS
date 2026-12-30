@@ -114,7 +114,7 @@
       }
       function schluss() {
         zeige('zu'); w.ton('aufstieg');
-        w.setze(w.el('p', 'ab-auftrag', w.ersetze(s.fertig)), steuer('', 'Zum Ergebnis', () => w.fertig(s, punkte(pfiffe))));
+        w.setze(w.el('p', 'ab-auftrag', w.ersetze(s.fertig)), steuer('', 'Zum Ergebnis', () => w.fertig(s, punkte(pfiffe), pfiffe)));
         zeigeText();
       }
       w.modus('spiel');

@@ -126,7 +126,7 @@
         wege.append(...(w.kern.mische || (x => x))(s.dann.wege.map((text, i) => ({ text, i }))).map(({ text, i }) => w.knopf('ab-antwort ab-weg', w.ersetze(text), () => {
           if (i) fehler += 1;
           zeige(i ? 'stift' : 'gut'); w.ton(i ? 'nein' : 'gut');
-          w.setze(kasten(!i, i ? 'Lieber nicht.' : 'Genau so!', s.dann.darum), w.el('p', 'ab-auftrag', w.ersetze(s.fertig)), steuer('', 'Zum Ergebnis', () => w.fertig(s, punkte(fehler))));
+          w.setze(kasten(!i, i ? 'Lieber nicht.' : 'Genau so!', s.dann.darum), w.el('p', 'ab-auftrag', w.ersetze(s.fertig)), steuer('', 'Zum Ergebnis', () => w.fertig(s, punkte(fehler), fehler)));
           w.zeigeAlles();
         })));
         w.setze(rede(kunde, s.dann.frage, 'froh'), wege, w.ueberspringen(s));
