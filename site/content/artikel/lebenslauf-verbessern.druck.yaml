@@ -12,34 +12,34 @@ blatt:
     - ["Eine Lücke erklärt man kurz und ohne Entschuldigung.", ja]
     - ["Fünfzig gleiche Bewerbungen sind besser als fünf passende.", nein]
   rechnen:
-    titel: "Rechnen Sie: Finden Sie die Zahl für den Lebenslauf."
-    beispiel: {person: bao, text: "Er näht 3 Hosen am Tag. Das sind in 5 Tagen **15 Hosen**.", leiste: ["3 Hosen", "mal 5 Tage", "=", "15 Hosen"]}
-    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    titel: "Der Satz ist schwach. Was hilft?"
+    beispiel: {person: bao, text: "Bei Bao steht: „fleißig“. Das sagen alle. Besser ist **ein Beweis**.", leiste: ["fleißig", "jeden Tag da", "=", "ein Beweis"]}
+    anleitung: "Suchen Sie die beste Lösung. Schreiben Sie den Buchstaben in das Kästchen."
     plaetze:
       - person: kolossal
-        text: "Er trägt **{}** pro Stunde. Eine Schicht hat 8 Stunden. Pro Schicht: ____"
+        text: "{}"
         varianten:
-          - ["10 Kisten", "80 Kisten", "18 Kisten", "70 Kisten"]
-          - ["20 Kisten", "160 Kisten", "28 Kisten", "140 Kisten"]
-          - ["15 Kisten", "120 Kisten", "23 Kisten", "105 Kisten"]
-          - ["30 Kisten", "240 Kisten", "38 Kisten", "210 Kisten"]
-          - ["25 Kisten", "200 Kisten", "33 Kisten", "175 Kisten"]
+          - ["Er schreibt: „im Lager gearbeitet“. Niemand weiß, wie viel er geschafft hat.", "eine Zahl dazuschreiben", "größere Schrift nehmen", "mehr Farben benutzen"]
+          - ["Er schreibt: „weltbester Heber“. Das stimmt nicht ganz.", "ehrlich und genau schreiben", "größere Schrift nehmen", "mehr Farben benutzen"]
+          - ["Er schreibt: „zuständig für neue Kollegen“. Er hat vier Leuten alles gezeigt.", "„4 Kollegen eingearbeitet“", "größere Schrift nehmen", "mehr Farben benutzen"]
+          - ["Er kennt die Zahl nicht genau, ungefähr 90 Kisten.", "„rund 90“ schreiben", "größere Schrift nehmen", "mehr Farben benutzen"]
+          - ["Er schreibt: „Umsatz der Firma: 84.000 Euro im März“. Das ist geheim.", "Firmenzahlen weglassen", "größere Schrift nehmen", "mehr Farben benutzen"]
       - person: trude
-        text: "Sie hat **{}** ausgeliefert, jede Woche gleich viele. Das waren 10 Wochen. Pro Woche: ____"
+        text: "{}"
         varianten:
-          - ["450 Pakete", "45 Pakete", "460 Pakete", "40 Pakete"]
-          - ["620 Pakete", "62 Pakete", "630 Pakete", "60 Pakete"]
-          - ["380 Pakete", "38 Pakete", "390 Pakete", "30 Pakete"]
-          - ["540 Pakete", "54 Pakete", "550 Pakete", "50 Pakete"]
-          - ["710 Pakete", "71 Pakete", "720 Pakete", "70 Pakete"]
+          - ["Zwei Jahre hat sie ihren Vater gepflegt. Im Lebenslauf steht dort nichts.", "kurz und ehrlich nennen", "„sehr motiviert“ schreiben", "ein Zeugnis erfinden"]
+          - ["Sie schickt allen Firmen denselben Lebenslauf.", "an die Anzeige anpassen", "„sehr motiviert“ schreiben", "ein Zeugnis erfinden"]
+          - ["Sie sucht für jede Stelle alte Daten zusammen, jedes Mal neu.", "Master-Lebenslauf anlegen", "„sehr motiviert“ schreiben", "ein Zeugnis erfinden"]
+          - ["In der Anzeige steht: „Führerschein zwingend“. Sie hat ihn, aber er steht nirgends.", "Führerschein eintragen", "„sehr motiviert“ schreiben", "ein Zeugnis erfinden"]
+          - ["In der Anzeige steht „Tourenplanung“, bei ihr „Wege überlegt“. Sie meint dasselbe.", "Wort aus der Anzeige nehmen", "„sehr motiviert“ schreiben", "ein Zeugnis erfinden"]
       - person: igor
-        text: "Er hat von **{}** gearbeitet. Volle Jahre im Kurzprofil: ____"
+        text: "{}"
         varianten:
-          - ["Januar 2019 bis Dezember 2024", "6 Jahre", "5 Jahre", "7 Jahre"]
-          - ["Januar 2022 bis Dezember 2024", "3 Jahre", "2 Jahre", "4 Jahre"]
-          - ["Januar 2016 bis Dezember 2024", "9 Jahre", "8 Jahre", "10 Jahre"]
-          - ["Januar 2021 bis Dezember 2024", "4 Jahre", "3 Jahre", "5 Jahre"]
-          - ["Januar 2017 bis Dezember 2024", "8 Jahre", "7 Jahre", "9 Jahre"]
+          - ["Sein Text ist von der KI und klingt wie bei allen.", "eigenes Beispiel erzählen", "die Lücke verstecken", "drei Seiten länger schreiben"]
+          - ["Die KI schreibt: „spricht Spanisch“. Igor spricht kein Spanisch.", "den Satz löschen", "die Lücke verstecken", "drei Seiten länger schreiben"]
+          - ["Er weiß nicht, was er gut gemacht hat. Eine alte Chefin hat es aufgeschrieben.", "ins Arbeitszeugnis schauen", "die Lücke verstecken", "drei Seiten länger schreiben"]
+          - ["In der Anzeige sind Muss-Punkte und Kann-Punkte. Was kommt zuerst?", "jedes Muss beweisen", "die Lücke verstecken", "drei Seiten länger schreiben"]
+          - ["Er hat seinen Text zehnmal gelesen und sieht keine Fehler mehr.", "jemand anderen lesen lassen", "die Lücke verstecken", "drei Seiten länger schreiben"]
   wahl:
     titel: "Muss, Kann oder Angebot?"
     anleitung: "Lesen Sie die Zeile aus der Anzeige. Kreuzen Sie an."
@@ -155,16 +155,16 @@ test:
       - ["Teilt man den Ordner „Bewerbungen“ mit allen Freunden?", nein, "Er ist nur für Sie."]
       - ["Soll man zu jeder Zeile im Lebenslauf etwas erzählen können?", ja, "Jede Zeile ist eine mögliche Frage."]
   wort:
-    - - ["Sie packen 12 Pakete pro Stunde und arbeiten 8 Stunden. Wie viele Pakete schreiben Sie pro Schicht?", "96", "96 Pakete", "12 mal 8."]
-      - ["Sie packen 14 Pakete pro Stunde und arbeiten 5 Stunden. Wie viele Pakete schreiben Sie pro Schicht?", "70", "70 Pakete", "14 mal 5."]
-      - ["Sie packen 20 Pakete pro Stunde und arbeiten 7 Stunden. Wie viele Pakete schreiben Sie pro Schicht?", "140", "140 Pakete", "20 mal 7."]
-      - ["Sie packen 15 Pakete pro Stunde und arbeiten 6 Stunden. Wie viele Pakete schreiben Sie pro Schicht?", "90", "90 Pakete", "15 mal 6."]
-      - ["Sie packen 30 Pakete pro Stunde und arbeiten 4 Stunden. Wie viele Pakete schreiben Sie pro Schicht?", "120", "120 Pakete", "30 mal 4."]
-    - - ["In 5 Tagen kommen 400 Gäste, jeden Tag gleich viele. Wie viele Gäste sind das pro Tag?", "80", "80 Gäste", "400 geteilt durch 5."]
-      - ["In 5 Tagen kommen 250 Gäste, jeden Tag gleich viele. Wie viele Gäste sind das pro Tag?", "50", "50 Gäste", "250 geteilt durch 5."]
-      - ["In 5 Tagen kommen 300 Gäste, jeden Tag gleich viele. Wie viele Gäste sind das pro Tag?", "60", "60 Gäste", "300 geteilt durch 5."]
-      - ["In 5 Tagen kommen 500 Gäste, jeden Tag gleich viele. Wie viele Gäste sind das pro Tag?", "100", "100 Gäste", "500 geteilt durch 5."]
-      - ["In 5 Tagen kommen 200 Gäste, jeden Tag gleich viele. Wie viele Gäste sind das pro Tag?", "40", "40 Gäste", "200 geteilt durch 5."]
+    - - ["Welche Zeile überzeugt? A: im Lager gearbeitet. B: rund 90 Pakete pro Schicht, kaum Fehler. C: immer motiviert.", "B", "b", "Zahl und Ergebnis stehen darin."]
+      - ["Welche Zeile überzeugt? A: 5 Jahre unfallfrei gefahren. B: Fahrer gewesen. C: sehr guter Fahrer.", "A", "a", "Man kann es prüfen."]
+      - ["Welche Zeile überzeugt? A: Mithilfe in der Küche. B: kochen macht Spaß. C: 150 Essen vorbereitet, pünktlich um 12 Uhr fertig.", "C", "c", "Zahl und Ergebnis stehen darin."]
+      - ["Welche Zeile überzeugt? A: nett zu Kunden. B: Kasse mit 200 Kunden am Tag, Abrechnung hat gestimmt. C: zuständig für die Kasse.", "B", "b", "Zahl und Ergebnis stehen darin."]
+      - ["Welche Zeile überzeugt? A: teamfähig. B: gern mit Menschen. C: 3 neue Kollegen eingearbeitet.", "C", "c", "Man sieht, was die Person getan hat."]
+    - - ["Welches Wort passt? Sie haben zwei Neuen alles gezeigt. A: geleitet. B: eingearbeitet. C: erfunden.", "B", "b", "Das Wort ist genau und ehrlich."]
+      - ["Welches Wort passt? Sie haben Pläne für zwölf Leute geschrieben. A: Dienstplan geschrieben. B: Firma geleitet. C: mitgeholfen.", "A", "a", "Das Wort ist genau und ehrlich."]
+      - ["Welches Wort passt? Kunden waren wütend, danach waren sie zufrieden. A: gestritten. B: telefoniert. C: Reklamationen gelöst.", "C", "c", "Es zeigt das Ergebnis."]
+      - ["Wann schreiben Sie „geleitet“? A: wenn man einmal da war. B: immer, es klingt gut. C: wenn man gesagt hat, was andere tun.", "C", "c", "Im Gespräch fragt jemand danach."]
+      - ["Welcher Anfang klingt am schwächsten? A: Mithilfe bei …. B: organisiert. C: repariert.", "A", "a", "Er sagt nicht, was Sie getan haben."]
     - - ["Eine Anzeige hat 5 Muss-Punkte und 3 Kann-Punkte. Wie viele Beweise braucht Ihr Lebenslauf mindestens?", "5", "5 Beweise", "Für jedes Muss einen."]
       - ["Eine Anzeige hat 4 Muss-Punkte und 6 Kann-Punkte. Wie viele Beweise braucht Ihr Lebenslauf mindestens?", "4", "4 Beweise", "Für jedes Muss einen."]
       - ["Eine Anzeige hat 7 Muss-Punkte und 2 Kann-Punkte. Wie viele Beweise braucht Ihr Lebenslauf mindestens?", "7", "7 Beweise", "Für jedes Muss einen."]
@@ -175,8 +175,8 @@ test:
       - ["Stelle A: 01/2019 bis 03/2023. Stelle B: 08/2023 bis heute. Wie viele Monate liegen dazwischen?", "4", "4 Monate", "April bis Juli."]
       - ["Stelle A: 05/2018 bis 01/2024. Stelle B: 08/2024 bis heute. Wie viele Monate liegen dazwischen?", "6", "6 Monate", "Februar bis Juli."]
       - ["Stelle A: 07/2020 bis 04/2023. Stelle B: 12/2023 bis heute. Wie viele Monate liegen dazwischen?", "7", "7 Monate", "Mai bis November."]
-    - - ["Man findet 3 Fehler auf Seite 1 und 4 auf Seite 2. Wie viele Fehler korrigiert man?", "7", "7 Fehler", "3 + 4."]
-      - ["Eine Person liest zwei Lebensläufe, jeden 43 Sekunden. Wie viele Sekunden sind das?", "86", "86 Sekunden", "2 mal 43."]
-      - ["Eine neue Version dauert 20 Minuten. Wie viele Versionen schafft man in einer Stunde?", "3", "3 Versionen", "Eine Stunde hat 60 Minuten."]
-      - ["Man schreibt jeden Tag 2 gute Bewerbungen, 5 Tage lang. Wie viele sind das?", "10", "10 Bewerbungen", "2 mal 5."]
-      - ["Der Master hat 24 Zeilen. In die neue Version kommen 9. Wie viele Zeilen bleiben draußen?", "15", "15 Zeilen", "24 – 9."]
+    - - ["Sie haben etwa 40 Zimmer geschafft, wissen es aber nicht genau. Darf man „rund 40“ schreiben? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "„Rund“ ist ehrlich."]
+      - ["Die Anzeige will Erfahrung mit Staplern. Sie haben keine. Darf man sie trotzdem hineinschreiben? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Alles muss stimmen."]
+      - ["Sie waren zwei Jahre mit den Kindern zu Hause. Darf man „Familienzeit“ schreiben? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Kurz und ehrlich ist richtig."]
+      - ["Die KI hat einen Kurs erfunden, der gut klingt. Lässt man ihn stehen? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Alles muss stimmen."]
+      - ["Der Kundenname aus der alten Firma ist geheim. Schreibt man ihn auf? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Man schreibt nur über die eigene Arbeit."]

@@ -12,35 +12,34 @@ blatt:
     - ["Jeder kleine Laden muss ins Handelsregister.", nein]
     - ["Selbstständige können eine Arbeitslosenversicherung beantragen.", ja]
   rechnen:
-    titel: "Rechnen Sie."
-    beispiel: {person: oskar, text: "Start am 1. Juni. Die Berufsgenossenschaft hat 1 Woche: bis zum **8. Juni**.", leiste: ["1. Juni", "+ 7 Tage", "=", "8. Juni"]}
-    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    titel: "Wohin damit? Was ist zu tun?"
+    beispiel: {person: oskar, text: "Er verkauft seine alten Spielsachen einmal auf dem Flohmarkt. Das ist noch kein Gewerbe. Er braucht **keine Anmeldung**.", leiste: ["einmal", "privat", "=", "keine Anmeldung"]}
+    anleitung: "Suchen Sie die beste Lösung. Schreiben Sie den Buchstaben in das Kästchen."
     plaetze:
       - person: zottel
-        text: "Sein Laden startet am **{}**. Der Fragebogen muss zum Finanzamt, spätestens am: ____"
+        text: "{}"
         varianten:
-          - ["1. Juni", "1. Juli", "8. Juni", "1. September"]
-          - ["15. März", "15. April", "22. März", "15. Juni"]
-          - ["10. August", "10. September", "17. August", "10. November"]
-          - ["5. Oktober", "5. November", "12. Oktober", "5. Januar"]
-          - ["20. April", "20. Mai", "27. April", "20. Juli"]
+          - ["Morgen öffnet sein Laden für Nachtlampen.", "zum Gewerbeamt gehen", "drei Jahre warten", "nichts melden, bis Geld kommt"]
+          - ["Sein Laden ist seit einer Woche offen. Das Finanzamt kennt ihn noch nicht genau.", "Fragebogen über ELSTER", "drei Jahre warten", "nichts melden, bis Geld kommt"]
+          - ["Im Formular schreibt er: „Service“. Das Amt versteht es nicht.", "Arbeit genau beschreiben", "drei Jahre warten", "nichts melden, bis Geld kommt"]
+          - ["Er möchte den Gründungszuschuss.", "Antrag vor dem Start", "drei Jahre warten", "nichts melden, bis Geld kommt"]
+          - ["Seine Lampe fällt einer Kundin auf den Fuß. Welche Versicherung zahlt?", "Betriebshaftpflicht", "drei Jahre warten", "nichts melden, bis Geld kommt"]
       - person: knirsch
-        text: "Er verkauft Socken für **{}** im Monat. Sein Umsatz im ganzen Jahr: ____"
-        tipp: "Tipp: Ein Jahr hat 12 Monate."
+        text: "{}"
         varianten:
-          - ["2.000 Euro", "24.000 Euro", "20.000 Euro", "12.000 Euro"]
-          - ["1.500 Euro", "18.000 Euro", "15.000 Euro", "9.000 Euro"]
-          - ["3.000 Euro", "36.000 Euro", "30.000 Euro", "18.000 Euro"]
-          - ["1.000 Euro", "12.000 Euro", "10.000 Euro", "6.000 Euro"]
-          - ["2.500 Euro", "30.000 Euro", "25.000 Euro", "15.000 Euro"]
+          - ["Er verkauft wenig und möchte keine Umsatzsteuer berechnen.", "Kleinunternehmer werden", "zur Polizei gehen", "die Kunden zahlen lassen"]
+          - ["Er zahlt Socken und Pizza vom selben Konto und findet nichts mehr.", "eigenes Geschäftskonto", "zur Polizei gehen", "die Kunden zahlen lassen"]
+          - ["Ein Brief sieht amtlich aus: „Gewerbeverzeichnis, 498 Euro“.", "nicht sofort zahlen", "zur Polizei gehen", "die Kunden zahlen lassen"]
+          - ["Er möchte wissen, was ihm wirklich bleibt.", "Kosten vom Umsatz abziehen", "zur Polizei gehen", "die Kunden zahlen lassen"]
+          - ["Er gründet mit Zottel eine GmbH. Wer meldet sie beim Handelsregister an?", "der Notar", "zur Polizei gehen", "die Kunden zahlen lassen"]
       - person: murmel
-        text: "Er ist ab dem **{}** Lehrer, selbstständig und ohne Mitarbeiter. Meldung bei der Rentenversicherung bis: ____"
+        text: "{}"
         varianten:
-          - ["1. Februar", "1. Mai", "1. März", "8. Februar"]
-          - ["10. Januar", "10. April", "10. Februar", "17. Januar"]
-          - ["5. Mai", "5. August", "5. Juni", "12. Mai"]
-          - ["15. Juli", "15. Oktober", "15. August", "22. Juli"]
-          - ["20. September", "20. Dezember", "20. Oktober", "27. September"]
+          - ["Er wird selbstständiger Lehrer. Das ist ein freier Beruf. Wo meldet er sich?", "nur beim Finanzamt", "das Schulamt fragen", "alles bar und ohne Rechnung"]
+          - ["Bis jetzt war er angestellt. Wer zahlt jetzt seine Krankenversicherung?", "er selbst, ganz allein", "das Schulamt fragen", "alles bar und ohne Rechnung"]
+          - ["Er möchte Geld bekommen, wenn die Selbstständigkeit nicht klappt.", "Arbeitslosenversicherung", "das Schulamt fragen", "alles bar und ohne Rechnung"]
+          - ["Er ist selbstständiger Lehrer ohne Mitarbeiter und denkt an das Alter. Was ist für ihn Pflicht?", "Rentenversicherung", "das Schulamt fragen", "alles bar und ohne Rechnung"]
+          - ["Auf seiner ersten Rechnung fehlt eine Nummer vom Finanzamt.", "Steuernummer", "das Schulamt fragen", "alles bar und ohne Rechnung"]
   wahl:
     titel: "Wohin zuerst?"
     anleitung: "Alle fangen heute an und haben noch nichts gemacht. Kreuzen Sie an."
@@ -158,11 +157,11 @@ test:
       - ["Sie starten am 1. Januar. Geht der Antrag auf Arbeitslosenversicherung am 15. Mai noch?", nein, "Der letzte Tag war der 1. April."]
       - ["Sie arbeiten schon seit Montag. Können Sie jetzt noch einen Gründungszuschuss beantragen?", nein, "Das geht nur vor dem Start."]
   wort:
-    - - ["Einnahmen im Jahr: 20.000 Euro. Kosten: 12.000 Euro. Wie viel Euro Gewinn?", "8.000", "8.000 Euro", "20.000 – 12.000."]
-      - ["Einnahmen im Jahr: 15.000 Euro. Kosten: 9.000 Euro. Wie viel Euro Gewinn?", "6.000", "6.000 Euro", "15.000 – 9.000."]
-      - ["Einnahmen im Jahr: 30.000 Euro. Kosten: 18.000 Euro. Wie viel Euro Gewinn?", "12.000", "12.000 Euro", "30.000 – 18.000."]
-      - ["Einnahmen im Jahr: 22.000 Euro. Kosten: 15.000 Euro. Wie viel Euro Gewinn?", "7.000", "7.000 Euro", "22.000 – 15.000."]
-      - ["Einnahmen im Jahr: 40.000 Euro. Kosten: 31.000 Euro. Wie viel Euro Gewinn?", "9.000", "9.000 Euro", "40.000 – 31.000."]
+    - - ["Was ist der Gewinn? A: alles Geld in der Kasse. B: was nach den Kosten bleibt. C: die Miete.", "B", "b", "Umsatz minus Kosten."]
+      - ["Welche Zahl zählt für die Kleinunternehmer-Regel? A: der Umsatz. B: der Gewinn. C: die Miete.", "A", "a", "Nicht der Gewinn."]
+      - ["Viel verkauft, aber am Ende nichts übrig. Was stimmt? A: viel Gewinn. B: kein Umsatz. C: viel Umsatz, kein Gewinn.", "C", "c", "Die Kosten waren zu hoch."]
+      - ["Welche Ausgabe gehört zur Firma? A: das Kino am Abend. B: die Miete für den Laden. C: die Schuhe der Tochter.", "B", "b", "Privates zählt nicht."]
+      - ["Ein Kunde zahlt 50 Euro bar. Was ist das zuerst? A: Umsatz. B: Urlaub. C: Steuer.", "A", "a", "Alles, was hereinkommt, ist Umsatz."]
     - - ["Start am 4. April. Bis zu welchem Tag muss der Fragebogen beim Finanzamt sein?", "4. Mai", "4.5.", "1 Monat."]
       - ["Start am 12. Juni. Bis zu welchem Tag muss der Fragebogen beim Finanzamt sein?", "12. Juli", "12.7.", "1 Monat."]
       - ["Start am 7. Februar. Bis zu welchem Tag muss der Fragebogen beim Finanzamt sein?", "7. März", "7.3.", "1 Monat."]
@@ -173,11 +172,11 @@ test:
       - ["Wer meldet eine GmbH beim Handelsregister an? Nennen Sie den Beruf.", "Notar", "Notarin", "Es geht immer über diesen Beruf."]
       - ["Meistens 19 Prozent auf den Preis. Wie heißt diese Steuer?", "Umsatzsteuer", "Mehrwertsteuer", "Firmen zahlen sie an das Finanzamt."]
       - ["Nach der Anmeldung bekommt man ein Papier vom Gewerbeamt. Wie nennt man es oft?", "Gewerbeschein", "—", "Es ist nur eine Bestätigung."]
-    - - ["Sie nehmen jeden Monat 1.200 Euro ein. Wie viel Euro Umsatz sind das in 12 Monaten?", "14.400", "14.400 Euro", "12 mal 1.200."]
-      - ["Sie nehmen jeden Monat 2.100 Euro ein. Wie viel Euro Umsatz sind das in 12 Monaten?", "25.200", "25.200 Euro", "12 mal 2.100."]
-      - ["Sie nehmen jeden Monat 800 Euro ein. Wie viel Euro Umsatz sind das in 12 Monaten?", "9.600", "9.600 Euro", "12 mal 800."]
-      - ["Sie nehmen jeden Monat 1.100 Euro ein. Wie viel Euro Umsatz sind das in 12 Monaten?", "13.200", "13.200 Euro", "12 mal 1.100."]
-      - ["Sie nehmen jeden Monat 4.000 Euro ein. Wie viel Euro Umsatz sind das in 12 Monaten?", "48.000", "48.000 Euro", "12 mal 4.000."]
+    - - ["Sina hat im ersten Jahr 18.000 Euro Umsatz. Kann sie Kleinunternehmerin sein? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Die Grenze ist 25.000 Euro."]
+      - ["Bo hat im ersten Jahr 31.000 Euro Umsatz, aber nur 5.000 Euro Gewinn. Bleibt er Kleinunternehmer? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Es zählt der Umsatz."]
+      - ["Eine Kleinunternehmerin schreibt eine Rechnung. Muss dort Umsatzsteuer stehen? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Sie berechnet keine."]
+      - ["Omar repariert Räder und hat noch nichts verdient. Muss er das Gewerbe trotzdem anmelden? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Die Pflicht beginnt mit dem Start."]
+      - ["Eine Übersetzerin arbeitet frei. Muss sie zum Gewerbeamt? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Freie Berufe gehen nur zum Finanzamt."]
     - - ["Start am 3. März. Bis wann geht der Antrag auf Arbeitslosenversicherung?", "3. Juni", "3.6.", "3 Monate."]
       - ["Start am 9. Mai. Bis wann geht der Antrag auf Arbeitslosenversicherung?", "9. August", "9.8.", "3 Monate."]
       - ["Start am 14. Juli. Bis wann geht der Antrag auf Arbeitslosenversicherung?", "14. Oktober", "14.10.", "3 Monate."]

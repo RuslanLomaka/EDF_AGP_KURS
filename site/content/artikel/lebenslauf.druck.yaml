@@ -12,36 +12,34 @@ blatt:
     - ["Man darf einen Abschluss erfinden, wenn man gut arbeitet.", nein]
     - ["Oft liest zuerst ein Computerprogramm.", ja]
   rechnen:
-    titel: "Rechnen Sie: Wie lang ist die Zeit?"
-    beispiel: {person: lennart, text: "Anfang März 2025 bis Ende August 2025. Das sind **6 Monate**.", leiste: ["März", "April", "Mai", "Juni", "Juli", "August"]}
-    anleitung: "Zählen Sie auch den ersten und den letzten Monat. Suchen Sie Ihr Ergebnis und schreiben Sie den Buchstaben in das Kästchen."
+    titel: "Was gehört in den Lebenslauf?"
+    beispiel: {person: lennart, text: "Auf seinem Lebenslauf fehlt die Telefonnummer. Die Firma kann nicht anrufen. Er muss **sie oben eintragen**.", leiste: ["Telefon", "fehlt", "=", "sie oben eintragen"]}
+    anleitung: "Suchen Sie die beste Lösung. Schreiben Sie den Buchstaben in das Kästchen."
     plaetze:
       - person: kunibert
-        text: "Arbeit als Wachmann: Anfang **{}**. Das sind ____"
-        tipp: "Tipp: Ein Jahr hat 12 Monate."
+        text: "{}"
         varianten:
-          - ["Januar 2024 bis Ende Mai 2025", "17 Monate", "16 Monate", "18 Monate"]
-          - ["März 2024 bis Ende April 2025", "14 Monate", "13 Monate", "15 Monate"]
-          - ["Februar 2024 bis Ende August 2025", "19 Monate", "18 Monate", "20 Monate"]
-          - ["Mai 2023 bis Ende Juli 2024", "15 Monate", "14 Monate", "16 Monate"]
-          - ["April 2024 bis Ende November 2025", "20 Monate", "19 Monate", "21 Monate"]
+          - ["Zuerst steht seine Arbeit von 1420, ganz unten die neueste.", "das Neueste nach oben", "eine Stelle erfinden", "mehr Farben benutzen"]
+          - ["Er schreibt nur: „2024 bis 2025“. War das ein Monat oder fast zwei Jahre?", "Monat und Jahr schreiben", "eine Stelle erfinden", "mehr Farben benutzen"]
+          - ["Sein Lebenslauf hat sieben Seiten.", "auf zwei Seiten kürzen", "eine Stelle erfinden", "mehr Farben benutzen"]
+          - ["Er schreibt: „Deutsch“. Wie gut spricht er?", "Niveau dazuschreiben", "eine Stelle erfinden", "mehr Farben benutzen"]
+          - ["Er schreibt nur: „Wachmann“. Was hat er dort gemacht?", "Aufgaben kurz nennen", "eine Stelle erfinden", "mehr Farben benutzen"]
       - person: rosalinde
-        text: "Arbeit in der Bäckerei: Anfang **{}**. Das sind ____"
+        text: "{}"
         varianten:
-          - ["Januar 2023 bis Ende Dezember 2024", "2 Jahre", "1 Jahr", "3 Jahre"]
-          - ["Januar 2020 bis Ende Dezember 2024", "5 Jahre", "4 Jahre", "6 Jahre"]
-          - ["Januar 2019 bis Ende Dezember 2024", "6 Jahre", "5 Jahre", "7 Jahre"]
-          - ["Januar 2016 bis Ende Dezember 2024", "9 Jahre", "8 Jahre", "10 Jahre"]
-          - ["Januar 2022 bis Ende Dezember 2024", "3 Jahre", "2 Jahre", "4 Jahre"]
+          - ["Sie schreibt, dass sie verheiratet ist und welche Religion sie hat.", "Privates weglassen", "alles in Großbuchstaben", "die Noten der Kinder"]
+          - ["Sie hat ein Urlaubsfoto mit Eis in der Hand.", "gutes Foto oder keins", "alles in Großbuchstaben", "die Noten der Kinder"]
+          - ["Sie hat den Text dreimal gelesen und findet keine Fehler mehr.", "andere lesen lassen", "alles in Großbuchstaben", "die Noten der Kinder"]
+          - ["Sie schreibt ihren Lebenslauf in einer Schrift mit Herzen.", "einfache Schrift nehmen", "alles in Großbuchstaben", "die Noten der Kinder"]
+          - ["Sie will ihn per E-Mail schicken, und überall soll er gleich aussehen.", "als PDF schicken", "alles in Großbuchstaben", "die Noten der Kinder"]
       - person: hanna
-        text: "Eine Stelle endet Ende **{}**. Die Lücke hat ____"
-        tipp: "Tipp: Zählen Sie nur die Monate dazwischen."
+        text: "{}"
         varianten:
-          - ["Oktober 2024. Die nächste beginnt Anfang Oktober 2025", "11 Monate", "12 Monate", "10 Monate"]
-          - ["Februar 2025. Die nächste beginnt Anfang Juli 2025", "4 Monate", "5 Monate", "3 Monate"]
-          - ["Mai 2025. Die nächste beginnt Anfang September 2025", "3 Monate", "4 Monate", "2 Monate"]
-          - ["Januar 2025. Die nächste beginnt Anfang August 2025", "6 Monate", "8 Monate", "7 Monate"]
-          - ["März 2025. Die nächste beginnt Anfang September 2025", "5 Monate", "6 Monate", "4 Monate"]
+          - ["Zwischen zwei Stellen sind elf Monate. Dort steht nichts.", "die Lücke kurz erklären", "den Lohn dazuschreiben", "mit der Hand schreiben"]
+          - ["Sie war ein Jahr mit ihrem Baby zu Hause.", "„Elternzeit“ schreiben", "den Lohn dazuschreiben", "mit der Hand schreiben"]
+          - ["Sie hat einen Kurs besucht, der zur Stelle passt.", "unter Weiterbildung nennen", "den Lohn dazuschreiben", "mit der Hand schreiben"]
+          - ["Sie war zwei Wochen zwischen zwei Stellen zu Hause. Muss sie das erklären?", "Nein, das ist zu kurz", "den Lohn dazuschreiben", "mit der Hand schreiben"]
+          - ["Sie hat bei „Arbeit“ geschrieben: „gut, sehr gut, super“. Man sieht nicht, wo sie war.", "Beruf, Firma und Ort", "den Lohn dazuschreiben", "mit der Hand schreiben"]
   wahl:
     titel: "Was machen wir damit?"
     anleitung: "Muss das in den Lebenslauf? Kreuzen Sie an."
@@ -161,16 +159,16 @@ test:
       - ["Ist es gut, einen langen Lebenslauf nur für sich zu speichern?", ja, "Daraus macht man schnell einen neuen."]
       - ["Sind zwanzig Stichpunkte zu einer Stelle gut?", nein, "Drei bis fünf reichen."]
   wort:
-    - - ["Eine Stelle geht von Anfang 01/2024 bis Ende 08/2024. Wie viele Monate?", "8", "8 Monate", "Der erste und der letzte Monat zählen mit."]
-      - ["Eine Stelle geht von Anfang 02/2024 bis Ende 11/2024. Wie viele Monate?", "10", "10 Monate", "Der erste und der letzte Monat zählen mit."]
-      - ["Eine Stelle geht von Anfang 04/2024 bis Ende 10/2024. Wie viele Monate?", "7", "7 Monate", "Der erste und der letzte Monat zählen mit."]
-      - ["Eine Stelle geht von Anfang 07/2024 bis Ende 12/2024. Wie viele Monate?", "6", "6 Monate", "Der erste und der letzte Monat zählen mit."]
-      - ["Eine Stelle geht von Anfang 01/2024 bis Ende 09/2024. Wie viele Monate?", "9", "9 Monate", "Der erste und der letzte Monat zählen mit."]
-    - - ["Sie arbeiten von Januar 2018 bis Dezember 2024. Wie viele Jahre sind das?", "7", "7 Jahre", "2018 zählt ganz mit."]
-      - ["Sie arbeiten von Januar 2021 bis Dezember 2024. Wie viele Jahre sind das?", "4", "4 Jahre", "2021 zählt ganz mit."]
-      - ["Sie arbeiten von Januar 2014 bis Dezember 2024. Wie viele Jahre sind das?", "11", "11 Jahre", "2014 zählt ganz mit."]
-      - ["Sie arbeiten von Januar 2017 bis Dezember 2024. Wie viele Jahre sind das?", "8", "8 Jahre", "2017 zählt ganz mit."]
-      - ["Sie arbeiten von Januar 2015 bis Dezember 2024. Wie viele Jahre sind das?", "10", "10 Jahre", "2015 zählt ganz mit."]
+    - - ["„Deutsch: B1“ – gehört das in den Lebenslauf? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Sprachen mit Niveau sind wichtig."]
+      - ["„Meine Religion“ – gehört das in den normalen Lebenslauf? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Das ist privat."]
+      - ["„Führerschein Klasse B“ – gehört das in den Lebenslauf? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Viele Firmen brauchen das."]
+      - ["„Beruf meiner Eltern“ – gehört das heute in den Lebenslauf? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Es geht nur um Sie."]
+      - ["„Kurs für Gabelstapler, 2025“ – gehört das in den Lebenslauf? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Weiterbildung zeigt, was Sie können."]
+    - - ["Was steht bei der Arbeit ganz oben? A: die neueste Stelle. B: die älteste Stelle. C: die schönste Stelle.", "A", "a", "Das Neueste interessiert am meisten."]
+      - ["Welche Zeitangabe ist am besten? A: früher einmal. B: 2023. C: 03/2023 – 05/2024.", "C", "c", "Monat und Jahr stehen darin."]
+      - ["Sie arbeiten noch in der Firma. Was schreiben Sie? A: bis morgen. B: seit 04/2025. C: 04/2025 und Punkt.", "B", "b", "„Seit“ heißt: Es geht weiter."]
+      - ["Welche Reihenfolge ist richtig? A: 2019, 2022, 2025. B: 2022, 2019, 2025. C: 2025, 2022, 2019.", "C", "c", "Das Neueste steht oben."]
+      - ["Sie waren acht Monate arbeitslos. Was schreiben Sie? A: Arbeitssuche. B: nichts. C: im Urlaub.", "A", "a", "Kurz und ehrlich."]
     - - ["Ein Job endet am 31.05., der nächste beginnt am 01.12. Wie viele Monate sind frei?", "6", "6 Monate", "Juni bis November."]
       - ["Ein Job endet am 31.01., der nächste beginnt am 01.06. Wie viele Monate sind frei?", "4", "4 Monate", "Februar bis Mai."]
       - ["Ein Job endet am 30.04., der nächste beginnt am 01.10. Wie viele Monate sind frei?", "5", "5 Monate", "Mai bis September."]

@@ -12,35 +12,34 @@ blatt:
     - ["Die Firma darf fragen: Dürfen Sie hier arbeiten?", ja]
     - ["Bei einer Panne kommt man einfach später und sagt nichts.", nein]
   rechnen:
-    titel: "Rechnen Sie: Wann muss ich los?"
-    beispiel: {person: emil, text: "Um 10:00 Uhr will er da sein. Der Weg dauert 30 Minuten. Er geht um **9:30 Uhr** los.", leiste: ["10:00 Uhr", "– 30 Minuten", "=", "9:30 Uhr"]}
-    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    titel: "Was sagen oder tun Sie?"
+    beispiel: {person: emil, text: "Er weiß nichts über die Firma. Das Gespräch ist morgen. Heute Abend muss er **die Website lesen**.", leiste: ["Firma?", "keine Ahnung", "=", "die Website lesen"]}
+    anleitung: "Suchen Sie die beste Lösung. Schreiben Sie den Buchstaben in das Kästchen."
     plaetze:
       - person: fatou
-        text: "Ihr Termin ist um **{}**. Sie möchte 10 Minuten vorher da sein. Das ist um ____"
+        text: "{}"
         varianten:
-          - ["9:00 Uhr", "8:50 Uhr", "9:10 Uhr", "8:40 Uhr"]
-          - ["10:30 Uhr", "10:20 Uhr", "10:40 Uhr", "10:10 Uhr"]
-          - ["11:00 Uhr", "10:50 Uhr", "11:10 Uhr", "10:45 Uhr"]
-          - ["13:15 Uhr", "13:05 Uhr", "13:25 Uhr", "13:00 Uhr"]
-          - ["14:00 Uhr", "13:50 Uhr", "14:10 Uhr", "13:40 Uhr"]
+          - ["Der Chef fragt: „Planen Sie Kinder?“", "nicht ehrlich antworten müssen", "den Ausweis abgeben", "gar nichts sagen"]
+          - ["Sie fragt sich, wann sie da sein soll. Der Termin ist um 9 Uhr.", "zehn Minuten vorher", "den Ausweis abgeben", "gar nichts sagen"]
+          - ["Der Chef sagt: „Erzählen Sie etwas über sich.“", "kurz über Beruf und Stärken", "den Ausweis abgeben", "gar nichts sagen"]
+          - ["Am Ende heißt es: „Haben Sie noch Fragen?“", "zwei eigene Fragen stellen", "den Ausweis abgeben", "gar nichts sagen"]
+          - ["Sie hat eine Frage nicht verstanden.", "freundlich noch einmal fragen", "den Ausweis abgeben", "gar nichts sagen"]
       - person: tarek
-        text: "Er will um **{}** da sein. Der Weg dauert 20 Minuten, dazu 30 Minuten Puffer. Er geht los um ____"
-        tipp: "Tipp: Rechnen Sie zuerst 20 + 30."
+        text: "{}"
         varianten:
-          - ["9:50 Uhr", "9:00 Uhr", "9:30 Uhr", "9:20 Uhr"]
-          - ["12:50 Uhr", "12:00 Uhr", "12:30 Uhr", "12:20 Uhr"]
-          - ["8:55 Uhr", "8:05 Uhr", "8:35 Uhr", "8:25 Uhr"]
-          - ["15:50 Uhr", "15:00 Uhr", "15:30 Uhr", "15:20 Uhr"]
-          - ["11:55 Uhr", "11:05 Uhr", "11:35 Uhr", "11:25 Uhr"]
+          - ["Er hat am Tag vom Gespräch Fieber.", "sofort anrufen, neuer Termin", "„Weiß ich nicht“ sagen", "eine Geschichte erfinden"]
+          - ["Er kennt den Weg nicht. Das Gespräch ist morgen früh.", "Weg heute schon testen", "„Weiß ich nicht“ sagen", "eine Geschichte erfinden"]
+          - ["Der Chef fragt nach seiner Schwäche.", "Schwäche und was hilft", "„Weiß ich nicht“ sagen", "eine Geschichte erfinden"]
+          - ["Er sagt: „Ich arbeite gut im Team.“ Der Chef möchte mehr hören.", "ein echtes Beispiel erzählen", "„Weiß ich nicht“ sagen", "eine Geschichte erfinden"]
+          - ["Das Gespräch ist auf dem Computer, per Video.", "Kamera und Ton testen", "„Weiß ich nicht“ sagen", "eine Geschichte erfinden"]
       - person: krumm
-        text: "Lohnwunsch: **{}** pro Stunde, 100 Stunden im Monat. Das sind brutto ____"
+        text: "{}"
         varianten:
-          - ["16 Euro", "1.600 Euro", "160 Euro", "1.160 Euro"]
-          - ["18 Euro", "1.800 Euro", "180 Euro", "1.180 Euro"]
-          - ["15 Euro", "1.500 Euro", "150 Euro", "1.150 Euro"]
-          - ["17 Euro", "1.700 Euro", "170 Euro", "1.170 Euro"]
-          - ["20 Euro", "2.000 Euro", "200 Euro", "1.200 Euro"]
+          - ["Eine Bewerberin wird gefragt: „Was möchten Sie verdienen?“", "Betrag in brutto nennen", "eine Stunde früher klingeln", "sofort aufstehen und gehen"]
+          - ["Ein Bewerber schimpft über seinen letzten Chef. Was ist besser?", "ruhig und sachlich bleiben", "eine Stunde früher klingeln", "sofort aufstehen und gehen"]
+          - ["Eine Bewerberin fragt: „Was ziehe ich an?“", "sauber und passend zum Job", "eine Stunde früher klingeln", "sofort aufstehen und gehen"]
+          - ["Seit dem Gespräch sind zwei Wochen vorbei. Niemand meldet sich.", "höflich nachfragen", "eine Stunde früher klingeln", "sofort aufstehen und gehen"]
+          - ["Ein Bewerber bekommt eine Absage. Er möchte es beim nächsten Mal besser machen.", "nach dem Grund fragen", "eine Stunde früher klingeln", "sofort aufstehen und gehen"]
   wahl:
     titel: "Darf die Firma das fragen?"
     anleitung: "Lesen Sie die Frage. Kreuzen Sie an."
@@ -159,21 +158,21 @@ test:
       - ["Ruft man am Tag nach dem Gespräch fünfmal an?", nein, "Man wartet auf den Termin."]
       - ["Ist jedes Gespräch auch eine Übung?", ja, "Beim nächsten Mal geht es besser."]
   wort:
-    - - ["Ihr Termin ist um 9:30 Uhr. Sie möchten 10 Minuten vorher da sein. Um wie viel Uhr?", "9:20", "9.20 Uhr", "9:30 – 10 Minuten."]
-      - ["Ihr Termin ist um 12:00 Uhr. Sie möchten 10 Minuten vorher da sein. Um wie viel Uhr?", "11:50", "11.50 Uhr", "12:00 – 10 Minuten."]
-      - ["Ihr Termin ist um 14:45 Uhr. Sie möchten 10 Minuten vorher da sein. Um wie viel Uhr?", "14:35", "14.35 Uhr", "14:45 – 10 Minuten."]
-      - ["Ihr Termin ist um 8:15 Uhr. Sie möchten 10 Minuten vorher da sein. Um wie viel Uhr?", "8:05", "8.05 Uhr", "8:15 – 10 Minuten."]
-      - ["Ihr Termin ist um 16:00 Uhr. Sie möchten 10 Minuten vorher da sein. Um wie viel Uhr?", "15:50", "15.50 Uhr", "16:00 – 10 Minuten."]
-    - - ["Der Weg dauert 25 Minuten. Sie planen 30 Minuten Puffer. Wie viele Minuten brauchen Sie zusammen?", "55", "55 Minuten", "25 + 30."]
-      - ["Der Weg dauert 40 Minuten. Sie planen 30 Minuten Puffer. Wie viele Minuten brauchen Sie zusammen?", "70", "70 Minuten", "40 + 30."]
-      - ["Der Weg dauert 15 Minuten. Sie planen 30 Minuten Puffer. Wie viele Minuten brauchen Sie zusammen?", "45", "45 Minuten", "15 + 30."]
-      - ["Der Weg dauert 35 Minuten. Sie planen 30 Minuten Puffer. Wie viele Minuten brauchen Sie zusammen?", "65", "65 Minuten", "35 + 30."]
-      - ["Der Weg dauert 50 Minuten. Sie planen 30 Minuten Puffer. Wie viele Minuten brauchen Sie zusammen?", "80", "80 Minuten", "50 + 30."]
-    - - ["Sie möchten 16 Euro pro Stunde, bei 150 Stunden im Monat. Wie viel Euro brutto sind das?", "2.400", "2.400 Euro", "16 mal 150."]
-      - ["Sie möchten 18 Euro pro Stunde, bei 150 Stunden im Monat. Wie viel Euro brutto sind das?", "2.700", "2.700 Euro", "18 mal 150."]
-      - ["Sie möchten 20 Euro pro Stunde, bei 150 Stunden im Monat. Wie viel Euro brutto sind das?", "3.000", "3.000 Euro", "20 mal 150."]
-      - ["Sie möchten 15 Euro pro Stunde, bei 100 Stunden im Monat. Wie viel Euro brutto sind das?", "1.500", "1.500 Euro", "15 mal 100."]
-      - ["Sie möchten 17 Euro pro Stunde, bei 100 Stunden im Monat. Wie viel Euro brutto sind das?", "1.700", "1.700 Euro", "17 mal 100."]
+    - - ["„Sind Sie schwanger?“ Müssen Sie im Gespräch ehrlich antworten? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Die Frage ist verboten."]
+      - ["„Welche Religion haben Sie?“, fragt eine normale Firma. Müssen Sie ehrlich antworten? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Die Frage ist verboten."]
+      - ["„Haben Sie einen Führerschein?“ Sie bewerben sich als Fahrer. Müssen Sie ehrlich antworten? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Ohne ihn geht der Beruf nicht."]
+      - ["„Wann können Sie anfangen?“ Darf die Firma das fragen? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Das ist wichtig für die Arbeit."]
+      - ["„Möchten Sie bald heiraten?“ Müssen Sie ehrlich antworten? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Das ist privat."]
+    - - ["Der Bus fährt um 8:10 oder um 8:40 Uhr. Beide sind pünktlich, der zweite ganz knapp. Welcher ist klug? A: keiner. B: 8:10 Uhr. C: 8:40 Uhr.", "B", "b", "Mit Puffer bleibt man ruhig."]
+      - ["Sie sind eine halbe Stunde zu früh. Was tun Sie? A: in der Nähe spazieren gehen. B: sofort klingeln. C: nach Hause fahren.", "A", "a", "Zehn Minuten vorher ist gut."]
+      - ["Der Bus steht im Stau, Sie kommen zu spät. Was tun Sie? A: umdrehen. B: erst dort alles erklären. C: sofort anrufen.", "C", "c", "Dann weiß die Firma Bescheid."]
+      - ["Das Handy klingelt im Gespräch. Was wäre besser gewesen? A: Handy vorher ausschalten. B: lauter Klingelton. C: kurz telefonieren.", "A", "a", "Das Gespräch ist wichtiger."]
+      - ["Was nehmen Sie mit? A: Hund und Kinder. B: Lebenslauf und Stift. C: Kopfhörer.", "B", "b", "Damit kann man auch etwas notieren."]
+    - - ["Frage nach der Stärke. Was überzeugt? A: „Ich bin super.“ B: „Weiß nicht.“ C: „Ich bin genau: Meine Kasse hat immer gestimmt.“", "C", "c", "Es gibt ein Beispiel."]
+      - ["Frage: „Warum wir?“ Was überzeugt? A: „Ich brauche irgendeinen Job.“ B: „Ihr Markt ist neu, ich möchte ihn mit aufbauen.“ C: „Meine Mutter will das.“", "B", "b", "Man sieht: Die Person kennt die Firma."]
+      - ["Frage nach der Schwäche. Was überzeugt? A: „Ich werde nervös, darum übe ich vorher.“ B: „Ich habe keine.“ C: „Ich bin faul.“", "A", "a", "Ehrlich und mit Lösung."]
+      - ["Welche Frage stellen Sie am Ende? A: „Was macht Ihre Firma?“ B: „Wie sieht ein normaler Arbeitstag aus?“ C: „Ist jetzt endlich Schluss?“", "B", "b", "Sie zeigt Interesse."]
+      - ["Was sagen Sie über die alte Firma? A: „Dort waren alle dumm.“ B: „Das ist geheim.“ C: „Ich habe viel gelernt und suche etwas Neues.“", "C", "c", "Freundlich und ohne Streit."]
     - - ["STAR-Methode: „Im Mai war ich allein im Laden.“ Welcher Buchstabe ist das?", "S", "Situation", "Wo und wann war es?"]
       - ["STAR-Methode: „Ich habe zuerst die Kasse gemacht.“ Welcher Buchstabe ist das?", "A", "Aktion", "Was habe ich gemacht?"]
       - ["STAR-Methode: „Am Ende war alles fertig.“ Welcher Buchstabe ist das?", "R", "Resultat", "Wie ist es ausgegangen?"]

@@ -207,15 +207,7 @@ class Lektionen(unittest.TestCase):
 
     # one check per task 2 of a worksheet: numbers of the given text -> number of the result
     RECHNEN = {
-        "lebenslauf": [None, lambda _, von, __, bis: bis - von + 1, None],
-        "lebenslauf-verbessern": [lambda n: n * 8, lambda n: n / 10, lambda von, bis: bis - von + 1],
-        "vorstellungsgespraech": [lambda h, m: h * 60 + m - 10, lambda h, m: h * 60 + m - 50, lambda n: n * 100],
         "briefe-von-behoerden": [None, lambda n: n + 14, lambda n: n - 3],
-        "small-talk-und-puenktlichkeit": [None, lambda h, m: h * 60 + m + 25, lambda h, m: h * 60 + m - 5],
-        "feste-und-traditionen": [lambda n: n - 4, lambda n: n * 16, lambda n: n * 3],
-        "mutterschutz-und-elternzeit": [lambda n: n - 13, lambda n: n * 0.65, lambda n: n - 5],
-        "selbststaendig-werden": [lambda n: n * 30, lambda n: n - 900, lambda n: n + 300],
-        "gewerkschaften": [lambda n: n / 100, lambda n: n * 17, lambda n: n * 12],
     }
 
     def test_numbers_of_the_worksheets(self):
@@ -243,18 +235,6 @@ class Lektionen(unittest.TestCase):
                     self.assertAlmostEqual(eval(text), float(antwort.replace(".", "").replace(",", ".")), msg=f"{datei.name}: {frage}")
         self.assertGreater(gefunden, 10)
 
-    def test_times_in_the_reasons(self):
-        """A reason like "9:00 minus 5 Minuten." or "8:20 und 15 Minuten." gives exactly the answer of its question."""
-        gefunden = 0
-        for datei in sorted((SITE / "content").glob("*/*.druck.yaml")):
-            for frage, antwort, _, warum in (f for platz in druck.lese(datei)["test"]["wort"] for f in platz):
-                m = re.fullmatch(r"(\d+):(\d\d)(?: Uhr)? (minus|und|–) (\d+) Minuten\.", warum)
-                if m:
-                    gefunden += 1
-                    zeit = int(m[1]) * 60 + int(m[2]) + int(m[4]) * (1 if m[3] == "und" else -1)
-                    self.assertEqual(f"{zeit // 60}:{zeit % 60:02}", antwort, f"{datei.name}: {frage}")
-        self.assertGreater(gefunden, 3)
-
     def test_briefe_von_behoerden(self):
         """One month: same number, next month; two weeks: 14 days later, all in the same month here."""
         def spaeter(text, monate, tage):
@@ -269,25 +249,15 @@ class Lektionen(unittest.TestCase):
     def test_small_talk_und_puenktlichkeit(self):
         """Half counts towards the next hour."""
         namen = ("null", "eins", "zwei", "drei", "vier", "fünf", "sechs", "sieben", "acht", "neun", "zehn", "elf", "zwölf")
-        (halb, *_), t = self.lies("small-talk-und-puenktlichkeit")
-        for a, b, *_ in halb:
-            self.assertEqual(f"{namen.index(a.split()[1]) - 1}:30 Uhr", b, a)
+        t = self.lies("small-talk-und-puenktlichkeit")[1]
         for frage, antwort, *_ in t["wort"][0] + t["wort"][1]:
             art, vor, stunde = re.match(r"„(Halb|Viertel)(?: (vor|nach))? (\w+)", frage).groups()
             n = namen.index(stunde)
             self.assertEqual(f"{n - 1}:30" if art == "Halb" else f"{n - 1}:45" if vor == "vor" else f"{n}:15", antwort, frage)
 
     def test_lebenslauf(self):
-        """Months between two dates; the first and the last month count for a job, not for a gap."""
-        monate = lambda text: [int(j) * 12 + MONATE.index(m) for m, j in re.findall(r"(\w+) (20\d\d)", text)]
-        (arbeit, _, luecke), t = self.lies("lebenslauf")
-        for a, b, *_ in arbeit:
-            self.assertEqual(monate(a)[1] - monate(a)[0] + 1, self.z(b)[0], a)
-        for a, b, *_ in luecke:
-            self.assertEqual(monate(a)[1] - monate(a)[0] - 1, self.z(b)[0], a)
-        for frage, antwort, *_ in t["wort"][0]:
-            von, bis = (int(x) for x in re.findall(r"(\d\d)/", frage))
-            self.assertEqual(bis - von + 1, int(antwort), frage)
+        """A gap: the months between two dates."""
+        t = self.lies("lebenslauf")[1]
         for frage, antwort, *_ in t["wort"][2]:
             von, bis = (int(x) for x in re.findall(r"\d\d\.(\d\d)\.", frage))
             self.assertEqual(bis - von - 1, int(antwort), frage)
@@ -302,7 +272,7 @@ class Lektionen(unittest.TestCase):
             self.assertEqual(z(a)[0] + z(a)[1] / 2, z(b)[0], a)
         for a, b, *_ in klage + [(f[0], f[1]) for f in t["abc"][0]]:
             self.assertEqual(spaeter(a, 21), b, a)
-        for a, b, *_ in geld + t["wort"][1]:
+        for a, b, *_ in geld:
             self.assertEqual(z(a)[0] * z(a)[1] / 2, z(b)[0], a)
         for f in t["janein"][0]:
             voll, rest = z(f[0])[:2]
@@ -314,51 +284,17 @@ class Lektionen(unittest.TestCase):
 
     def test_gmbh_ug_ag(self):
         z = self.z
-        (ruecklage, dividende, pleite), t = self.lies("gmbh-ug-ag")
-        for a, b, *_ in ruecklage + [(f[0], f[1]) for f in t["wort"][0]]:
-            self.assertEqual(z(a)[0] / 4, z(b)[0], a)
-        for a, b, *_ in dividende:
-            self.assertEqual(z(a)[0] * 0.3, z(b)[0], a)
-        for f in t["wort"][1]:
-            self.assertEqual(z(f[0])[0] * z(f[0])[1] / 100, z(f[1])[0], f[0])
-        for f in t["wort"][3]:
-            self.assertEqual(z(f[0])[0] - z(f[0])[1], z(f[1])[0], f[0])
-        for a, b, *_ in pleite:
-            tag, monat = a.split(". ")
-            self.assertEqual(f"{int(tag) + 21}. {monat}", b, a)
-            self.assertLess(int(tag) + 21, 31, a)
+        t = self.lies("gmbh-ug-ag")[1]
+        for f in t["wort"][0]:
+            self.assertEqual(z(f[0])[0] / 4, z(f[1])[0], f[0])
         for f in t["wort"][4]:
             self.assertEqual(z(f[0])[0] + 21, int(f[1]), f[0])
-
-    def test_pflichten_als_unternehmer(self):
-        z = self.z
-        (gewinn, steuer, lohn), t = self.lies("pflichten-als-unternehmer")
-        for a, b, *_ in gewinn:
-            self.assertEqual(4000 - z(a)[0], z(b)[0], a)
-        for a, b, *_ in steuer:
-            self.assertEqual(z(a)[0] - 100, z(b)[0], a)
-        for a, b, *_ in lohn:
-            self.assertAlmostEqual(z(a)[0] * 14.6, z(b)[0], msg=a)
-        for f in t["wort"][0] + t["wort"][2]:
-            self.assertEqual(z(f[0])[0] - z(f[0])[1], z(f[1])[0], f[0])
-        for f in t["wort"][1]:
-            self.assertEqual(z(f[0])[0] * 119, z(f[1])[0] * 100, f[0])
-        for f in t["wort"][4]:
-            self.assertAlmostEqual(z(f[0])[1] * 14.6, z(f[1])[0], msg=f[0])
 
     def test_firma_anmelden(self):
         z = self.z
         monate = "Januar Februar März April Mai Juni Juli August September Oktober November Dezember".split()
         plus = lambda tag, n: f"{tag.split()[0]} {monate[(monate.index(tag.split()[1]) + n) % 12]}"
-        (finanzamt, umsatz, rente), t = self.lies("firma-anmelden")
-        for a, b, *_ in finanzamt:
-            self.assertEqual(plus(a, 1), b, a)
-        for a, b, *_ in rente:
-            self.assertEqual(plus(a, 3), b, a)
-        for a, b, *_ in umsatz + [(f[0].split(" ein.")[0], f[1]) for f in t["wort"][3]]:
-            self.assertEqual(z(a)[0] * 12, z(b)[0], a)
-        for f in t["wort"][0]:
-            self.assertEqual(z(f[0])[0] - z(f[0])[1], z(f[1])[0], f[0])
+        t = self.lies("firma-anmelden")[1]
         for f, n in [(f, 1) for f in t["wort"][1]] + [(f, 3) for f in t["wort"][4]]:
             ziel = plus(re.search(r"\d+\. \w+", f[0])[0], n)
             self.assertEqual(ziel, f[1], f[0])
@@ -384,20 +320,12 @@ class Lektionen(unittest.TestCase):
 
     def test_arbeitsvertrag(self):
         z = self.z
-        (urlaub, lohn, frist), t = self.lies("arbeitsvertrag-und-lohnabrechnung")
-        for a, b, *_ in urlaub + t["wort"][2]:
+        t = self.lies("arbeitsvertrag-und-lohnabrechnung")[1]
+        for a, b, *_ in t["wort"][2]:
             self.assertEqual(z(a)[0] * 4, z(b)[0], a)
-        for a, b, *_ in lohn + t["wort"][0]:
-            self.assertEqual(z(a)[0], z(a)[1] * z(b)[0], a)
-        for f in t["wort"][1]:
-            self.assertEqual(z(f[0])[0] * z(f[0])[1], z(f[1])[0], f[0])
         for f in t["janein"][2]:
             brutto, stunden = z(f[0])[:2]
             self.assertEqual("ja" if brutto / stunden >= 14.6 else "nein", f[1], f[0])
-        letzter = (31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31)
-        for a, b, *_ in frist:
-            m = (MONATE.index(a.split()[1]) + 3) % 12
-            self.assertEqual(f"{letzter[m]}. {MONATE[m]}", b, a)
         for f in t["abc"][5]:
             m = (MONATE.index(re.search(r"am \d+\. (\w+)", f[0])[1]) - 3) % 12
             self.assertEqual(f"Ende {MONATE[m]}", f[1], f[0])

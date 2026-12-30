@@ -13,35 +13,34 @@ blatt:
     - ["Ein Feiertag mitten im Urlaub kostet einen Urlaubstag.", nein]
     - ["Zum Kaffee bringt man gern etwas Kleines mit.", ja]
   rechnen:
-    titel: "Rechnen Sie: Wie lange ist frei?"
-    beispiel: {person: montag, text: "Donnerstag ist Feiertag. Freitag nimmt er Urlaub, dann kommt das Wochenende. Frei: **4 Tage**.", leiste: ["Donnerstag", "Freitag", "Samstag", "Sonntag"]}
-    anleitung: "Alle arbeiten von Montag bis Freitag. Suchen Sie Ihr Ergebnis und schreiben Sie den Buchstaben in das Kästchen."
+    titel: "Was ist hier klug?"
+    beispiel: {person: montag, text: "Morgen ist Feiertag, und der Kühlschrank ist leer. Er sollte **heute noch einkaufen**.", leiste: ["Feiertag", "Läden zu", "=", "heute noch einkaufen"]}
+    anleitung: "Suchen Sie die beste Lösung. Schreiben Sie den Buchstaben in das Kästchen."
     plaetze:
       - person: elif
-        text: "Sie hat **{}** Urlaub im Jahr. Für Brückentage nimmt sie 4 Tage. Es bleiben ____"
+        text: "{}"
         varianten:
-          - ["30 Tage", "26 Tage", "34 Tage", "24 Tage"]
-          - ["28 Tage", "24 Tage", "32 Tage", "22 Tage"]
-          - ["25 Tage", "21 Tage", "29 Tage", "19 Tage"]
-          - ["27 Tage", "23 Tage", "31 Tage", "20 Tage"]
-          - ["24 Tage", "20 Tage", "28 Tage", "18 Tage"]
+          - ["Donnerstag ist Feiertag. Sie möchte vier Tage am Stück frei.", "Freitag Urlaub nehmen", "einfach nicht kommen", "ohne Antwort die Reise buchen"]
+          - ["Sie wohnt in Berlin und arbeitet in Potsdam. Welche Feiertage gelten für sie?", "die von Brandenburg", "einfach nicht kommen", "ohne Antwort die Reise buchen"]
+          - ["Sie möchte im Mai frei haben. Alle anderen auch.", "schon im Januar fragen", "einfach nicht kommen", "ohne Antwort die Reise buchen"]
+          - ["Ihr Urlaub für den Brückentag ist beantragt. Die Chefin hat noch nichts gesagt.", "auf das Ja warten", "einfach nicht kommen", "ohne Antwort die Reise buchen"]
+          - ["Mitten in ihrem Urlaub ist ein Feiertag. Kostet er einen Urlaubstag?", "Nein, er zählt nicht", "einfach nicht kommen", "ohne Antwort die Reise buchen"]
       - person: vroni
-        text: "Am Feiertag ist zu. Sonst arbeitet sie an diesem Tag **{}** für 16 Euro pro Stunde. Sie bekommt ____"
-        tipp: "Tipp: Der Lohn ist so hoch wie an einem normalen Tag."
+        text: "{}"
         varianten:
-          - ["5 Stunden", "80 Euro", "0 Euro", "160 Euro"]
-          - ["6 Stunden", "96 Euro", "0 Euro", "192 Euro"]
-          - ["4 Stunden", "64 Euro", "0 Euro", "128 Euro"]
-          - ["8 Stunden", "128 Euro", "0 Euro", "256 Euro"]
-          - ["7 Stunden", "112 Euro", "0 Euro", "224 Euro"]
+          - ["Sie arbeitet jeden Freitag. Am Karfreitag ist zu. Was bekommt sie für diesen Tag?", "Lohn wie immer", "am Sonntag einkaufen gehen", "heute schon gratulieren"]
+          - ["Sie arbeitet nur mittwochs. Der Feiertag ist ein Montag. Was bekommt sie extra?", "nichts extra", "am Sonntag einkaufen gehen", "heute schon gratulieren"]
+          - ["Sie arbeitet im Hotel, auch am Ostermontag. Was bekommt sie dafür später?", "einen anderen freien Tag", "am Sonntag einkaufen gehen", "heute schon gratulieren"]
+          - ["Sie arbeitet am Feiertag und möchte mehr Geld dafür. Wo schaut sie nach?", "im Vertrag nachsehen", "am Sonntag einkaufen gehen", "heute schon gratulieren"]
+          - ["Sie ist am Tag nach dem Feiertag krank.", "sofort krankmelden", "am Sonntag einkaufen gehen", "heute schon gratulieren"]
       - person: jupp
-        text: "Für ein Geschenk im Team geben **{}** je 3 Euro. Zusammen sind das ____"
+        text: "{}"
         varianten:
-          - ["9 Leute", "27 Euro", "12 Euro", "30 Euro"]
-          - ["12 Leute", "36 Euro", "15 Euro", "33 Euro"]
-          - ["11 Leute", "33 Euro", "14 Euro", "36 Euro"]
-          - ["8 Leute", "24 Euro", "11 Euro", "27 Euro"]
-          - ["15 Leute", "45 Euro", "18 Euro", "42 Euro"]
+          - ["Sein Kollege hat morgen Geburtstag. Jupp möchte gratulieren.", "bis morgen warten", "den Lohn zurückgeben", "die Polizei fragen"]
+          - ["Er hat heute Geburtstag und arbeitet im Büro. Was bringt er mit?", "selbst Kuchen mitbringen", "den Lohn zurückgeben", "die Polizei fragen"]
+          - ["Er feiert am Samstag laut bis in die Nacht. Was macht er vorher?", "mit den Nachbarn reden", "den Lohn zurückgeben", "die Polizei fragen"]
+          - ["Er möchte an Rosenmontag feiern. Seine Firma hat offen.", "einen Tag Urlaub nehmen", "den Lohn zurückgeben", "die Polizei fragen"]
+          - ["Es ist 22 Uhr, die Party ist noch laut.", "Musik leiser machen", "den Lohn zurückgeben", "die Polizei fragen"]
   wahl:
     titel: "Muss ich arbeiten?"
     anleitung: "Der Tag ist ein Mittwoch. Was gilt? Kreuzen Sie an."
@@ -163,26 +162,26 @@ test:
       - ["Darf man mit dem Essen anfangen, bevor alle sitzen?", nein, "Man wartet auf „Guten Appetit!“"]
       - ["Darf man eine Einladung höflich ablehnen?", ja, "„Klappt es ein anderes Mal?“"]
   wort:
-    - - ["Sie haben 30 Urlaubstage und nehmen 12. Wie viele bleiben?", "18", "18 Tage", "30 – 12."]
-      - ["Sie haben 28 Urlaubstage und nehmen 11. Wie viele bleiben?", "17", "17 Tage", "28 – 11."]
-      - ["Sie haben 26 Urlaubstage und nehmen 7. Wie viele bleiben?", "19", "19 Tage", "26 – 7."]
-      - ["Sie haben 25 Urlaubstage und nehmen 9. Wie viele bleiben?", "16", "16 Tage", "25 – 9."]
-      - ["Sie haben 24 Urlaubstage und nehmen 10. Wie viele bleiben?", "14", "14 Tage", "24 – 10."]
+    - - ["Donnerstag ist Feiertag. Mit einem Urlaubstag wollen Sie vier Tage frei. Welchen Tag nehmen Sie? A: Mittwoch. B: Freitag. C: Montag.", "B", "b", "Donnerstag, Freitag, Samstag, Sonntag."]
+      - ["Dienstag ist Feiertag. Mit einem Urlaubstag wollen Sie vier Tage frei. Welchen Tag nehmen Sie? A: Montag. B: Mittwoch. C: Donnerstag.", "A", "a", "Samstag, Sonntag, Montag, Dienstag."]
+      - ["Mittwoch ist Feiertag. Sie wollen bis Sonntag frei. Welche Tage nehmen Sie? A: Montag und Dienstag. B: nur Dienstag. C: Donnerstag und Freitag.", "C", "c", "Dann sind es fünf Tage am Stück."]
+      - ["Freitag ist Feiertag. Sie wollen vier Tage am Stück frei, mit einem Urlaubstag. Welchen Tag nehmen Sie? A: Dienstag. B: Mittwoch. C: Donnerstag.", "C", "c", "Donnerstag bis Sonntag."]
+      - ["Montag ist Feiertag. Sie wollen vier Tage am Stück frei, mit einem Urlaubstag. Welchen Tag nehmen Sie? A: Dienstag. B: Mittwoch. C: Donnerstag.", "A", "a", "Samstag bis Dienstag."]
     - - ["Freitag ist Feiertag, danach kommt das Wochenende. Wie viele Tage haben Sie frei, ohne Urlaub?", "3", "3 Tage", "Freitag, Samstag, Sonntag."]
       - ["Dienstag ist Feiertag. Sie nehmen am Montag Urlaub. Wie viele Tage sind es mit dem Wochenende?", "4", "4 Tage", "Samstag bis Dienstag."]
       - ["Donnerstag ist Feiertag. Sie nehmen am Freitag Urlaub. Wie viele Tage sind es mit dem Wochenende?", "4", "4 Tage", "Donnerstag bis Sonntag."]
       - ["Montag ist Feiertag. Sie nehmen Dienstag bis Freitag Urlaub. Wie viele Tage sind es mit beiden Wochenenden?", "9", "9 Tage", "2 + 1 + 4 + 2."]
       - ["Freitag und Montag sind Feiertage. Wie viele Tage haben Sie mit dem Wochenende frei, ohne Urlaub?", "4", "4 Tage", "Freitag bis Montag."]
-    - - ["Sie verdienen 15 Euro pro Stunde. Am Feiertag fallen 6 Stunden aus. Wie viel Euro bekommen Sie?", "90", "90 Euro", "15 mal 6."]
-      - ["Sie verdienen 20 Euro pro Stunde. Am Feiertag fallen 5 Stunden aus. Wie viel Euro bekommen Sie?", "100", "100 Euro", "20 mal 5."]
-      - ["Sie verdienen 16 Euro pro Stunde. Am Feiertag fallen 5 Stunden aus. Wie viel Euro bekommen Sie?", "80", "80 Euro", "16 mal 5."]
-      - ["Sie verdienen 15 Euro pro Stunde. Am Feiertag fallen 8 Stunden aus. Wie viel Euro bekommen Sie?", "120", "120 Euro", "15 mal 8."]
-      - ["Sie verdienen 18 Euro pro Stunde. Am Feiertag fallen 5 Stunden aus. Wie viel Euro bekommen Sie?", "90", "90 Euro", "18 mal 5."]
-    - - ["13 Leute geben je 2 Euro für ein Geschenk. Wie viel Euro sind es?", "26", "26 Euro", "13 mal 2."]
-      - ["7 Leute geben je 5 Euro für ein Geschenk. Wie viel Euro sind es?", "35", "35 Euro", "7 mal 5."]
-      - ["11 Leute geben je 5 Euro für ein Geschenk. Wie viel Euro sind es?", "55", "55 Euro", "11 mal 5."]
-      - ["8 Leute geben je 4 Euro für ein Geschenk. Wie viel Euro sind es?", "32", "32 Euro", "8 mal 4."]
-      - ["14 Leute geben je 3 Euro für ein Geschenk. Wie viel Euro sind es?", "42", "42 Euro", "14 mal 3."]
+    - - ["Eva arbeitet immer montags. Am Ostermontag ist zu. Bekommt sie Lohn? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Die Arbeit fällt wegen des Feiertags aus."]
+      - ["Paul arbeitet nur samstags. Der Feiertag ist ein Donnerstag. Bekommt er dafür Lohn? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Er hätte an dem Tag sowieso frei."]
+      - ["Zoe hat einen Minijob, immer freitags. Am Karfreitag ist zu. Bekommt sie Lohn? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Das gilt auch im Minijob."]
+      - ["Der 3. Oktober ist ein Sonntag. Bekommt man dafür den Montag frei? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Es gibt keinen Ersatz."]
+      - ["Kai fehlt am Tag vor dem Feiertag ohne Entschuldigung. Bekommt er den Feiertag bezahlt? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Wer dann einfach fehlt, verliert den Lohn."]
+    - - ["Was passt zum Geburtstag der Chefin? A: ein Kuss. B: eine Karte vom ganzen Team. C: ein Ring.", "B", "b", "Klein und von allen: Das ist nie peinlich."]
+      - ["Ein Kollege feiert ein Fest nicht. Was tun Sie? A: es akzeptieren. B: ihn überreden. C: über ihn lachen.", "A", "a", "Jeder darf selbst entscheiden."]
+      - ["Sie sind zum Essen eingeladen. Was bringen Sie mit? A: nichts, das ist Pflicht. B: Ihren Müll. C: Blumen oder etwas Süßes.", "C", "c", "Eine Kleinigkeit freut alle."]
+      - ["Ihr Kollege hat erst am Samstag Geburtstag. Wann gratulieren Sie? A: am Freitag. B: am Montag danach. C: am Mittwoch davor.", "B", "b", "Vorher bringt es Unglück, sagt man."]
+      - ["Die Nachbarin klingelt: „Es ist zu laut!“ Was tun Sie? A: Musik leiser stellen. B: Tür nicht öffnen. C: lauter singen.", "A", "a", "Ab 22 Uhr ist Nachtruhe."]
     - - ["Wie heißt der letzte Abend im Jahr? (31. Dezember)", "Silvester", "Silvesterabend", "Um Mitternacht beginnt das neue Jahr."]
       - ["Wie heißt der erste Tag im Jahr? (1. Januar)", "Neujahr", "Neujahrstag", "Er ist überall frei."]
       - ["Vor dem Essen sagt man: „Guten …!“ (Ergänzen Sie.)", "Appetit", "—", "Dann beginnen alle."]

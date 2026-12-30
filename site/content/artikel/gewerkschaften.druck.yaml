@@ -12,35 +12,34 @@ blatt:
     - ["Wenn die Bahn streikt, muss man nicht zur Arbeit.", nein]
     - ["Man muss nicht Mitglied sein, um mitzustreiken.", ja]
   rechnen:
-    titel: "Rechnen Sie: Was kostet das, was bringt das?"
-    beispiel: {person: amira, text: "Sie verdient 1.500 Euro brutto. 1 Prozent davon sind **15 Euro** Beitrag.", leiste: ["1.500 Euro", "geteilt durch 100", "=", "15 Euro"]}
-    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    titel: "Was tun Sie jetzt?"
+    beispiel: {person: amira, text: "Morgen streikt die Bahn. Es steht schon in den Nachrichten. Sie **plant einen anderen Weg**.", leiste: ["Streik", "morgen", "=", "plant einen anderen Weg"]}
+    anleitung: "Suchen Sie die beste Lösung. Schreiben Sie den Buchstaben in das Kästchen."
     plaetze:
       - person: dragana
-        text: "Sie verdient **{}** brutto. Ihr Beitrag ist 1 Prozent, das sind im Monat ____"
+        text: "{}"
         varianten:
-          - ["2.300 Euro", "23 Euro", "230 Euro", "46 Euro"]
-          - ["2.700 Euro", "27 Euro", "270 Euro", "54 Euro"]
-          - ["3.100 Euro", "31 Euro", "310 Euro", "62 Euro"]
-          - ["1.900 Euro", "19 Euro", "190 Euro", "38 Euro"]
-          - ["2.900 Euro", "29 Euro", "290 Euro", "58 Euro"]
+          - ["Allein hat sie dreimal nach mehr Lohn gefragt. Immer kam ein Nein.", "mit anderen zusammentun", "einfach zu Hause bleiben", "nichts sagen"]
+          - ["Der Chef sagt: „Gewerkschaft ist hier verboten!“ Stimmt das?", "Nein, das ist ihr Recht", "einfach zu Hause bleiben", "nichts sagen"]
+          - ["Sie ist arbeitslos und möchte Mitglied bleiben. Der Beitrag ist ihr zu hoch.", "kleineren Beitrag zahlen", "einfach zu Hause bleiben", "nichts sagen"]
+          - ["Sie ist Mitglied und bekommt eine Kündigung.", "sofort Rechtsschutz fragen", "einfach zu Hause bleiben", "nichts sagen"]
+          - ["Im Arbeitsvertrag steht mehr Urlaub als im Tarifvertrag. Was gilt?", "das Bessere gilt", "einfach zu Hause bleiben", "nichts sagen"]
       - person: bjoern
-        text: "Er streikt **{}**. Er verdient 17 Euro pro Stunde. So viel Lohn fehlt ihm: ____"
+        text: "{}"
         varianten:
-          - ["4 Stunden", "68 Euro", "21 Euro", "85 Euro"]
-          - ["5 Stunden", "85 Euro", "22 Euro", "102 Euro"]
-          - ["3 Stunden", "51 Euro", "20 Euro", "68 Euro"]
-          - ["6 Stunden", "102 Euro", "23 Euro", "119 Euro"]
-          - ["8 Stunden", "136 Euro", "25 Euro", "153 Euro"]
+          - ["Die Gewerkschaft ruft zum Streik auf. Er ist kein Mitglied. Darf er mitmachen?", "Ja, alle dürfen", "den Chef anschreien", "auf besseres Wetter warten"]
+          - ["Er streikt drei Tage und ist Mitglied. Vom Chef kommt kein Lohn. Woher kommt Geld?", "Streikgeld bekommen", "den Chef anschreien", "auf besseres Wetter warten"]
+          - ["Zwei Kollegen wollen heute allein „streiken“, ohne Gewerkschaft.", "besser nicht mitmachen", "den Chef anschreien", "auf besseres Wetter warten"]
+          - ["Er will bei einem erlaubten Streik nicht mitmachen. Darf er arbeiten?", "Ja, es ist freiwillig", "den Chef anschreien", "auf besseres Wetter warten"]
+          - ["Nach einem erlaubten Streik droht der Chef mit einer Abmahnung.", "das ist nicht erlaubt", "den Chef anschreien", "auf besseres Wetter warten"]
       - person: rosa
-        text: "Neuer Tarifvertrag! Sie bekommt **{}** mehr im Monat. In einem Jahr sind das ____"
-        tipp: "Tipp: Ein Jahr hat 12 Monate."
+        text: "{}"
         varianten:
-          - ["100 Euro", "1.200 Euro", "1.000 Euro", "112 Euro"]
-          - ["90 Euro", "1.080 Euro", "900 Euro", "103 Euro"]
-          - ["80 Euro", "960 Euro", "800 Euro", "92 Euro"]
-          - ["150 Euro", "1.800 Euro", "1.500 Euro", "162 Euro"]
-          - ["200 Euro", "2.400 Euro", "2.000 Euro", "212 Euro"]
+          - ["Der Bus streikt morgen. Sie hat einen langen Weg.", "früher losfahren", "dem Busfahrer Geld geben", "den Vertrag zerreißen"]
+          - ["Sie kommt wegen Streik zu spät, obwohl sie früh los ist.", "sofort anrufen", "dem Busfahrer Geld geben", "den Vertrag zerreißen"]
+          - ["Sie hat wegen Streik zwei Stunden verpasst und möchte das Geld nicht verlieren.", "Zeit nacharbeiten, fragen", "dem Busfahrer Geld geben", "den Vertrag zerreißen"]
+          - ["Sie möchte bei Streik lieber zu Hause arbeiten.", "erst die Firma fragen", "dem Busfahrer Geld geben", "den Vertrag zerreißen"]
+          - ["Sie weiß nicht, ob morgen Züge fahren.", "am Abend die App ansehen", "dem Busfahrer Geld geben", "den Vertrag zerreißen"]
   wahl:
     titel: "Wer macht das?"
     anleitung: "Lesen Sie den Satz. Kreuzen Sie an."
@@ -158,28 +157,28 @@ test:
       - ["Arbeiten Betriebsrat und Gewerkschaft oft zusammen?", ja, "Sie sind aber nicht dasselbe."]
       - ["Kann man verpasste Zeit nach einem Bahnstreik manchmal nacharbeiten?", ja, "Fragen Sie danach."]
   wort:
-    - - ["Bruttolohn 1.800 Euro, Beitrag 1 Prozent. Wie viel Euro sind das im Monat?", "18", "18 Euro", "1.800 geteilt durch 100."]
-      - ["Bruttolohn 2.500 Euro, Beitrag 1 Prozent. Wie viel Euro sind das im Monat?", "25", "25 Euro", "2.500 geteilt durch 100."]
-      - ["Bruttolohn 3.200 Euro, Beitrag 1 Prozent. Wie viel Euro sind das im Monat?", "32", "32 Euro", "3.200 geteilt durch 100."]
-      - ["Bruttolohn 2.100 Euro, Beitrag 1 Prozent. Wie viel Euro sind das im Monat?", "21", "21 Euro", "2.100 geteilt durch 100."]
-      - ["Bruttolohn 2.800 Euro, Beitrag 1 Prozent. Wie viel Euro sind das im Monat?", "28", "28 Euro", "2.800 geteilt durch 100."]
-    - - ["Stundenlohn 15 Euro, 6 Stunden Streik. Wie viel Euro Lohn fehlen?", "90", "90 Euro", "15 mal 6."]
-      - ["Stundenlohn 20 Euro, 4 Stunden Streik. Wie viel Euro Lohn fehlen?", "80", "80 Euro", "20 mal 4."]
-      - ["Stundenlohn 16 Euro, 5 Stunden Streik. Wie viel Euro Lohn fehlen?", "80", "80 Euro", "16 mal 5."]
-      - ["Stundenlohn 18 Euro, 3 Stunden Streik. Wie viel Euro Lohn fehlen?", "54", "54 Euro", "18 mal 3."]
-      - ["Stundenlohn 15 Euro, 8 Stunden Streik. Wie viel Euro Lohn fehlen?", "120", "120 Euro", "15 mal 8."]
-    - - ["Alter Lohn 2.400 Euro, neuer Tarifvertrag: 110 Euro mehr. Wie hoch ist der neue Lohn in Euro?", "2.510", "2.510 Euro", "2.400 + 110."]
-      - ["Alter Lohn 2.650 Euro, neuer Tarifvertrag: 150 Euro mehr. Wie hoch ist der neue Lohn in Euro?", "2.800", "2.800 Euro", "2.650 + 150."]
-      - ["Alter Lohn 1.950 Euro, neuer Tarifvertrag: 100 Euro mehr. Wie hoch ist der neue Lohn in Euro?", "2.050", "2.050 Euro", "1.950 + 100."]
-      - ["Alter Lohn 3.000 Euro, neuer Tarifvertrag: 130 Euro mehr. Wie hoch ist der neue Lohn in Euro?", "3.130", "3.130 Euro", "3.000 + 130."]
-      - ["Alter Lohn 2.200 Euro, neuer Tarifvertrag: 90 Euro mehr. Wie hoch ist der neue Lohn in Euro?", "2.290", "2.290 Euro", "2.200 + 90."]
-    - - ["Bisher 26 Tage Urlaub, der neue Vertrag gibt 3 mehr. Wie viele Tage sind es jetzt?", "29", "29 Tage", "26 + 3."]
-      - ["Bisher 25 Tage Urlaub, der neue Vertrag gibt 2 mehr. Wie viele Tage sind es jetzt?", "27", "27 Tage", "25 + 2."]
-      - ["Bisher 28 Tage Urlaub, der neue Vertrag gibt 2 mehr. Wie viele Tage sind es jetzt?", "30", "30 Tage", "28 + 2."]
-      - ["Bisher 24 Tage Urlaub, der neue Vertrag gibt 4 mehr. Wie viele Tage sind es jetzt?", "28", "28 Tage", "24 + 4."]
-      - ["Bisher 27 Tage Urlaub, der neue Vertrag gibt 4 mehr. Wie viele Tage sind es jetzt?", "31", "31 Tage", "27 + 4."]
-    - - ["Ihre Arbeit beginnt um 8:00 Uhr. Wegen Streik brauchen Sie 50 Minuten mit dem Rad. Wann fahren Sie spätestens los?", "7:10", "7.10 Uhr", "8:00 Uhr minus 50 Minuten."]
-      - ["Ihre Arbeit beginnt um 7:00 Uhr. Wegen Streik brauchen Sie 40 Minuten mit dem Rad. Wann fahren Sie spätestens los?", "6:20", "6.20 Uhr", "7:00 Uhr minus 40 Minuten."]
-      - ["Ihre Arbeit beginnt um 9:00 Uhr. Wegen Streik gehen Sie 35 Minuten zu Fuß. Wann gehen Sie spätestens los?", "8:25", "8.25 Uhr", "9:00 Uhr minus 35 Minuten."]
-      - ["Ihre Arbeit beginnt um 6:30 Uhr. Wegen Streik brauchen Sie 20 Minuten mit dem Rad. Wann fahren Sie spätestens los?", "6:10", "6.10 Uhr", "6:30 Uhr minus 20 Minuten."]
-      - ["Ihre Arbeit beginnt um 10:00 Uhr. Wegen Streik gehen Sie 45 Minuten zu Fuß. Wann gehen Sie spätestens los?", "9:15", "9.15 Uhr", "10:00 Uhr minus 45 Minuten."]
+    - - ["Ihre Firma gehört zu keinem Verband, aber die Chefin hat den Tarifvertrag selbst unterschrieben. Gilt er für Mitglieder? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Die Unterschrift der Firma zählt."]
+      - ["Muss man in Deutschland Mitglied in einer Gewerkschaft sein? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Es ist freiwillig."]
+      - ["Darf auch eine Auszubildende Mitglied werden? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Alle Beschäftigten dürfen."]
+      - ["Braucht man einen deutschen Pass, um Mitglied zu werden? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Alle Beschäftigten dürfen."]
+      - ["Zahlt die Firma Lohn, während man streikt? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Mitglieder bekommen Geld von der Gewerkschaft."]
+    - - ["Welcher Streik ist erlaubt? A: zwei Freunde hören einfach auf. B: die Gewerkschaft ruft auf, es geht um den Tarifvertrag. C: einer ist wütend auf den Chef.", "B", "b", "Die Gewerkschaft muss aufrufen."]
+      - ["Wer darf in Deutschland NICHT streiken? A: ein Bäcker. B: eine Lagerhelferin. C: eine Beamtin.", "C", "c", "Beamte dürfen nicht streiken."]
+      - ["Wer darf zum Streik aufrufen? A: die Gewerkschaft. B: ein Kunde. C: der Chef.", "A", "a", "Nur sie darf es."]
+      - ["Worum darf es bei einem Streik gehen? A: um das Wetter. B: um höhere Löhne im Tarifvertrag. C: um einen Fußballverein.", "B", "b", "Es geht um Ziele für den Tarifvertrag."]
+      - ["Was ist ein Warnstreik? A: ein Streik für immer. B: ein Streik ohne Grund. C: ein kurzer Streik während der Verhandlung.", "C", "c", "Er zeigt: Wir meinen es ernst."]
+    - - ["Was kommt zuerst? A: Streik. B: Verhandlung. C: neuer Tarifvertrag.", "B", "b", "Erst reden, dann Druck machen."]
+      - ["Was kommt zuletzt? A: neuer Tarifvertrag. B: Verhandlung. C: Streik.", "A", "a", "Am Ende gibt es eine Einigung."]
+      - ["Der Bus streikt morgen. Was tun Sie zuerst? A: die Kollegen am Mittag anrufen. B: ausschlafen. C: heute einen anderen Weg suchen.", "C", "c", "Der Weg ist Ihre Sache."]
+      - ["Vor einem langen Streik gibt es oft eine Urabstimmung. Wer stimmt ab? A: die Mitglieder. B: die Kunden. C: die Nachbarn.", "A", "a", "Sie entscheiden zusammen."]
+      - ["Ihr Bus fällt aus. Wann melden Sie sich in der Firma? A: am nächsten Tag. B: sofort. C: am Monatsende.", "B", "b", "Wer nichts sagt, riskiert eine Abmahnung."]
+    - - ["Was steht im Tarifvertrag? A: Regeln zum Lohn. B: Rezepte. C: Adressen der Kunden.", "A", "a", "Und zu Urlaub und Arbeitszeit."]
+      - ["Wer unterschreibt den Tarifvertrag? A: Kunden und Bank. B: Schule und Eltern. C: Gewerkschaft und Arbeitgeber.", "C", "c", "Beide Seiten einigen sich."]
+      - ["Im Tarifvertrag stehen 28 Tage Urlaub, in Ihrem Arbeitsvertrag 30. Was gilt für Sie? A: 28 Tage. B: 30 Tage. C: gar kein Urlaub.", "B", "b", "Das Bessere gilt."]
+      - ["Wo sehen Sie, ob ein Tarifvertrag für Sie gilt? A: im Arbeitsvertrag. B: im Kalender. C: auf dem Ausweis.", "A", "a", "Dort steht oft: „Es gilt der Tarifvertrag …“."]
+      - ["Der Tarifvertrag sagt 17 € pro Stunde. Sie sind Mitglied, er gilt für Sie. Der Chef zahlt 16 €. Was tun Sie? A: nichts sagen. B: sofort aufhören zu arbeiten. C: die Gewerkschaft fragen.", "C", "c", "Sie hilft ihren Mitgliedern."]
+    - - ["Beginn um 8 Uhr. Heute ist Streik, mit dem Rad brauchen Sie 50 Minuten. Welche Zeit ist klug? A: 7:55 Uhr. B: 7:00 Uhr. C: 8:10 Uhr.", "B", "b", "So haben Sie noch etwas Zeit übrig."]
+      - ["Welche Nachricht an die Chefin ist gut? A: „Bus kaputt, tschüss.“ B: „Heute nicht!“ C: „Der Bus streikt, ich komme um 8:20 Uhr.“", "C", "c", "Grund und Uhrzeit stehen darin."]
+      - ["Der Streik war seit Sonntag bekannt. Heute kommen Sie zu spät. Wer ist verantwortlich? A: ich selbst. B: der Busfahrer. C: die Kollegen.", "A", "a", "Man konnte es vorher wissen."]
+      - ["Der Zug streikt. Ihre Kollegin wohnt in Ihrer Straße und hat ein Auto. Was tun Sie? A: zu Hause bleiben. B: sie am Abend vorher fragen. C: ihr Auto nehmen.", "B", "b", "Fragen kostet nichts."]
+      - ["Der Bus fährt nicht. Sie möchten heute frei nehmen. Was brauchen Sie? A: nichts. B: einen Regenschirm. C: das Ja der Chefin.", "C", "c", "Urlaub muss genehmigt sein."]

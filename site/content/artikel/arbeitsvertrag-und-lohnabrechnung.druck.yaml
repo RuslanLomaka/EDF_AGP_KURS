@@ -12,35 +12,34 @@ blatt:
     - ["In der Ausbildung bekommt man auch Geld.", ja]
     - ["Fehlenden Lohn kann ich noch nach vielen Jahren verlangen.", nein]
   rechnen:
-    titel: "Rechnen Sie den Vertrag nach."
-    beispiel: {person: frieda, text: "2.080 € brutto im Monat für 130 Stunden: **16 € pro Stunde**.", leiste: ["2.080 €", "geteilt durch", "130 Std.", "=", "16 €"]}
-    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    titel: "Was ist richtig? Was tun Sie?"
+    beispiel: {person: frieda, text: "Sie gibt einem neuen Jäger die Hand: „Du fängst an!“ Aufgeschrieben ist nichts. Er möchte **alles schriftlich**.", leiste: ["Handschlag", "kein Papier", "=", "alles schriftlich"]}
+    anleitung: "Suchen Sie die beste Lösung. Schreiben Sie den Buchstaben in das Kästchen."
     plaetze:
       - person: tomasz
-        text: "Er arbeitet an **{}** pro Woche. Urlaub im Jahr mindestens: ____"
-        tipp: "Tipp: Das sind immer 4 Wochen."
+        text: "{}"
         varianten:
-          - ["3 Tagen", "12 Tage", "3 Tage", "15 Tage"]
-          - ["5 Tagen", "20 Tage", "5 Tage", "25 Tage"]
-          - ["2 Tagen", "8 Tage", "2 Tage", "10 Tage"]
-          - ["4 Tagen", "16 Tage", "4 Tage", "24 Tage"]
-          - ["6 Tagen", "24 Tage", "6 Tage", "30 Tage"]
+          - ["Er arbeitet an drei Tagen pro Woche. Die Chefin sagt: „Teilzeit hat keinen Urlaub.“", "Doch, auch er hat Urlaub", "ohne Lesen unterschreiben", "den Lohn heimlich nehmen"]
+          - ["Er soll heute unterschreiben, aber er versteht zwei Seiten nicht.", "mitnehmen und nachfragen", "ohne Lesen unterschreiben", "den Lohn heimlich nehmen"]
+          - ["Er ist in der Probezeit. Kann man ihm schneller kündigen?", "Ja, in zwei Wochen", "ohne Lesen unterschreiben", "den Lohn heimlich nehmen"]
+          - ["Im Vertrag steht: „bis 31. Dezember“. Was passiert dann?", "Der Vertrag endet von allein", "ohne Lesen unterschreiben", "den Lohn heimlich nehmen"]
+          - ["Er möchte abends noch in einem anderen Restaurant kochen.", "den Chef vorher informieren", "ohne Lesen unterschreiben", "den Lohn heimlich nehmen"]
       - person: meike
-        text: "Im Monat **{}** Stunden. Pro Stunde: ____"
+        text: "{}"
         varianten:
-          - ["2.340 € für 156", "15 €", "14 €", "23 €"]
-          - ["1.768 € für 104", "17 €", "16 €", "19 €"]
-          - ["1.170 € für 65", "18 €", "17 €", "11 €"]
-          - ["3.211 € für 169", "19 €", "21 €", "32 €"]
-          - ["2.600 € für 130", "20 €", "26 €", "13 €"]
+          - ["Auf der Abrechnung stehen 140 Stunden. In ihrer Liste stehen 156.", "mit der eigenen Liste fragen", "ein Jahr warten", "nicht mehr zur Arbeit kommen"]
+          - ["Sie hat ihre Stunden nie aufgeschrieben. Jetzt gibt es Streit.", "ab heute selbst notieren", "ein Jahr warten", "nicht mehr zur Arbeit kommen"]
+          - ["Auf dem Konto ist weniger Geld als im Vertrag steht. Ist das ein Fehler?", "Nein, das Konto zeigt Netto", "ein Jahr warten", "nicht mehr zur Arbeit kommen"]
+          - ["Auf der Abrechnung steht „KV“. Was ist das?", "die Krankenversicherung", "ein Jahr warten", "nicht mehr zur Arbeit kommen"]
+          - ["Ihr Lohn liegt unter dem Mindestlohn, aber sie hat unterschrieben. Was gilt?", "der Mindestlohn", "ein Jahr warten", "nicht mehr zur Arbeit kommen"]
       - person: hinnerk
-        text: "Am **{}** fehlt Lohn. Im Vertrag steht: 3 Monate Zeit. Er schreibt spätestens am: ____"
+        text: "{}"
         varianten:
-          - ["31. März", "30. Juni", "31. Mai", "30. September"]
-          - ["31. Januar", "30. April", "31. März", "31. Juli"]
-          - ["31. Mai", "31. August", "31. Juli", "30. November"]
-          - ["31. Juli", "31. Oktober", "30. September", "31. Januar"]
-          - ["31. Oktober", "31. Januar", "31. Dezember", "30. April"]
+          - ["Vor zwei Wochen fehlte Lohn. Im Vertrag steht: 3 Monate Zeit.", "bald schriftlich verlangen", "die Kollegen zahlen lassen", "den Zettel verbrennen"]
+          - ["Er wirft jede Abrechnung sofort weg.", "Abrechnungen aufheben", "die Kollegen zahlen lassen", "den Zettel verbrennen"]
+          - ["Seine Abrechnung ist falsch. Er möchte freundlich beginnen.", "„Können wir das ansehen?“", "die Kollegen zahlen lassen", "den Zettel verbrennen"]
+          - ["Sein Chef antwortet nicht auf die E-Mail wegen dem Lohn. Wer hilft ihm?", "Gewerkschaft oder Beratung", "die Kollegen zahlen lassen", "den Zettel verbrennen"]
+          - ["Er weiß nicht, wie viel Zeit er hat, um fehlenden Lohn zu verlangen. Wo steht das?", "in der Ausschlussfrist", "die Kollegen zahlen lassen", "den Zettel verbrennen"]
   wahl:
     titel: "Arbeit oder Ausbildung?"
     anleitung: "In welchem Vertrag gilt das? Kreuzen Sie an."
@@ -155,16 +154,16 @@ test:
       - ["Endet die Ausbildung sofort, wenn die Prüfung bestanden ist?", ja, "Fragen Sie vorher, ob der Betrieb Sie übernimmt."]
       - ["Müssen die Eltern zustimmen, wenn ein Azubi 17 ist?", ja, "Unter 18 Jahren immer."]
   wort:
-    - - ["1.625 € brutto für 65 Stunden. Wie viel Euro sind das pro Stunde?", "25", "—", "1.625 geteilt durch 65."]
-      - ["1.560 € brutto für 104 Stunden. Wie viel Euro sind das pro Stunde?", "15", "—", "1.560 geteilt durch 104."]
-      - ["2.210 € brutto für 130 Stunden. Wie viel Euro sind das pro Stunde?", "17", "—", "2.210 geteilt durch 130."]
-      - ["2.808 € brutto für 156 Stunden. Wie viel Euro sind das pro Stunde?", "18", "—", "2.808 geteilt durch 156."]
-      - ["1.040 € brutto für 52 Stunden. Wie viel Euro sind das pro Stunde?", "20", "—", "1.040 geteilt durch 52."]
-    - - ["Sie arbeiten 5 Stunden extra, 16 € pro Stunde. Wie viel Euro brutto bekommen Sie extra?", "80", "—", "5 mal 16."]
-      - ["Sie arbeiten 4 Stunden extra, 15 € pro Stunde. Wie viel Euro brutto bekommen Sie extra?", "60", "—", "4 mal 15."]
-      - ["Sie arbeiten 3 Stunden extra, 18 € pro Stunde. Wie viel Euro brutto bekommen Sie extra?", "54", "—", "3 mal 18."]
-      - ["Sie arbeiten 6 Stunden extra, 15 € pro Stunde. Wie viel Euro brutto bekommen Sie extra?", "90", "—", "6 mal 15."]
-      - ["Sie arbeiten 7 Stunden extra, 20 € pro Stunde. Wie viel Euro brutto bekommen Sie extra?", "140", "—", "7 mal 20."]
+    - - ["Welcher Punkt im Vertrag sagt, was Sie verdienen? A: Vergütung. B: Probezeit. C: Arbeitsort.", "A", "a", "Dort steht der Bruttolohn."]
+      - ["Welcher Punkt im Vertrag sagt, wo Sie arbeiten? A: Vergütung. B: Arbeitsort. C: Urlaub.", "B", "b", "Manchmal stehen dort mehrere Orte."]
+      - ["Welcher Punkt ist wichtig, wenn Sie gehen möchten? A: Arbeitsort. B: Vergütung. C: Kündigungsfrist.", "C", "c", "Sie sagt, wann Schluss ist."]
+      - ["Sie finden im Vertrag etwas, das Sie nicht verstehen. Was tun Sie? A: unterschreiben. B: nachfragen. C: das Blatt herausnehmen.", "B", "b", "Vor der Unterschrift ist das normal."]
+      - ["Wer hebt den Vertrag auf? A: niemand. B: nur die Firma. C: Sie und die Firma.", "C", "c", "Beide brauchen ihn später."]
+    - - ["Sie arbeiten in Teilzeit. Gibt es für Sie bezahlten Urlaub? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Er gilt für alle Angestellten."]
+      - ["Der Lohn auf der Abrechnung ist falsch. Reicht es, sich still zu ärgern? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Es gibt Fristen. Man meldet sich bald."]
+      - ["Sie haben fünf Stunden extra gearbeitet. Schreiben Sie das selbst auf? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Mit der eigenen Liste kann man es zeigen."]
+      - ["Ein Minijob ist ausgemacht. Gilt der Mindestlohn auch dort? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Er gilt pro Stunde, auch im Minijob."]
+      - ["Der Chef sagt: „Urlaub gibt es bei uns nicht.“ Darf er das? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Urlaub steht im Gesetz."]
     - - ["Sie arbeiten an 2 Tagen in der Woche. Wie viele Tage Urlaub gibt es mindestens im Jahr?", "8", "—", "4 Wochen mal 2 Tage."]
       - ["Sie arbeiten an 3 Tagen in der Woche. Wie viele Tage Urlaub gibt es mindestens im Jahr?", "12", "—", "4 Wochen mal 3 Tage."]
       - ["Sie arbeiten an 4 Tagen in der Woche. Wie viele Tage Urlaub gibt es mindestens im Jahr?", "16", "—", "4 Wochen mal 4 Tage."]

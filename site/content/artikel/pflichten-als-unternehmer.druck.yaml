@@ -12,35 +12,34 @@ blatt:
     - ["Die Umsatzsteuer der Kunden darf man behalten.", nein]
     - ["Neue Mitarbeiter meldet man bei der Krankenkasse an.", ja]
   rechnen:
-    titel: "Rechnen Sie."
-    beispiel: {person: enno, text: "Er nimmt 900 Euro ein und gibt 300 Euro aus. Gewinn: **600 Euro**.", leiste: ["900 Euro", "– 300 Euro", "=", "600 Euro"]}
-    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    titel: "Was muss die Firma jetzt tun?"
+    beispiel: {person: enno, text: "Er bezahlt Farbe für den Zaun seiner Firma und bekommt einen Beleg. Er muss **ihn aufheben**.", leiste: ["Beleg", "8 Jahre", "=", "ihn aufheben"]}
+    anleitung: "Suchen Sie die beste Lösung. Schreiben Sie den Buchstaben in das Kästchen."
     plaetze:
       - person: blip
-        text: "Einnahmen im Monat: 4.000 Euro. Ausgaben der Firma: **{}**. Gewinn: ____"
+        text: "{}"
         varianten:
-          - ["1.500 Euro", "2.500 Euro", "5.500 Euro", "3.500 Euro"]
-          - ["1.200 Euro", "2.800 Euro", "5.200 Euro", "3.800 Euro"]
-          - ["2.300 Euro", "1.700 Euro", "6.300 Euro", "2.700 Euro"]
-          - ["900 Euro", "3.100 Euro", "4.900 Euro", "3.900 Euro"]
-          - ["2.600 Euro", "1.400 Euro", "6.600 Euro", "2.400 Euro"]
+          - ["Er hat gut verdient und will alles ausgeben. Die Steuer kommt erst nächstes Jahr.", "Geld für Steuern sparen", "Belege ins Altpapier", "Lohn ohne Anmeldung bar zahlen"]
+          - ["Eine Firma schickt ihm eine E-Rechnung. Muss er sie annehmen können?", "Ja, seit 2025 muss er", "Belege ins Altpapier", "Lohn ohne Anmeldung bar zahlen"]
+          - ["Seine Waschanlage hat jetzt eine Website. Name und Adresse stehen nirgends.", "Impressum schreiben", "Belege ins Altpapier", "Lohn ohne Anmeldung bar zahlen"]
+          - ["Er parkt mit dem Firmenauto falsch und bekommt ein Bußgeld. Ist das eine Ausgabe der Firma?", "Nein, das zahlt er privat", "Belege ins Altpapier", "Lohn ohne Anmeldung bar zahlen"]
+          - ["Er versteht die Buchhaltung nicht und macht viele Fehler.", "Steuerberater fragen", "Belege ins Altpapier", "Lohn ohne Anmeldung bar zahlen"]
       - person: quapp
-        text: "Umsatzsteuer von Kunden: **{}**. Vorsteuer beim Einkaufen: 100 Euro. An das Finanzamt: ____"
-        tipp: "Tipp: Die Vorsteuer zieht man ab."
+        text: "{}"
         varianten:
-          - ["950 Euro", "850 Euro", "1.050 Euro", "950 Euro"]
-          - ["570 Euro", "470 Euro", "670 Euro", "570 Euro"]
-          - ["380 Euro", "280 Euro", "480 Euro", "380 Euro"]
-          - ["760 Euro", "660 Euro", "860 Euro", "760 Euro"]
-          - ["190 Euro", "90 Euro", "290 Euro", "190 Euro"]
+          - ["Der Schrank ist voll. Sie will Rechnungen vom letzten Jahr wegwerfen.", "Halt, 8 Jahre aufheben", "die Kunden fragen", "ein Jahr warten"]
+          - ["Auf zwei Rechnungen steht dieselbe Rechnungsnummer.", "jede Nummer nur einmal", "die Kunden fragen", "ein Jahr warten"]
+          - ["Kunden haben Umsatzsteuer bezahlt. Gehört das Geld der Firma?", "Nein, dem Finanzamt", "die Kunden fragen", "ein Jahr warten"]
+          - ["Beim Einkaufen hat die Firma auch Umsatzsteuer bezahlt. Was macht sie damit?", "als Vorsteuer abziehen", "die Kunden fragen", "ein Jahr warten"]
+          - ["Eine kleine Firma schreibt auf: Einnahmen minus Ausgaben. Reicht das?", "Ja, das ist die EÜR", "die Kunden fragen", "ein Jahr warten"]
       - person: jule
-        text: "Sie arbeitet **{}** für 14,60 Euro pro Stunde. Ihr Bruttolohn: ____"
+        text: "{}"
         varianten:
-          - ["10 Stunden", "146 Euro", "139 Euro", "156 Euro"]
-          - ["20 Stunden", "292 Euro", "278 Euro", "302 Euro"]
-          - ["100 Stunden", "1.460 Euro", "1.390 Euro", "1.560 Euro"]
-          - ["50 Stunden", "730 Euro", "695 Euro", "780 Euro"]
-          - ["30 Stunden", "438 Euro", "417 Euro", "453 Euro"]
+          - ["Blip bietet ihr 10 Euro pro Stunde an.", "Nein, Mindestlohn zahlen", "den Brief nicht öffnen", "die Firma umbenennen"]
+          - ["Morgen ist ihr erster Arbeitstag. Wo muss Blip sie anmelden?", "bei ihrer Krankenkasse", "den Brief nicht öffnen", "die Firma umbenennen"]
+          - ["Sie ist seit drei Monaten in der Firma und hat eine Woche Grippe.", "Lohn weiter zahlen", "den Brief nicht öffnen", "die Firma umbenennen"]
+          - ["Blip hatte noch nie Mitarbeiter. Welche Nummer braucht er von der Bundesagentur?", "Betriebsnummer", "den Brief nicht öffnen", "die Firma umbenennen"]
+          - ["Blip denkt: „Jule kostet nur ihren Bruttolohn.“ Was fehlt?", "der Anteil der Firma", "den Brief nicht öffnen", "die Firma umbenennen"]
   wahl:
     titel: "Was machen Sie mit diesem Papier?"
     anleitung: "Private Papiere gehören nicht in den Ordner der Firma. Kreuzen Sie an."
@@ -156,28 +155,28 @@ test:
       - ["Jemand verdient 2027 jeden Monat 800 Euro. Ist das ein Minijob?", nein, "Die Grenze ist 633 Euro."]
       - ["Darf eine Firma jeden einstellen, ohne den Aufenthaltstitel zu prüfen?", nein, "Bei Menschen aus Nicht-EU-Ländern muss sie prüfen."]
   wort:
-    - - ["Einnahmen: 5.000 Euro. Ausgaben: 3.200 Euro. Wie viel Euro Gewinn?", "1.800", "1.800 Euro", "5.000 – 3.200."]
-      - ["Einnahmen: 7.000 Euro. Ausgaben: 2.500 Euro. Wie viel Euro Gewinn?", "4.500", "4.500 Euro", "7.000 – 2.500."]
-      - ["Einnahmen: 3.600 Euro. Ausgaben: 1.400 Euro. Wie viel Euro Gewinn?", "2.200", "2.200 Euro", "3.600 – 1.400."]
-      - ["Einnahmen: 6.000 Euro. Ausgaben: 4.700 Euro. Wie viel Euro Gewinn?", "1.300", "1.300 Euro", "6.000 – 4.700."]
-      - ["Einnahmen: 8.000 Euro. Ausgaben: 4.900 Euro. Wie viel Euro Gewinn?", "3.100", "3.100 Euro", "8.000 – 4.900."]
-    - - ["Ihre Arbeit kostet 100 Euro ohne Steuer. Dazu kommen 19 Prozent. Wie viel Euro zahlt der Kunde?", "119", "119 Euro", "100 + 19."]
-      - ["Ihre Arbeit kostet 200 Euro ohne Steuer. Dazu kommen 19 Prozent. Wie viel Euro zahlt der Kunde?", "238", "238 Euro", "200 + 38."]
-      - ["Ihre Arbeit kostet 300 Euro ohne Steuer. Dazu kommen 19 Prozent. Wie viel Euro zahlt der Kunde?", "357", "357 Euro", "300 + 57."]
-      - ["Ihre Arbeit kostet 400 Euro ohne Steuer. Dazu kommen 19 Prozent. Wie viel Euro zahlt der Kunde?", "476", "476 Euro", "400 + 76."]
-      - ["Ihre Arbeit kostet 1.000 Euro ohne Steuer. Dazu kommen 19 Prozent. Wie viel Euro zahlt der Kunde?", "1.190", "1.190 Euro", "1.000 + 190."]
-    - - ["Sie bekommen 480 Euro Umsatzsteuer von Kunden. Beim Einkaufen haben Sie 80 Euro bezahlt. Wie viel Euro bekommt das Finanzamt?", "400", "400 Euro", "480 – 80."]
-      - ["Sie bekommen 950 Euro Umsatzsteuer von Kunden. Beim Einkaufen haben Sie 250 Euro bezahlt. Wie viel Euro bekommt das Finanzamt?", "700", "700 Euro", "950 – 250."]
-      - ["Sie bekommen 620 Euro Umsatzsteuer von Kunden. Beim Einkaufen haben Sie 120 Euro bezahlt. Wie viel Euro bekommt das Finanzamt?", "500", "500 Euro", "620 – 120."]
-      - ["Sie bekommen 330 Euro Umsatzsteuer von Kunden. Beim Einkaufen haben Sie 30 Euro bezahlt. Wie viel Euro bekommt das Finanzamt?", "300", "300 Euro", "330 – 30."]
-      - ["Sie bekommen 890 Euro Umsatzsteuer von Kunden. Beim Einkaufen haben Sie 90 Euro bezahlt. Wie viel Euro bekommt das Finanzamt?", "800", "800 Euro", "890 – 90."]
+    - - ["Ein Maler kauft Farbe für einen Auftrag. Ist das eine Ausgabe der Firma? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Er braucht sie für die Arbeit."]
+      - ["Eine Friseurin fährt mit der Familie ans Meer. Ist das eine Ausgabe der Firma? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Urlaub ist privat."]
+      - ["Ein Koch zahlt die Miete für seine eigene Wohnung. Ist das eine Ausgabe der Firma? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Die Wohnung ist privat."]
+      - ["Eine Gärtnerin lässt Werbung für ihren Laden drucken. Ist das eine Ausgabe der Firma? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Werbung hilft der Firma."]
+      - ["Ein Taxifahrer bekommt ein Bußgeld, weil er zu schnell war. Ist das eine Ausgabe der Firma? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Bußgelder zählen nie."]
+    - - ["Was fehlt auf dieser Rechnung? Name, Datum, Betrag, Rechnungsnummer. A: die Steuernummer. B: das Wetter. C: ein Foto.", "A", "a", "Sie gehört auf jede normale Rechnung."]
+      - ["Was fehlt auf dieser Rechnung? „Für meine Arbeit: 300 Euro.“ Name, Datum und Nummern sind da. A: ein Witz. B: was genau gemacht wurde. C: das Alter.", "B", "b", "Die Leistung muss klar sein."]
+      - ["Was fehlt auf dieser Rechnung? Name, Steuernummer, Leistung, Betrag. A: die Schuhgröße. B: eine Blume. C: Datum und Rechnungsnummer.", "C", "c", "Beides muss darauf stehen."]
+      - ["Eine Kleinunternehmerin schreibt eine Rechnung. Was schreibt sie dazu? A: dass sie keine Umsatzsteuer berechnet. B: dass sie wenig Geld hat. C: dass der Kunde warten soll.", "A", "a", "Dann weiß der Kunde Bescheid."]
+      - ["Welche Rechnungsnummern sind richtig? A: 1, 1, 1. B: 1, 2, 3. C: gar keine.", "B", "b", "Jede Nummer gibt es nur einmal."]
+    - - ["Das Konto der Firma ist voll. Was machen Sie zuerst? A: alles ausgeben. B: ein Auto kaufen. C: einen Teil für Steuern weglegen.", "C", "c", "Die Steuer kommt später."]
+      - ["Eine Bäckerin ist unsicher bei der Steuer. Wer hilft? A: der Steuerberater. B: der Briefträger. C: der Kunde.", "A", "a", "Seine Rechnung ist eine Ausgabe der Firma."]
+      - ["Wem gehört die Umsatzsteuer, die Kunden bezahlen? A: der Firma. B: dem Finanzamt. C: den Mitarbeitern.", "B", "b", "Man gibt sie nur weiter."]
+      - ["Wann zahlt man Steuern im Voraus? A: nie. B: nur in einer GmbH. C: wenn das Finanzamt es verlangt.", "C", "c", "Meistens vier Mal im Jahr."]
+      - ["Welche Zahl zählt für die Einkommensteuer? A: der Gewinn. B: der Umsatz. C: die Zahl der Kunden.", "A", "a", "Ausgaben zieht man vorher ab."]
     - - ["Die Steuererklärung für 2027 machen Sie allein. In welchem Monat ist 2028 der letzte Tag?", "Juli", "im Juli", "Bis zum 31. Juli."]
       - ["Die erste Vorauszahlung für die Einkommensteuer im Jahr: In welchem Monat ist sie?", "März", "im März", "Am 10. März."]
       - ["Die letzte Vorauszahlung für die Einkommensteuer im Jahr: In welchem Monat ist sie?", "Dezember", "im Dezember", "Am 10. Dezember."]
       - ["Die Umsatzsteuer-Voranmeldung für April bis Juni: In welchem Monat ist der letzte Tag?", "Juli", "im Juli", "Bis zum 10. Juli."]
       - ["Nach der Vorauszahlung im Juni: In welchem Monat kommt die nächste für die Einkommensteuer?", "September", "im September", "Am 10. September."]
-    - - ["Jemand arbeitet 2027 40 Stunden zum Mindestlohn von 14,60 Euro. Wie viel Euro brutto sind das?", "584", "584 Euro", "40 mal 14,60."]
-      - ["Jemand arbeitet 2027 5 Stunden zum Mindestlohn von 14,60 Euro. Wie viel Euro brutto sind das?", "73", "73 Euro", "5 mal 14,60."]
-      - ["Jemand arbeitet 2027 60 Stunden zum Mindestlohn von 14,60 Euro. Wie viel Euro brutto sind das?", "876", "876 Euro", "60 mal 14,60."]
-      - ["Jemand arbeitet 2027 15 Stunden zum Mindestlohn von 14,60 Euro. Wie viel Euro brutto sind das?", "219", "219 Euro", "15 mal 14,60."]
-      - ["Jemand arbeitet 2027 200 Stunden zum Mindestlohn von 14,60 Euro. Wie viel Euro brutto sind das?", "2.920", "2.920 Euro", "200 mal 14,60."]
+    - - ["2027: Eine Firma zahlt 12 Euro pro Stunde. Ist das erlaubt? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Der Mindestlohn ist 14,60 Euro."]
+      - ["2027: Eine Firma zahlt 15 Euro pro Stunde. Ist das erlaubt? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Der Mindestlohn ist 14,60 Euro."]
+      - ["Ein Freund arbeitet eine Woche mit, bar und ohne Anmeldung. Ist das erlaubt? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Das ist Schwarzarbeit."]
+      - ["Eine neue Kollegin kommt nicht aus der EU. Muss der Chef ihren Aufenthaltstitel ansehen? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Dort steht, ob sie arbeiten darf."]
+      - ["Eine Mitarbeiterin ist nach einem Jahr zehn Tage krank. Bekommt sie Lohn? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Bis zu 6 Wochen."]

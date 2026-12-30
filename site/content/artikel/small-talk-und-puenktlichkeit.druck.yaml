@@ -12,35 +12,34 @@ blatt:
     - ["Auf eine zu private Frage muss man nicht antworten.", ja]
     - ["„Wie geht’s?“ heißt: Bitte alles über Ihren Rücken erzählen.", nein]
   rechnen:
-    titel: "Rechnen Sie mit der Uhr."
-    beispiel: {person: vogel, text: "Die Besprechung ist um 9:00 Uhr. Er kommt 5 Minuten früher: um **8:55 Uhr**.", leiste: ["9:00 Uhr", "– 5 Minuten", "=", "8:55 Uhr"]}
-    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    titel: "Was ist jetzt höflich?"
+    beispiel: {person: vogel, text: "Er erzählt gern von seinen Gartenzwergen. Die Kollegin schaut auf die Uhr. Er sagt **„Dann bis später!“**.", leiste: ["Uhr", "keine Zeit", "=", "„Dann bis später!“"]}
+    anleitung: "Suchen Sie die beste Lösung. Schreiben Sie den Buchstaben in das Kästchen."
     plaetze:
       - person: jonas
-        text: "Er sagt: „Wir treffen uns um **{}**.“ Das ist um ____"
-        tipp: "Tipp: Man zählt zur nächsten Stunde."
+        text: "{}"
         varianten:
-          - ["halb zehn", "9:30 Uhr", "10:30 Uhr", "10:15 Uhr"]
-          - ["halb acht", "7:30 Uhr", "8:30 Uhr", "8:15 Uhr"]
-          - ["halb elf", "10:30 Uhr", "11:30 Uhr", "11:15 Uhr"]
-          - ["halb zwei", "1:30 Uhr", "2:30 Uhr", "2:15 Uhr"]
-          - ["halb sechs", "5:30 Uhr", "6:30 Uhr", "6:15 Uhr"]
+          - ["Er steht mit einem neuen Kollegen im Aufzug. Es ist ganz still.", "über das Wetter reden", "nach dem Gehalt fragen", "über Krankheiten reden"]
+          - ["Er sagt: „Wir treffen uns um halb zehn.“ Seine Kollegin denkt an 10:30 Uhr.", "„Also um 9:30 Uhr?“ fragen", "nach dem Gehalt fragen", "über Krankheiten reden"]
+          - ["Er weiß nicht, was er nach „Hallo“ sagen soll.", "eine offene Frage stellen", "nach dem Gehalt fragen", "über Krankheiten reden"]
+          - ["Seine Kollegin antwortet nur kurz und schaut auf den Computer.", "sie in Ruhe lassen", "nach dem Gehalt fragen", "über Krankheiten reden"]
+          - ["Am Montag trifft er die Kollegin an der Kaffeemaschine.", "nach dem Wochenende fragen", "nach dem Gehalt fragen", "über Krankheiten reden"]
       - person: kaya
-        text: "Ihr Bus kommt sonst um **{}** an. Heute hat er 25 Minuten Verspätung. Sie ist da um ____"
+        text: "{}"
         varianten:
-          - ["7:50 Uhr", "8:15 Uhr", "8:05 Uhr", "7:25 Uhr"]
-          - ["8:45 Uhr", "9:10 Uhr", "9:00 Uhr", "8:20 Uhr"]
-          - ["6:55 Uhr", "7:20 Uhr", "7:10 Uhr", "6:35 Uhr"]
-          - ["9:40 Uhr", "10:05 Uhr", "9:55 Uhr", "9:15 Uhr"]
-          - ["7:45 Uhr", "8:10 Uhr", "8:00 Uhr", "7:20 Uhr"]
+          - ["Ihr Bus kommt 25 Minuten später. Sie steht noch an der Haltestelle.", "sofort anrufen", "ohne ein Wort gehen", "einen Tag später Bescheid sagen"]
+          - ["Sie ist zu spät und sagt: „Tut mir leid.“ Was sagt sie noch?", "wann sie da ist", "ohne ein Wort gehen", "einen Tag später Bescheid sagen"]
+          - ["Sie kommt zu spät in eine Besprechung. Alle hören gerade zu.", "leise setzen", "ohne ein Wort gehen", "einen Tag später Bescheid sagen"]
+          - ["Ihr Bus ist sehr oft zu spät.", "einen Bus früher nehmen", "ohne ein Wort gehen", "einen Tag später Bescheid sagen"]
+          - ["Sie fragt sich, ob sie zum Termin um 9 Uhr auch um 9:10 kommen darf.", "fünf Minuten früher da sein", "ohne ein Wort gehen", "einen Tag später Bescheid sagen"]
       - person: lindner
-        text: "Die Besprechung ist um **{}**. Alle kommen 5 Minuten früher, also um ____"
+        text: "{}"
         varianten:
-          - ["14:00 Uhr", "13:55 Uhr", "14:05 Uhr", "13:45 Uhr"]
-          - ["11:15 Uhr", "11:10 Uhr", "11:20 Uhr", "11:00 Uhr"]
-          - ["13:30 Uhr", "13:25 Uhr", "13:35 Uhr", "13:15 Uhr"]
-          - ["15:00 Uhr", "14:55 Uhr", "15:05 Uhr", "14:45 Uhr"]
-          - ["16:15 Uhr", "16:10 Uhr", "16:20 Uhr", "16:00 Uhr"]
+          - ["Sie möchte freundlich mit einem Mitarbeiter reden, den sie kaum kennt. Welches Thema passt?", "Hobbys und Essen", "laut über andere lachen", "so tun, als ob nichts ist"]
+          - ["Ein Mitarbeiter fragt sie, was sie verdient. Sie möchte nicht antworten.", "freundlich Thema wechseln", "laut über andere lachen", "so tun, als ob nichts ist"]
+          - ["Das Gespräch war nett, aber sie muss jetzt weiterarbeiten.", "„Schönen Tag noch!“", "laut über andere lachen", "so tun, als ob nichts ist"]
+          - ["Sie kann den Termin morgen nicht halten.", "früh genug absagen", "laut über andere lachen", "so tun, als ob nichts ist"]
+          - ["Ein Mitarbeiter war pünktlich, obwohl die Bahn nicht fuhr.", "„Danke!“ sagen", "laut über andere lachen", "so tun, als ob nichts ist"]
   wahl:
     titel: "Gutes Thema oder nicht?"
     anleitung: "Sie kennen die Person erst einen Tag. Kreuzen Sie an."
@@ -167,18 +166,18 @@ test:
       - ["„Viertel vor zwölf.“ Schreiben Sie die Uhrzeit mit Zahlen.", "11:45", "11.45 Uhr, 23:45", "15 Minuten vor zwölf."]
       - ["„Viertel nach elf.“ Schreiben Sie die Uhrzeit mit Zahlen.", "11:15", "11.15 Uhr, 23:15", "15 Minuten nach elf."]
       - ["„Viertel vor sieben.“ Schreiben Sie die Uhrzeit mit Zahlen.", "6:45", "6.45 Uhr, 18:45", "15 Minuten vor sieben."]
-    - - ["Der Bus kommt sonst um 8:20 Uhr. Er hat 15 Minuten Verspätung. Wann ist er da?", "8:35", "8.35 Uhr", "8:20 und 15 Minuten."]
-      - ["Der Bus kommt sonst um 7:05 Uhr. Er hat 20 Minuten Verspätung. Wann ist er da?", "7:25", "7.25 Uhr", "7:05 und 20 Minuten."]
-      - ["Der Bus kommt sonst um 9:50 Uhr. Er hat 15 Minuten Verspätung. Wann ist er da?", "10:05", "10.05 Uhr", "9:50 und 15 Minuten."]
-      - ["Der Bus kommt sonst um 6:40 Uhr. Er hat 10 Minuten Verspätung. Wann ist er da?", "6:50", "6.50 Uhr", "6:40 und 10 Minuten."]
-      - ["Der Bus kommt sonst um 12:55 Uhr. Er hat 10 Minuten Verspätung. Wann ist er da?", "13:05", "13.05 Uhr", "12:55 und 10 Minuten."]
-    - - ["Besprechung um 10:00 Uhr. Sie kommen 5 Minuten früher. Um wie viel Uhr?", "9:55", "9.55 Uhr", "10:00 minus 5 Minuten."]
-      - ["Besprechung um 14:30 Uhr. Sie kommen 5 Minuten früher. Um wie viel Uhr?", "14:25", "14.25 Uhr", "14:30 minus 5 Minuten."]
-      - ["Besprechung um 13:00 Uhr. Sie kommen 5 Minuten früher. Um wie viel Uhr?", "12:55", "12.55 Uhr", "13:00 minus 5 Minuten."]
-      - ["Besprechung um 15:15 Uhr. Sie kommen 5 Minuten früher. Um wie viel Uhr?", "15:10", "15.10 Uhr", "15:15 minus 5 Minuten."]
-      - ["Besprechung um 16:45 Uhr. Sie kommen 5 Minuten früher. Um wie viel Uhr?", "16:40", "16.40 Uhr", "16:45 minus 5 Minuten."]
-    - - ["Von 100 Zügen sind 60 pünktlich. Wie viele kommen zu spät?", "40", "40 Züge", "100 – 60."]
-      - ["Von 50 Zügen sind 30 pünktlich. Wie viele kommen zu spät?", "20", "20 Züge", "50 – 30."]
-      - ["Von 25 Leuten sind 22 pünktlich. Wie viele kommen zu spät?", "3", "3 Leute", "25 – 22."]
-      - ["Von 30 Bussen sind 21 pünktlich. Wie viele kommen zu spät?", "9", "9 Busse", "30 – 21."]
-      - ["Von 80 Zügen sind 50 pünktlich. Wie viele kommen zu spät?", "30", "30 Züge", "80 – 50."]
+    - - ["Bus zu spät. Welche Nachricht ist am besten? A: „Bus zu spät, ich bin um 8:20 Uhr da. Tut mir leid.“ B: „Der blöde Bus!“ C: „Bis später.“", "A", "a", "Grund, Uhrzeit und Entschuldigung."]
+      - ["Sie haben verschlafen. Wann rufen Sie an? A: am Mittag. B: sofort. C: morgen.", "B", "b", "Dann kann das Team planen."]
+      - ["Die Bahn steht. Was muss die Chefin wissen? A: die Farbe der Bahn. B: den Namen des Fahrers. C: wann Sie ungefähr kommen.", "C", "c", "Dann kann sie planen."]
+      - ["Sie kommen zwei Minuten zu spät. Was sagen Sie? A: nichts. B: „Entschuldigung, ich bin zu spät.“ C: „Ihr seid zu früh!“", "B", "b", "Kurz und freundlich reicht."]
+      - ["Sie kommen heute zum dritten Mal zu spät. Was hilft? A: morgen früher losfahren. B: den Bus anschreien. C: leise hineingehen und schweigen.", "A", "a", "Entschuldigen allein reicht nicht mehr."]
+    - - ["Die Besprechung beginnt um 10 Uhr. Wann kommen Sie? A: um 10:05 Uhr. B: um 9:55 Uhr. C: um 9:15 Uhr.", "B", "b", "Etwa fünf Minuten früher ist gut."]
+      - ["Ein Freund lädt um 19 Uhr zum Essen ein. Wann klingeln Sie? A: um 18:30 Uhr. B: um 20 Uhr. C: um 19:05 Uhr.", "C", "c", "Viel früher ist hier unhöflich."]
+      - ["Der Zug fährt um 7:12 Uhr. Wann sind Sie am Gleis? A: um 7:07 Uhr. B: um 7:12 Uhr. C: um 7:15 Uhr.", "A", "a", "Der Zug wartet nicht."]
+      - ["Der Arzttermin ist um 8:30 Uhr. Wann sind Sie da? A: um 8:40 Uhr. B: um 8:20 Uhr. C: um 9 Uhr.", "B", "b", "Man meldet sich zuerst an."]
+      - ["Die Arbeit beginnt um 6 Uhr, Sie müssen sich umziehen. Wann sind Sie da? A: um 6 Uhr. B: um 6:10 Uhr. C: um 5:50 Uhr.", "C", "c", "Um 6 Uhr sind Sie dann bereit."]
+    - - ["„Schönes Wetter heute!“ Passt das im Aufzug? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Wetter geht immer."]
+      - ["„Was verdienen Sie?“ Passt das in der ersten Woche? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Über Geld spricht man selten."]
+      - ["„Wie war Ihr Wochenende?“ Passt das am Montag? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Das ist eine freundliche Frage."]
+      - ["„Warum haben Sie keine Kinder?“ Passt das im Büro? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Das ist zu privat."]
+      - ["„Haben Sie einen Tipp für das Mittagessen?“ Passt das bei neuen Kollegen? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Essen ist ein gutes Thema."]

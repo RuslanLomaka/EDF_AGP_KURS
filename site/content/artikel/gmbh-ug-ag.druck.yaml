@@ -12,35 +12,34 @@ blatt:
     - ["Eine GmbH zahlt selbst Steuern.", ja]
     - ["Hat die Firma kein Geld mehr, wartet man am besten ein Jahr.", nein]
   rechnen:
-    titel: "Rechnen Sie."
-    beispiel: {person: milica, text: "Eine UG macht 8.000 Euro Gewinn. Ein Viertel bleibt in der Firma: **2.000 Euro**.", leiste: ["8.000 Euro", ": 4", "=", "2.000 Euro"]}
-    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    titel: "Was ist richtig? Was ist zu tun?"
+    beispiel: {person: milica, text: "Sie möchte allein eine GmbH gründen. Den Vertrag macht sie nicht am Küchentisch, sondern **beim Notar**.", leiste: ["GmbH", "Vertrag", "=", "beim Notar"]}
+    anleitung: "Suchen Sie die beste Lösung. Schreiben Sie den Buchstaben in das Kästchen."
     plaetze:
       - person: kevin
-        text: "Seine UG macht im ersten Jahr **{}** Gewinn. In der Firma bleiben mindestens: ____"
+        text: "{}"
         varianten:
-          - ["12.000 Euro", "3.000 Euro", "1.200 Euro", "9.000 Euro"]
-          - ["2.000 Euro", "500 Euro", "200 Euro", "1.500 Euro"]
-          - ["20.000 Euro", "5.000 Euro", "2.000 Euro", "15.000 Euro"]
-          - ["6.000 Euro", "1.500 Euro", "600 Euro", "4.500 Euro"]
-          - ["10.000 Euro", "2.500 Euro", "1.000 Euro", "7.500 Euro"]
+          - ["Er hat nur 500 Euro und möchte nicht privat haften. Welche Firma passt?", "eine UG", "die Kunden müssen zahlen", "den Brief wegwerfen und umziehen"]
+          - ["Seine UG macht zum ersten Mal Gewinn. Darf er alles herausnehmen?", "ein Viertel bleibt drin", "die Kunden müssen zahlen", "den Brief wegwerfen und umziehen"]
+          - ["Auf sein Schild schreibt er nur „UG“. Was fehlt?", "„(haftungsbeschränkt)“", "die Kunden müssen zahlen", "den Brief wegwerfen und umziehen"]
+          - ["Er hat für die Firma einen Ofen bestellt. Sie stand noch nicht im Handelsregister. Wer haftet?", "er selbst, privat", "die Kunden müssen zahlen", "den Brief wegwerfen und umziehen"]
+          - ["Ein amtlicher Brief: „Zahlen Sie 498 Euro an das Zentralregister!“ Was tut er?", "erst Notar oder IHK fragen", "die Kunden müssen zahlen", "den Brief wegwerfen und umziehen"]
       - person: zacharias
-        text: "Er hat 30 Prozent der Aktien. Die AG verteilt **{}**. Er bekommt: ____"
-        tipp: "Tipp: 10 Prozent von 100 Euro sind 10 Euro."
+        text: "{}"
         varianten:
-          - ["20.000 Euro", "6.000 Euro", "3.000 Euro", "14.000 Euro"]
-          - ["50.000 Euro", "15.000 Euro", "5.000 Euro", "35.000 Euro"]
-          - ["1.000 Euro", "300 Euro", "30 Euro", "700 Euro"]
-          - ["30.000 Euro", "9.000 Euro", "3.000 Euro", "21.000 Euro"]
-          - ["40.000 Euro", "12.000 Euro", "4.000 Euro", "28.000 Euro"]
+          - ["Seine AG verteilt Gewinn. Ihm gehört ein kleiner Teil der Aktien. Was bekommt er?", "seinen Anteil vom Gewinn", "ein Jahr warten", "ein Einzelunternehmen"]
+          - ["Er möchte eine Firma mit sehr vielen Besitzern gründen. Geld ist genug da.", "eine AG", "ein Jahr warten", "ein Einzelunternehmen"]
+          - ["Er braucht privat Geld und schaut in die Kasse der GmbH.", "Firmengeld nicht anfassen", "ein Jahr warten", "ein Einzelunternehmen"]
+          - ["Seine Einlage in der GmbH ist erst zur Hälfte bezahlt.", "den Rest bezahlen", "ein Jahr warten", "ein Einzelunternehmen"]
+          - ["Seine Aktien sind plötzlich nichts mehr wert, die AG ist pleite. Was verliert er?", "nur das Geld für die Aktien", "ein Jahr warten", "ein Einzelunternehmen"]
       - person: hortensia
-        text: "Seit **{}** kann ihre GmbH nicht mehr zahlen. Sie muss zum Gericht, spätestens in 3 Wochen, also am: ____"
+        text: "{}"
         varianten:
-          - ["1. März", "22. März", "15. März", "1. April"]
-          - ["5. April", "26. April", "19. April", "5. Mai"]
-          - ["3. Mai", "24. Mai", "17. Mai", "3. Juni"]
-          - ["7. Juni", "28. Juni", "21. Juni", "7. Juli"]
-          - ["6. September", "27. September", "20. September", "6. Oktober"]
+          - ["Ihre GmbH kann seit gestern nicht mehr zahlen. Sie führt die Firma.", "schnell zum Gericht", "sofort überweisen", "gar nichts aufschreiben"]
+          - ["Die Bank gibt der GmbH Geld, wenn Hortensia privat unterschreibt. Was ist das?", "eine Bürgschaft", "sofort überweisen", "gar nichts aufschreiben"]
+          - ["Ihre GmbH hat Schulden. Sie hat nichts falsch gemacht. Ist ihr Haus sicher?", "Ja, nur die Firma zahlt", "sofort überweisen", "gar nichts aufschreiben"]
+          - ["Ihr Vertrag für die GmbH ist fertig. Ab wann gibt es die GmbH wirklich?", "ab dem Handelsregister", "sofort überweisen", "gar nichts aufschreiben"]
+          - ["Der Gewinn liegt in der GmbH. Wann dürfen die Gesellschafter ihn bekommen?", "wenn sie es beschließen", "sofort überweisen", "gar nichts aufschreiben"]
   wahl:
     titel: "Wer muss zahlen?"
     anleitung: "Denken Sie an die Firma und an das private Geld. Kreuzen Sie an."
@@ -160,21 +159,21 @@ test:
       - ["Eine UG macht im ersten Jahr 400 Euro Gewinn. Wie viel Euro legt sie mindestens zurück?", "100", "100 Euro", "Ein Viertel."]
       - ["Eine UG macht im ersten Jahr 1.600 Euro Gewinn. Wie viel Euro legt sie mindestens zurück?", "400", "400 Euro", "Ein Viertel."]
       - ["Eine UG macht im ersten Jahr 2.400 Euro Gewinn. Wie viel Euro legt sie mindestens zurück?", "600", "600 Euro", "Ein Viertel."]
-    - - ["Eine GmbH verteilt 2.000 Euro. Sie haben 40 Prozent. Wie viel Euro bekommen Sie vor Steuern?", "800", "800 Euro", "40 Prozent von 2.000."]
-      - ["Eine GmbH verteilt 5.000 Euro. Sie haben 20 Prozent. Wie viel Euro bekommen Sie vor Steuern?", "1.000", "1.000 Euro", "20 Prozent von 5.000."]
-      - ["Eine GmbH verteilt 3.000 Euro. Sie haben 10 Prozent. Wie viel Euro bekommen Sie vor Steuern?", "300", "300 Euro", "10 Prozent von 3.000."]
-      - ["Eine GmbH verteilt 1.000 Euro. Sie haben 70 Prozent. Wie viel Euro bekommen Sie vor Steuern?", "700", "700 Euro", "70 Prozent von 1.000."]
-      - ["Eine GmbH verteilt 6.000 Euro. Sie haben 50 Prozent. Wie viel Euro bekommen Sie vor Steuern?", "3.000", "3.000 Euro", "Die Hälfte."]
+    - - ["Eine GmbH ist pleite. Frau Lang ist Gesellschafterin und hat alles eingezahlt. Muss sie privat zahlen? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Hier haftet die Firma."]
+      - ["Herr Demir hat für seine GmbH eine Bürgschaft unterschrieben. Muss er vielleicht privat zahlen? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Mit der Unterschrift haftet er selbst."]
+      - ["Ein Geschäftsführer wartet ein halbes Jahr mit dem Insolvenzantrag. Kann er privat haften? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Er hat seine Pflicht verletzt."]
+      - ["Eine Aktionärin hat ihre Aktien bezahlt. Die AG hat Schulden. Muss sie mehr zahlen? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Sie verliert nur das Geld für die Aktien."]
+      - ["Olga hat ihre Einlage in der GmbH noch nicht ganz bezahlt. Muss sie den Rest noch zahlen? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Den Rest schuldet sie der Firma."]
     - - ["Er oder sie liest den Vertrag der GmbH vor und macht ihn gültig. Welcher Beruf ist das?", "Notar", "Notarin", "Das geht auch online."]
       - ["Aktionäre bekommen einen Teil vom Gewinn. Wie heißt dieses Geld?", "Dividende", "—", "Es geht nach der Zahl der Aktien."]
       - ["„Wenn die Firma nicht zahlt, zahle ich.“ Sie unterschreiben das bei der Bank. Wie heißt das?", "Bürgschaft", "—", "Dann haften Sie privat."]
       - ["Eine Firma kann nicht mehr zahlen und geht zum Gericht. Was beantragt sie?", "Insolvenz", "—", "Sie muss es schnell tun."]
       - ["Eine Liste zeigt am Jahresende, was die Firma hat und was sie schuldet. Wie heißt sie?", "Bilanz", "—", "Jede GmbH braucht sie."]
-    - - ["Sie haben für die GmbH 10.000 Euro versprochen und 7.000 gezahlt. Wie viel Euro fehlen noch?", "3.000", "3.000 Euro", "10.000 – 7.000."]
-      - ["Sie haben für die GmbH 25.000 Euro versprochen und 15.000 gezahlt. Wie viel Euro fehlen noch?", "10.000", "10.000 Euro", "25.000 – 15.000."]
-      - ["Sie haben für die GmbH 5.000 Euro versprochen und 3.000 gezahlt. Wie viel Euro fehlen noch?", "2.000", "2.000 Euro", "5.000 – 3.000."]
-      - ["Sie haben für die GmbH 12.000 Euro versprochen und 7.000 gezahlt. Wie viel Euro fehlen noch?", "5.000", "5.000 Euro", "12.000 – 7.000."]
-      - ["Sie haben für die GmbH 20.000 Euro versprochen und 14.000 gezahlt. Wie viel Euro fehlen noch?", "6.000", "6.000 Euro", "20.000 – 14.000."]
+    - - ["Sie haben 2.000 Euro und wollen nicht privat haften. Was geht? A: AG. B: UG. C: GmbH.", "B", "b", "GmbH und AG brauchen viel mehr Geld."]
+      - ["Sie haben 30.000 Euro und gründen allein. Was geht? A: GmbH. B: AG. C: GbR.", "A", "a", "Sie braucht mindestens 25.000 Euro."]
+      - ["Welche Firma gehört Menschen mit Aktien? A: GmbH. B: UG. C: AG.", "C", "c", "Das A steht für Aktien."]
+      - ["Welche Firma muss jedes Jahr einen Teil vom Gewinn behalten? A: UG. B: GbR. C: GmbH.", "A", "a", "So wächst ihr Kapital."]
+      - ["Wer führt eine GmbH? A: der Notar. B: das Gericht. C: die Geschäftsführung.", "C", "c", "Mindestens eine Person muss es tun."]
     - - ["Eine GmbH kann seit dem 2. Juli nicht mehr zahlen. Am wievielten Juli muss sie spätestens beim Gericht sein?", "23", "23. Juli", "2 + 21."]
       - ["Eine GmbH kann seit dem 4. Oktober nicht mehr zahlen. Am wievielten Oktober muss sie spätestens beim Gericht sein?", "25", "25. Oktober", "4 + 21."]
       - ["Eine GmbH kann seit dem 8. März nicht mehr zahlen. Am wievielten März muss sie spätestens beim Gericht sein?", "29", "29. März", "8 + 21."]

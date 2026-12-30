@@ -12,34 +12,34 @@ blatt:
     - ["Eine Übersetzerin hat meistens einen freien Beruf.", ja]
     - ["Mit jedem Aufenthaltstitel darf man eine Firma gründen.", nein]
   rechnen:
-    titel: "Rechnen Sie: Was bleibt übrig?"
-    beispiel: {person: hermes, text: "Kunden zahlen 2.000 Euro. Miete und Material kosten 800 Euro. Es bleiben **1.200 Euro**.", leiste: ["2.000 Euro", "– 800 Euro", "=", "1.200 Euro"]}
-    anleitung: "Suchen Sie Ihr Ergebnis. Schreiben Sie den Buchstaben in das Kästchen."
+    titel: "Was ist der richtige Schritt?"
+    beispiel: {person: hermes, text: "Er möchte Pakete liefern, für viele Kunden. Das ist ein Gewerbe. Er geht **zum Gewerbeamt**.", leiste: ["Pakete", "Gewerbe", "=", "zum Gewerbeamt"]}
+    anleitung: "Suchen Sie die beste Lösung. Schreiben Sie den Buchstaben in das Kästchen."
     plaetze:
       - person: apollon
-        text: "Er gibt Musikstunden, eine Stunde kostet 30 Euro. Bei **{}** nimmt er so viel ein: ____"
+        text: "{}"
         varianten:
-          - ["10 Stunden", "300 Euro", "40 Euro", "330 Euro"]
-          - ["8 Stunden", "240 Euro", "38 Euro", "270 Euro"]
-          - ["12 Stunden", "360 Euro", "42 Euro", "390 Euro"]
-          - ["5 Stunden", "150 Euro", "35 Euro", "180 Euro"]
-          - ["7 Stunden", "210 Euro", "37 Euro", "250 Euro"]
+          - ["Er gibt Musikstunden. Das ist ein freier Beruf. Wo meldet er sich?", "nur beim Finanzamt", "einfach anfangen und schweigen", "den Meisterbrief selbst malen"]
+          - ["Er weiß nicht: Sind seine Konzerte ein Gewerbe oder ein freier Beruf?", "beim Finanzamt nachfragen", "einfach anfangen und schweigen", "den Meisterbrief selbst malen"]
+          - ["Er ist angestellt und möchte abends eine eigene kleine Firma haben. Was liest er zuerst?", "seinen Arbeitsvertrag", "einfach anfangen und schweigen", "den Meisterbrief selbst malen"]
+          - ["Er hat nur einen einzigen Kunden. Der sagt ihm jeden Tag, was er wann tun soll.", "Scheinselbstständigkeit", "einfach anfangen und schweigen", "den Meisterbrief selbst malen"]
+          - ["Er hat eine Idee, aber keine Zahlen und keinen Plan.", "Businessplan schreiben", "einfach anfangen und schweigen", "den Meisterbrief selbst malen"]
       - person: hephaistos
-        text: "Im Monat zahlen seine Kunden **{}**. Miete und Material kosten 900 Euro. Es bleiben ____"
+        text: "{}"
         varianten:
-          - ["2.500 Euro", "1.600 Euro", "3.400 Euro", "2.500 Euro"]
-          - ["3.100 Euro", "2.200 Euro", "4.000 Euro", "3.100 Euro"]
-          - ["1.900 Euro", "1.000 Euro", "2.800 Euro", "1.900 Euro"]
-          - ["2.700 Euro", "1.800 Euro", "3.600 Euro", "2.700 Euro"]
-          - ["3.500 Euro", "2.600 Euro", "4.400 Euro", "3.500 Euro"]
+          - ["Er möchte eine Autowerkstatt öffnen. Er hat keinen Meisterbrief.", "einen Meister einstellen", "warten, bis das Amt anruft", "der letzte Chef zahlt"]
+          - ["Er repariert Schuhe. Braucht er einen Meisterbrief?", "Nein, nur anmelden", "warten, bis das Amt anruft", "der letzte Chef zahlt"]
+          - ["Er hat eine Werkstatt gefunden und will sofort für fünf Jahre unterschreiben.", "erst Erlaubnis klären", "warten, bis das Amt anruft", "der letzte Chef zahlt"]
+          - ["Er bewirbt sich um einen Eintrag in die Handwerksrolle. Wer entscheidet?", "die Handwerkskammer", "warten, bis das Amt anruft", "der letzte Chef zahlt"]
+          - ["Im Februar hat er keine Kunden. Wovon zahlt er die Miete?", "vorher Geld sparen", "warten, bis das Amt anruft", "der letzte Chef zahlt"]
       - person: persephone
-        text: "Gründungszuschuss: ihr Arbeitslosengeld von **{}** und dazu 300 Euro. Im Monat sind das ____"
+        text: "{}"
         varianten:
-          - ["1.100 Euro", "1.400 Euro", "800 Euro", "1.130 Euro"]
-          - ["1.200 Euro", "1.500 Euro", "950 Euro", "1.230 Euro"]
-          - ["1.400 Euro", "1.700 Euro", "1.120 Euro", "1.430 Euro"]
-          - ["1.600 Euro", "1.900 Euro", "1.300 Euro", "1.630 Euro"]
-          - ["1.000 Euro", "1.300 Euro", "700 Euro", "1.030 Euro"]
+          - ["Sie bekommt Arbeitslosengeld und möchte einen Gründungszuschuss.", "vor dem Start beantragen", "sofort viel Geld leihen", "zur Polizei gehen"]
+          - ["Im Aufenthaltstitel steht: „Beschäftigung erlaubt“. Sie möchte einen Blumenladen.", "Ausländerbehörde fragen", "sofort viel Geld leihen", "zur Polizei gehen"]
+          - ["Im Aufenthaltstitel steht: „Erwerbstätigkeit erlaubt“. Darf sie gründen?", "Ja, das ist erlaubt", "sofort viel Geld leihen", "zur Polizei gehen"]
+          - ["Sie hat viele Fragen und wenig Geld. Wer berät sie günstig?", "die IHK", "sofort viel Geld leihen", "zur Polizei gehen"]
+          - ["Sie ist selbstständig und zwei Wochen krank. Wer zahlt ihren Lohn?", "niemand, sie sorgt vor", "sofort viel Geld leihen", "zur Polizei gehen"]
   wahl:
     titel: "Gewerbe, freier Beruf oder angestellt?"
     anleitung: "Was passt zu dieser Person? Kreuzen Sie an."
@@ -157,28 +157,28 @@ test:
       - ["Reicht eine gute Idee ohne Plan für Geld und Kunden?", nein, "Man braucht einen Plan."]
       - ["Darf die neue Firma beim Gründungszuschuss nur ein Hobby sein?", nein, "Sie muss der Hauptberuf sein."]
   wort:
-    - - ["Kunden zahlen 1.800 Euro, die Kosten sind 700 Euro. Wie viel Euro bleiben?", "1.100", "1.100 Euro", "1.800 – 700."]
-      - ["Kunden zahlen 2.300 Euro, die Kosten sind 900 Euro. Wie viel Euro bleiben?", "1.400", "1.400 Euro", "2.300 – 900."]
-      - ["Kunden zahlen 3.000 Euro, die Kosten sind 1.300 Euro. Wie viel Euro bleiben?", "1.700", "1.700 Euro", "3.000 – 1.300."]
-      - ["Kunden zahlen 1.500 Euro, die Kosten sind 600 Euro. Wie viel Euro bleiben?", "900", "900 Euro", "1.500 – 600."]
-      - ["Kunden zahlen 2.600 Euro, die Kosten sind 1.100 Euro. Wie viel Euro bleiben?", "1.500", "1.500 Euro", "2.600 – 1.100."]
-    - - ["Eine Stunde Putzen kostet 25 Euro. Wie viel Euro kosten 8 Stunden?", "200", "200 Euro", "25 mal 8."]
-      - ["Eine Stunde Malen kostet 40 Euro. Wie viel Euro kosten 7 Stunden?", "280", "280 Euro", "40 mal 7."]
-      - ["Eine Stunde Reparatur kostet 60 Euro. Wie viel Euro kosten 3 Stunden?", "180", "180 Euro", "60 mal 3."]
-      - ["Eine Stunde Umzug kostet 80 Euro. Wie viel Euro kosten 4 Stunden?", "320", "320 Euro", "80 mal 4."]
-      - ["Eine Stunde Unterricht kostet 35 Euro. Wie viel Euro kosten 10 Stunden?", "350", "350 Euro", "35 mal 10."]
-    - - ["Miete 400 Euro, Material 150 Euro, Telefon 30 Euro. Wie viel Euro Kosten sind das?", "580", "580 Euro", "400 + 150 + 30."]
-      - ["Miete 500 Euro, Material 200 Euro, Telefon 20 Euro. Wie viel Euro Kosten sind das?", "720", "720 Euro", "500 + 200 + 20."]
-      - ["Miete 300 Euro, Material 250 Euro, Telefon 40 Euro. Wie viel Euro Kosten sind das?", "590", "590 Euro", "300 + 250 + 40."]
-      - ["Miete 600 Euro, Material 100 Euro, Telefon 30 Euro. Wie viel Euro Kosten sind das?", "730", "730 Euro", "600 + 100 + 30."]
-      - ["Miete 450 Euro, Material 150 Euro, Telefon 20 Euro. Wie viel Euro Kosten sind das?", "620", "620 Euro", "450 + 150 + 20."]
-    - - ["Zuerst gibt es 6 Monate Gründungszuschuss, dann noch 9 Monate. Wie viele Monate sind das?", "15", "15 Monate", "6 + 9."]
-      - ["Für den Gründungszuschuss braucht man 150 Tage. Ana hat 130. Wie viele Tage fehlen ihr?", "20", "20 Tage", "150 – 130."]
-      - ["Für den Gründungszuschuss braucht man 150 Tage. Ivo hat 95. Wie viele Tage fehlen ihm?", "55", "55 Tage", "150 – 95."]
-      - ["Einstiegsgeld gibt es bis zu 24 Monate. 10 sind vorbei. Wie viele Monate bleiben höchstens?", "14", "14 Monate", "24 – 10."]
-      - ["Einstiegsgeld gibt es bis zu 24 Monate. 6 sind vorbei. Wie viele Monate bleiben höchstens?", "18", "18 Monate", "24 – 6."]
-    - - ["Ein Kunde soll 90 Euro zahlen. Er hat 50 bezahlt. Wie viel Euro fehlen noch?", "40", "40 Euro", "90 – 50."]
-      - ["Ein Kunde soll 240 Euro zahlen. Er hat 110 bezahlt. Wie viel Euro fehlen noch?", "130", "130 Euro", "240 – 110."]
-      - ["Ein Kunde soll 75 Euro zahlen. Er hat 40 bezahlt. Wie viel Euro fehlen noch?", "35", "35 Euro", "75 – 40."]
-      - ["Ein Kunde soll 180 Euro zahlen. Er hat 60 bezahlt. Wie viel Euro fehlen noch?", "120", "120 Euro", "180 – 60."]
-      - ["Ein Kunde soll 310 Euro zahlen. Er hat 250 bezahlt. Wie viel Euro fehlen noch?", "60", "60 Euro", "310 – 250."]
+    - - ["Was gehört in den Businessplan? A: wer die Kunden sind. B: das Lieblingsessen. C: ein Horoskop.", "A", "a", "Ohne Kunden gibt es kein Geld."]
+      - ["Was gehört in den Businessplan? A: Urlaubsfotos. B: was alles kostet. C: Namen der Kinder.", "B", "b", "So sieht man, ob es sich lohnt."]
+      - ["Was gehört in den Businessplan? A: das Wetter. B: Witze. C: was schiefgehen kann.", "C", "c", "Dann ist man vorbereitet."]
+      - ["Was gehört in den Businessplan? A: wer das Gleiche anbietet. B: die Schuhgröße. C: alte Zeugnisse der Eltern.", "A", "a", "Man muss die anderen kennen."]
+      - ["Wer möchte den Businessplan oft sehen? A: der Nachbar. B: die Bank. C: der Briefträger.", "B", "b", "Sie leiht nur mit einem guten Plan Geld."]
+    - - ["Eine Malerin ist selbstständig und macht Urlaub. Bekommt sie in der Zeit Lohn? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Kein Arbeitgeber zahlt weiter."]
+      - ["Ein Angestellter macht Urlaub. Bekommt er in der Zeit Lohn? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Der Arbeitgeber zahlt weiter."]
+      - ["Eine Selbstständige verdient im Mai viel. Weiß sie sicher, was sie im Juni verdient? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Es gibt keinen festen Lohn."]
+      - ["Ein Selbstständiger möchte heute erst um 11 Uhr anfangen. Darf er das selbst entscheiden? Schreiben Sie J für Ja oder N für Nein.", "J", "j", "Er ist sein eigener Chef."]
+      - ["Das eigene Café läuft schlecht. Bezahlt jemand anderes den Verlust? Schreiben Sie J für Ja oder N für Nein.", "N", "n", "Das Risiko trägt man selbst."]
+    - - ["Wer braucht einen Meisterbrief? A: ein Schuhmacher. B: ein Fotograf. C: ein Elektrotechniker.", "C", "c", "Seine Arbeit kann gefährlich sein."]
+      - ["Wer braucht KEINEN Meisterbrief? A: ein Gebäudereiniger. B: ein Bäcker. C: ein Friseur.", "A", "a", "Dieses Handwerk ist frei."]
+      - ["Wer braucht vor dem Start eine Erlaubnis? A: eine Übersetzerin. B: ein Bewachungsdienst. C: ein Schuhladen.", "B", "b", "Dazu gehören eine Prüfung und eine Versicherung."]
+      - ["Wer braucht vor dem Start eine Erlaubnis? A: ein Makler für Wohnungen. B: ein Musiklehrer. C: ein Blumenladen.", "A", "a", "So schützt das Gesetz die Kunden."]
+      - ["Wer braucht einen Meisterbrief? A: ein Maßschneider. B: eine Fotografin. C: eine Friseurin.", "C", "c", "Hier gilt die Meisterpflicht."]
+    - - ["Was kommt zuerst? A: Laden öffnen. B: Beratung. C: Werbung drucken.", "B", "b", "Dann macht man weniger Fehler."]
+      - ["Was kommt zuerst? A: Fördergeld beantragen. B: Firma starten. C: Gewinn versteuern.", "A", "a", "Nach dem Start ist es zu spät."]
+      - ["Was kommt zuletzt? A: Idee prüfen. B: Plan schreiben. C: Gewerbe anmelden.", "C", "c", "Zuerst denken, dann anmelden."]
+      - ["Was kommt zuerst? A: Raum für das Lokal mieten. B: fragen, ob der Raum passt. C: Stühle kaufen.", "B", "b", "Sonst zahlt man umsonst Miete."]
+      - ["Was kommt zuerst? A: fragen: Darf ich mit meinem Titel gründen? B: Maschinen kaufen. C: Kunden suchen.", "A", "a", "Ohne Erlaubnis ist der Aufenthalt in Gefahr."]
+    - - ["Was ist ein freier Beruf? A: Imbiss. B: Übersetzer. C: Umzugsfirma.", "B", "b", "Er meldet sich nur beim Finanzamt."]
+      - ["Was ist ein Gewerbe? A: Online-Shop. B: Ärztin. C: Lehrerin.", "A", "a", "Handel ist immer ein Gewerbe."]
+      - ["Was ist ein freier Beruf? A: Friseursalon. B: Café. C: Künstlerin.", "C", "c", "Kunst ist ein freier Beruf."]
+      - ["Was ist ein Gewerbe? A: Rechtsanwalt. B: Architektin. C: Reinigungsservice.", "C", "c", "Man meldet es beim Gewerbeamt an."]
+      - ["Lucía verkauft Farben und Rahmen. Was ist das? A: ein Gewerbe. B: ein freier Beruf. C: ein Hobby.", "A", "a", "Handel ist immer ein Gewerbe."]
