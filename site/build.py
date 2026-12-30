@@ -1219,7 +1219,7 @@ def layout(title, active, main, description="", scripts=(), noindex=False, farbe
 <main id="inhalt"{f' style="--t:{farbe}"' if farbe else ''}>
 {main}
 </main>
-<footer class="site-footer"><a href="/">{BRAND}</a> · <a href="/programm/">Alle Lektionen</a> · <a href="/artikel/">Suche</a> · <a href="/aufwaermen/">Aufwärmen</a> · <a href="/hinweis/">Hinweise</a>{RECHT_LINKS if BETREIBER else ""}</footer>
+<footer class="site-footer"><a href="/">{BRAND}</a>&nbsp;· <a href="/programm/">Alle Lektionen</a>&nbsp;· <a href="/artikel/">Suche</a>&nbsp;· <a href="/aufwaermen/">Aufwärmen</a>&nbsp;· <a href="/hinweis/">Hinweise</a>{RECHT_LINKS if BETREIBER else ""}</footer>
 {HINWEIS_DIALOG}
 {script_tags}
 </body>
@@ -1381,7 +1381,7 @@ HINWEIS_DIALOG = """<dialog id="hinweis-dialog" class="hinweis-dialog" aria-labe
 # Legal pages. They need the owner's real name, address and e-mail (Impressum duty) from site/betreiber.yaml.
 # The build fails without that file so Impressum/Datenschutz cannot disappear silently.
 BETREIBER = None
-RECHT_LINKS = ' · <a href="/impressum/">Impressum</a> · <a href="/datenschutz/">Datenschutz</a>'
+RECHT_LINKS = '&nbsp;· <a href="/impressum/">Impressum</a>&nbsp;· <a href="/datenschutz/">Datenschutz</a>'
 
 
 def load_betreiber():

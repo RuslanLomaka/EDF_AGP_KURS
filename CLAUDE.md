@@ -744,7 +744,5 @@ are cached for one year. The Content-Security-Policy header stays on every respo
 
 ## Open points
 
-- **Next (owner's order of 29 December 2026; every lesson now meets the standard and has worksheets):** look at every page for small visual mistakes (e.g. numbers in circles on the print page that do not sit in the
-  middle).
 - The owner still decides whether the programme and employer may be named in public files: the day plan PDF and
   the repository name mention them.

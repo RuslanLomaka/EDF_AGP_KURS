@@ -23,7 +23,7 @@
 <circle cx="218" cy="142" r="14" fill="#15803d"/><text x="218" y="148.5" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">4</text>
 <text x="241" y="148" font-size="16.5" fill="#15803d" font-weight="700" text-anchor="start">Was und wo</text>
 <text x="241" y="169" font-size="16" fill="#161a2e" font-weight="400" text-anchor="start">arbeite ich?</text>
-<g transform="translate(350 139) scale(0.82)"><path d="M0 14 c-9 -10 -11 -14 -11 -18 a11 11 0 0 1 22 0 c0 4 -2 8 -11 18 Z" stroke="#15803d" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="-4" r="3.5" fill="#15803d"/></g>
+<g transform="translate(355 141) scale(0.7)"><path d="M0 14 c-9 -10 -11 -14 -11 -18 a11 11 0 0 1 22 0 c0 4 -2 8 -11 18 Z" stroke="#15803d" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="-4" r="3.5" fill="#15803d"/></g>
 <rect x="24" y="188" width="171" height="60" rx="8" fill="#fdeef5"/>
 <circle cx="43" cy="208" r="14" fill="#be185d"/><text x="43" y="214.5" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">5</text>
 <text x="66" y="214" font-size="16.5" fill="#be185d" font-weight="700" text-anchor="start">Wie viele</text>
@@ -43,7 +43,7 @@
 <circle cx="218" cy="274" r="14" fill="#475569"/><text x="218" y="280.5" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">8</text>
 <text x="241" y="280" font-size="16.5" fill="#475569" font-weight="700" text-anchor="start">Wie kündigt</text>
 <text x="241" y="301" font-size="16" fill="#161a2e" font-weight="400" text-anchor="start">man?</text>
-<g transform="translate(350 271) scale(0.82)"><rect x="-13" y="-9" width="26" height="19" rx="2" stroke="#475569" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M-12 -8 l12 10 l12 -10" stroke="#475569" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(355 277) scale(0.7)"><rect x="-13" y="-9" width="26" height="19" rx="2" stroke="#475569" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M-12 -8 l12 10 l12 -10" stroke="#475569" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
 <path d="M34 362 h172" stroke="#5b6672" stroke-width="2"/>
 <path d="M50 356 c8 -22 14 -20 12 -4 c-1 8 8 -14 14 -10 c4 3 -3 12 4 10 c8 -2 10 -14 16 -10 c5 3 -2 11 6 9 c10 -3 14 -8 26 -6" fill="none" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
 <g transform="translate(142 350) rotate(-42)"><rect x="2" y="-5" width="52" height="10" rx="2" fill="#d97706"/><rect x="44" y="-5" width="10" height="10" fill="#be185d"/><path d="M2 -5 L-10 0 L2 5 Z" fill="#f3d9b0"/><path d="M-6 -1.7 L-10 0 L-6 1.7 Z" fill="#161a2e"/></g>

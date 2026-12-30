@@ -6,7 +6,6 @@
 <line x1="200" y1="142" x2="200" y2="318" stroke="#5b6672" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 5"/>
 <rect x="132" y="70" width="136" height="40" rx="8" fill="#b26a00"/>
 <text x="200" y="96.0" font-size="16" fill="#fff" text-anchor="middle" font-weight="700">Mutterschutz</text>
-<line x1="200" y1="104" x2="200" y2="110" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
 <text x="200" y="132.0" font-size="15" fill="#5b6672" text-anchor="middle">volles Netto</text>
 <rect x="268" y="152" width="116" height="40" rx="8" fill="#2e7d32"/>
 <text x="326" y="178.0" font-size="16" fill="#fff" text-anchor="middle" font-weight="700">Elternzeit</text>

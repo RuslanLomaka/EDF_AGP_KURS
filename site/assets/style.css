@@ -350,6 +350,7 @@ h3 { font-size: 1.1rem; letter-spacing: -0.01em; margin: 1.7rem 0 0.5rem; }
 .notiz::before { content: "Für die Lehrkraft"; color: var(--notiz-line); }
 .notiz li { margin: 0.25rem 0; }
 .lehrer-banner { background: var(--notiz-bg); border: 1px solid var(--notiz-line); border-radius: 12px; padding: 0.6rem 0.9rem; font-size: 0.9rem; margin: 0 0 1rem; }
+.site-footer a { white-space: nowrap; }
 .lehrer-banner p { margin: 0.3rem 0; }
 .lehrer-knoepfe { display: flex; flex-wrap: wrap; gap: 0.6rem; }
 .lehrer-knoepfe:empty { display: none; }
@@ -504,7 +505,7 @@ code { font-size: 0.88em; background: var(--accent-soft); padding: 0.1rem 0.35re
   .prinzip { grid-template-columns: 1fr; }
   .prinzip .zeichen { justify-self: center; line-height: 1; }
 }
-.ziele { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 0.2rem 1.1rem 0.4rem; box-shadow: var(--shadow); }
+.ziele { margin-bottom: 1.2rem; background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 0.2rem 1.1rem 0.4rem; box-shadow: var(--shadow); }
 .ziele h2 { margin-top: 0.9rem; }
 .ziele ul { padding-left: 0; list-style: none; }
 .ziele li { position: relative; padding-left: 1.8rem; margin: 0.35rem 0; }
@@ -764,7 +765,7 @@ html.ampel-offen { overflow: hidden; }
   html:not(.tafel) .schnellnav-titel { padding: 0 0.6rem; }
   html:not(.tafel) .schnellnav a { display: flex; align-items: center; gap: 0.7rem; min-height: 2.9rem; padding: 0.25rem 0.6rem; border-radius: 12px; line-height: 1.3; }
   html:not(.tafel) .schnellnav a[aria-current="true"] { background: var(--ton-soft); font-weight: 700; }
-  html:not(.tafel) .schnellnav ol .nr { flex: none; min-width: 2.2rem; height: 2.2rem; padding: 0; }
+  html:not(.tafel) .schnellnav ol .nr { --kreis: 2.2rem; flex: none; min-width: 2.2rem; height: 2.2rem; padding: 0; }
   body:has(.schnellnav.offen) .hinweis-dialog { visibility: hidden; }
   html:not(.tafel) .fortschritt:not(:has(.jetzt)) { display: none; }  /* the bar at the bottom says the same */
   html:not(.tafel) .fortschritt:has(.jetzt) > :not(.jetzt) { display: none; }
@@ -847,7 +848,7 @@ main .ue-loesung { margin: 0.8rem 0 0; box-shadow: none; font-size: 0.92rem; }
 
 /* Gap texts and marking exercises */
 .ue-satz, .ue-markiertext { margin: 0 0 0.9rem; line-height: 2.5; font-size: 1.02rem; }
-.ue-luecke { display: inline-flex; align-items: center; justify-content: center; min-width: 7.5rem; min-height: 2.75rem; margin: 0.1rem 0.15rem;
+.ue-luecke { display: inline-flex; align-items: center; justify-content: center; min-width: 7.5rem; min-height: 2.75rem; margin: 0.2rem 0.15rem;
   padding: 0.1rem; vertical-align: middle; border: 2px dashed var(--ton-rand); border-radius: 10px; background: var(--card); cursor: pointer;
   line-height: 1.35; transition: border-color 0.15s ease, background 0.15s ease; }
 .uebung.ue-waehlt .ue-luecke:empty { border-color: var(--ton); background: var(--ton-soft); }
@@ -989,7 +990,7 @@ html.tafel .ampel-knopf { flex: none; justify-content: center; width: 2.75rem; m
 html.tafel .ampel-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 html.tafel .schnellnav a { display: grid; place-items: center; min-height: 2.75rem; }
 html.tafel .schnellnav .titel { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-html.tafel .schnellnav .nr { min-width: 2.75rem; height: 2.75rem; font-size: 1.05rem; background: var(--ton-soft); color: var(--ton); }
+html.tafel .schnellnav .nr { --kreis: 2.75rem; min-width: 2.75rem; height: 2.75rem; font-size: 1.05rem; background: var(--ton-soft); color: var(--ton); }
 html.tafel .schnellnav a[aria-current="true"] .nr { background: var(--ton); color: var(--card); }
 html.tafel body:has(.schnellnav) { padding-bottom: calc(var(--schnellnav-h, 5rem) + 0.5rem); }
 html.tafel:has(.schnellnav) { scroll-padding-bottom: calc(var(--schnellnav-h, 5rem) + 0.8rem); }
@@ -1114,6 +1115,12 @@ button[data-u]::after { content: attr(data-u); display: block; width: 100%; font
 @supports (text-box: trim-both cap alphabetic) and (height: 1cap) {
   .ab-buchstabe, .quiz-buchstabe { display: block; box-sizing: border-box; padding-block: calc((1.8rem - 1cap) / 2); text-align: center; line-height: 1; text-box: trim-both cap alphabetic; }
   .quiz-buchstabe { padding-block: calc((1.75rem - 1cap) / 2); }
+  /* numbers in circles, the same way */
+  .schritte li::before, .ue-schritt::before { display: block; box-sizing: border-box; text-align: center; line-height: 1; text-box: trim-both cap alphabetic; }
+  .schritte li::before { padding-block: calc((1.55rem - 1cap) / 2); }
+  .ue-schritt::before { padding-block: calc((1.6rem - 1cap) / 2); }
+  h2 .nr, .schnellnav .nr { line-height: 1; }
+  html:not(.tafel) .schnellnav ol .nr, html.tafel .schnellnav .nr { display: inline-block; box-sizing: border-box; text-align: center; text-box: trim-both cap alphabetic; padding-block: calc((var(--kreis, 1.7rem) - 1cap) / 2); }
 }
 .ab-merke, .ab-fund { margin: 0.8rem 0; padding: 0.7rem 1rem; border-left: 5px solid var(--erg-line); border-radius: 0 12px 12px 0; background: var(--erg-bg); }
 .ab-merke-2 { border-color: var(--ok); background: color-mix(in srgb, var(--ok) 10%, var(--card)); }

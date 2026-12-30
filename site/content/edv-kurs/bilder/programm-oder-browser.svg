@@ -22,16 +22,16 @@
 <line x1="340.5" y1="178.0" x2="349.5" y2="178.0" stroke="#2e7d32" stroke-width="2.5" stroke-linecap="round"/>
 <line x1="282" y1="112" x2="266" y2="136" stroke="#2e7d32" stroke-width="3" stroke-linecap="round" stroke-dasharray="5 5"/>
 <line x1="322" y1="112" x2="340" y2="133" stroke="#2e7d32" stroke-width="3" stroke-linecap="round" stroke-dasharray="5 5"/>
-<rect x="14" y="207" width="172" height="42" rx="10" fill="#e8f0f8"/>
-<rect x="214" y="207" width="172" height="42" rx="10" fill="#e7f3e8"/>
+<rect x="8" y="207" width="184" height="42" rx="10" fill="#e8f0f8"/>
+<rect x="208" y="207" width="184" height="42" rx="10" fill="#e7f3e8"/>
 <text x="100" y="234.0" font-size="16" fill="#1d232b" text-anchor="middle"><tspan font-weight="700">Programm</tspan> auf dem PC</text>
 <text x="300" y="234.0" font-size="16" fill="#1d232b" text-anchor="middle">läuft im <tspan font-weight="700">Browser</tspan></text>
-<rect x="14" y="263" width="172" height="42" rx="10" fill="#e8f0f8"/>
-<rect x="214" y="263" width="172" height="42" rx="10" fill="#e7f3e8"/>
+<rect x="8" y="263" width="184" height="42" rx="10" fill="#e8f0f8"/>
+<rect x="208" y="263" width="184" height="42" rx="10" fill="#e7f3e8"/>
 <text x="100" y="290.0" font-size="16" fill="#1d232b" text-anchor="middle">Datei <tspan font-weight="700">auf dem PC</tspan></text>
 <text x="300" y="290.0" font-size="16" fill="#1d232b" text-anchor="middle">Datei <tspan font-weight="700">im Internet</tspan></text>
-<rect x="14" y="319" width="172" height="42" rx="10" fill="#e8f0f8"/>
-<rect x="214" y="319" width="172" height="42" rx="10" fill="#e7f3e8"/>
+<rect x="8" y="319" width="184" height="42" rx="10" fill="#e8f0f8"/>
+<rect x="208" y="319" width="184" height="42" rx="10" fill="#e7f3e8"/>
 <text x="100" y="346.0" font-size="16" fill="#1d232b" text-anchor="middle">geht <tspan font-weight="700">ohne Internet</tspan></text>
 <text x="300" y="346.0" font-size="16" fill="#1d232b" text-anchor="middle">am <tspan font-weight="700">PC und Handy</tspan></text>
 </svg>

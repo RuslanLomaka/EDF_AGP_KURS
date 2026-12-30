@@ -19,7 +19,7 @@ blatt:
       - person: fatou
         text: "{}"
         varianten:
-          - ["Der Chef fragt: „Planen Sie Kinder?“", "nicht ehrlich antworten müssen", "den Ausweis abgeben", "gar nichts sagen"]
+          - ["Der Chef fragt: „Planen Sie Kinder?“", "keine Antwort nötig", "den Ausweis abgeben", "gar nichts sagen"]
           - ["Sie fragt sich, wann sie da sein soll. Der Termin ist um 9 Uhr.", "zehn Minuten vorher", "den Ausweis abgeben", "gar nichts sagen"]
           - ["Der Chef sagt: „Erzählen Sie etwas über sich.“", "kurz über Beruf und Stärken", "den Ausweis abgeben", "gar nichts sagen"]
           - ["Am Ende heißt es: „Haben Sie noch Fragen?“", "zwei eigene Fragen stellen", "den Ausweis abgeben", "gar nichts sagen"]
