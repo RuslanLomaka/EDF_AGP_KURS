@@ -33,6 +33,7 @@ from urllib.parse import quote, unquote, urlsplit
 import yaml
 
 import druck
+import webapp
 from aufgaben import DINGE, KRAEFTE, Aufgabe
 from kalender import LAENDER, MONATE, WOCHENTAGE, feiertage
 from lektion import Artikel, Lektion, Schrittlektion
@@ -51,7 +52,7 @@ NAV = [("start", "/", "Start"), ("lektionen", "/programm/", "Alle Lektionen")]
 TYP = {".xlsx": "Excel", ".docx": "Word", ".pdf": "PDF", ".zip": "ZIP"}
 BOXES = {"kurz", "ergaenzung", "info", "achtung", "schritte", "prinzip", "zeichen", "notiz", "prompt", "vorlage", "profi", "fall", "muster"}
 # every area of the programme gets a colour (in programm.yaml order); its lessons use it everywhere. All readable as text on white.
-FARBEN = ["#047857", "#4338ca", "#c2410c", "#be185d", "#0369a1", "#7c3aed", "#a16207", "#0f766e"]
+FARBEN = ["#047857", "#4338ca", "#b93c0b", "#be185d", "#0369a1", "#7c3aed", "#a16207", "#0f766e"]
 SVG = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" '
        'stroke-linejoin="round" aria-hidden="true">{}</svg>')
 ICON_KURS = SVG.format('<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>')
@@ -167,8 +168,8 @@ def pandoc(path, body, to):
         fail(path, "pandoc: " + (r.stderr.strip() or f"exit code {r.returncode}"))
     if to != "html5":
         return r.stdout
-    # screen readers already read the word itself; the syllable hint is for the eyes
-    return bild_version(r.stdout).replace('<span class="aussprache">', '<span class="aussprache" aria-hidden="true">')
+    # an empty corner of a table is no heading; screen readers already read the word itself, the syllable hint is for the eyes
+    return bild_version(re.sub(r"<th( [^>]*)?></th>", r"<td\1></td>", r.stdout)).replace('<span class="aussprache">', '<span class="aussprache" aria-hidden="true">')
 
 
 def bild_version(html_text):
@@ -763,7 +764,7 @@ def stillepost_html(path, d):
             '(am Handy: lange tippen, dann „Einfügen“) und dann <strong>Enter</strong>. '
             f'{name} schickt Sie sofort zur ersten KI und sagt Ihnen jeden Schritt.</p></div></li>'
             '</ol>'
-            f'<details class="sp-ganz"><summary>Den ganzen Prompt ansehen</summary><pre class="sp-text">{esc(text)}</pre></details>'
+            f'<details class="sp-ganz"><summary>Den ganzen Prompt ansehen</summary><pre class="sp-text" tabindex="0">{esc(text)}</pre></details>'
             '</div>')
 
 
@@ -1171,9 +1172,16 @@ def write(rel, content):
     out.write_text(content, encoding="utf-8")
 
 
-def layout(title, active, main, description="", scripts=(), noindex=False, farbe=None, sprache="de", andere=None, stile=()):
+def APP_KOPF():
+    return (f'<link rel="manifest" href="/manifest.json"><link rel="icon" href="{asset("app/bild-32.png")}" type="image/png" sizes="32x32">'
+            f'<link rel="apple-touch-icon" href="{asset("app/apple-180.png")}"><meta name="apple-mobile-web-app-title" content="{BRAND}">'
+            '<meta name="theme-color" content="#f5f6fb" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0d1020" media="(prefers-color-scheme: dark)">')
+
+
+def layout(title, active, main, description="", scripts=(), noindex=False, farbe=None, sprache="de", andere=None, stile=(), noindex_nur=False):
     """noindex: a page of the teacher view, so it also gets the door with the password.
-    andere: {language: address} when the page exists in two languages (link rel="alternate")."""
+    andere: {language: address} when the page exists in two languages (link rel="alternate").
+    noindex_nur: not for search engines, but without a door."""
     current = ' aria-current="page"'
     links = "".join(f'<a href="{href}"{current if key == active else ""}>{label}</a>' for key, href, label in NAV)
     full_title = BRAND if title == BRAND else f"{title} – {BRAND}"
@@ -1195,7 +1203,7 @@ def layout(title, active, main, description="", scripts=(), noindex=False, farbe
         scripts = (*scripts, "abenteuer-bilder.js", "abenteuer-ton.js", "abenteuer-bildschirm.js", "abenteuer-aufgabe.js", "abenteuer-spiele.js",
                    *Aufgabe.skripte(main), "abenteuer.js")
     script_tags = "".join(f'<script src="{asset(s)}"></script>'
-                          for s in ("tor.js", "kern.js", "hinweis.js", "animation.js", *scripts))
+                          for s in ("tor.js", "kern.js", "hinweis.js", "animation.js", *scripts, "app.js"))
     # first in the list: it has to watch the page before the other scripts write their German labels
     if sprache == "en":
         script_tags = f'<script src="{asset("englisch.js")}"></script>' + script_tags
@@ -1206,7 +1214,8 @@ def layout(title, active, main, description="", scripts=(), noindex=False, farbe
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(full_title)}</title>
-<meta name="description" content="{esc(description)}">{'<meta name="robots" content="noindex, nofollow">' if noindex else ''}{alternativ}
+<meta name="description" content="{esc(description)}">{'<meta name="robots" content="noindex, nofollow">' if noindex or noindex_nur else ''}{alternativ}
+{APP_KOPF()}
 <link rel="stylesheet" href="{asset('style.css')}">{"".join(f'<link rel="stylesheet" href="{asset(s)}">' for s in stile)}
 </head>
 <body{' class="zu"' if noindex else ""}>
@@ -1219,8 +1228,8 @@ def layout(title, active, main, description="", scripts=(), noindex=False, farbe
 <main id="inhalt"{f' style="--t:{farbe}"' if farbe else ''}>
 {main}
 </main>
-<footer class="site-footer"><a href="/">{BRAND}</a>&nbsp;· <a href="/programm/">Alle Lektionen</a>&nbsp;· <a href="/artikel/">Suche</a>&nbsp;· <a href="/aufwaermen/">Aufwärmen</a>&nbsp;· <a href="/hinweis/">Hinweise</a>{RECHT_LINKS if BETREIBER else ""}</footer>
-{HINWEIS_DIALOG}
+<footer class="site-footer"><a href="/">{BRAND}</a>&nbsp;· <a href="/programm/">Alle Lektionen</a>&nbsp;· <a href="/artikel/">Suche</a>&nbsp;· <a href="/aufwaermen/">Aufwärmen</a>&nbsp;· <a href="/hinweis/">Hinweise</a>&nbsp;· <a href="/app/">Als App</a>&nbsp;· <a href="/fehler/">Fehler melden</a>{RECHT_LINKS if BETREIBER else ""}</footer>
+{HINWEIS_DIALOG}{webapp.fenster() if sprache == 'de' and not (noindex or noindex_nur) else ''}
 {script_tags}
 </body>
 </html>
@@ -1454,11 +1463,13 @@ def build_rechtliches(b):
 <p>Diese Website ist ein reines Leseangebot. Es gibt keine Konten, keine Formulare, die etwas an uns senden, keine Cookies von uns, kein Tracking und keine Analyse-Werkzeuge. Wir selbst erheben und speichern keine personenbezogenen Daten.</p>
 {auslieferung}
 <h2>5. Speicherung in Ihrem Browser</h2>
-<p>Vier kleine Angaben werden nur in Ihrem Browser gespeichert. Wir bekommen diese Einträge nicht:</p>
+<p>Einige kleine Angaben werden nur in Ihrem Browser gespeichert. Wir bekommen diese Einträge nicht:</p>
 <ul>
 <li><strong>Fortschritt in Lektionen</strong> (welche Schritte Sie abgehakt, welche Übungen Sie gelöst und welche Abschnitte Sie als erledigt markiert haben, dazu
 die Zahl der erledigten Aufgaben für die Übersicht auf der Startseite) im „Local Storage“ Ihres Browsers. Sie können ihn auf der Lektionsseite mit „Fortschritt zurücksetzen“ oder in den Einstellungen Ihres Browsers löschen.</li>
 <li><strong>Ob Sie den kurzen Hinweis heute schon gesehen haben</strong>: nur das heutige Datum, im „Local Storage“. An einem neuen Tag erscheint der Hinweis einmal wieder.</li>
+<li><strong>Der Hinweis auf die App</strong>: wann er zuletzt erschienen ist, oder dass Sie die App schon haben, im „Local Storage“. So erscheint er höchstens einmal pro Woche.</li>
+<li><strong>Nur wenn Sie die Website als App installieren:</strong> Ihr Browser legt Seiten, die Sie öffnen, und die dazugehörigen Dateien in seinem Speicher („Cache Storage“) auf Ihrem Gerät ab. So funktionieren sie auch ohne Internet. Sie löschen sie mit den Website-Daten in den Einstellungen Ihres Browsers.</li>
 <li><strong>Ihre Hilfssprache</strong>, wenn Sie auf einer Seite eine auswählen: nur das Kürzel der Sprache (zum Beispiel „uk“), im „Local Storage“. Mit „nur Deutsch“ löschen Sie die Auswahl. Die Übersetzungen lädt Ihr Browser als Datei von dieser Website, nicht von einem Übersetzungsdienst.</li>
 <li><strong>Nur für Lehrkräfte:</strong> Wer das Passwort für die Seiten der Lehrkraft richtig eingibt, muss es nicht auf jeder Seite wiederholen. Das merkt sich der „Session Storage“ Ihres Browsers, bis Sie den Tab schließen. Ihr Browser prüft das Passwort selbst; es wird nicht gespeichert und nicht an uns gesendet.</li>
 </ul>
@@ -1470,10 +1481,20 @@ die Zahl der erledigten Aufgaben für die Übersicht auf der Startseite) im „L
 <h2>8. Links zu anderen Websites</h2>
 <p>Die Website enthält Links, zum Beispiel zu Gesetzestexten. Erst wenn Sie einen Link anklicken, verlassen Sie diese Website; dort gelten die Datenschutzregeln des jeweiligen Anbieters.</p>
 <h2>9. Kontakt per E-Mail</h2>
-<p>Wenn Sie uns eine E-Mail schreiben, verwenden wir Ihre Angaben nur, um Ihre Anfrage zu beantworten (Art. 6 Abs. 1 lit. f DSGVO), und löschen sie, wenn sie dafür nicht mehr gebraucht werden.</p>
+<p>Wenn Sie uns eine E-Mail schreiben, verwenden wir Ihre Angaben nur, um Ihre Anfrage zu beantworten (Art. 6 Abs. 1 lit. f DSGVO), und löschen sie, wenn sie dafür nicht mehr gebraucht werden. Der Knopf auf der Seite „Fehler melden“ öffnet nur Ihr eigenes E-Mail-Programm mit einem vorbereiteten Text (Adresse der Seite und Fragen). Sie sehen den Text und entscheiden selbst, ob Sie die E-Mail abschicken.</p>
 <h2>10. Ihre Rechte</h2>
 <p>Sie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16 DSGVO), Löschung (Art. 17 DSGVO), Einschränkung der Verarbeitung (Art. 18 DSGVO), Datenübertragbarkeit (Art. 20 DSGVO) und Widerspruch gegen die Verarbeitung (Art. 21 DSGVO). Wenden Sie sich dafür an die oben genannte Adresse. Außerdem können Sie sich bei einer Datenschutz-Aufsichtsbehörde beschweren (Art. 77 DSGVO), zum Beispiel bei der Behörde Ihres Wohnorts.</p>"""
     write("datenschutz/index.html", layout("Datenschutzerklärung", "", datenschutz, "Datenschutzerklärung dieser Website."))
+
+
+def build_app():
+    """The site as an app (webapp.py), "Fehler melden", and the files the browser needs for it."""
+    write("app/index.html", layout("Als App aufs Handy", "", webapp.anleitung(), "So legen Sie die Lektionen wie eine App auf Ihr Handy."))
+    write("offline/index.html", layout("Kein Internet", "", webapp.OFFLINE, noindex_nur=True))
+    write("fehler/index.html", layout("Fehler melden", "", webapp.fehler(BETREIBER["email"], esc), "Fehler auf der Website per E-Mail melden.",
+                                      scripts=("fehler.js",)))
+    alles = hashlib.sha256("".join(f"{f.relative_to(DIST)}{hashlib.sha256(f.read_bytes()).hexdigest()}" for f in sorted(DIST.rglob("*")) if f.is_file()).encode())
+    webapp.baue(DIST, asset, alles.hexdigest()[:10], BRAND)
 
 
 def build_aufwaermen(articles):
@@ -1508,6 +1529,8 @@ def build_hinweis():
 <ul>
 <li><strong>Fortschritt in Lektionen:</strong> Haken, gelöste Übungen und erledigte Abschnitte werden nur auf Ihrem Gerät gespeichert (im Speicher Ihres Browsers). Sie können ihn mit „Fortschritt zurücksetzen“ oder über die Einstellungen Ihres Browsers löschen.</li>
 <li><strong>Der kurze Hinweis unten auf der Seite:</strong> Ihr Browser merkt sich nur das heutige Datum, damit der Hinweis einmal am Tag erscheint.</li>
+<li><strong>Der Hinweis auf die App:</strong> Ihr Browser merkt sich, wann Sie ihn zuletzt gesehen haben oder dass Sie die App schon haben. So erscheint er höchstens einmal pro Woche.</li>
+<li><strong>Nur in der App:</strong> Seiten, die Sie öffnen, bleiben auf Ihrem Gerät. So funktionieren sie auch ohne Internet. Löschen Sie die App und die Website-Daten im Browser, sind sie weg.</li>
 <li><strong>Ihre Hilfssprache:</strong> Wählen Sie auf einer Seite eine Sprache für Übersetzungen, merkt sich Ihr Browser diese Auswahl. Mit „nur Deutsch“ löschen Sie sie.</li>
 <li><strong>Passwort für Lehrkräfte:</strong> Ihr Browser prüft es selbst und merkt sich bis zum Schließen des Tabs nur, dass es richtig war. Das Passwort wird nicht gespeichert und nicht gesendet.</li>
 <li><strong>Suche, Quiz und Spiele:</strong> Es wird nichts gespeichert.</li>
@@ -2632,7 +2655,10 @@ def main():
         shutil.rmtree(DIST)
     shutil.copytree(SITE / "assets", DIST / "assets", ignore=shutil.ignore_patterns("*.test.js"))
     for f in (SITE / "assets").iterdir():
-        ASSET_VERSION[f.name] = hashlib.sha256(f.read_bytes()).hexdigest()[:8]
+        if f.is_file():
+            ASSET_VERSION[f.name] = hashlib.sha256(f.read_bytes()).hexdigest()[:8]
+    for f in (SITE / "assets" / "app").glob("*.png"):
+        ASSET_VERSION[f"app/{f.name}"] = hashlib.sha256(f.read_bytes()).hexdigest()[:8]
     global BETREIBER, TOR
     TOR = load_tor()
     BETREIBER = load_betreiber()
@@ -2656,6 +2682,7 @@ def main():
     build_hinweis()
     build_aufwaermen(articles)
     build_rechtliches(BETREIBER)
+    build_app()
     vorleser.copy_to_dist()
     check_links()
     check_public_no_notiz()

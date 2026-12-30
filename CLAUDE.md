@@ -48,6 +48,7 @@ site/
   aufgaben.py                 class Aufgabe: one class per kind of task in the games, checks its content and writes its text version
   kalender.py                 days, months, legal holidays of the Länder
   druck.py                    mixes and lays out worksheets and tests (called by build.py; needs segno for the QR code)
+  webapp.py                   the site as an app: manifest, instructions, offline page, "Fehler melden" (see "The site as an app")
   pages.py                    builds the GitHub Pages copy into docs/ (see "Hosting and CI/CD")
   pruefen.sh                  one command: build, all tests, docs/ with the German voice (see "Build and check")
   tests/                      test_build.py (build rules), browser.cjs (uses every page like a learner)
@@ -120,7 +121,7 @@ search filter, previous/next and the teacher's list all use them. Never add a se
 lesson, by topic, by number).
 
 Top navigation: **Start · Alle Lektionen** (at most three items, so it fits a phone; the third, "Deutsch", comes with the
-central word list). Breadcrumbs: "Alle Lektionen › <area>". Footer: also Suche and Aufwärmen.
+central word list). Breadcrumbs: "Alle Lektionen › <area>". Footer: also Suche, Aufwärmen, Als App and Fehler melden.
 - `/`: search box; "Weitermachen" (only when a lesson was started on this device, `stand.js`); "Was möchten Sie lernen?" with one
   tile per area, leading to that area in the list; the lessons added on the latest day; the warm-up. No other lists here.
 - `/programm/`: "Alle Lektionen", sorted into areas, each split into "Das müssen Sie wissen" and "Gut zu
@@ -181,6 +182,15 @@ central word list). Breadcrumbs: "Alle Lektionen › <area>". Footer: also Suche
   - The card at the top leads to the notes and, where a lesson has them, to the sheets to print.
   - Notes are `::: notiz` boxes in the Markdown (no other boxes inside). The build removes them from the normal page
     and from the search index.
+
+**The site as an app** (`webapp.py`, `assets/app.js`, `assets/app/`): people put it on their phone from the browser, without an app store.
+- `/app/`: steps for Chrome, Samsung Internet, Firefox, iPhone and computer (`WEGE`). The popup shows only the steps for this phone, or "Jetzt installieren" where the browser offers it.
+- The popup appears at most once a week, on phones and tablets only, 1.5 seconds after the daily notice is closed; never in the app, on teacher pages, over a game or on the English page.
+  The browser tells a page only partly whether the app exists; so "Habe ich schon", an installation and a start of the app are remembered (`app-hinweis`).
+- The service worker (`assets/app/sw.js` → `/sw.js`) starts only from the installed app: fresh pages from the net, opened pages also offline; PDF, ZIP and sounds are not kept.
+- Icons are own PNG files with the "K"; there are no push messages.
+
+**Fehler melden** (`/fehler/`, `fehler.js`): opens the visitor's own mail program with the page address and three questions; the site sends nothing. The address comes from `betreiber.yaml`.
 
 **URLs are permanent.** Never rename or delete a published slug or topic: links get printed and shared.
 
@@ -726,7 +736,8 @@ The owner's Raspberry Pi serves the site behind a Cloudflare Tunnel (route `edv.
 The notice (dialog + `/hinweis/`, text in `HINWEIS_PUNKTE` in `build.py`) promises:
 - no accounts, forms, cookies, tracking, analytics, e-mails or external scripts;
 - inputs stay in the browser: lesson progress (ticks, solved exercises, sections marked done, and its summary for the
-  start page), the date the notice was last seen and the chosen help language, in `localStorage`; for teachers, until the tab is closed, that the
+  start page), the date the notice was last seen, when the app popup was last seen (or that the app is there) and the chosen help language, in `localStorage`; in the
+  installed app also the opened pages, in Cache Storage; for teachers, until the tab is closed, that the
   password was right, in `sessionStorage`;
 - no access logs on the server (`access_log off` in `deploy/nginx.conf`);
 - only public information, no legal advice, no personal or confidential data about real people or companies.

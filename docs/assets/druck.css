@@ -16,7 +16,7 @@
 .dr-loesung h3 { margin: 0 0 0.4rem; }
 .dr-loesung details p { margin: 0.3rem 0; }
 .dr-gross { letter-spacing: 0.12em; color: var(--ton); }
-.dr-rollen { overflow-x: auto; padding: 3px; }
+.dr-rollen { overflow-x: auto; padding: 0.4rem 0.6rem 0.6rem; border-radius: 10px; background: #fff; }  /* paper stays white in dark mode */
 .dr-grund { margin: 0.6rem 0; }
 .dr-rollen .dr-streifen { width: 100%; min-width: 38rem; padding: 1mm 0 0; }
 .dr-rollen [data-n] { cursor: pointer; color: #15803d; }

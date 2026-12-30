@@ -106,6 +106,54 @@ async function verteilt(liste, n, tu) {  // n pages at the same time
   });
   console.log(seiten.length + ' pages on phone and board');
 
+  // 1b. the site as an app: popup once a week on phones only, never in the app itself; the app works offline
+  {
+    const ANDROID = 'Mozilla/5.0 (Linux; Android 14; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Mobile Safari/537.36';
+    const IPHONE = 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1';
+    const soll = (gut, was) => { if (!gut) fehler.push('app: ' + was); };
+    const fenster = async p => { await p.waitForTimeout(2200); return p.locator('#app-fenster').isVisible(); };
+    await Promise.all([[ANDROID, 'chrome'], [IPHONE, 'iphone'], [ANDROID.replace('Chrome/', 'SamsungBrowser/28.0 Chrome/'), 'samsung']].map(async ([userAgent, weg]) => {
+      const c = await kontext(PHONE, { userAgent });
+      let p = await c.newPage();
+      await p.goto(basis + '/artikel/feedback/');
+      soll(!await fenster(p), weg + ': popup together with the daily notice');
+      await p.locator('#hinweis-dialog button').click();
+      soll(await fenster(p), weg + ': no popup');
+      soll(await p.locator('.app-schritte [data-weg="' + weg + '"] li').first().isVisible(), weg + ': not the steps for this phone');
+      const o = await p.evaluate(() => { const r = document.getElementById('app-fenster').getBoundingClientRect(); return r.left >= 0 && r.top >= 0 && r.right <= innerWidth && r.bottom <= innerHeight; });
+      soll(o, weg + ': popup sticks out');
+      await p.locator('.app-spaeter').click();
+      const wieder = async tage => { await p.evaluate(t => localStorage.setItem('app-hinweis', String(Date.now() - t * 864e5)), tage); await p.reload(); return fenster(p); };
+      soll(!await wieder(6), weg + ': popup again after 6 days');
+      soll(await wieder(8), weg + ': no popup after 8 days');
+      await p.locator('.app-fertig').click();
+      await p.reload();
+      soll(!await fenster(p), weg + ': popup although the visitor has the app');
+      await c.close();
+    }));
+    const c = await kontext(PHONE, { userAgent: ANDROID });
+    await c.addInitScript(() => { const alt = window.matchMedia.bind(window); window.matchMedia = f => /standalone/.test(f) ? { matches: true } : alt(f); });
+    const p = await auf(c, '/');
+    soll(!await fenster(p), 'popup inside the app');
+    await p.evaluate(() => navigator.serviceWorker.ready.then(() => navigator.serviceWorker.controller || new Promise(f => navigator.serviceWorker.addEventListener('controllerchange', f))));
+    await p.goto(basis + '/artikel/feedback/', { waitUntil: 'networkidle' });
+    await p.waitForTimeout(500);
+    await c.setOffline(true);
+    const still = fehler.length;
+    await p.goto(basis + '/artikel/feedback/');
+    soll(await p.locator('h1').innerText() !== 'Kein Internet' && await p.locator('[data-abenteuer]').count() === 1, 'an opened lesson does not work offline');
+    soll(await p.evaluate(() => getComputedStyle(document.querySelector('.site-header')).display) === 'flex', 'no design offline');
+    await p.goto(basis + '/artikel/abmahnung/');
+    soll(await p.locator('h1').innerText() === 'Kein Internet', 'no offline page');
+    fehler.splice(still, fehler.length - still, ...fehler.slice(still).filter(x => x.startsWith('app: ')));  // the browser reports the missing net itself
+    await c.close();
+    const m = await kontext(PC), q = await auf(m, '/artikel/feedback/');
+    await q.locator('.site-footer a[href="/fehler/"]').click();
+    soll(/body=Seite%3A%20.*feedback/.test(await q.locator('#fehler-mail').getAttribute('href')), 'the e-mail does not name the page');
+    await m.close();
+    console.log('app: popup, offline, report');
+  }
+
   // 1. the quick navigation on a phone: one slim bar, the list opens with a tap, back and next go one section
   await verteilt(oeffentlich.filter(s => s.html.includes('class="schnellnav"')), 5, async s => {
     const p = await auf(phone, s.url), steht = async nr => p.waitForFunction(n => document.querySelector('.sn-jetzt .nr').textContent === n, nr, { timeout: 6000 })
