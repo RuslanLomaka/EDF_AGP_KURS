@@ -18,8 +18,8 @@
 <line x1="295" y1="104" x2="295" y2="86" stroke="#2e7d32" stroke-width="3"/><path d="M295 86 L313 91 L295 96 Z" fill="#2e7d32"/>
 <text x="295" y="180" font-size="18" fill="#1d232b" text-anchor="middle" font-weight="700">Berufsschule</text>
 <text x="295" y="204" font-size="15" fill="#5b6672" text-anchor="middle">Theorie, z. B. 1–2 Tage</text>
-<line x1="105" y1="226" x2="175" y2="254" stroke="#5b6672" stroke-width="3" stroke-linecap="round" marker-end="url(#pf)"/>
-<line x1="295" y1="226" x2="225" y2="254" stroke="#5b6672" stroke-width="3" stroke-linecap="round" marker-end="url(#pf)"/>
+<line x1="105" y1="226" x2="105" y2="253" stroke="#5b6672" stroke-width="3" stroke-linecap="round" marker-end="url(#pf)"/>
+<line x1="295" y1="226" x2="295" y2="253" stroke="#5b6672" stroke-width="3" stroke-linecap="round" marker-end="url(#pf)"/>
 <rect x="80" y="260" width="240" height="44" rx="10" fill="#cfe0f1"/>
 <text x="200" y="288" font-size="18" fill="#1d232b" text-anchor="middle" font-weight="700">Prüfung</text>
 <line x1="200" y1="306" x2="200" y2="324" stroke="#5b6672" stroke-width="3" stroke-linecap="round" marker-end="url(#pf)"/>

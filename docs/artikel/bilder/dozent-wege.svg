@@ -21,8 +21,8 @@
 <text x="103" y="232" font-size="16" fill="#1d232b" text-anchor="middle">Pädagogik-Kurs</text>
 <rect x="210" y="204" width="174" height="44" rx="10" fill="#e6f4ea"/>
 <text x="297" y="232" font-size="16" fill="#1d232b" text-anchor="middle">Weiterbildung</text>
-<line x1="103" y1="250" x2="170" y2="278" stroke="#5b6672" stroke-width="3" stroke-linecap="round" marker-end="url(#pf)"/>
-<line x1="297" y1="250" x2="230" y2="278" stroke="#5b6672" stroke-width="3" stroke-linecap="round" marker-end="url(#pf)"/>
+<line x1="103" y1="250" x2="103" y2="276" stroke="#5b6672" stroke-width="3" stroke-linecap="round" marker-end="url(#pf)"/>
+<line x1="297" y1="250" x2="297" y2="276" stroke="#5b6672" stroke-width="3" stroke-linecap="round" marker-end="url(#pf)"/>
 <rect x="60" y="282" width="280" height="56" rx="10" fill="#1f4e79"/>
 <text x="200.0" y="304" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">Dozentin / Dozent</text>
 <text x="200.0" y="325" font-size="15" fill="#ffffff" text-anchor="middle">in der Erwachsenenbildung</text>

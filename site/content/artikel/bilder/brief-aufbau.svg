@@ -17,34 +17,34 @@
 <path d="M220 112 H258" stroke="#5b6672" stroke-width="2" stroke-dasharray="2 4"/>
 <circle cx="258" cy="112" r="14" fill="#5b6672"/><text x="258" y="118" font-size="17" fill="#ffffff" font-weight="700" text-anchor="middle">2</text>
 <text x="280" y="118" font-size="16" fill="#5b6672" font-weight="700" text-anchor="start">Datum</text>
-<rect x="110" y="132" width="110" height="20" rx="4" fill="#eef1f5"/>
-<text x="165" y="147" font-size="15" fill="#161a2e" font-weight="400" text-anchor="middle">Az. 27-0415</text>
+<rect x="110" y="136" width="110" height="20" rx="4" fill="#eef1f5"/>
+<text x="165" y="151" font-size="15" fill="#161a2e" font-weight="400" text-anchor="middle">Az. 27-0415</text>
 <path d="M220 146 H258" stroke="#5b6672" stroke-width="2" stroke-dasharray="2 4"/>
 <circle cx="258" cy="146" r="14" fill="#5b6672"/><text x="258" y="152" font-size="17" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
 <text x="280" y="152" font-size="16" fill="#5b6672" font-weight="700" text-anchor="start">Aktenzeichen</text>
-<rect x="26" y="164" width="150" height="22" rx="4" fill="#dce8fb"/>
-<text x="32" y="181" font-size="15" fill="#1f4e9e" font-weight="700" text-anchor="start">Ihr Antrag vom …</text>
+<rect x="26" y="171" width="150" height="22" rx="4" fill="#dce8fb"/>
+<text x="32" y="187" font-size="15" fill="#1f4e9e" font-weight="700" text-anchor="start">Ihr Antrag vom …</text>
 <path d="M176 182 H258" stroke="#1f4e9e" stroke-width="2" stroke-dasharray="2 4"/>
 <circle cx="258" cy="182" r="14" fill="#1f4e9e"/><text x="258" y="188" font-size="17" fill="#ffffff" font-weight="700" text-anchor="middle">4</text>
 <text x="280" y="180" font-size="16" fill="#1f4e9e" font-weight="700" text-anchor="start">Betreff</text>
 <text x="280" y="198" font-size="15" fill="#161a2e" font-weight="400" text-anchor="start">Worum geht es?</text>
-<rect x="26" y="196" width="188" height="5" rx="2.5" fill="#d5dae3"/>
-<rect x="26" y="206" width="150" height="5" rx="2.5" fill="#d5dae3"/>
-<rect x="26" y="220" width="176" height="22" rx="4" fill="#fff1b8"/>
-<text x="32" y="237" font-size="15" fill="#7a4b00" font-weight="700" text-anchor="start">Bitte schicken Sie …</text>
+<rect x="26" y="199" width="188" height="5" rx="2.5" fill="#d5dae3"/>
+<rect x="26" y="208" width="150" height="5" rx="2.5" fill="#d5dae3"/>
+<rect x="26" y="223" width="176" height="22" rx="4" fill="#fff1b8"/>
+<text x="32" y="239" font-size="15" fill="#7a4b00" font-weight="700" text-anchor="start">Bitte schicken Sie …</text>
 <path d="M202 234 H258" stroke="#a16207" stroke-width="2" stroke-dasharray="2 4"/>
 <circle cx="258" cy="234" r="14" fill="#a16207"/><text x="258" y="240" font-size="17" fill="#ffffff" font-weight="700" text-anchor="middle">5</text>
 <text x="280" y="232" font-size="16" fill="#a16207" font-weight="700" text-anchor="start">Aufgabe</text>
 <text x="280" y="250" font-size="15" fill="#161a2e" font-weight="400" text-anchor="start">Was soll ich tun?</text>
 <rect x="26" y="252" width="190" height="5" rx="2.5" fill="#d5dae3"/>
-<rect x="26" y="266" width="144" height="22" rx="4" fill="#ffd9d4"/>
-<text x="32" y="283" font-size="15" fill="#b42318" font-weight="700" text-anchor="start">bis zum 4. Mai</text>
+<rect x="26" y="275" width="144" height="22" rx="4" fill="#ffd9d4"/>
+<text x="32" y="291" font-size="15" fill="#b42318" font-weight="700" text-anchor="start">bis zum 4. Mai</text>
 <path d="M170 286 H258" stroke="#b42318" stroke-width="2" stroke-dasharray="2 4"/>
 <circle cx="258" cy="286" r="14" fill="#b42318"/><text x="258" y="292" font-size="17" fill="#ffffff" font-weight="700" text-anchor="middle">6</text>
 <text x="280" y="284" font-size="16" fill="#b42318" font-weight="700" text-anchor="start">Frist</text>
 <text x="280" y="302" font-size="15" fill="#161a2e" font-weight="400" text-anchor="start">Bis wann?</text>
-<rect x="26" y="300" width="150" height="5" rx="2.5" fill="#d5dae3"/>
-<rect x="26" y="310" width="90" height="5" rx="2.5" fill="#d5dae3"/>
+<rect x="26" y="304" width="150" height="5" rx="2.5" fill="#d5dae3"/>
+<rect x="26" y="313" width="90" height="5" rx="2.5" fill="#d5dae3"/>
 <rect x="26" y="326" width="194" height="48" rx="4" fill="#eef1f5"/>
 <rect x="32" y="332" width="180" height="5" rx="2.5" fill="#d5dae3"/>
 <text x="32" y="354" font-size="15" fill="#5b6672" font-weight="400" text-anchor="start">Gegen diesen Bescheid</text>

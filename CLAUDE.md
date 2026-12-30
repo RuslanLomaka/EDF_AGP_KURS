@@ -46,6 +46,7 @@ site/
   build.py                    builds everything into site/dist/ (git-ignored) and checks it
   lektion.py                  class Lektion with Artikel and Schrittlektion: what a lesson has and offers (see "How the code is built")
   aufgaben.py                 class Aufgabe: one class per kind of task in the games, checks its content and writes its text version
+  figuren.py                  draws the people in the SVG drawings, all in one style (see "Pictures")
   kalender.py                 days, months, legal holidays of the Länder
   druck.py                    mixes and lays out worksheets and tests (called by build.py; needs segno for the QR code)
   webapp.py                   the site as an app: manifest, instructions, offline page, "Fehler melden" (see "The site as an app")
@@ -253,6 +254,11 @@ pages at phone width (390 px).
   `<p class="bild"><img src="/…/bilder/<file>.svg" alt="…" width="400" height="400"></p>`;
 - on phones they are full width in the text; from 50rem they float right beside the text (`.bild` in `style.css`);
 - the alt text says everything the picture says. The build refuses an `<img>` without `alt`, `width` and `height`.
+- **People** are never drawn by hand: the SVG holds `<g data-figur='{"art": "kopf", "x": 100, "y": 90, "g": 50, "frisur": "bob"}'></g><!--/figur-->`, and
+  `python3 site/figuren.py` draws them all in one style (standing, arms crossed, walking, portrait; the options stand in the file). Change a look there, then
+  run it again. Mix looks as in the games.
+- **Lines and arrows** run straight or with a right angle, start at the edge of a box, end just before the next one, and cross neither text nor parts of a
+  drawing. A pointer ends with a small dot beside eyes or mouth, not on them. Keep 10 px to the edge of the picture.
 - the build adds `?v=<hash>` to every picture address, so a changed drawing shows at once (no old copy from a cache);
   boxes that must never sit under a floating picture use `display: flow-root` or `clear: both` in `style.css`.
 

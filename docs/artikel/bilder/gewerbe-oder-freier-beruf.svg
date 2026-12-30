@@ -18,25 +18,25 @@
 <line x1="297" y1="194" x2="297" y2="220" stroke="#5b6672" stroke-width="3" stroke-linecap="round" marker-end="url(#pfeil1)"/>
 <path d="M28.0 249.2 L56 236.0 L84.0 249.2 Z" fill="#b26a00"/>
 <rect x="32.0" y="249.2" width="48" height="30.799999999999997" rx="0" fill="#fff3df" stroke="#b26a00" stroke-width="3"/>
-<rect x="38.72" y="254.48" width="4.800000000000001" height="20.240000000000002" rx="0" fill="#b26a00"/>
-<rect x="50.24" y="254.48" width="4.800000000000001" height="20.240000000000002" rx="0" fill="#b26a00"/>
-<rect x="61.76" y="254.48" width="4.800000000000001" height="20.240000000000002" rx="0" fill="#b26a00"/>
-<rect x="73.28" y="254.48" width="4.800000000000001" height="20.240000000000002" rx="0" fill="#b26a00"/>
+<rect x="37.76" y="254.48" width="4.800000000000001" height="20.240000000000002" rx="0" fill="#b26a00"/>
+<rect x="48.32" y="254.48" width="4.800000000000001" height="20.240000000000002" rx="0" fill="#b26a00"/>
+<rect x="58.88" y="254.48" width="4.800000000000001" height="20.240000000000002" rx="0" fill="#b26a00"/>
+<rect x="69.44" y="254.48" width="4.800000000000001" height="20.240000000000002" rx="0" fill="#b26a00"/>
 <text x="103" y="266.0" font-size="20" fill="#5b6672" text-anchor="middle" font-weight="700">+</text>
 <path d="M122.0 249.2 L150 236.0 L178.0 249.2 Z" fill="#1f4e79"/>
 <rect x="126.0" y="249.2" width="48" height="30.799999999999997" rx="0" fill="#e8f0f8" stroke="#1f4e79" stroke-width="3"/>
-<rect x="132.72" y="254.48" width="4.800000000000001" height="20.240000000000002" rx="0" fill="#1f4e79"/>
-<rect x="144.24" y="254.48" width="4.800000000000001" height="20.240000000000002" rx="0" fill="#1f4e79"/>
-<rect x="155.76" y="254.48" width="4.800000000000001" height="20.240000000000002" rx="0" fill="#1f4e79"/>
-<rect x="167.28" y="254.48" width="4.800000000000001" height="20.240000000000002" rx="0" fill="#1f4e79"/>
+<rect x="131.76" y="254.48" width="4.800000000000001" height="20.240000000000002" rx="0" fill="#1f4e79"/>
+<rect x="142.32" y="254.48" width="4.800000000000001" height="20.240000000000002" rx="0" fill="#1f4e79"/>
+<rect x="152.88" y="254.48" width="4.800000000000001" height="20.240000000000002" rx="0" fill="#1f4e79"/>
+<rect x="163.44" y="254.48" width="4.800000000000001" height="20.240000000000002" rx="0" fill="#1f4e79"/>
 <text x="56" y="302.0" font-size="15" fill="#1d232b" text-anchor="middle">Gewerbeamt</text>
 <text x="150" y="302.0" font-size="15" fill="#1d232b" text-anchor="middle">Finanzamt</text>
 <path d="M269.0 249.2 L297 236.0 L325.0 249.2 Z" fill="#1f4e79"/>
 <rect x="273.0" y="249.2" width="48" height="30.799999999999997" rx="0" fill="#e8f0f8" stroke="#1f4e79" stroke-width="3"/>
-<rect x="279.72" y="254.48" width="4.800000000000001" height="20.240000000000002" rx="0" fill="#1f4e79"/>
-<rect x="291.24" y="254.48" width="4.800000000000001" height="20.240000000000002" rx="0" fill="#1f4e79"/>
-<rect x="302.76" y="254.48" width="4.800000000000001" height="20.240000000000002" rx="0" fill="#1f4e79"/>
-<rect x="314.28" y="254.48" width="4.800000000000001" height="20.240000000000002" rx="0" fill="#1f4e79"/>
+<rect x="278.76" y="254.48" width="4.800000000000001" height="20.240000000000002" rx="0" fill="#1f4e79"/>
+<rect x="289.32" y="254.48" width="4.800000000000001" height="20.240000000000002" rx="0" fill="#1f4e79"/>
+<rect x="299.88" y="254.48" width="4.800000000000001" height="20.240000000000002" rx="0" fill="#1f4e79"/>
+<rect x="310.44" y="254.48" width="4.800000000000001" height="20.240000000000002" rx="0" fill="#1f4e79"/>
 <text x="297" y="302.0" font-size="15" fill="#1d232b" text-anchor="middle" font-weight="700">nur Finanzamt</text>
 <rect x="14" y="338" width="372" height="46" rx="10" fill="#f1f3f5"/>
 <text x="200" y="367.0" font-size="16" fill="#1d232b" text-anchor="middle">Unsicher? Vorher beim <tspan font-weight="700">Finanzamt</tspan> fragen.</text>

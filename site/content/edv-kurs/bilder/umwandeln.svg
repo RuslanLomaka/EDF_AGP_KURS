@@ -37,9 +37,9 @@
 <text x="334" y="332.0" font-size="16" fill="#1d232b" text-anchor="middle" font-weight="700">PDF</text>
 <line x1="94" y1="196" x2="164" y2="196" stroke="#5b6672" stroke-width="4" stroke-linecap="round" marker-end="url(#pfeil1)"/>
 <text x="129" y="184.0" font-size="15" fill="#5b6672" text-anchor="middle">hochladen</text>
-<line x1="232" y1="176" x2="296" y2="134" stroke="#5b6672" stroke-width="4" stroke-linecap="round" marker-end="url(#pfeil1)"/>
-<line x1="232" y1="216" x2="296" y2="258" stroke="#5b6672" stroke-width="4" stroke-linecap="round" marker-end="url(#pfeil1)"/>
-<text x="300" y="212.0" font-size="15" fill="#5b6672" text-anchor="middle">herunterladen</text>
+<path d="M232 196 H252 V124 Q252 116 260 116 H294" fill="none" stroke="#5b6672" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#pfeil1)"/>
+<path d="M252 196 V264 Q252 272 260 272 H294" fill="none" stroke="#5b6672" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#pfeil1)"/>
+<text x="308" y="201" font-size="15" fill="#5b6672" text-anchor="middle">herunterladen</text>
 <rect x="20" y="352" width="360" height="38" rx="10" fill="#fdecea"/>
 <text x="200" y="377.0" font-size="17" fill="#1d232b" text-anchor="middle">Für Bewerbungen: <tspan font-weight="700">PDF</tspan> schicken.</text>
 </svg>

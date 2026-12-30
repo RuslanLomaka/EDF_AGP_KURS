@@ -45,10 +45,10 @@
 <line x1="282" y1="274" x2="304" y2="274" stroke="#5b6672" stroke-width="3" stroke-linecap="round" marker-end="url(#pfeil1)"/>
 <path d="M311.0 260.4 L342 246.0 L373.0 260.4 Z" fill="#1f4e79"/>
 <rect x="315.0" y="260.4" width="54" height="33.599999999999994" rx="0" fill="#e8f0f8" stroke="#1f4e79" stroke-width="3"/>
-<rect x="322.56" y="266.16" width="5.4" height="22.080000000000002" rx="0" fill="#1f4e79"/>
-<rect x="335.52" y="266.16" width="5.4" height="22.080000000000002" rx="0" fill="#1f4e79"/>
-<rect x="348.48" y="266.16" width="5.4" height="22.080000000000002" rx="0" fill="#1f4e79"/>
-<rect x="361.44" y="266.16" width="5.4" height="22.080000000000002" rx="0" fill="#1f4e79"/>
+<rect x="321.48" y="266.16" width="5.4" height="22.080000000000002" rx="0" fill="#1f4e79"/>
+<rect x="333.36" y="266.16" width="5.4" height="22.080000000000002" rx="0" fill="#1f4e79"/>
+<rect x="345.24" y="266.16" width="5.4" height="22.080000000000002" rx="0" fill="#1f4e79"/>
+<rect x="357.12" y="266.16" width="5.4" height="22.080000000000002" rx="0" fill="#1f4e79"/>
 <text x="342" y="312.0" font-size="15" fill="#1d232b" text-anchor="middle">Arbeits-</text>
 <text x="342" y="330.0" font-size="15" fill="#1d232b" text-anchor="middle">gericht</text>
 <rect x="20" y="346" width="360" height="40" rx="10" fill="#fdecea"/>

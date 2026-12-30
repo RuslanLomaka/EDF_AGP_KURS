@@ -13,8 +13,8 @@
 <text x="270.0" y="214.0" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">Runde 4</text>
 <rect x="308" y="136" width="68" height="248" rx="8" fill="#c0392b"/>
 <text x="342.0" y="162.0" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">Runde 5</text>
-<path d="M26 226 H156 a10 10 0 0 1 10 10 V256 a10 10 0 0 1 -10 10 H46 l-14 14 v-14 H26 a10 10 0 0 1 -10 -10 V236 a10 10 0 0 1 10 -10 Z" fill="#fff" stroke="#1f4e79" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="91" y="252.0" font-size="15" fill="#1d232b" text-anchor="middle">Ich gehe einkaufen.</text>
+<path transform="translate(-6 0)" d="M26 226 H156 a10 10 0 0 1 10 10 V256 a10 10 0 0 1 -10 10 H46 l-14 14 v-14 H26 a10 10 0 0 1 -10 -10 V236 a10 10 0 0 1 10 -10 Z" fill="#fff" stroke="#1f4e79" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="85" y="252.0" font-size="15" fill="#1d232b" text-anchor="middle">Ich gehe einkaufen.</text>
 <path d="M160 64 H370 a10 10 0 0 1 10 10 V108 a10 10 0 0 1 -10 10 H364 v14 l-14 -14 H160 a10 10 0 0 1 -10 -10 V74 a10 10 0 0 1 10 -10 Z" fill="#fdecea" stroke="#c0392b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="265" y="88.0" font-size="15" fill="#c0392b" text-anchor="middle" font-weight="700">DRAMA! Der Supermarkt</text>
 <text x="265" y="108.0" font-size="15" fill="#c0392b" text-anchor="middle" font-weight="700">ruft nach mir!!!</text>

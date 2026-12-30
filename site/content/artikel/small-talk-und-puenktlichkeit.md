@@ -136,7 +136,7 @@ erklaerung: "Geld, Krankheiten, Politik und private Fragen zur Familie gehören 
 
 ## Anfangen, zurückfragen, höflich beenden {#gespraech}
 
-<p class="bild"><img src="/artikel/bilder/small-talk-drei-schritte.svg" alt="Small Talk in drei Schritten, als drei Sprechblasen. Erstens anfangen: „Guten Morgen! Ganz schön kalt heute.“ Zweitens zurückfragen: „Ja, wirklich! Sind Sie mit dem Rad da?“ Drittens höflich beenden: „Ich muss los. Schönen Tag noch!“ Darunter steht: Zwei Minuten reichen." width="400" height="400"></p>
+<p class="bild"><img src="/artikel/bilder/small-talk-drei-schritte.svg" alt="Small Talk in drei Schritten, als drei Sprechblasen. Eine Frau und ein Mann sprechen miteinander. Erstens anfangen: „Guten Morgen! Ganz schön kalt heute.“ Zweitens zurückfragen: „Ja, wirklich! Sind Sie mit dem Rad da?“ Drittens höflich beenden: „Ich muss los. Schönen Tag noch!“ Darunter steht: Zwei Minuten reichen." width="400" height="400"></p>
 
 ::: notiz
 **So erklären Sie das Bild**
