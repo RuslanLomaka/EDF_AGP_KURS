@@ -209,7 +209,19 @@ async function verteilt(liste, n, tu) {  // n pages at the same time
       const zahl = (pdf.match(/\/Type\s*\/Page\b(?!s)/g) || []).length;
       if (zahl !== n * 4) fehler.push(s.url + ' prints ' + zahl + ' pages for ' + n + ' people instead of ' + n * 4);
     }
-    if (await p.evaluate(() => window.gedruckt) !== 2) fehler.push(s.url + ' does not open the print window');
+    // the printed sheets and the solutions name the same people
+    await p.fill('#dr-n', '23');
+    await p.click('#dr-drucken');
+    const passt = await p.evaluate(() => {
+      const blaetter = [...document.querySelectorAll('#dr-papierstapel .dr-seite')].map(e => (/Variante (\d+)/.exec(e.textContent) || [])[1]);
+      const soll = [];
+      document.querySelectorAll('.dr-loesung:not([hidden])').forEach(l => l.querySelector('.dr-wer').textContent.match(/\d+/g).forEach(x => { soll[x - 1] = l.dataset.nr; }));
+      return soll.length === 23 && soll.every((v, i) => [0, 1, 2].every(k => blaetter[i * 4 + k] === v));
+    });
+    if (!passt) fehler.push(s.url + ' prints other versions than the solutions say');
+    await p.fill('#dr-n', '12');
+    await p.click('#dr-drucken');
+    if (await p.evaluate(() => window.gedruckt) !== 4) fehler.push(s.url + ' does not open the print window');
     if (await p.locator('.dr-loesung:visible').count() !== 10) fehler.push(s.url + ' does not show the ten solutions');
     await p.locator('.dr-loesung').first().locator('[data-n="7"]').click();
     if (!/^7\. .{15,}/.test(T(await p.locator('.dr-grund').first().textContent()))) fehler.push(s.url + ' shows no reason for an answer');

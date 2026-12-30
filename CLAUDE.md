@@ -544,8 +544,8 @@ How it is written: a ` ```abenteuer ` block holds one line,
 **Worksheets and tests** (`<slug>.druck.yaml` next to a lesson with a game; also next to a step lesson; the owner wants one for every
 lesson). The teacher view links to `…/<slug>/teacher/druck/`: the teacher says how many people are there and prints
 **one document**; the solutions stand on the same page and look like the answer strip.
-- **Made in advance:** the build mixes ten fixed versions; worksheet 3 belongs to test 3 ("Variante 3"). The browser only picks as many as needed (person 11 gets
-  number 1 again). Nothing is made on the server, nothing is stored or sent.
+- **Made in advance:** the build mixes ten fixed versions; worksheet 3 belongs to test 3 ("Variante 3"). The browser only picks as many as needed (from person 11 on the ten
+  come again in a fixed mixed order, `FOLGE` in `druck.js`; each solution names its people). Nothing is made on the server, nothing is stored or sent.
 - **Words on the paper:** the test is called "Lernkontrolle", its versions "Variante n" (never "Test"). The strip shows the topic in small print,
   so the teacher knows later what it belongs to.
 - **Paper:** 2, 4 or 6 full pages per person, never an odd number and never an empty page, so double-sided printing is always right. Now 4:

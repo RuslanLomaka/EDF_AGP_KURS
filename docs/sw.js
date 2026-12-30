@@ -1,6 +1,6 @@
 // Service worker of the installed app (see webapp.py; the build writes it to /sw.js). Pages: fresh from the net, from the
 // store when there is none. Files with ?v=<hash> never change: from the store first. Nothing is sent anywhere.
-const NAME = 'kurs-' + "a64d73ef6c", VORRAT = ["/", "/programm/", "/aufwaermen/", "/offline/", "/assets/app/bild-32.png?v=d0909895", "/assets/app/apple-180.png?v=1ecf8005", "/assets/style.css?v=d0553de6", "/assets/tor.js?v=2b539742", "/assets/kern.js?v=2c15af88", "/assets/hinweis.js?v=0fdc2efe", "/assets/animation.js?v=c7151122", "/assets/stand.js?v=50afa394", "/assets/app.js?v=7a0a9222", "/assets/quiz.js?v=661343f8"], SEITEN = 'kurs-seiten', GRENZE = 120;
+const NAME = 'kurs-' + "795736404f", VORRAT = ["/", "/programm/", "/aufwaermen/", "/offline/", "/assets/app/bild-32.png?v=d0909895", "/assets/app/apple-180.png?v=1ecf8005", "/assets/style.css?v=d0553de6", "/assets/tor.js?v=2b539742", "/assets/kern.js?v=2c15af88", "/assets/hinweis.js?v=0fdc2efe", "/assets/animation.js?v=c7151122", "/assets/stand.js?v=50afa394", "/assets/app.js?v=7a0a9222", "/assets/quiz.js?v=661343f8"], SEITEN = 'kurs-seiten', GRENZE = 120;
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(NAME).then(c => c.addAll(VORRAT)).then(() => self.skipWaiting()));

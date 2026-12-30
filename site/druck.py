@@ -324,7 +324,7 @@ def loesung_html(d, x, fragen, rae, nr, thema):
     zeile = lambda n, t: f"<p><b>{n}</b> {t}</p>"
     plaene = "".join(zeile(f"3, Zeile {i}:", f'{e(v["zahl"]) + " · " if v.get("zahl") else ""}{e(b["wahl"]["optionen"][v["richtig"]])}{punkt(b["wahl"]["optionen"][v["richtig"]])} {e(v["warum"])}') for i, v in enumerate(x["wahl"], 1))
     gruende = "".join(f'<li>{e(f["frage"])} <b>{e(f["richtig"])}</b>{punkt(f["richtig"])} {e(f["warum"])}{" Auch richtig: " + e(f["auch"]) + punkt(f["auch"]) if f.get("auch", "—") != "—" else ""}</li>' for f in fragen)
-    return (f'<section class="dr-loesung" data-nr="{nr}"><h3>Variante {nr}: <span class="dr-gross">{x["wort"]}</span></h3>'
+    return (f'<section class="dr-loesung" data-nr="{nr}"><h3>Variante {nr}: <span class="dr-gross">{x["wort"]}</span> <small class="dr-wer"></small></h3>'
             f'<div class="dr-rollen">{streifen(fragen, nr, thema, True)}</div><p class="dr-grund" aria-live="polite">Tippen Sie auf eine Antwort: Dann sehen Sie die Frage und den Grund.</p>'
             f'<ol class="dr-gruende" hidden>{gruende}</ol><details><summary>Arbeitsblatt und Rätsel: alle Antworten</summary>'
             f'{zeile("1:", " · ".join(a for _, a in x["wissen"]))}{zeile("2:", " · ".join(e(v[1]) for v in x["rechnen"]))}{plaene}'
