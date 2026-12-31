@@ -79,7 +79,7 @@
 
       function sortieren() {
         zeige('sortieren');
-        const blatt = w.el('div', 'ab-schriftstueck ab-stellenanzeige'), rest = w.el('p', 'ab-frage ab-rest'), los = steuer('ab-sortiert', 'Anzeige prüfen', sortiert);
+        const blatt = w.el('div', 'ab-schriftstueck ab-stellenanzeige'), rest = w.el('p', 'ab-frage ab-rest'), los = steuer('ab-sortiert', 'Anzeige prüfen', sortiert, w.ueberspringen(s));
         const offen = () => { const n = wahl.filter(x => !x).length; rest.textContent = n ? 'Noch ohne Farbe: ' + n : 'Alles sortiert.'; los.firstChild.disabled = n > 0; };
         blatt.append(w.el('p', 'ab-name', s.stelle));
         s.zeilen.forEach((q, i) => {
@@ -89,7 +89,7 @@
           knoepfe.forEach(k => k.setAttribute('aria-pressed', 'false'));
           reihe.append(...knoepfe); e.append(text, reihe); blatt.append(e);
         });
-        w.setze(rede(s.bitte, 'froh'), w.el('p', 'ab-frage', 'Zuerst die Anzeige: Was ist Muss, was ist Kann, und was ist nur ein Angebot der Firma?'), blatt, rest, los, w.ueberspringen(s));
+        w.setze(rede(s.bitte, 'froh'), w.el('p', 'ab-frage', 'Zuerst die Anzeige: Was ist Muss, was ist Kann, und was ist nur ein Angebot der Firma?'), blatt, rest, los);
         offen(); w.zeigeAlles();
       }
       function sortiert() {

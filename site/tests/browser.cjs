@@ -16,6 +16,8 @@ const ROOT = path.join(__dirname, '..', 'dist');
 const TYP = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.json': 'application/json', '.mp3': 'audio/mpeg' };
 const PHONE = { viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true, reducedMotion: 'reduce' };
 const PC = { viewport: { width: 1280, height: 900 }, reducedMotion: 'reduce' };
+const LAPTOP = { viewport: { width: 1366, height: 625 }, reducedMotion: 'reduce' };  // what a small laptop leaves between the bars of browser and system
+const TABLET = { viewport: { width: 820, height: 1180 }, reducedMotion: 'reduce' };  // held upright: the game stays in the page
 const TAFEL = { viewport: { width: 1920, height: 1080 }, reducedMotion: 'reduce' };
 const fehler = [];
 const T = t => t.replace(/\s+/g, ' ').trim();
@@ -340,8 +342,9 @@ async function verteilt(liste, n, tu) {  // n pages at the same time
   const spiele = oeffentlich.filter(s => s.html.includes('data-abenteuer="'));
   // the clock of the pictures runs three times as fast, so that the version with movement does not take minutes
   const schnell = () => { const r = window.requestAnimationFrame.bind(window); window.requestAnimationFrame = f => r(t => f(t * 3)); };
-  // on a phone the running game fills the screen: a square picture of always the same size, the way on is on the screen
-  const amHandy = (f, p) => {
+  // on phones and computers the running game fills the window: a square picture of always the same size, the way on is on the screen
+  const fuellt = (f, p, art) => {
+    const wo = 'game on a ' + (art === PHONE ? 'phone' : 'laptop');
     let seite = 0, erste = true;
     return async () => {
       const m = () => p.evaluate(() => {
@@ -350,19 +353,19 @@ async function verteilt(liste, n, tu) {  // n pages at the same time
       });
       if (erste) {  // leave the game and come back
         await p.locator('.ab-zu').click();
-        if ((await m()).voll) f.push('game on a phone: ✕ does not leave it');
+        if ((await m()).voll) f.push(wo + ': ✕ does not leave it');
         await p.locator('.ab-pause button').click();
         erste = false;
       }
       const x = await m();
       seite = seite || x.bild[0];
-      if (!x.voll) f.push('game on a phone does not fill the screen');
-      if (x.bild[0] !== x.bild[1] || x.bild[0] !== seite) f.push('game on a phone: picture is ' + x.bild[0] + ' × ' + x.bild[1] + ', before ' + seite);
-      if (x.kopf[4] > x.w || x.breit > x.w || x.kopf[3] > x.bild[3] + 2 || x.feld[2] < x.bild[3] || x.feld[3] > x.h) f.push('game on a phone: something sticks out ' + JSON.stringify(x));
-      if (x.knopf[3] > x.h) f.push('game on a phone: one must scroll to the button');
+      if (!x.voll) f.push(wo + ' does not fill the screen');
+      if (x.bild[0] !== x.bild[1] || x.bild[0] !== seite) f.push(wo + ': picture is ' + x.bild[0] + ' × ' + x.bild[1] + ', before ' + seite);
+      if (x.kopf[4] > x.w || x.breit > x.w || (art === PHONE ? x.kopf[3] > x.bild[3] + 2 || x.feld[2] < x.bild[3] : x.feld[0] < 400 || x.bild[0] < x.h * 0.9) || x.feld[3] > x.h) f.push(wo + ': something sticks out ' + JSON.stringify(x));
+      if (x.knopf[3] > x.h) f.push(wo + ': one must scroll to the button');
     };
   };
-  // on a phone: everything a tap adds to the text (an answer, a reason) must be in view, not behind the button at the bottom
+  // there everything a tap adds to the text (an answer, a reason) must be in view, not behind the button at the bottom
   const ungesehen = () => {
     window.ungesehen = [];
     addEventListener('DOMContentLoaded', () => {
@@ -388,19 +391,20 @@ async function verteilt(liste, n, tu) {  // n pages at the same time
     const spielen = async (art, wie, flott) => {
       const c = await kontext(art);
       if (flott) await c.addInitScript(schnell);
-      if (art === PHONE) await c.addInitScript(ungesehen);
+      const voll = art !== TABLET;
+      if (voll) await c.addInitScript(ungesehen);
       const p = await auf(c, s.url), f = [];
       p.setDefaultTimeout(12000);
       const d = await p.locator('[data-abenteuer]').evaluate(e => JSON.parse(e.dataset.abenteuer));
-      await spieleSpiel(p, d, { ...wie, fehler: f, ...(art === PHONE ? { vorher: amHandy(f, p) } : {}) }).catch(async e => {  // say where it stopped, so that nobody has to guess
+      await spieleSpiel(p, d, { ...wie, fehler: f, ...(voll ? { vorher: fuellt(f, p, art) } : {}) }).catch(async e => {  // say where it stopped, so that nobody has to guess
         const wo = await p.locator('.ab-feld').innerText({ timeout: 2000 }).catch(() => '?');
         f.push('game: ' + e.message.split('\n').slice(0, 4).map(x => x.trim()).join(' ') + ' | ' + (flott ? 'moving' : JSON.stringify(wie)) + ' | on the screen: ' + wo.replace(/\s+/g, ' ').slice(0, 260));
       });
-      if (art === PHONE) f.push(...await p.evaluate(() => [...new Set(window.ungesehen)]).then(l => l.map(x => 'game on a phone: an answer appears out of sight: ' + x)));
+      if (voll) f.push(...await p.evaluate(() => [...new Set(window.ungesehen)]).then(l => l.map(x => 'game: an answer appears out of sight: ' + x)));
       fehler.push(...f.map(t => s.url + ' ' + t));
       await c.close();
     };
-    return [() => spielen(PC, { entdecke: true, pause: 3 }), () => spielen(PHONE, { reihe: [0, 2] }), () => spielen({ ...PC, reducedMotion: 'no-preference' }, {}, true)];
+    return [() => spielen(TABLET, { entdecke: true, pause: 3 }), () => spielen(PHONE, { reihe: [0, 2] }), () => spielen({ ...LAPTOP, reducedMotion: 'no-preference' }, {}, true)];
   });
   // eight at a time: with all of them at once the figures walk so slowly that a step runs into its time limit
   await Promise.all(Array.from({ length: 8 }, async () => { while (partien.length) await partien.shift()(); }));

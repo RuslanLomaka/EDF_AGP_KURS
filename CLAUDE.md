@@ -203,14 +203,14 @@ A lesson has parts, and each part is an object with one place in the code. Chang
 |---|---|---|
 | Lesson | `Lektion` → `Artikel`, `Schrittlektion` (`lektion.py`): quiz, game, help languages, worksheets, small pictures in the lists | |
 | Game | `abenteuer_html` in `build.py` | `abenteuer.js`: state, walking, talks, points, end |
-| Layout of a game | | `Seite` (in the page) → `Handy` (fills a phone) in `abenteuer-bildschirm.js`: size of the picture, scrolling, open and close |
+| Layout of a game | | `Seite` (in the page) → `Vollbild` (fills the window) in `abenteuer-bildschirm.js`: size of the picture, scrolling, open and close |
 | Kind of task in a game | `Aufgabe` → `Sammeln`, `Kasse`, `Brief` … (`aufgaben.py`) | `Aufgabe` (`abenteuer-aufgabe.js`) → one class per file `abenteuer-<art>.js` |
 | Buttons, answer boxes, points of a task | | methods of `Aufgabe`: `weiter`, `knopfzeile`, `mitUeberspringen`, `kasten`, `notizen`, `zeigeText`, `static punkte` |
 | Worksheet and test | `druck.py` | `druck.js` |
 
 - **A new kind of task:** a class in `aufgaben.py` (`art`, `pruefe()`), a class in `abenteuer-<art>.js` (`static art`, `starte()`) with its rules in a `.test.js`,
   its steps in `tests/spiel.cjs`, a paragraph under "The game". It registers itself: the build adds the script to the pages that need it.
-- Something that two tasks need goes into `Aufgabe`; something that depends on the size of the screen goes into `Seite` and `Handy`, never into a task.
+- Something that two tasks need goes into `Aufgabe`; something that depends on the size of the screen goes into `Seite` and `Vollbild`, never into a task.
 - Rules (who wins, how many points) are plain functions without the page, so that `node --test` can check them.
 
 ## Build and check
@@ -520,11 +520,14 @@ How it is written: a ` ```abenteuer ` block holds one line,
 - **Nobody has to guess why points are missing:** a task hands `w.fertig(s, points, why)` the number of mistakes or a list of sentences, and the end screen shows it. A tap that counts as a mistake
   says ✗ at once, never ✓; what counts as a mistake stands in the instructions.
 - Wrong answers are funny, never humiliating; nobody is laughed at for their origin or language.
-- **On a phone** the running game fills the screen (`.ab-voll`, `oeffne()` in `abenteuer.js`; owner's wish, for all games): a square picture that never
-  changes its size, clock and buttons in a column beside it, below it the text, the only part that scrolls; the main button sticks to its bottom.
-  ✕ or the back button leaves, "Weiterspielen" returns. A phone on its side shows the text beside the picture. So own pictures of tasks must work
-  as a square too (`b` = `h`). What a tap adds (answer, reason) scrolls into view by itself (`folgeNeuem` in `Handy`; `browser.cjs` checks it); better still, it
-  takes the place of the tapped button. The main button never sits over something the learner must see first. Tablets and computers keep the game in the page. Keep texts short: a talk with its three answers should fit one screen.
+- **On phones and computers** the running game fills the window (`.ab-voll`, `Vollbild`; owner's wish, for all games): a square picture that never
+  changes its size, clock and buttons in a column beside it, below it (on a computer to its right) the text, the only part that scrolls; the main button sticks to its bottom.
+  ✕, Esc or the back button leaves, "Weiterspielen" returns. A phone on its side shows the text beside the picture. So own pictures of tasks must work
+  as a square too (`b` = `h`). What a tap adds (answer, reason) scrolls into view by itself (`folgeNeuem` in `Vollbild`; `browser.cjs` checks it); better still, it
+  takes the place of the tapped button. The main button never sits over something the learner must see first. Only a tablet held upright keeps the game in the page.
+  **No scrolling on a 16:9 computer:** measure is a window of 1366 × 625 (small laptop with the bars of browser and system). Talks fit there completely; a new task uses the
+  width beside the picture (rules at the end of `style.css`), and only long explanations may scroll. The condition for `Vollbild` stands in `abenteuer-bildschirm.js` and `style.css`: change both.
+  Keep texts short: a talk with its three answers should fit one screen.
 - Mouse, touch, arrow keys and Enter work; a button walks to the next person, so nobody has to find the way.
 - Sounds (`abenteuer-ton.js`): short tones made by the browser, no files. `ton(name)` in the engine, `w.ton(name)` in tasks;
   the button 🔊 in the head line switches them off for the open page. A sound only repeats what the page also shows.

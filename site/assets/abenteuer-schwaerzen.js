@@ -92,7 +92,7 @@
       function schwaerzen() {
         zeige('stift');
         w.setze(rede(kunde, s.bitte, 'froh'), w.el('p', 'ab-frage', 'Was muss schwarz werden? Tippen Sie es an. Was der Computer zum Erklären braucht, bleibt lesbar.'), schalter(w.el('div', 'ab-schriftstueck'), s.teile, schwarz, 'ab-stueck'),
-          steuer('ab-einlegen', 'Brief einlegen', einlegen), w.ueberspringen(s));
+          steuer('ab-einlegen', 'Brief einlegen', einlegen, w.ueberspringen(s)));
         w.zeigeAlles();
       }
       function einlegen() {
@@ -117,7 +117,7 @@
             l.append(...s.antwort.map((q, i) => zeile(d.includes(i), q.falsch ? 'Falsch' : 'Stimmt', q.text, q.grund)));
             w.setze(kasten(!d.length, d.length ? 'Nicht ganz.' : 'Richtig geprüft!', d.length ? 'Vergleichen Sie noch einmal:' : 'Sie haben alles im Original gefunden.'), l, steuer('ab-naechste', 'Weiter', entscheiden));
             w.zeigeAlles();
-          }), w.ueberspringen(s));
+          }, w.ueberspringen(s)));
         w.zeigeAlles();
       }
       function entscheiden() {

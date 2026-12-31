@@ -1,6 +1,6 @@
 // How a running game (```abenteuer) lies on the screen. Two layouts with the same methods; abenteuer.js asks the one that fits:
 //   Seite: the game is a part of the page (tablets, computers, touch board); the page scrolls just as far as needed.
-//   Handy: the game fills the phone; the picture is a square that never changes its size, only the text under it scrolls (.ab-voll in style.css).
+//   Vollbild: the game fills the phone; the picture is a square that never changes its size, only the text under it scrolls (.ab-voll in style.css).
 // r is what the game gives them: box, kopf, buehne, feld, cv, sicht (the window into the world), T (size of a tile), kern and, always up to date,
 // z (state), breite, hoehe (of the map), gross (the learner walks around or sees a picture of a task), neu() (measure and draw again).
 (function () {
@@ -68,15 +68,17 @@
     }
   }
 
-  class Handy extends Seite {
-    static passt = matchMedia('(max-width: 40rem), (max-height: 30rem) and (pointer: coarse)');
+  class Vollbild extends Seite {
+    // phones, and computers or boards with a wide window; a tablet held upright keeps the game in the page. The same line stands in style.css.
+    static passt = matchMedia('(max-width: 40rem), (max-height: 30rem) and (pointer: coarse), (min-width: 60rem) and (min-aspect-ratio: 5/4)');
 
     /** pause: the button "Weiterspielen" that stays in the page while the game is closed. */
     constructor(r, pause) {
       super(r);
       this.pause = pause;
       addEventListener('popstate', () => this.schliesse());
-      Handy.passt.addEventListener('change', () => { if (!Handy.passt.matches && this.offen) this.verlasse(); else this.zeigePause(); });
+      addEventListener('keydown', e => { if (e.key === 'Escape' && !e.defaultPrevented) this.verlasse(); });
+      Vollbild.passt.addEventListener('change', () => { if (!Vollbild.passt.matches && this.offen) this.verlasse(); else this.zeigePause(); });
       this.zeigePause();
       this.folgeNeuem();
     }
@@ -100,9 +102,9 @@
     }
     get offen() { return this.r.box.classList.contains('ab-voll'); }
     oeffne() {
-      if (!Handy.passt.matches || this.offen) return;
+      if (!Vollbild.passt.matches || this.offen) return;
       this.schalte(true);
-      history.pushState({ spiel: true }, '');  // the back button of the phone leaves the game, not the lesson
+      history.pushState({ spiel: true }, '');  // the back button leaves the game, not the lesson
       this.r.neu();
     }
     verlasse() { if (this.offen) history.back(); }  // popstate closes it
@@ -111,22 +113,27 @@
       this.schalte(false);
       this.r.neu();
       this.r.box.scrollIntoView({ block: 'nearest', behavior: 'instant' });
+      if (!this.pause.hidden) this.pause.firstElementChild.focus({ preventScroll: true });
     }
     schalte(an) {
       this.r.box.classList.toggle('ab-voll', an);
       document.documentElement.classList.toggle('ab-offen', an);
+      for (let e = this.r.box; e !== document.body; e = e.parentElement) {  // the Tab key stays in the game
+        for (const n of e.parentElement.children) if (n !== e && !n.matches('.tipp, script')) n.inert = an;
+      }
       this.zeigePause();
     }
-    zeigePause() { this.pause.hidden = !this.r.z || this.offen || !Handy.passt.matches; }
+    zeigePause() { this.pause.hidden = !this.r.z || this.offen || !Vollbild.passt.matches; }
 
     groesse() {
       const { r } = this, { sicht, z } = r;
-      sicht.b = sicht.h = z && z.zeilen ? 11 : Math.min(10, r.breite, r.hoehe);
-      this.leinwand(r.buehne.clientWidth || 300);
+      const w = r.buehne.clientWidth || 300, felder = Math.max(10, Math.min(14, Math.round(w / 52)));  // a big picture shows more of the world
+      sicht.b = sicht.h = z && z.zeilen ? 11 : Math.min(felder, r.breite, r.hoehe);
+      this.leinwand(w);
     }
     zeigeAlles() { this.r.feld.scrollTop = 0; }
     zeigeBuehne() {}  // the picture never moves
     nichtVerdeckt() {}
   }
-  window.abenteuerBildschirm = { Seite, Handy };
+  window.abenteuerBildschirm = { Seite, Vollbild };
 })();

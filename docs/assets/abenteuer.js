@@ -2,7 +2,7 @@
 // arrow keys), talks to people and plays small tasks; every answer shows a reaction and explains the rule behind it. The
 // content (places, people, scenes) comes from the block in the article, see abenteuer_html in build.py. Who does what:
 //   abenteuer.js             the game itself: the state, walking, talks, points, the end
-//   abenteuer-bildschirm.js  the layouts: in the page (Seite) or filling a phone (Handy)
+//   abenteuer-bildschirm.js  the layouts: in the page (Seite) or filling the window (Vollbild)
 //   abenteuer-aufgabe.js     the base class of all tasks; every task is a class of its own in abenteuer-<art>.js
 //   abenteuer-bilder.js, abenteuer-ton.js   pictures and sounds
 //   abenteuer-stand.js       the saved game: after every scene, only in this browser
@@ -26,7 +26,7 @@
     b.addEventListener('click', klick);
     return b;
   };
-  const spiele = window.abenteuerSpiele, { Seite, Handy } = window.abenteuerBildschirm;
+  const spiele = window.abenteuerSpiele, { Seite, Vollbild } = window.abenteuerBildschirm;
   const klang = window.abenteuerTon, speicher = window.abenteuerStand;
   const ton = (name, hoehe) => { if (klang) klang.spiele(name, hoehe); };
 
@@ -118,12 +118,12 @@
     feld.setAttribute('aria-live', 'polite');
     let g = cv.getContext('2d');
 
-    const zu = knopf('ab-zahl ab-zu', '✕', () => handy.verlasse());
+    const zu = knopf('ab-zahl ab-zu', '✕', () => voll.verlasse());
     zu.title = 'Spiel verlassen';
     zu.setAttribute('aria-label', zu.title);
     kopf.prepend(zu);
     const pause = el('p', 'ab-pause');
-    pause.append(knopf('ab-knopf', 'Weiterspielen', () => handy.oeffne()));
+    pause.append(knopf('ab-knopf', 'Weiterspielen', () => voll.oeffne()));
 
     const ersetze = t => t.replace(/\{(name|vorname|anrede)\}/g, (_, k) => held[k]);
     /** A line in the chosen help language under a German text (worttipps.js provides kurs.hilfe). */
@@ -147,8 +147,8 @@
       get gross() { return !z || darfGehen() || !!z.eigenesBild; },
       neu() { if (z && ort && z.modus !== 'ende') { groesse(); weiter(); } },
     };
-    const seite = new Seite(rahmen), handy = new Handy(rahmen, pause);
-    const schirm = () => (handy.offen ? handy : seite);
+    const seite = new Seite(rahmen), voll = new Vollbild(rahmen, pause);
+    const schirm = () => (voll.offen ? voll : seite);
     function groesse() { schirm().groesse(); kamera(true); }
     const zeigeAlles = () => schirm().zeigeAlles();
     function kamera(sofort) {
@@ -893,7 +893,7 @@
 
     // -------- start: choose a character
     function waehle() {
-      handy.verlasse();
+      voll.verlasse();
       z = null;
       held = null;
       box.dataset.modus = 'wahl';
@@ -930,7 +930,7 @@
       z = stand;
       kopf.hidden = buehne.hidden = false;
       ort = null;
-      handy.oeffne();
+      voll.oeffne();
       const erste = szenen.get(z.szene), hier = ortVon(erste);
       betrete(hier);
       alleLeute.forEach(p => { p.ort = p.startOrt; [p.x, p.y] = p.startPlatz; p.blick = p.blickStart; });

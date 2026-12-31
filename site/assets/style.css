@@ -1225,12 +1225,12 @@ button[data-u]::after { content: attr(data-u); display: block; width: 100%; font
 .ab-spalt:disabled { color: #4d4637; background: #d9d2bf; cursor: default; }
 .ab-luecke { background: #8a5a00; }
 .ab-luecke .ab-liegt { background: #ffe9a3; }
-/* on a phone the running game fills the screen (abenteuer.js): a square picture of a fixed size, clock and buttons beside it,
+/* on phones and in wide windows the running game fills the window (Vollbild in abenteuer-bildschirm.js): a square picture of a fixed size, clock and buttons beside it,
    below it the text, the only part that scrolls */
 .ab-zu, .ab-pause { display: none; }
 .ab-pause:not([hidden]) { display: flex; }
 html.ab-offen { overflow: hidden; }
-@media (max-width: 40rem), (max-height: 30rem) and (pointer: coarse) {
+@media (max-width: 40rem), (max-height: 30rem) and (pointer: coarse), (min-width: 60rem) and (min-aspect-ratio: 5/4) {
   .abenteuer:not(.ab-voll):not([data-modus="wahl"]) :is(.ab-kopf, .ab-buehne, .ab-feld) { display: none; }
 }
 .abenteuer.ab-voll { --seite: min(100vw - 4.7rem, 43dvh); position: fixed; inset: 0; z-index: 55; margin: 0; padding: 0; border: 0; border-radius: 0; background: var(--card); overscroll-behavior: contain; transform: none; animation: none; opacity: 1; }
@@ -1273,6 +1273,17 @@ html.ab-offen { overflow: hidden; }
   .ab-voll .ab-kopf { grid-area: 1 / 1; }
   .ab-voll .ab-buehne { grid-area: 1 / 2; }
   .ab-voll .ab-feld { grid-area: 1 / 3; }
+  .ab-voll[data-modus="ende"] .ab-spiel { grid-template: minmax(0, 1fr) / minmax(0, 52rem); justify-content: center; }
+  .ab-voll[data-modus="ende"] .ab-feld { grid-area: 1 / 1; }
+}
+/* computer or board: picture on the left as high as the window, text on the right */
+@media (min-width: 60rem) and (min-aspect-ratio: 5/4) {
+  .abenteuer.ab-voll { --seite: min(100dvh - 1.2rem, 54vw); }
+  .ab-voll .ab-spiel { grid-template-columns: 5rem var(--seite) minmax(0, 46rem); justify-content: center; gap: 0.6rem; padding: 0.6rem 0.6rem 0; }
+  .ab-voll .ab-kopf { gap: 0.4rem; font-size: 0.95rem; }
+  .ab-voll .ab-feld { padding: 0 0.8rem 0.6rem; }
+  .ab-voll .ab-feld, .ab-voll .ab-feld :is(.ab-text, .ab-auftrag, .ab-urteil) { font-size: clamp(1rem, 0.45rem + 1.3dvh, 1.3rem); }
+  .ab-voll .ab-dialog .ab-portrait { width: 4rem; height: 4rem; }
 }
 /* payday: the lines of the slip with "zählt" / "zählt nicht", afterwards with their reasons */
 @media (max-width: 49.99rem) and (min-height: 40rem) { .abenteuer[data-art="abrechnen"] .ab-buehne { position: sticky; top: 2.9rem; z-index: 1; } }  /* the balance stays in view */
@@ -1598,3 +1609,28 @@ button.ab-tag:disabled { color: #857c66; background: #e2dac5; text-decoration: l
 .ue-pool:lang(en):empty::before { content: "All cards placed. Now check!"; }
 .karten-titel:lang(en)::before { content: "Cards"; }
 .ab-titel:lang(en)::before { content: "Game"; }
+/* computer or board: tasks use the width of the text column, so that nobody has to scroll much */
+@media (min-width: 60rem) and (min-aspect-ratio: 5/4) {
+  .ab-voll .ab-feld { padding-bottom: 0.5rem; scroll-padding-bottom: 4rem; }  /* as far as the button at the bottom hangs into it */
+  .ab-voll .ab-feld > .ab-steuer:last-child { bottom: -0.5rem; }
+  .ab-voll .ab-spiel .ab-feld:has(> .ab-haufen), .ab-voll .ab-spiel .ab-feld:has(> .ab-pult) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: max-content; gap: 0 0.8rem; align-content: start; align-items: start; }
+  .ab-voll .ab-feld:has(> .ab-haufen) > *, .ab-voll .ab-feld:has(> .ab-pult) > * { grid-column: 1 / -1; }
+  .ab-voll .ab-feld > .ab-haufen { grid-column: 1; grid-row: 3; margin: 0; }
+  .ab-voll .ab-feld > .ab-haufen ~ .ab-drin { grid-row: 2; }
+  .ab-voll .ab-feld > .ab-haufen ~ .ab-grube { grid-column: 2; grid-row: 3; margin: 0; }
+  .ab-voll .ab-feld:has(> .ab-pult) > :is(.ab-antwortkasten, .ab-frage) { order: -1; }
+  .ab-voll .ab-feld:has(> .ab-pult) > .ab-liedzettel { grid-column: 1; margin-top: 0; }
+  .ab-voll .ab-feld:has(> .ab-pult) > .ab-pult { grid-column: 2; }
+  .ab-voll .ab-spiel .ab-monat { flex: 1 1 14rem; width: auto; }
+  .ab-voll .ab-regler { grid-template-columns: 6.5rem; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); align-items: center; margin-bottom: 0.45rem; hyphens: auto; }
+  .ab-voll .ab-spiel .ab-reglername { grid-column: 1; }
+}
+/* the same on a low window (laptop with the bars of browser and system): mouse targets may be a little smaller */
+@media (min-width: 60rem) and (min-aspect-ratio: 5/4) and (max-height: 48rem) {
+  .ab-voll .ab-spiel .ab-feld :is(.ab-stellung, .ab-befehl, .ab-briefzeile, .ab-haufen button) { min-height: 2.35rem; padding-block: 0.2rem; }
+  .ab-voll .ab-spiel .ab-lage { min-height: 2.35rem; padding-block: 0.15rem; gap: 0.1rem; }
+  .ab-voll .ab-spiel .ab-abrechnung { gap: 0.25rem; margin-bottom: 0.4rem; }
+  .ab-voll .ab-spiel .ab-posten { padding-block: 0.2rem; }
+  .ab-voll .ab-spiel :is(.ab-wuensche, .ab-klappenliste) { gap: 0.25rem; }
+  .ab-voll .ab-spiel :is(.ab-akte, .ab-brief) { margin-block: 0.4rem; padding-block: 0.4rem; }
+}

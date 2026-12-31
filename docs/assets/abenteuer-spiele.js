@@ -156,7 +156,8 @@
           if (q.fertig || y < -14) return;
           const br = Math.max(20, g.measureText(q.text).width + 12), x = Math.max(br / 2 + 4, Math.min(b - br / 2 - 4, 18 + q.lage * (b - 36)));
           if (!naechster && y < boden - 34) naechster = { x: (x - 18) / (b - 36), gut: q.gut };
-          if (y > boden - 44 && y < boden - 24 && Math.abs(x - X) < br / 2 + 8) {
+          // a wrong one only counts when it falls right into the basket: in a narrow picture one is already on the way to the next
+          if (y > boden - 44 && y < boden - (q.gut ? 24 : 34) && Math.abs(x - X) < br / 2 + (q.gut ? 8 : 0)) {
             q.fertig = true;
             if (q.gut) gefangen += 1; else fehler += 1;
             w.ton(q.gut ? 'ja' : 'nein');

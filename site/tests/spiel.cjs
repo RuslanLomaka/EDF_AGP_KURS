@@ -143,6 +143,7 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, pau
     graben: async s => {
       const lege = async (text, stelle) => {
         await feld.locator('.ab-fundstueck').filter({ hasText: text }).first().click();
+        await stelle.evaluate(e => e.scrollIntoView({ block: 'center', behavior: 'instant' }));  // not under the button at the bottom
         await stelle.click();
       };
       for (const [i, f] of s.funde.entries()) await lege(f.zeit, feld.locator('.ab-grube .ab-lage:not(.ab-keller)').nth(i));

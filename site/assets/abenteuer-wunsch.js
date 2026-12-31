@@ -82,7 +82,7 @@
 
       function wuenschen() {
         zeige('wunsch');
-        w.setze(rede(kunde, s.bitte, 'froh'), w.el('p', 'ab-frage', 'Welche Sätze gehören in den Wunsch? Tippen Sie sie an.'), schalter(s.saetze, wahl, 'ab-satz'), steuer('ab-aussprechen', 'Wunsch aussprechen', erfuellen), w.ueberspringen(s));
+        w.setze(rede(kunde, s.bitte, 'froh'), w.el('p', 'ab-frage', 'Welche Sätze gehören in den Wunsch? Tippen Sie sie an.'), schalter(s.saetze, wahl, 'ab-satz'), steuer('ab-aussprechen', 'Wunsch aussprechen', erfuellen, w.ueberspringen(s)));
         w.zeigeAlles();
       }
       function erfuellen() {
@@ -111,7 +111,7 @@
           l.append(...s.antwort.map((q, i) => { const li = w.el('li', d.includes(i) ? 'falsch' : ''); li.append(w.el('strong', '', (d.includes(i) ? '✗ ' : '✓ ') + (q.falsch ? 'Erfunden: ' : 'Stimmt: ')), '„' + w.ersetze(q.text).replace(/,$/, '') + '“ ', w.ersetze(q.grund)); return li; }));
           w.setze(kasten(!d.length, d.length ? 'Nicht ganz.' : 'Richtig geprüft!', d.length ? 'Vergleichen Sie noch einmal:' : 'Ihnen macht er nichts vor.'), l, steuer('ab-naechste', 'Weiter', schluss));
           w.zeigeAlles();
-        }), w.ueberspringen(s));
+        }, w.ueberspringen(s)));
         w.zeigeAlles();
       }
       function schluss() {
