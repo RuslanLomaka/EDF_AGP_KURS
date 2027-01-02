@@ -200,7 +200,7 @@ Wenn der **Arbeitgeber** kündigt, gilt: **Je länger Sie in der Firma sind, des
 ::: ergaenzung
 **Sie haben eine Kündigung bekommen? Diese Fristen sind wichtig:**
 
-1. **Bei der Agentur für Arbeit melden:** Melden Sie sich **arbeitsuchend** – spätestens **3 Monate** vor dem Ende des Jobs. Ist die Zeit bis zum Ende kürzer, dann **innerhalb von 3 Tagen**, nachdem Sie von der Kündigung erfahren haben. Wer das zu spät macht, bekommt eine Woche lang kein Arbeitslosengeld.
+1. **Bei der Agentur für Arbeit melden:** Melden Sie sich **arbeitsuchend** – spätestens **3 Monate** vor dem Ende des Jobs. Ist die Zeit bis zum Ende kürzer, dann **innerhalb von 3 Tagen**, nachdem Sie von der Kündigung erfahren haben. Wer das zu spät macht, bekommt eine Woche lang kein Arbeitslosengeld. Was danach kommt, lesen Sie in der Lektion [Arbeitslos: Agentur für Arbeit und Jobcenter](/artikel/arbeitslos-was-tun/).
 2. **Klage:** Wenn Sie die Kündigung für falsch halten, müssen Sie **innerhalb von 3 Wochen** beim **Arbeitsgericht** klagen. Danach gilt die Kündigung meistens als gültig. Sie brauchen dafür beim Arbeitsgericht keine Anwältin: Die **Rechtsantragstelle** im Gericht hilft Ihnen, die Klage aufzuschreiben.
 3. **Und am ersten Tag ohne Arbeit?** Spätestens dann melden Sie sich zusätzlich **arbeitslos**. „Arbeitsuchend“ und „arbeitslos“ sind zwei verschiedene Meldungen.
 

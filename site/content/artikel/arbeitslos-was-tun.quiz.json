@@ -1,0 +1,269 @@
+{
+  "title": "Arbeitslos: Agentur für Arbeit und Jobcenter",
+  "questions": [
+    {
+      "question": "Wer zahlt das Arbeitslosengeld?",
+      "answers": [
+        {
+          "text": "Die Agentur für Arbeit",
+          "correct": true
+        },
+        {
+          "text": "Das Jobcenter",
+          "correct": false
+        },
+        {
+          "text": "Der letzte Arbeitgeber",
+          "correct": false
+        }
+      ],
+      "explanation": "Es kommt aus der Versicherung, in die Angestellte jeden Monat einzahlen.",
+      "sources": [
+        {
+          "title": "Ihre Schritte, wenn Sie arbeitslos werden",
+          "url": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/ihre-schritte-wenn-sie-arbeitslos-werden"
+        }
+      ]
+    },
+    {
+      "question": "Ihr Vertrag endet am 30. November. Bis wann melden Sie sich spätestens arbeitsuchend?",
+      "answers": [
+        {
+          "text": "Ende August",
+          "correct": true
+        },
+        {
+          "text": "Ende Oktober",
+          "correct": false
+        },
+        {
+          "text": "Am 1. Dezember",
+          "correct": false
+        }
+      ],
+      "explanation": "Spätestens 3 Monate vor dem Ende, auch wenn der Vertrag befristet ist.",
+      "sources": [
+        {
+          "title": "§ 38 SGB III – arbeitsuchend melden",
+          "url": "https://www.gesetze-im-internet.de/sgb_3/__38.html"
+        }
+      ]
+    },
+    {
+      "question": "Sie erfahren heute, dass Ihr Job in 5 Wochen endet. Wie viel Zeit haben Sie für die Meldung „arbeitsuchend“?",
+      "answers": [
+        {
+          "text": "3 Tage",
+          "correct": true
+        },
+        {
+          "text": "2 Wochen",
+          "correct": false
+        },
+        {
+          "text": "Bis zum letzten Arbeitstag",
+          "correct": false
+        }
+      ],
+      "explanation": "Wer es weniger als 3 Monate vorher erfährt, hat 3 Tage.",
+      "sources": [
+        {
+          "title": "§ 38 SGB III – arbeitsuchend melden",
+          "url": "https://www.gesetze-im-internet.de/sgb_3/__38.html"
+        }
+      ]
+    },
+    {
+      "question": "Wie können Sie sich arbeitslos melden?",
+      "answers": [
+        {
+          "text": "Online mit Ausweis oder persönlich",
+          "correct": true
+        },
+        {
+          "text": "Mit einem Anruf bei der Agentur",
+          "correct": false
+        },
+        {
+          "text": "Mit einem Brief per Post",
+          "correct": false
+        }
+      ],
+      "explanation": "Am Telefon geht nur die Meldung „arbeitsuchend“.",
+      "sources": [
+        {
+          "title": "Ihre Schritte, wenn Sie arbeitslos werden",
+          "url": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/ihre-schritte-wenn-sie-arbeitslos-werden"
+        }
+      ]
+    },
+    {
+      "question": "Wie lange muss man normalerweise versichert sein, damit es Arbeitslosengeld gibt?",
+      "answers": [
+        {
+          "text": "12 Monate in den letzten 30 Monaten",
+          "correct": true
+        },
+        {
+          "text": "6 Monate in den letzten 12 Monaten",
+          "correct": false
+        },
+        {
+          "text": "24 Monate ohne Pause beim selben Arbeitgeber",
+          "correct": false
+        }
+      ],
+      "explanation": "Mehrere Jobs zählen zusammen. Für Menschen mit vielen kurzen Verträgen gibt es eine Ausnahme.",
+      "sources": [
+        {
+          "title": "Anspruch, Höhe und Dauer vom Arbeitslosengeld",
+          "url": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/finanzielle-hilfen/arbeitslosengeld-anspruch-hoehe-dauer"
+        }
+      ]
+    },
+    {
+      "question": "Lotta ist 35 und war 24 Monate versichert. Wie lange bekommt sie Arbeitslosengeld?",
+      "answers": [
+        {
+          "text": "12 Monate",
+          "correct": true
+        },
+        {
+          "text": "24 Monate",
+          "correct": false
+        },
+        {
+          "text": "6 Monate",
+          "correct": false
+        }
+      ],
+      "explanation": "Es ist die Hälfte der Zeit, für Menschen unter 50 höchstens 12 Monate.",
+      "sources": [
+        {
+          "title": "Anspruch, Höhe und Dauer vom Arbeitslosengeld",
+          "url": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/finanzielle-hilfen/arbeitslosengeld-anspruch-hoehe-dauer"
+        }
+      ]
+    },
+    {
+      "question": "Sie bekommen Arbeitslosengeld und möchten einen Nebenjob. Was ist erlaubt?",
+      "answers": [
+        {
+          "text": "Weniger als 15 Stunden in der Woche, vorher gemeldet",
+          "correct": true
+        },
+        {
+          "text": "Bis zu 20 Stunden in der Woche, nachher gemeldet",
+          "correct": false
+        },
+        {
+          "text": "Gar kein Nebenjob",
+          "correct": false
+        }
+      ],
+      "explanation": "Ab 15 Stunden in der Woche gilt man nicht mehr als arbeitslos.",
+      "sources": [
+        {
+          "title": "Nebenjob und Arbeitslosengeld",
+          "url": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/das-muessen-sie-beachten/nebenjob-und-arbeitslosengeld"
+        }
+      ]
+    },
+    {
+      "question": "Wer kann Grundsicherungsgeld vom Jobcenter bekommen?",
+      "answers": [
+        {
+          "text": "Auch wer arbeitet, aber zu wenig verdient",
+          "correct": true
+        },
+        {
+          "text": "Nur wer schon 12 Monate versichert war",
+          "correct": false
+        },
+        {
+          "text": "Nur wer gar kein Einkommen hat",
+          "correct": false
+        }
+      ],
+      "explanation": "Es kommt darauf an, ob das Geld zum Leben reicht.",
+      "sources": [
+        {
+          "title": "Grundsicherungsgeld",
+          "url": "https://www.arbeitsagentur.de/grundsicherung"
+        }
+      ]
+    },
+    {
+      "question": "Sie stellen am 18. Juni einen Antrag beim Jobcenter. Ab wann kann es Geld geben?",
+      "answers": [
+        {
+          "text": "Ab dem 1. Juni",
+          "correct": true
+        },
+        {
+          "text": "Ab dem 18. Juni",
+          "correct": false
+        },
+        {
+          "text": "Ab dem 1. Mai",
+          "correct": false
+        }
+      ],
+      "explanation": "Der Antrag gilt ab dem 1. des Monats, in dem man ihn stellt.",
+      "sources": [
+        {
+          "title": "Grundsicherungsgeld: Antrag und Bescheid",
+          "url": "https://www.arbeitsagentur.de/grundsicherung/finanziell-absichern/antrag-bescheid"
+        }
+      ]
+    },
+    {
+      "question": "Sie kündigen selbst, ohne wichtigen Grund. Was passiert oft beim Arbeitslosengeld?",
+      "answers": [
+        {
+          "text": "Es gibt 12 Wochen lang kein Geld",
+          "correct": true
+        },
+        {
+          "text": "Es gibt nie wieder Geld",
+          "correct": false
+        },
+        {
+          "text": "Es gibt eine Woche lang kein Geld",
+          "correct": false
+        }
+      ],
+      "explanation": "Das heißt Sperrzeit. Eine Woche gilt zum Beispiel, wenn man sich zu spät arbeitsuchend meldet.",
+      "sources": [
+        {
+          "title": "§ 159 SGB III – Sperrzeit",
+          "url": "https://www.gesetze-im-internet.de/sgb_3/__159.html"
+        }
+      ]
+    },
+    {
+      "question": "Der Lohn reicht zum Leben, aber die Miete ist zu hoch. Welche Hilfe passt am besten?",
+      "answers": [
+        {
+          "text": "Wohngeld von der Stadt",
+          "correct": true
+        },
+        {
+          "text": "Kinderzuschlag von der Familienkasse",
+          "correct": false
+        },
+        {
+          "text": "Arbeitslosengeld von der Agentur",
+          "correct": false
+        }
+      ],
+      "explanation": "Wohngeld hilft bei der Miete. Den Antrag stellt man bei Stadt, Gemeinde oder Landkreis.",
+      "sources": [
+        {
+          "title": "Arbeitslosengeld reicht nicht",
+          "url": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/arbeitslosengeld-reicht-nicht"
+        }
+      ]
+    }
+  ]
+}

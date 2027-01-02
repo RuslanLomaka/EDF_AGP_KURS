@@ -1,0 +1,178 @@
+# Translations of arbeitslos-was-tun.md, made by computer. The German text is the original.
+# kurz: one line per point of "Kurz gesagt". plus: the tips with a star. spiel: per scene of the game [task, rule, phrase].
+uk:
+  kurz:
+    - "Дві установи: Agentur für Arbeit виплачує Arbeitslosengeld, це гроші з Вашого страхування. Jobcenter виплачує Grundsicherungsgeld, коли грошей не вистачає на життя."
+    - "Дві реєстрації: «arbeitsuchend» (шукаю роботу) не пізніше ніж за 3 місяці до кінця роботи, «arbeitslos» (безробітний) не пізніше першого дня без роботи."
+    - "Ви дізналися про кінець роботи незадовго до нього? Тоді у Вас є 3 дні."
+    - "Для Arbeitslosengeld здебільшого потрібні 12 місяців страхування за останні 30 місяців."
+    - "Обидві установи платять лише за заявою. Зволікання коштує грошей."
+  plus:
+    t-arbeitsamt: "З 2004 року Arbeitsamt називається Agentur für Arbeit. Багато людей і досі вживають стару назву."
+    t-monat: "Між останньою зарплатою і першою допомогою може минути кілька тижнів. Відкладіть щось на оренду."
+    t-urlaub: "Так, і тоді теж. Листівка з пляжу не вважається повідомленням, навіть із дуже гарною маркою."
+  spiel:
+    start: ["Високо в горах лежить Кальтенбрунн. Тут працюють сніговики й сніговички: на парковці, у лижній школі, біля готелю. У їхніх договорах написано: «до відлиги». А тепер із даху капає. У Крижаному палаці черга щодня довша. Там троє дверей, і ніхто не знає, які правильні. Сьогодні Ви вперше працюєте на рецепції."]
+    ankunft: ["На парковці махає сніговик Оттокар. У нього в руці лист. Підійдіть до нього.", "І зі строковим договором: зареєструватися як особа, що шукає роботу, не пізніше ніж за 3 місяці до кінця.", "Я хочу зареєструватися як особа, що шукає роботу."]
+    tueren1: ["У Крижаному палаці пінгвін Піа роздає номери. Зала вже повна. Підійдіть до неї.", "Довго застрахований: Agentur für Arbeit. Замало грошей на життя: Jobcenter.", "Я правильно до Вас звернувся?"]
+    papiere: ["Беріт Фрост стоїть праворуч у залі й шукає свої папери. Допоможіть їй.", "До Agentur беріть: посвідчення, договір або звільнення, номер рахунку, резюме.", "Які документи Вам потрібні від мене?"]
+    kabel: ["У холодильному складі раптом темно. Тут до наступної зими живе багато сніговиків. Ви потрібні технікові Ясперу!", "Кожна реєстрація має свій строк: 3 місяці, 3 дні, перший день без роботи.", "До якого часу я маю це зробити?"]
+    plan: ["Валерія Айсманн із крижаного бару вчора отримала звільнення. Складіть з нею план.", "Після звільнення: записати дату, за 3 дні зареєструватися як особа, що шукає роботу, у перший день без роботи як безробітна особа.", "Учора я отримав звільнення."]
+    termin: ["Травень, дощ. Руді з прокату санок чхає так голосно, що качки сваряться. Підійдіть до нього.", "Хворі в день зустрічі? Подзвоніть заздалегідь і надішліть довідку.", "Я хворію і, на жаль, мушу скасувати зустріч."]
+    tueren2: ["У Крижаному палаці капає крізь дах. Пані Ковач поставила троє дверей надворі. Підійдіть до неї.", "Допомогу можна отримати й маючи роботу. У Jobcenter і Familienkasse без заяви нічого не буде.", "Моєї зарплати не вистачає на життя."]
+    tueren3: ["Липень! Крижаного палацу вже немає. Установа працює в кафе-морозиві Романо. Заходьте.", "12 місяців страхування: Arbeitslosengeld, удвічі коротший час. Лише оренда зависока: Wohngeld. Про кожну зміну повідомляйте одразу.", "Я хочу повідомити про зміну."]
+    mut: ["Біля ставка в затінку сидить Гедвіґ. Вона весь день дивилася й нічого не казала. Підійдіть до неї.", "Допомога від установи – це право. Зволікання коштує грошей, і можна взяти когось із собою.", "Чи можете Ви піти зі мною на зустріч?"]
+ar:
+  kurz:
+    - "دائرتان: Agentur für Arbeit تدفع Arbeitslosengeld، وهو مال من تأمينك. والـ Jobcenter يدفع Grundsicherungsgeld عندما لا يكفي المال للمعيشة."
+    - "تسجيلان: «arbeitsuchend» (باحث عن عمل) قبل نهاية العمل بثلاثة أشهر على الأكثر، و«arbeitslos» (عاطل عن العمل) في أول يوم بلا عمل على الأكثر."
+    - "عرفت بنهاية العمل قبلها بوقت قصير؟ عندها لديك 3 أيام."
+    - "للحصول على Arbeitslosengeld تحتاج غالبًا إلى 12 شهرًا من التأمين خلال آخر 30 شهرًا."
+    - "كلتا الدائرتين لا تدفع إلا بناءً على طلب. الانتظار يكلّف مالًا."
+  plus:
+    t-arbeitsamt: "منذ عام 2004 صار اسم Arbeitsamt هو Agentur für Arbeit. كثير من الناس ما زالوا يستعملون الاسم القديم."
+    t-monat: "قد تمر عدة أسابيع بين آخر راتب وأول إعانة بطالة. ادّخر شيئًا للإيجار."
+    t-urlaub: "نعم، حتى في الإجازة. البطاقة البريدية من الشاطئ لا تُعدّ إبلاغًا، ولو كان عليها طابع جميل جدًا."
+  spiel:
+    start: ["عاليًا في الجبال تقع كالتنبرون. هنا يعمل رجال ونساء الثلج: في موقف السيارات وفي مدرسة التزلج وأمام الفندق. في عقودهم مكتوب: «حتى ذوبان الثلج». والآن يقطر الماء من السقف. في قصر الجليد يطول الطابور كل يوم. هناك ثلاثة أبواب ولا أحد يعرف أيها الصحيح. اليوم هو يومك الأول في الاستقبال."]
+    ankunft: ["في موقف السيارات يلوّح رجل الثلج أوتوكار. في يده رسالة. اذهب إليه.", "حتى مع عقد محدد المدة: سجّل نفسك باحثًا عن عمل قبل النهاية بثلاثة أشهر على الأكثر.", "أريد أن أسجّل نفسي باحثًا عن عمل."]
+    tueren1: ["في قصر الجليد توزّع البطريق بيا الأرقام. القاعة ممتلئة. اذهب إليها.", "مؤمَّن مدة طويلة: Agentur für Arbeit. المال لا يكفي للمعيشة: Jobcenter.", "هل أنا عندكم في المكان الصحيح؟"]
+    papiere: ["بيريت فروست تقف في يمين القاعة وتبحث عن أوراقها. ساعدها.", "خذ معك إلى الوكالة: الهوية، والعقد أو رسالة إنهاء العمل، ورقم الحساب، والسيرة الذاتية.", "ما الأوراق التي تحتاجونها مني؟"]
+    kabel: ["أظلم مخزن التبريد فجأة. يعيش هنا كثير من أهل الثلج حتى الشتاء القادم. الفني ياسبر يحتاج إليك!", "لكل تسجيل موعده: 3 أشهر، 3 أيام، أول يوم بلا عمل.", "حتى متى يجب أن أنجز ذلك؟"]
+    plan: ["فاليريا آيسمان من حانة الجليد تلقت أمس إنهاء عملها. ضع معها خطة.", "بعد إنهاء العمل: اكتب التاريخ، سجّل نفسك باحثًا عن عمل خلال 3 أيام، وعاطلًا في أول يوم بلا عمل.", "تلقيت أمس رسالة إنهاء العمل."]
+    termin: ["إنه شهر مايو والمطر يهطل. رودي من تأجير الزلاجات يعطس بصوت عالٍ حتى إن البط يتذمر. اذهب إليه.", "مريض في يوم الموعد؟ اتصل قبله وأرسل الشهادة الطبية.", "أنا مريض ويجب أن ألغي الموعد للأسف."]
+    tueren2: ["الماء يقطر من سقف قصر الجليد. السيدة كوفاتش وضعت الأبواب الثلاثة في الخارج. اذهب إليها.", "يمكن الحصول على مساعدة حتى مع وجود عمل. في Jobcenter وFamilienkasse لا شيء بدون طلب.", "راتبي لا يكفي للمعيشة."]
+    tueren3: ["يوليو! لم يعد قصر الجليد موجودًا. الدائرة تعمل الآن في محل المثلجات عند رومانو. ادخل.", "12 شهرًا من التأمين: Arbeitslosengeld لنصف المدة. الإيجار وحده مرتفع: Wohngeld. أبلغ عن كل تغيير فورًا.", "أريد أن أبلغ عن تغيير."]
+    mut: ["عند البركة تجلس هيدفيغ في الظل. راقبت طوال اليوم ولم تقل شيئًا. اذهب إليها.", "المساعدة من الدائرة حق. الانتظار يكلّف مالًا، ويمكن اصطحاب شخص معك.", "هل يمكنك من فضلك مرافقتي إلى الموعد؟"]
+fa:
+  kurz:
+    - "دو اداره: Agentur für Arbeit پول Arbeitslosengeld را می‌پردازد که از بیمهٔ شماست. Jobcenter پول Grundsicherungsgeld را می‌پردازد، وقتی پول برای زندگی کافی نیست."
+    - "دو ثبت‌نام: «arbeitsuchend» (جویای کار) حداکثر ۳ ماه پیش از پایان کار، «arbeitslos» (بیکار) حداکثر در اولین روز بدون کار."
+    - "تازه کمی پیش از پایان خبردار شده‌اید؟ پس ۳ روز وقت دارید."
+    - "برای Arbeitslosengeld معمولاً ۱۲ ماه بیمه در ۳۰ ماه گذشته لازم است."
+    - "هر دو اداره فقط با درخواست پول می‌دهند. صبر کردن هزینه دارد."
+  plus:
+    t-arbeitsamt: "از سال ۲۰۰۴ نام Arbeitsamt به Agentur für Arbeit تغییر کرده است. خیلی‌ها هنوز نام قدیمی را می‌گویند."
+    t-monat: "بین آخرین حقوق و اولین بیمهٔ بیکاری ممکن است چند هفته فاصله باشد. چیزی برای اجاره کنار بگذارید."
+    t-urlaub: "بله، در آن صورت هم. کارت‌پستال از ساحل اطلاع دادن حساب نمی‌شود، حتی با یک تمبر خیلی زیبا."
+  spiel:
+    start: ["بالا در کوه‌ها کالتن‌برون قرار دارد. اینجا آدم‌برفی‌ها کار می‌کنند: در پارکینگ، در مدرسهٔ اسکی، جلوی هتل. در قراردادشان نوشته است: «تا آب شدن برف». حالا از سقف آب می‌چکد. در کاخ یخی صف هر روز درازتر می‌شود. آنجا سه در هست و هیچ‌کس نمی‌داند کدام درست است. امروز اولین روز شما در پذیرش است."]
+    ankunft: ["در پارکینگ آدم‌برفی اوتوکار دست تکان می‌دهد. نامه‌ای در دست دارد. پیش او بروید.", "در قرارداد مدت‌دار هم: حداکثر ۳ ماه پیش از پایان به‌عنوان جویای کار ثبت‌نام کنید.", "می‌خواهم به‌عنوان جویای کار ثبت‌نام کنم."]
+    tueren1: ["در کاخ یخی پنگوئن پیا شماره می‌دهد. سالن پر است. پیش او بروید.", "مدت زیادی بیمه بوده‌اید: Agentur für Arbeit. پول برای زندگی کم است: Jobcenter.", "آیا جای درستی آمده‌ام؟"]
+    papiere: ["بریت فروست سمت راست سالن ایستاده و دنبال مدارکش می‌گردد. به او کمک کنید.", "به Agentur ببرید: کارت شناسایی، قرارداد یا نامهٔ اخراج، شماره حساب، رزومه.", "چه مدارکی از من لازم دارید؟"]
+    kabel: ["سردخانه ناگهان تاریک شده است. خیلی از آدم‌برفی‌ها تا زمستان بعد اینجا زندگی می‌کنند. یاسپر تکنسین به شما نیاز دارد!", "هر ثبت‌نام مهلت خودش را دارد: ۳ ماه، ۳ روز، اولین روز بدون کار.", "تا کی باید این کار را انجام بدهم؟"]
+    plan: ["والریا آیسمن از بار یخی دیروز نامهٔ اخراج گرفت. با او برنامه‌ای بریزید.", "پس از اخراج: تاریخ را یادداشت کنید، در ۳ روز به‌عنوان جویای کار و در اولین روز بدون کار به‌عنوان بیکار ثبت‌نام کنید.", "دیروز نامهٔ اخراج گرفتم."]
+    termin: ["ماه مه است و باران می‌آید. رودی از کرایهٔ سورتمه آن‌قدر بلند عطسه می‌کند که اردک‌ها غر می‌زنند. پیش او بروید.", "روز قرار مریض هستید؟ پیش از آن زنگ بزنید و گواهی پزشک را بفرستید.", "من مریض هستم و متأسفانه باید قرار را لغو کنم."]
+    tueren2: ["در کاخ یخی آب از سقف می‌چکد. خانم کوواچ سه در را بیرون گذاشته است. پیش او بروید.", "با داشتن کار هم می‌توان کمک گرفت. در Jobcenter و Familienkasse بدون درخواست هیچ چیز نیست.", "حقوقم برای زندگی کافی نیست."]
+    tueren3: ["ژوئیه! کاخ یخی دیگر نیست. اداره حالا در بستنی‌فروشی رومانو کار می‌کند. وارد شوید.", "۱۲ ماه بیمه: Arbeitslosengeld برای نصف آن مدت. فقط اجاره زیاد است: Wohngeld. هر تغییر را فوری خبر دهید.", "می‌خواهم تغییری را اطلاع بدهم."]
+    mut: ["کنار برکه هدویگ در سایه نشسته است. تمام روز تماشا کرده و چیزی نگفته است. پیش او بروید.", "کمک اداره یک حق است. صبر کردن هزینه دارد و می‌توان کسی را همراه برد.", "می‌توانید لطفاً مرا تا قرار همراهی کنید؟"]
+tr:
+  kurz:
+    - "İki daire var: Agentur für Arbeit, Arbeitslosengeld öder; bu para sigortanızdan gelir. Jobcenter ise para geçinmeye yetmediğinde Grundsicherungsgeld öder."
+    - "İki bildirim var: işin bitmesinden en geç 3 ay önce “arbeitsuchend” (iş arayan), işsiz ilk günde en geç “arbeitslos” (işsiz)."
+    - "İşin biteceğini geç mi öğrendiniz? O zaman 3 gününüz var."
+    - "Arbeitslosengeld için çoğunlukla son 30 ayda 12 ay sigortalı olmak gerekir."
+    - "İki daire de yalnızca başvuru üzerine öder. Beklemek para kaybettirir."
+  plus:
+    t-arbeitsamt: "Arbeitsamt’ın adı 2004’ten beri Agentur für Arbeit. Birçok kişi hâlâ eski adı kullanıyor."
+    t-monat: "Son maaş ile ilk işsizlik parası arasında birkaç hafta olabilir. Kira için biraz para ayırın."
+    t-urlaub: "Evet, o zaman da. Plajdan gönderilen kartpostal bildirim sayılmaz, pulu çok güzel olsa bile."
+  spiel:
+    start: ["Dağların yükseğinde Kaltenbrunn var. Burada kardan adamlar ve kadınlar çalışıyor: otoparkta, kayak okulunda, otelin önünde. Sözleşmelerinde “karlar eriyene kadar” yazıyor. Şimdi çatıdan su damlıyor. Buz Sarayı’nda kuyruk her gün uzuyor. Orada üç kapı var ve hangisinin doğru olduğunu kimse bilmiyor. Bugün danışmadaki ilk gününüz."]
+    ankunft: ["Otoparkta kardan adam Ottokar el sallıyor. Elinde bir mektup var. Yanına gidin.", "Süreli sözleşmede de: bitişten en geç 3 ay önce iş arayan olarak kaydolun.", "İş arayan olarak kaydolmak istiyorum."]
+    tueren1: ["Buz Sarayı’nda penguen Pia numara veriyor. Salon dolu. Yanına gidin.", "Uzun süre sigortalı: Agentur für Arbeit. Para geçinmeye yetmiyor: Jobcenter.", "Doğru yere mi geldim?"]
+    papiere: ["Berit Frost salonun sağında belgelerini arıyor. Ona yardım edin.", "Agentur’a götürün: kimlik, sözleşme veya fesih yazısı, hesap numarası, özgeçmiş.", "Benden hangi belgeleri istiyorsunuz?"]
+    kabel: ["Soğuk hava deposu birden karardı. Gelecek kışa kadar burada çok kardan insan yaşıyor. Teknisyen Jasper’ın size ihtiyacı var!", "Her bildirimin kendi süresi var: 3 ay, 3 gün, işsiz ilk gün.", "Bunu ne zamana kadar halletmeliyim?"]
+    plan: ["Buz barından Waleria Eismann dün işten çıkarıldı. Onunla bir plan yapın.", "Fesihten sonra: tarihi not edin, 3 gün içinde iş arayan olarak, işsiz ilk günde işsiz olarak kaydolun.", "Dün bir fesih yazısı aldım."]
+    termin: ["Mayıs ayı ve yağmur yağıyor. Kızak kiralayan Rudi o kadar yüksek sesle hapşırıyor ki ördekler söyleniyor. Yanına gidin.", "Randevu günü hasta mısınız? Önceden arayın ve raporu gönderin.", "Hastayım ve randevuyu maalesef iptal etmem gerekiyor."]
+    tueren2: ["Buz Sarayı’nın çatısı akıyor. Bayan Kovač üç kapıyı dışarı koydu. Yanına gidin.", "İşi olan da yardım alabilir. Jobcenter ve Familienkasse’de başvurusuz hiçbir şey olmaz.", "Maaşım geçinmeye yetmiyor."]
+    tueren3: ["Temmuz! Buz Sarayı artık yok. Daire şimdi Romano’nun dondurmacısında çalışıyor. İçeri girin.", "12 ay sigorta: yarısı kadar süre Arbeitslosengeld. Yalnızca kira yüksek: Wohngeld. Her değişikliği hemen bildirin.", "Bir değişiklik bildirmek istiyorum."]
+    mut: ["Göletin yanında Hedwig gölgede oturuyor. Bütün gün izledi ve hiçbir şey söylemedi. Yanına gidin.", "Daireden yardım almak bir haktır. Beklemek para kaybettirir, yanınızda birini götürebilirsiniz.", "Randevuya benimle gelebilir misiniz lütfen?"]
+bg:
+  kurz:
+    - "Две служби: Agentur für Arbeit плаща Arbeitslosengeld, това са пари от Вашата осигуровка. Jobcenter плаща Grundsicherungsgeld, когато парите не стигат за живот."
+    - "Две регистрации: „arbeitsuchend“ (търсещ работа) най-късно 3 месеца преди края на работата, „arbeitslos“ (безработен) най-късно в първия ден без работа."
+    - "Научавате за края малко преди него? Тогава имате 3 дни."
+    - "За Arbeitslosengeld обикновено са нужни 12 месеца осигуровка през последните 30 месеца."
+    - "И двете служби плащат само по заявление. Чакането струва пари."
+  plus:
+    t-arbeitsamt: "От 2004 г. Arbeitsamt се казва Agentur für Arbeit. Много хора и днес използват старото име."
+    t-monat: "Между последната заплата и първото обезщетение може да минат няколко седмици. Заделете нещо за наема."
+    t-urlaub: "Да, и тогава. Картичката от плажа не се брои за уведомление, дори с много красива марка."
+  spiel:
+    start: ["Високо в планината е Калтенбрун. Тук работят снежни човеци: на паркинга, в ски училището, пред хотела. В договорите им пише: „до топенето на снега“. А сега капе от покрива. В Ледения дворец опашката става все по-дълга. Там има три врати и никой не знае коя е правилната. Днес сте за първи път на рецепцията."]
+    ankunft: ["На паркинга маха снежният човек Отокар. В ръката си държи писмо. Отидете при него.", "И при срочен договор: регистрирайте се като търсещ работа най-късно 3 месеца преди края.", "Искам да се регистрирам като търсещ работа."]
+    tueren1: ["В Ледения дворец пингвинът Пия раздава номерата. Залата вече е пълна. Отидете при нея.", "Дълго осигурен: Agentur für Arbeit. Малко пари за живот: Jobcenter.", "При Вас ли трябва да дойда?"]
+    papiere: ["Берит Фрост стои вдясно в залата и търси документите си. Помогнете ѝ.", "В агенцията носете: лична карта, договор или предизвестие, номер на сметка, автобиография.", "Какви документи Ви трябват от мен?"]
+    kabel: ["В хладилния склад изведнъж стана тъмно. Тук до следващата зима живеят много снежни хора. Техникът Яспер има нужда от Вас!", "Всяка регистрация има свой срок: 3 месеца, 3 дни, първия ден без работа.", "До кога трябва да свърша това?"]
+    plan: ["Валерия Айсман от ледения бар вчера получи уволнение. Направете план с нея.", "След уволнение: запишете датата, до 3 дни се регистрирайте като търсещ работа, в първия ден без работа като безработен.", "Вчера получих уволнение."]
+    termin: ["Май е и вали. Руди от проката за шейни киха толкова силно, че патиците се карат. Отидете при него.", "Болни сте в деня на срещата? Обадете се преди това и изпратете бележката от лекаря.", "Болен съм и за съжаление трябва да отменя срещата."]
+    tueren2: ["В Ледения дворец капе през покрива. Госпожа Ковач сложи трите врати навън. Отидете при нея.", "И с работа може да получите помощ. В Jobcenter и Familienkasse нищо не става без заявление.", "Заплатата ми не стига за живот."]
+    tueren3: ["Юли! Ледения дворец вече го няма. Службата работи в сладоледената на Романо. Влезте.", "12 месеца осигуровка: Arbeitslosengeld за половината време. Само наемът е висок: Wohngeld. Съобщавайте всяка промяна веднага.", "Искам да съобщя за промяна."]
+    mut: ["До езерцето на сянка седи Хедвиг. Цял ден гледа и нищо не каза. Отидете при нея.", "Помощта от службата е право. Чакането струва пари, а може да доведете някого със себе си.", "Можете ли да ме придружите на срещата?"]
+ro:
+  kurz:
+    - "Două oficii: Agentur für Arbeit plătește Arbeitslosengeld, bani din asigurarea dumneavoastră. Jobcenter plătește Grundsicherungsgeld când banii nu ajung de trai."
+    - "Două înregistrări: „arbeitsuchend” (în căutare de lucru) cel târziu cu 3 luni înainte de sfârșitul jobului, „arbeitslos” (șomer) cel târziu în prima zi fără lucru."
+    - "Aflați abia cu puțin timp înainte? Atunci aveți 3 zile."
+    - "Pentru Arbeitslosengeld aveți nevoie de obicei de 12 luni de asigurare în ultimele 30 de luni."
+    - "Ambele oficii plătesc doar la cerere. Așteptarea costă bani."
+  plus:
+    t-arbeitsamt: "Din 2004, Arbeitsamt se numește Agentur für Arbeit. Mulți oameni folosesc și azi numele vechi."
+    t-monat: "Între ultimul salariu și prima indemnizație pot trece câteva săptămâni. Puneți ceva deoparte pentru chirie."
+    t-urlaub: "Da, și atunci. Cartea poștală de la plajă nu se pune ca anunț, nici cu un timbru foarte frumos."
+  spiel:
+    start: ["Sus în munți se află Kaltenbrunn. Aici lucrează oameni de zăpadă: în parcare, la școala de schi, în fața hotelului. În contractele lor scrie: „până la dezgheț”. Iar acum picură de pe acoperiș. La Palatul de Gheață coada e tot mai lungă. Acolo sunt trei uși și nimeni nu știe care e cea bună. Astăzi sunteți pentru prima dată la recepție."]
+    ankunft: ["În parcare face cu mâna omul de zăpadă Ottokar. Are o scrisoare în mână. Mergeți la el.", "Și la un contract pe durată determinată: înregistrați-vă ca persoană în căutare de lucru cu cel târziu 3 luni înainte.", "Aș dori să mă înregistrez ca persoană în căutare de lucru."]
+    tueren1: ["În Palatul de Gheață, pinguinul Pia dă numerele. Sala e deja plină. Mergeți la ea.", "Asigurat mult timp: Agentur für Arbeit. Prea puțini bani de trai: Jobcenter.", "Am ajuns unde trebuie?"]
+    papiere: ["Berit Frost stă în dreapta sălii și își caută actele. Ajutați-o.", "La agenție luați: buletinul, contractul sau concedierea, numărul contului, CV-ul.", "Ce documente vă trebuie de la mine?"]
+    kabel: ["În depozitul frigorific s-a făcut brusc întuneric. Aici locuiesc mulți oameni de zăpadă până la iarnă. Tehnicianul Jasper are nevoie de dumneavoastră!", "Fiecare înregistrare are termenul ei: 3 luni, 3 zile, prima zi fără lucru.", "Până când trebuie să rezolv asta?"]
+    plan: ["Waleria Eismann de la barul de gheață a primit ieri concedierea. Faceți un plan cu ea.", "După concediere: notați data, în 3 zile înregistrați-vă în căutare de lucru, în prima zi fără job ca șomer.", "Ieri am primit o concediere."]
+    termin: ["E mai și plouă. Rudi de la închirieri de sănii strănută atât de tare, încât rațele se ceartă. Mergeți la el.", "Bolnav în ziua programării? Sunați înainte și trimiteți adeverința.", "Sunt bolnav și din păcate trebuie să anulez programarea."]
+    tueren2: ["În Palatul de Gheață picură prin acoperiș. Doamna Kovač a pus cele trei uși afară. Mergeți la ea.", "Puteți primi ajutor și dacă aveți un job. La Jobcenter și la Familienkasse nimic nu merge fără cerere.", "Salariul meu nu ajunge de trai."]
+    tueren3: ["Iulie! Palatul de Gheață nu mai există. Oficiul lucrează acum în gelateria lui Romano. Intrați.", "12 luni asigurat: Arbeitslosengeld, jumătate din timp. Doar chiria e prea mare: Wohngeld. Anunțați imediat orice schimbare.", "Aș dori să anunț o schimbare."]
+    mut: ["Lângă iaz, la umbră, stă Hedwig. A privit toată ziua și nu a spus nimic. Mergeți la ea.", "Ajutorul de la oficiu este un drept. Așteptarea costă bani și puteți aduce pe cineva cu dumneavoastră.", "Mă puteți însoți, vă rog, la programare?"]
+pl:
+  kurz:
+    - "Dwa urzędy: Agentur für Arbeit wypłaca Arbeitslosengeld, czyli pieniądze z Pana/Pani ubezpieczenia. Jobcenter wypłaca Grundsicherungsgeld, gdy pieniędzy nie starcza na życie."
+    - "Dwa zgłoszenia: „arbeitsuchend” (szukam pracy) najpóźniej 3 miesiące przed końcem pracy, „arbeitslos” (bez pracy) najpóźniej pierwszego dnia bez pracy."
+    - "Dowiedzieli się Państwo o końcu dopiero niedługo przed nim? Wtedy są 3 dni."
+    - "Do Arbeitslosengeld potrzeba zwykle 12 miesięcy ubezpieczenia w ostatnich 30 miesiącach."
+    - "Oba urzędy płacą tylko na wniosek. Czekanie kosztuje."
+  plus:
+    t-arbeitsamt: "Od 2004 roku Arbeitsamt nazywa się Agentur für Arbeit. Wiele osób do dziś używa starej nazwy."
+    t-monat: "Między ostatnią pensją a pierwszym zasiłkiem może minąć kilka tygodni. Warto odłożyć coś na czynsz."
+    t-urlaub: "Tak, wtedy też. Pocztówka z plaży nie liczy się jako zgłoszenie, nawet z bardzo ładnym znaczkiem."
+  spiel:
+    start: ["Wysoko w górach leży Kaltenbrunn. Pracują tu bałwany i bałwanki: na parkingu, w szkole narciarskiej, przed hotelem. W ich umowach stoi: „do odwilży”. A teraz kapie z dachu. W Pałacu Lodowym kolejka jest coraz dłuższa. Jest tam troje drzwi i nikt nie wie, które są właściwe. Dziś są Państwo pierwszy raz w recepcji."]
+    ankunft: ["Na parkingu macha bałwan Ottokar. Trzyma w ręce list. Proszę do niego podejść.", "Także przy umowie na czas określony: zgłosić się jako szukający pracy najpóźniej 3 miesiące przed końcem.", "Chcę się zgłosić jako osoba szukająca pracy."]
+    tueren1: ["W Pałacu Lodowym pingwinka Pia rozdaje numerki. Hala jest już pełna. Proszę do niej podejść.", "Długo ubezpieczony: Agentur für Arbeit. Za mało pieniędzy na życie: Jobcenter.", "Czy dobrze trafiłem?"]
+    papiere: ["Berit Frost stoi po prawej stronie hali i szuka swoich dokumentów. Proszę jej pomóc.", "Do urzędu pracy proszę zabrać: dowód, umowę lub wypowiedzenie, numer konta, życiorys.", "Jakich dokumentów Państwo ode mnie potrzebują?"]
+    kabel: ["W chłodni nagle zrobiło się ciemno. Mieszka tu do następnej zimy wiele bałwanów. Technik Jasper potrzebuje pomocy!", "Każde zgłoszenie ma swój termin: 3 miesiące, 3 dni, pierwszy dzień bez pracy.", "Do kiedy muszę to załatwić?"]
+    plan: ["Waleria Eismann z lodowego baru dostała wczoraj wypowiedzenie. Proszę ułożyć z nią plan.", "Po wypowiedzeniu: zapisać datę, w 3 dni zgłosić się jako szukający pracy, pierwszego dnia bez pracy jako bezrobotny.", "Wczoraj dostałem wypowiedzenie."]
+    termin: ["Jest maj i pada deszcz. Rudi z wypożyczalni sanek kicha tak głośno, że kaczki się złoszczą. Proszę do niego podejść.", "Choroba w dniu terminu? Zadzwonić wcześniej i wysłać zaświadczenie.", "Jestem chory i niestety muszę odwołać termin."]
+    tueren2: ["W Pałacu Lodowym kapie przez dach. Pani Kovač postawiła troje drzwi na dworze. Proszę do niej podejść.", "Pomoc można dostać także mając pracę. W Jobcenter i Familienkasse nic nie dzieje się bez wniosku.", "Moja pensja nie starcza na życie."]
+    tueren3: ["Lipiec! Pałacu Lodowego już nie ma. Urząd pracuje teraz w lodziarni Romana. Proszę wejść.", "12 miesięcy ubezpieczenia: Arbeitslosengeld przez połowę tego czasu. Tylko czynsz za wysoki: Wohngeld. Każdą zmianę zgłaszać od razu.", "Chcę zgłosić zmianę."]
+    mut: ["Nad stawem w cieniu siedzi Hedwig. Cały dzień patrzyła i nic nie mówiła. Proszę do niej podejść.", "Pomoc z urzędu to prawo. Czekanie kosztuje, a na spotkanie można zabrać drugą osobę.", "Czy może Pan/Pani pójść ze mną na termin?"]
+ku:
+  kurz:
+    - "Du daîre: Agentur für Arbeit Arbeitslosengeld dide, ew pere ji sîgortaya we ye. Jobcenter Grundsicherungsgeld dide, dema pere têra jiyanê nake."
+    - "Du qeydkirin: “arbeitsuchend” (li kar digere) herî dereng 3 meh berî dawiya kar, “arbeitslos” (bêkar) herî dereng di roja yekem a bê kar de."
+    - "Hûn hinekî berî dawiyê pê dihesin? Wê demê 3 rojên we hene."
+    - "Ji bo Arbeitslosengeld bi piranî 12 meh sîgorta di 30 mehên dawî de pêwîst e."
+    - "Herdu daîre tenê li ser daxwaznameyê pere didin. Li bendê man pere winda dike."
+  plus:
+    t-arbeitsamt: "Ji sala 2004an ve navê Arbeitsamt Agentur für Arbeit e. Gelek kes hê jî navê kevn bi kar tînin."
+    t-monat: "Di navbera meaşê dawî û pereyê bêkariyê yê yekem de dibe ku çend hefte derbas bibin. Hinek pere ji bo kirêyê hilînin."
+    t-urlaub: "Erê, wê demê jî. Karta ji peravê wek agahdarkirin nayê hesibandin, heta bi pûleke pir xweş jî."
+  spiel:
+    start: ["Li jor li çiyê Kaltenbrunn heye. Li vir mirovên berfê kar dikin: li parkê, li dibistana skiyê, li ber otêlê. Di peymanên wan de dinivîse: “heta berf dihele”. Niha av ji banî dilop dike. Li Qesra Cemedê rêz her roj dirêjtir dibe. Li wir sê derî hene û kes nizane kîjan rast e. Îro roja we ya yekem li resepsiyonê ye."]
+    ankunft: ["Li parkê mirovê berfê Ottokar destê xwe dihejîne. Nameyek di destê wî de ye. Herin cem wî.", "Bi peymana demkî jî: herî dereng 3 meh berî dawiyê xwe wek kesê li kar digere qeyd bikin.", "Ez dixwazim xwe wek kesê li kar digere qeyd bikim."]
+    tueren1: ["Li Qesra Cemedê pînguîn Pia hejmaran belav dike. Salon tijî ye. Herin cem wê.", "Demeke dirêj sîgortekirî: Agentur für Arbeit. Pere têra jiyanê nake: Jobcenter.", "Ez hatime cihê rast?"]
+    papiere: ["Berit Frost li aliyê rastê yê salonê li belgeyên xwe digere. Alîkariya wê bikin.", "Ji bo Agentur bi xwe re bibin: nasname, peyman an nameya derxistinê, hejmara hesab, CV.", "Hûn çi belgeyan ji min dixwazin?"]
+    kabel: ["Sarxane ji nişka ve tarî bû. Gelek mirovên berfê heta zivistana din li vir dijîn. Teknîsyen Jasper hewcedarî we ye!", "Her qeydkirin dema xwe heye: 3 meh, 3 roj, roja yekem a bê kar.", "Divê ez vê heta kengî biqedînim?"]
+    plan: ["Waleria Eismann ji bara cemedê duh ji kar hat derxistin. Bi wê re planekê çêkin.", "Piştî derxistinê: dîrokê binivîsin, di 3 rojan de wek kesê li kar digere, di roja yekem a bê kar de wek bêkar xwe qeyd bikin.", "Duh nameya derxistinê gihîşt min."]
+    termin: ["Gulan e û baran dibare. Rudi yê kirêkirina xîzikan ewqas bi deng dipişke ku werdek hêrs dibin. Herin cem wî.", "Roja randevûyê nexweş in? Berê telefon bikin û rapora bijîşk bişînin.", "Ez nexweş im û mixabin divê randevûyê betal bikim."]
+    tueren2: ["Li Qesra Cemedê av ji banî dilop dike. Xanim Kovač her sê derî danîn derve. Herin cem wê.", "Kesê ku kar dike jî dikare alîkariyê bistîne. Li Jobcenter û Familienkasse bê daxwazname tiştek nabe.", "Meaşê min têra jiyanê nake."]
+    tueren3: ["Tîrmeh! Qesra Cemedê êdî tune ye. Daîre niha li dondirmefiroşê Romano kar dike. Têkevin hundir.", "12 meh sîgorta: Arbeitslosengeld nîvê wê demê. Tenê kirê bilind e: Wohngeld. Her guhertinê yekser ragihînin.", "Ez dixwazim guhertinekê ragihînim."]
+    mut: ["Li ber golê Hedwig di siyê de rûniştiye. Tevahiya rojê temaşe kir û tiştek negot. Herin cem wê.", "Alîkariya daîreyê maf e. Li bendê man pere winda dike, û hûn dikarin kesekî bi xwe re bînin.", "Ji kerema xwe hûn dikarin bi min re werin randevûyê?"]

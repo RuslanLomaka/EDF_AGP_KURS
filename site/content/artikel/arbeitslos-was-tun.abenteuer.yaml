@@ -1,0 +1,535 @@
+# The game "Bis Tauwetter" in the lesson arbeitslos-was-tun (```abenteuer block): snow people in the mountains lose their seasonal jobs in the thaw.
+# Main kind of play: "art: schalter" (assets/abenteuer-schalter.js): three doors and a queue; which office helps, and then when, how, with what?
+# The place and all people are invented. Translations of auftrag, merke and satz are in arbeitslos-was-tun.sprachen.yaml under the same scene ids.
+titel: "Bis Tauwetter"
+einleitung: "Hoch in den Bergen liegt Kaltenbrunn. Hier arbeiten Schneemänner und Schneefrauen: auf dem Parkplatz, in der Skischule, vor dem Hotel. In ihren Verträgen steht: „befristet bis Tauwetter“. Und jetzt tropft es vom Dach. Im Eispalast wird die Schlange jeden Tag länger. Dort gibt es drei Türen, und niemand weiß, welche die richtige ist. Sie sitzen heute zum ersten Mal am Empfang."
+ende:
+  titel: "Der erste neue Schnee"
+  ort: "in Kaltenbrunn"
+  alle: "Sie haben alle Geheimnisse gefunden. Pinguin Pia verbeugt sich so tief, dass sie umfällt. Das war Absicht, sagt sie."
+  spaeter: "Im nächsten Winter …"
+  epilog:
+    - {szene: tueren1, gut: "Berit steht wieder vor dem Hotel. Sie hat jetzt einen Vertrag ohne Enddatum und einen zweiten Hut.", sonst: "Berit hat ihr Geld bekommen, aber erst nach drei Türen und einem Aufzug. Sie steht wieder vor dem Hotel und erzählt es allen Gästen."}
+    - {szene: plan, gut: "Waleria arbeitet in einer Eisfabrik. Ihre Mappe mit den Papieren liegt im Kühlschrank, ordentlich nach Datum.", sonst: "Waleria hat eine neue Stelle in einer Eisfabrik. Ihren Bescheid sucht sie noch. Er liegt wahrscheinlich unter dem Erdbeereis."}
+    - {szene: tueren3, gut: "Romano hat an seine Eisdiele ein Schild gehängt: „Hier erklärt man Ihnen jedes Amt.“ Darunter: „Mit Sahne 50 Cent mehr.“", sonst: "In Romanos Eisdiele hängt jetzt ein Plan mit allen Ämtern. Er ist noch nicht ganz richtig, aber er schmeckt nach Vanille."}
+    - {szene: mut, gut: "Hedwig ist 81 Winter alt geworden. Sie gibt jetzt selbst Kurse: „Zum Amt ohne Angst.“ Es gibt Tee. Kalten.", sonst: "Hedwig war am Ende doch beim Amt. Pia hat sie begleitet. Jetzt geht Hedwig jede Woche hin, nur zum Plaudern."}
+    - {aufgaben: 3, gut: "Und Sie, {vorname}? Vor dem Eispalast steht ein neuer kleiner Schneemann. Er trägt Ihr Namensschild und zeigt auf die richtige Tür."}
+stufen:
+  - {ab: 0, name: "Erster Schnee", text: "Sie haben allen zugehört. Die drei Türen schauen Sie sich am besten noch einmal an."}
+  - {ab: 7, name: "Wegweiser", text: "Die meisten Leute sind dank Ihnen schnell am richtigen Ort."}
+  - {ab: 12, name: "Herz vom Empfang", text: "Agentur, Jobcenter, Fristen: Sie kennen sich wirklich gut aus."}
+  - {ab: 17, name: "Chefin oder Chef der drei Türen", text: "Besser geht es nicht. Sogar die Türen gehen von allein auf, wenn Sie kommen."}
+helden:
+  - {name: "Amira Haddad", vorname: "Amira", anrede: "Frau Haddad", aussehen: {haut: "#d9a06f", haar: "#1e3a8a", frisur: tuch, hemd: "#b91c1c", hose: "#334155"}}
+  - {name: "Piotr Wysocki", vorname: "Piotr", anrede: "Herr Wysocki", aussehen: {haut: "#f3cdb4", haar: "#b9854a", frisur: kurz, bart: true, hemd: "#15803d", hose: "#1f2937", hut: zipfel, hutfarbe: "#15803d"}}
+  - {name: "Grace Mensah", vorname: "Grace", anrede: "Frau Mensah", aussehen: {haut: "#6b4327", haar: "#17131c", frisur: dutt, hemd: "#d97706", hose: "#3e4354"}}
+  - {name: "Lars Petersen", vorname: "Lars", anrede: "Herr Petersen", aussehen: {haut: "#f6d5bb", haar: "#e0b552", frisur: locken, brille: true, hemd: "#7c3aed", hose: "#1e293b"}}
+team:
+  berit: {name: "Berit Frost", rolle: "Schneefrau vor dem Hotel", aussehen: {wesen: schneemann, farbe: "#d92d20"}}
+  ignaz: {name: "Ignaz Zapfen", rolle: "Schneemann im Garten", aussehen: {wesen: schneemann, farbe: "#15803d"}}
+  yuki: {name: "Yuki Schneider", rolle: "Schneefrau am Skilift", aussehen: {wesen: schneemann, farbe: "#7c3aed"}}
+  kemal: {name: "Kemal Kühl", rolle: "Schneemann auf der Piste", aussehen: {wesen: schneemann, farbe: "#2563eb"}}
+  milena: {name: "Milena Graupel", rolle: "Mutter von einer kleinen Flocke", aussehen: {wesen: schneemann, farbe: "#ec4899"}}
+  valentina: {name: "Valentina Moroder", rolle: "Skilehrerin", aussehen: {haut: "#eec39a", haar: "#4a2c1d", frisur: lang, hemd: "#d92d20", hose: "#1f2937", hut: zipfel, hutfarbe: "#ffffff"}}
+  bjoern: {name: "Björn", rolle: "Yeti, trägt Koffer", aussehen: {wesen: yeti}}
+  hubert: {name: "Hubert Reif", rolle: "Schneemann an der Kasse", aussehen: {wesen: schneemann, farbe: "#d97706"}}
+  tesfay: {name: "Tesfay Girmay", rolle: "fährt das Pistenfahrzeug", aussehen: {haut: "#7a4a2e", haar: "#17131c", frisur: kurz, hemd: "#0f766e", hose: "#334155"}}
+  flora: {name: "Flora Firn", rolle: "Schneefrau in der Skischule", aussehen: {wesen: schneemann, farbe: "#facc15"}}
+  gustav: {name: "Gustav Eisele", rolle: "Schneemann und Nachtwächter", aussehen: {wesen: schneemann, farbe: "#0f766e"}}
+  noura: {name: "Noura Saleh", rolle: "Köchin in der Hütte", aussehen: {haut: "#c98f5f", haar: "#241a20", frisur: lang, hemd: "#ffffff", hose: "#3e4354", hut: koch}}
+orte:
+  platz:
+    titel: "Der Platz vor dem Eispalast"
+    wann: "Montag, 1. März, 8:00 Uhr"
+    jahreszeit: winter
+    start: [9, 9]
+    farben: {fassade: "#8fc6e0"}
+    karte:
+      - "AXXXXXXXXXXXXXXXXXXA"
+      - "AEfEEfEEEddEEEfEEfEA"
+      - "gggggggggggggggggggg"
+      - "gggggggg.pp.gggggggg"
+      - "gAgggLggpppggLggmgAg"
+      - "ggggggggpppggggggggg"
+      - "gg^gggggpppggggggigg"
+      - "pppppppppppppppppppp"
+      - "ggggggggpppggggggggg"
+      - "gAgggmggpppggOggggAg"
+      - "zzzzzzzzpppzzzzzzzzz"
+  halle:
+    titel: "Die Halle mit den drei Türen"
+    wann: "Mittwoch, 10. März, 9:00 Uhr"
+    start: [9, 9]
+    farben: {mauer: "#5b93b5", wand: "#cdeaf6", boden: "#e4f3fa"}
+    karte:
+      - "####################"
+      - "#WFWWUWWFWWWWNWWFWW#"
+      - "#,,,,,,,,,,,,,,,,,,#"
+      - "#V,,,,,,tttt,,,,,P,#"
+      - "#,,,,,,,,,,,,,,,,,,#"
+      - "#,ii,,,,,,,,,,,ii,,#"
+      - "#,,,,,,,,,,,,,,,,,,#"
+      - "#,ii,,,,,,,,,,,ii,,#"
+      - "#P,,,,,,,,,,,,,,,YY#"
+      - "#,,,,,,,,,,,,,,,,,,#"
+      - "#########D##########"
+  kuehlhaus:
+    titel: "Das Kühlhaus"
+    wann: "Freitag, 9. April, 7:30 Uhr"
+    start: [3, 9]
+    farben: {mauer: "#3e5a78", wand: "#a9c9dd", boden: "#d5e3ec"}
+    karte:
+      - "##################"
+      - "#WWFWWWxWWWFWWUWW#"
+      - "#,,,,,,,,,,,,,,,,#"
+      - "#,RRR,,,,,,,RRR,,#"
+      - "#,,,,,,,,,,,,,,,,#"
+      - "#,,,,,,,,,,,,,,,,#"
+      - "#,OO,,,,tt,,,,OO,#"
+      - "#,,,,,,,,,,,,,,,,#"
+      - "#q,,,,,,,,,,,,,,q#"
+      - "#,,,,,,,,,,,,,,,,#"
+      - "###D##############"
+  tau:
+    titel: "Der Platz im Tauwetter"
+    wann: "Donnerstag, 20. Mai, 8:30 Uhr"
+    jahreszeit: fruehling
+    wetter: regen
+    start: [9, 9]
+    farben: {fassade: "#a9d3e4"}
+    karte:
+      - "AXXXXXXXXXXXXXXXXXXA"
+      - "AEfEEfEEEddEEEfEEfEA"
+      - "ggggggggpppggggggggg"
+      - "g~~~ggggpppgggggg~~g"
+      - "g~~~gLggpppggLggg~~g"
+      - "ggggggggpppggggggggg"
+      - "pppppppppppppppppppp"
+      - "gggiigggpppgggiigggg"
+      - "gg~~ggggpppggggggggg"
+      - "gA~~ggggpppgg~~gggAg"
+      - "zzzzzzzzpppzzzzzzzzz"
+    tiere:
+      - {art: ente, von: [4, 5], bis: [7, 5]}
+  eisdiele:
+    titel: "Romanos Eisdiele"
+    wann: "Donnerstag, 1. Juli, 15:00 Uhr"
+    jahreszeit: sommer
+    start: [9, 9]
+    farben: {fassade: "#ffe3a8", dach: "#f0788c"}
+    karte:
+      - "AXXXXXXXXXXXXXXXXXXA"
+      - "AEfEEfEEEddEEEfEEfEA"
+      - "gggggggggppggggggggg"
+      - "ggøgggøggppggøgggøgg"
+      - "gggggggggppggggggggg"
+      - "gΦgggggggppggggggΦgg"
+      - "pppppppppppppppppppp"
+      - "ggggggggggggggggiigg"
+      - "gg~~~gggggggøggggggg"
+      - "gA~~~ggggppgggggggAg"
+      - "jjjjjjjjjppjjjjjjjjj"
+    tiere:
+      - {art: hund, von: [12, 7], bis: [15, 7]}
+personen:
+  - id: ottokar
+    name: "Ottokar Flock"
+    rolle: "Schneemann auf dem Parkplatz"
+    ort: platz
+    steht: [12, 5]
+    treff: [11, 5]
+    blick: links
+    nebenbei: ["„Ich winke den Autos“, sagt Ottokar. „Mein linker Arm ist ein Ast. Im Frühling bekommt er Blätter. Das ist mir ein bisschen peinlich.“", "„Der Eiszapfen über der Tür heißt Kurt“, sagt Ottokar. „Er hängt hier auch nur befristet.“", "„Ein Hund hat mich heute sehr lange angesehen“, sagt Ottokar. „Ich habe nichts gesagt. Er auch nicht.“"]
+    aussehen: {wesen: schneemann, farbe: "#2563eb"}
+  - id: waltraud
+    name: "Waltraud Huber"
+    rolle: "Wirtin vom Hotel"
+    ort: platz
+    steht: [4, 5]
+    treff: [5, 5]
+    blick: rechts
+    nebenbei: "„Berit ist meine beste Mitarbeiterin“, sagt Waltraud. „Sie ist immer pünktlich. Sie steht ja schon da.“"
+    aussehen: {haut: "#f1c9ae", haar: "#d4d4d8", frisur: dutt, hemd: "#9d174d", hose: "#3f3f46"}
+  - id: pia
+    name: "Pia"
+    rolle: "Pinguin, gibt die Nummern aus"
+    ort: halle
+    steht: [9, 4]
+    treff: [9, 5]
+    blick: unten
+    nebenbei: ["„Ich habe die Nummern 1 bis 400“, sagt Pia. „Die 13 behalte ich. Sie ist meine Lieblingszahl.“", "„Am Südpol gab es nur eine Tür“, sagt Pia. „Und die war aus Wind.“"]
+    aussehen: {wesen: pinguin}
+  - id: berit
+    name: "Berit Frost"
+    rolle: "Schneefrau vor dem Hotel"
+    ort: halle
+    steht: [14, 6]
+    treff: [13, 6]
+    blick: links
+    nebenbei: "„Gäste machen gern Fotos mit mir“, sagt Berit. „Ich habe auf allen dasselbe Gesicht. Das nennt man Profi.“"
+    aussehen: {wesen: schneemann, farbe: "#d92d20"}
+  - id: jasper
+    name: "Jasper Oduya"
+    rolle: "Techniker im Kühlhaus"
+    ort: kuehlhaus
+    steht: [7, 2]
+    treff: [7, 3]
+    blick: unten
+    nebenbei: "„Hier drin sind minus zwölf Grad“, sagt Jasper. „Meine Brille ist seit Dezember beschlagen. Ich arbeite nach Gehör.“"
+    aussehen: {haut: "#7a4a2e", haar: "#17131c", frisur: kurz, brille: true, hemd: "#f97316", hose: "#1f2937", hut: zipfel, hutfarbe: "#1d4ed8"}
+  - id: waleria
+    name: "Waleria Eismann"
+    rolle: "Schneefrau an der Eisbar"
+    ort: kuehlhaus
+    steht: [12, 5]
+    treff: [11, 5]
+    blick: links
+    nebenbei: "„An der Eisbar war alles aus Eis“, sagt Waleria. „Die Stühle, die Gläser, das Lächeln vom Chef.“"
+    aussehen: {wesen: schneemann, farbe: "#db2777"}
+  - id: rudi
+    name: "Rudi Rodel"
+    rolle: "Schneemann, verleiht Schlitten"
+    ort: tau
+    steht: [13, 5]
+    treff: [12, 5]
+    blick: links
+    nebenbei: "„Hatschi!“, macht Rudi. Seine Nase fliegt drei Meter weit. „Gesundheit“, sagt eine Ente."
+    aussehen: {wesen: schneemann, farbe: "#15803d"}
+  - id: ljiljana
+    name: "Ljiljana Kovač"
+    rolle: "Chefin vom Empfang"
+    ort: tau
+    steht: [6, 7]
+    treff: [7, 7]
+    blick: rechts
+    nebenbei: "„Im Eispalast tropft es auf die Akten“, sagt Frau Kovač. „Also arbeiten wir heute im Regen. Da sind die Tropfen wenigstens ehrlich.“"
+    aussehen: {haut: "#f0c8a4", haar: "#7f1d1d", frisur: lang, brille: true, hemd: "#1d4ed8", hose: "#1f2937"}
+  - id: romano
+    name: "Romano Bellini"
+    rolle: "Chef der Eisdiele"
+    ort: eisdiele
+    steht: [11, 3]
+    treff: [10, 3]
+    blick: links
+    nebenbei: "„Im Winter verkaufe ich Suppe“, sagt Romano. „Auch in der Waffel. Das war keine gute Idee.“"
+    aussehen: {haut: "#e0ab7f", haar: "#3b2a22", frisur: glatze, bart: true, hemd: "#ffffff", hose: "#7f1d1d"}
+  - id: hedwig
+    name: "Hedwig Altschnee"
+    rolle: "Schneefrau, 80 Winter alt"
+    ort: eisdiele
+    steht: [5, 7]
+    treff: [6, 7]
+    blick: rechts
+    nebenbei: "„Ich wohne im Sommer in Romanos Kühltruhe“, sagt Hedwig. „Zwischen Pistazie und Zitrone. Die Nachbarn sind sehr nett.“"
+    aussehen: {wesen: schneemann, farbe: "#8b5cf6"}
+nebenaufgaben:
+  - id: nase
+    titel: "Walerias Nase"
+    von: waleria
+    bitte: "„Entschuldigung, meine Nase ist weg“, sagt Waleria. „Lang, orange, sehr gesund. Ohne sie rieche ich nicht einmal den Fisch. Das ist hier ein Nachteil und ein Vorteil.“"
+    bei: [14, 7]
+    bild: moehre
+    ding: "Eine Möhre, leicht gefroren"
+    fund: "Die Möhre liegt hinter den Paketen. Jemand hat ein Preisschild darauf geklebt: 29 Cent. Das sagen Sie Waleria lieber nicht."
+    wartet: "„Vielleicht liegt sie bei den Paketen hinten rechts“, sagt Waleria. „Ich habe dort geniest.“"
+    dank: "Waleria steckt die Nase fest und atmet tief ein. „Ah! Hering!“, sagt sie glücklich."
+  - id: eiswuerfel
+    titel: "Kühle Post für Rudi"
+    von: jasper
+    bitte: "„Rudi vom Schlittenverleih ist erkältet“, sagt Jasper. „Also, er ist zu warm. Bringen Sie ihm bitte diese Eiswürfel? Drei Stück. Für jede Kugel einen.“"
+    an: rudi
+    bild: paket
+    ding: "Drei Eiswürfel im Paket"
+    wartet: "„Rudi steht im Mai draußen auf dem Platz“, sagt Jasper. „Die Eiswürfel halten. Ich habe ihnen gut zugeredet.“"
+    dank: "Rudi legt sich einen Eiswürfel unter den Hut. „Besser als jeder Tee“, sagt er. „Und mit Tee hatte ich einmal einen Unfall.“"
+  - id: handschuh
+    titel: "Pias Handschuh"
+    von: pia
+    bitte: "„Mir fehlt ein Handschuh“, sagt Pia. „Ja, ich bin ein Pinguin. Ja, ich habe keine Finger. Es geht um den Stil.“"
+    bei: [3, 8]
+    bild: handschuh
+    ding: "Ein kleiner roter Handschuh"
+    fund: "Der Handschuh liegt neben der Pflanze. Darin steckt die Nummer 13."
+    wartet: "„Ich war heute Morgen bei der Pflanze unten links“, sagt Pia. „Wir reden manchmal.“"
+    dank: "Pia zieht den Handschuh auf den linken Flügel. „Jetzt kann ich wieder wichtig winken“, sagt sie."
+entdeckungen:
+  - {ort: platz, bei: [16, 4], name: "Der Schneemann ohne Job", text: "Dieser Schneemann arbeitet nicht hier. Er macht Urlaub. Auf seinem Schild steht: „Bitte keine Fragen zum Parkplatz.“"}
+  - {ort: platz, bei: [2, 6], name: "Der Baum mit den Lichtern", text: "Der Weihnachtsbaum steht im März noch da. „Befristet bis Tauwetter“, hängt an der Spitze."}
+  - {ort: halle, bei: [1, 3], name: "Der Getränkeautomat", text: "Es gibt nur kalten Kaffee. Die heiße Schokolade wurde nach einem schweren Unfall verboten."}
+  - {ort: halle, bei: [17, 8], name: "Der Berg aus Formularen", text: "Ganz unten liegt ein Formular von 1974. Darauf steht: „Wird schnell bearbeitet.“"}
+  - {ort: kuehlhaus, bei: [3, 3], name: "Das Regal mit dem Fisch", text: "Ein Hering schaut Sie an. Auf seinem Zettel steht: „Nicht arbeitslos. Nur im Lager.“"}
+  - {ort: tau, bei: [2, 3], name: "Die große Pfütze", text: "In der Pfütze schwimmt ein Zylinder. Daneben ein Schild: „Bin in der Kur. Komme im November wieder.“"}
+  - {ort: eisdiele, bei: [17, 5], name: "Die Sonnenblume", text: "Die Sonnenblume dreht sich nicht zur Sonne, sondern zum Erdbeereis. Man kann sie verstehen."}
+  - {ort: eisdiele, bei: [12, 8], name: "Der Tisch im Schatten", text: "Auf dem Tisch liegt eine Karte: „Reserviert für den Winter.“ Der Winter kommt etwas später."}
+szenen:
+  - id: ankunft
+    bei: ottokar
+    uhr: "8:00"
+    auftrag: "Auf dem Parkplatz winkt Schneemann Ottokar. Er hat einen Brief in der Hand. Gehen Sie zu ihm."
+    text: "„Guten Morgen! Sind Sie neu am Empfang?“, fragt Ottokar. „Mein Vertrag geht bis zum 15. Juni. Dann ist Schluss. Heute ist der 1. März. Das ist ja noch ewig hin, oder? Muss ich jetzt schon etwas tun?“"
+    antworten:
+      - {text: "„Ja, melden Sie sich gleich heute arbeitsuchend. Spätestens drei Monate vor dem Ende, also bis Mitte März.“", punkte: 2, wirkung: "Ottokar nickt so stark, dass sein Hut herunterfällt. „Online geht das? Dann mache ich es sofort. Mein Ast kann tippen. Langsam.“"}
+      - {text: "„Ja, aber es reicht, wenn Sie sich Ende nächster Woche darum kümmern.“", punkte: 1, wirkung: "Das wäre gerade noch rechtzeitig. Ottokar macht einen Knoten in seinen Schal. „Damit ich es nicht vergesse“, sagt er. Dann fragt er, wofür der Knoten ist."}
+      - {text: "„Nein, kommen Sie einfach am 15. Juni zu uns.“", punkte: 0, wirkung: "„Wunderbar!“, sagt Ottokar. Eine Autofahrerin ruft aus dem Fenster: „Das ist viel zu spät! Das kostet Sie eine Woche Geld!“ Alle im Auto nicken. Sogar der Hund."}
+    tipp: "Das Datum steht schon im Vertrag. Wie viele Monate vorher muss man sich melden? Lesen Sie Abschnitt 2."
+    merke: "Auch bei einem befristeten Vertrag: spätestens 3 Monate vor dem Ende arbeitsuchend melden."
+    satz: "Ich möchte mich arbeitsuchend melden."
+  - id: tueren1
+    art: schalter
+    bei: pia
+    uhr: "9:00"
+    auftrag: "Im Eispalast gibt Pinguin Pia die Nummern aus. Die Halle ist schon voll. Gehen Sie zu ihr."
+    text: "„Da sind Sie ja endlich!“, sagt Pia. „Ich rufe die Nummern, Sie zeigen die Tür. Aber bitte schnell und richtig. Wer hier zu lange wartet, steht am Ende in einer Pfütze. Meistens in der eigenen.“"
+    frage: "Welche Tür ist richtig?"
+    auftakt: "Pia schlägt mit dem Flügel auf eine Glocke. Heute ist der 10. März. Die Tür 3 führt zurück zum Arbeitgeber, also zum Hotel, zum Skilift oder zur Skischule."
+    kulisse: eis
+    tueren: ["Agentur für Arbeit", "Jobcenter", "Arbeitgeber"]
+    zettel: ["Heute ist der 10. März.", "Agentur: Geld aus der Versicherung. Jobcenter: wenn das Geld nicht zum Leben reicht."]
+    kunden:
+      - wer: berit
+        sagt: "„Ich war drei Jahre beim Hotel angestellt. Ende März ist Schluss. Ich habe mich schon im Dezember arbeitsuchend gemeldet. Wohin gehe ich jetzt?“"
+        tuer: 0
+        darum: "Berit war lange versichert. Also gibt es Arbeitslosengeld, und das zahlt die Agentur für Arbeit."
+        dann:
+          frage: "Was muss Berit jetzt noch tun, damit ab dem 1. April Geld kommt?"
+          wege: ["Sich bis zum 1. April arbeitslos melden.", "Nichts, die Meldung vom Dezember reicht.", "Im Mai anrufen und Bescheid sagen."]
+          darum: "Arbeitsuchend und arbeitslos sind zwei Meldungen. Ohne die zweite gibt es kein Geld."
+      - wer: ignaz
+        sagt: "„Ich hatte noch nie eine Stelle. Ich stand nur schön im Garten. Jetzt ist mein Geld alle, und die Miete ist fällig.“"
+        tuer: 1
+        darum: "Ignaz war nie versichert und hat kein Geld zum Leben. Dafür ist das Jobcenter da."
+        dann:
+          frage: "Ignaz möchte den Antrag erst im April stellen. Was sagen Sie?"
+          wege: ["„Stellen Sie ihn heute. Dann gilt er ab dem 1. März.“", "„Im April ist gut. Das Geld für März kommt dann auch.“", "„Warten Sie, bis Sie alle Papiere haben.“"]
+          darum: "Der Antrag gilt ab dem 1. des Monats. Für die Monate davor gibt es nichts. Papiere kann man später schicken."
+      - wer: yuki
+        sagt: "„Ich arbeite noch am Skilift. Aber auf meiner Abrechnung vom Februar fehlen zehn Stunden! Wer bringt das in Ordnung?“"
+        tuer: 2
+        darum: "Yuki hat einen Job. Um eine falsche Abrechnung kümmert sich zuerst der Arbeitgeber, kein Amt."
+        dann:
+          frage: "Bald ist auch Yukis Job zu Ende. Wer schreibt ihr dann die Arbeitsbescheinigung?"
+          wege: ["Der Skilift, also ihr Arbeitgeber.", "Die Agentur für Arbeit.", "Yuki selbst, mit Foto."]
+          darum: "Der Arbeitgeber muss sie ausstellen. Er schickt sie meistens online an die Agentur."
+      - wer: kemal
+        sagt: "„Gestern hat mein Chef gesagt: In sechs Wochen ist Schluss. Zwei Jahre war ich auf der Piste. Ich bin noch ganz flüssig vor Schreck.“"
+        tuer: 0
+        darum: "Kemal muss sich bei der Agentur für Arbeit melden, obwohl er noch arbeitet."
+        dann:
+          frage: "Mit welchem Wort meldet er sich, und bis wann?"
+          wege: ["arbeitsuchend, innerhalb von 3 Tagen", "arbeitslos, innerhalb von 3 Monaten", "arbeitsuchend, am letzten Arbeitstag"]
+          darum: "Er hat es erst gestern erfahren. Dann gelten 3 Tage. Arbeitslos ist er erst in sechs Wochen."
+    fertig: "Pia hängt ein Schild an die Glocke: „Pause. Fisch.“ Alle vier sind noch aus Schnee. Das ist ein guter Vormittag."
+    tipp: "Versichert oder nicht? Mit Job oder ohne? Lesen Sie die Abschnitte 1 und 2."
+    merke: "Lange versichert: Agentur für Arbeit. Zu wenig Geld zum Leben: Jobcenter."
+    satz: "Bin ich hier bei Ihnen richtig?"
+    wirkung: ["In der Halle steht das Wasser. Pia leiht allen Gummistiefel. Schneeleute haben keine Füße, aber sie freuen sich.", "Ein paar Umwege, ein paar Tropfen. Am Ende sind alle hinter der richtigen Tür.", "„Vier Nummern, null Pfützen“, sagt Pia. „Das hatten wir zuletzt in der Eiszeit.“"]
+  - id: papiere
+    art: sammeln
+    bei: berit
+    uhr: "10:30"
+    auftrag: "Berit Frost steht rechts in der Halle und sucht ihre Papiere. Helfen Sie ihr."
+    text: "„Ich gehe nachher hinein und melde mich zum 1. April arbeitslos“, sagt Berit. „Aber mein Bauch hat heute Morgen gewackelt, und alles ist herausgefallen. Was brauche ich für die Agentur für Arbeit?“"
+    frage: "Was nimmt Berit zur Agentur für Arbeit mit? Gehen Sie zu den Dingen in der Halle."
+    wahl: "Kommt das in Berits Mappe?"
+    ja: "Einpacken"
+    nein: "Hierlassen"
+    tasche: "In der Mappe"
+    dinge:
+      - {name: "Berits Ausweis", bild: urkunde, bei: [5, 4], gut: true, text: "Ohne Ausweis geht persönlich gar nichts. Auf dem Foto sieht man eine Möhre und viel Weiß."}
+      - {name: "Der befristete Vertrag", bild: brief, bei: [13, 4], gut: true, text: "Darin steht, wann die Arbeit endet. Genau das will die Agentur wissen."}
+      - {name: "Der Lebenslauf", bild: buch, bei: [5, 8], gut: true, text: "Für das erste Gespräch ist er sehr nützlich. Unter „Hobbys“ steht: Stehen."}
+      - {name: "Das Fotoalbum vom Hotel", bild: paket, bei: [14, 8], text: "312 Fotos mit Gästen. Sehr schön, aber die Agentur braucht sie nicht."}
+      - {name: "Die Kontoauszüge vom Vermieter", bild: muenzen, bei: [17, 4], text: "Fremde Kontoauszüge gehören niemals in die Mappe. Berit gibt sie schnell zurück."}
+      - {name: "Ein Sack Ersatzkohle", bild: ball, bei: [8, 6], text: "Für neue Knöpfe. Praktisch, aber kein Dokument."}
+    tipp: "Welche Papiere braucht man für die Agentur für Arbeit? Lesen Sie die linke Spalte in Abschnitt 5."
+    merke: "Zur Agentur nehmen Sie mit: Ausweis, Vertrag oder Kündigung, Kontonummer, Lebenslauf."
+    satz: "Welche Unterlagen brauchen Sie von mir?"
+    wirkung: ["Berit geht mit Kohle und Fotoalbum hinein. Der Ausweis liegt noch auf dem Boden. Sie muss am Nachmittag wiederkommen.", "Fast alles dabei. Den Rest schickt Berit später. Das ist erlaubt.", "„So ordentlich war mein Bauch noch nie“, sagt Berit und rollt zur Tür 1."]
+  - id: kabel
+    art: verbinden
+    bei: jasper
+    uhr: "7:30"
+    auftrag: "Im Kühlhaus ist es plötzlich dunkel. Hier wohnen viele Schneeleute bis zum nächsten Winter. Techniker Jasper braucht Sie!"
+    text: "„Die Sicherung ist heraus“, ruft Jasper. „In einer Stunde haben wir hier Plusgrade! An jedem Kabel hängt ein Zettel mit einer Regel. Nur wenn die Paare stimmen, geht die Kühlung an. Fragen Sie nicht, wer das gebaut hat. Ich war jung.“"
+    frage: "Was muss man wann tun? Verbinden Sie die Kabel."
+    paare:
+      - ["arbeitsuchend melden", "3 Monate vor dem Ende"]
+      - ["arbeitslos melden", "am ersten Tag ohne Arbeit"]
+      - ["kurzfristig gekündigt", "in 3 Tagen melden"]
+      - ["Nebenjob", "vor dem Start mitteilen"]
+      - ["gegen einen Bescheid", "1 Monat für Widerspruch"]
+    fertig: "Es brummt, es blinkt, es schneit ein bisschen. Minus zwölf Grad! Hinter dem Regal klatscht jemand mit Ästen."
+    tipp: "Welche Frist gehört zu welcher Meldung? Die Tabelle steht in Abschnitt 2, der Nebenjob in Abschnitt 3, der Widerspruch in Abschnitt 6."
+    merke: "Jede Meldung hat ihre eigene Frist: 3 Monate, 3 Tage, erster Tag ohne Arbeit."
+    satz: "Bis wann muss ich das erledigen?"
+    wirkung: ["Jasper muss die Tür zum Eisschrank offen halten, mit dem ganzen Körper. Zwei Stunden lang.", "Es hat kurz geknallt, aber jetzt läuft die Kühlung. Ein Hering ist wach geworden.", "„Perfekt verbunden“, sagt Jasper. Seine Brille ist jetzt auch von innen gefroren."]
+  - id: plan
+    art: programm
+    bei: waleria
+    uhr: "9:00"
+    auftrag: "Waleria Eismann von der Eisbar hat gestern eine Kündigung bekommen. Machen Sie mit ihr einen Plan."
+    text: "„Die Eisbar schließt in fünf Wochen“, sagt Waleria. „Der Umschlag liegt hier. Ich war vier Jahre dort. Pia hilft mir, aber sie macht nur, was auf dem Zettel steht. Genau in dieser Reihenfolge. Letztes Mal war sie deshalb drei Tage in einem Fahrstuhl.“"
+    frage: "Gekündigt, noch fünf Wochen Arbeit: Was kommt zuerst, was danach?"
+    fuehrt: "der Pinguin"
+    schritte:
+      - {text: "Datum vom Brief notieren", tut: "Pia schreibt es mit dem Schnabel auf den Umschlag. Jetzt laufen die Fristen."}
+      - {text: "In 3 Tagen arbeitsuchend melden", tut: "Ein Anruf reicht. Waleria war sehr cool am Telefon.", zufrueh: "Ab wann zählen die drei Tage? Ohne Datum weiß das niemand."}
+      - {text: "Zum Gespräch bei der Agentur gehen", tut: "Waleria bekommt drei Stellenangebote. Eins ist von einer Sauna. Sie lehnt höflich ab: wichtiger Grund.", zufrueh: "Die Agentur kennt Waleria noch gar nicht. Erst muss sie sich melden."}
+      - {text: "Am ersten Tag ohne Job: arbeitslos melden", tut: "Persönlich, mit Ausweis. Ab heute gibt es Geld.", zufrueh: "Halt! In den fünf Wochen davor passiert noch etwas Wichtiges."}
+      - {text: "Den Bescheid lesen und prüfen", tut: "Name, Lohn, Dauer: alles richtig. Zwölf Monate.", zufrueh: "Welchen Bescheid? Der kommt erst, wenn Waleria arbeitslos gemeldet ist."}
+      - {text: "Neue Stelle sofort mitteilen", tut: "Eine Eisfabrik! Pia tanzt. Es sieht aus wie Ausrutschen.", zufrueh: "So schnell hat Waleria keine neue Stelle. Da fehlt noch etwas davor."}
+    fallen:
+      - {text: "Nur anrufen und arbeitslos melden", panne: "Das geht nicht am Telefon. Arbeitslos melden kann man sich nur online mit Ausweis oder persönlich."}
+      - {text: "Warten, bis sich das Amt meldet", panne: "Pia wartet. Es wird Abend. Das Amt weiß nichts von Waleria."}
+    fertig: "Pia faltet den Zettel zusammen und steckt ihn unter den Flügel. „Kein Fahrstuhl“, sagt sie zufrieden."
+    tipp: "Zuerst arbeitsuchend, dann arbeitslos, dann der Bescheid. Lesen Sie die Abschnitte 2 und 3."
+    merke: "Nach einer Kündigung: Datum notieren, in 3 Tagen arbeitsuchend melden, am ersten Tag ohne Job arbeitslos melden."
+    satz: "Ich habe gestern eine Kündigung bekommen."
+    wirkung: ["Pia sitzt wieder im Fahrstuhl. Sie schickt Grüße aus dem vierten Stock.", "Ein paarmal musste Pia umdrehen, aber der Plan stimmt jetzt.", "„Das war der beste Zettel meines Lebens“, sagt Pia. Sie hängt ihn über ihr Nest."]
+  - id: termin
+    bei: rudi
+    uhr: "8:30"
+    auftrag: "Es ist Mai, und es regnet. Rudi vom Schlittenverleih niest so laut, dass die Enten schimpfen. Gehen Sie zu ihm."
+    text: "„Hatschi! Ich habe um zehn Uhr einen Termin bei der Agentur für Arbeit“, sagt Rudi. „Aber ich habe Fieber: null Komma fünf Grad! Ich glaube, ich lege mich einfach hin. Die merken das bestimmt nicht.“"
+    antworten:
+      - {text: "„Rufen Sie jetzt an, sagen Sie ab und schicken Sie eine Bescheinigung vom Arzt.“", punkte: 2, wirkung: "Rudi ruft sofort an. „Gute Besserung“, sagt die Frau von der Agentur. „Neuer Termin nächste Woche. Bleiben Sie kalt!“"}
+      - {text: "„Gehen Sie schlafen und erklären Sie es beim nächsten Mal.“", punkte: 1, wirkung: "Rudi erklärt es eine Woche später, mit vielen Briefen dazwischen. Es geht gut aus, weil er die Bescheinigung vom Arzt noch findet. Im Schal."}
+      - {text: "„Ach, ein Termin ist doch nicht so wichtig.“", punkte: 0, wirkung: "Drei Tage später kommt ein Brief: eine Woche Sperrzeit. Rudi liest ihn und wird auf der linken Seite ganz weich."}
+    tipp: "Ein Termin beim Amt ist Pflicht. Was tut man, wenn man krank ist? Lesen Sie Abschnitt 6."
+    merke: "Krank am Tag vom Termin? Vorher anrufen und die Bescheinigung schicken."
+    satz: "Ich bin krank und muss den Termin leider absagen."
+  - id: tueren2
+    art: schalter
+    bei: ljiljana
+    uhr: "10:00"
+    auftrag: "Im Eispalast tropft es durch das Dach. Frau Kovač hat die drei Türen nach draußen gestellt. Gehen Sie zu ihr."
+    text: "„Die Türen stehen, die Wände fehlen“, sagt Ljiljana Kovač. „Macht nichts. Heute kommen die schweren Fälle. Und Tür 3 ist neu: die Familienkasse. Sie hat selbst gefragt, ob sie mitmachen darf.“"
+    frage: "Welche Tür ist richtig?"
+    auftakt: "Pia hält einen Regenschirm über die Glocke. Lesen Sie genau: Manche Leute haben einen Job und brauchen trotzdem Hilfe."
+    kulisse: tau
+    tueren: ["Agentur für Arbeit", "Jobcenter", "Familienkasse"]
+    zettel: ["Heute ist der 20. Mai.", "Die Familienkasse kümmert sich um Kindergeld und Kinderzuschlag.", "Auch wer arbeitet, kann Hilfe bekommen."]
+    kunden:
+      - wer: ignaz
+        sagt: "„Ich habe jetzt einen Job an der Skischule! Zwölf Stunden in der Woche. Aber der Lohn reicht nicht einmal für die halbe Miete.“"
+        tuer: 1
+        darum: "Auch wer arbeitet, kann Grundsicherungsgeld dazu bekommen, wenn der Lohn nicht zum Leben reicht."
+        dann:
+          frage: "Was braucht das Jobcenter, damit es rechnen kann?"
+          wege: ["Lohnabrechnungen, Kontoauszüge und den Mietvertrag.", "Ein Zeugnis von der Skischule.", "Nur den Ausweis, den Rest sieht das Amt selbst."]
+          darum: "Das Jobcenter muss wissen, was hereinkommt und was die Wohnung kostet."
+      - wer: milena
+        sagt: "„Ich arbeite, mein Mann arbeitet. Für uns zwei reicht es gut. Aber mit unserer kleinen Flocke wird es am Ende vom Monat knapp.“"
+        tuer: 2
+        darum: "Der Lohn reicht für die Eltern, nur für das Kind wird es knapp. Dafür gibt es den Kinderzuschlag von der Familienkasse."
+        dann:
+          frage: "Die Flocke kommt in die Schule. Was können Familien mit Kinderzuschlag noch beantragen?"
+          wege: ["Geld für Schulausflüge und Mittagessen.", "Eine Woche Sperrzeit.", "Arbeitslosengeld für das Kind."]
+          darum: "Das heißt Bildung und Teilhabe."
+      - wer: valentina
+        sagt: "„Ich bekomme Arbeitslosengeld. Jetzt könnte ich im Sportgeschäft aushelfen, zehn Stunden in der Woche. Wem sage ich das?“"
+        tuer: 0
+        darum: "Wer Arbeitslosengeld bekommt, meldet alles bei der Agentur für Arbeit."
+        dann:
+          frage: "Wann muss Valentina den Nebenjob melden?"
+          wege: ["Bevor sie anfängt.", "Nach dem ersten Lohn.", "Gar nicht, zehn Stunden sind erlaubt."]
+          darum: "Weniger als 15 Stunden sind erlaubt. Aber die Agentur muss es vorher wissen."
+      - wer: hubert
+        sagt: "„Mein Arbeitslosengeld ist in zwei Wochen zu Ende. Eine Stelle habe ich nicht, und auf dem Konto sind noch 80 Euro.“"
+        tuer: 1
+        darum: "Wenn das Arbeitslosengeld zu Ende ist und das Geld fehlt, hilft das Jobcenter."
+        dann:
+          frage: "Hubert fragt: „Das Jobcenter bekommt doch automatisch Bescheid?“"
+          wege: ["„Nein. Stellen Sie selbst einen Antrag.“", "„Ja, die zwei Ämter regeln das.“", "„Ja, aber es dauert ein Jahr.“"]
+          darum: "Nichts geht automatisch. Ohne Antrag gibt es kein Geld."
+      - wer: bjoern
+        sagt: "Der Yeti flüstert: „Ich habe gestern selbst gekündigt. Alle wollten Selfies! Ich war vier Jahre angestellt.“"
+        tuer: 0
+        darum: "Björn war lange versichert. Zuständig ist die Agentur für Arbeit, auch wenn er selbst gekündigt hat."
+        dann:
+          frage: "Womit muss Björn rechnen?"
+          wege: ["Mit bis zu 12 Wochen Sperrzeit.", "Mit einer Strafe von 563 Euro.", "Mit nichts, kündigen darf jeder."]
+          darum: "Kündigen darf jeder. Aber ohne wichtigen Grund gibt es oft 12 Wochen kein Arbeitslosengeld."
+    fertig: "Der Regen hört auf. Frau Kovač gießt das Wasser aus Tür 2. Eine Ente wohnt jetzt in Tür 3."
+    tipp: "Wem reicht das Geld nicht zum Leben, und wem reicht es nur für das Kind nicht? Lesen Sie die Abschnitte 4 und 7."
+    merke: "Auch mit Job kann man Hilfe bekommen. Beim Jobcenter und bei der Familienkasse geht nichts ohne Antrag."
+    satz: "Mein Lohn reicht nicht zum Leben."
+    wirkung: ["Frau Kovač verteilt Eimer. „Für die Gefühle“, sagt sie, „und für alles andere, was hier fließt.“", "Zwei Leute standen kurz vor der falschen Tür. Die Ente hat sie zurückgeschickt.", "„Fünf schwere Fälle, und Sie schwitzen nicht einmal“, sagt Frau Kovač. „Beneidenswert.“"]
+  - id: tueren3
+    art: schalter
+    bei: romano
+    uhr: "15:00"
+    auftrag: "Juli! Den Eispalast gibt es nicht mehr. Das Amt arbeitet jetzt in Romanos Eisdiele. Gehen Sie hinein."
+    text: "„Willkommen!“, ruft Romano Bellini. „Ihre Kundschaft sitzt in meiner Kühltruhe, zwischen Vanille und Mango. Pia ruft die Nummern. Und Tür 3 ist heute die Stadt: Dort gibt es Wohngeld. Bitte beeilen Sie sich. Die Truhe ist offen!“"
+    frage: "Welche Tür ist richtig?"
+    auftakt: "Das sind die schwersten Fälle vom ganzen Jahr. Pia trägt eine Sonnenbrille. Los!"
+    kulisse: sommer
+    tueren: ["Agentur für Arbeit", "Jobcenter", "Wohngeldstelle der Stadt"]
+    zettel: ["Heute ist der 1. Juli.", "Arbeitslosengeld: 12 Monate Versicherung in den letzten 30 Monaten.", "Wohngeld hilft bei der Miete, wenn es für das Leben sonst reicht."]
+    kunden:
+      - wer: flora
+        sagt: "„Ich war in meinem ganzen Leben nur vier Monate angestellt. Letzte Woche war Schluss. Ich habe keine Ersparnisse.“"
+        tuer: 1
+        darum: "Vier Monate Versicherung sind zu wenig für Arbeitslosengeld. Flora geht zum Jobcenter."
+        dann:
+          frage: "Flora wohnt mit ihrem Freund zusammen. Sie wirtschaften zusammen. Was zählt mit?"
+          wege: ["Auch das Einkommen vom Freund.", "Nur Floras Einkommen.", "Auch das Einkommen der Nachbarn."]
+          darum: "Die zwei sind eine Bedarfsgemeinschaft. Das Jobcenter schaut auf das Geld von beiden."
+      - wer: tesfay
+        sagt: "„Ich arbeite Vollzeit. Für Essen und Kleidung reicht es. Aber meine Miete ist gerade um 120 Euro gestiegen!“"
+        tuer: 2
+        darum: "Tesfay kommt zurecht, nur die Miete ist zu hoch. Dafür gibt es Wohngeld."
+        dann:
+          frage: "Ab wann soll Tesfay den Antrag stellen?"
+          wege: ["Am besten sofort.", "Am Ende vom Jahr, mit allen Mieten.", "Wenn der Vermieter kündigt."]
+          darum: "Auch Wohngeld gibt es nur auf Antrag. Wer wartet, verliert Geld."
+      - wer: gustav
+        sagt: "„Ich war 16 Monate angestellt, als Nachtwächter. Gestern war mein letzter Tag. Ich bin 29 Winter alt.“"
+        tuer: 0
+        darum: "16 Monate Versicherung reichen. Gustav bekommt Arbeitslosengeld."
+        dann:
+          frage: "Wie lange bekommt er es?"
+          wege: ["8 Monate", "16 Monate", "2 Monate"]
+          darum: "Es ist die Hälfte: 16 Monate versichert, 8 Monate Geld."
+      - wer: noura
+        sagt: "„Ich bekomme seit August Grundsicherungsgeld. Auf dem Bescheid steht: bis 31. Juli. Was mache ich im August?“"
+        tuer: 1
+        darum: "Der Bescheid gilt meistens 12 Monate. Für die Zeit danach ist wieder das Jobcenter zuständig."
+        dann:
+          frage: "Was braucht Noura jetzt?"
+          wege: ["Einen Weiterbewilligungsantrag, noch im Juli.", "Nichts, das Geld läuft weiter.", "Eine neue Kündigung."]
+          darum: "Ohne neuen Antrag hört das Geld am 31. Juli auf."
+      - wer: yuki
+        sagt: "„Ich bekomme Arbeitslosengeld und ziehe am Samstag um. In einen größeren Kühlschrank! Die Post schickt mir alles nach.“"
+        tuer: 0
+        darum: "Yuki bekommt Arbeitslosengeld. Den Umzug meldet sie bei der Agentur für Arbeit."
+        dann:
+          frage: "Reicht der Nachsendeauftrag bei der Post?"
+          wege: ["Nein, sie muss die neue Adresse selbst mitteilen.", "Ja, das Amt merkt es dann.", "Ja, aber nur im Sommer."]
+          darum: "Jede Änderung muss man dem Amt selbst und sofort sagen."
+      - wer: berit
+        sagt: "„Ich bekomme Arbeitslosengeld. Meine Schwester in Norwegen hat noch Schnee! Ich möchte zwei Wochen zu ihr.“"
+        tuer: 0
+        darum: "Auch eine Reise klärt man mit der Agentur für Arbeit."
+        dann:
+          frage: "Was macht Berit zuerst?"
+          wege: ["Fragen und auf das Ja warten.", "Fahren und eine Karte schreiben.", "Fahren, zwei Wochen merkt niemand."]
+          darum: "Ohne Zustimmung gibt es für diese Zeit kein Geld."
+    fertig: "Romano schließt die Kühltruhe. Alle sitzen wieder fest zwischen den Sorten. Gustav hat ein bisschen Mango am Hut."
+    tipp: "Wie lange versichert? Wofür fehlt das Geld: für alles oder nur für die Miete? Lesen Sie die Abschnitte 3, 4, 6 und 7."
+    merke: "12 Monate versichert: Arbeitslosengeld, halb so lange. Nur die Miete zu hoch: Wohngeld. Jede Änderung sofort melden."
+    satz: "Ich möchte eine Änderung mitteilen."
+    wirkung: ["Die Kundschaft ist jetzt zum Teil Vanillesoße. Romano sagt, das wird wieder. Er hat Erfahrung.", "Nicht schlecht! Nur Flora hat eine kleine Delle und riecht nach Zitrone.", "Romano küsst seine Fingerspitzen. „Perfetto! Sechs Fälle, und keiner ist geschmolzen!“"]
+  - id: mut
+    bei: hedwig
+    uhr: "18:00"
+    auftrag: "Am Teich sitzt Hedwig im Schatten. Sie hat den ganzen Tag zugesehen und nichts gesagt. Gehen Sie zu ihr."
+    text: "„Achtzig Winter habe ich auf mich selbst aufgepasst“, sagt Hedwig leise. „Jetzt reicht mein Geld nicht mehr. Meine Enkelin ist auch ohne Arbeit, und wir gehen beide nicht zum Amt. Wir schämen uns. Das ist doch wie Betteln, oder?“"
+    antworten:
+      - {text: "„Nein. Das ist Ihr Recht, dafür gibt es diese Ämter. Ich gehe beim ersten Mal gern mit.“", punkte: 2, wirkung: "Hedwig schaut lange auf den Teich. „Ein Recht“, sagt sie. „Das klingt besser.“ Dann steht sie auf und ruft ihre Enkelin an."}
+      - {text: "„Alle anderen machen das doch auch.“", punkte: 1, wirkung: "„Alle anderen springen auch in den Teich“, sagt Hedwig. Aber sie lächelt ein bisschen und nimmt Ihren Zettel mit der Adresse."}
+      - {text: "„Vielleicht wartet Ihre Enkelin noch ein paar Monate. Es wird schon etwas kommen.“", punkte: 0, wirkung: "„Das sage ich seit Ostern“, sagt Hedwig. Pia schüttelt den Kopf: Jeder Monat ohne Antrag ist ein Monat ohne Geld."}
+    tipp: "Hilfe vom Amt ist ein Recht. Und für die Monate vor dem Antrag gibt es kein Geld. Lesen Sie Abschnitt 4."
+    merke: "Hilfe vom Amt ist ein Recht. Warten kostet Geld, und man darf eine Person mitbringen."
+    satz: "Können Sie mich bitte zum Termin begleiten?"
+    weiter: ende

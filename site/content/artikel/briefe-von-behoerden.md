@@ -230,7 +230,7 @@ Am Betreff sehen Sie meistens schon, was für ein Brief es ist:
 | **Bußgeld­bescheid** | Strafe, zum Beispiel für zu schnelles Fahren. | Bezahlen oder in **zwei Wochen** Einspruch. |
 | **Mahn­bescheid** vom Gericht | Eine Firma sagt: Sie schulden uns Geld. | Sofort lesen! **Zwei Wochen** Zeit. |
 
-**Ein Termin beim Jobcenter oder bei der Agentur für Arbeit** ist Pflicht. Sie sind krank, oder Ihr Kind ist krank? Dann rufen Sie **vor** dem Termin an und schicken einen Nachweis. Wer Grundsicherungsgeld bekommt und ohne wichtigen Grund **mehr als einmal** fehlt, bekommt einen Monat lang 30 Prozent weniger Regelbedarf.
+**Ein Termin beim Jobcenter oder bei der Agentur für Arbeit** ist Pflicht. Sie sind krank, oder Ihr Kind ist krank? Dann rufen Sie **vor** dem Termin an und schicken einen Nachweis. Wer Grundsicherungsgeld bekommt und ohne wichtigen Grund **mehr als einmal** fehlt, bekommt einen Monat lang 30 Prozent weniger Regelbedarf. Welches Amt wofür da ist, steht in der Lektion [Arbeitslos: Agentur für Arbeit und Jobcenter](/artikel/arbeitslos-was-tun/).
 
 ### Der gelbe Umschlag {#gelb}
 

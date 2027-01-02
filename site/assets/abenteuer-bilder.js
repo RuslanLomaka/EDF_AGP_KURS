@@ -27,7 +27,7 @@
     .toString(16).padStart(2, '0')).join('');
 
   const figurenLager = new Map();
-  // ---- creatures and hats of the fairy tale: aussehen may hold wesen (drache, geist, irrlicht, roboter, yeti, papagei, schnecke, ameise, grille, wespe, marienkaefer, muecke, krake, hai, krabbe, storch, eule, besen, kannengeist, zwerg, maulwurf, hase, gans, rechner, fledermaus, monster with farbe), hut (narr = jester's cap with bells, helm, spitz, zipfel, krone, kapitaen, cowboy, pharao, koch), troll
+  // ---- creatures and hats of the fairy tale: aussehen may hold wesen (drache, geist, irrlicht, roboter, yeti, papagei, schnecke, ameise, grille, wespe, marienkaefer, muecke, krake, hai, krabbe, storch, eule, besen, kannengeist, zwerg, maulwurf, hase, gans, rechner, fledermaus, monster with farbe, schneemann with farbe = scarf, pinguin), hut (narr = jester's cap with bells, helm, spitz, zipfel, krone, kapitaen, cowboy, pharao, koch), troll
   /** Filled ellipse with hard pixel edges. */
   const oval = (g, cx, cy, rx, ry, f) => { g.fillStyle = f; for (let y = Math.ceil(cy - ry); y <= cy + ry; y++) { const b = rx * Math.sqrt(Math.max(0, 1 - ((y - cy) / ry) ** 2)); g.fillRect(Math.round(cx - b), y, Math.max(1, Math.round(2 * b)), 1); } };
   const WESEN = {
@@ -228,6 +228,18 @@
       [[4, 19], [8, 21], [22, 21], [26, 19]].forEach(([x, y]) => p(x, y, 3, 25 - y, d)); oval(g, 16, 16, 11, 6.5, f); p(8, 12, 5, 1, '#ff9a7f'); p(12, 5, 1, 6, d); p(20, 5, 1, 6, d);
       p(10, 2, 5, 5, '#ffffff'); p(18, 2, 5, 5, '#ffffff'); p(11, 4, 2, 2, DUNKEL); p(19, 4, 2, 2, DUNKEL); p(13, 15, 8, 1, '#5a1a10'); p(13, 19, 3, 3, DUNKEL); p(18, 19, 3, 3, DUNKEL); p(16, 20, 2, 1, '#ffffff');
       p(27, 11, 3, 5, d); p(27, 5, 6, 6, f); p(29, 5, 2, 3, '#7a2415'); p(3, 11, 3, 5, d); p(1, 8, 6, 4, f); p(0, 6, 10, 2, '#c9d0da'); p(2, 2, 5, 4, '#ffffff'); p(3, 0, 1, 2, '#c9d5e0'); p(5, 0, 1, 2, '#c9d5e0');
+    }],
+    // a snowman with a hat, carrot and a scarf in any colour, 24 × 34
+    schneemann: [24, 34, (g, p, _, f = '#d92d20') => {
+      oval(g, 12, 26, 9.5, 7.5, '#ffffff'); oval(g, 12, 17, 7, 6, '#ffffff'); oval(g, 12, 10, 5.5, 5, '#ffffff'); p(5, 30, 14, 2, '#cfe0ec'); p(6, 20, 12, 1, '#dbe8f1');
+      p(1, 13, 5, 1, '#7a5230'); p(1, 11, 1, 3, '#7a5230'); p(18, 13, 5, 1, '#7a5230'); p(22, 11, 1, 3, '#7a5230');  // arms
+      p(6, 5, 12, 2, '#2b2f3d'); p(8, 0, 8, 5, '#2b2f3d'); p(8, 4, 8, 1, f); p(9, 8, 2, 2, DUNKEL); p(14, 8, 2, 2, DUNKEL); p(12, 10, 2, 2, '#f97316'); p(13, 11, 4, 1, '#f97316');
+      p(7, 13, 10, 2, f); p(14, 15, 3, 5, f); p(14, 19, 3, 1, '#ffffff'); p(11, 18, 2, 2, DUNKEL); p(11, 23, 2, 2, DUNKEL); p(11, 27, 2, 2, DUNKEL);
+    }],
+    // a penguin with a bow tie, 20 × 26
+    pinguin: [20, 26, (g, p) => {
+      oval(g, 10, 15, 7.5, 9, '#232a3d'); oval(g, 10, 7, 5.5, 5.5, '#232a3d'); oval(g, 10, 17, 5, 7, '#ffffff'); p(6, 6, 3, 4, '#ffffff'); p(11, 6, 3, 4, '#ffffff'); p(7, 7, 1, 2, DUNKEL); p(12, 7, 1, 2, DUNKEL);
+      p(8, 9, 4, 2, '#f59e0b'); p(9, 11, 2, 1, '#d97706'); p(1, 12, 2, 8, '#232a3d'); p(17, 12, 2, 8, '#232a3d'); p(7, 13, 2, 2, '#d92d20'); p(11, 13, 2, 2, '#d92d20'); p(9, 13, 2, 1, '#9f1d1d'); p(4, 23, 5, 2, '#f59e0b'); p(11, 23, 5, 2, '#f59e0b');
     }],
     // a stork as a pilot: cap, goggles and a mail bag with papers, facing left, 28 × 38
     storch: [28, 38, (g, p) => {

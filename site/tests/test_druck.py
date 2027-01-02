@@ -195,6 +195,34 @@ def spaeter(text, tage):
     return f"{d.day}. {MONATE[d.month - 1]}"
 
 
+class Arbeitslos(unittest.TestCase):
+    """"Arbeitslos: Agentur für Arbeit und Jobcenter": § 38 and § 147 SGB III, § 37 SGB II."""
+    MONATE = "Januar Februar März April Mai Juni Juli August September Oktober November Dezember".split()
+
+    def dauer(self, monate, alter):  # § 147 (2) SGB III
+        stufen = [(12, 0, 6), (16, 0, 8), (20, 0, 10), (24, 0, 12), (30, 50, 15), (36, 55, 18), (48, 58, 24)]
+        return max((geld for m, a, geld in stufen if monate >= m and alter >= a), default=0)
+
+    def frueher(self, text):  # the month three months before a date like "30. September"
+        return self.MONATE[(self.MONATE.index(re.search(r"\d+\. (\w+)", text)[1]) - 3) % 12]
+
+    def test_numbers(self):
+        d = druck.lese(SITE / "content" / "artikel" / "arbeitslos-was-tun.druck.yaml")
+        ende, geld, antrag = (p["varianten"] for p in d["blatt"]["rechnen"]["plaetze"])
+        monate = lambda t: int(re.search(r"(\d+) (?:Monat|Jahr)", t)[1]) * (12 if "Jahre" in t else 1)
+        for v in ende:
+            self.assertEqual(v[1], "Ende " + self.frueher(v[0]))
+        for v in geld:
+            self.assertEqual(monate(v[1]), self.dauer(monate(v[0]), 32), v)
+        for v in antrag:
+            self.assertEqual(v[1], "1. " + v[0].split(". ")[1])
+        for f in d["test"]["wort"][1]:
+            alter, rest = re.search(r"ist (\d+) und war (.*?) versichert", f[0]).groups()
+            self.assertEqual(int(f[1]), self.dauer(monate(rest), int(alter)), f[0])
+        for f in d["test"]["wort"][4]:
+            self.assertEqual(f[1], self.frueher(f[0]), f[0])
+
+
 class Lektionen(unittest.TestCase):
     """Numbers and dates of more lessons, worked out again."""
     def lies(self, slug):

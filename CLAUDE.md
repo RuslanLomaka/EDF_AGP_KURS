@@ -385,7 +385,9 @@ runs it, `abenteuer-bilder.js` draws, `abenteuer-spiele.js` holds the tasks betw
   `firma-anmelden` (hard: monsters whom no child fears any more start firms; the learner checks three forms at night, under the bed, in the wardrobe and in the attic, each harder and one of them
   right as it is, packs the bag for the office, wires the offices, six talks, side quests, epilogue),
   `pflichten-als-unternehmer` (hard: aliens open a car wash for flying saucers and eat every receipt; the learner is the bookkeeper: three tills, each harder, sorts papers, catches what an invoice needs,
-  wires the deadlines, four talks, side quests, epilogue).
+  wires the deadlines, four talks, side quests, epilogue),
+  `arbeitslos-was-tun` (hard: snow people in the mountains lose their seasonal jobs in the thaw; the learner sits at the reception of an ice palace with three doors, three queues, each harder: which office
+  helps, and when, how, with what; pack the folder, wire the deadlines, put the steps in order, three talks, side quests, epilogue).
 
 How it is written: a ` ```abenteuer ` block holds one line,
 `datei: <slug>.abenteuer.yaml`; the file next to the article holds the content, `abenteuer_html` in `build.py` checks it.
@@ -506,6 +508,9 @@ How it is written: a ` ```abenteuer ` block holds one line,
   letter, `sagt`, `fach` 0 to 2, `darum`; every coffin must occur) go into the right one, `zettel` (up to 6 facts) stands beside them. Optional `rechnung` (`frage`, three `wege`, the right one first, `darum`) at the end. `frage`,
   `auftakt`, `fertig`: texts; `kulisse`: keller, garten, saal. One mistake still gives two points, two or three give one. Rules are tested in `assets/gruft.test.js`. Map tiles: `Ч` coffin, `И` tomatoes on a stake; `wesen` also
   has a `fledermaus`; `schal` (a colour) in `aussehen` is a scarf.
+- `art: schalter` (`abenteuer-schalter.js`): three doors and a queue. `tueren`: the names of the three doors; 3 to 6 `kunden` (`wer` from `team`, `sagt`, `tuer` 0 to 2, `darum`, and `dann`: `frage`, three `wege`, the right one first,
+  `darum`; every door must occur) come one after the other: first the right door, then the question when, how or with what. `zettel`: up to 6 facts. `frage`, `auftakt`, `fertig`: texts; `kulisse`: eis, tau, sommer. Creatures shrink a little
+  with every mistake. One mistake still gives two points, two or three give one. Rules are tested in `assets/schalter.test.js`. `wesen` also has a `schneemann` (`farbe` = his scarf) and a `pinguin`.
 - Pictures for a nursery: `wesen: monster` with `farbe` (any colour; it also decides about one, two or three eyes); map tiles `Ъ` tower of building blocks, `Й` giant slipper. Aliens: `wesen: alien` with `farbe`; tiles `Ы` ripe wheat, `Л` flying saucer (two free tiles on each side), `Я` desk full of buttons.
 - `ende.enden`: several endings (`titel`, `text`, `tipp`, `szene` + `punkte`, `geholfen` = side quests); the first that fits is shown,
   the last one has no condition.

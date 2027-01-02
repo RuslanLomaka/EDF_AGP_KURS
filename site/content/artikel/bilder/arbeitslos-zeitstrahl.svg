@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Zwei Meldungen. 1: Sie erfahren vom Ende. 2: arbeitsuchend melden, spätestens 3 Monate vorher oder in 3 Tagen. 3: Ihr letzter Arbeitstag. 4: arbeitslos melden, spätestens am ersten Tag ohne Arbeit. Ab diesem Tag gibt es Geld.</title>
+<rect width="400" height="400" fill="#ffffff"/>
+<text x="200" y="34" font-size="21" fill="#1f4e79" text-anchor="middle" font-weight="700">Zwei Meldungen</text>
+<rect x="38" y="76" width="8" height="176" fill="#2e7d32"/><rect x="38" y="252" width="8" height="70" fill="#9aa4b0"/>
+<circle cx="42" cy="76" r="18" fill="#2e7d32"/><text x="42" y="83" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+<text x="76" y="82" font-size="17" fill="#1d232b">Sie erfahren: Der Job endet.</text>
+<rect x="76" y="108" width="310" height="86" rx="10" fill="#eaf1fd" stroke="#1d4ed8" stroke-width="2"/>
+<circle cx="42" cy="151" r="18" fill="#1d4ed8"/><text x="42" y="158" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">2</text>
+<text x="90" y="134" font-size="19" fill="#1d4ed8" font-weight="700">arbeitsuchend melden</text>
+<text x="90" y="158" font-size="16" fill="#1d232b">spätestens <tspan font-weight="700">3 Monate</tspan> vor dem Ende</text>
+<text x="90" y="181" font-size="16" fill="#1d232b">später erfahren: in <tspan font-weight="700">3 Tagen</tspan></text>
+<circle cx="42" cy="240" r="18" fill="#c0392b"/><text x="42" y="247" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">3</text>
+<text x="76" y="246" font-size="17" fill="#1d232b">Ihr letzter Arbeitstag</text>
+<rect x="76" y="278" width="310" height="86" rx="10" fill="#fdf1e3" stroke="#b45309" stroke-width="2"/>
+<circle cx="42" cy="321" r="18" fill="#b45309"/><text x="42" y="328" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">4</text>
+<text x="90" y="304" font-size="19" fill="#b45309" font-weight="700">arbeitslos melden</text>
+<text x="90" y="328" font-size="16" fill="#1d232b">spätestens am <tspan font-weight="700">ersten Tag</tspan> ohne Arbeit</text>
+<text x="90" y="351" font-size="16" fill="#1d232b">Ab diesem Tag gibt es Geld.</text>
+</svg>

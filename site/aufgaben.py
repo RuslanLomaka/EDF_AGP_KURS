@@ -824,6 +824,41 @@ class Laufzettel(Aufgabe):
         return zeilen + [s["fertig"]]
 
 
+class Schalter(Aufgabe):
+    """three doors and a queue: which door is the right one, and then one question (abenteuer-schalter.js)."""
+    art = "schalter"
+    gemeinsam_aus = "team"
+
+    def pruefe(self):
+        s, wo, txt, fail, team = self.s, self.wo, self.txt, self.fail, self.gemeinsam or {}
+        if s.get("kulisse") not in ("eis", "tau", "sommer"):
+            fail(f"{wo}: 'kulisse' must be eis, tau or sommer")
+        for key in ("auftakt", "fertig"):
+            txt(s.get(key), f"{wo}: '{key}'")
+        tueren, zettel = s.get("tueren"), s.get("zettel", [])
+        if not isinstance(tueren, list) or len(tueren) != 3 or len(set(map(str, tueren))) != 3:
+            fail(f"{wo}: 'tueren' needs the names of the three doors")
+        if not isinstance(zettel, list) or len(zettel) > 6:
+            fail(f"{wo}: 'zettel' is a list of up to 6 facts")
+        for t in (*tueren, *zettel):
+            txt(t, f"{wo}: 'tueren' and 'zettel'")
+        kunden, zeilen = self.paarliste("kunden", 3, 6), [*zettel]
+        for q in kunden:
+            for key in ("sagt", "darum"):
+                txt(q.get(key), f"{wo}: kunden: '{key}'")
+            if q.get("wer") not in team or type(q.get("tuer")) is not int or not 0 <= q["tuer"] <= 2:
+                fail(f"{wo}: kunden: needs wer (a person: {', '.join(team)}) and tuer (0 to 2)")
+            v = q.get("dann")
+            if not isinstance(v, dict) or not isinstance(v.get("wege"), list) or len(v["wege"]) != 3 or len(set(map(str, v["wege"]))) != 3:
+                fail(f"{wo}: kunden: {q['wer']}: 'dann' needs 'frage', 'darum' and three 'wege', the right one first")
+            for t in (v.get("frage"), v.get("darum"), *v["wege"]):
+                txt(t, f"{wo}: kunden: {q['wer']}: dann: 'frage', 'darum' and 'wege'")
+            zeilen.append(f"{team[q['wer']]['name']}: {q['sagt']} – {tueren[q['tuer']]}. {q['darum']} {v['frage']} {v['wege'][0]} {v['darum']}")
+        if len({q["tuer"] for q in kunden}) < 3:
+            fail(f"{wo}: every door needs at least one customer")
+        return zeilen + [s["fertig"]]
+
+
 class Mischpult(Aufgabe):
     """profit and debts on a mixing desk, one fader per person (abenteuer-mischpult.js)."""
     art = "mischpult"

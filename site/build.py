@@ -355,7 +355,7 @@ def karten_html(path, d):
 # Castle of the vampires: Ч coffin, И tomatoes on a stake.
 # Sea of the calendar: Ξ giant painted egg, Σ paper lantern on a pole (shines), Ψ maypole with ribbons.
 BEGEHBAR = ".,:_*pgDhvao9()"
-WESEN = ("drache", "geist", "irrlicht", "roboter", "yeti", "papagei", "schnecke", "ameise", "grille", "wespe", "marienkaefer", "muecke", "krake", "hai", "krabbe", "storch", "eule", "besen", "kannengeist", "zwerg", "maulwurf", "hase", "gans", "rechner", "fledermaus", "monster", "alien")
+WESEN = ("drache", "geist", "irrlicht", "roboter", "yeti", "papagei", "schnecke", "ameise", "grille", "wespe", "marienkaefer", "muecke", "krake", "hai", "krabbe", "storch", "eule", "besen", "kannengeist", "zwerg", "maulwurf", "hase", "gans", "rechner", "fledermaus", "monster", "alien", "schneemann", "pinguin")
 KASSENWORTE = {"behaelter", "muenzen", "karte", "oeffnen", "schliessen", "zu", "noch", "ab", "vorher", "weg", "rest"}  # own words of "art: kasse"
 KACHELN = set(BEGEHBAR + "s#WFUwTcMStKQBRPCHbALkeGyEfdZXzjimr~NlxVquIJnYO0123456789%?!=+&@$/|[]^<>{};-Δ§£¦¤°ψƒµø¶Ω¥¢ΓΦΠΛΞΣΨΘЖБЦДЮЭФШЧИЪЙЫЛЯ")
 FRISUREN = {"kurz", "lang", "locken", "dutt", "glatze", "tuch"}
@@ -451,9 +451,9 @@ def abenteuer_html(path, block, vorleser=None):
         if isinstance(a, dict) and "wesen" in a:
             if a["wesen"] not in WESEN:
                 fail(quelle, f"{wo}: 'wesen' must be one of {', '.join(WESEN)}")
-            if a["wesen"] in ("monster", "alien"):
+            if a["wesen"] in ("monster", "alien", "schneemann"):
                 if not re.fullmatch(r"#[0-9a-f]{6}", str(a.get("farbe", "#000000"))):
-                    fail(quelle, f"{wo}: 'farbe' of a monster or alien is a colour as #rrggbb")
+                    fail(quelle, f"{wo}: 'farbe' of a monster, an alien or a snowman's scarf is a colour as #rrggbb")
                 return
             if a.get("farbe", "weiss") not in ("weiss", "rosa"):
                 fail(quelle, f"{wo}: 'farbe' of a ghost can be weiss or rosa")

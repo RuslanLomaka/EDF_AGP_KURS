@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Zwei Ämter, zwei Arten von Geld. Agentur für Arbeit: Arbeitslosengeld aus der Versicherung, nach Ihrem letzten Lohn. Jobcenter: Grundsicherungsgeld aus Steuern, nach dem, was Sie zum Leben brauchen.</title>
+<rect width="400" height="400" fill="#ffffff"/>
+<text x="200" y="34" font-size="21" fill="#1f4e79" text-anchor="middle" font-weight="700">Zwei Ämter</text>
+<path d="M14 104 L103 56 L192 104 Z" fill="#1d4ed8"/><path d="M208 104 L297 56 L386 104 Z" fill="#b45309"/>
+<rect x="22" y="104" width="162" height="232" fill="#eaf1fd" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="216" y="104" width="162" height="232" fill="#fdf1e3" stroke="#b45309" stroke-width="3"/>
+<text x="103" y="95" font-size="22" fill="#ffffff" text-anchor="middle" font-weight="700">1</text><text x="297" y="95" font-size="22" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<text x="103" y="130" font-size="17" fill="#1d4ed8" text-anchor="middle" font-weight="700">Agentur für Arbeit</text>
+<text x="297" y="130" font-size="17" fill="#b45309" text-anchor="middle" font-weight="700">Jobcenter</text>
+<text x="103" y="162" font-size="16" fill="#1d232b" text-anchor="middle">Arbeitslosengeld</text>
+<text x="297" y="153" font-size="16" fill="#1d232b" text-anchor="middle">Grundsicherungs-</text><text x="297" y="172" font-size="16" fill="#1d232b" text-anchor="middle">geld</text>
+<line x1="38" y1="184" x2="168" y2="184" stroke="#9db7e8" stroke-width="2"/><line x1="232" y1="184" x2="362" y2="184" stroke="#e3bd8f" stroke-width="2"/>
+<text x="103" y="208" font-size="15" fill="#5b6672" text-anchor="middle">Geld aus der</text><text x="103" y="228" font-size="17" fill="#1d232b" text-anchor="middle" font-weight="700">Versicherung</text>
+<text x="297" y="208" font-size="15" fill="#5b6672" text-anchor="middle">Geld aus</text><text x="297" y="228" font-size="17" fill="#1d232b" text-anchor="middle" font-weight="700">Steuern</text>
+<line x1="38" y1="244" x2="168" y2="244" stroke="#9db7e8" stroke-width="2"/><line x1="232" y1="244" x2="362" y2="244" stroke="#e3bd8f" stroke-width="2"/>
+<text x="103" y="268" font-size="15" fill="#5b6672" text-anchor="middle">Die Frage:</text><text x="103" y="290" font-size="15" fill="#1d232b" text-anchor="middle">Wie viel haben</text><text x="103" y="310" font-size="15" fill="#1d232b" text-anchor="middle">Sie verdient?</text>
+<text x="297" y="268" font-size="15" fill="#5b6672" text-anchor="middle">Die Frage:</text><text x="297" y="290" font-size="15" fill="#1d232b" text-anchor="middle">Was brauchen Sie</text><text x="297" y="310" font-size="15" fill="#1d232b" text-anchor="middle">zum Leben?</text>
+<rect x="14" y="348" width="372" height="42" rx="10" fill="#e7f3e8"/><text x="200" y="374" font-size="16" fill="#1d232b" text-anchor="middle">Zuerst fragen: Gibt es <tspan font-weight="700">Arbeitslosengeld</tspan>?</text>
+</svg>

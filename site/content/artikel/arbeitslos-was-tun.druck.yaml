@@ -1,0 +1,182 @@
+# Worksheet and test of the lesson "Arbeitslos: Agentur für Arbeit und Jobcenter"; format: CLAUDE.md, "Worksheets and tests".
+blatt:
+  titel: "Drei Türen im Eispalast"
+  auftakt: "Es taut in Kaltenbrunn, und alle brauchen Hilfe. Zeigen Sie den richtigen Weg und finden Sie das **Lösungswort**."
+  wissen:
+    - ["Agentur für Arbeit und Jobcenter sind zwei verschiedene Ämter.", ja]
+    - ["„Arbeitsuchend“ und „arbeitslos“ bedeuten dasselbe.", nein]
+    - ["Auch wer arbeitet, kann Geld vom Jobcenter bekommen.", ja]
+    - ["Nach dem Arbeitslosengeld zahlt automatisch das Jobcenter.", nein]
+    - ["Ich darf mich am Telefon arbeitslos melden.", nein]
+    - ["Ein kleiner Nebenjob ist mit Arbeitslosengeld erlaubt.", ja]
+    - ["Mir fehlt ein Papier. Den Antrag kann ich trotzdem stellen.", ja]
+    - ["Ein befristeter Vertrag endet von allein. Ich muss nichts melden.", nein]
+  rechnen:
+    titel: "Bis wann? Ab wann? Wie lange?"
+    beispiel: {person: waltraud, text: "Der Vertrag endet am 31. Mai. Arbeitsuchend melden: bis **Ende Februar**.", leiste: ["31. Mai", "April", "März", "3 Monate", "Ende Februar"]}
+    anleitung: "Was sagen Sie am Empfang? Suchen Sie die Antwort. Schreiben Sie den Buchstaben in das Kästchen."
+    plaetze:
+      - person: ottokar
+        text: "Ottokars Vertrag endet am **{}**. Bis wann muss er sich spätestens arbeitsuchend melden? ____"
+        varianten:
+          - ["30. September", "Ende Juni", "Ende August", "Ende September"]
+          - ["31. Oktober", "Ende Juli", "Ende September", "Ende Oktober"]
+          - ["30. November", "Ende August", "Ende Oktober", "Ende November"]
+          - ["31. Dezember", "Ende September", "Ende November", "Ende Dezember"]
+          - ["30. Juni", "Ende März", "Ende Mai", "Ende Juni"]
+      - person: berit
+        text: "Berit war **{}** versichert und ist 32 Jahre alt. Wie lange bekommt sie Arbeitslosengeld? ____"
+        varianten:
+          - ["12 Monate", "6 Monate", "12 Monate", "3 Monate"]
+          - ["16 Monate", "8 Monate", "16 Monate", "4 Monate"]
+          - ["20 Monate", "10 Monate", "20 Monate", "5 Monate"]
+          - ["24 Monate", "12 Monate", "24 Monate", "6 Monate"]
+          - ["4 Jahre", "12 Monate", "24 Monate", "4 Jahre"]
+      - person: rudi
+        text: "Rudi stellt am **{}** einen Antrag beim Jobcenter. Ab wann gilt der Antrag? ____"
+        tipp: "Tipp: Es ist nicht der Tag, an dem er den Antrag stellt."
+        varianten:
+          - ["18. Mai", "1. Mai", "18. Mai", "1. Juni"]
+          - ["27. März", "1. März", "27. März", "1. April"]
+          - ["9. Juni", "1. Juni", "9. Juni", "1. Juli"]
+          - ["22. April", "1. April", "22. April", "1. Mai"]
+          - ["14. Februar", "1. Februar", "14. Februar", "1. März"]
+  wahl:
+    titel: "Welche Tür ist richtig?"
+    anleitung: "Wer hilft zuerst? Kreuzen Sie an."
+    optionen: ["Agentur für Arbeit", "Jobcenter", "andere Stelle"]
+    plaetze:
+      - person: waleria
+        varianten:
+          - {text: "Vier Jahre angestellt. In fünf Wochen schließt die Firma.", richtig: 0, warum: "Lange versichert: Arbeitslosengeld."}
+          - {text: "Nur drei Monate im Leben angestellt. Jetzt fehlt das Geld zum Leben.", richtig: 1, warum: "Zu kurz versichert."}
+          - {text: "Der Lohn reicht für die Eltern, nur für das Kind wird es knapp.", richtig: 2, warum: "Kinderzuschlag gibt es bei der Familienkasse."}
+          - {text: "Bekommt Arbeitslosengeld und hat ab Montag einen neuen Job.", richtig: 0, warum: "Jede Änderung geht an die Agentur."}
+          - {text: "Arbeitet in Teilzeit. Für Essen und Miete reicht es nicht.", richtig: 1, warum: "Auch mit Job kann es Grundsicherungsgeld geben."}
+      - person: hedwig
+        varianten:
+          - {text: "Hat nie gearbeitet und keine Ersparnisse. Die Miete ist fällig.", richtig: 1, warum: "Ohne Versicherung hilft das Jobcenter."}
+          - {text: "Kommt gut zurecht, nur die Miete ist zu stark gestiegen.", richtig: 2, warum: "Wohngeld gibt es bei der Stadt."}
+          - {text: "Zwei Jahre angestellt. Der befristete Vertrag endet bald.", richtig: 0, warum: "Arbeitsuchend melden, 3 Monate vorher."}
+          - {text: "Das Arbeitslosengeld ist zu Ende, das Konto ist leer.", richtig: 1, warum: "Dafür braucht man einen neuen Antrag."}
+          - {text: "Auf der Lohnabrechnung fehlen Stunden.", richtig: 2, warum: "Zuerst den Arbeitgeber fragen."}
+      - person: jasper
+        varianten:
+          - {text: "Möchte Kindergeld für sein Baby.", richtig: 2, warum: "Das macht die Familienkasse."}
+          - {text: "Bekommt Arbeitslosengeld und möchte einen Nebenjob.", richtig: 0, warum: "Vor dem Start der Agentur sagen."}
+          - {text: "Der Bescheid über Grundsicherungsgeld endet in einem Monat.", richtig: 1, warum: "Weiterbewilligungsantrag stellen."}
+          - {text: "Braucht ein Papier vom alten Chef über Lohn und Dauer.", richtig: 2, warum: "Die Arbeitsbescheinigung schreibt der Arbeitgeber."}
+          - {text: "Hat nach fünf Jahren selbst gekündigt.", richtig: 0, warum: "Versichert ist er, aber es gibt oft eine Sperrzeit."}
+  suche:
+    - ["Dieses Amt hilft auch Menschen, die arbeiten und zu wenig haben.", zwei-aemter, JOBCENTER]
+    - ["Damit kann man sich online arbeitslos melden, wenn die Online-Funktion an ist.", zwei-meldungen, PERSONALAUSWEIS]
+    - ["Arbeitslosengeld ist ungefähr 60 Prozent davon.", arbeitslosengeld, NETTOLOHN]
+    - ["Alle, die zusammen wohnen und zusammen wirtschaften.", grundsicherungsgeld, BEDARFSGEMEINSCHAFT]
+    - ["Erspartes, das man behalten darf.", grundsicherungsgeld, SCHONVERMÖGEN]
+    - ["Das Jobcenter will sie für die letzten 3 Monate sehen.", unterlagen, KONTOAUSZÜGE]
+    - ["Dieses Papier schreibt der alte Arbeitgeber.", unterlagen, ARBEITSBESCHEINIGUNG]
+    - ["So heißt die Zeit ohne Arbeitslosengeld, zum Beispiel nach eigener Kündigung.", pflichten, SPERRZEIT]
+    - ["Der Bescheid ist falsch. Was kann man einlegen?", pflichten, WIDERSPRUCH]
+    - ["Wer ist für den Kinderzuschlag zuständig?", geld-reicht-nicht, FAMILIENKASSE]
+  woerter: [EISPALAST, TAUWETTER, HANDSCHUH, EISZAPFEN, EISWÜRFEL]
+  spiel: "Bis Tauwetter"
+  spickzettel:
+    - ["Arbeitsuchend melden:", 3, "Monate vor dem Ende"]
+    - ["Kurzfristig erfahren: in", 3, "Tagen melden"]
+    - ["Arbeitslosengeld: mindestens", 12, "Monate versichert"]
+    - ["Nebenjob: weniger als", 15, "Stunden in der Woche"]
+    - ["Selbst gekündigt: oft", 12, "Wochen kein Geld"]
+    - ["Falscher Bescheid: Widerspruch in", 1, "Monat"]
+raetsel:
+  - ["Dort arbeiten Menschen für den Staat oder die Stadt.", AMT]
+  - ["Tag und Uhrzeit für ein Gespräch", TERMIN]
+  - ["Dort liegt Ihr Geld bei der Bank.", KONTO]
+  - ["Geld für die Wohnung, jeden Monat", MIETE]
+  - ["Damit ruft man an.", TELEFON]
+  - ["Ein zweites Blatt, das genauso aussieht", KOPIE]
+  - ["Er fällt im Winter vom Himmel und ist weiß.", SCHNEE]
+  - ["Das trägt man auf dem Kopf.", HUT]
+  - ["Ein Vogel, der nicht fliegt und Kälte mag", PINGUIN]
+  - ["Er kommt im Umschlag.", BRIEF]
+  - ["Geld für die Arbeit", LOHN]
+  - ["Dort steht oder wohnt man: Straße, Nummer, Stadt", ADRESSE]
+  - ["7 Tage", WOCHE]
+test:
+  abc:
+    - - ["Dana war drei Jahre angestellt. Jetzt ist die Firma pleite. Wohin geht sie zuerst?", "zur Agentur für Arbeit", "zum Jobcenter", "zum Arbeitsgericht", "Sie war lange versichert."]
+      - ["Emre hat noch nie gearbeitet. Er hat kein Geld zum Leben. Wohin geht er?", "zum Jobcenter", "zur Agentur für Arbeit", "zur Krankenkasse", "Ohne Versicherung gibt es kein Arbeitslosengeld."]
+      - ["Lin arbeitet 15 Stunden in der Woche. Der Lohn reicht nicht für Essen und Miete. Wer hilft?", "das Jobcenter", "die Krankenkasse", "das Finanzamt", "Auch mit Job kann es Hilfe geben."]
+      - ["Marek bekommt Arbeitslosengeld und zieht um. Wem sagt er die neue Adresse?", "der Agentur für Arbeit", "dem Jobcenter", "nur der Post", "Die Agentur zahlt sein Geld."]
+      - ["Suna war nur vier Monate versichert. Sie hat keine Ersparnisse. Wer hilft ihr?", "das Jobcenter", "die Agentur für Arbeit", "der alte Chef", "Für Arbeitslosengeld braucht man meistens 12 Monate."]
+    - - ["Sie erfahren am Montag: In vier Wochen ist der Job zu Ende. Wann melden Sie sich arbeitsuchend?", "spätestens am Donnerstag", "in zwei Wochen", "am letzten Arbeitstag", "Innerhalb von 3 Tagen."]
+      - ["Ihr Job endet am Freitag. Am Montag haben Sie keine Arbeit. Wann melden Sie sich spätestens arbeitslos?", "am ersten Tag ohne Arbeit", "drei Monate später", "wenn das Geld alle ist", "Geld gibt es erst ab der Meldung."]
+      - ["Ihr Vertrag geht bis Ende Dezember. Heute ist der 1. September. Was tun Sie jetzt?", "arbeitsuchend melden", "bis Dezember warten", "arbeitslos melden", "Spätestens 3 Monate vorher."]
+      - ["Sie melden sich eine Woche zu spät arbeitslos. Was passiert?", "kein Geld für diese Woche", "ein Jahr kein Geld", "nichts, alles wird nachgezahlt", "Das Geld beginnt mit der Meldung."]
+      - ["Sie melden sich zu spät arbeitsuchend. Was passiert?", "eine Woche kein Geld", "ein Jahr kein Geld", "sechs Monate weniger Geld", "Das ist die Strafe für die späte Meldung."]
+    - - ["Sie haben einen Termin bei der Agentur und sind krank. Was tun Sie zuerst?", "vorher anrufen", "nächste Woche hingehen", "zu Hause auf Post warten", "Danach die Bescheinigung vom Arzt schicken."]
+      - ["Sie bekommen Arbeitslosengeld und möchten verreisen. Was tun Sie zuerst?", "die Agentur fragen", "den Koffer packen", "eine Karte schicken", "Ohne Ja gibt es kein Geld für die Zeit."]
+      - ["Sie finden einen neuen Job. Wann sagen Sie es der Agentur?", "sofort", "nach der Probezeit", "am Ende vom Jahr", "Jede Änderung sofort melden."]
+      - ["Ein Papier für das Jobcenter fehlt noch. Was tun Sie?", "den Antrag trotzdem stellen", "warten, bis alles da ist", "das Papier selbst schreiben", "Papiere kann man später schicken."]
+      - ["Sie verstehen beim Termin nicht alles. Was dürfen Sie?", "eine Person mitbringen", "den Termin weglassen", "alles sofort unterschreiben", "Sie dürfen auch um einen Dolmetscher bitten."]
+    - - ["Sie rufen bei der Agentur an, weil Ihr Vertrag bald endet. Welcher Satz passt?", "„Ich möchte mich arbeitsuchend melden.“", "„Ich möchte Kindergeld haben.“", "„Ich möchte einen Kredit.“", "Das geht auch am Telefon."]
+      - ["Die Person am Telefon spricht zu schnell. Was sagen Sie?", "„Bitte noch einmal langsam.“", "„Ja, ja, alles klar.“", "„Auf Wiederhören!“", "Nachfragen ist immer erlaubt."]
+      - ["Sie möchten wissen, was Sie zum Termin mitbringen. Was fragen Sie?", "„Welche Unterlagen brauchen Sie?“", "„Wie ist das Wetter bei Ihnen?“", "„Wann haben Sie Feierabend?“", "Dann fehlt am Ende nichts."]
+      - ["Sie sind nicht sicher, ob das Amt stimmt. Was fragen Sie?", "„Bin ich hier richtig?“", "„Darf ich gehen?“", "„Wie heißen Sie?“", "Das falsche Amt muss Ihnen den Weg sagen."]
+      - ["Sie haben Papiere abgegeben. Worum bitten Sie?", "um eine Bestätigung", "um einen Kaffee", "um mehr Urlaub", "So können Sie später zeigen, was Sie abgegeben haben."]
+    - - ["Welches Papier zeigt der Agentur, wann Ihr Job endet?", "die Kündigung", "der Mietvertrag", "das Schulzeugnis", "Oder der Vertrag mit dem Enddatum."]
+      - ["Welches Papier braucht das Jobcenter wegen der Kosten für die Wohnung?", "den Mietvertrag", "den Führerschein", "das Arbeitszeugnis", "Es zahlt auch Miete und Heizung."]
+      - ["Wer schreibt, wie lange Sie in der Firma waren und was Sie verdient haben?", "der alte Arbeitgeber", "das Jobcenter", "Ihre Bank", "Er schickt es meistens online an die Agentur."]
+      - ["Was geben Sie beim Amt am besten ab?", "Kopien", "alle Originale", "nur Fotos vom Handy", "Die Originale bleiben bei Ihnen."]
+      - ["Welche Zahl braucht das Amt, damit das Geld ankommt?", "die Kontonummer", "die Hausnummer vom Chef", "die Schuhgröße", "Man nennt sie auch IBAN."]
+    - - ["Wann kommt das Arbeitslosengeld?", "am Ende vom Monat", "jeden Montag", "am Anfang vom Jahr", "Für den Monat, der gerade vorbei ist."]
+      - ["Ihr Arbeitslosengeld ist bald zu Ende. Sie haben noch keinen Job. Was tun Sie?", "zum Jobcenter gehen", "auf das Jobcenter warten", "noch einmal kündigen", "Nichts geht automatisch."]
+      - ["Sie leben mit Ihrem Partner zusammen. Was sieht das Jobcenter an?", "das Geld von beiden", "nur Ihr Geld", "das Geld der Nachbarn", "Alle, die zusammen wirtschaften, zählen mit."]
+      - ["Woher kommt das Arbeitslosengeld?", "aus den Beiträgen", "vom letzten Chef", "aus Spenden", "Wer angestellt ist, zahlt jeden Monat ein."]
+      - ["Der Bescheid vom Jobcenter gilt meistens ein Jahr. Was kommt danach?", "ein neuer Antrag", "immer weiter Geld", "eine Kündigung", "Ohne neuen Antrag hört das Geld auf."]
+  janein:
+    - - ["Ist das Jobcenter dasselbe wie die Agentur für Arbeit?", nein, "Es sind zwei Ämter mit zwei Arten von Geld."]
+      - ["Sie arbeiten, aber der Lohn reicht nicht. Kann das Jobcenter helfen?", ja, "Auch mit Job kann es Geld geben."]
+      - ["Richtet sich das Arbeitslosengeld nach Ihrem letzten Lohn?", ja, "Etwa 60 Prozent, mit Kind 67 Prozent."]
+      - ["Bekommen alle Menschen gleich viel Arbeitslosengeld?", nein, "Es hängt vom letzten Lohn ab."]
+      - ["Zahlt das Jobcenter auch Kosten für Miete und Heizung?", ja, "Wenn sie angemessen sind."]
+    - - ["Kann man sich mit einem Anruf arbeitslos melden?", nein, "Nur online oder persönlich."]
+      - ["Kann man sich am Telefon arbeitsuchend melden?", ja, "Oder online oder vor Ort."]
+      - ["Darf man sich schon vor dem letzten Arbeitstag arbeitslos melden?", ja, "Bis zu 3 Monate vorher."]
+      - ["Sie haben sich arbeitsuchend gemeldet. Ist damit alles erledigt?", nein, "Später auch arbeitslos melden."]
+      - ["Zählen mehrere Jobs für die Versicherung zusammen?", ja, "Wichtig ist die ganze Zeit."]
+    - - ["Muss man dem Jobcenter sagen, wenn man einen neuen Job hat?", ja, "Sofort."]
+      - ["Darf man einen Termin einfach vergessen?", nein, "Es gibt dann weniger oder kein Geld."]
+      - ["Reicht bei einem Umzug die Nachsendung von der Post?", nein, "Die Adresse selbst mitteilen."]
+      - ["Muss man zeigen, dass man Arbeit sucht?", ja, "Zum Beispiel mit Bewerbungen."]
+      - ["Darf man ohne zu fragen drei Wochen wegfahren?", nein, "Erst fragen, dann fahren."]
+    - - ["Muss man sein ganzes Erspartes ausgeben, bevor das Jobcenter hilft?", nein, "Ein Teil ist geschützt."]
+      - ["Darf man ein normales Auto meistens behalten?", ja, "Wenn es angemessen ist."]
+      - ["Zahlt das Jobcenter auch für die Monate vor dem Antrag?", nein, "Nur ab dem 1. des Monats, in dem man ihn stellt."]
+      - ["Ist das Geld vom Amt ein Recht?", ja, "Niemand muss sich dafür schämen."]
+      - ["Kann man den Antrag beim Jobcenter am Telefon stellen?", ja, "Auch online, persönlich oder mit einem Brief."]
+  wort:
+    - - ["Sie erfahren kurz vorher vom Ende. Wie viele Tage haben Sie für die Meldung?", "3", "drei", "Danach gibt es eine Woche kein Geld."]
+      - ["Arbeitslosengeld und daneben etwas arbeiten: Ab wie vielen Stunden in der Woche ist es zu viel?", "15", "fünfzehn", "Es müssen weniger als 15 sein."]
+      - ["Ein Bescheid ist falsch. Wie viele Monate haben Sie Zeit für die Antwort?", "1", "—", "Schriftlich und kostenlos."]
+      - ["Sie kündigen selbst ohne wichtigen Grund. Wie viele Wochen gibt es oft kein Geld?", "12", "zwölf", "Ein Gespräch vorher hilft."]
+      - ["Kontoauszüge für das Jobcenter: Wie viele Monate zurück?", "3", "drei", "Die letzten drei Monate."]
+    - - ["Ken ist 28 und war 12 Monate versichert. Wie viele Monate bekommt er Arbeitslosengeld?", "6", "sechs", "Die Hälfte."]
+      - ["Ela ist 34 und war 16 Monate versichert. Wie viele Monate bekommt sie Arbeitslosengeld?", "8", "acht", "Die Hälfte."]
+      - ["Jan ist 41 und war 20 Monate versichert. Wie viele Monate bekommt er Arbeitslosengeld?", "10", "zehn", "Die Hälfte."]
+      - ["Rosa ist 39 und war 24 Monate versichert. Wie viele Monate bekommt sie Arbeitslosengeld?", "12", "zwölf", "Die Hälfte."]
+      - ["Abdi ist 45 und war 5 Jahre versichert. Wie viele Monate bekommt er Arbeitslosengeld?", "12", "zwölf", "Unter 50 Jahren sind es höchstens 12 Monate."]
+    - - ["Wie heißt die Strafe: eine Zeit ohne Arbeitslosengeld?", "Sperrzeit", "—", "Zum Beispiel nach einer eigenen Kündigung."]
+      - ["Wie heißt das Geld vom Jobcenter heute?", "Grundsicherungsgeld", "—", "Früher hieß es Bürgergeld."]
+      - ["Die Entscheidung vom Amt ist falsch. Was legen Sie ein?", "Widerspruch", "—", "Innerhalb von einem Monat."]
+      - ["Wie nennt das Jobcenter ein Paar mit Kindern, das zusammen wirtschaftet?", "Bedarfsgemeinschaft", "—", "Das Geld von allen zählt mit."]
+      - ["Wie heißt das Ersparte, das man behalten darf?", "Schonvermögen", "—", "Wie viel es ist, hängt vom Alter ab."]
+    - - ["Welches Geld hilft bei der Miete, wenn es sonst zum Leben reicht?", "Wohngeld", "—", "Den Antrag stellt man bei der Stadt."]
+      - ["Welche Stelle zahlt den Kinderzuschlag?", "Familienkasse", "—", "Sie zahlt auch das Kindergeld."]
+      - ["Wie nennt man eine kleine zweite Arbeit mit wenigen Stunden?", "Nebenjob", "Minijob", "Vor dem Start der Agentur sagen."]
+      - ["Was müssen Sie persönlich zeigen, wenn Sie sich arbeitslos melden?", "Ausweis", "Personalausweis", "Ein Pass mit Meldebescheinigung geht auch."]
+      - ["Wie nennt man einen Vertrag, der nur bis zu einem Datum gilt?", "befristet", "befristeter, befristeten", "Das Ende steht schon im Vertrag."]
+    - - ["Der Vertrag endet am 30. November. In welchem Monat muss man sich spätestens arbeitsuchend melden?", "August", "—", "3 Monate vorher."]
+      - ["Der Vertrag endet am 31. Oktober. In welchem Monat muss man sich spätestens arbeitsuchend melden?", "Juli", "—", "3 Monate vorher."]
+      - ["Der Vertrag endet am 31. Juli. In welchem Monat muss man sich spätestens arbeitsuchend melden?", "April", "—", "3 Monate vorher."]
+      - ["Der Vertrag endet am 15. September. In welchem Monat muss man sich spätestens arbeitsuchend melden?", "Juni", "—", "3 Monate vorher."]
+      - ["Der Vertrag endet am 15. Juni. In welchem Monat muss man sich spätestens arbeitsuchend melden?", "März", "—", "3 Monate vorher."]

@@ -286,6 +286,17 @@ exports.spiele = async (p, d, { reihe = [2], held: nr = 1, entdecke = false, pau
       }
       await feld.getByRole('button', { name: W('Zum Ergebnis') }).click();
     },
+    /** Sends the first customer to a wrong door, all others to the right one, and gives the right answer. */
+    schalter: async s => {
+      await feld.locator('.ab-aufklappen').click();
+      for (const [i, q] of s.kunden.entries()) {
+        await feld.locator('.ab-tuer-' + (i ? q.tuer : (q.tuer + 1) % 3)).click();
+        await feld.locator('.ab-naechste').click();
+        await feld.locator('.ab-weg').filter({ hasText: q.dann.wege[0] }).click();
+        await feld.locator('.ab-naechste').click();
+      }
+      await feld.getByRole('button', { name: W('Zum Ergebnis') }).click();
+    },
     /** Gives every guest the right role, except the first one, then finds the good version. */
     freigeben: async s => {
       await feld.locator('.ab-aufklappen').click();
