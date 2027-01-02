@@ -115,6 +115,9 @@ use.
 `site/pruefen.sh` must pass completely, then one commit goes to `main` (live at once). If something does not pass or a fact
 stays unclear, the work goes to the branch `lektion-<slug>` instead. It sends no e-mails and starts no new topics.
 
+**Release plan.** New lessons the owner has ordered appear one by one on fixed days (until 25 May 2027; the plan stands in the scheduled task). Until its day, such a
+lesson waits on its branch `lektion-<slug>`, finished or not. Only the release task builds and publishes it; the morning job leaves these branches alone.
+
 ## Site
 
 **One order for everything:** the areas of `site/programm.yaml` (Arbeit finden, Im Job …). Start page, list, breadcrumbs, colours,
