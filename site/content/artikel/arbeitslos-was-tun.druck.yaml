@@ -17,7 +17,7 @@ blatt:
     anleitung: "Was sagen Sie am Empfang? Suchen Sie die Antwort. Schreiben Sie den Buchstaben in das Kästchen."
     plaetze:
       - person: ottokar
-        text: "Ottokars Vertrag endet am **{}**. Bis wann muss er sich spätestens arbeitsuchend melden? ____"
+        text: "Der Vertrag endet am **{}**. Bis wann muss er sich spätestens arbeitsuchend melden? ____"
         varianten:
           - ["30. September", "Ende Juni", "Ende August", "Ende September"]
           - ["31. Oktober", "Ende Juli", "Ende September", "Ende Oktober"]
@@ -25,7 +25,7 @@ blatt:
           - ["31. Dezember", "Ende September", "Ende November", "Ende Dezember"]
           - ["30. Juni", "Ende März", "Ende Mai", "Ende Juni"]
       - person: berit
-        text: "Berit war **{}** versichert und ist 32 Jahre alt. Wie lange bekommt sie Arbeitslosengeld? ____"
+        text: "Sie war **{}** versichert und ist 32 Jahre alt. Wie lange bekommt sie Arbeitslosengeld? ____"
         varianten:
           - ["12 Monate", "6 Monate", "12 Monate", "3 Monate"]
           - ["16 Monate", "8 Monate", "16 Monate", "4 Monate"]
@@ -33,7 +33,7 @@ blatt:
           - ["24 Monate", "12 Monate", "24 Monate", "6 Monate"]
           - ["4 Jahre", "12 Monate", "24 Monate", "4 Jahre"]
       - person: rudi
-        text: "Rudi stellt am **{}** einen Antrag beim Jobcenter. Ab wann gilt der Antrag? ____"
+        text: "Er stellt am **{}** einen Antrag beim Jobcenter. Ab wann gilt der Antrag? ____"
         tipp: "Tipp: Es ist nicht der Tag, an dem er den Antrag stellt."
         varianten:
           - ["18. Mai", "1. Mai", "18. Mai", "1. Juni"]
@@ -88,18 +88,18 @@ blatt:
     - ["Selbst gekündigt: oft", 12, "Wochen kein Geld"]
     - ["Falscher Bescheid: Widerspruch in", 1, "Monat"]
 raetsel:
-  - ["Dort arbeiten Menschen für den Staat oder die Stadt.", AMT]
-  - ["Tag und Uhrzeit für ein Gespräch", TERMIN]
-  - ["Dort liegt Ihr Geld bei der Bank.", KONTO]
-  - ["Geld für die Wohnung, jeden Monat", MIETE]
+  - ["Dort stellt man Anträge.", AMT]
+  - ["Tag und Uhrzeit, fest geplant", TERMIN]
+  - ["Ihr Geld bei der Bank", KONTO]
+  - ["Geld für die Wohnung", MIETE]
   - ["Damit ruft man an.", TELEFON]
-  - ["Ein zweites Blatt, das genauso aussieht", KOPIE]
-  - ["Er fällt im Winter vom Himmel und ist weiß.", SCHNEE]
+  - ["Das zweite Blatt, genau gleich", KOPIE]
+  - ["Er ist weiß und kalt.", SCHNEE]
   - ["Das trägt man auf dem Kopf.", HUT]
-  - ["Ein Vogel, der nicht fliegt und Kälte mag", PINGUIN]
+  - ["Ein Vogel, der nicht fliegt", PINGUIN]
   - ["Er kommt im Umschlag.", BRIEF]
   - ["Geld für die Arbeit", LOHN]
-  - ["Dort steht oder wohnt man: Straße, Nummer, Stadt", ADRESSE]
+  - ["Straße, Nummer, Stadt", ADRESSE]
   - ["7 Tage", WOCHE]
 test:
   abc:
